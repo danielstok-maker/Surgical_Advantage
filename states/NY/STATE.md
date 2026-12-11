@@ -12,7 +12,7 @@ Owned by the **NY state chat**. Only that chat edits this folder (helpers write 
 | Bronx | `bronx` | Done | 25 prospects (A 7, B 11, C 7), list only. Searched 2026-12-11. Independent OBLs thin: 2 strong A, 5 weaker (3 NPI-only cardiology, office lab unconfirmed). B solid from CMS POS data (all Bronx ASCs). Top leads: Swift Vein and Vascular (Dr. Goyal, IR, QuadA suite; same building as 6-OR Crotona Parkway ASC), East Tremont Vascular Health Care (Dr. Mayank Patel, QuadA suite), Interboro Heart & Vascular, NYVC & Co (status uncertain). Uncertain: Pelham Parkway SC (not in CMS file yet), East Tremont ASC (possible new operator). |
 | Staten Island | `staten-island` | Searching |  |
 | Long Island (Nassau & Suffolk) | `long-island` | Done | 34 prospects (A 11, B 14, C 9), list only. Searched 2026-12-11. Over 25 because LI has ~30 Medicare ASCs; hospital/Optum JV ASCs grouped into 4 tier-C rows. NPIs in sources. Top leads: Suffolk Vascular Associates (Dr. Pollina, 3 QuadA sites), LI Heart & Vascular Specialists (Westbury), Vascular Surgery Associates of Suffolk (Patchogue). Renal Focus ASC (Plainview) moved to C on 2026-12-11: confirmed Azura-owned in NPI registry. Uncertain: LI Vein Care & Surgery (Garden City), Medford Dialysis Access. |
-| Westchester | `westchester` | Searching |  |
+| Westchester | `westchester` | Done | 25 prospects (A 8, B 9, C 8), list only. Searched 2026-12-11. Very consolidated (WMCHealth, Columbia/NYP, Montefiore/White Plains Hospital, Northwell employ most vascular/IR); 5 solid A, 3 weak registry-only A. CMS shows 7 active Medicare ASCs. Top leads: Jain Cardiovascular (Yonkers, QuadA suite; confirm independent of Montefiore), MAJ Surgery / Rye Vein Laser Center (Dr. Majlessi; confirm active), Vein Institute of Westchester (Dr. Gioscia), Special Procedures Physicians (Dr. Katz, IR, Mount Kisco; mailing in Ridgefield CT), Clinical & Interventional Cardiology (New Rochelle). B: Surgical Specialty Center of Westchester (20% Northwell, C if 51%), Yorktown Center for Specialty Surgery (owner unknown). |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search NY <folder>`.
@@ -31,12 +31,13 @@ _Anything specific to New York: towns to include or skip, local chains, what's w
 - Manhattan HQ practices with Bronx/Brooklyn/LI sites (listed once, in Manhattan): Fox Vein & Vascular (Bronx, Brooklyn), OMNY Medical Group (Bronx, Washington Heights), Empire Vascular/Integravascular (Dr. Sartawi; Cedarhurst, Woodmere, 2361 Nostrand Ave Brooklyn, Bronx), Gotham Vascular / Pear Vascular Care (Dr. Pamoukian; Hicksville, Bellmore).
 - Brooklyn note: American Endovascular's Harlem site (NY Endovascular Center, 505 E 116th St) is a 2-OR Medicare-certified ASC; add that to the Brooklyn entry if Brooklyn is redone. SoHo Ambulatory Surgery Center (168 Centre St) is run by Flushing Endoscopy Center LLC (Queens list).
 - Bronx sites of practices listed elsewhere (not repeated): OMNY Medical Group (3620 E Tremont Ave; NY Surgical & Anesthesia Suites PC and Premier Endoscopy Suites at the same address may be OMNY's), Astra Vein (869 E Tremont Ave as American Vascular Medical PLLC; maybe closed), Premier Vascular NY (Nirav Patel Medical PC, 4256 Bronx Blvd; verify same doctor). Interboro Heart & Vascular (Bronx) has a Richmond Hill, Queens office; NYVC & Co (Bronx) has 2 Bennett Ave, Manhattan.
+- Westchester sites of practices listed elsewhere: Premier Vascular NY (Brooklyn list) at 125 Corporate Blvd Ste 307, Yonkers. Dr. Majlessi (Westchester #2) is linked to Flushing Vascular Center (Queens #3; separate entity). Swift Vein & Vascular has no Westchester office found; stays in the Bronx.
 - Network blocks profiles.health.ny.gov, opengovny.com and health.ny.gov, so state-record details came from search snippets. A verify pass with those sites allowed would confirm ASC statuses.
 
 ## Handoff to main
 _Items for the main chat: new chains (name + parent company + areas), questions, decisions needed. The main chat clears them after `/sync-main`._
 
-> Handled by main on 2026-12-11: everything below, through Bronx (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
+> Handled by main on 2026-12-11: everything below, through Westchester (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
 
 **From Queens (2026-12-11)**: Handled by main on 2026-12-11 (chains updated; Frontier centers stay tier B, see decisions.md).
 - Brooklyn chains that also have Queens sites (please add "NY: Queens" to Areas seen):
@@ -90,3 +91,14 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
   - **ASCOA (Ambulatory Surgical Centers of America)**: manages Empire State ASC, "Sinai" named as clinical partner. Listed tier B; moves to C if a hospital owns equity.
 - **Renal Focus ASC confirmed Azura-owned** (NPI registry, 2026-12-11): Renal Focus ASC LLC NPIs 1003575218 (Plainview, LI) and 1952069023 (= American Access Care Brooklyn, 960 40th St) share Azura's authorized official (Gregg Miller) and Malvern, PA HQ line (610) 644-8900. LI row moved A→C (LI now A 11, B 14, C 9). Azura also runs "Renal Focus ASC of Oklahoma" — Renal Focus is an Azura ASC brand; please add it to the Azura chain row (NY: Long Island).
 - Manhattan's Fox Vein & Vascular lists two extra NPI locations that are both Azura sites (Bronx 3250 Westchester Ave; Brooklyn 960 40th St). Flagged on the row: confirm Dr. Fox's practice is independent before pitching.
+
+**From Westchester (2026-12-11)**:
+- **Corrections for chains.md:**
+  - **WESTMED is Summit Health (VillageMD), not Optum** (acquired Jan 2022): Rye Ambulatory Surgery Center + WESTMED QuadA suites (White Plains, Purchase, Yonkers). Please add NY: Westchester to the Summit Health row.
+  - **Scarsdale Medical Group is White Plains Hospital (Montefiore)**, not Summit Health.
+- **New row: Montefiore Health System / White Plains Hospital** (tier C): New York Endoscopy Center (2018 hospital JV), WPH outpatient surgery center (226 Westchester Ave, Harrison), Scarsdale Medical Group Endoscopy & Surgery Center.
+- **Optum (CareMount / Mount Kisco Medical Group)**: The Ambulatory Surgery Center of Westchester (34 S Bedford Rd, Mount Kisco), ownership likely, not confirmed; 2026 reports of Optum selling some CareMount practices to Northwell/WMC.
+- **Northwell**: 20% of Surgical Specialty Center of Westchester (tier B unless now 51%); possibly the Yorktown center.
+- Already-logged chains, please add NY: Westchester: USA Clinics (2369B Central Park Ave, Yonkers, AAAHC as "Pelham Parkway Professional Medical Services of NY, LLC"; probably 88 Ashford Ave, Dobbs Ferry via K & H Medical PLLC), Metro Vein Centers (Purchase; Yonkers), VIP / Vein Treatment Clinic (Hartsdale; Yonkers), Center for Vein Restoration (700 White Plains Rd, Scarsdale), Azura / American Access Care of Westchester (15 N Broadway, White Plains; status uncertain). No Renal Focus site.
+- **Question:** New York Pain Consultants (AAAHC suite at 550 Mamaroneck Ave, Harrison; also Manhattan and LI offices; Colorado billing, possibly PE-backed) is on no NY list. It's a pain practice, not vascular; I've left it off. Say if you want it added (tier B) somewhere.
+- **IAC note:** the IAC locator page says its list may not be used for marketing. The helper didn't use it for prospecting; you may want to drop IAC from research-rules.md.
