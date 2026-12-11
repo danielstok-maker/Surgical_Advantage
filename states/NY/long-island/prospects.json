@@ -2,7 +2,7 @@
   "state": "NY",
   "area": "Long Island (Nassau & Suffolk)",
   "searched_on": "2026-12-11",
-  "notes": "Email drafts paused – list only. ASC list built from the CMS ASC Quality Measures dataset (30 Medicare-certified ASCs in Nassau/Suffolk) with NPI registry checks; vascular practices from NPI taxonomy searches (Vascular Surgery, Vascular & Interventional Radiology). Many LI ASCs are hospital JVs (Northwell, Catholic Health/Regent) or Optum – listed as tier C. Hospital-employed vascular groups (Northwell, NYU Langone, Stony Brook, Mount Sinai South Nassau, Mather's 'Vascular Associates of Long Island' in East Setauket) excluded. Left off: Empire State Interventional & Endovascular / Empire Vascular (Dr. Rami Sartawi, 377 Pearsall Ave, Cedarhurst; directories list Manhattan offices at 635 Madison Ave / 1041 3rd Ave – left for the Manhattan search); Pear Vascular Care (Bellmore NPI, 212 phone – likely Manhattan-based). Not listed pending checks: Atlantic SC LLC (West Islip) and Hauppauge SC LLC (likely Northwell JVs), Lynbrook SC LLC / South Shore Ambulatory Surgery Center (444 Merrick Rd, Lynbrook; possibly the same JV pattern), OSSM Surgical Institute (Syosset), Long Island Vascular Center (Dr. John B. Chang, 1050 Northern Blvd, Roslyn; NPI not updated since 2010). profiles.health.ny.gov and the chain websites could not be read from this session; NYS details came from opengovny/wadsworth snippets. QuadA directory (full LI list checked) added Heart and Health Medical and confirmed accredited office suites for Suffolk Vascular Associates (3 sites), Vascular Surgery Associates of Suffolk County, LI Heart & Vascular Specialists and LI Vein Care & Surgery. Left off from QuadA: Premier Cardiology Consultants (2001 Marcus Ave, Lake Success; QuadA outpatient procedural; its physicians appear on nyulangone.org – likely NYU Langone-affiliated, verify), Integravascular (14 Franklin Pl, Woodmere – Dr. Rami Sartawi's group, see Manhattan note), hospital-group sites (NYU Langone Vascular Surgery Associates-Mineola, Mather Medical Group Vascular Surgery, North Shore-LIJ Vascular Associates of LI). The IAC locator could not be queried from this session; Medicare Care Compare data came from the same CMS ASC dataset.",
+  "notes": "Email drafts paused – list only. ASC list built from the CMS ASC Quality Measures dataset (30 Medicare-certified ASCs in Nassau/Suffolk) with NPI registry checks; vascular practices from NPI taxonomy searches (Vascular Surgery, Vascular & Interventional Radiology). Many LI ASCs are hospital JVs (Northwell, Catholic Health/Regent) or Optum – listed as tier C. Hospital-employed vascular groups (Northwell, NYU Langone, Stony Brook, Mount Sinai South Nassau, Mather's 'Vascular Associates of Long Island' in East Setauket) excluded. Left off: Empire State Interventional & Endovascular / Empire Vascular (Dr. Rami Sartawi, 377 Pearsall Ave, Cedarhurst; directories list Manhattan offices at 635 Madison Ave / 1041 3rd Ave – left for the Manhattan search); Pear Vascular Care (Bellmore NPI, 212 phone – likely Manhattan-based). Not listed pending checks: Atlantic SC LLC (West Islip) and Hauppauge SC LLC (likely Northwell JVs), Lynbrook SC LLC / South Shore Ambulatory Surgery Center (444 Merrick Rd, Lynbrook; possibly the same JV pattern), OSSM Surgical Institute (Syosset), Long Island Vascular Center (Dr. John B. Chang, 1050 Northern Blvd, Roslyn; NPI not updated since 2010). profiles.health.ny.gov and the chain websites could not be read from this session; NYS details came from opengovny/wadsworth snippets. QuadA directory (full LI list checked) added Heart and Health Medical and confirmed accredited office suites for Suffolk Vascular Associates (3 sites), Vascular Surgery Associates of Suffolk County, LI Heart & Vascular Specialists and LI Vein Care & Surgery. Left off from QuadA: Premier Cardiology Consultants (2001 Marcus Ave, Lake Success; QuadA outpatient procedural; its physicians appear on nyulangone.org – likely NYU Langone-affiliated, verify), Integravascular (14 Franklin Pl, Woodmere – Dr. Rami Sartawi's group, see Manhattan note), hospital-group sites (NYU Langone Vascular Surgery Associates-Mineola, Mather Medical Group Vascular Surgery, North Shore-LIJ Vascular Associates of LI). The IAC locator could not be queried from this session; Medicare Care Compare data came from the same CMS ASC dataset. Pain-only practices removed 2026-12-11 (outside device categories, per main chat): Ainsworth Surgical Center.",
   "facilities": [
     {
       "tier": "A",
@@ -357,25 +357,6 @@
         "data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7) – CMS ID 33C0001199",
         "opengovny.com/health-facility/6482",
         "turquoise.health/care/service/GA007/provider/20366/cost_breakdown/"
-      ]
-    },
-    {
-      "tier": "B",
-      "facility": "Ainsworth Surgical Center (Ainsworth Health, LLC)",
-      "type": "ASC – pain management focus (Medicare-certified)",
-      "specialties": "Interventional pain, ambulatory surgery",
-      "address": "1103 Stewart Ave, Suite 301, Garden City, NY 11530",
-      "phone": "(516) 243-7775 (NPI)",
-      "website": "Not confirmed",
-      "contact": "Dr. Edward Rubin, MD – Medical Director (NPI authorized official)",
-      "email": "Not public – call (516) 243-7775",
-      "notes": "Pain ASC: needles, RF ablation, contrast, imaging supplies.",
-      "chain": "",
-      "status": "Not contacted",
-      "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1972022747)",
-        "data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7) – CMS ID 33C0001209",
-        "opengovny.com/health-facility/15338"
       ]
     },
     {
