@@ -9,6 +9,7 @@ Surgical Advantage recruits outpatient surgical and vascular providers (office-b
 | **Main chat** (coordinator) | Keeps the big picture: the status board, cross-state decisions, chains seen in several areas, merging state work into `main`. Does not do area research itself. | `coordination/`, `CLAUDE.md`, `playbook/` |
 | **State chats** (one each: NY, NJ, PA, CT, FL) | Owns one state: picks the next areas, launches search helpers, reviews their output, keeps `states/<ST>/STATE.md` current. | `states/<ST>/` only |
 | **Helper agents** (`area-prospector`) | Launched by a state chat only when an area needs researching. Researches one area, writes its two files, reports back. Never edits status files. | `states/<ST>/<area>/` only |
+| **Dashboard chat** | Builds the sales/admin interface over the research data: prospect list, pipeline, chains, map, admin views. Reads `states/` and `coordination/`; never edits them. | `dashboard/` only |
 
 Rules for who touches what:
 - A state chat edits only its own `states/<ST>/` folder. It reports to the main chat through `states/<ST>/STATE.md` (the "Handoff to main" section), not by editing `coordination/`.
