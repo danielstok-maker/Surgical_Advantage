@@ -6,14 +6,14 @@ Owned by the **NJ state chat**. Only that chat edits this folder (helpers write 
 
 | Area | Folder | Status | Notes |
 |---|---|---|---|
-| North Jersey (Bergen, Essex, Hudson, Passaic, Morris, Union) | `north-jersey` | Done | 34 prospects (A 13, B 12, C 9), list only. NPI + CMS ASC file checked; NJ DOH ASC list and IAC list cited. Top A: Cardiovascular Care Group / Vein Institute of NJ (Westfield + 5 sites), Advanced Medical Group / Omni Medical (North Bergen, in-office lab), Valley Interventional Associates (Oakland, OBL), Advanced Vascular Associates (Morristown), Chuback Vein Center (Paramus). |
+| North Jersey (Bergen, Essex, Hudson, Passaic, Morris, Union) | `north-jersey` | Done | 34 prospects (A 13, B 12, C 9), list only. NPI + CMS ASC file checked; NJ DOH ASC list cited (IAC citations removed 2026-12-11). Top A: Cardiovascular Care Group / Vein Institute of NJ (Westfield + 5 sites), Advanced Medical Group / Omni Medical (North Bergen, in-office lab), Valley Interventional Associates (Oakland, OBL), Advanced Vascular Associates (Morristown), Chuback Vein Center (Paramus). |
 | Central Jersey (Middlesex, Monmouth, Somerset, Mercer, Ocean) | `central-jersey` | Done | 32 prospects (A 10, B 13, C 9), list only. NPI + CMS POS checked. Top A: Vein Treatment Access Care (N. Brunswick), Jersey Shore Surgery & Vein (Toms River), Vascular & Vein Center of NJ (Eatontown), Cardiac & Vascular Interventions of NJ (New Brunswick), Redefine Vascular (Edison/Princeton). |
 | South Jersey (Camden, Burlington, Gloucester, Atlantic, Cape May) | `south-jersey` | Done | 30 prospects (A 9, B 12, C 9), list only. NPI + CMS POS checked. Top A: Pulse Vascular (Vineland IR lab, ~12 SJ offices + Kearny/Long Branch/Freehold), Vein & Vascular Institute (Voorhees), Shore Vascular & Vein (Somers Point), Atlantic Medical Imaging Vascular Institute (Galloway), Advanced Cardiology & Vein (Mullica Hill). Tier A thin: most vascular surgeons are with Cooper/Virtua/Inspira/Jefferson/Penn. |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search NJ <folder>`.
 
-All three areas done (2026-12-11). Running: a directory cross-check pass on Central Jersey (done before QuadA/AAAHC/IAC/Care Compare were allowed).
+All three areas done (2026-12-11). Running: a directory cross-check pass on Central Jersey (done before QuadA/AAAHC/Care Compare were allowed; IAC is no longer used).
 
 ## Where to look
 NJ DOH licensed facility search (nj.gov/health), NPI registry, CMS ASC list. NJ has many ASCs: expect plenty of tier B.
@@ -23,9 +23,9 @@ _Anything specific to New Jersey: towns to include or skip, local chains, what's
 - CMS Provider of Services file (data.cms.gov) works well for ASC certification status and OR counts; several NJ ASCs show ended certification and were left out.
 - Hospital JV ASCs are common (RWJBarnabas, Virtua, Hackensack Meridian, Atlantic, Hunterdon): tier C, grouped one row per system.
 - Central Jersey has few true OBLs; many tier A are vein/IR practices whose in-office lab needs a phone check.
-- North Jersey: QuadA and IAC locators need an in-site search call the helper couldn't run; healthapps.nj.gov search returned 404. Status uncertain (old NPIs): North Jersey Vascular Center, Vascular Epicenter, North Jersey Vein Laser Center. Ownership to confirm: Morris County Surgical Center and Gastro-Surgi Center (on Virtua's locations page), Bergen Gastroenterology (phone matches USPI-linked center).
+- North Jersey: the QuadA locator needs an in-site search call the helper couldn't run; healthapps.nj.gov search returned 404. Status uncertain (old NPIs): North Jersey Vascular Center, Vascular Epicenter, North Jersey Vein Laser Center. Ownership to confirm: Morris County Surgical Center and Gastro-Surgi Center (on Virtua's locations page), Bergen Gastroenterology (phone matches USPI-linked center).
 - Placement: CCG lists once under North Jersey (also has a Shrewsbury office); NJ Vein Specialists' Edison site is in its North Jersey row; Vascular & Interventional Specialists (Fort Lee office) stays under Central Jersey.
-- South Jersey: practice websites (pulsevascular.com, virtua.org) blocked here, so ownership is from snippets/NPI (marked verify); QuadA/AAAHC/IAC not searched by ZIP. Doubtful: Surgicenter of Vineland (NPI contact is "VP ASC Operations", may be management-company owned → C); Advanced Surgical Institute (Virtua; one listing says closed); North American Vein & Artery, Vein Expert of SJ, Dr. Sabnis STATUS UNCERTAIN. Phone conflicts: Pulse Vascular ((631) vs (856)), Vein & Vascular Institute, Salem ASC. Ocean County shore towns left to Central Jersey; Redefine Healthcare's SJ offices covered by its Central Jersey row.
+- South Jersey: practice websites (pulsevascular.com, virtua.org) blocked here, so ownership is from snippets/NPI (marked verify); QuadA/AAAHC not searched by ZIP. Doubtful: Surgicenter of Vineland (NPI contact is "VP ASC Operations", may be management-company owned → C); Advanced Surgical Institute (Virtua; one listing says closed); North American Vein & Artery, Vein Expert of SJ, Dr. Sabnis STATUS UNCERTAIN. Phone conflicts: Pulse Vascular ((631) vs (856)), Vein & Vascular Institute, Salem ASC. Ocean County shore towns left to Central Jersey; Redefine Healthcare's SJ offices covered by its Central Jersey row.
 - Central Jersey doubtful: ParkMed / Vascular & Interventional Specialists (Old Bridge) STATUS UNCERTAIN; Dr. Khan (Eatontown) also in HMH/Atlantic directories, confirm independence; phone conflicts recorded for Premier Vein, CVI-NJ, Cardio Medical & Vein.
 
 ## Handoff to main
@@ -60,3 +60,4 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 
 **Heart House re-tier (2026-12-11)**
 - The Heart House (Haddon Heights, Elmer; South Jersey) moved C→A under the ownership rule: it is a CVAUSA "partner practice", and CVAUSA is a physician MSO backed by Webster Equity Partners, so the practice is presumably still physician-owned. Deal terms aren't public, so ownership is marked "verify". `chain` stays CVAUSA; worth one corporate pitch to CVAUSA as well.
+- IAC dropped (rule 0): its citations were removed from North Jersey (CCG, Chuback, Vein Treatment Clinic rows). Each of those still has other sources, so no rows were dropped. Chuback's accreditation is now "verify". South Jersey never cited IAC.

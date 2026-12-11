@@ -3,6 +3,7 @@
 Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
+- **NSCH settled: USPI.** FL pulled all 16 AHCA licences naming NSCH; every one lists USPI Holding Company, Inc. at 100% as top owner of record. Surgery Partners' FL centers use other entities (Surgery Center Holdings Inc, SGRY SP Management, Ambulatory Resource Centres, NovaMed).
 - **IAC dropped as a source**: its locator says the list may not be used for marketing (NY found this). New research rule 0: respect each directory's terms of use. Earlier areas that cite IAC keep those citations as historical, but no new prospecting from it.
 - **Pain-only practices** (NY question on New York Pain Consultants): left off. They are outside our device categories; a pain group's ASC that also does other specialties can go in as tier B.
 - Merged FL Orlando (36: A 13, B 11, C 12), FL's Miami-Dade & Broward re-check (now 26: A 9, B 8, C 9; every row checked against AHCA + NPI) and NY Westchester (25: A 8, B 9, C 8). **FL complete: 5 areas, 171 prospects.** Board: 20 / 21 original areas, 598 prospects.
