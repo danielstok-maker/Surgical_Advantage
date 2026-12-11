@@ -187,4 +187,7 @@ Single-area parents used in a facility's `chain`. Promote a row to the sections 
 | **SCFASC Holdco LLC** | Palm Beach Gardens Regional SC | FL: Palm Beach | Holding entity; stays B. |
 | **VBC Spine OpCo, LLC** | South Florida Same Day SC | FL: Miami-Dade & Broward | Stays B. |
 | **Vein911** | Vein911 Vein Treatment Centers | FL: Tampa Bay | Independent multi-site vein group (A), listed once. |
+| **Citrus Cardiology Consultants** | Manages Lakewood ASC / Lakewood CCL (Wildwood) | FL: Gainesville/Ocala | CVAUSA partner practice; stays A. |
+| **AMP ASC Holdings** | 72% of Intrepid Lane Endoscopy and Surgery Center | NY: Syracuse | Reads as physician-owned (A.M.P. of NY urology); centre stays B. See U.S. Urology Partners row. |
+| **Delaware Valley Pain & Spine** | Trevose Specialty Care Surgical Center | PA: Philadelphia | Physician practice; centre stays B. |
 

@@ -66,4 +66,4 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 
 1. **CRM step 5, dashboard** (CRM chat, `claude/crm`): step 4 (pipeline board) is built; waiting for the user's feedback.
 2. ~~State checks~~: done 2026-12-11 (FL, NY, NJ, CT). Leftover "verify" items are in each STATE.md; Dr. Qamar (FL) pitch-or-skip waits for the user.
-3. **CRM clean-up list**: `facility_id` field (CRM's SI-xxxxx IDs) in prospects.json; review the CRM's possible duplicates, chain-tier conflicts and unmapped chain names (re-count after the state checks).
+3. ~~CRM clean-up list~~: reviewed 2026-12-11; no further research pass for now (see decisions.md). Remaining "verify" items are checked when a rep works the account.
