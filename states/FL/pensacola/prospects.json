@@ -2,7 +2,7 @@
   "state": "FL",
   "area": "Pensacola",
   "searched_on": "2026-12-11",
-  "notes": "Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milton, Navarre, Pace, Fort Walton Beach, Destin, Crestview, Niceville. Tier A was thin, so three Bay County (Panama City) leads are added and labelled 'Bay edge'. Walton County has no licensed ASC. The AHCA FloridaHealthFinder county search returns 18 licensed ASCs in the three core counties (Escambia 12, Santa Rosa 1, Okaloosa 5). Each licence profile was read for owners and their %, plus the manager and administrator. Practices come from the NPI registry. In-office vascular work is confirmed with 2024 Medicare billing by provider (data.cms.gov, place of service = office, sweep of ZIPs 324xx-325xx). Left out as hospital-owned: Baptist Medical Park Surgery Center (Baptist Health Ventures 67%) and Andrews Institute ASC (Baptist Health Care 51%). Also left out: Baptist Medical Group, Ascension Sacred Heart Medical Group and HCA (West Cardiology Specialists, Northwest Florida Heart Group / West Florida Cardiology Physicians at 8333 N Davis Hwy 4th floor, Santa Rosa HMA physician groups) cardiologists, vascular surgeons and IR; Radiology Associates of Pensacola (hospital-based radiology); military facilities. Gulf Coast Plastic Surgery Center (539 Fontaine St; three plastic surgeons 33% each, licensed 10/2024) not listed: cosmetic, weak fit (as in Sarasota). Independent cardiology practices with no office PAD/vein billing in 2024, so not listed (possible add-ons if an office lab turns up): Bluewater Cardiology (Niceville, Dr. William Williams), PAX Cardiovascular Specialists (Crestview, Dr. Vishal Gujral), Helen A. Preston MD PA / Fischer Health LLC (Crestview), Destin Cardiology (Dr. Sam Traughber, NPI 2020), Pensacola Cardiology PA (Dr. William Doty, NPI 2017), Accredited Cardiovascular and Arrhythmia LLC (Dr. Hirak Sen). Dr. Ryan Murphy (IR, 1118 Gulf Breeze Pkwy) has no office billing. Bay County ASCs not listed (outside this area; for a future Panama City search): Surgical Center for Excellence (Gulf Coast Surgical Management 36% + DCDS Holdings 36%), Northwest Florida Gastroenterology Center (WRCC Gastro 51%), Northwest Florida Surgery Center (Nationwide Northwest Holdings 51%), The Laser and Surgery Center (EyeSouth Partners), Panama City Surgery Center (SCA, SVHS-SCA JV 55%), Coastal Tides Surgical Center (Tallahassee Memorial 51%). Practice websites could not be reached from this environment; web details come from search snippets: verify phones.",
+  "notes": "Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milton, Navarre, Pace, Fort Walton Beach, Destin, Crestview, Niceville. The three Bay County (Panama City) edge rows first listed here moved to states/FL/panama-city/ on 2026-12-11. Walton County has no licensed ASC. The AHCA FloridaHealthFinder county search returns 18 licensed ASCs in the three core counties (Escambia 12, Santa Rosa 1, Okaloosa 5). Each licence profile was read for owners and their %, plus the manager and administrator. Practices come from the NPI registry. In-office vascular work is confirmed with 2024 Medicare billing by provider (data.cms.gov, place of service = office, sweep of ZIPs 324xx-325xx). Left out as hospital-owned: Baptist Medical Park Surgery Center (Baptist Health Ventures 67%) and Andrews Institute ASC (Baptist Health Care 51%). Also left out: Baptist Medical Group, Ascension Sacred Heart Medical Group and HCA (West Cardiology Specialists, Northwest Florida Heart Group / West Florida Cardiology Physicians at 8333 N Davis Hwy 4th floor, Santa Rosa HMA physician groups) cardiologists, vascular surgeons and IR; Radiology Associates of Pensacola (hospital-based radiology); military facilities. Gulf Coast Plastic Surgery Center (539 Fontaine St; three plastic surgeons 33% each, licensed 10/2024) not listed: cosmetic, weak fit (as in Sarasota). Independent cardiology practices with no office PAD/vein billing in 2024, so not listed (possible add-ons if an office lab turns up): Bluewater Cardiology (Niceville, Dr. William Williams), PAX Cardiovascular Specialists (Crestview, Dr. Vishal Gujral), Helen A. Preston MD PA / Fischer Health LLC (Crestview), Destin Cardiology (Dr. Sam Traughber, NPI 2020), Pensacola Cardiology PA (Dr. William Doty, NPI 2017), Accredited Cardiovascular and Arrhythmia LLC (Dr. Hirak Sen). Dr. Ryan Murphy (IR, 1118 Gulf Breeze Pkwy) has no office billing. Bay County ASCs not listed (outside this area; for a future Panama City search): Surgical Center for Excellence (Gulf Coast Surgical Management 36% + DCDS Holdings 36%), Northwest Florida Gastroenterology Center (WRCC Gastro 51%), Northwest Florida Surgery Center (Nationwide Northwest Holdings 51%), The Laser and Surgery Center (EyeSouth Partners), Panama City Surgery Center (SCA, SVHS-SCA JV 55%), Coastal Tides Surgical Center (Tallahassee Memorial 51%). Practice websites could not be reached from this environment; web details come from search snippets: verify phones.",
   "facilities": [
     {
       "tier": "A",
@@ -127,65 +127,6 @@
         "npiregistry.cms.hhs.gov (NPI 1083699276) – Layne Yonehiro MD",
         "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1083699276)",
         "doctor.webmd.com/practice/legs-by-layne-e486d4c7-4703-e211-a42b-001f29e3eb44"
-      ]
-    },
-    {
-      "tier": "A",
-      "facility": "Cardiovascular Surgical Institute of Northwest Florida (Econfina Cardiology Group) – Bay edge",
-      "type": "Cardiovascular ASC (cath/peripheral/EP) owned by a cardiology group",
-      "specialties": "Interventional cardiology, peripheral vascular, electrophysiology, vascular surgery",
-      "address": "625 W Baldwin Rd, Suite D, Panama City, FL 32405 (Bay County)",
-      "phone": "(850) 820-7900 (NPI); AHCA lists (919) 329-2882; practice (850) 769-0329",
-      "website": "Not confirmed",
-      "contact": "Kimberley McIllwain – Administrator (AHCA/NPI); Dr. Amir Haghighat – CEO, Econfina Cardiology Group (AHCA officer); owners Drs. Ajay Mhatre, Ross Melvin, Samir Patel, Timothy McShurley (9% each shown)",
-      "email": "Not public – call office",
-      "notes": "Bay County – outside the three core counties, added because tier A is thin. Licensed 12/15/2025 (AHCA lic 1561). Opened with Compass Surgical Partners as development partner; described as the only outpatient cath lab within 100 miles (Becker's). Only 36% ownership shown on AHCA – check Compass's stake. New centre: supply contracts may still be open. Dr. Mhatre and Dr. Melvin also billed office vein work in 2024.",
-      "chain": "Compass Surgical Partners (development/management partner)",
-      "status": "Not contacted",
-      "sources": [
-        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=512630 (AHCA ASC lic 1561, LICENSED)",
-        "npiregistry.cms.hhs.gov (NPI 1063131712) – Cardiovascular Surgical Institute of NW Florida LLC",
-        "npiregistry.cms.hhs.gov (NPI 1609801257) – Econfina Cardiology Group PA",
-        "beckersasc.com/cardiology/cardiovascular-asc-opens-in-florida/",
-        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPIs 1235227133, 1871856492)"
-      ]
-    },
-    {
-      "tier": "A",
-      "facility": "Vascular Associates, LLC (Dr. Frederick Shuler) – Bay edge",
-      "type": "Vascular surgery vein office (OBL)",
-      "specialties": "Vein ablation (RF), venous disease",
-      "address": "1836 Florida Ave, Panama City, FL 32405 (Bay County)",
-      "phone": "(850) 872-8510 (NPI)",
-      "website": "Not confirmed",
-      "contact": "Dr. Frederick Shuler, MD – Vascular Surgeon; Kathryn Anderson – Practice Administrator (NPI official)",
-      "email": "Not public – call office",
-      "notes": "Bay County edge. Highest office vein volume in the Panhandle in 2024: 36471 406 and 36475 315 (Shuler), plus 36471 429 billed by PA Natasha Gray at the same address. Vein only. Practice NPI last updated 2016: verify still operating under this name.",
-      "chain": "",
-      "status": "Not contacted",
-      "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1821129313) – Vascular Associates LLC",
-        "npiregistry.cms.hhs.gov (NPI 1215919220) – Frederick Shuler MD",
-        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPIs 1215919220, 1457710949)"
-      ]
-    },
-    {
-      "tier": "A",
-      "facility": "Advanced Vascular Institute, LLC – Bay edge (STATUS UNCERTAIN)",
-      "type": "IR office (embolization)",
-      "specialties": "Embolization (37242 – likely genicular/prostate/hemorrhoid), IR",
-      "address": "2401 State Ave, Suite 100, Panama City, FL 32405 (Bay County)",
-      "phone": "(502) 262-5980 (NPI – Louisville number)",
-      "website": "Not found",
-      "contact": "Dr. Ahmed Farag – CMO (NPI official)",
-      "email": "Not public – call",
-      "notes": "STATUS UNCERTAIN: 2024 Medicare shows 145 office arterial embolizations (37242) by Dr. Farag here, but his individual NPI moved to Miami (12/2025). The Kentucky phone suggests an out-of-state operator (possibly a multi-site embolization group). Confirm whether the site still operates and who owns it.",
-      "chain": "Unknown (out-of-state phone) – verify",
-      "status": "Not contacted",
-      "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1700640802) – Advanced Vascular Institute LLC",
-        "npiregistry.cms.hhs.gov (NPI 1659722361) – Ahmed Farag MD",
-        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1659722361, 37242 POS=O)"
       ]
     },
     {
