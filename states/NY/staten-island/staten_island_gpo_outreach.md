@@ -38,7 +38,7 @@ Small area: 17 facilities (A 4, B 8, C 5); not padded. CMS lists only 3 Medicare
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1112 South Ave, Suite B, Staten Island, NY 10314
 - **Phone:** (718) 761-8800
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Mohammad Zgheib, MD – Interventional Cardiologist, NPI authorized official; Dr. Michael Manolios, MD – Interventional Cardiologist (same address)
 - **Email:** Not public – call the office
 - **Specialties:** Interventional cardiology, peripheral atherectomy/stenting, vascular and vein ultrasound
@@ -52,11 +52,11 @@ Small area: 17 facilities (A 4, B 8, C 5); not padded. CMS lists only 3 Medicare
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1101 Victory Blvd, Staten Island, NY 10301 (NPI); alt. 2460 Hylan Blvd, Staten Island, NY 10306 (other directories)
 - **Phone:** (718) 667-7927
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Christos D. Dossa, MD, FACS – Vascular & Endovascular Surgeon
 - **Email:** Not public – call the office
 - **Specialties:** Vascular and endovascular surgery, venous disease, limb ischemia
-- **Notes:** Directories tie him to SIUH (Northwell). Verify that he runs an independent practice and is not Northwell-employed; if employed, drop him. No organization NPI found.
+- **Notes:** Directories tie him to SIUH (Northwell). Verify that he runs an independent practice and is not Northwell-employed; if employed, drop him. No organization NPI found. The NPI registry gives 2460 Hylan Blvd as the current practice address – verify which office is current.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1205815727, updated 2025-06-17); medifind.com/doctors/christos-dossa/10558313; vitals.com/doctors/christos-dossa-3h66ec; npifinder.com/1205815727/christos-dean-dossa
 
 ---
@@ -66,7 +66,7 @@ Small area: 17 facilities (A 4, B 8, C 5); not padded. CMS lists only 3 Medicare
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 449 Medina St, Unit 1D, Staten Island, NY 10306
 - **Phone:** (718) 667-5339 (NPI)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Stuart Pomper – named as authorized official ('Medical Doctor') in the NPI record; unverified
 - **Email:** Not public
 - **Specialties:** Vascular surgery / vein (NPI taxonomy)
@@ -123,7 +123,7 @@ Small area: 17 facilities (A 4, B 8, C 5); not padded. CMS lists only 3 Medicare
 - **Tier:** B – Independent ASC
 - **Address:** 5091 Amboy Rd, Staten Island, NY 10312
 - **Phone:** (718) 948-0221
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Sherif Farag – Owner (NPI authorized official)
 - **Email:** Not public – call
 - **Specialties:** GI endoscopy
@@ -137,7 +137,7 @@ Small area: 17 facilities (A 4, B 8, C 5); not padded. CMS lists only 3 Medicare
 - **Tier:** B – Independent ASC
 - **Address:** 3710 Richmond Ave, Staten Island, NY 10312
 - **Phone:** (718) 450-0515
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Rewais Morcus, MD – Owner (NPI authorized official)
 - **Email:** Not public – call
 - **Specialties:** GI endoscopy, hematology/oncology infusion

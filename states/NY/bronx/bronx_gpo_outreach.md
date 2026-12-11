@@ -46,11 +46,11 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1976 Crotona Pkwy, 3rd Fl, Suite 3C, Bronx, NY 10460 (BBB lists Ste 3A1 – verify suite); Dr. Goyal's NPI also lists 441 Central Park Ave, Ste 627, Scarsdale (Westchester)
 - **Phone:** (914) 200-1586 (NPI)
-- **Website:** swiftvascular.com (not opened from this session – verify)
+- **Website:** swiftvascular.com
 - **Contact:** Dr. Pradeep Goyal, MD – Owner (NPI authorized official), Interventional Radiologist
 - **Email:** Not public – use website contact form or call
 - **Specialties:** Vein treatment; NPI taxonomies add vascular & interventional radiology, interventional cardiology and cardiovascular/vascular-interventional technologists, which suggests an office cath/angio lab
-- **Notes:** Bronx OBL lead, but the office lab is unconfirmed. The organisation NPI's taxonomy mix (vascular & interventional radiology, interventional cardiology, cardiovascular/vascular-interventional technologists) suggests an angio/interventional suite, not just vein. Dr. Goyal (NPI 1699054601) has no rows in the 2024 Medicare by-provider-and-service data, so CMS billing neither confirms nor refutes office procedures: confirm PAD/vein work in the office. [accreditation detail removed] Same building as Crotona Parkway ASC (#8, 6 ORs). Ask whether they are affiliated. Dr. Goyal's NPI lists a Scarsdale office (441 Central Park Ave) – the Westchester list says none was found, so tell the state chat. Website could not be opened from this session.
+- **Notes:** Bronx OBL lead, but the office lab is unconfirmed. The organisation NPI's taxonomy mix (vascular & interventional radiology, interventional cardiology, cardiovascular/vascular-interventional technologists) suggests an angio/interventional suite, not just vein. Dr. Goyal (NPI 1699054601) has no rows in the 2024 Medicare by-provider-and-service data, so CMS billing neither confirms nor refutes office procedures: confirm PAD/vein work in the office. [accreditation detail removed] Same building as Crotona Parkway ASC (#8, 6 ORs). Ask whether they are affiliated. Dr. Goyal's NPI lists a Scarsdale office (441 Central Park Ave) – the Westchester list says none was found, so tell the state chat. Website could not be opened from this session. Website not opened or confirmed from this session – verify.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1548940273, dba Swift Vein and Vascular); npiregistry.cms.hhs.gov (Pradeep Goyal NPI 1699054601: Bronx + Scarsdale locations); data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (no rows for NPI 1699054601); birdeye.com/swift-vein-and-vascular-176607946097906; medifind.com/doctors/pradeep-goyal/12922509
 
 ---
@@ -60,7 +60,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 3175 E Tremont Ave, Bronx, NY 10461
 - **Phone:** (718) 823-7135 (NPI / Englewood Health profile)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Mayank V. Patel, MD – Owner (NPI), Vascular Surgeon; Dr. Nilesh N. Balar, MD also listed at this practice
 - **Email:** Not public – call the office
 - **Specialties:** Vascular surgery; office PAD atherectomy, dialysis-circuit interventions, vascular ultrasound
@@ -130,7 +130,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** B – Independent ASC
 - **Address:** 1976 Crotona Pkwy, Suite 2A, Bronx, NY 10460
 - **Phone:** (718) 307-5700 (CMS POS); alt. (203) 917-0793 (NPI)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Valentyna Mino – Administrator (NPI authorized official); Dr. Boleslav Kosharsky, MD – lab director (NYS Wadsworth record)
 - **Email:** Not public – call the office
 - **Specialties:** Multi-specialty
@@ -159,7 +159,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** B – Independent ASC
 - **Address:** 2522 Hughes Ave, Bronx, NY 10458
 - **Phone:** (718) 933-1900 (NPI); alt. (718) 933-1938 (CMS / NYS)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Shahriar Daneshvar, CASC – CEO/Administrator (NPI; Becker's); Dr. Suzanne G. Yu, MD – lab director (NYS Wadsworth)
 - **Email:** Not public – call the office
 - **Specialties:** Orthopedics, podiatry, GI, urology, interventional pain

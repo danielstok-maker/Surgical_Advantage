@@ -28,14 +28,14 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 | 12 | B | Long Island Ambulatory Surgery Center (LIASC) | ASC – ophthalmic focus (SightMD); NYS lists multi-specialty | 601 Suffolk Ave, Brentwood, NY 11717 | (631) 231-4949 (NPI) | John G. Passarelli, MD – Director (NYS Wadsworth record). Ellen Winter – Nurse/Administrator (NPI, 2017) |
 | 13 | B | Progressive Surgery Center, LLC | Multi-specialty ASC (Medicare-certified; accredited by AAAHC per CMS POS) | 340 Broadhollow Rd, Farmingdale, NY 11735 | (631) 694-0000 (NPI) | Kendel McKenna – Administrator (NPI, 2012 – may be dated) |
 | 14 | B | Long Island Hand & Orthopedic Surgery Center, LLC | Orthopedic / hand ASC (Medicare-certified) | 166 E Main St, Huntington, NY 11743 | (631) 427-4263 (NPI) | Jerry Ellstein – President (NPI authorized official) |
-| 15 | B | Island Eye Surgicenter, LLC | Ophthalmic ASC (Medicare-certified) | 1500 Jericho Tpke, Westbury, NY 11590 (CMS lists Carle Place) | (516) 877-2400 (NPI) | Sarah Malaniak – Executive Director (NPI authorized official) |
-| 16 | B | Star Surgical Suites (Star Suites, LLC) | ASC (Medicare-certified; NYS DTC opened 2020) – GI/endoscopy and anesthesia | 623 Stewart Ave, Suite 101, Garden City, NY 11530 | (516) 650-3355 (NPI; alt. (516) 222-7827 on Wadsworth lab record) | Inessa Montes – Administrator (NPI authorized official) |
-| 17 | B | New Hyde Park Endoscopy (NHPE, LLC) + Northeast Endoscopy, LLC | GI / endoscopy ASCs (both Medicare-certified) – same physician owners | 1991 Marcus Ave, Suite M202, New Hyde Park, NY 11042 (second center: 235 N Belle Mead Ave, East Setauket, NY 11733) | NHPE (317) 796-7565 (NPI – out-of-state line, likely billing/manager); Northeast Endoscopy (631) 675-2777 | Dr. Nilesh Mehta, MD – Medical Director, NHPE (NPI). Suzan Sattler – VP, Northeast Endoscopy (NPI) |
-| 18 | B | Great South Bay Endoscopy Center, LLC | GI / endoscopy ASC (Medicare-certified) | 260 Patchogue Yaphank Rd, Suite C, East Patchogue, NY 11772 | (631) 307-9181 (NPI) | Alicia Mohan – Administrator (NPI authorized official) |
-| 19 | B | Meadowbrook Endoscopy Center | GI / endoscopy ASC (Medicare-certified; freestanding) | 865 Merrick Ave, Suite 150N, Westbury, NY 11590 | (516) 542-3636 (NPI) | Gautam M. Reddy, MD – Director (NYS Wadsworth record). Jennifer Baldock – Officer (NPI) |
-| 20 | B | Long Island Center for Digestive Health | GI / endoscopy ASC (Medicare-certified) | 106 Charles Lindbergh Blvd, Uniondale, NY 11553 | (516) 794-1868 (NPI) | Sharon Hohlfeld – Co-Treasurer (NPI authorized official) |
-| 21 | B | Long Island Digestive Endoscopy Center | GI / endoscopy ASC (Medicare-certified) | 1500 Route 112, Bldg 5, Port Jefferson Station, NY 11776 | (631) 828-3400 (NPI) | Nina Esperance – CEO (NPI authorized official) |
-| 22 | B | Island Endoscopy Center, LLC | GI / endoscopy ASC (Medicare-certified) | 1175 Montauk Hwy, West Islip, NY 11795 | (631) 482-1652 (NPI) | Nora Viola – Administrator (NPI, 2010 – may be dated) |
+| 15 | B | Star Surgical Suites (Star Suites, LLC) | ASC (Medicare-certified; NYS DTC opened 2020) – GI/endoscopy and anesthesia | 623 Stewart Ave, Suite 101, Garden City, NY 11530 | (516) 650-3355 (NPI; alt. (516) 222-7827 on Wadsworth lab record) | Inessa Montes – Administrator (NPI authorized official) |
+| 16 | B | New Hyde Park Endoscopy (NHPE, LLC) + Northeast Endoscopy, LLC | GI / endoscopy ASCs (both Medicare-certified) – same physician owners | 1991 Marcus Ave, Suite M202, New Hyde Park, NY 11042 (second center: 235 N Belle Mead Ave, East Setauket, NY 11733) | NHPE (317) 796-7565 (NPI – out-of-state line, likely billing/manager); Northeast Endoscopy (631) 675-2777 | Dr. Nilesh Mehta, MD – Medical Director, NHPE (NPI). Suzan Sattler – VP, Northeast Endoscopy (NPI) |
+| 17 | B | Great South Bay Endoscopy Center, LLC | GI / endoscopy ASC (Medicare-certified) | 260 Patchogue Yaphank Rd, Suite C, East Patchogue, NY 11772 | (631) 307-9181 (NPI) | Alicia Mohan – Administrator (NPI authorized official) |
+| 18 | B | Meadowbrook Endoscopy Center | GI / endoscopy ASC (Medicare-certified; freestanding) | 865 Merrick Ave, Suite 150N, Westbury, NY 11590 | (516) 542-3636 (NPI) | Gautam M. Reddy, MD – Director (NYS Wadsworth record). Jennifer Baldock – Officer (NPI) |
+| 19 | B | Long Island Center for Digestive Health | GI / endoscopy ASC (Medicare-certified) | 106 Charles Lindbergh Blvd, Uniondale, NY 11553 | (516) 794-1868 (NPI) | Sharon Hohlfeld – Co-Treasurer (NPI authorized official) |
+| 20 | B | Long Island Digestive Endoscopy Center | GI / endoscopy ASC (Medicare-certified) | 1500 Route 112, Bldg 5, Port Jefferson Station, NY 11776 | (631) 828-3400 (NPI) | Nina Esperance – CEO (NPI authorized official) |
+| 21 | B | Island Endoscopy Center, LLC | GI / endoscopy ASC (Medicare-certified) | 1175 Montauk Hwy, West Islip, NY 11795 | (631) 482-1652 (NPI) | Nora Viola – Administrator (NPI, 2010 – may be dated) |
+| 22 | C | Island Eye Surgicenter, LLC | Ophthalmic ASC (Medicare-certified) | 1500 Jericho Tpke, Westbury, NY 11590 (CMS lists Carle Place) | (516) 877-2400 (NPI) | Sarah Malaniak – Executive Director (NPI authorized official) |
 | 23 | C | Renal Focus ASC (Renal Focus ASC, LLC – Plainview) | Dialysis-access ASC (Medicare-certified ASC; NYS DTC opened 2022) | 671 Old Country Rd, Plainview, NY 11803 | (516) 898-7299 (NPI and NYS records) | Gregg Miller – Authorized Official (NPI). Yevgeny Savransky, MD – Director (NYS Wadsworth record) |
 | 24 | C | Northwell Health JV ASCs – multi-specialty (Melville Surgery Center; South Shore Surgery Center, Bay Shore; Garden City SurgiCenter; Syosset SurgiCenter) | Hospital-system joint-venture ASCs | 1895 Walt Whitman Rd, Melville 11747 (Melville SC LLC); 53 Brentwood Rd, Bay Shore 11706 (South Shore SC LLC); 400 Endo Blvd, Garden City 11530 and 240 Jericho Tpke, Syosset 11791 (Endo Group LLC) | Melville (631) 293-9700; Bay Shore NPI (781) 733-2235; Garden City (516) 832-8504; Syosset (516) 517-5300 | Northwell Health supply chain (not public) |
 | 25 | C | Northwell Health JV GI ASCs (Endoscopy Center of Long Island; Digestive Health Center of Huntington) | Hospital-system joint-venture endoscopy ASCs | 711 Stewart Ave, Suite 114, Garden City 11530; 195 E Main St, Huntington 11743 | Garden City (516) 227-2354; Huntington (631) 385-8677 | Northwell Health supply chain; Zachary Marwil – Managing Director, Endoscopy Center of LI (NPI) |
@@ -53,7 +53,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1110B Hallock Ave, Port Jefferson Station, NY 11776
 - **Phone:** (631) 476-9100 (NPI)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Dr. Robert M. Pollina, MD – Owner/President, Vascular Surgeon (NPI authorized official)
 - **Email:** Not public – call (631) 476-9100
 - **Specialties:** Arterial and venous disease, PAD (office atherectomy), dialysis-access angioplasty, DVT, varicose veins (RFA)
@@ -67,7 +67,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1600 Stewart Ave, Suite 105, Westbury, NY 11590
 - **Phone:** (516) 833-5505 (NPI; alt. (516) 833-5566; older NPI line (347) 350-7225)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Dr. Karthik Gujja, MD – Owner/Medical Director, Cardiologist (NPI authorized official)
 - **Email:** Not public – call office
 - **Specialties:** General and interventional cardiology, peripheral vascular intervention, PAD, endovascular care
@@ -81,7 +81,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 3241 Route 112, Bldg 7, Medford, NY 11763
 - **Phone:** (631) 732-4600 (NPI)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Dr. Purshotam Nagwani, MD – President/Owner (NPI authorized official; nephrologist, Eastern Suffolk Nephrology, Riverhead)
 - **Email:** Not public – call (631) 732-4600
 - **Specialties:** Hemodialysis access maintenance – fistulagram, angioplasty, catheter placement (inferred; verify)
@@ -95,11 +95,11 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 580 Union Blvd, West Islip, NY 11795
 - **Phone:** (631) 321-6801 (NPI; fax (631) 321-3869)
-- **Website:** Not confirmed
+- **Website:** greatsouthbaysurgical.com
 - **Contact:** Dr. John W. Francfort, MD; Dr. John F. Gallagher, MD (also Director, Island Vein Specialists); Dr. Michael J. Sacca, MD (Co-Director, vascular lab). Denise Bello – Office Manager (NPI)
 - **Email:** Not public – call (631) 321-6801
 - **Specialties:** Vascular surgery, non-invasive vascular lab, vein treatment
-- **Notes:** Several surgeon PCs share this address/phone (NPIs 1912024175, 1902078496, 1104098698). Dr. Gallagher also directs Island Vein Specialists (510 Montauk Hwy, West Islip; also Roslyn Heights), described as a division of Advanced Dermatology PC – check who buys vein supplies. Confirm whether they do in-office endovascular work.
+- **Notes:** Several surgeon PCs share this address/phone (NPIs 1912024175, 1902078496, 1104098698). Dr. Gallagher also directs Island Vein Specialists (510 Montauk Hwy, West Islip; also Roslyn Heights), described as a division of Advanced Dermatology PC – check who buys vein supplies. Confirm whether they do in-office endovascular work. Website seen only through a site-listing page titled for this practice; not opened – verify.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1891832572); doctor.webmd.com/practice/great-south-bay-surgical-asoc-4a9ce6c7-4703-e211-a42b-001f29e3eb44; care.healthline.com/find-care/provider/dr-michael-sacca-1275553547; doximity.com/pub/john-gallagher-md-d96918cc; advanceddermatologypc.com/doctors/vascular-surgeons/
 
 ---
@@ -109,7 +109,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 175 Jericho Tpke, Suite 201, Syosset, NY 11791
 - **Phone:** (516) 682-4800 (NPI/Vitals; alt. 1-888-334-8346)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Dr. Hormoz Mansouri, MD, FACS – Surgeon (listed with center). Also listed: Alla Khalfin, Julie Ann Skulikidis
 - **Email:** Not public – call (516) 682-4800
 - **Specialties:** Laser and RF vein ablation, varicose and spider veins
@@ -123,7 +123,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 639 Port Washington Blvd, Port Washington, NY 11050 (second office 3556 Richmond Ave, Staten Island 10312)
 - **Phone:** (516) 883-2212 (NPI); Staten Island (718) 227-8346
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Dr. John Zarcone, MD – Physician/Owner (NPI authorized official)
 - **Email:** Not public – call (516) 883-2212
 - **Specialties:** Varicose and spider veins, venous insufficiency, aesthetics
@@ -137,7 +137,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 620 Belle Terre Rd, Suite 2, Port Jefferson, NY 11777
 - **Phone:** (631) 524-5960 (NPI)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Dr. Ahmad F. Bhatti, MD – Vascular Surgeon/Owner (NPI authorized official)
 - **Email:** Not public – call (631) 524-5960
 - **Specialties:** Vascular surgery, PAD, limb ischemia/gangrene, venous disease, lymphedema
@@ -151,7 +151,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 33 Medford Ave, Suite A, Patchogue, NY 11772
 - **Phone:** (631) 569-5410 (NPI)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Dr. Ravi Pulipati – vascular physician (Medifind/NPI address). Danielle Cowan – Manager (NPI authorized official)
 - **Email:** Not public – call (631) 569-5410
 - **Specialties:** Venous insufficiency, varicose veins, May-Thurner, stenting, angioplasty
@@ -165,7 +165,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 300 E Main St, Suite 2, Smithtown, NY 11787
 - **Phone:** (631) 298-7720 (NPI)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Dr. Gustavo Torres, MD – Owner (NPI authorized official)
 - **Email:** Not public – call (631) 298-7720
 - **Specialties:** Vascular and endovascular surgery
@@ -179,12 +179,12 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Tier:** B – Independent ASC
 - **Address:** 1500 Route 112, Bldg 3, Port Jefferson Station, NY 11776
 - **Phone:** (720) 287-5362 (NPI – manager line); local number not confirmed
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Lisa Austin – Manager (NPI authorized official)
 - **Email:** Not public – call
 - **Specialties:** Multi-specialty
 - **Chain:** Pinnacle III (management); Mather Hospital/Northwell minority stake
-- **Notes:** Physician majority (19 surgeons, ~70%) with Mather Hospital (Northwell) ~25% and contract manager Pinnacle III (Colorado). Physician-owned + manager = tier B per rule; hospital minority stake noted.
+- **Notes:** Physician majority (19 surgeons, ~70%) with Mather Hospital (Northwell) ~25% and contract manager Pinnacle III (Colorado). Physician-owned + manager = tier B per rule; hospital minority stake noted. Opening press release on matherhospital.org (Mather Hospital, minority partner); no center site found.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1881134815); data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7) – CMS ID 33C0001176; opengovny.com/health-facility/10134; greaterlongisland.com (Port Jefferson Surgery Center ownership); beckersasc.com/asc-transactions-and-valuation-issues/port-jefferson-surgery-center-opens-3-insights/
 
 ---
@@ -194,7 +194,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Tier:** B – Independent ASC
 - **Address:** 989 W Jericho Tpke, Smithtown, NY 11787
 - **Phone:** (631) 864-7100 (NPI)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Brian A. Slepian, MD – Director (NYS Wadsworth record). Paula Bruno – Billing Manager (NPI)
 - **Email:** Not public – call (631) 864-7100
 - **Specialties:** Multi-specialty (general, gynecology and others)
@@ -223,11 +223,11 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Tier:** B – Independent ASC
 - **Address:** 340 Broadhollow Rd, Farmingdale, NY 11735
 - **Phone:** (631) 694-0000 (NPI)
-- **Website:** pscofli.com (per directory – verify)
+- **Website:** pscofli.com
 - **Contact:** Kendel McKenna – Administrator (NPI, 2012 – may be dated)
 - **Email:** Not public – call (631) 694-0000
 - **Specialties:** Orthopedic/hand, general surgery, urology (listings vary)
-- **Notes:** Listing says it is led by two surgeons. Specialty lists conflict across directories.
+- **Notes:** Listing says it is led by two surgeons. Specialty lists conflict across directories. Website taken from a directory; not opened – verify.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1477645711); data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7) – CMS ID 33C0001074; opengovny.com/health-facility/6557; doctor.webmd.com/practice/progressive-surgery-center-c4b814af-9f9e-4bc6-b414-b9c234d37df0; data.cms.gov Provider of Services File – iQIES Q3 2026 (ASC records) – CCN 33C0001074 – accreditor AAAHC per CMS POS (acrdtn_type_cd 3)
 
 ---
@@ -237,7 +237,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Tier:** B – Independent ASC
 - **Address:** 166 E Main St, Huntington, NY 11743
 - **Phone:** (631) 427-4263 (NPI)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Jerry Ellstein – President (NPI authorized official)
 - **Email:** Not public – call (631) 427-4263
 - **Specialties:** Hand and orthopedic surgery
@@ -246,26 +246,12 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 15. Island Eye Surgicenter, LLC
-
-- **Tier:** B – Independent ASC
-- **Address:** 1500 Jericho Tpke, Westbury, NY 11590 (CMS lists Carle Place)
-- **Phone:** (516) 877-2400 (NPI)
-- **Website:** Not confirmed
-- **Contact:** Sarah Malaniak – Executive Director (NPI authorized official)
-- **Email:** Not public – call (516) 877-2400
-- **Specialties:** Cataract and eye surgery
-- **Notes:** Ownership not confirmed – check whether tied to a large ophthalmology group.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1629152053); data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7) – CMS ID 33C0001047
-
----
-
-### 16. Star Surgical Suites (Star Suites, LLC)
+### 15. Star Surgical Suites (Star Suites, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 623 Stewart Ave, Suite 101, Garden City, NY 11530
 - **Phone:** (516) 650-3355 (NPI; alt. (516) 222-7827 on Wadsworth lab record)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Inessa Montes – Administrator (NPI authorized official)
 - **Email:** Not public – call (516) 650-3355
 - **Specialties:** Endoscopy (EGD listed), other outpatient procedures
@@ -274,12 +260,12 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 17. New Hyde Park Endoscopy (NHPE, LLC) + Northeast Endoscopy, LLC
+### 16. New Hyde Park Endoscopy (NHPE, LLC) + Northeast Endoscopy, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 1991 Marcus Ave, Suite M202, New Hyde Park, NY 11042 (second center: 235 N Belle Mead Ave, East Setauket, NY 11733)
 - **Phone:** NHPE (317) 796-7565 (NPI – out-of-state line, likely billing/manager); Northeast Endoscopy (631) 675-2777
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Dr. Nilesh Mehta, MD – Medical Director, NHPE (NPI). Suzan Sattler – VP, Northeast Endoscopy (NPI)
 - **Email:** Not public – call
 - **Specialties:** Colonoscopy, EGD
@@ -288,27 +274,27 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 18. Great South Bay Endoscopy Center, LLC
+### 17. Great South Bay Endoscopy Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 260 Patchogue Yaphank Rd, Suite C, East Patchogue, NY 11772
 - **Phone:** (631) 307-9181 (NPI)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Alicia Mohan – Administrator (NPI authorized official)
 - **Email:** Not public – call (631) 307-9181
 - **Specialties:** Colonoscopy, EGD
 - **Chain:** Physicians Endoscopy / PE GI Solutions (minority owner & manager)
-- **Notes:** Physicians Endoscopy (now PE GI Solutions) bought a minority stake in 2017 and manages it. Physician-majority = tier B; manager may control purchasing.
+- **Notes:** Physicians Endoscopy (now PE GI Solutions) bought a minority stake in 2017 and manages it. Physician-majority = tier B; manager may control purchasing. No center site found; minority owner/manager Physicians Endoscopy (SCA Health) per a 2017 press release.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1366864514); data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7) – CMS ID 33C0001144; beckersasc.com/gastroenterology-and-endoscopy/physicians-endoscopy-buys-into-great-south-bay-endoscopy-4-key-notes/; prnewswire.com/news-releases/physicians-endoscopy-acquires-minority-stake-in-great-south-bay-endoscopy-300468323.html
 
 ---
 
-### 19. Meadowbrook Endoscopy Center
+### 18. Meadowbrook Endoscopy Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 865 Merrick Ave, Suite 150N, Westbury, NY 11590
 - **Phone:** (516) 542-3636 (NPI)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Gautam M. Reddy, MD – Director (NYS Wadsworth record). Jennifer Baldock – Officer (NPI)
 - **Email:** Not public – call (516) 542-3636
 - **Specialties:** Colonoscopy, EGD
@@ -317,12 +303,12 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 20. Long Island Center for Digestive Health
+### 19. Long Island Center for Digestive Health
 
 - **Tier:** B – Independent ASC
 - **Address:** 106 Charles Lindbergh Blvd, Uniondale, NY 11553
 - **Phone:** (516) 794-1868 (NPI)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Sharon Hohlfeld – Co-Treasurer (NPI authorized official)
 - **Email:** Not public – call (516) 794-1868
 - **Specialties:** Colonoscopy, EGD
@@ -331,12 +317,12 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 21. Long Island Digestive Endoscopy Center
+### 20. Long Island Digestive Endoscopy Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 1500 Route 112, Bldg 5, Port Jefferson Station, NY 11776
 - **Phone:** (631) 828-3400 (NPI)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Nina Esperance – CEO (NPI authorized official)
 - **Email:** Not public – call (631) 828-3400
 - **Specialties:** Colonoscopy, EGD
@@ -345,12 +331,12 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 22. Island Endoscopy Center, LLC
+### 21. Island Endoscopy Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 1175 Montauk Hwy, West Islip, NY 11795
 - **Phone:** (631) 482-1652 (NPI)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Nora Viola – Administrator (NPI, 2010 – may be dated)
 - **Email:** Not public – call (631) 482-1652
 - **Specialties:** Colonoscopy, EGD
@@ -359,17 +345,32 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
+### 22. Island Eye Surgicenter, LLC
+
+- **Tier:** C – Chain / corporate (pitch corporate)
+- **Address:** 1500 Jericho Tpke, Westbury, NY 11590 (CMS lists Carle Place)
+- **Phone:** (516) 877-2400 (NPI)
+- **Website:** ocli.net/surgery-centers/island-eye-surgicenter
+- **Contact:** Sarah Malaniak – Executive Director (NPI authorized official)
+- **Email:** Not public – call (516) 877-2400
+- **Specialties:** Cataract and eye surgery
+- **Chain:** Spectrum Vision Partners / OCLI
+- **Notes:** Center page sits on the site of OCLI (Ophthalmic Consultants of Long Island), which appears to run/own the center – check the OCLI link before outreach. Moved B→C on 2026-12-11: OCLI's own site lists this center under its surgery centers (and hosts its nondiscrimination notice), so it is part of OCLI / Spectrum Vision Partners.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1629152053); data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7) – CMS ID 33C0001047; ocli.net/surgery-centers/island-eye-surgicenter
+
+---
+
 ### 23. Renal Focus ASC (Renal Focus ASC, LLC – Plainview)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 671 Old Country Rd, Plainview, NY 11803
 - **Phone:** (516) 898-7299 (NPI and NYS records)
-- **Website:** Not confirmed
+- **Website:** azuravascularcare.com
 - **Contact:** Gregg Miller – Authorized Official (NPI). Yevgeny Savransky, MD – Director (NYS Wadsworth record)
 - **Email:** Not public – call (516) 898-7299
 - **Specialties:** Dialysis vascular access procedures (fistulagrams, angioplasty, catheter work) – inferred from name/director; verify
 - **Chain:** Azura Vascular Care (American Access Care) – chain already logged
-- **Notes:** Medicare-certified dialysis-access ASC (CMS ID 33C0001208). AZURA-OWNED (confirmed 2026-12-11, NPI registry): NPI 1003575218 lists authorized official Gregg Miller and mailing phone (610) 644-8900, the same official and Malvern, PA HQ line (40 Valley Stream Pkwy) used by Azura's American Access Care entities; Renal Focus ASC LLC NPI 1952069023 is the Brooklyn American Access Care site (960 40th St). Director Dr. Eugene (Gene) Savransky, NPI 1447264304. Pitch through Azura corporate, not locally.
+- **Notes:** Medicare-certified dialysis-access ASC (CMS ID 33C0001208). AZURA-OWNED (confirmed 2026-12-11, NPI registry): NPI 1003575218 lists authorized official Gregg Miller and mailing phone (610) 644-8900, the same official and Malvern, PA HQ line (40 Valley Stream Pkwy) used by Azura's American Access Care entities; Renal Focus ASC LLC NPI 1952069023 is the Brooklyn American Access Care site (960 40th St). Director Dr. Eugene (Gene) Savransky, NPI 1447264304. Pitch through Azura corporate, not locally. Website: parent Azura Vascular Care; no Plainview/Renal Focus location page found.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1003575218); data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7) – CMS ID 33C0001208; opengovny.com/health-facility/15290; wadsworth.org/node/516445; NPI registry API: Renal Focus ASC LLC NPIs 1003575218 and 1952069023; Azura/American Access Care entity NPIs (e.g. 1154873594) share the official and 610-644-8900 line
 
 ---
@@ -409,12 +410,12 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2200 Northern Blvd, Suite 100, Greenvale 11548 (SF Nassau ASC); 28 Research Way, East Setauket 11733 (Precision SC LLC)
 - **Phone:** East Hills (516) 234-8521; PrecisionCare (631) 380-2901
-- **Website:** Not confirmed
+- **Website:** catholichealthli.org
 - **Contact:** Regent Surgical Health / Catholic Health supply chain. Alene Stewart – VP (East Hills NPI); Steve Puopolo – President of Governing Body (PrecisionCare NPI)
 - **Email:** Not public – corporate
 - **Specialties:** Multi-specialty (East Hills: complex cases; PrecisionCare: ortho/spine-weighted)
 - **Chain:** Regent Surgical Health + Catholic Health Services of Long Island
-- **Notes:** Both are partnerships of Regent Surgical Health, Catholic Health (St. Francis Hospital for East Hills) and local physicians.
+- **Notes:** Both are partnerships of Regent Surgical Health, Catholic Health (St. Francis Hospital for East Hills) and local physicians. Website: parent partner Catholic Health; no page found for either surgery center (Regent Surgical Health is the operating partner).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1760931349, 1679108914); data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7) – CMS IDs 33C0001173, 33C0001198; beckersasc.com – Regent Surgical Health and St. Francis Hospital joint venture; oali.com/wp-content/uploads/2025/09/Precision-Care-Surgery-Center-One-Pager-7.25-DIGITAL-FINAL.pdf
 
 ---
