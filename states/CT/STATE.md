@@ -9,11 +9,15 @@ Owned by the **CT state chat**. Only that chat edits this folder (helpers write 
 | Fairfield County | `fairfield` | Done | 32: 7 A, 7 B, 18 C (2026-12-11). Prospect list only. |
 | New Haven County | `new-haven` | Done | 25: 6 A, 9 B, 10 C (2026-12-11). Prospect list only. |
 | Hartford County | `hartford` | Done | 22: 2 A, 6 B, 14 C (2026-12-11). Prospect list only. Thin for tier A. |
+| Middlesex County | `middlesex` | Done | 5: 0 A, 1 B, 4 C (2026-12-11). No independent vascular/IR/cardiology lab based here. |
+| New London County | `new-london` | Done | 7: 1 A, 1 B, 5 C (2026-12-11). Thin: every licensed ASC is chain/hospital/PE owned. |
+| Litchfield County | `litchfield` | Searching |  |
+| Tolland/Windham Counties | `tolland-windham` | Searching |  |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search CT <folder>`.
 
-All three planned CT areas are done (79 facilities: 15 A, 22 B, 42 C). Possible next areas if wanted: Middlesex, New London, Litchfield, Tolland/Windham (small; expect few tier A).
+First three CT areas done (79 facilities: 15 A, 22 B, 42 C). User approved 4 more (2026-12-11): Middlesex, New London, Litchfield, Tolland/Windham; running in that order.
 
 ## Where to look
 - NPI registry API (npiregistry.cms.hhs.gov) and data.cms.gov (CMS ASC list): reachable.
@@ -58,7 +62,7 @@ Doubtful: Orthopedic Associates Surgery Center licence expiry 09/30/2026 (confir
 ## Handoff to main
 _Items for the main chat: new chains (name + parent company + areas), questions, decisions needed. The main chat clears them after `/sync-main`._
 
-> Handled by main on 2026-12-11: everything below, through the CT verification pass (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
+> Handled by main on 2026-12-11: everything below, through Middlesex and New London (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
 
 **Fairfield County (2026-12-11), logged chains with CT sites (tier C):**
 - USA Clinics Group: Fairfield (1 Sasco Hill Rd); two Stamford registrations last updated 2020, may be stale.
@@ -116,3 +120,26 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - **QuadA** (browser search of quada.org/facility-directory for "CT", 93 CT-tagged entries): the directory data is noisy (it includes insurers, shops and out-of-state sites tagged CT), so a match is "likely accredited, verify". Two tier-A leads match: **Vascular Care Connecticut** (Darien) and **CT Vascular Center PC** (North Haven), which supports both having an accredited office procedure suite. Also matched: Western CT Orthopedic, Guilford Surgery Center, West River Surgery, and "Fairfield County Surgical Center" at New Vision Cataract's address. Milford Vascular Institute was **not** found, so its QuadA claim stays unverified.
 - QuadA also lists "Constitution Surgery" at 100 Avon Meadow Lane, Avon (likely the CSA corporate office: a possible corporate contact address, verify). Weak fits left out: pain-management (Advanced Diagnostic Pain, New Haven; Premier Pain Care, Norwalk; National Spine and Pain Centers, Danbury), OB/GYN, fertility, ENT and urology offices, Grove Hill Medical Centers (New Britain). Middlesex County sites (Shoreline Surgical Associates / Shoreline Colonoscopy Suites) are noted for a later Middlesex search.
 - **Care Compare:** not run separately. Its ASC data is the same CMS dataset (data.cms.gov) the helpers already used.
+
+## New London County: top leads (2026-12-11)
+- Only tier A: **Advanced Vein Associates PLLC** (Uncasville; Dr. Peter S. Hahn), vein only. NPI not updated since 2019, so confirm open; Dr. Hahn has a ynhhs.org page (probably L+M privileges only).
+- Tier B: Premier Surgical Services / Romania Eye Center (Groton), in-office eye surgery suite, unaccredited as far as found. Low priority.
+- Tier C: Constitution Surgery Center East (Waterford; HHC 51% via Backus, CSA manages); River Valley ASC (Norwich; SCA 60.5%, already buys through SCA's GPO); Eastern CT Endoscopy (Norwich; AmSurg/Ascension 51%); Coastal Digestive Care Center (Waterford; GI Alliance JV, split not public, so → B if physicians hold the majority); USA Vein Clinics Waterford.
+- No office peripheral cath lab or dialysis-access center in the county; cardiology is hospital-employed (YNHHS/NEMG, HHC).
+
+**Handoff, New London County (2026-12-11):** no new chains. Seen: HHC/CSA (Constitution East), SCA (River Valley), AmSurg/Ascension (Eastern CT Endoscopy), USA Clinics (Waterford). **Please add Coastal Digestive Care Center (Waterford) to the GI Alliance / Cardinal Health row** as a JV. No Metro Vein, CVR, VIP or Azura site.
+**Possible New Haven change:** "Modern Vein Care of Connecticut LLC" (Southbury, tier A) has a name similar to Modern Vein Providers PLLC at the USA Vein Clinics Waterford address; no link proven. Phone-check; if it's USA Clinics, it moves to C.
+
+## Middlesex County: summary (2026-12-11)
+- No tier A: the only vascular offices are The Vascular Experts' Middletown and Old Saybrook sites (already under Fairfield).
+- Tier B: **Middlesex Endoscopy Center** (410 Saybrook Rd, Middletown; AAAHC, Medicare): JV with Middlesex Gastroenterology Associates, CSA partner. If Middlesex Health owns part of it, → C.
+- Tier C: Middlesex Center for Advanced Orthopedic Surgery (Middlesex Hospital 50% / surgeons 50%: borderline, see question); Shoreline Colonoscopy Suites (Old Saybrook; sold to Middlesex Hospital 2013, STATUS UNCERTAIN, probably a hospital dept. now); CVR (Middletown, Cromwell); K&H Medical CT (Cromwell; probable USA Clinics physician entity, status uncertain).
+- For Fairfield: The Vascular Experts' Middletown suite appears to be the QuadA-listed office surgery suite "Shoreline Surgical Associates PC" (Dr. Joseph Coatti), which supports an office-based lab there.
+- For New Haven: CT Gastro (Connecticut Gastroenterology Consultants, independent, New Haven HQ) opened an Old Saybrook office with an endoscopy suite in 2019 (search snippet; not on the licence roster). Possible tier B to add to New Haven later.
+
+**Handoff, Middlesex County (2026-12-11):**
+- **New: Middlesex Health** (Middletown): still independent (Mayo Clinic Care Network, no HHC merger found). Owns 50% of Middlesex Center for Advanced Orthopedic Surgery and probably Shoreline Colonoscopy Suites.
+- **Hartford HealthCare** acquired Middlesex Cardiology Associates (Middletown) in its 2026 Consulting Cardiologists deal; left out as HHC-employed.
+- **CSA:** add Middlesex Endoscopy Center (JV partner).
+- **USA Clinics:** probable K&H Medical CT entity in Cromwell.
+- **Question:** a 50/50 hospital–physician ASC (Middlesex Center for Advanced Orthopedic Surgery): B or C? Kept C.
