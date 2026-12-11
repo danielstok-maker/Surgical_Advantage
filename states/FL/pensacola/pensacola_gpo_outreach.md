@@ -1,4 +1,4 @@
-# Pensacola, FL GPO outreach: 23 prospects
+# Pensacola, FL GPO outreach: 20 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -8,7 +8,7 @@ Priority tiers: **A** = independent vascular/IR/OBL (best fit) · **B** = indepe
 
 Searched on 2026-12-11.
 
-Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milton, Navarre, Pace, Fort Walton Beach, Destin, Crestview, Niceville. Tier A was thin, so three Bay County (Panama City) leads are added and labelled 'Bay edge'. Walton County has no licensed ASC. The AHCA FloridaHealthFinder county search returns 18 licensed ASCs in the three core counties (Escambia 12, Santa Rosa 1, Okaloosa 5). Each licence profile was read for owners and their %, plus the manager and administrator. Practices come from the NPI registry. In-office vascular work is confirmed with 2024 Medicare billing by provider (data.cms.gov, place of service = office, sweep of ZIPs 324xx-325xx). Left out as hospital-owned: Baptist Medical Park Surgery Center (Baptist Health Ventures 67%) and Andrews Institute ASC (Baptist Health Care 51%). Also left out: Baptist Medical Group, Ascension Sacred Heart Medical Group and HCA (West Cardiology Specialists, Northwest Florida Heart Group / West Florida Cardiology Physicians at 8333 N Davis Hwy 4th floor, Santa Rosa HMA physician groups) cardiologists, vascular surgeons and IR; Radiology Associates of Pensacola (hospital-based radiology); military facilities. Gulf Coast Plastic Surgery Center (539 Fontaine St; three plastic surgeons 33% each, licensed 10/2024) not listed: cosmetic, weak fit (as in Sarasota). Independent cardiology practices with no office PAD/vein billing in 2024, so not listed (possible add-ons if an office lab turns up): Bluewater Cardiology (Niceville, Dr. William Williams), PAX Cardiovascular Specialists (Crestview, Dr. Vishal Gujral), Helen A. Preston MD PA / Fischer Health LLC (Crestview), Destin Cardiology (Dr. Sam Traughber, NPI 2020), Pensacola Cardiology PA (Dr. William Doty, NPI 2017), Accredited Cardiovascular and Arrhythmia LLC (Dr. Hirak Sen). Dr. Ryan Murphy (IR, 1118 Gulf Breeze Pkwy) has no office billing. Bay County ASCs not listed (outside this area; for a future Panama City search): Surgical Center for Excellence (Gulf Coast Surgical Management 36% + DCDS Holdings 36%), Northwest Florida Gastroenterology Center (WRCC Gastro 51%), Northwest Florida Surgery Center (Nationwide Northwest Holdings 51%), The Laser and Surgery Center (EyeSouth Partners), Panama City Surgery Center (SCA, SVHS-SCA JV 55%), Coastal Tides Surgical Center (Tallahassee Memorial 51%). Practice websites could not be reached from this environment; web details come from search snippets: verify phones.
+Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milton, Navarre, Pace, Fort Walton Beach, Destin, Crestview, Niceville. The three Bay County (Panama City) edge rows first listed here moved to states/FL/panama-city/ on 2026-12-11. Walton County has no licensed ASC. The AHCA FloridaHealthFinder county search returns 18 licensed ASCs in the three core counties (Escambia 12, Santa Rosa 1, Okaloosa 5). Each licence profile was read for owners and their %, plus the manager and administrator. Practices come from the NPI registry. In-office vascular work is confirmed with 2024 Medicare billing by provider (data.cms.gov, place of service = office, sweep of ZIPs 324xx-325xx). Left out as hospital-owned: Baptist Medical Park Surgery Center (Baptist Health Ventures 67%) and Andrews Institute ASC (Baptist Health Care 51%). Also left out: Baptist Medical Group, Ascension Sacred Heart Medical Group and HCA (West Cardiology Specialists, Northwest Florida Heart Group / West Florida Cardiology Physicians at 8333 N Davis Hwy 4th floor, Santa Rosa HMA physician groups) cardiologists, vascular surgeons and IR; Radiology Associates of Pensacola (hospital-based radiology); military facilities. Gulf Coast Plastic Surgery Center (539 Fontaine St; three plastic surgeons 33% each, licensed 10/2024) not listed: cosmetic, weak fit (as in Sarasota). Independent cardiology practices with no office PAD/vein billing in 2024, so not listed (possible add-ons if an office lab turns up): Bluewater Cardiology (Niceville, Dr. William Williams), PAX Cardiovascular Specialists (Crestview, Dr. Vishal Gujral), Helen A. Preston MD PA / Fischer Health LLC (Crestview), Destin Cardiology (Dr. Sam Traughber, NPI 2020), Pensacola Cardiology PA (Dr. William Doty, NPI 2017), Accredited Cardiovascular and Arrhythmia LLC (Dr. Hirak Sen). Dr. Ryan Murphy (IR, 1118 Gulf Breeze Pkwy) has no office billing. Bay County ASCs not listed (outside this area; for a future Panama City search): Surgical Center for Excellence (Gulf Coast Surgical Management 36% + DCDS Holdings 36%), Northwest Florida Gastroenterology Center (WRCC Gastro 51%), Northwest Florida Surgery Center (Nationwide Northwest Holdings 51%), The Laser and Surgery Center (EyeSouth Partners), Panama City Surgery Center (SCA, SVHS-SCA JV 55%), Coastal Tides Surgical Center (Tallahassee Memorial 51%). Practice websites could not be reached from this environment; web details come from search snippets: verify phones.
 
 ## Prospect list
 
@@ -20,23 +20,20 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 | 4 | A | The Vein Center of Florida (Dr. James Jimenez) | IR-led vein office (OBL) – multi-site | 12671 US-98 W / Emerald Coast Pkwy, Unit 210, Miramar Beach (Destin), FL 32550; also 2802 E Cervantes St, Pensacola, FL 32503 (directory) and Foley, AL | (850) 226-4345 (Superpages); alt. (850) 837-4043 (NPI); (800) 910-8346 (directory) | Dr. James M. (Jay) Jimenez, MD – Founder, Interventional Radiologist |
 | 5 | A | Okaloosa Heart & Vascular Center, LLC | Independent cardiology practice with office vein procedures | 129 E Redstone Ave, Suite A, Crestview, FL 32539 (offices also in Destin, Niceville, Fort Walton Beach per directory) | (850) 682-7212 (NPI); alt. (850) 424-5638 (Destin office, directory) | Dr. Juan C. Zarate, MD – Interventional Cardiologist; Dr. Anthony Al-Dehneh, DO – Cardiologist; Kim Williams – Billing Manager (NPI official) |
 | 6 | A | Legs by Layne (Dr. Layne Yonehiro) | General/vascular surgeon vein office | 4800 N 9th Ave, Pensacola, FL 32503 (directory); NPI address 1717 N E St, Suite 533, Pensacola, FL 32501 | (850) 429-0102 (NPI) | Dr. Layne R. Yonehiro, MD, FACS – Owner, General & Vascular Surgeon |
-| 7 | A | Cardiovascular Surgical Institute of Northwest Florida (Econfina Cardiology Group) – Bay edge | Cardiovascular ASC (cath/peripheral/EP) owned by a cardiology group | 625 W Baldwin Rd, Suite D, Panama City, FL 32405 (Bay County) | (850) 820-7900 (NPI); AHCA lists (919) 329-2882; practice (850) 769-0329 | Kimberley McIllwain – Administrator (AHCA/NPI); Dr. Amir Haghighat – CEO, Econfina Cardiology Group (AHCA officer); owners Drs. Ajay Mhatre, Ross Melvin, Samir Patel, Timothy McShurley (9% each shown) |
-| 8 | A | Vascular Associates, LLC (Dr. Frederick Shuler) – Bay edge | Vascular surgery vein office (OBL) | 1836 Florida Ave, Panama City, FL 32405 (Bay County) | (850) 872-8510 (NPI) | Dr. Frederick Shuler, MD – Vascular Surgeon; Kathryn Anderson – Practice Administrator (NPI official) |
-| 9 | A | Advanced Vascular Institute, LLC – Bay edge (STATUS UNCERTAIN) | IR office (embolization) | 2401 State Ave, Suite 100, Panama City, FL 32405 (Bay County) | (502) 262-5980 (NPI – Louisville number) | Dr. Ahmed Farag – CMO (NPI official) |
-| 10 | B | Northwest Florida Surgical Center | Multi-specialty ASC (neurosurgery, ophthalmology) | 4600 N Davis Hwy, Pensacola, FL 32503 | (850) 494-0048 (AHCA and NPI agree) | Sonya Jill Weeks – Administrator (AHCA); Dr. George Tipton McKnight – Medical Director (NPI official) |
-| 11 | B | Cornerstone Surgicare | Orthopedic ASC | 511 Hewitt St, Pensacola, FL 32503 | (850) 912-6505 (AHCA and NPI agree) | Carl Bryan Taylor – Administrator (AHCA); Dr. Michael D. Gilmore – Board member, 49% owner |
-| 12 | B | The Surgery Center at Woodlands (Woodlands Medical Specialists) | Urology ASC (2 ORs, Medicare-certified) | 4724 N Davis Hwy, Suite 301, Pensacola, FL 32503 | (850) 444-9702 (AHCA); alt. (850) 696-4811 (CareListings); group (850) 696-4000 | Jessica Clark – Administrator (AHCA); owners Drs. Ashley King, Brett Parra, Davinder Sekhon, Frank J. Greskovich, Jeffrey P. Wolters (urologists) |
-| 13 | B | Panhandle Outpatient Surgery Center | Multi-specialty ASC (orthopedics, spine) | 1502 Creighton Rd, Suite C, Pensacola, FL 32504 | (850) 876-8200 (AHCA); alt. (561) 630-6277 (NPI) | Amber Winkis – Administrator (AHCA); Karl Thorpe – Director of Operations (NPI official) |
-| 14 | B | The Endoscopy Center of Pensacola | GI / endoscopy ASC | 4810 N Davis Hwy, Pensacola, FL 32503 | (850) 474-8988 (AHCA) | Stephen H. Dunn – Administrator (AHCA); physician officers Carl G. Speer, Fares S. Hakim, Frederic B. Newman, Mounzer Soued, Patrick F. Reilly, Richard R. Dobhan (15% each) |
-| 15 | B | Medical Center Clinic Ambulatory Surgical Center (West Florida Medical Center Clinic, PA) | Multi-specialty ASC (6 ORs, Medicare-certified) of a physician group | 8333 N Davis Hwy, Pensacola, FL 32514 | (850) 969-2121 (AHCA and NPI agree) | Tina Chase – Administrator (AHCA); Richelle Harrelson – CAO (NPI); Marshall Popple – President/EVP (older NPI records) |
-| 16 | B | Surgical Specialists ASC | Orthopedic / hand ASC | 1034 Mar Walt Dr, Suite 300, Fort Walton Beach, FL 32547 | (850) 315-9385 (AHCA and NPI agree) | Dr. James Francis Watt, DO – Administrator (AHCA), orthopaedic hand surgeon; Chase DeRoberto – Admin (NPI official) |
-| 17 | B | Eye MD of Niceville Surgery | Ophthalmic ASC | 1480 Hickory St, Suite 106, Niceville, FL 32578 | (850) 760-0520 (AHCA and NPI agree) | Maria Ruttig – Administrator / Practice Administrator (AHCA, NPI); Dr. Nathaniel Ruttig – Owner (100%) |
-| 18 | C | Azura Surgery Center Renalus Pensacola + Fresenius Vascular Care / Lifeline sites | Dialysis-access ASC and access centers (chain) | 1619 Creighton Rd, Suite 2, Pensacola, FL 32504 (ASC); Fresenius Vascular Care Pensacola NPIs also at 151 and 221 E Redstone Ave, Crestview 32539; Lifeline entities at 1851 N 9th Ave Ste B, Pensacola and 4585 E Hwy 20 Ste 125, Niceville | (850) 466-3843 (NPI, Pensacola); AHCA lists (610) 644-8900 (Azura HQ); Crestview (850) 398-6606 / (850) 689-8100 | Corporate supply chain (Azura). Kathy Howard – Administrator (AHCA); Gregg Miller – officer/authorized official |
-| 19 | C | SCA Health ASCs – Summit Surgery Center (Pensacola) and Emerald Coast Surgery Center (Fort Walton Beach) | Management-company / JV ASCs | Summit SC: 1890 Summit Blvd, Ste 210, Pensacola 32503; Emerald Coast SC: 995 NW Mar Walt Dr, Fort Walton Beach 32547 | Summit (850) 416-7000 (AHCA; search list (850) 699-1760); Emerald Coast (850) 863-7887 (AHCA; search list (850) 862-3096) | Corporate supply chain (SCA Health). Administrators: Naomi Michelle Sadler (Summit), Anne E. Kachelhoffer (Emerald Coast) |
-| 20 | C | Destin Surgery Center (USPI) | USPI-managed ASC | 1225 Airport Rd, Destin, FL 32541 | (850) 650-7606 (AHCA and NPI agree) | Corporate supply chain (USPI). Jennifer Georgia Bryant – Administrator (AHCA); Collin LeMaistre – USPI officer (NPI official) |
-| 21 | C | Clearway Pain Solutions – Clearway Surgery Center (Pensacola) and Clearway Surgery Center of Crestview | Pain-management ASCs of a PE-backed platform (HQ Pensacola) | 5102 N Davis Hwy, Pensacola, FL 32503; 180 E Redstone Ave, Ste A, Crestview, FL 32539 | Pensacola (678) 794-2106 (AHCA), NPI (855) 527-7246; Crestview (850) 439-5425 (AHCA), alt. (850) 484-4080 (NPI) | Lindsey Mathes – Administrator (Pensacola); Damean Freas – Administrator (Crestview); Kacey Montgomery – Regional Medical Director (NPI official) |
-| 22 | C | Interventional Rehabilitation Center | Pain-management ASC (corporate-owned) | 1549 Airport Blvd, Suite 420, Pensacola, FL 32504 | (850) 290-4576 (AHCA); alt. (850) 484-8800 (NPI) | Nathan Silverman – Administrator (AHCA); Devin Larsen – CEO (NPI official); officers Dennis Smythe, Jason Foland |
-| 23 | C | White-Wilson Medical Center (Kain Capital) | PE-owned multispecialty physician group (office vein procedures; 32% owner of Emerald Coast Surgery Center) | 999 Mar Walt Dr, Fort Walton Beach, FL 32547 | (850) 863-8269 (NPI, Dr. Dali) | Brad Logan – CEO (news, 2026); Dr. John Dali – General Surgeon (office vein work) |
+| 7 | B | Northwest Florida Surgical Center | Multi-specialty ASC (neurosurgery, ophthalmology) | 4600 N Davis Hwy, Pensacola, FL 32503 | (850) 494-0048 (AHCA and NPI agree) | Sonya Jill Weeks – Administrator (AHCA); Dr. George Tipton McKnight – Medical Director (NPI official) |
+| 8 | B | Cornerstone Surgicare | Orthopedic ASC | 511 Hewitt St, Pensacola, FL 32503 | (850) 912-6505 (AHCA and NPI agree) | Carl Bryan Taylor – Administrator (AHCA); Dr. Michael D. Gilmore – Board member, 49% owner |
+| 9 | B | The Surgery Center at Woodlands (Woodlands Medical Specialists) | Urology ASC (2 ORs, Medicare-certified) | 4724 N Davis Hwy, Suite 301, Pensacola, FL 32503 | (850) 444-9702 (AHCA); alt. (850) 696-4811 (CareListings); group (850) 696-4000 | Jessica Clark – Administrator (AHCA); owners Drs. Ashley King, Brett Parra, Davinder Sekhon, Frank J. Greskovich, Jeffrey P. Wolters (urologists) |
+| 10 | B | Panhandle Outpatient Surgery Center | Multi-specialty ASC (orthopedics, spine) | 1502 Creighton Rd, Suite C, Pensacola, FL 32504 | (850) 876-8200 (AHCA); alt. (561) 630-6277 (NPI) | Amber Winkis – Administrator (AHCA); Karl Thorpe – Director of Operations (NPI official) |
+| 11 | B | The Endoscopy Center of Pensacola | GI / endoscopy ASC | 4810 N Davis Hwy, Pensacola, FL 32503 | (850) 474-8988 (AHCA) | Stephen H. Dunn – Administrator (AHCA); physician officers Carl G. Speer, Fares S. Hakim, Frederic B. Newman, Mounzer Soued, Patrick F. Reilly, Richard R. Dobhan (15% each) |
+| 12 | B | Medical Center Clinic Ambulatory Surgical Center (West Florida Medical Center Clinic, PA) | Multi-specialty ASC (6 ORs, Medicare-certified) of a physician group | 8333 N Davis Hwy, Pensacola, FL 32514 | (850) 969-2121 (AHCA and NPI agree) | Tina Chase – Administrator (AHCA); Richelle Harrelson – CAO (NPI); Marshall Popple – President/EVP (older NPI records) |
+| 13 | B | Surgical Specialists ASC | Orthopedic / hand ASC | 1034 Mar Walt Dr, Suite 300, Fort Walton Beach, FL 32547 | (850) 315-9385 (AHCA and NPI agree) | Dr. James Francis Watt, DO – Administrator (AHCA), orthopaedic hand surgeon; Chase DeRoberto – Admin (NPI official) |
+| 14 | B | Eye MD of Niceville Surgery | Ophthalmic ASC | 1480 Hickory St, Suite 106, Niceville, FL 32578 | (850) 760-0520 (AHCA and NPI agree) | Maria Ruttig – Administrator / Practice Administrator (AHCA, NPI); Dr. Nathaniel Ruttig – Owner (100%) |
+| 15 | C | Azura Surgery Center Renalus Pensacola + Fresenius Vascular Care / Lifeline sites | Dialysis-access ASC and access centers (chain) | 1619 Creighton Rd, Suite 2, Pensacola, FL 32504 (ASC); Fresenius Vascular Care Pensacola NPIs also at 151 and 221 E Redstone Ave, Crestview 32539; Lifeline entities at 1851 N 9th Ave Ste B, Pensacola and 4585 E Hwy 20 Ste 125, Niceville | (850) 466-3843 (NPI, Pensacola); AHCA lists (610) 644-8900 (Azura HQ); Crestview (850) 398-6606 / (850) 689-8100 | Corporate supply chain (Azura). Kathy Howard – Administrator (AHCA); Gregg Miller – officer/authorized official |
+| 16 | C | SCA Health ASCs – Summit Surgery Center (Pensacola) and Emerald Coast Surgery Center (Fort Walton Beach) | Management-company / JV ASCs | Summit SC: 1890 Summit Blvd, Ste 210, Pensacola 32503; Emerald Coast SC: 995 NW Mar Walt Dr, Fort Walton Beach 32547 | Summit (850) 416-7000 (AHCA; search list (850) 699-1760); Emerald Coast (850) 863-7887 (AHCA; search list (850) 862-3096) | Corporate supply chain (SCA Health). Administrators: Naomi Michelle Sadler (Summit), Anne E. Kachelhoffer (Emerald Coast) |
+| 17 | C | Destin Surgery Center (USPI) | USPI-managed ASC | 1225 Airport Rd, Destin, FL 32541 | (850) 650-7606 (AHCA and NPI agree) | Corporate supply chain (USPI). Jennifer Georgia Bryant – Administrator (AHCA); Collin LeMaistre – USPI officer (NPI official) |
+| 18 | C | Clearway Pain Solutions – Clearway Surgery Center (Pensacola) and Clearway Surgery Center of Crestview | Pain-management ASCs of a PE-backed platform (HQ Pensacola) | 5102 N Davis Hwy, Pensacola, FL 32503; 180 E Redstone Ave, Ste A, Crestview, FL 32539 | Pensacola (678) 794-2106 (AHCA), NPI (855) 527-7246; Crestview (850) 439-5425 (AHCA), alt. (850) 484-4080 (NPI) | Lindsey Mathes – Administrator (Pensacola); Damean Freas – Administrator (Crestview); Kacey Montgomery – Regional Medical Director (NPI official) |
+| 19 | C | Interventional Rehabilitation Center | Pain-management ASC (corporate-owned) | 1549 Airport Blvd, Suite 420, Pensacola, FL 32504 | (850) 290-4576 (AHCA); alt. (850) 484-8800 (NPI) | Nathan Silverman – Administrator (AHCA); Devin Larsen – CEO (NPI official); officers Dennis Smythe, Jason Foland |
+| 20 | C | White-Wilson Medical Center (Kain Capital) | PE-owned multispecialty physician group (office vein procedures; 32% owner of Emerald Coast Surgery Center) | 999 Mar Walt Dr, Fort Walton Beach, FL 32547 | (850) 863-8269 (NPI, Dr. Dali) | Brad Logan – CEO (news, 2026); Dr. John Dali – General Surgeon (office vein work) |
 
 ## Facility details
 
@@ -125,51 +122,7 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 
 ---
 
-### 7. Cardiovascular Surgical Institute of Northwest Florida (Econfina Cardiology Group) – Bay edge
-
-- **Tier:** A – Independent vascular / IR / OBL (best fit)
-- **Address:** 625 W Baldwin Rd, Suite D, Panama City, FL 32405 (Bay County)
-- **Phone:** (850) 820-7900 (NPI); AHCA lists (919) 329-2882; practice (850) 769-0329
-- **Website:** Not confirmed
-- **Contact:** Kimberley McIllwain – Administrator (AHCA/NPI); Dr. Amir Haghighat – CEO, Econfina Cardiology Group (AHCA officer); owners Drs. Ajay Mhatre, Ross Melvin, Samir Patel, Timothy McShurley (9% each shown)
-- **Email:** Not public – call office
-- **Specialties:** Interventional cardiology, peripheral vascular, electrophysiology, vascular surgery
-- **Chain:** Compass Surgical Partners (development/management partner)
-- **Notes:** Bay County – outside the three core counties, added because tier A is thin. Licensed 12/15/2025 (AHCA lic 1561). Opened with Compass Surgical Partners as development partner; described as the only outpatient cath lab within 100 miles (Becker's). Only 36% ownership shown on AHCA – check Compass's stake. New centre: supply contracts may still be open. Dr. Mhatre and Dr. Melvin also billed office vein work in 2024.
-- **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=512630 (AHCA ASC lic 1561, LICENSED); npiregistry.cms.hhs.gov (NPI 1063131712) – Cardiovascular Surgical Institute of NW Florida LLC; npiregistry.cms.hhs.gov (NPI 1609801257) – Econfina Cardiology Group PA; beckersasc.com/cardiology/cardiovascular-asc-opens-in-florida/; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPIs 1235227133, 1871856492)
-
----
-
-### 8. Vascular Associates, LLC (Dr. Frederick Shuler) – Bay edge
-
-- **Tier:** A – Independent vascular / IR / OBL (best fit)
-- **Address:** 1836 Florida Ave, Panama City, FL 32405 (Bay County)
-- **Phone:** (850) 872-8510 (NPI)
-- **Website:** Not confirmed
-- **Contact:** Dr. Frederick Shuler, MD – Vascular Surgeon; Kathryn Anderson – Practice Administrator (NPI official)
-- **Email:** Not public – call office
-- **Specialties:** Vein ablation (RF), venous disease
-- **Notes:** Bay County edge. Highest office vein volume in the Panhandle in 2024: 36471 406 and 36475 315 (Shuler), plus 36471 429 billed by PA Natasha Gray at the same address. Vein only. Practice NPI last updated 2016: verify still operating under this name.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1821129313) – Vascular Associates LLC; npiregistry.cms.hhs.gov (NPI 1215919220) – Frederick Shuler MD; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPIs 1215919220, 1457710949)
-
----
-
-### 9. Advanced Vascular Institute, LLC – Bay edge (STATUS UNCERTAIN)
-
-- **Tier:** A – Independent vascular / IR / OBL (best fit)
-- **Address:** 2401 State Ave, Suite 100, Panama City, FL 32405 (Bay County)
-- **Phone:** (502) 262-5980 (NPI – Louisville number)
-- **Website:** Not found
-- **Contact:** Dr. Ahmed Farag – CMO (NPI official)
-- **Email:** Not public – call
-- **Specialties:** Embolization (37242 – likely genicular/prostate/hemorrhoid), IR
-- **Chain:** Unknown (out-of-state phone) – verify
-- **Notes:** STATUS UNCERTAIN: 2024 Medicare shows 145 office arterial embolizations (37242) by Dr. Farag here, but his individual NPI moved to Miami (12/2025). The Kentucky phone suggests an out-of-state operator (possibly a multi-site embolization group). Confirm whether the site still operates and who owns it.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1700640802) – Advanced Vascular Institute LLC; npiregistry.cms.hhs.gov (NPI 1659722361) – Ahmed Farag MD; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1659722361, 37242 POS=O)
-
----
-
-### 10. Northwest Florida Surgical Center
+### 7. Northwest Florida Surgical Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 4600 N Davis Hwy, Pensacola, FL 32503
@@ -183,7 +136,7 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 
 ---
 
-### 11. Cornerstone Surgicare
+### 8. Cornerstone Surgicare
 
 - **Tier:** B – Independent ASC
 - **Address:** 511 Hewitt St, Pensacola, FL 32503
@@ -197,7 +150,7 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 
 ---
 
-### 12. The Surgery Center at Woodlands (Woodlands Medical Specialists)
+### 9. The Surgery Center at Woodlands (Woodlands Medical Specialists)
 
 - **Tier:** B – Independent ASC
 - **Address:** 4724 N Davis Hwy, Suite 301, Pensacola, FL 32503
@@ -211,7 +164,7 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 
 ---
 
-### 13. Panhandle Outpatient Surgery Center
+### 10. Panhandle Outpatient Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 1502 Creighton Rd, Suite C, Pensacola, FL 32504
@@ -226,7 +179,7 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 
 ---
 
-### 14. The Endoscopy Center of Pensacola
+### 11. The Endoscopy Center of Pensacola
 
 - **Tier:** B – Independent ASC
 - **Address:** 4810 N Davis Hwy, Pensacola, FL 32503
@@ -241,7 +194,7 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 
 ---
 
-### 15. Medical Center Clinic Ambulatory Surgical Center (West Florida Medical Center Clinic, PA)
+### 12. Medical Center Clinic Ambulatory Surgical Center (West Florida Medical Center Clinic, PA)
 
 - **Tier:** B – Independent ASC
 - **Address:** 8333 N Davis Hwy, Pensacola, FL 32514
@@ -255,7 +208,7 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 
 ---
 
-### 16. Surgical Specialists ASC
+### 13. Surgical Specialists ASC
 
 - **Tier:** B – Independent ASC
 - **Address:** 1034 Mar Walt Dr, Suite 300, Fort Walton Beach, FL 32547
@@ -270,7 +223,7 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 
 ---
 
-### 17. Eye MD of Niceville Surgery
+### 14. Eye MD of Niceville Surgery
 
 - **Tier:** B – Independent ASC
 - **Address:** 1480 Hickory St, Suite 106, Niceville, FL 32578
@@ -284,7 +237,7 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 
 ---
 
-### 18. Azura Surgery Center Renalus Pensacola + Fresenius Vascular Care / Lifeline sites
+### 15. Azura Surgery Center Renalus Pensacola + Fresenius Vascular Care / Lifeline sites
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1619 Creighton Rd, Suite 2, Pensacola, FL 32504 (ASC); Fresenius Vascular Care Pensacola NPIs also at 151 and 221 E Redstone Ave, Crestview 32539; Lifeline entities at 1851 N 9th Ave Ste B, Pensacola and 4585 E Hwy 20 Ste 125, Niceville
@@ -299,7 +252,7 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 
 ---
 
-### 19. SCA Health ASCs – Summit Surgery Center (Pensacola) and Emerald Coast Surgery Center (Fort Walton Beach)
+### 16. SCA Health ASCs – Summit Surgery Center (Pensacola) and Emerald Coast Surgery Center (Fort Walton Beach)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Summit SC: 1890 Summit Blvd, Ste 210, Pensacola 32503; Emerald Coast SC: 995 NW Mar Walt Dr, Fort Walton Beach 32547
@@ -314,7 +267,7 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 
 ---
 
-### 20. Destin Surgery Center (USPI)
+### 17. Destin Surgery Center (USPI)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1225 Airport Rd, Destin, FL 32541
@@ -329,7 +282,7 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 
 ---
 
-### 21. Clearway Pain Solutions – Clearway Surgery Center (Pensacola) and Clearway Surgery Center of Crestview
+### 18. Clearway Pain Solutions – Clearway Surgery Center (Pensacola) and Clearway Surgery Center of Crestview
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 5102 N Davis Hwy, Pensacola, FL 32503; 180 E Redstone Ave, Ste A, Crestview, FL 32539
@@ -344,7 +297,7 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 
 ---
 
-### 22. Interventional Rehabilitation Center
+### 19. Interventional Rehabilitation Center
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1549 Airport Blvd, Suite 420, Pensacola, FL 32504
@@ -359,7 +312,7 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 
 ---
 
-### 23. White-Wilson Medical Center (Kain Capital)
+### 20. White-Wilson Medical Center (Kain Capital)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 999 Mar Walt Dr, Fort Walton Beach, FL 32547

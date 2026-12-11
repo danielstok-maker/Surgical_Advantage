@@ -16,14 +16,23 @@ Owned by the **FL state chat**. Only that chat edits this folder (helpers write 
 | Space Coast | `space-coast` | Done | 34 (A 13 · B 14 · C 7), 2026-12-11. Brevard + Indian River edge (rows labelled). All 28 licensed ASCs reviewed via AHCA ownership; NPI; 2024 Medicare billing for office procedures. |
 | Gainesville/Ocala | `gainesville-ocala` | Done | 36 (A 15 · B 13 · C 8), 2026-12-11. Alachua, Marion + Sumter (The Villages) and Citrus (Alachua thin). All 35 licensed ASCs via AHCA ownership; NPI; 2024 Medicare office billing. Tier A strong for ~8, rest small vein offices. |
 | Tallahassee | `tallahassee` | Done | 13 (A 3 · B 4 · C 6), 2026-12-11. Leon (Gadsden, Wakulla, Jefferson checked: no ASCs or relevant providers). All 11 licensed ASCs via AHCA ownership. Thin: TMH and HCA employ most vascular/cardiology physicians. |
-| Pensacola | `pensacola` | Done | 23 (A 9 · B 8 · C 6), 2026-12-11. Escambia, Santa Rosa, Okaloosa + Bay (Panama City) edge rows labelled. All 18 licensed core-county ASCs via AHCA ownership; Walton has none. Bay County ASCs noted for a possible Panama City search. |
+| Pensacola | `pensacola` | Done | 20 (A 6 · B 8 · C 6), 2026-12-11. Escambia, Santa Rosa, Okaloosa. All 18 licensed core-county ASCs via AHCA ownership; Walton has none. The 3 Bay County edge rows moved to Panama City 2026-12-11. |
 | Charlotte County | `charlotte` | Done | 18 (A 12 · B 1 · C 5), reviewed 2026-12-11. Charlotte + Englewood. All 6 licensed ASCs via AHCA ownership; NPI; 2024 Medicare office billing; CMS reassignment for independence. Thin: one independent ASC; 7 of 12 tier A are cardiology offices without an office lab. No practice websites found. |
-| Panama City / Bay County | `panama-city` | Not started | Helper stopped before producing anything. The 3 Bay edge rows (CSI of NW Florida, Vascular Associates/Shuler, Advanced Vascular Institute) are still in Pensacola; move them here when this area is done. |
+| Panama City / Bay County | `panama-city` | Done | 9 (A 4 · B 1 · C 4), reviewed 2026-12-11. Bay (Gulf, Washington, Jackson, Calhoun checked: no ASCs, no office vascular billing). All 7 Bay Medicare ASCs reviewed (Coastal Tides left out as TMH-owned). Thin; includes the 3 rows moved from Pensacola. |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search FL <folder>`.
 
-All 11 original FL areas done 2026-12-11: 364 prospects (A 124 · B 130 · C 110). Follow-ups: Charlotte County done (18); Panama City/Bay County next.
+All 11 original FL areas done 2026-12-11: 364 prospects (A 124 · B 130 · C 110). Follow-ups done: Charlotte County (18), Panama City/Bay County (9; Pensacola down to 20). FL total 388 (A 137 · B 132 · C 119).
+
+### Panama City / Bay County: top leads
+1. Cardiovascular Surgical Institute of NW Florida / Econfina Cardiology Group (625 W Baldwin Rd): cardiology ASC with two cath labs, licensed 12/2025, Medicare 1/2026; Compass Surgical Partners development partner; only 36% ownership shown (check Compass stake).
+2. Southern Vascular of Panama City (Dr. Ashish Gupta, 1399 Jenks Ave #12): independent solo; only Bay office with 2024 PAD work (atherectomy, VenaSeal).
+3. Vascular Associates (Dr. Frederick Shuler, 1836 Florida Ave): ~1,180 office ablations 2024, but now bills through North Florida Surgeons, PA (owner type unknown).
+4. Advanced Vascular Institute (Dr. Ahmed Farag): 145 office embolizations 2024; STATUS UNCERTAIN (NPI moved to Miami, Louisville phone).
+Only tier B: Surgical Center for Excellence (72% held by two unidentified companies; verify not a chain).
+
+Doubtful: Southern Vascular three phones / up to five sites; SCA link for Northwest Florida Surgery Center and AmSurg link for NW Florida Gastroenterology Center inferred from holding names/addresses; Coastal Tides TMH 51% from the Pensacola search only.
 
 ### Charlotte County: top leads
 1. Dr. Thomas Kartis Jr. (2327 Aaron St, Port Charlotte; (941) 235-4400): solo vascular/CT surgeon with the strongest office endovascular billing in the county (2024: tibial/fem-pop stents, iliac/venous stents, IVUS in office).
@@ -272,3 +281,9 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 **From Charlotte County (2026-12-11):**
 - No new chains. Chains seen again: **USPI (Tenet)** (Charlotte Surgery Center 100% top / NSCH 50%; Murdock ASC, NSCH 51%), **Eye Health America** (St. Lucy's Eye SC, 100%, now 4 FL areas), **Water's Edge Dermatology** (AQUA Vein Center Port Charlotte: now 2 FL areas), Millennium Physician Group / Mosaic Health (Charlotte Heart and Vascular Institute; now 2 FL areas). Millennium is not a bold entry in chains.md (it sits in the "Other SW Florida platforms" row): rows use "Millennium Physician Group / Mosaic Health"; main may want to give it its own bold row.
 - Left out: Gulf Pointe Surgery Center (HCA: Surgicare of Port Charlotte 60%), HCA Fawcett, AdventHealth Port Charlotte, ShorePoint Punta Gorda.
+
+**From Panama City / Bay County (2026-12-11):**
+- New group to log: **North Florida Surgeons, PA** (CEO John Berlin, Jacksonville HQ; ~400 clinicians, 41 NPI sites, mostly ortho, across the Panhandle, Tallahassee, Daytona, Jacksonville). Dr. Shuler's Vascular Associates now bills through it; kept tier A with it in `chain` until ownership (physician / PE / hospital) is known.
+- Chains seen again: **SCA Health (Optum / UnitedHealth)** (Panama City SC, SVHS-SCA JV 55%; Northwest Florida SC, Nationwide Northwest Holdings 51%, likely SCA), **AmSurg** (NW Florida Gastroenterology Center, WRCC Gastro 51%, Nashville AmSurg address), **EyeSouth Partners** (The Laser and Surgery Center), **Compass Surgical Partners** (CSI NW Florida, moved from Pensacola). Possible: Advanced Vascular Institute may be an out-of-state embolization operator (Dr. Farag bills through Arthritis Relief Centers PLLC, Galleria Pain Physicians).
+- Moved, not duplicated: the 3 Bay rows left Pensacola (now 20 rows) for Panama City.
+- Left out: Coastal Tides SC (TMH 51%), Mullis Eye Institute ASC (closed 2019), Ascension Sacred Heart and HCA Gulf Coast employed physicians.
