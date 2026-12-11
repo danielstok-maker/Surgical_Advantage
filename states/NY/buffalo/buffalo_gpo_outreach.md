@@ -88,11 +88,11 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 6337 Transit Rd, Depew, NY 14043 (NPI city Lancaster; a sister NPI 'Buffalo Vascular Center' uses 6335 Transit Rd); also 100 High St, Buffalo, NY 14203
 - **Phone:** (716) 852-1977 (alt. (716) 859-1062 on the Buffalo Vascular Center NPI)
-- **Website:** viabuf.com (per WGRZ segment)
+- **Website:** viabuf.com
 - **Contact:** Dr. Azher Iqbal, MD – President (NPI authorized official), vascular & interventional radiologist
 - **Email:** Not public – call the office
 - **Specialties:** PAD diagnosis and endovascular therapy, uterine fibroid and pelvic congestion embolization, genicular (knee) embolization, varicose veins, vertebral augmentation
-- **Notes:** Opened its outpatient angiography suite on Transit Rd in Sept 2016 (local TV profile). 2024 Medicare claims coded office setting show 37229 (atherectomy, 15) and 75710 (17) under Dr. Iqbal, but billed at the 100 High St (Buffalo General) address, so whether the Transit Rd suite still runs is unclear. Practice NPI last updated 2017. Verify by phone before any outreach.
+- **Notes:** Opened its outpatient angiography suite on Transit Rd in Sept 2016 (local TV profile). 2024 Medicare claims coded office setting show 37229 (atherectomy, 15) and 75710 (17) under Dr. Iqbal, but billed at the 100 High St (Buffalo General) address, so whether the Transit Rd suite still runs is unclear. Practice NPI last updated 2017. Verify by phone before any outreach. Website cited in a WGRZ segment; not confirmed – verify.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1881735496; Vascular Interventional Services / Buffalo Vascular Center NPI 1851739601; Iqbal NPI 1467476291); CMS Medicare Physician & Other Practitioners by provider & service, 2024 (data.cms.gov), place of service O; mtec-sc.org/life-sciences/buffalo-vascular-care; wgrz.com/article/entertainment/television/programs/wny-living/june-30-buffalo-vascular-care/71-568259886 (search snippet); doctor.webmd.com/practice/vascular-interventional-associates-35c98f37-93b8-42b2-a068-096d74cdc4e6
 
 ---
