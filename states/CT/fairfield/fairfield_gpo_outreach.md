@@ -1,4 +1,4 @@
-# Fairfield County, CT GPO outreach: 32 prospects
+# Fairfield County, CT GPO outreach: 31 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -42,10 +42,9 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 | 26 | C | Wilton Surgery Center | Multi-specialty ASC (Medicare-certified) | 195 Danbury Rd, Wilton, CT 06897 | (203) 563-9470 | Jeffrey Snodgrass – President (NPI) |
 | 27 | C | Diagnostic Endoscopy Center (Diagnostic Endoscopy, LLC) | GI / endoscopy ASC (4 rooms, Medicare-certified) | 778 Long Ridge Rd, Suite 2, Stamford, CT 06902 | (203) 322-2400 (NPI); alt. (203) 428-4643 | Jeffrey Snodgrass – President (NPI, updated Nov 2026) |
 | 28 | C | Norwalk Surgery Center, LLC | Multi-specialty ASC (Medicare-certified) | 40 Cross St, Suite 120, Norwalk, CT 06851 | (203) 546-3377 (NPI, 2011) | Administrator (not public); Paul Protomastro – Board Member (NPI, 2011) |
-| 29 | C | Orthopaedic & Neurosurgery Center of Greenwich, LLC | Ortho/neuro ASC (4 ORs, Medicare-certified) in Greenwich Hospital's Helmsley ASC building | 55 Holly Hill Ln, Greenwich, CT 06830 | (203) 863-3770 | Eugene Colucci – CFO (NPI, 2017) |
-| 30 | C | Northeast Medical Group Gastroenterology – Trumbull endoscopy ASC (NEMG Gastroenterology, LLC) | GI / endoscopy ASC (Medicare-certified) | 888 White Plains Rd, Suite 210, Trumbull, CT 06611 | (203) 268-1193 | Dr. Edwin Levine – Medical Director (NPI) |
-| 31 | C | New Vision Cataract Center, LLC | Ophthalmic ASC (2 ORs + laser suite, Medicare-certified) | 605 West Ave, Norwalk, CT 06850 | (203) 853-1110 | Dr. Leslie Doctor, MD – Medical Director (directory); Sarah Malaniak – NPI authorized official |
-| 32 | C | ReFocus Eye Surgery Center – Stamford (Refocus Surgical Services, LLC) | Ophthalmic ASC | 2046 W Main St, Stamford, CT 06902 | (203) 635-2097 | Jeffrey Rinkov – CEO (NPI) |
+| 29 | C | Northeast Medical Group Gastroenterology – Trumbull endoscopy ASC (NEMG Gastroenterology, LLC) | GI / endoscopy ASC (Medicare-certified) | 888 White Plains Rd, Suite 210, Trumbull, CT 06611 | (203) 268-1193 | Dr. Edwin Levine – Medical Director (NPI) |
+| 30 | C | New Vision Cataract Center, LLC | Ophthalmic ASC (2 ORs + laser suite, Medicare-certified) | 605 West Ave, Norwalk, CT 06850 | (203) 853-1110 | Dr. Leslie Doctor, MD – Medical Director (directory); Sarah Malaniak – NPI authorized official |
+| 31 | C | ReFocus Eye Surgery Center – Stamford (Refocus Surgical Services, LLC) | Ophthalmic ASC | 2046 W Main St, Stamford, CT 06902 | (203) 635-2097 | Jeffrey Rinkov – CEO (NPI) |
 
 ## Facility details
 
@@ -86,8 +85,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Contact:** Dr. Paul J. Gagne, MD – Founder / lead physician; also Chief of Clinical Operations & Research, Mangrove Management Partners
 - **Email:** Not public – call office
 - **Specialties:** Office-based vascular procedures, vein, DVT (clinical trials site)
-- **Chain:** The Vascular Care Group / Mangrove Management Partners (vascular MSO; CT, MA, ME)
-- **Notes:** Opened 2021 as an in-office vascular facility. Part of The Vascular Care Group (calls itself the largest independent group of vascular specialists in the US), managed by Mangrove Management Partners (Wells Fargo-led Series B). Kept tier A as physician group with a management partner – state chat may prefer C; worth one pitch to Mangrove covering all TVCG sites. Dr. Benjamin Chandler (NPI 1538051636, 871 Ethan Allen Hwy Ste 102, Ridgefield, (203) 309-6283) appears to practice at the Ridgefield site – verify. Website is The Vascular Care Group's Darien page (same address and phone).
+- **Chain:** The Vascular Care Group / Mangrove Management Partners
+- **Notes:** Opened 2021 as an in-office vascular facility. Part of The Vascular Care Group (calls itself the largest independent group of vascular specialists in the US), managed by Mangrove Management Partners (Wells Fargo-led Series B). Kept tier A as physician group with a management partner – state chat may prefer C; worth one pitch to Mangrove covering all TVCG sites. Dr. Benjamin Chandler (NPI 1538051636, 871 Ethan Allen Hwy Ste 102, Ridgefield, (203) 309-6283) appears to practice at the Ridgefield site – verify. Website is The Vascular Care Group's Darien page (same address and phone). Chain detail (moved from chain field 2026-12-11): The Vascular Care Group / Mangrove Management Partners (vascular MSO; CT, MA, ME).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1649943424); businesswire.com/news/home/20210920005107/en; businesswire.com/news/home/20240125875620/en; businesswire.com/news/home/20251110730503/en; pressreader.com Greenwich Time 2021-10-10; doctor.webmd.com (Vascular Care Connecticut, Ridgefield)
 
 ---
@@ -171,8 +170,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Contact:** Kenneth Rosenquest – COO (NPI authorized official)
 - **Email:** Not public – call center
 - **Specialties:** Sports medicine, joint, hand, foot & ankle
-- **Chain:** Surgery Partners (via National Surgical Hospitals stake, 2014) – verify
-- **Notes:** Developed by Orthopaedic Specialty Group (1999). National Surgical Hospitals bought a stake in 2014 (NSH is now part of Surgery Partners – chain already logged). Same COO is listed for Southwest CT Surgery Center (Hartford HealthCare JV), so ownership may have changed – verify; move to C if a chain/hospital controls it. CT DPH license 000353, active to 09/30/2028; 3 ORs.
+- **Chain:** Surgery Partners
+- **Notes:** Developed by Orthopaedic Specialty Group (1999). National Surgical Hospitals bought a stake in 2014 (NSH is now part of Surgery Partners – chain already logged). Same COO is listed for Southwest CT Surgery Center (Hartford HealthCare JV), so ownership may have changed – verify; move to C if a chain/hospital controls it. CT DPH license 000353, active to 09/30/2028; 3 ORs. Chain detail (moved from chain field 2026-12-11): Surgery Partners (via National Surgical Hospitals stake, 2014) – verify.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1881804508); data.cms.gov ASC Quality Measures (07C0001024); beckersasc.com – National Surgical Hospitals acquires ownership stake in The Fairfield Surgery Center; beckersasc.com – Orthopaedic Specialty Group opens Connecticut facility with ASC; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
@@ -242,8 +241,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Contact:** Administrator (not public); Stephanie Lee – Credentialing Manager (NPI authorized official)
 - **Email:** Not public – call center
 - **Specialties:** Bariatric (sleeve, band), general surgery
-- **Chain:** New York Bariatric Group (physician group, Roslyn Heights NY)
-- **Notes:** Owned by New York Bariatric Group, a multi-site physician practice (Long Island HQ) – physician-owned, so tier B; one pitch to NYBG could also cover its NY sites (check NY area lists). CT DPH license 000379, effective 08/31/2023. Narrow specialty mix (staplers, trocars, packs).
+- **Chain:** New York Bariatric Group
+- **Notes:** Owned by New York Bariatric Group, a multi-site physician practice (Long Island HQ) – physician-owned, so tier B; one pitch to NYBG could also cover its NY sites (check NY area lists). CT DPH license 000379, effective 08/31/2023. Narrow specialty mix (staplers, trocars, packs). Chain detail (moved from chain field 2026-12-11): New York Bariatric Group (physician group, Roslyn Heights NY).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1588309629); elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024); bariatric.stopobesityforlife.com/the-practice/ambulatory-surgery-center
 
 ---
@@ -327,8 +326,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Contact:** Karen Vulcano – Chief Administrative Officer (NPI)
 - **Email:** Not public – corporate
 - **Specialties:** Ortho, podiatry, ENT, GI, general, pain, plastics, urology
-- **Chain:** SCA Health (Surgical Care Affiliates / Optum)
-- **Notes:** Majority stake sold to SCA (via Merritt Healthcare). SCA is a NEW chain for chains.md. CT DPH license 000354, active; licensed address 1281 E Main St, Stamford.
+- **Chain:** SCA Health (Optum / UnitedHealth)
+- **Notes:** Majority stake sold to SCA (via Merritt Healthcare). SCA is a NEW chain for chains.md. CT DPH license 000354, active; licensed address 1281 E Main St, Stamford. Chain detail (moved from chain field 2026-12-11): SCA Health (Surgical Care Affiliates / Optum).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1316317134); data.cms.gov ASC Quality Measures; beckersasc.com – Independent Connecticut ASCs sell majority stakes to SCA; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
@@ -341,8 +340,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Website:** surgicalcenterridgefield.com
 - **Contact:** Karen Vulcano – Chief Administrative Officer (NPI)
 - **Email:** Not public – corporate
-- **Chain:** SCA Health (Surgical Care Affiliates / Optum); Danbury Hospital (Nuvance) affiliate
-- **Notes:** SCA Danbury Surgical Center, LLC held 51% (2008 CON); originally a Danbury Health System affiliate. CT DPH license 000380, effective 05/24/2024.
+- **Chain:** SCA Health (Optum / UnitedHealth); Northwell Health
+- **Notes:** SCA Danbury Surgical Center, LLC held 51% (2008 CON); originally a Danbury Health System affiliate. CT DPH license 000380, effective 05/24/2024. Chain detail (moved from chain field 2026-12-11): SCA Health (Surgical Care Affiliates / Optum); Danbury Hospital (Nuvance) affiliate.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1558327338); portal.ct.gov OHCA CON decision 07-31072; turquoise.health (SCA Health affiliation); elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
@@ -355,8 +354,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Website:** wcosc.org
 - **Contact:** Richard Searles – Member/Manager (NPI, 2014)
 - **Email:** Not public – corporate
-- **Chain:** SCA Health (Surgical Care Affiliates / Optum)
-- **Notes:** SCA-Western Connecticut took a 60% controlling interest (2017 CON); 14 physician partners. CT DPH license 000342, active; 4 ORs.
+- **Chain:** SCA Health (Optum / UnitedHealth)
+- **Notes:** SCA-Western Connecticut took a 60% controlling interest (2017 CON); 14 physician partners. CT DPH license 000342, active; 4 ORs. Chain detail (moved from chain field 2026-12-11): SCA Health (Surgical Care Affiliates / Optum).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1720227945); portal.ct.gov OHCA CON 17-32176; hartfordbusiness.com – Optum's SCA invests in Western CT Orthopedic Surgery Center; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
@@ -369,8 +368,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Website:** hartfordhealthcare.org/services/digestive-health-institute/locations/location-detail?id=a1P5b00000a2tRIEAY
 - **Contact:** Charles Wallace – Administrator (NPI, 2015)
 - **Email:** Not public – corporate
-- **Chain:** SCA Health (majority via SCA-Main Street, LLC); Hartford HealthCare seeking board control (2025–26 CON)
-- **Notes:** Hospital-system involvement pending; either way not independent. CT DPH license 000340, active; 2 ORs.
+- **Chain:** SCA Health (Optum / UnitedHealth); Hartford HealthCare
+- **Notes:** Hospital-system involvement pending; either way not independent. CT DPH license 000340, active; 2 ORs. Chain detail (moved from chain field 2026-12-11): SCA Health (majority via SCA-Main Street, LLC); Hartford HealthCare seeking board control (2025–26 CON).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1023113701); portal.ct.gov OHCA determination 16-32128; cthosp.org daily news clip 2026-03-02; beckersasc.com – SCA partners with Surgical Center of Connecticut; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
@@ -383,8 +382,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Website:** hartfordhealthcare.org/services/digestive-health-institute/locations/location-detail?id=a1P5b00000a2tRlEAI
 - **Contact:** Faith Kycia – Chief Administrative Officer (NPI)
 - **Email:** Not public – corporate
-- **Chain:** Hartford HealthCare (70.59%); earlier SCA management
-- **Notes:** Hospital-system majority owned – no facility fees allowed under OHS settlement. CT DPH license 000337, active to 12/31/2026; 4 ORs.
+- **Chain:** Hartford HealthCare
+- **Notes:** Hospital-system majority owned – no facility fees allowed under OHS settlement. CT DPH license 000337, active to 12/31/2026; 4 ORs. Chain detail (moved from chain field 2026-12-11): Hartford HealthCare (70.59%); earlier SCA management.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1487610390); beckersasc.com – Connecticut health system acquires 2 ASCs, can't charge facility fees; portal.ct.gov OHCA CON 17-32176; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
@@ -397,8 +396,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Website:** csasurgery.com/partnered-centers/southwest-connecticut-surgery-center/
 - **Contact:** Kenneth Rosenquest – COO (NPI)
 - **Email:** Not public – corporate
-- **Chain:** Hartford HealthCare JV; Constitution Surgery Alliance (CSA) partnered center
-- **Notes:** JV of Hartford HealthCare, OrthoConnecticut, Connecticut Orthopaedics and independent physicians. CSA is a NEW chain for chains.md. CT DPH license 000373, licensee SCSC Holdings and HHC Surgery Center Holdings.
+- **Chain:** Hartford HealthCare; Constitution Surgery Alliance (CSA)
+- **Notes:** JV of Hartford HealthCare, OrthoConnecticut, Connecticut Orthopaedics and independent physicians. CSA is a NEW chain for chains.md. CT DPH license 000373, licensee SCSC Holdings and HHC Surgery Center Holdings. Chain detail (moved from chain field 2026-12-11): Hartford HealthCare JV; Constitution Surgery Alliance (CSA) partnered center.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1467057372); csasurgery.com/partnered-centers/southwest-connecticut-surgery-center (via search); data.cms.gov ASC Quality Measures; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
@@ -411,8 +410,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Website:** wiltonsurgerycenter.com
 - **Contact:** Jeffrey Snodgrass – President (NPI)
 - **Email:** Not public – corporate
-- **Chain:** AmSurg (Stamford Health held a stake per 2008 CON)
-- **Notes:** Chain already logged. 2025 CHA notice lists it among AmSurg centers affected by the AmSurg/Ascension ownership change. CT DPH license 000289, active.
+- **Chain:** AmSurg
+- **Notes:** Chain already logged. 2025 CHA notice lists it among AmSurg centers affected by the AmSurg/Ascension ownership change. CT DPH license 000289, active. Chain detail (moved from chain field 2026-12-11): AmSurg (Stamford Health held a stake per 2008 CON).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1972532539); cthosp.org daily news clip 2025-08-13; portal.ct.gov OHCA CON 07-30994; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
@@ -425,8 +424,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Website:** diagnosticendoscopy.com
 - **Contact:** Jeffrey Snodgrass – President (NPI, updated Nov 2026)
 - **Email:** Not public – corporate
-- **Chain:** Likely AmSurg – verify
-- **Notes:** Same NPI authorized official as AmSurg's Wilton Surgery Center, so probably AmSurg-affiliated (chain already logged) – verify; move to B if independent. Connecticut GI Stamford shares the building. CT DPH license 000301, active; 3 procedure rooms.
+- **Chain:** AmSurg
+- **Notes:** Same NPI authorized official as AmSurg's Wilton Surgery Center, so probably AmSurg-affiliated (chain already logged) – verify; move to B if independent. Connecticut GI Stamford shares the building. CT DPH license 000301, active; 3 procedure rooms. Chain detail (moved from chain field 2026-12-11): Likely AmSurg – verify.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1689669418); data.cms.gov ASC Quality Measures; doctor.webmd.com (Diagnostic Endoscopy Center LLC); elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
@@ -439,27 +438,13 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Website:** norwalksurgerycenter.com
 - **Contact:** Administrator (not public); Paul Protomastro – Board Member (NPI, 2011)
 - **Email:** Not public – call center
-- **Chain:** SCA (historic owner) / Norwalk Hospital – verify
-- **Notes:** 2005 CON: wholly owned SCA subsidiary, with Norwalk Hospital proposing to acquire it as an off-site OPD. Current owner not confirmed – verify; reclassify if independent. CT DPH license 000335, active to 06/30/2027. Center's own site (2026-12) describes it as a joint venture of Norwalk Hospital (now Northwell Health) and physicians.
+- **Chain:** Northwell Health
+- **Notes:** 2005 CON: wholly owned SCA subsidiary, with Norwalk Hospital proposing to acquire it as an off-site OPD. Current owner not confirmed – verify; reclassify if independent. CT DPH license 000335, active to 06/30/2027. Center's own site (2026-12) describes it as a joint venture of Norwalk Hospital (now Northwell Health) and physicians. Chain detail (moved from chain field 2026-12-11): SCA (historic owner) / Norwalk Hospital – verify.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1164732426); portal.ct.gov OHCA CON 05-30439; data.cms.gov ASC Quality Measures; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
 
-### 29. Orthopaedic & Neurosurgery Center of Greenwich, LLC
-
-- **Tier:** C – Chain / corporate (pitch corporate)
-- **Address:** 55 Holly Hill Ln, Greenwich, CT 06830
-- **Phone:** (203) 863-3770
-- **Website:** greenwichhospital.org/services/surgery
-- **Contact:** Eugene Colucci – CFO (NPI, 2017)
-- **Email:** Not public – corporate
-- **Chain:** Greenwich Hospital (Yale New Haven Health) joint venture
-- **Notes:** Hospital JV with Orthopaedic & Neurosurgery Specialists. STATUS UNCERTAIN (website backfill 2026-12-11): CT business registry (via OpenCorporates) shows the LLC dissolved 2018-05-31, and it is not on the DPH licence roster. The ASC at 55 Holly Hill Ln is Greenwich Hospital's Helmsley Ambulatory Surgical Center (hospital dept.). Probably drop this row.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1326356320); westfaironline.com/?p=38046; carelistings.com (Orthopaedic & Neurosurgery Center of Greenwich); opencorporates.com/companies/us_ct/1015778
-
----
-
-### 30. Northeast Medical Group Gastroenterology – Trumbull endoscopy ASC (NEMG Gastroenterology, LLC)
+### 29. Northeast Medical Group Gastroenterology – Trumbull endoscopy ASC (NEMG Gastroenterology, LLC)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 888 White Plains Rd, Suite 210, Trumbull, CT 06611
@@ -467,13 +452,13 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Website:** ynhhs.org/locations/trumbull-888-white-plains-road-suite-210.aspx
 - **Contact:** Dr. Edwin Levine – Medical Director (NPI)
 - **Email:** Not public – health-system supply chain
-- **Chain:** Yale New Haven Health (Northeast Medical Group)
-- **Notes:** Hospital-system owned. CT DPH license Fairfield County Endoscopy Center, 000347, active.
+- **Chain:** Yale New Haven Health
+- **Notes:** Hospital-system owned. CT DPH license Fairfield County Endoscopy Center, 000347, active. Chain detail (moved from chain field 2026-12-11): Yale New Haven Health (Northeast Medical Group).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1558748996); data.cms.gov ASC Quality Measures (listed as Northeast Medical Group, Trumbull); elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
 
-### 31. New Vision Cataract Center, LLC
+### 30. New Vision Cataract Center, LLC
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 605 West Ave, Norwalk, CT 06850
@@ -487,7 +472,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 
 ---
 
-### 32. ReFocus Eye Surgery Center – Stamford (Refocus Surgical Services, LLC)
+### 31. ReFocus Eye Surgery Center – Stamford (Refocus Surgical Services, LLC)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2046 W Main St, Stamford, CT 06902
@@ -495,8 +480,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Website:** stamford.refocuseyedoctors.com
 - **Contact:** Jeffrey Rinkov – CEO (NPI)
 - **Email:** Not public – corporate
-- **Chain:** ReFocus Eye Health (PE-backed ophthalmology MSO, HQ Stamford)
-- **Notes:** NEW chain. HQ in Stamford, so a corporate pitch could happen locally. Website is ReFocus's Stamford / Greenwich Ophthalmology Associates site (2046 W Main St).
+- **Chain:** ReFocus Eye Health
+- **Notes:** NEW chain. HQ in Stamford, so a corporate pitch could happen locally. Website is ReFocus's Stamford / Greenwich Ophthalmology Associates site (2046 W Main St). Chain detail (moved from chain field 2026-12-11): ReFocus Eye Health (PE-backed ophthalmology MSO, HQ Stamford).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1316783608); invisionmag.com – ReFocus Eye Health affiliation with Greenwich Ophthalmology Associates; cbinsights.com/company/refocus-eye-health
 
 ---

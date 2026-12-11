@@ -6,10 +6,10 @@ Owned by the **CT state chat**. Only that chat edits this folder (helpers write 
 
 | Area | Folder | Status | Notes |
 |---|---|---|---|
-| Fairfield County | `fairfield` | Done | 32: 7 A, 7 B, 18 C (2026-12-11). Prospect list only. |
+| Fairfield County | `fairfield` | Done | 31: 7 A, 7 B, 17 C (2026-12-11; Greenwich ortho/neuro ASC row removed in flags pass). Prospect list only. |
 | New Haven County | `new-haven` | Done | 25: 6 A, 8 B, 11 C (2026-12-11; CT Eye Surgery Center South B→C in websites backfill). Prospect list only. |
 | Hartford County | `hartford` | Done | 22: 2 A, 6 B, 14 C (2026-12-11). Prospect list only. Thin for tier A. |
-| Middlesex County | `middlesex` | Done | 5: 0 A, 1 B, 4 C (2026-12-11). No independent vascular/IR/cardiology lab based here. |
+| Middlesex County | `middlesex` | Done | 4: 0 A, 1 B, 3 C (2026-12-11; K&H Medical Cromwell removed in flags pass). No independent vascular/IR/cardiology lab based here. |
 | New London County | `new-london` | Done | 7: 1 A, 1 B, 5 C (2026-12-11). Thin: every licensed ASC is chain/hospital/PE owned. |
 | Litchfield County | `litchfield` | Done | 2: 0 A, 0 B, 2 C (2026-12-11). Both ASCs HHC-controlled (Torrington). |
 | Tolland/Windham Counties | `tolland-windham` | Done | 2: 1 A, 1 B, 0 C (2026-12-11). No licensed ASCs; both leads weak. |
@@ -17,7 +17,7 @@ Owned by the **CT state chat**. Only that chat edits this folder (helpers write 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search CT <folder>`.
 
-First three CT areas done (79 facilities: 15 A, 22 B, 42 C). All 7 CT areas done (2026-12-11): 95 facilities, 17 A, 24 B, 54 C (after the websites backfill). No further CT areas planned.
+First three CT areas done (79 facilities: 15 A, 22 B, 42 C). All 7 CT areas done (2026-12-11): 93 facilities, 17 A, 24 B, 52 C (after the flags pass). No further CT areas planned.
 
 ## Where to look
 - NPI registry API (npiregistry.cms.hhs.gov) and data.cms.gov (CMS ASC list): reachable.
@@ -163,3 +163,19 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - **Changed tier:** New Haven, Connecticut Eye Surgery Center South (Milford), **B → C**, chain AmSurg: amsurg.com lists it as an AMSURG location.
 - **Flagged, tier unchanged:** Waterbury Surgery Center (New Haven, B): its own site says "also owned by UConn Health". The share is not public, so `chain` is set to UConn Health; → C if UConn holds a majority. Orthopaedic & Neurosurgery Center of Greenwich (Fairfield, C): the LLC was dissolved in 2018 (CT registry via OpenCorporates), and the ASC there is Greenwich Hospital's Helmsley center, so I suggest dropping the row. Avon Cardiology (Hartford, A): Dr. Sagiv is now listed at Trinity Health's Hoffman Heart & Vascular Institute (Canton), so he may be hospital-employed (→ C). K&H Medical CT, Cromwell (Middlesex): no Cromwell office on USA Vein Clinics' CT pages, so it may be closed.
 - **Chain notes:** OCLI's site lists New Vision Cataract Center (Norwalk) as an OCLI surgery center; `chain` is set to Spectrum Vision Partners / OCLI (chains.md said "maybe"). Norwalk Surgery Center's own site calls it a Norwalk Hospital (now Northwell) and physician JV. SightMD's site confirms Laser & Vision Surgery Center (Manchester) merged into SightMD Connecticut. Modern Vein Care of CT (Southbury) looks like a new local practice (Dr. Prashanth Atluri; Chamber phone (860) 306-7932), not USA Clinics, though it still needs a phone check.
+
+**Flags pass (2026-12-11):** CT now **93 (A 17 · B 24 · C 52)**. Fairfield 31, Middlesex 4; others unchanged. Six areas rebuilt.
+- **Removed: Orthopaedic & Neurosurgery Center of Greenwich** (Fairfield, C). OHS CON determination 17-32177 (2017) covers termination of services, and the LLC was dissolved 2018-05-31 (CT registry). The ASC at 55 Holly Hill Ln is Greenwich Hospital's own Helmsley Ambulatory Surgical Center (a hospital department, not a prospect).
+- **Removed: K&H Medical CT PLLC, Cromwell** (Middlesex, C). USA Vein Clinics' CT page has no Cromwell office, there's no listing anywhere for 160 West St, and the NPI hasn't been updated since 2021. Treated as closed or never opened. The only Cromwell vein office is CVR (already a row).
+- **Avon Cardiology** (Hartford, A): **still "verify"**. Trinity Health Of New England lists Dr. Sagiv at Hoffman Heart & Vascular Institute, Canton (Medical Group / Care Alliance). But a new Avon Cardiology LLC NPI (1821995978, created 2026-10-22, Sagiv as official, 40 Dale Rd Avon) suggests his own practice still runs. Trinity's site couldn't be read. Kept A; remove if he is Trinity-employed.
+- **Modern Vein Care of CT** (New Haven, A): **still "verify"**, and it is **not** shown to be a new local practice. Dr. Atluri's own NPI places him only at Yale New Haven Hospital. A practice with the same name is in Bayonne NJ (Dr. Jiyong Ahn), and Dr. Ahn's Modern Vein Providers PLLC sits at USA Vein Clinics' Waterford site. No owner found. Kept A, `chain` empty; C if USA Clinics or another chain owns it.
+- **Waterbury Surgery Center** (New Haven, B): **stays B**. The 2020 CON gives 78.6% physicians and 21.4% Merritt Healthcare Holdings, with that minority moving to Prospect Waterbury. UConn Health took over Prospect's Waterbury assets (Mar 2026), so UConn's share is most likely ~21% (minority). `chain` = UConn Health; verify the current split.
+- **Chain names:** every `chain` value is now the exact bold name from chains.md. Two parents are joined with "; ", and qualifiers (JV, %, verify, local hospital) moved to `notes`. Changes: Danbury Hospital/Nuvance → Northwell Health; Norwalk Surgery Center → Northwell Health (SCA historic, in notes); Diagnostic Endoscopy → AmSurg (likely, in notes).
+
+**Handoff, flags pass (2026-12-11):**
+- **Parent not in chains.md: SightMD** (NY ophthalmology group). Laser and Vision Surgery Center, Manchester (Hartford, B): SightMD's site says it merged into SightMD Connecticut. Please add a row. Is it a physician group (stays B) or PE-backed and owning the ASC (→ C)?
+- **Possible new brand: "Modern Vein Care"**, Bayonne NJ (716 Broadway) and Southbury CT; Dr. Jiyong Ahn also practises at USA Vein Clinics' Waterford and North Haven sites. Worth a NJ cross-check, and maybe a note under USA Clinics Group.
+- **Merritt Healthcare** (already logged): 21.4% of Waterbury Surgery Center in 2020, later moved to Prospect and now probably UConn Health. Add to the UConn Health / Merritt rows.
+- **chains.md updates:** drop the probable K&H Medical CT (Cromwell) site from USA Clinics Group, and the Greenwich ortho/neuro JV from Yale New Haven Health. The Danbury-affiliated Surgical Center of Ridgefield and Norwalk Surgery Center now carry Northwell Health in `chain`.
+- **Side note, not checked:** a search snippet of USA Vein Clinics' CT page showed only Fairfield ("coming soon") and North Haven, not Waterford. Waterford (New London, C) may need a recheck.
+

@@ -114,12 +114,14 @@
       "website": "None found",
       "contact": "Ka Cheung – Managing Director (NPI authorized official)",
       "email": "Not public – call (203) 723-3505",
-      "notes": "NPI created 2025-08. A related NPI 'Modern Vein Providers, PLLC' (IR, Dr. Jiyong Ahn) is at 903 Hartford Tpke, Waterford (New London County). May be part of a multi-state 'Modern Vein Care' brand – verify ownership; if a chain, move to C. Suite shared with an aesthetics business in one listing. Thin public footprint – verify it is operating. A Southbury town news item and the Chamber of Commerce list a grand opening of Modern Vein Care of CT at 800 Main St S, tied to Dr. Prashanth Atluri; Chamber phone (860) 306-7932. That points to a new local practice rather than USA Clinics (still phone-check).",
+      "notes": "NPI 1073491569 created 2025-08 (authorized official Ka Cheung, Managing Director); no website found. Ownership NOT settled (2026-12-11): (1) a Southbury Chamber/town listing tied the grand opening to Dr. Prashanth Atluri (Chamber phone (860) 306-7932), but his own NPI (1275847949) lists him only at Yale New Haven Hospital, 20 York St (internal medicine/phlebology/hospitalist), so his role is unclear; (2) a practice with the same name, Modern Vein Care, operates at 716 Broadway, Bayonne NJ, with Dr. Jiyong Ahn (VIR), whose Modern Vein Providers, PLLC (NPI 1346010527) is at USA Vein Clinics' Waterford site (903 Hartford Tpke) and who is also listed at USA Vein's North Haven site. So this looks like a small multi-state vein brand (NJ + CT), not a one-office local practice, and it may be linked to USA Clinics Group through its doctors. No owner found in any source. Kept tier A with 'verify': phone-check who owns it; C if USA Clinics Group or another chain owns it.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1073491569; related 1346010527)",
-        "npiscan.com/npi/1073491569"
+        "npiscan.com/npi/1073491569",
+        "npiregistry.cms.hhs.gov (Dr. Prashanth Atluri NPI 1275847949)",
+        "zocdoc.com/doctor/jiyong-ahn-md-700116 (Modern Vein Care, Bayonne NJ)"
       ]
     },
     {
@@ -192,7 +194,7 @@
       "website": "waterburyasc.com",
       "contact": "Diane Youd – Administrator (NPI authorized official)",
       "email": "Not public – call (203) 756-6422",
-      "notes": "Linked to Naugatuck Valley Gastroenterology Consultants (Drs. Leventhal, Schore, Rockoff); some physicians also listed at 166 Waterbury Rd, Prospect. Physician-owned per available info – verify. DPH licenses it as Waterbury Surgery Center, LLC, 1312 W Main St Ste 101: 3 ORs, 2 procedure rooms (2022) – more than endoscopy only; ask about specialty mix. Center's own website (About page, 2026-12) says it is physician-owned and 'also owned by UConn Health'. UConn Health's share is not public: kept tier B, but if UConn holds a majority → C.",
+      "notes": "Linked to Naugatuck Valley Gastroenterology Consultants (Drs. Leventhal, Schore, Rockoff); some physicians also listed at 166 Waterbury Rd, Prospect. Physician-owned per available info – verify. DPH licenses it as Waterbury Surgery Center, LLC, 1312 W Main St Ste 101: 3 ORs, 2 procedure rooms (2022) – more than endoscopy only; ask about specialty mix. Center's own website (About page, 2026-12) says it is physician-owned and 'also owned by UConn Health'. UConn Health's share is not public: kept tier B, but if UConn holds a majority → C. Ownership (2026-12-11): a 2020 CT CON filing gives 78.6% physician ownership and 21.4% Merritt Healthcare Holdings, with a request to move that minority interest to Prospect Waterbury Ambulatory Surgery (Waterbury HEALTH began managing the center 31 Dec 2020). UConn Health took over Prospect's Waterbury Hospital assets (court-approved Dec 2025; UConn Health Waterbury Hospital since 1 Mar 2026), so UConn's stake is most likely that ~21% minority: stays tier B under the ownership rule. Verify the current split with OHS/DPH; C if UConn now holds 50% or more.",
       "chain": "UConn Health",
       "status": "Not contacted",
       "sources": [
@@ -200,7 +202,11 @@
         "data.cms.gov ASC Quality Measures – Facility (CCN 07C0001040)",
         "newchoicehealth.com/f/1043283906/naugatuck-valley-endoscopy-group",
         "portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022)",
-        "waterburyasc.com/about/"
+        "waterburyasc.com/about/",
+        "dphconwebportal.ct.gov CON attachment aid=3218 (2020 ownership: 78.6% physicians / 21.4% Merritt)",
+        "waterburyhospital.org/newsroom/2021 (Waterbury HEALTH minority interest)",
+        "cthosp.org/?p=17065 (Dec 2025: UConn Health acquisition of Prospect's Waterbury affiliates)",
+        "today.uconn.edu/2026/03 (UConn Health Waterbury Hospital, 1 Mar 2026)"
       ]
     },
     {
@@ -274,8 +280,8 @@
       "website": "refocuseyedoctors.com",
       "contact": "Dr. Dean J. Yimoyines, MD – Medical Director (NPI authorized official)",
       "email": "Not public – call (203) 574-2020",
-      "notes": "State filing: ReFocus Eye Health of CT, P.C. (physician-owned) 60%, ReFocus Management Services 40%. ReFocus Eye Health is a PE-backed ophthalmology MSO that bought OptiCare. Kept tier B (physician-majority, MSO partner, same rule as Frontier) – the main chat may prefer C. Pitch could go to ReFocus corporate for all its centers. DPH-licensed OSF: 2 ORs, 1 procedure room (2022).",
-      "chain": "ReFocus Eye Health (PE-backed ophthalmology MSO)",
+      "notes": "State filing: ReFocus Eye Health of CT, P.C. (physician-owned) 60%, ReFocus Management Services 40%. ReFocus Eye Health is a PE-backed ophthalmology MSO that bought OptiCare. Kept tier B (physician-majority, MSO partner, same rule as Frontier) – the main chat may prefer C. Pitch could go to ReFocus corporate for all its centers. DPH-licensed OSF: 2 ORs, 1 procedure room (2022). Chain detail (moved from chain field 2026-12-11): ReFocus Eye Health (PE-backed ophthalmology MSO).",
+      "chain": "ReFocus Eye Health",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1083228365)",
@@ -369,8 +375,8 @@
       "website": "centerforvein.com/locations/waterbury/",
       "contact": "Corporate supply chain (CVR, HQ Maryland)",
       "email": "Not public – use website",
-      "notes": "Chain already logged. Only CVR site in New Haven County (others: Stamford, Norwalk, Middletown, Glastonbury, South Windsor).",
-      "chain": "Center for Vein Restoration",
+      "notes": "Chain already logged. Only CVR site in New Haven County (others: Stamford, Norwalk, Middletown, Glastonbury, South Windsor). Chain detail (moved from chain field 2026-12-11): Center for Vein Restoration.",
+      "chain": "Center for Vein Restoration (CVR)",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1265300560)",
@@ -387,8 +393,8 @@
       "website": "neasurgery.com",
       "contact": "Daniel Coraluzzi – Chief Administrative Officer (NPI authorized official)",
       "email": "Not public – call",
-      "notes": "Opened by Surgical Care Affiliates (SCA Health, Optum) with local physicians (Hartford Business); Hartford HealthCare lists this address as a digestive-health ASC. Ownership split not public. CMS complaint/recertification survey in 2025. DPH-licensed OSF (2022).",
-      "chain": "SCA Health (Optum) / Hartford HealthCare",
+      "notes": "Opened by Surgical Care Affiliates (SCA Health, Optum) with local physicians (Hartford Business); Hartford HealthCare lists this address as a digestive-health ASC. Ownership split not public. CMS complaint/recertification survey in 2025. DPH-licensed OSF (2022). Chain detail (moved from chain field 2026-12-11): SCA Health (Optum) / Hartford HealthCare.",
+      "chain": "SCA Health (Optum / UnitedHealth); Hartford HealthCare",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1922576818)",
@@ -408,8 +414,8 @@
       "website": "hartfordhealthcare.org/services/digestive-health-institute/locations/location-detail?id=a1P5b00000a2tRdEAI",
       "contact": "Dr. Jeffrey Nestler – Medical Director (NPI authorized official)",
       "email": "Not public",
-      "notes": "2016 CON: joint venture of MidState Endoscopy Center Holdings and MidState Medical Center (Hartford HealthCare). HHC lists it as 'Wallingford Surgery Center'. DPH-licensed OSF: 3 procedure rooms (2022).",
-      "chain": "Hartford HealthCare (MidState Medical Center JV)",
+      "notes": "2016 CON: joint venture of MidState Endoscopy Center Holdings and MidState Medical Center (Hartford HealthCare). HHC lists it as 'Wallingford Surgery Center'. DPH-licensed OSF: 3 procedure rooms (2022). Chain detail (moved from chain field 2026-12-11): Hartford HealthCare (MidState Medical Center JV).",
+      "chain": "Hartford HealthCare",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1255820544)",
@@ -428,8 +434,8 @@
       "website": "csasurgery.com/partnered-centers/connecticut-orthopaedic-surgery-center/",
       "contact": "Kenneth Rosenquest – COO (NPI authorized official; also signs for HHC Cheshire/Southington center)",
       "email": "Not public",
-      "notes": "JV of Hartford HealthCare, Connecticut Orthopaedics and Milford Podiatry Associates; managed through CSA Surgery (csasurgery.com). CMS file shows ZIP 06037 in error. DPH-licensed OSF: 3 ORs, 1 procedure room (2022).",
-      "chain": "Hartford HealthCare (JV; CSA Surgery partner)",
+      "notes": "JV of Hartford HealthCare, Connecticut Orthopaedics and Milford Podiatry Associates; managed through CSA Surgery (csasurgery.com). CMS file shows ZIP 06037 in error. DPH-licensed OSF: 3 ORs, 1 procedure room (2022). Chain detail (moved from chain field 2026-12-11): Hartford HealthCare (JV; CSA Surgery partner).",
+      "chain": "Hartford HealthCare; Constitution Surgery Alliance (CSA)",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1477017648)",
@@ -489,8 +495,8 @@
       "website": "stmh.org/location/naugatuck-valley-surgical-center-0",
       "contact": "Elizabeth Bozzuto – Executive Director (NPI, 2008 – likely dated)",
       "email": "Not public",
-      "notes": "Saint Mary's held ≥50% and control; Becker's reported it was buying full ownership. Not on the CMS ASC quality list – it may now run as a hospital outpatient department (then excluded). Verify before any outreach. Not on the DPH licensed OSF list (2022) either – likely now part of Saint Mary's Hospital license; probably should be dropped once confirmed.",
-      "chain": "Trinity Health Of New England (Saint Mary's Hospital)",
+      "notes": "Saint Mary's held ≥50% and control; Becker's reported it was buying full ownership. Not on the CMS ASC quality list – it may now run as a hospital outpatient department (then excluded). Verify before any outreach. Not on the DPH licensed OSF list (2022) either – likely now part of Saint Mary's Hospital license; probably should be dropped once confirmed. Chain detail (moved from chain field 2026-12-11): Trinity Health Of New England (Saint Mary's Hospital).",
+      "chain": "Trinity Health",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1700871621)",

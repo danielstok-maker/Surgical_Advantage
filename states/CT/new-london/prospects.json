@@ -54,8 +54,8 @@
       "website": "hartfordhealthcare.org/locations-partners/ambulatory-centers",
       "contact": "Dwayne Kertanis – SVP (NPI authorized official); Administrator (not public)",
       "email": "Not public – use CSA website contact form / call",
-      "notes": "Chain already logged (Hartford HealthCare + Constitution Surgery Alliance). Backus Hospital (HHC) received state approval on 2016-12-15 to buy 51% for $16.7M. Physicians and CSA hold the rest, and CSA manages the centre. It moved from 174 Cross Rd to a new 22,000 sq ft building at 140 Cross Rd. Pitch through HHC / CSA corporate. CT DPH licence 000357 (active to 09/30/2027); CMS ID 07C0001030. It is NOT a Yale New Haven Health JV: no YNHHS or L+M ownership found.",
-      "chain": "Hartford HealthCare (51%) / Constitution Surgery Alliance",
+      "notes": "Chain already logged (Hartford HealthCare + Constitution Surgery Alliance). Backus Hospital (HHC) received state approval on 2016-12-15 to buy 51% for $16.7M. Physicians and CSA hold the rest, and CSA manages the centre. It moved from 174 Cross Rd to a new 22,000 sq ft building at 140 Cross Rd. Pitch through HHC / CSA corporate. CT DPH licence 000357 (active to 09/30/2027); CMS ID 07C0001030. It is NOT a Yale New Haven Health JV: no YNHHS or L+M ownership found. Chain detail (moved from chain field 2026-12-11): Hartford HealthCare (51%) / Constitution Surgery Alliance.",
+      "chain": "Hartford HealthCare; Constitution Surgery Alliance (CSA)",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1588681373)",
@@ -76,8 +76,8 @@
       "website": "rivervalleyasc.com",
       "contact": "Jennifer Gale – Administrator (NPI authorized official, record updated 2021; verify current)",
       "email": "Not public – call",
-      "notes": "Chain already logged (SCA Health / Optum). SCA-River Valley bought 49% from Merritt Healthcare and some physicians in October 2016. OHCA approved a further 11.5% transfer on 2017-05-18 (docket 17-32146-CON), giving SCA 60.5% and 3 of 5 board seats. The CON says the centre already uses SCA's GPO, so any pitch would be a benchmark only. CT DPH licence 000338 (active to 06/30/2027); CMS ID 07C0001059. A Hartford HealthCare public notice also mentions this facility; its purpose was not confirmed, so check for any new HHC stake.",
-      "chain": "SCA Health (Optum) – 60.5%",
+      "notes": "Chain already logged (SCA Health / Optum). SCA-River Valley bought 49% from Merritt Healthcare and some physicians in October 2016. OHCA approved a further 11.5% transfer on 2017-05-18 (docket 17-32146-CON), giving SCA 60.5% and 3 of 5 board seats. The CON says the centre already uses SCA's GPO, so any pitch would be a benchmark only. CT DPH licence 000338 (active to 06/30/2027); CMS ID 07C0001059. A Hartford HealthCare public notice also mentions this facility; its purpose was not confirmed, so check for any new HHC stake. Chain detail (moved from chain field 2026-12-11): SCA Health (Optum) – 60.5%.",
+      "chain": "SCA Health (Optum / UnitedHealth)",
       "status": "Not contacted",
       "sources": [
         "portal.ct.gov/-/media/ohs/ohca/condecisions/decisions_2017/17_32146_con.pdf",
@@ -97,8 +97,8 @@
       "website": "amsurg.com/location/eastern-connecticut-endoscopy-center-2/",
       "contact": "Jeffrey Snodgrass – President (NPI authorized official; AmSurg corporate, Nashville mailing address)",
       "email": "Not public – call",
-      "notes": "Chain already logged (AmSurg, now Ascension). Founded by Norwich GI Associates physicians (physician-owned until 2007-12-01). AmSurg added 11% in 2013. A 2025 state notice gives a physician holding company 49% and AmSurg Holdings 51%, and lists the centre among the 5 CT centres in Ascension's $3.9B AmSurg purchase. The NPI mailing address is 1A Burton Hills Blvd, Nashville (AmSurg HQ). CT DPH licence 000295 (active to 09/30/2028); CMS ID 07C0001025.",
-      "chain": "AmSurg (Ascension) – 51%",
+      "notes": "Chain already logged (AmSurg, now Ascension). Founded by Norwich GI Associates physicians (physician-owned until 2007-12-01). AmSurg added 11% in 2013. A 2025 state notice gives a physician holding company 49% and AmSurg Holdings 51%, and lists the centre among the 5 CT centres in Ascension's $3.9B AmSurg purchase. The NPI mailing address is 1A Burton Hills Blvd, Nashville (AmSurg HQ). CT DPH licence 000295 (active to 09/30/2028); CMS ID 07C0001025. Chain detail (moved from chain field 2026-12-11): AmSurg (Ascension) – 51%.",
+      "chain": "AmSurg",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1609864883)",
@@ -118,8 +118,8 @@
       "website": "gialliance.com/connecticut-gi-dayton-rd/",
       "contact": "Dr. John Frese – Medical Director (NPI authorized official, record from 2009 – verify); Administrator (not public)",
       "email": "Not public – use GI Alliance website contact form / call",
-      "notes": "Chain partly logged: GI Alliance / Cardinal Health appears in chains.md under Connecticut GI (Hartford). GI Alliance announced a joint venture on 2023-07-11 with four physician owners from Connecticut Gastroenterology (CTGI), which had already joined GI Alliance. It is GI Alliance's first CT ASC. The ownership split is not public. I put it in tier C because the physician group itself joined a PE- and Cardinal-backed platform; move it to B if the CTGI physicians are shown to hold a majority of the ASC. Moved to the GI Alliance / CTGI office building at 5 Dayton Rd in 2025; Hartford HealthCare lists a separate surgical weight-loss office in the same building, Ste 203. CT DPH licence 000382; CMS ID 07C0001035.",
-      "chain": "GI Alliance (Cardinal Health majority) JV with CTGI physicians",
+      "notes": "Chain partly logged: GI Alliance / Cardinal Health appears in chains.md under Connecticut GI (Hartford). GI Alliance announced a joint venture on 2023-07-11 with four physician owners from Connecticut Gastroenterology (CTGI), which had already joined GI Alliance. It is GI Alliance's first CT ASC. The ownership split is not public. I put it in tier C because the physician group itself joined a PE- and Cardinal-backed platform; move it to B if the CTGI physicians are shown to hold a majority of the ASC. Moved to the GI Alliance / CTGI office building at 5 Dayton Rd in 2025; Hartford HealthCare lists a separate surgical weight-loss office in the same building, Ste 203. CT DPH licence 000382; CMS ID 07C0001035. Chain detail (moved from chain field 2026-12-11): GI Alliance (Cardinal Health majority) JV with CTGI physicians.",
+      "chain": "GI Alliance / Cardinal Health",
       "status": "Not contacted",
       "sources": [
         "elicense.ct.gov OSF roster (licence 000382, 5 Dayton Rd)",
