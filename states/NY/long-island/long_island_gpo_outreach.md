@@ -183,8 +183,8 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Contact:** Lisa Austin – Manager (NPI authorized official)
 - **Email:** Not public – call
 - **Specialties:** Multi-specialty
-- **Chain:** Pinnacle III (management); Mather Hospital/Northwell minority stake
-- **Notes:** Physician majority (19 surgeons, ~70%) with Mather Hospital (Northwell) ~25% and contract manager Pinnacle III (Colorado). Physician-owned + manager = tier B per rule; hospital minority stake noted. Opening press release on matherhospital.org (Mather Hospital, minority partner); no center site found.
+- **Chain:** Pinnacle III; Northwell Health
+- **Notes:** Physician majority (19 surgeons, ~70%) with Mather Hospital (Northwell) ~25% and contract manager Pinnacle III (Colorado). Physician-owned + manager = tier B per rule; hospital minority stake noted. Opening press release on matherhospital.org (Mather Hospital, minority partner); no center site found. Chain detail: Pinnacle III (management); Mather Hospital/Northwell minority stake.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1881134815); data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7) – CMS ID 33C0001176; opengovny.com/health-facility/10134; greaterlongisland.com (Port Jefferson Surgery Center ownership); beckersasc.com/asc-transactions-and-valuation-issues/port-jefferson-surgery-center-opens-3-insights/
 
 ---
@@ -212,8 +212,8 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Contact:** John G. Passarelli, MD – Director (NYS Wadsworth record). Ellen Winter – Nurse/Administrator (NPI, 2017)
 - **Email:** Not public – call (631) 231-4949
 - **Specialties:** Cataract, LASIK, oculoplastics
-- **Chain:** SightMD (affiliated eye group – ownership verify)
-- **Notes:** Serves SightMD patients. Check whether SightMD has a private-equity or management partner (not confirmed); if corporate-owned, move to C.
+- **Chain:** SightMD / Sight Growth Partners
+- **Notes:** Serves SightMD patients. Check whether SightMD has a private-equity or management partner (not confirmed); if corporate-owned, move to C. Chain detail: SightMD (affiliated eye group – ownership verify).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1518057546); data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7) – CMS ID 33C0001002; opengovny.com/health-facility/4159; sightmd.com/locations/long-island-ambulatory-surgery-center-liasc
 
 ---
@@ -283,8 +283,8 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Contact:** Alicia Mohan – Administrator (NPI authorized official)
 - **Email:** Not public – call (631) 307-9181
 - **Specialties:** Colonoscopy, EGD
-- **Chain:** Physicians Endoscopy / PE GI Solutions (minority owner & manager)
-- **Notes:** Physicians Endoscopy (now PE GI Solutions) bought a minority stake in 2017 and manages it. Physician-majority = tier B; manager may control purchasing. No center site found; minority owner/manager Physicians Endoscopy (SCA Health) per a 2017 press release.
+- **Chain:** PE GI Solutions / Physicians Endoscopy
+- **Notes:** Physicians Endoscopy (now PE GI Solutions) bought a minority stake in 2017 and manages it. Physician-majority = tier B; manager may control purchasing. No center site found; minority owner/manager Physicians Endoscopy (SCA Health) per a 2017 press release. Chain detail: Physicians Endoscopy / PE GI Solutions (minority owner & manager).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1366864514); data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7) – CMS ID 33C0001144; beckersasc.com/gastroenterology-and-endoscopy/physicians-endoscopy-buys-into-great-south-bay-endoscopy-4-key-notes/; prnewswire.com/news-releases/physicians-endoscopy-acquires-minority-stake-in-great-south-bay-endoscopy-300468323.html
 
 ---
@@ -369,8 +369,8 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Contact:** Gregg Miller – Authorized Official (NPI). Yevgeny Savransky, MD – Director (NYS Wadsworth record)
 - **Email:** Not public – call (516) 898-7299
 - **Specialties:** Dialysis vascular access procedures (fistulagrams, angioplasty, catheter work) – inferred from name/director; verify
-- **Chain:** Azura Vascular Care (American Access Care) – chain already logged
-- **Notes:** Medicare-certified dialysis-access ASC (CMS ID 33C0001208). AZURA-OWNED (confirmed 2026-12-11, NPI registry): NPI 1003575218 lists authorized official Gregg Miller and mailing phone (610) 644-8900, the same official and Malvern, PA HQ line (40 Valley Stream Pkwy) used by Azura's American Access Care entities; Renal Focus ASC LLC NPI 1952069023 is the Brooklyn American Access Care site (960 40th St). Director Dr. Eugene (Gene) Savransky, NPI 1447264304. Pitch through Azura corporate, not locally. Website: parent Azura Vascular Care; no Plainview/Renal Focus location page found.
+- **Chain:** Azura Vascular Care
+- **Notes:** Medicare-certified dialysis-access ASC (CMS ID 33C0001208). AZURA-OWNED (confirmed 2026-12-11, NPI registry): NPI 1003575218 lists authorized official Gregg Miller and mailing phone (610) 644-8900, the same official and Malvern, PA HQ line (40 Valley Stream Pkwy) used by Azura's American Access Care entities; Renal Focus ASC LLC NPI 1952069023 is the Brooklyn American Access Care site (960 40th St). Director Dr. Eugene (Gene) Savransky, NPI 1447264304. Pitch through Azura corporate, not locally. Website: parent Azura Vascular Care; no Plainview/Renal Focus location page found. Chain detail: Azura Vascular Care (American Access Care) – chain already logged.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1003575218); data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7) – CMS ID 33C0001208; opengovny.com/health-facility/15290; wadsworth.org/node/516445; NPI registry API: Renal Focus ASC LLC NPIs 1003575218 and 1952069023; Azura/American Access Care entity NPIs (e.g. 1154873594) share the official and 610-644-8900 line
 
 ---
@@ -414,7 +414,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Contact:** Regent Surgical Health / Catholic Health supply chain. Alene Stewart – VP (East Hills NPI); Steve Puopolo – President of Governing Body (PrecisionCare NPI)
 - **Email:** Not public – corporate
 - **Specialties:** Multi-specialty (East Hills: complex cases; PrecisionCare: ortho/spine-weighted)
-- **Chain:** Regent Surgical Health + Catholic Health Services of Long Island
+- **Chain:** Regent Surgical Health; Catholic Health
 - **Notes:** Both are partnerships of Regent Surgical Health, Catholic Health (St. Francis Hospital for East Hills) and local physicians. Website: parent partner Catholic Health; no page found for either surgery center (Regent Surgical Health is the operating partner).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1760931349, 1679108914); data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7) – CMS IDs 33C0001173, 33C0001198; beckersasc.com – Regent Surgical Health and St. Francis Hospital joint venture; oali.com/wp-content/uploads/2025/09/Precision-Care-Surgery-Center-One-Pager-7.25-DIGITAL-FINAL.pdf
 
@@ -429,8 +429,8 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Contact:** Optum supply chain; Christine Torre – Director (NPI, both centers)
 - **Email:** Not public – corporate
 - **Specialties:** Multi-specialty
-- **Chain:** Optum (UnitedHealth Group)
-- **Notes:** Same authorized official on both NPIs. Optum national contracts likely.
+- **Chain:** Optum / ProHEALTH
+- **Notes:** Same authorized official on both NPIs. Optum national contracts likely. Chain detail: Optum (UnitedHealth Group).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1063427706, 1841222353); data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7) – CMS IDs 33C0001032, 33C0001019; optum.com/en/care/facilities/ny/optum-day-op-ambulatory-surgery-center-woodbury-13601_1001245003.html; opengovny.com/health-facility/4140
 
 ---

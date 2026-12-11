@@ -39,7 +39,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 | 23 | B | Hudson Surgery Center, LLC | Multi-specialty ASC (3 ORs, Medicare-certified; accredited by AAAASF per CMS POS) | 234-238 E 23rd St, New York, NY 10010 | (203) 917-0793 (NPI/CMS; CT number) | Valentyna Mino – Administrator (NPI authorized official) |
 | 24 | B | Hudson Yards Surgery Center, LLC (dba Hudson Specialty Surgery Center; also Westside ASC, LLC) | Ophthalmic ASC (3 ORs, Medicare-certified) | 450 W 31st St, Unit 2S, New York, NY 10001 | (212) 604-9800 (NPI); alt. (646) 422-7571 (Westside ASC, CMS) | Dr. John J. Khadem, MD, MPH – Owner / Director (retina surgeon) |
 | 25 | B | Retinal Ambulatory Surgery Center of New York, Inc. | Ophthalmic (retina) ASC (2 ORs, Medicare-certified; accredited by The Joint Commission per CMS POS) | 138-140 E 80th St, New York, NY 10075 | (212) 772-6830 (NPI); alt. (212) 772-0600 (CMS) | Ben Cohen – Owner (NPI authorized official) |
-| 26 | B | Manhattan Surgery Center (Roosevelt Surgery Center, LLC) | Multi-specialty ASC (4 ORs, Medicare-certified) – STATUS UNCERTAIN | 619 W 54th St, Suite 602, New York, NY 10019 | (212) 231-7778 (NPI; CMS shows the same number with an extra leading 1) | Jacqueline Jones – President (NPI authorized official) |
+| 26 | B | Manhattan Surgery Center (Roosevelt Surgery Center, LLC) | Multi-specialty ASC (4 ORs, Medicare-certified) | 619 W 54th St, Suite 602, New York, NY 10019 | (212) 231-7778 (NPI; CMS shows the same number with an extra leading 1) | Jacqueline Jones – President (NPI authorized official) |
 | 27 | C | USA Vein Clinics / USA Vascular Centers – Manhattan sites (USA Clinics Group) | National OBL chain – vein, vascular | 1153 1st Ave, New York, NY 10065 (Lenox Hill); 262 W 145th St, 10039 (Harlem); 314 W 23rd St, 10011 (Chelsea); 155 Dyckman St, 10040 (Inwood); 122 Fulton St, Fl 5, 10038 (Lower Manhattan); Washington Heights 1264 St Nicholas Ave, 10033 and East Harlem 1974 1st Ave (both verify) | (888) 768-3467 (central scheduling) | Corporate supply chain (not public) |
 | 28 | C | Metro Vein Centers – Manhattan (Midtown & SoHo) | Vein clinic chain ([accreditation detail removed]) | 111 E 57th St, Suite 202, New York, NY 10022 (Midtown flagship); 100 Crosby St, Room 406, New York, NY 10012 (SoHo) | Not confirmed – use metroveincenters.com | Corporate procurement (not public) |
 | 29 | C | Vein Treatment Clinic – Manhattan (Midtown & FiDi) (VIP Medical Group) | Vein clinic chain | 290 Madison Ave, Fl 2, New York, NY 10017 (Midtown); 156 William St, 3rd Fl, New York, NY 10038 (FiDi) | Not confirmed – use veintreatmentclinic.com | Corporate procurement (not public) |
@@ -273,9 +273,9 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Contact:** Elizabeth Yuen – Administrator (NPI, updated 2026-09); Dr. Alex Sherman – Medical Director (older NPI listing)
 - **Email:** Not public – call (212) 889-5477
 - **Specialties:** GI endoscopy
-- **Chain:** Covenant Physician Partners (management partner – verify)
-- **Notes:** A clinic directory says it partners with Covenant Physician Partners (physician-services / ASC management company) – verify; if Covenant holds a majority it is tier C. Open since 2004. CMS CCN 33C0001078. Status uncertain: one map listing marks the center closed and a directory says it may have ceased operating or moved – verify.
-- **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001078); npiregistry.cms.hhs.gov (NPI 1912909169); cortico.health/clinics/new-york-ny/kips-bay-endoscopy-center-66904; opengovny.com/health-facility/6624
+- **Chain:** Covenant Physician Partners / Covenant Surgical Partners
+- **Notes:** A clinic directory says it partners with Covenant Physician Partners (physician-services / ASC management company) – verify; if Covenant holds a majority it is tier C. Open since 2004. CMS CCN 33C0001078. Open (checked 2026-12-11): NPI updated 2026-09 at 535 2nd Ave, ~2,550 Medicare services billed in 2024 and 3,883 colonoscopy cases in the 2025 CMS ASC quality release; the 'closed' listings are stale. Covenant tie confirmed by a clinic directory only – verify. Chain detail: Covenant Physician Partners (management partner – verify).
+- **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001078); npiregistry.cms.hhs.gov (NPI 1912909169); cortico.health/clinics/new-york-ny/kips-bay-endoscopy-center-66904; opengovny.com/health-facility/6624; data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1912909169; data.cms.gov/provider-data ASC Quality Measures – Facility, 2025 release (dataset 4jcv-atw7) – CCN 33C0001078
 
 ---
 
@@ -302,8 +302,8 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Contact:** Administrator (not public). Christine Frasco – Director, HR (NPI authorized official)
 - **Email:** Not public – call (212) 874-3384
 - **Specialties:** GI endoscopy
-- **Chain:** Frontier Healthcare (management partner)
-- **Notes:** Founded by gastroenterologists affiliated with St. Luke's-Roosevelt, with Frontier Healthcare as management partner (same model as the Queens Frontier centers, tier B per decisions 2026-12-11). Check whether Mount Sinai (St. Luke's-Roosevelt's successor) holds a stake – if so, tier C. CMS CCN 33C0001127.
+- **Chain:** Frontier Healthcare
+- **Notes:** Founded by gastroenterologists affiliated with St. Luke's-Roosevelt, with Frontier Healthcare as management partner (same model as the Queens Frontier centers, tier B per decisions 2026-12-11). Check whether Mount Sinai (St. Luke's-Roosevelt's successor) holds a stake – if so, tier C. CMS CCN 33C0001127. Chain detail: Frontier Healthcare (management partner).
 - **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001127); npiregistry.cms.hhs.gov (NPI 1588938682); beckersasc.com/?p=17314 (West Side GI opens); press-news.org/63093-west-side-gi-launches...
 
 ---
@@ -331,8 +331,8 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Contact:** Jeffrey Singerman – Administrator (Manhattan Endoscopy, NPI); Juliana De Campos – Administrator (Liberty, NPI)
 - **Email:** Not public – call (212) 682-2828
 - **Specialties:** GI endoscopy
-- **Chain:** Summit Health / Gotham Gastroenterology (affiliation – verify ownership)
-- **Notes:** Gotham Gastroenterology physicians operate at both (Summit Health 2021 announcement). Summit Health (now with VillageMD) is a corporate group, so ASC ownership needs checking: if Summit owns them, tier C. 7 ORs at Manhattan Endoscopy, 3 at Liberty. CMS CCN 33C0001119, 33C0001166.
+- **Chain:** Summit Health
+- **Notes:** Gotham Gastroenterology physicians operate at both (Summit Health 2021 announcement). Summit Health (now with VillageMD) is a corporate group, so ASC ownership needs checking: if Summit owns them, tier C. 7 ORs at Manhattan Endoscopy, 3 at Liberty. CMS CCN 33C0001119, 33C0001166. Chain detail: Summit Health / Gotham Gastroenterology (affiliation – verify ownership).
 - **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001119, 33C0001166); npiregistry.cms.hhs.gov (NPI 1124324181, 1689029316); summithealth.com/news/summit-health-adds-gotham-gastroenterology...; doctor.webmd.com/practice/liberty-endoscopy-center-22220610-8245-4065-9bc1-eba0e8c1792d
 
 ---
@@ -402,8 +402,8 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Contact:** Ben Cohen – Owner (NPI authorized official)
 - **Email:** Not public – call (212) 772-6830
 - **Specialties:** Retina / vitreous surgery
-- **Notes:** Small single-specialty eye ASC; no chain found. CMS ZIP shows 10018 (typo; 10075 per NPI). CMS CCN 33C0001096. Status uncertain: map listings mark the center closed – verify it still operates.
-- **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001096); npiregistry.cms.hhs.gov (NPI 1508810656)
+- **Notes:** Small single-specialty eye ASC; no chain found. CMS ZIP shows 10018 (typo; 10075 per NPI). CMS CCN 33C0001096. Open (checked 2026-12-11): ~1,530 Medicare services billed in 2024 (mostly cataract 66984 and retina 67036); the 'closed' map labels are stale. Next door to Retina Associates of New York (140 E 80th St, Dr. Ben Cohen) – likely the owners' practice.
+- **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001096); npiregistry.cms.hhs.gov (NPI 1508810656); data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1508810656
 
 ---
 
@@ -416,8 +416,8 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Contact:** Jacqueline Jones – President (NPI authorized official)
 - **Email:** Not public – call (212) 231-7778
 - **Specialties:** Endoscopy, ophthalmology, orthopedics, other
-- **Notes:** Active in the CMS Q3 2026 file, but one directory lists it as closed – confirm it is operating. Same building as West Side GI; no link found. Open since 2013. CMS CCN 33C0001133. Status uncertain: one map listing marks the center closed – verify it still operates.
-- **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001133); npiregistry.cms.hhs.gov (NPI 1598039125); opengovny.com/health-facility/9490; carelistings.com/surgical-centers/manhattan-ny/manhattan-surgery-center
+- **Notes:** Same building as West Side GI; no link found. Open since 2013. CMS CCN 33C0001133. Open (checked 2026-12-11): ~1,500 Medicare services billed in 2024 (ortho, eye, breast); the 'closed' listings are stale. Opened 2013 as a partnership of Roosevelt Hospital (now Mount Sinai West), local surgeons and ASCOA (Becker's 2012) – check whether Mount Sinai still holds equity; if a majority, tier C.
+- **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001133); npiregistry.cms.hhs.gov (NPI 1598039125); opengovny.com/health-facility/9490; carelistings.com/surgical-centers/manhattan-ny/manhattan-surgery-center; data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1598039125; beckersasc.com – ASCOA partners with New York City hospital, local surgeons for new surgery center
 
 ---
 
@@ -460,8 +460,8 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Contact:** Corporate procurement (not public)
 - **Email:** Not public – use veintreatmentclinic.com
 - **Specialties:** Vein ablation (RFA, EVLA), VenaSeal, sclerotherapy
-- **Chain:** Vein Treatment Clinic (VIP Medical Group)
-- **Notes:** Chain already logged (VIP Medical Group). The Manhattan sites appear to be the group's flagships – likely where corporate purchasing sits.
+- **Chain:** VIP Medical Group
+- **Notes:** Chain already logged (VIP Medical Group). The Manhattan sites appear to be the group's flagships – likely where corporate purchasing sits. Chain detail: Vein Treatment Clinic (VIP Medical Group).
 - **Sources:** veintreatmentclinic.com/locations/new-york/midtown; veintreatmentclinic.com/locations/new-york/manhattan; veintreatmentclinic.com/doctor/dr-gulshan-sethi
 
 ---
@@ -505,9 +505,9 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Contact:** Helen Lowenwirth – Administrator (NPI authorized official)
 - **Email:** Not public – call (212) 375-1065
 - **Specialties:** GI endoscopy, pain management
-- **Chain:** Mount Sinai Health System; Physicians Endoscopy (PE GI Solutions)
-- **Notes:** JV of Beth Israel Medical Center (now Mount Sinai), 24 physician owners and Physicians Endoscopy (PE GI Solutions, ASC management). Hospital JV, so tier C (per state notes). Same building as Gramercy Surgery Center. CMS CCN 33C0001108. Website: parent Mount Sinai Health System; no location page found for East Side Endoscopy. One map listing marks it closed – verify status.
-- **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001108); npiregistry.cms.hhs.gov (NPI 1720215320); news.cision.com (NAPA partners with East Side Endoscopy); prnewswire.com (Physicians Endoscopy adds pain management to East Side Endoscopy)
+- **Chain:** Mount Sinai Health System / NYEE; PE GI Solutions / Physicians Endoscopy
+- **Notes:** JV of Beth Israel Medical Center (now Mount Sinai), 24 physician owners and Physicians Endoscopy (PE GI Solutions, ASC management). Hospital JV, so tier C (per state notes). Same building as Gramercy Surgery Center. CMS CCN 33C0001108. Website: parent Mount Sinai Health System; no location page found for East Side Endoscopy. Open (checked 2026-12-11): NPI updated 2025-11, ~1,460 Medicare services billed in 2024 and 1,717 colonoscopy cases in the 2025 CMS ASC quality release. Chain detail: Mount Sinai Health System; Physicians Endoscopy (PE GI Solutions).
+- **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001108); npiregistry.cms.hhs.gov (NPI 1720215320); news.cision.com (NAPA partners with East Side Endoscopy); prnewswire.com (Physicians Endoscopy adds pain management to East Side Endoscopy); data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1720215320; data.cms.gov/provider-data ASC Quality Measures – Facility, 2025 release (dataset 4jcv-atw7) – CCN 33C0001108
 
 ---
 
@@ -520,8 +520,8 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Contact:** Carnegie Hill: Scott Williams – Administrator (NPI). UWS Endoscopy: Brent Stackhouse – President (Managing Director, Mount Sinai Ventures)
 - **Email:** Not public – call (212) 860-6300
 - **Specialties:** GI endoscopy
-- **Chain:** Mount Sinai Health System (Mount Sinai Ventures)
-- **Notes:** Both appear tied to Mount Sinai's ambulatory ventures arm (MarketScreener), so tier C; Carnegie Hill is also NYGA-affiliated. Its PA billing number suggests a management company (possibly Physicians Endoscopy) – verify. One MapQuest listing marks Carnegie Hill closed, but CMS and NPI (updated 2025-11) show it active. CMS CCN 33C0001124, 33C0001203. Website: parent Mount Sinai Health System; no location page found for either center.
+- **Chain:** Mount Sinai Health System / NYEE
+- **Notes:** Both appear tied to Mount Sinai's ambulatory ventures arm (MarketScreener), so tier C; Carnegie Hill is also NYGA-affiliated. Its PA billing number suggests a management company (possibly Physicians Endoscopy) – verify. One MapQuest listing marks Carnegie Hill closed, but CMS and NPI (updated 2025-11) show it active. CMS CCN 33C0001124, 33C0001203. Website: parent Mount Sinai Health System; no location page found for either center. Chain detail: Mount Sinai Health System (Mount Sinai Ventures).
 - **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001124, 33C0001203); npiregistry.cms.hhs.gov (NPI 1497068761, 1477142784); marketscreener.com/insider/BRENT-STACKHOUSE-A33BJK; cbinsights.com/company/carnegie-hill-endoscopy
 
 ---
@@ -535,7 +535,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Contact:** Sarah Sanford – Member Manager (NPI authorized official, both entities)
 - **Email:** Not public – call (212) 516-8204
 - **Specialties:** Midtown West: ortho, spine, pain (4 ORs, 23-hour stays); Flatiron: ophthalmology (6 ORs)
-- **Chain:** Mount Sinai Health System; Merritt Healthcare
+- **Chain:** Mount Sinai Health System / NYEE; Merritt Healthcare
 - **Notes:** JV of Mount Sinai, surgeons and Merritt Healthcare (Ridgefield, CT ASC developer/manager). Merritt also runs Peakpoint Central Nassau (Long Island). Hospital JV, so tier C. CMS CCN 33C0001221, 33C0001222. Website: parent Mount Sinai Health System; only a 2024 press release found (Midtown West opening), no location page. Peakpoint Flatiron's opening not confirmed – verify.
 - **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001221, 33C0001222); npiregistry.cms.hhs.gov (NPI 1508643610, 1023895133); mountsinai.org/about/newsroom/2024/...peakpoint-midtown-west-surgery-center; beckersasc.com/new-asc-development/mount-sinai-opens-new-york-city-asc
 
@@ -550,7 +550,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Contact:** Maurice Carper – Administrator (NPI authorized official)
 - **Email:** Not public – call (212) 241-3364
 - **Specialties:** Multi-specialty surgery (Mount Sinai Dept. of Surgery)
-- **Chain:** Mount Sinai Health System
+- **Chain:** Mount Sinai Health System / NYEE
 - **Notes:** Mount Sinai-owned; health-system supply chain. CMS CCN 33C0001211.
 - **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001211); npiregistry.cms.hhs.gov (NPI 1821672957); mountsinai.org/care/surgery/services/ambulatory-surgery-center
 

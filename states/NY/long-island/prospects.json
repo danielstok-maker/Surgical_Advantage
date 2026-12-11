@@ -192,8 +192,8 @@
       "website": "None found",
       "contact": "Lisa Austin – Manager (NPI authorized official)",
       "email": "Not public – call",
-      "notes": "Physician majority (19 surgeons, ~70%) with Mather Hospital (Northwell) ~25% and contract manager Pinnacle III (Colorado). Physician-owned + manager = tier B per rule; hospital minority stake noted. Opening press release on matherhospital.org (Mather Hospital, minority partner); no center site found.",
-      "chain": "Pinnacle III (management); Mather Hospital/Northwell minority stake",
+      "notes": "Physician majority (19 surgeons, ~70%) with Mather Hospital (Northwell) ~25% and contract manager Pinnacle III (Colorado). Physician-owned + manager = tier B per rule; hospital minority stake noted. Opening press release on matherhospital.org (Mather Hospital, minority partner); no center site found. Chain detail: Pinnacle III (management); Mather Hospital/Northwell minority stake.",
+      "chain": "Pinnacle III; Northwell Health",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1881134815)",
@@ -233,8 +233,8 @@
       "website": "sightmd.com/locations/long-island-ambulatory-surgery-center-liasc",
       "contact": "John G. Passarelli, MD – Director (NYS Wadsworth record). Ellen Winter – Nurse/Administrator (NPI, 2017)",
       "email": "Not public – call (631) 231-4949",
-      "notes": "Serves SightMD patients. Check whether SightMD has a private-equity or management partner (not confirmed); if corporate-owned, move to C.",
-      "chain": "SightMD (affiliated eye group – ownership verify)",
+      "notes": "Serves SightMD patients. Check whether SightMD has a private-equity or management partner (not confirmed); if corporate-owned, move to C. Chain detail: SightMD (affiliated eye group – ownership verify).",
+      "chain": "SightMD / Sight Growth Partners",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1518057546)",
@@ -352,8 +352,8 @@
       "website": "None found",
       "contact": "Alicia Mohan – Administrator (NPI authorized official)",
       "email": "Not public – call (631) 307-9181",
-      "notes": "Physicians Endoscopy (now PE GI Solutions) bought a minority stake in 2017 and manages it. Physician-majority = tier B; manager may control purchasing. No center site found; minority owner/manager Physicians Endoscopy (SCA Health) per a 2017 press release.",
-      "chain": "Physicians Endoscopy / PE GI Solutions (minority owner & manager)",
+      "notes": "Physicians Endoscopy (now PE GI Solutions) bought a minority stake in 2017 and manages it. Physician-majority = tier B; manager may control purchasing. No center site found; minority owner/manager Physicians Endoscopy (SCA Health) per a 2017 press release. Chain detail: Physicians Endoscopy / PE GI Solutions (minority owner & manager).",
+      "chain": "PE GI Solutions / Physicians Endoscopy",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1366864514)",
@@ -445,8 +445,8 @@
       "website": "azuravascularcare.com",
       "contact": "Gregg Miller – Authorized Official (NPI). Yevgeny Savransky, MD – Director (NYS Wadsworth record)",
       "email": "Not public – call (516) 898-7299",
-      "notes": "Medicare-certified dialysis-access ASC (CMS ID 33C0001208). AZURA-OWNED (confirmed 2026-12-11, NPI registry): NPI 1003575218 lists authorized official Gregg Miller and mailing phone (610) 644-8900, the same official and Malvern, PA HQ line (40 Valley Stream Pkwy) used by Azura's American Access Care entities; Renal Focus ASC LLC NPI 1952069023 is the Brooklyn American Access Care site (960 40th St). Director Dr. Eugene (Gene) Savransky, NPI 1447264304. Pitch through Azura corporate, not locally. Website: parent Azura Vascular Care; no Plainview/Renal Focus location page found.",
-      "chain": "Azura Vascular Care (American Access Care) – chain already logged",
+      "notes": "Medicare-certified dialysis-access ASC (CMS ID 33C0001208). AZURA-OWNED (confirmed 2026-12-11, NPI registry): NPI 1003575218 lists authorized official Gregg Miller and mailing phone (610) 644-8900, the same official and Malvern, PA HQ line (40 Valley Stream Pkwy) used by Azura's American Access Care entities; Renal Focus ASC LLC NPI 1952069023 is the Brooklyn American Access Care site (960 40th St). Director Dr. Eugene (Gene) Savransky, NPI 1447264304. Pitch through Azura corporate, not locally. Website: parent Azura Vascular Care; no Plainview/Renal Focus location page found. Chain detail: Azura Vascular Care (American Access Care) – chain already logged.",
+      "chain": "Azura Vascular Care",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1003575218)",
@@ -506,7 +506,7 @@
       "contact": "Regent Surgical Health / Catholic Health supply chain. Alene Stewart – VP (East Hills NPI); Steve Puopolo – President of Governing Body (PrecisionCare NPI)",
       "email": "Not public – corporate",
       "notes": "Both are partnerships of Regent Surgical Health, Catholic Health (St. Francis Hospital for East Hills) and local physicians. Website: parent partner Catholic Health; no page found for either surgery center (Regent Surgical Health is the operating partner).",
-      "chain": "Regent Surgical Health + Catholic Health Services of Long Island",
+      "chain": "Regent Surgical Health; Catholic Health",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1760931349, 1679108914)",
@@ -525,8 +525,8 @@
       "website": "optum.com",
       "contact": "Optum supply chain; Christine Torre – Director (NPI, both centers)",
       "email": "Not public – corporate",
-      "notes": "Same authorized official on both NPIs. Optum national contracts likely.",
-      "chain": "Optum (UnitedHealth Group)",
+      "notes": "Same authorized official on both NPIs. Optum national contracts likely. Chain detail: Optum (UnitedHealth Group).",
+      "chain": "Optum / ProHEALTH",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1063427706, 1841222353)",

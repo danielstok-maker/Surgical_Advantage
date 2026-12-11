@@ -55,29 +55,6 @@
     },
     {
       "tier": "A",
-      "facility": "Flushing Vascular Center",
-      "type": "Vascular surgery office (vein / non-invasive vascular lab) – STATUS UNCERTAIN, likely closed",
-      "specialties": "Varicose & spider vein treatment (laser, RF ablation), arterial and venous diagnostic testing",
-      "address": "132-49 41st Rd, Suite 1B, Flushing, NY 11355",
-      "phone": "Not found – no registry or reliable public number (Majlessi Rye office (914) 967-0400 and Ilkhanizadeh Brooklyn office (718) 768-3560 per NPI)",
-      "website": "flushingvascular.com",
-      "contact": "Dr. Heshmat Majlessi, MD – Vascular Surgeon; Dr. Rahman Ilkhanizadeh, MD, FACS – Vascular Surgeon (both list this address on Zocdoc)",
-      "email": "Not public – no phone found for this site; reach physicians at their NPI offices",
-      "notes": "STATUS UNCERTAIN (registries do not settle it, but point to closed): no NPI record exists for Flushing Vascular Center or this address, and it is not in the CMS POS ASC file; MapQuest marks it CLOSED. Dr. Majlessi's NPI (1811063159, last updated 2007) lists only 233 Purchase St, Rye (he is Westchester #2); Dr. Ilkhanizadeh's NPI (1750300950, updated 2025-05) lists only 849 57th St, Brooklyn. Another practice owned by Dr. Ahmed Aslam (Community Health Medical Care PC, NPI 1508534470) is now in Suite 1C of the same building. Epoch Times covered a 2019 opening. Low priority; reach the physicians at their other offices if pursued. Website named in a 2023 QNS \"Best of\" listing; not opened – verify. Dr. Heshmat Majlessi practices here and also runs MAJ Surgery / Rye Vein Laser Center (Westchester row) – likely the same group; pitch once.",
-      "sources": [
-        "zocdoc.com/doctor/heshmat-majlessi-md-344007",
-        "zocdoc.com/doctor/rahman-ilkhanizadeh-md-facs-158338",
-        "mtec-sc.org/life-sciences/flushing-vascular-center",
-        "startpage.mapquest.com/us/new-york/flushing-vascular-center-431167680",
-        "epochtimes.com/b5/22/6/28/n13769376.htm",
-        "npiregistry.cms.hhs.gov (NPI 1811063159 Majlessi; 1750300950 Ilkhanizadeh; no NPI for the center)",
-        "data.cms.gov POS iQIES file Q3 2026 (dataset 086e48c4) (not listed)"
-      ],
-      "chain": "",
-      "status": "Not contacted"
-    },
-    {
-      "tier": "A",
       "facility": "New York Heart and Vascular Care, PC",
       "type": "Cardiology practice (interventional cardiologist; carotid/peripheral artery screening & treatment) – office lab unconfirmed",
       "specialties": "Cardiac catheterization/PCI (hospital-based), carotid & peripheral artery disease screening and treatment",
@@ -204,7 +181,7 @@
     },
     {
       "tier": "B",
-      "facility": "Mason Eye Surgery Center (Mason ESC, LLC)",
+      "facility": "APEX Eye Surgery Center (Mason ESC, LLC; formerly Mason Eye Surgery Center)",
       "type": "Ophthalmic ASC (2 ORs, Medicare-certified CMS 33C0001147; NYS DTC)",
       "specialties": "Ophthalmologic surgery (cataract etc.)",
       "address": "105-12 101st Ave, Ozone Park (Jamaica), NY 11416",
@@ -212,14 +189,16 @@
       "website": "None found",
       "contact": "Dr. Benjamin F. Mason, MD – Medical Director (NPI) / President of Mason Eye Care LLC",
       "email": "Not public – call facility",
-      "notes": "NPI 1285065490 'Mason ESC, LLC' dba Mason Eye Surgery Center (mailing 41-41 51st St, Woodside). CMS: certified 2015-06-02, active, 2 ORs, ophthalmology. The NPI in the old file (1912355157) is the physician practice Mason Eye Care LLC at the same address. Snippet said 'APEX Eye Surgery Center' and listed alt. phones (718) 847-3700 / 847-3600 – no registry uses the APEX name; verify. EMU Health is a separate ASC in Glendale (row below), not at this address. Not in the 2025 ASC quality file. State records list it as Mason ESC LLC dba APEX Eye Surgery Center – the center may now go by the APEX name.",
+      "notes": "NPI 1285065490 'Mason ESC, LLC' dba Mason Eye Surgery Center (mailing 41-41 51st St, Woodside). CMS: certified 2015-06-02, active, 2 ORs, ophthalmology. The NPI in the old file (1912355157) is the physician practice Mason Eye Care LLC at the same address. EMU Health is a separate ASC in Glendale (row below), not at this address. Not in the 2025 ASC quality file. Renamed 2026-12-11: the NYS DOH facility record lists operator Mason ESC, LLC with the facility name APEX Eye Surgery Center (alt. phones (718) 847-3700 / 847-3600). No ownership change found: same operator LLC and NPI, the CLIA record at this address names Yelena Mason, and Mason ESC still billed Medicare in 2024 (166 cataract cases). NPI still shows 'Mason Eye Surgery Center' (last updated 2013).",
       "sources": [
         "carelistings.com/surgical-centers/jamaica-ny/mason-eye-surgery-center/5ace88a293efd2372f9883d1",
         "opengovny.com/health-facility/9792",
         "wadsworth.org/node/559787",
         "apps.wcb.ny.gov MasonEyeSurgeryCenter.pdf",
         "npiregistry.cms.hhs.gov (NPI 1285065490; practice 1912355157)",
-        "data.cms.gov POS iQIES file Q3 2026 (dataset 086e48c4) – CCN 33C0001147"
+        "data.cms.gov POS iQIES file Q3 2026 (dataset 086e48c4) – CCN 33C0001147",
+        "wadsworth.org/node/559787 (NYS DOH facility record: APEX Eye Surgery Center, operator Mason ESC, LLC)",
+        "data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1285065490"
       ],
       "chain": "",
       "status": "Verified"
@@ -275,8 +254,8 @@
       "website": "None found",
       "contact": "Dr. Alan Yao – Medical Director (NPI authorized official); administrator not public",
       "email": "Not public – call facility",
-      "chain": "Frontier Healthcare (ASC management partner)",
-      "notes": "Physician-owned, opened with Frontier Healthcare (NY ASC management co.). NPI 1861743601 (updated 2026-07-01) gives dba 'SoHo Ambulatory Surgery Center' – the same LLC runs that Manhattan site (168 Centre St), which explains the (212) number in the snippet. CMS: certified 2013-10-17, active; 738 colonoscopy cases in 2025 quality data; CMS POS names The Joint Commission as accreditor. Dr. Yao also signs ABC Medical Services PLLC (NPI 1538485149, 132-52 41st Ave). PHHPC contingent approval early 2023. Frontier stays a management partner – tier B per decisions 2026-12-11. Frontier Healthcare's role here not confirmed by search (Frontier's confirmed JV is Queens Endoscopy ASC, Fresh Meadows) – verify.",
+      "chain": "Frontier Healthcare",
+      "notes": "Physician-owned, opened with Frontier Healthcare (NY ASC management co.). NPI 1861743601 (updated 2026-07-01) gives dba 'SoHo Ambulatory Surgery Center' – the same LLC runs that Manhattan site (168 Centre St), which explains the (212) number in the snippet. CMS: certified 2013-10-17, active; 738 colonoscopy cases in 2025 quality data; CMS POS names The Joint Commission as accreditor. Dr. Yao also signs ABC Medical Services PLLC (NPI 1538485149, 132-52 41st Ave). PHHPC contingent approval early 2023. Frontier stays a management partner – tier B per decisions 2026-12-11. Frontier role confirmed 2026-12-11: Becker's ASC Review ('Frontier Healthcare opens Flushing Endoscopy, 4th ASC since February') and Frontier's 2013 PR Newswire release name Flushing Endoscopy as a Frontier-developed, Frontier-managed center (opened April 2013). Whether Frontier still manages it today is not public. Chain detail: Frontier Healthcare (ASC management partner).",
       "sources": [
         "carelistings.com/surgical-centers/flushing-ny/flushing-endoscopy-center-llc/5ace88a293efd2372f9883cf",
         "beckersasc.com – Frontier Healthcare opens Flushing Endoscopy",
@@ -284,7 +263,8 @@
         "health.ny.gov PHHPC 2023-02-09 agenda",
         "npiregistry.cms.hhs.gov (NPI 1861743601)",
         "data.cms.gov POS iQIES file Q3 2026 (dataset 086e48c4) – CCN 33C0001140",
-        "data.cms.gov ASC Quality Measures (4jcv-atw7, 2025 data)"
+        "data.cms.gov ASC Quality Measures (4jcv-atw7, 2025 data)",
+        "prnewswire.com – Frontier Healthcare, New York's largest ASC management company, opens four NYC ambulatory surgery centers in three months (2013)"
       ],
       "status": "Verified"
     },
@@ -298,8 +278,8 @@
       "website": "None found",
       "contact": "Leslie Hernandez – CEO (NPI authorized official). Founders: Dr. Neil Brodsky, MD and Dr. Donald Palmadessa, MD (2013 press)",
       "email": "Not public – call facility",
-      "chain": "Frontier Healthcare (founding management partner); NPI mailing address points to PE GI Solutions / Physicians Endoscopy (SCA Health) – verify",
-      "notes": "CMS: certified 2014-02-13, 5 rooms, active; 2,156 colonoscopy cases in 2025 quality data (busiest Queens GI ASC). NPI 1780935528 (updated 2025-10-29) has its mailing address at 2500 York Rd Ste 300, Jamison PA – the HQ address of PE GI Solutions / Physicians Endoscopy (part of SCA Health/Optum). That suggests PE GI now manages it or holds a stake. Physician ownership not confirmed: if PE GI/SCA owns control, move to tier C (SCA Health). Same building as an HSS Queens office.",
+      "chain": "Frontier Healthcare",
+      "notes": "CMS: certified 2014-02-13, 5 rooms, active; 2,156 colonoscopy cases in 2025 quality data (busiest Queens GI ASC). NPI 1780935528 (updated 2025-10-29) has its mailing address at 2500 York Rd Ste 300, Jamison PA – the HQ address of PE GI Solutions / Physicians Endoscopy (part of SCA Health/Optum). That suggests PE GI now manages it or holds a stake. Physician ownership not confirmed: if PE GI/SCA owns control, move to tier C (SCA Health). Same building as an HSS Queens office. Chain detail: Frontier Healthcare (founding management partner); NPI mailing address points to PE GI Solutions / Physicians Endoscopy (SCA Health) – verify.",
       "sources": [
         "carelistings.com/surgical-centers/flushing-ny/queens-endoscopy-asc-llc/5ace88a293efd2372f9883d7",
         "npiregistry.cms.hhs.gov (NPI 1780935528)",
@@ -320,8 +300,8 @@
       "website": "None found",
       "contact": "Dr. Azeem Khan, MD – Owner (NPI authorized official); co-founder Dr. Thomas Izquierdo, MD (2013 press); administrator not public",
       "email": "Not public – call facility",
-      "chain": "Frontier Healthcare (ASC management partner)",
-      "notes": "NPI 1558612762 (updated 2022). CMS: certified 2013-07-19, active, 4 rooms (snippet said 5); 448 colonoscopy cases in 2025 quality data. CMS POS names AAAASF as its current accreditor (2013 press said AAAHC). Medicare-certified, so a directory claim 'not accepting Medicare' is wrong. Opened March 2013 with Frontier Healthcare.",
+      "chain": "Frontier Healthcare",
+      "notes": "NPI 1558612762 (updated 2022). CMS: certified 2013-07-19, active, 4 rooms (snippet said 5); 448 colonoscopy cases in 2025 quality data. CMS POS names AAAASF as its current accreditor (2013 press said AAAHC). Medicare-certified, so a directory claim 'not accepting Medicare' is wrong. Opened March 2013 with Frontier Healthcare. Chain detail: Frontier Healthcare (ASC management partner).",
       "sources": [
         "prnewswire.com – Queens gastroenterologists open endoscopy center in Rego Park",
         "doctor.webmd.com/practice/queens-boulevard-endoscopy-center-32458567-6296-4633-8f59-481568402c59",
@@ -425,8 +405,8 @@
       "website": "veintreatmentclinic.com/clinic/astoria-ny",
       "contact": "Dr. Shaun Cole – lead physician (QNS); corporate procurement",
       "email": "Not public – corporate",
-      "chain": "Vein Treatment Clinic (VIP Medical Group)",
-      "notes": "Chain already logged (VIP Medical Group). Opened Nov 2025. No registry record for the Astoria site; Dr. Cole's NPI (1659692374) lists only the 290 Madison Ave flagship.",
+      "chain": "VIP Medical Group",
+      "notes": "Chain already logged (VIP Medical Group). Opened Nov 2025. No registry record for the Astoria site; Dr. Cole's NPI (1659692374) lists only the 290 Madison Ave flagship. Chain detail: Vein Treatment Clinic (VIP Medical Group).",
       "sources": [
         "veintreatmentclinic.com/clinic/astoria-ny",
         "qns.com/2025/12/vein-treatment-clinic-cvi-varicose-veins/",
@@ -464,8 +444,8 @@
       "website": "mountsinai.org",
       "contact": "Anthony DeGradi – Managing Partner (NPI authorized official); supply chain via New York Eye and Ear Infirmary of Mount Sinai (not public)",
       "email": "Not public – call facility",
-      "chain": "Mount Sinai Health System (New York Eye and Ear Infirmary)",
-      "notes": "NEW group for chains.md: opened by NYEE of Mount Sinai (2014 report); likely on Mount Sinai contracts. Benchmark pitch only. NPI 1851717383 updated 2026-12-10. CMS: certified 2015-05-07, active; CMS POS names The Joint Commission as accreditor (snippet and a Becker's item said AAAHC). CMS phone (781) 812-4465. Current Mount Sinai stake not confirmed by a registry – verify. Website: parent Mount Sinai Health System (New York Eye and Ear Infirmary); no location page found for the Bayside ASC.",
+      "chain": "Mount Sinai Health System / NYEE",
+      "notes": "NEW group for chains.md: opened by NYEE of Mount Sinai (2014 report); likely on Mount Sinai contracts. Benchmark pitch only. NPI 1851717383 updated 2026-12-10. CMS: certified 2015-05-07, active; CMS POS names The Joint Commission as accreditor (snippet and a Becker's item said AAAHC). CMS phone (781) 812-4465. Current Mount Sinai stake not confirmed by a registry – verify. Website: parent Mount Sinai Health System (New York Eye and Ear Infirmary); no location page found for the Bayside ASC. Chain detail: Mount Sinai Health System (New York Eye and Ear Infirmary).",
       "sources": [
         "carelistings.com/surgical-centers/bayside-ny/north-queens-surgical-center/5ace88a293efd2372f9883d4",
         "npiregistry.cms.hhs.gov (NPI 1851717383)",
