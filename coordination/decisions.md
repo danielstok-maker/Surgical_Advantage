@@ -4,6 +4,8 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
 
+- **Invoice capture joins the CRM, as a secondary step.** User confirmed: the CRM may take uploaded invoices (Claude reads them, a person reviews, lines and dated prices are saved against the account), but only after the core CRM is finished (pipeline board, dashboard, map, admin). Catalog matching and savings reports stay later. Prices and invoices live only in the app's data store, never in git, and are internal only. Supersedes "invoices stay in Base44 for now".
+
 - **Slow mode, stay on the cloud.** User wants usage kept down and is fine with slow progress: one chat at a time, at most one helper, main chat starts each job; unused chats archived (reopen later). NY, NJ, CT, PA state chats archived with nothing unpushed; FL archived once its Charlotte draft is pushed. Open work listed in STATUS.md.
 - **Canonical chain names.** `chain` must match the bold parent name in chains.md; qualifiers go in notes (CRM found 276 spellings for ~125 parents).
 
