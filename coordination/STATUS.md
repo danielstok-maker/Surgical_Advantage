@@ -7,9 +7,9 @@ Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync
 | NY | 12 / 12 | 260 | — | — |
 | NJ | 3 / 3 | 123 | — | — |
 | PA | 7 / 7 | 141 | — | — |
-| CT | 7 / 7 | 95 | — | — |
+| CT | 7 / 7 | 93 | — | — |
 | FL | 13 / 13 | 385 | — | — |
-| **Total** | **42 / 42** | **1004** | | |
+| **Total** | **42 / 42** | **1002** | | |
 
 Nothing has been sent in any area.
 
@@ -41,10 +41,10 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 | PA | Scranton/Wilkes-Barre | 19 (A 5, B 8, C 6), list only | [scranton_wilkes_barre_gpo_prospects.xlsx](../states/PA/scranton-wilkes-barre/scranton_wilkes_barre_gpo_prospects.xlsx) | [scranton_wilkes_barre_gpo_outreach.md](../states/PA/scranton-wilkes-barre/scranton_wilkes_barre_gpo_outreach.md) |
 | PA | Erie | 8 (A 1, B 1, C 6), list only | [erie_gpo_prospects.xlsx](../states/PA/erie/erie_gpo_prospects.xlsx) | [erie_gpo_outreach.md](../states/PA/erie/erie_gpo_outreach.md) |
 | PA | Venango/Mercer | 4 (A 1, B 2, C 1), list only | [venango_mercer_gpo_prospects.xlsx](../states/PA/venango-mercer/venango_mercer_gpo_prospects.xlsx) | [venango_mercer_gpo_outreach.md](../states/PA/venango-mercer/venango_mercer_gpo_outreach.md) |
-| CT | Fairfield County | 32 (A 7, B 7, C 18), list only | [fairfield_gpo_prospects.xlsx](../states/CT/fairfield/fairfield_gpo_prospects.xlsx) | [fairfield_gpo_outreach.md](../states/CT/fairfield/fairfield_gpo_outreach.md) |
+| CT | Fairfield County | 31 (A 7, B 7, C 17), list only | [fairfield_gpo_prospects.xlsx](../states/CT/fairfield/fairfield_gpo_prospects.xlsx) | [fairfield_gpo_outreach.md](../states/CT/fairfield/fairfield_gpo_outreach.md) |
 | CT | New Haven County | 25 (A 6, B 8, C 11), list only | [new_haven_gpo_prospects.xlsx](../states/CT/new-haven/new_haven_gpo_prospects.xlsx) | [new_haven_gpo_outreach.md](../states/CT/new-haven/new_haven_gpo_outreach.md) |
 | CT | Hartford County | 22 (A 2, B 6, C 14), list only | [hartford_gpo_prospects.xlsx](../states/CT/hartford/hartford_gpo_prospects.xlsx) | [hartford_gpo_outreach.md](../states/CT/hartford/hartford_gpo_outreach.md) |
-| CT | Middlesex County | 5 (A 0, B 1, C 4), list only | [middlesex_gpo_prospects.xlsx](../states/CT/middlesex/middlesex_gpo_prospects.xlsx) | [middlesex_gpo_outreach.md](../states/CT/middlesex/middlesex_gpo_outreach.md) |
+| CT | Middlesex County | 4 (A 0, B 1, C 3), list only | [middlesex_gpo_prospects.xlsx](../states/CT/middlesex/middlesex_gpo_prospects.xlsx) | [middlesex_gpo_outreach.md](../states/CT/middlesex/middlesex_gpo_outreach.md) |
 | CT | New London County | 7 (A 1, B 1, C 5), list only | [new_london_gpo_prospects.xlsx](../states/CT/new-london/new_london_gpo_prospects.xlsx) | [new_london_gpo_outreach.md](../states/CT/new-london/new_london_gpo_outreach.md) |
 | CT | Litchfield County | 2 (A 0, B 0, C 2), list only | [litchfield_gpo_prospects.xlsx](../states/CT/litchfield/litchfield_gpo_prospects.xlsx) | [litchfield_gpo_outreach.md](../states/CT/litchfield/litchfield_gpo_outreach.md) |
 | CT | Tolland/Windham Counties | 2 (A 1, B 1, C 0), list only | [tolland_windham_gpo_prospects.xlsx](../states/CT/tolland-windham/tolland_windham_gpo_prospects.xlsx) | [tolland_windham_gpo_outreach.md](../states/CT/tolland-windham/tolland_windham_gpo_outreach.md) |
@@ -65,5 +65,5 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 ## Open work (slow mode: one at a time, started by the main chat, in this order)
 
 1. **CRM step 5, dashboard** (CRM chat, `claude/crm`): step 4 (pipeline board) is built; waiting for the user's feedback.
-2. **State checks** from the websites passes (details in decisions.md), one fresh chat each: FL done 2026-12-11 (Dr. Qamar pitch-or-skip waits for the user); NY and NJ done 2026-12-11; now CT (drop Ortho & Neurosurgery Center of Greenwich; Avon Cardiology/Trinity; K&H Medical Cromwell; Modern Vein Care of CT).
+2. ~~State checks~~: done 2026-12-11 (FL, NY, NJ, CT). Leftover "verify" items are in each STATE.md; Dr. Qamar (FL) pitch-or-skip waits for the user.
 3. **CRM clean-up list**: `facility_id` field (CRM's SI-xxxxx IDs) in prospects.json; review the CRM's possible duplicates, chain-tier conflicts and unmapped chain names (re-count after the state checks).

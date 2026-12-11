@@ -4,6 +4,8 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
 
+- **CT flags pass merged; CT now 93 (A 17 · B 24 · C 52).** Removed Orthopaedic & Neurosurgery Center of Greenwich (dissolved 2018; Greenwich Hospital's own ASC) and K&H Medical CT, Cromwell (no office, stale NPI). Waterbury Surgery Center stays B (UConn likely ~21%). Still verify: Avon Cardiology (Dr. Sagiv listed at Trinity Canton, but a new Avon Cardiology LLC NPI appeared 2026-10-22), Modern Vein Care of CT (not shown to be local; same-name practice in Bayonne NJ). **All state checks from the websites passes are now done.**
+
 - **NJ ownership-ties pass merged; NJ now 123 (A 35 · B 55 · C 33).** B→C: Bergen-Passaic Cataract (SCA + Virtua + physicians), Campus Eye Group ASC (The Beekman Group + Virtua JV), Endo Surgi Center of Old Bridge (on Virtua's locations page, stake to verify). Teaneck GI stays B under Allied Digestive Health (Covenant tie weak). NASPAC is independent, not Penn. Still verify: Hamilton Endoscopy (RWJBH, no stake shown, stays B), Franklin SC (old SCA link only, stays B), North Jersey Vein Laser Center (STATUS UNCERTAIN, call before pitching). The combined NJ health-system row in chains.md stays as one row for now, since `chain` values use its name.
 
 - **NY flags pass merged; NY now 260 (235 + Brooklyn's 25).** All 5 status-uncertain centers are open (2024 Medicare ASC billing). Dutchess ASC moved to 325 Founders Way; Dr. Dossa's address corrected to 1101 Victory Blvd. Central NY Eye Center B→C (Optum / CareMount). Mason Eye SC renamed APEX Eye SC (no ownership change found). Frontier at Flushing Endoscopy confirmed. Dr. Majlessi listed once (Westchester); Queens duplicate removed. Every NY `chain` value now uses the exact chains.md name.

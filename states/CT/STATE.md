@@ -62,7 +62,7 @@ Doubtful: Orthopedic Associates Surgery Center licence expiry 09/30/2026 (confir
 ## Handoff to main
 _Items for the main chat: new chains (name + parent company + areas), questions, decisions needed. The main chat clears them after `/sync-main`._
 
-> Handled by main on 2026-12-11: everything below, through the websites backfill (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
+> Handled by main on 2026-12-11: everything below, through the websites-backfill flags pass (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
 
 **Fairfield County (2026-12-11), logged chains with CT sites (tier C):**
 - USA Clinics Group: Fairfield (1 Sasco Hill Rd); two Stamford registrations last updated 2020, may be stale.
