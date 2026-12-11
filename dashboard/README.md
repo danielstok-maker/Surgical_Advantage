@@ -1,0 +1,45 @@
+# Surgical Advantage CRM (prototype)
+
+The sales CRM: the first section of the app that will later also hold the catalog and invoice/savings sections (still in Base44 for now). Owned by the CRM chat; it only **reads** `states/` and `coordination/`.
+
+## Open it
+- `dashboard/index.html` in a browser (Chrome/Edge/Firefox), or serve the folder: `cd dashboard && python3 -m http.server` → http://localhost:8000
+- No build step, no server, no logins yet. "Viewing as" (top right) switches between demo users to test roles.
+- Rep edits (stage, owner, notes, activity…) are saved **in this browser only**. Data & import → Export rep data / Restore to move them.
+
+## Refresh the research data
+```bash
+python3 dashboard/tools/import_research.py     # needs openpyxl (Brooklyn .xlsx); optional: pip install zipcodes (map pins)
+```
+Writes `dashboard/data/research.json` (+ `research.js`, the same data for opening from disk) and updates `dashboard/data/id_map.json`. Then open the app: a banner offers "Import latest" with a preview of new and changed facilities. Rep fields are never overwritten, because they're stored separately and keyed by permanent ID.
+
+## Permanent IDs
+| Prefix | Entity | Notes |
+|---|---|---|
+| `SA-00001` | Account | The ID the catalog and invoice sections will link to. Never renumbered. |
+| `SI-00001` | Site | One per research row. Matched across imports by name + ZIP, then phone + ZIP, then street + ZIP. |
+| `CH-0001` | Chain | One per parent company; also gets a corporate Account. |
+`id_map.json` is the register. Don't edit it by hand. A facility that drops out of the research keeps its ID and shows as "no longer listed".
+
+## Data model (plain entities, exportable as CSV/JSON per entity for Base44)
+- **Account**: who buys and decides. `kind` = facility | corporate. Research fields (name, tier, category, state, area, chain) + rep fields (owner, priority, parent account, new build, next step + date).
+- **Site**: a physical location = one research row (address, phone, website, research contact text, notes, sources, flags, size signal, lat/lng).
+- **Chain**: parent company with all the spellings seen in research (`aliases`), its sites, and its corporate account.
+- **Contact**: split from the research text (marked "from research, unverified") or added by a rep.
+- **Opportunity**: one open per account. Stage, stage entered date, checkpoint ticks, lost reason + revisit date. Tier C chain sites have none: the chain's corporate account carries the pitch.
+- **StageChange**: every move, with days spent in the old stage and any checkpoints skipped (with the reason).
+- **Activity**: call, visit, email (logged), note. Nothing is ever sent.
+- **Document**, **User**, **Role**: roles hold permissions; each user can override any permission.
+
+## Pipeline
+Targeted → Contacted → Qualified → Invoices received → Report approved → Report delivered → Membership signed → Onboarding → Savings verified, plus Lost / Not now (reason + revisit date). Exit checkpoints per stage come from the spec. Moving on with boxes unticked asks for a reason. Stalled after 14 days (Onboarding 30, Savings verified 90; adjustable). New ASC builds swap "Invoices received" for "Opening list received". "Invoices received" and "Report approved" are manual checkboxes until the invoice section exists.
+
+## Rules
+- Nothing is ever sent from this tool. No contact details are invented; every site shows its sources.
+- No prices, invoices or contract terms in this section or in git. Size is shown as a signal (ORs, Medicare-certified, sites), never dollars.
+
+## Steps
+1. ✅ Data model + import (`tools/import_research.py`, permanent IDs, chain mapping, contact split, data-quality list)
+2. ✅ Accounts table: search, filters, saved views, bulk owner/priority, research card per account
+3. Account page: checkpoints, contacts, activity log, timeline, documents, next step
+4. Pipeline board · 5. Dashboard · 6. Map · 7. Admin (users, roles and permissions, reports, data-quality queue, export)
