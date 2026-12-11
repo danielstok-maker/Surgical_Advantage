@@ -445,7 +445,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Orthopedics; multi-specialty
 - **Chain:** USPI (United Surgical Partners International)
-- **Notes:** Chain already logged. Orlando Ophthalmology SC and University Surgical Center are Orlando Health/USP joint ventures and AdventHealth Mills Park is an AdventHealth/USPI JV – left out as hospital-owned.
+- **Notes:** NSCH check 2026-12-11: on every AHCA licence that names National Surgery Center Holdings (NSCH), the owner of record at the top is USPI Holding Company, Inc. (100%), with NSCH as intermediate owner and manager; filed under USPI by the owner-of-record rule. NSCH: parent to confirm. Currency Circle SC: USPI Holding Company 100%, managed by NSCH. Chain already logged. Orlando Ophthalmology SC and University Surgical Center are Orlando Health/USP joint ventures and AdventHealth Mills Park is an AdventHealth/USPI JV – left out as hospital-owned.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=286044; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=476862
 
 ---

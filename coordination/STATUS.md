@@ -4,12 +4,12 @@ Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync
 
 | State | Areas done / total | Prospects | In progress | Not started |
 |---|---|---|---|---|
-| NY | 6 / 7 | 166 | Staten Island | — |
+| NY | 7 / 7 | 183 | — | — |
 | NJ | 3 / 3 | 96 | — | — |
 | PA | 3 / 3 | 86 | — | — |
 | CT | 3 / 3 | 79 | — | — |
 | FL | 5 / 5 | 171 | — | — |
-| **Total** | **20 / 21** | **598** | | |
+| **Total** | **21 / 21** | **615** | | |
 
 Nothing has been sent in any area.
 
@@ -23,8 +23,9 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 | NY | Queens | 20 (A 6, B 9, C 5), list only | [queens_gpo_prospects.xlsx](../states/NY/queens/queens_gpo_prospects.xlsx) | [queens_gpo_outreach.md](../states/NY/queens/queens_gpo_outreach.md) |
 | NY | Manhattan | 37 (A 12, B 14, C 11), list only | [manhattan_gpo_prospects.xlsx](../states/NY/manhattan/manhattan_gpo_prospects.xlsx) | [manhattan_gpo_outreach.md](../states/NY/manhattan/manhattan_gpo_outreach.md) |
 | NY | Bronx | 25 (A 7, B 11, C 7), list only | [bronx_gpo_prospects.xlsx](../states/NY/bronx/bronx_gpo_prospects.xlsx) | [bronx_gpo_outreach.md](../states/NY/bronx/bronx_gpo_outreach.md) |
-| NY | Long Island | 34 (A 11, B 14, C 9), list only | [long_island_gpo_prospects.xlsx](../states/NY/long-island/long_island_gpo_prospects.xlsx) | [long_island_gpo_outreach.md](../states/NY/long-island/long_island_gpo_outreach.md) |
-| NY | Westchester | 25 (A 8, B 9, C 8), list only | [westchester_gpo_prospects.xlsx](../states/NY/westchester/westchester_gpo_prospects.xlsx) | [westchester_gpo_outreach.md](../states/NY/westchester/westchester_gpo_outreach.md) |
+| NY | Staten Island | 20 (A 5, B 10, C 5), list only | [staten_island_gpo_prospects.xlsx](../states/NY/staten-island/staten_island_gpo_prospects.xlsx) | [staten_island_gpo_outreach.md](../states/NY/staten-island/staten_island_gpo_outreach.md) |
+| NY | Long Island | 33 (A 11, B 13, C 9), list only | [long_island_gpo_prospects.xlsx](../states/NY/long-island/long_island_gpo_prospects.xlsx) | [long_island_gpo_outreach.md](../states/NY/long-island/long_island_gpo_outreach.md) |
+| NY | Westchester | 23 (A 8, B 7, C 8), list only | [westchester_gpo_prospects.xlsx](../states/NY/westchester/westchester_gpo_prospects.xlsx) | [westchester_gpo_outreach.md](../states/NY/westchester/westchester_gpo_outreach.md) |
 | NJ | North Jersey | 34 (A 13, B 12, C 9), list only | [north_jersey_gpo_prospects.xlsx](../states/NJ/north-jersey/north_jersey_gpo_prospects.xlsx) | [north_jersey_gpo_outreach.md](../states/NJ/north-jersey/north_jersey_gpo_outreach.md) |
 | NJ | Central Jersey | 32 (A 10, B 13, C 9), list only | [central_jersey_gpo_prospects.xlsx](../states/NJ/central-jersey/central_jersey_gpo_prospects.xlsx) | [central_jersey_gpo_outreach.md](../states/NJ/central-jersey/central_jersey_gpo_outreach.md) |
 | NJ | South Jersey | 30 (A 9, B 12, C 9), list only | [south_jersey_gpo_prospects.xlsx](../states/NJ/south-jersey/south_jersey_gpo_prospects.xlsx) | [south_jersey_gpo_outreach.md](../states/NJ/south-jersey/south_jersey_gpo_outreach.md) |
