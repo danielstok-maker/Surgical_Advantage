@@ -12,12 +12,12 @@ Owned by the **PA state chat**. Only that chat edits this folder (helpers write 
 | Harrisburg/Lancaster/York | `harrisburg-lancaster-york` | Done | 30 (A 7, B 15, C 8), ASCs checked against PA DOH licensed-ASC list (PASDA, Sep 2025). Dauphin, Cumberland, Lancaster, York. Small independent pool: UPMC, Penn State Health, WellSpan and LGH employ most vascular/IR. 2026-12-11 |
 | Scranton/Wilkes-Barre | `scranton-wilkes-barre` | Done | 19 (A 5, B 8, C 6). Lackawanna + Luzerne (+1 Wayne ASC). Thin: Geisinger, LVHN/Jefferson and Tenor Health employ nearly all vascular/IR; A2–A5 weak. ASCs checked vs DOH list, DOH surveys, CMS POS. 2026-12-11 |
 | Erie | `erie` | Done | 8 (A 1, B 1, C 6). Erie + Crawford + Warren. Very thin: UPMC Hamot, AHN Saint Vincent and LECOM employ nearly all vascular/cardiology; no independent office PAD/dialysis-access billing in 2024. 2026-12-11 |
-| Venango/Mercer | `venango-mercer` | Searching | Approved 2026-12-11. Seneca, Hermitage, Franklin, Oil City, Sharon, Grove City. |
+| Venango/Mercer | `venango-mercer` | Done | 4 (A 1, B 2, C 1). Venango + Mercer. Very thin: only 3 licensed ASCs; no in-office vein/PAD/dialysis-access billing in 2024. 2026-12-11 |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search PA <folder>`.
 
-Original three areas done (2026-12-11); verification passes running. All six PA areas searched and verified (2026-12-11): 137 facilities (A 36, B 59, C 42) with the Pittsburgh additions; Venango/Mercer searching. Next: verification calls, or Venango/Mercer if the main chat wants more.
+Original three areas done (2026-12-11); verification passes running. All six PA areas searched and verified (2026-12-11): 141 facilities (A 37, B 61, C 43) across 7 areas incl. Venango/Mercer. Next: verification calls, or Venango/Mercer if the main chat wants more.
 
 ## Where to look
 PA DOH ambulatory surgical facility list, NPI registry, CMS ASC list.
@@ -92,6 +92,13 @@ Doubtful: Hazleton Ambulatory Surgical Center (B) shares a DOH-listed website wi
 3. LECOM Ambulatory Surgery Center (C): opened Oct 2024 with a cath lab; benchmark/secondary-contract pitch to LECOM.
 
 Doubtful: Pine Grove ASC (Russell) closed Dec 2024, left out; Saint Vincent's two centers DOH-licensed but Medicare ASC certification ended (2012, 2003); Premier's DOH website (premierexton.com) looks like a data error; Vista Veins' Erie address (2409 State St) unconfirmed, no row. Out of scope for later: The Surgery & Laser Center (Seneca, Venango Co.), Varis Vein Institute (Hermitage, Mercer Co.).
+
+### Venango/Mercer: leads
+1. Varis Vein Institute, Hermitage office (A): Ohio-based physician-owned vein group, Dr. Mehrdad Zarrinmakan (main office 8952 E Market St, Warren OH, (330) 856-5334); only independent vein practice in the two counties. Hermitage address not found; procedures likely billed from Ohio.
+2. Hermitage Endoscopy Center (B): 949 N Hermitage Rd, (724) 979-8515, CCN 39C0001371; physician-owned (Dr. Adel Youssef, also Warren Gastro Endoscopy, OH).
+3. LindenPointe Surgical Center (B): oral/maxillofacial ASC, Hermitage; newly licensed 2026, weak fit.
+4. The Surgery & Laser Center, Seneca (C): 4-OR multi-specialty ASC, likely AmSurg JV (B if physician-majority).
+Left out: Surgery Center at Linden Pointe / Advanced Pain and Rehab ASC (Medicare ended 2019, not licensed); Dr. Jon Henwood (hospital work only). pasurgerylaser.com, varisvein.com, northeastohiogastro.com blocked here.
 
 ## Handoff to main
 _Items for the main chat: new chains (name + parent company + areas), questions, decisions needed. The main chat clears them after `/sync-main`._
@@ -174,3 +181,9 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 **Pittsburgh additions (2026-12-11)**
 - New: **Penn Highlands Healthcare / Monongahela Valley Hospital**, hospital JV partner in Spartan Health Surgicenter (kept B pending ownership split).
 - US Digestive Health Uniontown now a row (already in chains.md).
+
+**Venango/Mercer (done 2026-12-11)**
+- Logged: **AmSurg** (likely) The Surgery & Laser Center, Seneca (LLC president a former AmSurg SVP; split unconfirmed).
+- New: **Meadville Medical Center** owns Shenango Valley Cardiology (Hermitage); hospital-owned, no row.
+- Systems, no rows: **Tenor Health Foundation** owns Sharon Regional since March 2025 (incl. Vein Center, 2395 Garden Way, Hermitage; cardiac services run with Butler Memorial / Independence Health since Jan 2026); UPMC Northwest and Horizon; AHN Grove City.
+- PA total: 141 (A 37, B 61, C 43) across 7 areas.
