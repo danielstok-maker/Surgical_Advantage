@@ -8,8 +8,8 @@ Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync
 | NJ | 3 / 3 | 123 | — | — |
 | PA | 7 / 7 | 141 | — | — |
 | CT | 7 / 7 | 95 | — | — |
-| FL | 11 / 11 | 364 | — | — |
-| **Total** | **40 / 40** | **984** | | |
+| FL | 13 / 13 | 388 | — | — |
+| **Total** | **42 / 42** | **1008** | | |
 
 Nothing has been sent in any area.
 
@@ -58,11 +58,12 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 | FL | Space Coast | 34 (A 13, B 14, C 7), list only | [space_coast_gpo_prospects.xlsx](../states/FL/space-coast/space_coast_gpo_prospects.xlsx) | [space_coast_gpo_outreach.md](../states/FL/space-coast/space_coast_gpo_outreach.md) |
 | FL | Gainesville/Ocala | 36 (A 15, B 13, C 8), list only | [gainesville_ocala_gpo_prospects.xlsx](../states/FL/gainesville-ocala/gainesville_ocala_gpo_prospects.xlsx) | [gainesville_ocala_gpo_outreach.md](../states/FL/gainesville-ocala/gainesville_ocala_gpo_outreach.md) |
 | FL | Tallahassee | 13 (A 3, B 4, C 6), list only | [tallahassee_gpo_prospects.xlsx](../states/FL/tallahassee/tallahassee_gpo_prospects.xlsx) | [tallahassee_gpo_outreach.md](../states/FL/tallahassee/tallahassee_gpo_outreach.md) |
-| FL | Pensacola | 23 (A 9, B 8, C 6), list only | [pensacola_gpo_prospects.xlsx](../states/FL/pensacola/pensacola_gpo_prospects.xlsx) | [pensacola_gpo_outreach.md](../states/FL/pensacola/pensacola_gpo_outreach.md) |
+| FL | Pensacola | 20 (A 6, B 8, C 6), list only | [pensacola_gpo_prospects.xlsx](../states/FL/pensacola/pensacola_gpo_prospects.xlsx) | [pensacola_gpo_outreach.md](../states/FL/pensacola/pensacola_gpo_outreach.md) |
+| FL | Charlotte County | 18 (A 12, B 1, C 5), list only | [charlotte_gpo_prospects.xlsx](../states/FL/charlotte/charlotte_gpo_prospects.xlsx) | [charlotte_gpo_outreach.md](../states/FL/charlotte/charlotte_gpo_outreach.md) |
+| FL | Panama City / Bay County | 9 (A 4, B 1, C 4), list only | [panama_city_gpo_prospects.xlsx](../states/FL/panama-city/panama_city_gpo_prospects.xlsx) | [panama_city_gpo_outreach.md](../states/FL/panama-city/panama_city_gpo_outreach.md) |
 
-## Open work (slow mode: one at a time, started by the main chat)
+## Open work (slow mode: one at a time, started by the main chat, in this order)
 
-1. **Websites backfill** (required field since 2026-12-11): NY Bronx 14, Buffalo 18, Rochester 7, Syracuse 14, Brooklyn xlsx; CT Fairfield 32, Hartford 15, Litchfield 2, Middlesex 4; PA Philadelphia 16, Lehigh Valley 2, Varis Vein check (Venango/Mercer). Until done, `build_area_files.py` refuses those areas.
-2. **FL Charlotte County**: unreviewed draft (18 rows) on `claude/state-fl`, no websites yet. Review, fill websites, merge.
-3. **FL Panama City / Bay County**: not started; 3 Bay rows still sit in Pensacola.
-4. **CRM chat** (`claude/crm`): building; suggests a `facility_id` field (CRM's SI-xxxxx IDs) in prospects.json and a review of 83 possible duplicates, 24 chain-tier conflicts and 61 unmapped chain names.
+1. **CRM step 4, pipeline board** (CRM chat, `claude/crm`): waiting to start now that FL is merged.
+2. **Websites backfill** (required field since 2026-12-11), one fresh state chat each: NY Bronx 14, Buffalo 18, Rochester 7, Syracuse 14, Brooklyn xlsx; then CT Fairfield 32, Hartford 15, Litchfield 2, Middlesex 4; then PA Philadelphia 16, Lehigh Valley 2, Varis Vein check (Venango/Mercer). Until done, `build_area_files.py` refuses those areas.
+3. **CRM clean-up list**: `facility_id` field (CRM's SI-xxxxx IDs) in prospects.json; review 83 possible duplicates, 24 chain-tier conflicts, 61 unmapped chain names; older FL areas use non-exact chain strings (e.g. "USPI (Tenet) – NSCH").
