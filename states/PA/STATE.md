@@ -8,12 +8,12 @@ Owned by the **PA state chat**. Only that chat edits this folder (helpers write 
 |---|---|---|---|
 | Philadelphia & suburbs | `philadelphia` | Done | 31 (A 12, B 11, C 8). Philadelphia + Bucks, Montgomery, Delaware, Chester. 2026-12-11 |
 | Pittsburgh | `pittsburgh` | Done | 30 (A 11, B 13, C 6). Allegheny + Butler, Washington, Westmoreland, Beaver. Independent vascular is thin: most A are small vein offices. 2026-12-11 |
-| Lehigh Valley | `lehigh-valley` | Searching |  |
+| Lehigh Valley | `lehigh-valley` | Done | 27 (A 9, B 11, C 7). Lehigh + Northampton, plus a few Monroe/Carbon sites (area thin). Tier A weak: LVHN/Jefferson and St. Luke's dominate vascular care. 2026-12-11 |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search PA <folder>`.
 
-Next suggested: Lehigh Valley (searching).
+All three PA areas done (2026-12-11). Next: verification calls, or new areas (e.g. Harrisburg/Lancaster/York, Scranton/Wilkes-Barre, Erie) if the main chat wants them.
 
 ## Where to look
 PA DOH ambulatory surgical facility list, NPI registry, CMS ASC list.
@@ -41,6 +41,15 @@ Doubtful: Philadelphia Surgi Center (STATUS UNCERTAIN: MapQuest closed, still on
 
 Doubtful: Happel Laser & Vein (STATUS UNCERTAIN: physician reportedly died 2020, NPI active); Vein Institute's Robinson site listed closed; Vista Veins and Vein Wellness Clinic NPI-only; Dr. Drnovsek (Vein Specialists of Pittsburgh) may now be AHN-employed; Pittsburgh Cardiac & Vascular, peripheral work unconfirmed; Tri-State Surgery Center may be tied to Washington Health System/WVU Medicine; Gamma, Southwestern ASC, Pittsburgh Orthopaedic Surgical Suites ownership unknown; Benbrook open/closed conflict (still AAAHC-accredited). Sources: AAAHC search worked for this area; the IAC and QuadA locators were blocked by the permission system and not checked.
 
+### Lehigh Valley: top leads
+1. Progressive Physician Associates (Bethlehem; NPI 1881646859; (610) 868-1100): private IR/vascular surgery group, 100+ providers; staffs St. Luke's Vascular Center sites, so ask whether they run their own office lab.
+2. Peter J. Isaac, DO, LLC (Allentown, 1275 S Cedar Crest Blvd): solo vascular surgeon; address conflicts across directories.
+3. Tahir & Hashemi (Allentown, 451 W Chew St): vascular surgery; may be winding down (one listing: no new patients).
+4. MVM Health / Relevium Pain and Vein (East Stroudsburg): pain and vein; NJ/MD phone numbers, verify.
+5. Coventry Cardiology / Dr. Mascarenhas (Easton): independent interventional cardiology, peripheral work unconfirmed.
+
+Doubtful: Northwood Surgery Center (building for sale, not on CMS list), Valley Ambulatory Surgical Center (building sold 2025), Springhouse Surgical (NPI stale since 2008), Bethlehem Endoscopy (one listing closed, on 2025 CMS list), ASA Surgical Center (NPI from 2026-12-03, likely not open yet); Center for Specialized Surgery may be a St. Luke's JV; Surgery Center of Allentown and College Heights Endoscopy share a president. Left out: Peripheral Vascular Surgeons PC (now LVHN), Precision Vein Care Bethlehem (under Philadelphia). ppadoctors.com is outside the allowed network.
+
 ## Handoff to main
 _Items for the main chat: new chains (name + parent company + areas), questions, decisions needed. The main chat clears them after `/sync-main`._
 
@@ -63,3 +72,15 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
   - **UPMC**: UPMC East Side Surgery Center. Tier C.
   - **Independence Health System**: Surgery Center at Benbrook, Butler (JV with local doctors). Tier C.
   - Unknown out-of-state operator behind Pittsburgh North Surgical Center (GPS Cranberry LLC; NPI mailing address Deerfield, IL). Kept tier B, verify.
+
+**Lehigh Valley (done 2026-12-11)**
+- Logged chains (tier C): **Azura** Valley Access Center, 2014 City Line Rd, Bethlehem (also runs as Fresenius Vascular Care / Lifeline; JV with Valley Kidney Specialists). No other logged chain found.
+- **Vascular Access Centers (McGuckin)**: third PA area: 3450 High Point Blvd, Bethlehem and 505 Independence Rd, East Stroudsburg (tier C, main entry under Philadelphia).
+- New chains:
+  - **Lehigh Valley Health Network (Jefferson Health)**: ASCs Tilghman (formerly Westfield), Fairgrounds Surgical Center, Coordinated Health ASC Bethlehem, Pocono ASC Stroudsburg; plus endoscopy JVs now system-controlled (GI group joined LVHN 2024-12-31): Eastern PA Endoscopy (Allentown), Nazareth (Easton), Monroe (East Stroudsburg), Carbon-Schuylkill (Lehighton). Tier C. Jefferson also seen in Philadelphia notes.
+  - **St. Luke's University Health Network**: St. Luke's Endoscopy Center–Twin Rivers, Easton. Tier C.
+  - **Spectrum Vision Partners** (PE eye-ASC group): Valley Eye Surgical Center, Bethlehem (ownership from Mergr/Becker's, verify). Tier C.
+  - **Axia Women's Health** (PE women's health): FPM Urogynecology Center, Allentown. Tier C.
+  - Possible: **Genesis Vascular** (parent in West Berlin, NJ, unknown), kept tier A, verify.
+
+**All PA areas done.** Summary for the board: Philadelphia 31 (A12 B11 C8), Pittsburgh 30 (A11 B13 C6), Lehigh Valley 27 (A9 B11 C7) = 88 facilities. Cross-area chains in PA: Vascular Access Centers/McGuckin (3 areas), Azura (Philadelphia, Pittsburgh, Lehigh Valley), USA Clinics (Philadelphia, Pittsburgh). PA licensure (DOH) not checked in any area; IAC/QuadA locators not queryable automatically.
