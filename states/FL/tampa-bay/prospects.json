@@ -552,7 +552,7 @@
     },
     {
       "tier": "C",
-      "facility": "USPI-owned ASCs – Tampa Bay (incl. Surgery Partners/NSCH stakes)",
+      "facility": "USPI-owned ASCs – Tampa Bay (incl. NSCH-managed centres)",
       "type": "National ASC operator – multi-specialty, ortho, spine, pediatric",
       "specialties": "Multi-specialty, orthopedics/spine, pediatric ENT",
       "address": "Advanced Surgery Center of Tampa, 1881 W Kennedy Blvd; Safety Harbor Surgery Center, 3280 N McMullen Booth Rd, Clearwater; Longleaf Surgery Center, 3010 Starkey Blvd, New Port Richey; Pediatric Surgery Centers (Tampa 10080 Balaye Run Dr; Odessa 14111 SR 54); Comprehensive Outpatient Joint & Spine Institute, Odessa; West Florida Surgical Suites, 1715 N West Shore Blvd; Center for Special Surgery, St. Pete; Florida Orthopaedic Institute SCs (Temple Terrace, Citrus Park, Cypress); SurgCenter Pinellas, Largo; Tampa Bay Joint & Spine, Clearwater; St. Petersburg Endoscopy Center; Tampa Bay Regional Surgery Center, Largo; Select Physicians SC, Tampa",
@@ -560,7 +560,7 @@
       "website": "uspi.com",
       "contact": "Corporate supply chain (USPI). Collin LeMaistre is a board member/officer on most of these AHCA records",
       "email": "Not public – corporate",
-      "notes": "AHCA lists USPI Holding / USP Domestic Holdings at 100% for most of these, with National Surgery Center Holdings (Surgery Partners, per chains.md) or OSM/USP Florida Holdings as intermediate owners. Chain already logged. 15+ centres here make this the biggest corporate ASC footprint in the area.",
+      "notes": "NSCH check 2026-12-11: on every AHCA licence that names National Surgery Center Holdings (NSCH), the owner of record at the top is USPI Holding Company, Inc. (100%), with NSCH as intermediate owner and manager; filed under USPI by the owner-of-record rule (main chat to confirm). NSCH-managed here: Advanced Surgery Center of Tampa (NSCH 53%), West Florida Surgical Suites, Longleaf SC (56%), Safety Harbor SC (51%), Pediatric Surgery Centers Tampa + Odessa (51%), Florida Orthopaedic Institute SC Temple Terrace (via OSM/USP Florida Holdings), SurgCenter Pinellas (NSCH listed 100% + 13%, USPI manages), Tampa Bay Joint & Spine (NSCH 14%, under USP Domestic Holdings). Other owners: OSM/USP Florida Holdings. Chain already logged. 15+ centres here make this the biggest corporate ASC footprint in the area.",
       "chain": "USPI (United Surgical Partners International)",
       "status": "Not contacted",
       "sources": [
@@ -572,7 +572,16 @@
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=295911 (AHCA ASC lic 1340, LICENSED, AAAHC Health Care)",
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=197817 (AHCA ASC lic 1247, LICENSED, AAAHC Health Care)",
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=149604 (AHCA ASC lic 1184, LICENSED, AAAHC Health Care)",
-        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=362284 (AHCA ASC lic 1383, LICENSED, AAAHC Health Care)"
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=362284 (AHCA ASC lic 1383, LICENSED, AAAHC Health Care)",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=354458",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=475017",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=347345",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=289802",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=165470",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=217016",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=337978",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=295911",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=450783"
       ]
     },
     {
