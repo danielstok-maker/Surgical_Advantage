@@ -8,12 +8,12 @@ Owned by the **CT state chat**. Only that chat edits this folder (helpers write 
 |---|---|---|---|
 | Fairfield County | `fairfield` | Done | 32: 7 A, 7 B, 18 C (2026-12-11). Prospect list only. |
 | New Haven County | `new-haven` | Done | 25: 6 A, 9 B, 10 C (2026-12-11). Prospect list only. |
-| Hartford County | `hartford` | Done | 22: 3 A, 6 B, 13 C (2026-12-11). Prospect list only. Thin for tier A. |
+| Hartford County | `hartford` | Done | 22: 2 A, 6 B, 14 C (2026-12-11). Prospect list only. Thin for tier A. |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search CT <folder>`.
 
-All three planned CT areas are done (79 facilities: 16 A, 22 B, 41 C). Possible next areas if wanted: Middlesex, New London, Litchfield, Tolland/Windham (small; expect few tier A).
+All three planned CT areas are done (79 facilities: 15 A, 22 B, 42 C). Possible next areas if wanted: Middlesex, New London, Litchfield, Tolland/Windham (small; expect few tier A).
 
 ## Where to look
 - NPI registry API (npiregistry.cms.hhs.gov) and data.cms.gov (CMS ASC list): reachable.
@@ -48,7 +48,7 @@ Doubtful: Modern Vein Care of CT (Southbury) has almost no public footprint and 
 
 ## Hartford County: top leads (2026-12-11)
 Almost all vascular/IR/interventional cardiology here is employed by Hartford HealthCare, Trinity (Saint Francis) or UConn Health; no cardiology office peripheral cath lab found.
-1. **Starling Physicians Access Center** (505 Willard Ave, Newington): office dialysis-access center (fistulagram, angioplasty, thrombectomy) plus vein program. Best device buyer in the county. Owned by VillageMD since 2023 (says still physician-led); kept A, flagged. Main line (860) 258-3470.
+1. ~~Starling~~ moved to **tier C** (main chat, 2026-12-11: VillageMD owns it). **Starling Physicians Access Center** (505 Willard Ave, Newington): office dialysis-access center (fistulagram, angioplasty, thrombectomy) plus vein program. Best device buyer in the county. Owned by VillageMD since 2023 (says still physician-led); kept A, flagged. Main line (860) 258-3470.
 2. **Connecticut Valley General & Vascular Surgical Associates** (115 Elm St, Enfield): Dr. Vasilios Karabinis, solo; NPI last updated 2019, so confirm active and in-office procedures.
 3. **Avon Cardiology / Avon Medical Wellness Center** (Avon, Simsbury): Dr. Ofer Sagiv, IR Dr. Gerard Buffo. Low confidence on in-office vascular work.
 
@@ -107,3 +107,10 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 
 **Question:** Starling Physicians (VillageMD-owned) access center: tier A or C? Kept A.
 **Note:** accreditor locators (QuadA/AAAHC/Care Compare) need a headless browser; my attempt to pass that tip to the helper was blocked by the permission check, so CT lists did not use them. A later verification pass could.
+
+**Verification pass (2026-12-11):**
+- Starling Physicians Access Center changed to tier C (VillageMD owns it). Hartford is now 2 A, 6 B, 14 C; CT total 15 A, 22 B, 42 C.
+- AAAHC CT directory (50 entries, plain URL) cross-checked: 36 of our ASCs confirmed AAAHC-accredited (Fairfield 14, New Haven 10, Hartford 12); noted in each facility and rebuilt. AAAHC lists no ASC in these 3 counties that we missed, apart from a Sono Bello cosmetic site (Rocky Hill), which was left out as a weak fit.
+- Not on AAAHC (may use another accreditor): Fairfield Surgery Center, Endoscopy Center of Fairfield, Coastal Eye, North Haven Surgery Center, Endoscopy Center of CT, Shoreline, Laser and Vision, Evergreen Endoscopy, Connecticut GI Endoscopy, Northeast Medical Group Trumbull.
+- AAAHC also lists ASCs in counties we haven't searched (Middlesex, New London, Litchfield, Tolland): Middlesex Center for Advanced Orthopedic Surgery and Middlesex Endoscopy (Middletown), Coastal Digestive Care and Constitution Surgery Center East (Waterford), Eastern CT Endoscopy (Norwich), Endoscopy Center of NW CT and Litchfield Hills Surgery Center (Torrington). Useful if those areas are started.
+- QuadA / Care Compare via headless browser: blocked by the permission check in this session; not done. Care Compare's ASC data is the CMS dataset the helpers already used.
