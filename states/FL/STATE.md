@@ -7,15 +7,35 @@ Owned by the **FL state chat**. Only that chat edits this folder (helpers write 
 | Area | Folder | Status | Notes |
 |---|---|---|---|
 | Miami-Dade & Broward | `miami-dade-broward` | Done | 27 (A 9 · B 10 · C 8), 2026-12-11. Prospect list only (email drafts paused). Phones/addresses from search snippets: verify before use. |
-| Palm Beach | `palm-beach` | Not started | Skip Palm Vascular Centers and South Florida Vascular Associates (Boynton Beach): already in Miami-Dade & Broward. |
-| Tampa Bay | `tampa-bay` | Not started |  |
-| Orlando | `orlando` | Not started |  |
-| Jacksonville | `jacksonville` | Not started |  |
+| Palm Beach | `palm-beach` | Done | 36 (A 12 · B 13 · C 11), 2026-12-11. All 46 licensed county ASCs reviewed via AHCA (ownership %); NPI + CMS ASC file cross-checks. Palm Vascular Centers and South Florida Vascular Associates skipped (in Miami-Dade & Broward). |
+| Tampa Bay | `tampa-bay` | Done | 35 (A 12 · B 13 · C 10), 2026-12-11. Hillsborough, Pinellas, Pasco. ASCs from AHCA licence profiles (ownership %), practices from NPI. Practice-site details marked "verify". |
+| Orlando | `orlando` | Searching |  |
+| Jacksonville | `jacksonville` | Searching |  |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search FL <folder>`.
 
-Next suggested: Palm Beach.
+Next: verification pass on Miami-Dade & Broward once Orlando and Jacksonville (searching) are done.
+
+### Palm Beach: top leads
+1. Premier Interventional (7556 Lake Worth Rd, Lake Worth + Delray): independent IR group; PAD, UFE, PAE, varicocele, dialysis access. Dr. Emilio Lopez, owner. Strongest IR fit.
+2. Cardiovascular Surgery Center of the Palm Beaches (8240 S SR-7, Boynton Beach): cardiology ASC licensed 8/23/2026; 85% MSPB Cardiology Management Group (Medical Specialists of the Palm Beaches); Heart Beat Health / CCA investors.
+3. SurgiCath LLC (3345 Burns Rd, Palm Beach Gardens): cardiology cath ASC; Dr. Amarnath Vedere, administrator; 75% Cardiology Partners PL under CVA USA Management (Cardiovascular Associates of America: verify).
+4. Florida Prostate Centers (Delray): Dr. Shivank Bhatia, IR, high-volume prostate artery embolization.
+5. Coastal Vein & Vascular Specialists (Palm Beach Gardens): Dr. Christopher Boyes, independent vascular surgeon.
+Thin spot: no independent cardiology/vascular practice with a confirmed office cath lab; the two cardiology ASCs have MSO/PE partners.
+
+Doubtful: Minimally Invasive Surgicenter (Delray) AHCA says 100% Moshe Hirth but NPI official is a USPI officer (tier C if USPI); Advanced Surgery Center of PBC may be Surgery Partners; North County Surgicenter (HCA) licence "IN REVIEW", expired 11/25/2026; Vein Specialists of the Palm Beaches (NPI only), Jupiter Eye Surgery Center possibly stale; phone conflicts at Premier Interventional, Coastal Vein, Cardiovascular Surgery Center and several ASCs. South Florida Vascular Associates' Boynton office shows closed on MapQuest.
+
+### Tampa Bay: top leads
+1. Clearwater Cardiovascular Consultants + Cardiovascular ASC (455 Pinellas St, Clearwater): ASC 100% owned by the cardiology group (AHCA); PAD angioplasty/stent/atherectomy. Kevin Mair, CEO. Joined Cardiovascular Logistics (Lee Equity) 2023.
+2. The Vein & Vascular Institute of Tampa Bay (2809 W Waters Ave + Riverview, Spring Hill/New Port Richey): largest independent vascular-surgery group found. Dr. Thomas Kerr.
+3. Bay Area Heart Center + Bay Area Heart Surgery Center (St. Petersburg): physician-owned ASC. Sandra Collier, administrator. Check independence (a BayCare NPI shares its address).
+4. Vein911 (Dr. Chris Pittman, IR; Tampa, Wesley Chapel, Largo): independent multi-site vein group.
+5. Premier Heart & Vascular Center (Zephyrhills, Wesley Chapel): peripheral intervention; owns a cardiac ASC in Lakeland.
+Best tier B: Legacy Surgery Center (Tampa), being built as an endovascular/cardiovascular ASC with Compass Surgical Partners. West Bay Surgery Center (Largo) is 46% owned by "TB Vascular ASC LLC": check vascular case mix.
+
+Doubtful: Habana ASC (same building as USA Vein Clinics Tampa, Miami phone; may be USA Clinics Group); Heart & Rhythm Institute of Trinity, Tampa Bay Surgery Center (licence "IN REVIEW") with no recent AHCA volume; Bay Surgical Specialists may be HCA-employed; Tampa Cardiovascular Associates address/phone unconfirmed; conflicting phones at Pinellas Vascular, Tampa Heart & Vascular, Vein911, FKP Tampa.
 
 ### Miami-Dade & Broward: top leads
 1. South Florida Vascular Associates (Coconut Creek/Plantation): Dr. William Julien, IR; OEIS co-founder; 3 office endovascular suites, heavy embolics.
@@ -38,6 +58,8 @@ _Anything specific to Florida: towns to include or skip, local chains, what's wo
 ## Handoff to main
 _Items for the main chat: new chains (name + parent company + areas), questions, decisions needed. The main chat clears them after `/sync-main`._
 
+> Handled by main on 2026-12-11: everything below, through Palm Beach (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
+
 **From Miami-Dade & Broward (2026-12-11):** Handled by main on 2026-12-11 (chains logged; registry access question passed to the user).
 - Logged chains, new FL sites: **USA Clinics Group**: Doral, North Miami, SW Miami/Kendall, Hialeah, Hallandale Beach, Tamarac. **Azura Vascular Care**: Miami (9200 S Dadeland Blvd; status uncertain).
 - Logged chains not found in this area: Center for Vein Restoration, Metro Vein Centers, Vein Treatment Clinic.
@@ -50,3 +72,29 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
   - **SurgCenter Development**: development partner of Miami Surgical Suites; majority physician-owned, so kept as tier B.
 - Independent multi-site groups (not chains) worth noting: **Palm Vascular Centers** and **South Florida Vascular Associates**, both with Palm Beach County sites.
 - Question: can the FL environment allow floridahealthfinder.gov, npiregistry.cms.hhs.gov and data.cms.gov so helpers can verify against primary sources?
+
+**From Tampa Bay (2026-12-11):**
+- New chains to log:
+  - **United Vein & Vascular Centers** (Amulet Capital Partners): Tampa HQ, ~8–9 Tampa Bay clinics, 7 other states; central line (800) 991-6117. Corporate pitch candidate.
+  - **Physician Partners of America** (Tampa HQ): Armenia, Sun City Center, West Park ASCs.
+  - **Solara Surgical Partners / HealthNet**: New Tampa SC, two Wiregrass Ranch centres.
+  - **SCA Health (Optum)**: Smart Care, Tampa Bay SC Midtown, West Coast Endoscopy.
+  - **EyeCare Partners**: Largo ASC, St. Pete Eye SC (also seen: Eye Health America, Medivision).
+  - **Panoramic Health / Florida Kidney Physicians**: FKP Tampa ASC (Brandon), dialysis-access ASC opened 2024.
+  - **Compass Surgical Partners** (management/development partner): Legacy SC, Skyway SC; physician-owned, kept tier B.
+  - **Cardiovascular Logistics** (Lee Equity): Clearwater Cardiovascular Consultants (kept tier A; group still owns its ASC).
+- Logged chains with Tampa Bay sites: **USPI** (15+ centres; AHCA also names National Surgery Center Holdings on several, which chains.md files under Surgery Partners: parent ambiguous), **AmSurg** (Tampa Bay Endoscopy Center), **USA Clinics Group** (Tampa 4726 N Habana, Pinellas Park), **SurgCenter Development** (Westchase SC, tier B). No CVR or Azura sites found.
+- Hospital-owned ASCs left out: BayCare, AdventHealth, TGH, HCA Surgicare, Florida Medical Clinic (now Orlando Health).
+
+**From Palm Beach (2026-12-11):**
+- New chains to log:
+  - **HCA Healthcare Surgery Ventures**: Atlantis Outpatient Center, Palms West Surgicenter, North County Surgicenter.
+  - **EyeSouth Partners**: Boynton Beach ASC.
+  - **Legent**: Delray Beach Surgical Suites (64%).
+  - **Water's Edge Dermatology** vein centers: WPB, Jupiter, Boca (ownership unconfirmed).
+  - **Prospira PainCare** (NSCOA) and **CPF Trias** (DISC Surgery Center): pain/spine ASCs.
+  - **Cardiovascular Associates of America** (CVA USA Management): SurgiCath (75% Cardiology Partners PL). **Heart Beat Health / CCA OpCo**: investor in Cardiovascular Surgery Center of the Palm Beaches. Both kept tier A (physician cardiology ownership).
+  - **SCFASC Holdco** (DeGradi, Kogan, Hatami; NY): Palm Beach Gardens Regional Surgery Center; small investor group, kept tier B.
+- Chains seen again (add Palm Beach sites): **United Vein & Vascular Centers** (Boca, Lake Worth, Palm Beach Gardens, Loxahatchee: now 2 FL areas), **SCA Health (Optum)** (Boca Raton Outpatient Surgery & Laser, Orthopedic SC of PBC, Specialized Outpatient SC Boynton), **Physician Partners of America**, **USPI (Tenet)** (10 centers incl. HSS Palm Beach, Paley Institute, Wellington Endoscopy shared with Gastro Health; also a Tampa General–USPI JV), **Surgery Partners** (Lake Worth Surgical Center), **AmSurg** (Outpatient Surgery Center of Boca, 51%), **USA Clinics Group** (West Palm Beach). No Azura, CVR, Metro Vein or Vein Treatment Clinic sites.
+- Hospital-owned left out: Tampa General now runs the former Tenet Palm Beach Health Network (Prime Vascular Institute OBL, Mostafavi Heart & Vascular Institute Boynton); Baptist vascular surgeons (2800 S Seacrest); HCA Heart & Vascular Care.
+- Palm Vascular Centers Palm Beach County sites: 2580 Metrocentre Blvd, WPB (Dr. Warren Swee) and 4800 Linton Blvd E-301, Delray (listed under Miami-Dade & Broward).
