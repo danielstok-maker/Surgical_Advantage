@@ -194,6 +194,24 @@ CHAIN_RULES = [  # (canonical parent, regex). First rule matching earliest in th
     ("RadNet", r"RadNet"),
 ]
 _CHAIN_RX = [(c, re.compile(p, re.I)) for c, p in CHAIN_RULES]
+
+def chains_md_parents():
+    """Parent names from coordination/chains.md (read-only): the first cell of each table row, bold part and full text."""
+    path = os.path.join(ROOT, "coordination", "chains.md")
+    names = {}
+    if not os.path.exists(path):
+        return names
+    for line in open(path, encoding="utf-8"):
+        if not line.startswith("| ") or line.startswith("| Parent") or line.startswith("| Group") or line.startswith("| Platform") or line.startswith("|---"):
+            continue
+        cell = line.split("|")[1].strip()
+        bold = re.findall(r"\*\*(.+?)\*\*", cell)
+        plain = re.sub(r"\*\*", "", cell).strip()
+        for n in bold + [plain, re.split(r"\s+\(", plain)[0]]:
+            if n and len(n) < 90:
+                names[norm(n)] = bold[0] if bold else re.split(r"\s+\(", plain)[0]
+    return names
+CHAINS_MD = chains_md_parents()
 _UNSURE = re.compile(r"verify|possibl|likely|probable|inferred|unconfirmed|\?", re.I)
 
 def map_chain(raw):
@@ -209,7 +227,11 @@ def map_chain(raw):
     unsure = bool(_UNSURE.search(raw))
     if seen:
         return seen[0], seen[1:], unsure, True
+    if norm(raw) in CHAINS_MD:                       # exact parent name from coordination/chains.md
+        return CHAINS_MD[norm(raw)], [], unsure, True
     name = re.split(r"\s+\(|\s+–\s+|;|\s+/\s+", raw)[0].strip()
+    if norm(name) in CHAINS_MD:
+        return CHAINS_MD[norm(name)], [], unsure, True
     name = re.sub(r"^(possibly|possible|likely)\s+(tie to|jv with|common management with)?\s*", "", name, flags=re.I).strip()
     return name or raw, [], unsure, False
 
@@ -398,11 +420,7 @@ def main():
         parent, others, unsure, mapped = map_chain(f.get("chain", ""))
         chain_id = ""
         if parent:
-            ch = idm["chains"].get(parent)
-            if not ch:
-                ch = idm["chains"][parent] = {"chain_id": "CH-%04d" % idm["next_chain"], "account_id": "SA-%05d" % idm["next_account"]}
-                idm["next_chain"] += 1; idm["next_account"] += 1
-            chain_id = ch["chain_id"]
+            chain_id = "@" + parent       # real CH- ID assigned after all rows are read (so renames keep their ID)
             chain_members.setdefault(parent, []).append((hit["site_id"], f["tier"], unsure))  # primary sites only
 
         website, website_note = clean_website(f.get("website", ""))
@@ -511,6 +529,43 @@ def main():
         a["mentioned_states"] = sorted(set(ss[0].get("mentioned_states", [])) - set(a["states"]))
         a["multi_state"] = len(a["states"]) > 1 or bool(a["mentioned_states"])
         if len(ss) > 1: a["extra_sites"] = len(ss) - 1
+
+    # Permanent chain IDs. A parent seen before keeps its ID; a parent renamed in the research (same sites, new
+    # name) takes over the old ID; only a truly new parent gets a new one.
+    used = set(chain_members)
+    for parent in sorted(chain_members):
+        if parent in idm["chains"]:
+            continue
+        mine = {sid for sid, _, _ in chain_members[parent]}
+        def similar(a, b):
+            na, nb = norm(a), norm(b)
+            if na.startswith(nb) or nb.startswith(na): return True
+            wa = [w for w in re.findall(r"[A-Za-z]+", a) if w.lower() not in ("the", "of", "and", "llc", "inc")]
+            wb = [w for w in re.findall(r"[A-Za-z]+", b) if w.lower() not in ("the", "of", "and", "llc", "inc")]
+            ia, ib = "".join(w[0] for w in wa).lower(), "".join(w[0] for w in wb).lower()
+            return bool(wa and wb) and (wa[0].lower() == wb[0].lower() or na[:len(ib)] == ib or nb[:len(ia)] == ia)
+        best = None
+        for old, rec in idm["chains"].items():   # a renamed parent: similar name and shares sites, or shares 2+ sites
+            if old in used or rec.get("retired"): continue
+            o = len(mine & set(rec.get("site_ids", [])))
+            if (o and similar(parent, old)) or o >= 2:
+                if best is None or o > best[1]: best = (old, o)
+        best = best and best[0]
+        if best:
+            rec = idm["chains"].pop(best)
+            rec.setdefault("renamed_from", []).append(best)
+            idm["chains"][parent] = rec
+        else:
+            idm["chains"][parent] = {"chain_id": "CH-%04d" % idm["next_chain"], "account_id": "SA-%05d" % idm["next_account"]}
+            idm["next_chain"] += 1; idm["next_account"] += 1
+    for parent in used:
+        idm["chains"][parent]["site_ids"] = sorted({sid for sid, _, _ in chain_members[parent]})
+    for old, rec in idm["chains"].items():
+        if old not in used: rec["unused_since"] = rec.get("unused_since") or now
+        else: rec.pop("unused_since", None)
+    cid = lambda x: idm["chains"][x[1:]]["chain_id"] if x.startswith("@") else x
+    for x in sites: x["chain_id"] = cid(x["chain_id"]) if x["chain_id"] else ""
+    for a in accounts: a["chain_id"] = cid(a["chain_id"]) if a["chain_id"] else ""
 
     # Chains + one corporate account each (the corporate pitch)
     chains = []
