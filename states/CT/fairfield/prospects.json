@@ -1,0 +1,665 @@
+{
+  "state": "CT",
+  "area": "Fairfield County",
+  "searched_on": "2026-12-11",
+  "notes": "Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura, USA Clinics, Metro Vein, CVR, VIP). Most Medicare ASCs are SCA-, Hartford HealthCare-, AmSurg- or hospital-affiliated. Practice websites and CT DPH were not reachable; ownership from CT OHCA CON filings, Becker's and NPI. Left out: Center for Ambulatory Surgery (Westport; license surrendered, reopening unclear), Greenwich Endoscopy Center (Greenwich Hospital department), cosmetic/plastic-surgery suites, fertility and dental-sedation centers. Cross-checked against the CT DPH licensed outpatient surgical facility roster (elicense.ct.gov download, Dec 2026) and OHS Table 6: every licensed Fairfield County ASC is listed here except Darien Medical Arts (aesthetic), Split Rock Surgical Associates (Wilton, single-surgeon facial plastics), Illume Fertility and Dental Sedation Center of CT (weak fits). IAC facility locator, AAAHC, QuadA, Joint Commission and Care Compare search tools are JavaScript/API-driven and weren't queried directly; IAC milestone lists were checked through web search.",
+  "facilities": [
+    {
+      "tier": "A",
+      "facility": "The Vascular Experts (Southern Connecticut Vascular Center, LLC)",
+      "type": "Vascular surgery group – multi-site (vein / PAD; OBL status to verify)",
+      "specialties": "Vein ablation, PAD, DVT, dialysis access (per directory listings)",
+      "address": "495 Hawley Ln, Ste 2A, Stratford, CT 06614 (Fairfield County office; verify). Admin/mailing: 6 Research Dr, Ste 105, Shelton, CT 06484",
+      "phone": "(844) 482-7285 (NPI central line); admin (203) 210-6340 (NPI mailing)",
+      "contact": "Dr. Marsel Huribal – Partner (NPI authorized official)",
+      "email": "Not public – call central line",
+      "notes": "Largest independent vascular group found in CT. NPI lists 14+ practice sites incl. Darien (85 Old Kings Hwy N), Greenwich (75 Holly Hill Ln), Stamford (215 Stillwater Ave), Danbury (7 Germantown Rd), Fairfield (75 Kings Hwy Cutoff), Trumbull (35 Nutmeg Dr), plus Hartford/New London-area sites. NPI primary location is Farmington (Hartford County) but admin office is Shelton (Fairfield County), so listed here once – New Haven/Hartford helpers should not repeat it. Whether any site has an office-based endovascular suite is not confirmed – ask. One agreement could cover all sites.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1033318175) – DBA The Vascular Experts, practice locations",
+        "doctor.webmd.com (Southern Connecticut Vascular Center, Darien)",
+        "cortico.health/clinics/stratford-ct/southern-connecticut-vascular-center-101751"
+      ],
+      "chain": "",
+      "status": "Not contacted",
+      "website": ""
+    },
+    {
+      "tier": "A",
+      "facility": "Valley Vascular Associates, LLC",
+      "type": "Independent vascular surgery practice (OBL status to verify)",
+      "specialties": "Vascular surgery – vein and arterial",
+      "address": "91 East Ave, Suite 1, Norwalk, CT 06851",
+      "phone": "(203) 855-9806",
+      "contact": "Dr. Chung K. Shin, MD – Managing officer, Vascular Surgeon",
+      "email": "Not public – call office",
+      "notes": "Small independent group; NPI record updated Nov 2026 (active). Dr. Shin also listed in Nuvance Health directory (privileges at Norwalk Hospital) – confirm the practice is not hospital-employed.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1851643654)",
+        "findcare.nuvancehealth.org/provider/chung-k-shin/1825733",
+        "npifinder.com/1851643654"
+      ],
+      "chain": "",
+      "status": "Not contacted",
+      "website": ""
+    },
+    {
+      "tier": "A",
+      "facility": "Vascular Care Connecticut (Vascular CT, PLLC) – The Vascular Care Group",
+      "type": "Vascular surgery practice with in-office procedures (OBL) – multi-site",
+      "specialties": "Office-based vascular procedures, vein, DVT (clinical trials site)",
+      "address": "330 Boston Post Rd, Suite 240, Darien, CT 06820; also 999 Summer St, Ste 100, Stamford and 871 Ethan Allen Hwy, Ste 101, Ridgefield (verify)",
+      "phone": "(203) 548-7858",
+      "contact": "Dr. Paul J. Gagne, MD – Founder / lead physician; also Chief of Clinical Operations & Research, Mangrove Management Partners",
+      "email": "Not public – call office",
+      "chain": "The Vascular Care Group / Mangrove Management Partners (vascular MSO; CT, MA, ME)",
+      "notes": "Opened 2021 as an in-office vascular facility. Part of The Vascular Care Group (calls itself the largest independent group of vascular specialists in the US), managed by Mangrove Management Partners (Wells Fargo-led Series B). Kept tier A as physician group with a management partner – state chat may prefer C; worth one pitch to Mangrove covering all TVCG sites. Dr. Benjamin Chandler (NPI 1538051636, 871 Ethan Allen Hwy Ste 102, Ridgefield, (203) 309-6283) appears to practice at the Ridgefield site – verify.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1649943424)",
+        "businesswire.com/news/home/20210920005107/en",
+        "businesswire.com/news/home/20240125875620/en",
+        "businesswire.com/news/home/20251110730503/en",
+        "pressreader.com Greenwich Time 2021-10-10",
+        "doctor.webmd.com (Vascular Care Connecticut, Ridgefield)"
+      ],
+      "status": "Not contacted",
+      "website": ""
+    },
+    {
+      "tier": "A",
+      "facility": "Vein Institute of Connecticut (Vein Institute, Inc.)",
+      "type": "Independent vein practice (office-based) – multi-site",
+      "specialties": "Vein ablation, sclerotherapy, varicose veins",
+      "address": "33 Church Hill Rd, Newtown, CT 06470 (main office)",
+      "phone": "(203) 426-1818 (NPI); alt. (203) 426-5554 (directories)",
+      "contact": "Dr. Alireza (Alex) Afshar, MD – Founder, President & Owner",
+      "email": "Not public – call office",
+      "notes": "Other sites: Fairfield (2193 Black Rock Tpke per NPI; alt. 1305 Post Rd Ste 202 – verify), Shelton (110 Commerce Dr Ste 108, unconfirmed), Milford (51 Roses Mill Rd, New Haven County – listed here only, main office Newtown), Avon. One agreement covers all.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1700124435)",
+        "theorangetimes.com/vein-institute-opens-milford-location",
+        "patch.com/connecticut/milford/business/listing/449134/vein-institute",
+        "realself.com (Vein Institute Connecticut Newtown/Fairfield)"
+      ],
+      "chain": "",
+      "status": "Not contacted",
+      "website": ""
+    },
+    {
+      "tier": "A",
+      "facility": "Center for Varicose Veins (Vinay Madan, MD, LLC)",
+      "type": "IR-led vein practice (office-based) – 2 sites",
+      "specialties": "Varicose/spider veins, venous insufficiency (ablation, sclerotherapy)",
+      "address": "35 Danbury Rd, Suite 9, Wilton, CT 06897; 2nd site 309 Stillson Rd, Fl 2, Fairfield, CT 06825",
+      "phone": "(203) 529-5521 (NPI); alt. (203) 762-6365 (NPI mailing)",
+      "contact": "Dr. Vinay Madan, MD, DABVLM – Founder & Medical Director, Vascular & Interventional Radiologist",
+      "email": "Not public – call office",
+      "notes": "Founded 2020 by the former Head of Phlebology at Vein Clinics of America's Fairfield & Wilton clinics. Vein-only (no PAD) – smaller device spend.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1174168926)",
+        "news.hamlethub.com/wilton/places/52419-why-small-businesses-matter-center-for-varicose-veins",
+        "tebra.com/care/practice/center-for-varicose-veins-626062",
+        "doximity.com/pub/vinay-madan-md"
+      ],
+      "chain": "",
+      "status": "Not contacted",
+      "website": ""
+    },
+    {
+      "tier": "A",
+      "facility": "Connecticut Vascular Surgical Associates, PC",
+      "type": "Vascular surgery practice (PAD focus; OBL status to verify)",
+      "specialties": "PAD, atherosclerosis, vascular surgery",
+      "address": "100 Beard Sawmill Rd, Suite 250, Shelton, CT 06484; 2nd office 501 Kings Hwy E, Ste 112, Fairfield, CT 06825",
+      "phone": "(203) 922-7870 (Shelton); (203) 382-1900 (Fairfield)",
+      "contact": "Dr. Seth B. Blattman, MD – President, Vascular Surgeon",
+      "email": "Not public – call office",
+      "notes": "Independence to verify: Dr. Blattman also appears in Yale New Haven Health and St. Vincent's (Hartford HealthCare) physician directories. NPI record last updated 2019. IAC-accredited vascular testing lab (Fairfield) since 1994 – 30-year milestone.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1801805403)",
+        "ynhhs.org/physicians/seth-b-blattman",
+        "vitals.com/doctors/seth-blattman-np2krk",
+        "intersocietal.org/vascular-milestone"
+      ],
+      "chain": "",
+      "status": "Not contacted",
+      "website": ""
+    },
+    {
+      "tier": "A",
+      "facility": "Modern Vascular, PLLC",
+      "type": "Vascular practice – STATUS UNCERTAIN (identity/affiliation unconfirmed)",
+      "specialties": "Vascular surgery (NPI taxonomy)",
+      "address": "159 Danbury Rd, Unit 105, Ridgefield, CT 06877",
+      "phone": "(203) 291-5335 (NPI)",
+      "contact": "Brittny Howell – Medical Director (NPI authorized official; role/credential unconfirmed)",
+      "email": "Not public – call office",
+      "notes": "Only NPI-derived directory listings found; no website. May be a site of the multi-state Modern Vascular brand (would make it tier C) – verify by phone before outreach.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1306421516)",
+        "npifinder.com/1306421516/modern-vascular-pllc"
+      ],
+      "chain": "",
+      "status": "Not contacted",
+      "website": ""
+    },
+    {
+      "tier": "B",
+      "facility": "Stamford ASC, LLC",
+      "type": "Multi-specialty ASC – orthopaedic/neurosurgery (Medicare-certified, AAAHC)",
+      "specialties": "Orthopaedics, spine, neurosurgery",
+      "address": "200 First Stamford Pl, Stamford, CT 06902",
+      "phone": "(203) 252-5400",
+      "contact": "Edward Staunton – Executive Director (NPI); Dr. James Cunningham – Medical Director (older press)",
+      "email": "Not public – call center",
+      "notes": "Founded by 14 surgeons of Orthopaedic & Neurosurgery Specialists (ONS). No hospital or chain owner found. Becker's reported physician-owners handing control to an orthopedic group – confirm current owner. CT DPH license 000351, active to 12/31/2027.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1396120168)",
+        "data.cms.gov ASC Quality Measures (Medicare-certified)",
+        "beckersasc.com – Stamford ASC opens in Connecticut",
+        "dailyvoice.com – local physicians open advanced surgery center in Stamford",
+        "elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026)",
+        "portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)"
+      ],
+      "chain": "",
+      "status": "Not contacted",
+      "website": ""
+    },
+    {
+      "tier": "B",
+      "facility": "Fairfield Surgery Center, LLC",
+      "type": "Orthopaedic ASC (2 ORs, Medicare-certified)",
+      "specialties": "Sports medicine, joint, hand, foot & ankle",
+      "address": "305 Black Rock Tpke, Fairfield, CT 06825",
+      "phone": "(203) 337-2660 (alt. (203) 337-2600 Orthopaedic Specialty Group)",
+      "contact": "Kenneth Rosenquest – COO (NPI authorized official)",
+      "email": "Not public – call center",
+      "chain": "Surgery Partners (via National Surgical Hospitals stake, 2014) – verify",
+      "notes": "Developed by Orthopaedic Specialty Group (1999). National Surgical Hospitals bought a stake in 2014 (NSH is now part of Surgery Partners – chain already logged). Same COO is listed for Southwest CT Surgery Center (Hartford HealthCare JV), so ownership may have changed – verify; move to C if a chain/hospital controls it. CT DPH license 000353, active to 09/30/2028; 3 ORs.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1881804508)",
+        "data.cms.gov ASC Quality Measures (07C0001024)",
+        "beckersasc.com – National Surgical Hospitals acquires ownership stake in The Fairfield Surgery Center",
+        "beckersasc.com – Orthopaedic Specialty Group opens Connecticut facility with ASC",
+        "elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026)",
+        "portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)"
+      ],
+      "status": "Not contacted",
+      "website": ""
+    },
+    {
+      "tier": "B",
+      "facility": "The Endoscopy Center of Fairfield (Endoscopy Center of Fairfield, LLC)",
+      "type": "GI / endoscopy ASC (3 rooms, Medicare-certified, Joint Commission)",
+      "specialties": "Colonoscopy, upper endoscopy",
+      "address": "425 Post Rd, Fairfield, CT 06824",
+      "phone": "(203) 292-0000 (alt. (203) 292-9000 Gastroenterology Associates of Fairfield)",
+      "contact": "Daniel Zavaglio – Chief Administrative Officer (NPI, updated Feb 2026)",
+      "email": "Not public – call center",
+      "notes": "Linked to Gastroenterology Associates of Fairfield County; Connecticut GI and a Hartford HealthCare Digestive Health Center list the same address – ownership unclear, verify. One directory marks it closed but CMS still lists it. CT DPH license 000384, effective 04/06/2026 – new license (likely new owning entity), 4 procedure rooms.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1386597276)",
+        "npiregistry.cms.hhs.gov (NPI 1982793709)",
+        "data.cms.gov ASC Quality Measures (07C0001039)",
+        "hartfordhealthcare.org/services/digestive-health-institute/locations",
+        "elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026)",
+        "portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)"
+      ],
+      "chain": "",
+      "status": "Not contacted",
+      "website": ""
+    },
+    {
+      "tier": "B",
+      "facility": "Coastal Eye Surgery Center, PLLC",
+      "type": "Ophthalmic ASC",
+      "specialties": "Cataract and ophthalmic surgery",
+      "address": "600 W Putnam Ave, Lower Level, Greenwich, CT 06830",
+      "phone": "(203) 900-7911",
+      "contact": "Dr. Omar Shakir, MD, MBA – Owner & Founder (NPI President)",
+      "email": "Not public – call center",
+      "notes": "Physician-owned, attached to Coastal Eye Surgeons. Stamford Health lists a Coastal Eye office at 50 Holly Hill Ln, Greenwich (203-318-6522) – may be second site. Not on the CT DPH outpatient surgical facility license roster (Dec 2026) – may operate as an office-based surgical suite; verify licensure/accreditation.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1538752514)",
+        "hamlethub.com – Why small businesses matter in Greenwich: Coastal Eye Surgeons",
+        "stamfordhealth.org/locations/ct/greenwich/coastal-eye",
+        "elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026)"
+      ],
+      "chain": "",
+      "status": "Not contacted",
+      "website": ""
+    },
+    {
+      "tier": "B",
+      "facility": "Southport Surgery Center, LLC (Sasco Hill Surgery Center)",
+      "type": "ASC (Medicare-certified) – likely ophthalmic",
+      "specialties": "Ophthalmic surgery (verify mix)",
+      "address": "2600 Post Rd, Southport, CT 06890",
+      "phone": "(203) 980-0368 (NPI); alt. (203) 763-1446 (Sasco Healthcare / Sasco Hill listing)",
+      "contact": "Keith Gipson – Manager (NPI authorized official)",
+      "email": "Not public – call center",
+      "notes": "Same Medicare ID (07C0001020) appears under Southport Surgery Center and Sasco Hill Surgery Center; Robbins Eye Center PC (NPI 1871678664) at the same address. CMS surveys 2021–2024. Ownership not confirmed – check for a PE ophthalmology platform. CT DPH license 000378 (Sasco Hill Surgery Center), effective 11/17/2022; 2 ORs.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1134857501)",
+        "npiregistry.cms.hhs.gov (NPI 1407505324)",
+        "qcor.cms.gov ASC 2567 reports",
+        "zocdoc.com/practice/sasco-hill-surgery-center-132770",
+        "elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026)",
+        "portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)"
+      ],
+      "chain": "",
+      "status": "Not contacted",
+      "website": ""
+    },
+    {
+      "tier": "B",
+      "facility": "Orthopaedic & Specialty Surgery Center (Orthopaedic Specialty Surgery Center, LLC)",
+      "type": "Multi-specialty ASC (2 ORs, Medicare-certified)",
+      "specialties": "Orthopaedics, spine, pain, hand, urology",
+      "address": "40 Old Ridgebury Rd, Suite 201, Danbury, CT 06810",
+      "phone": "(203) 205-2840 (NPI); one listing gives an (845) number",
+      "contact": "Danilo D'Aprile – Administrator (NPI, 2019)",
+      "email": "Not public – call center",
+      "notes": "MapQuest marks it closed, but CT DPH license is active and CMS still lists it – likely open; confirm by phone. Possibly tied to Somers Orthopaedic (NY group at same address). Verify before any outreach. CT DPH license 000362, ACTIVE to 12/31/2026; 2 ORs + 2 procedure rooms.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1174708390)",
+        "data.cms.gov ASC Quality Measures",
+        "carelistings.com (Orthopaedic & Specialty Surgery Center, Danbury)",
+        "elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026)",
+        "portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)"
+      ],
+      "chain": "",
+      "status": "Not contacted",
+      "website": ""
+    },
+    {
+      "tier": "C",
+      "facility": "Connecticut Access Care / Connecticut Image Guided Surgery + Coastal Connecticut Vascular ASC (Azura Surgery Center Connecticut)",
+      "type": "Outpatient vascular center + vascular ASC – dialysis access, PAD, vein, UFE",
+      "address": "1152 Kings Highway Cutoff, Ste 102/104, Fairfield, CT 06824",
+      "phone": "(203) 330-0248",
+      "contact": "Azura Vascular Care corporate supply chain; Gregg Miller – NPI authorized official",
+      "email": "Not public – corporate",
+      "chain": "Azura Vascular Care",
+      "notes": "Chain already logged. Strongest vascular device user in the county, but Azura-owned (NPI mailing PO boxes in Boston; DBA Azura Surgery Center Connecticut). ASC NPI enumerated 2024. CT DPH license Azura Surgery Center Connecticut, 000383, effective 10/09/2025.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1730148784)",
+        "npiregistry.cms.hhs.gov (NPI 1417780172)",
+        "azuravascularcare.com/center/connecticut-access-carect-image-guided-surgery",
+        "elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026)",
+        "portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)"
+      ],
+      "status": "Not contacted",
+      "specialties": "",
+      "website": ""
+    },
+    {
+      "tier": "C",
+      "facility": "USA Vein Clinics – Fairfield / USA Vascular Center – Stamford (USA Clinics Group)",
+      "type": "National OBL chain – vein / vascular",
+      "address": "1 Sasco Hill Rd, Ste 2, Fairfield, CT 06824; USA Vascular Center of CT / USA Vein Clinics of CT NPI at 2284 Summer St, Stamford, CT 06905 (status uncertain)",
+      "phone": "(203) 659-8484 (Fairfield)",
+      "contact": "Corporate supply chain (USA Clinics Group, Northbrook IL)",
+      "email": "Not public – corporate",
+      "chain": "USA Clinics Group",
+      "notes": "Chain already logged. Fairfield site is the former Vein Clinics of America clinic (VCA acquired by USA Vein Clinics Oct 2022; old VCA entities Connecticut Phlebology PC, Fairfield Interventional & Vascular Specialists PC and Wilton Vascular Medical Group PC (372 Danbury Rd, Wilton – likely closed) map to it). Stamford NPIs last updated 2020 – no current Stamford site on company pages.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1841100286)",
+        "npiregistry.cms.hhs.gov (NPI 1295053502)",
+        "npiregistry.cms.hhs.gov (NPI 1336748953)",
+        "npiregistry.cms.hhs.gov (NPI 1245839869)",
+        "npiregistry.cms.hhs.gov (NPI 1275184350)",
+        "usaveinclinics.com – USA Vein Clinics now open in Fairfield, CT",
+        "usaveinclinics.com – Vein Clinics of America is now USA Vein Clinics"
+      ],
+      "status": "Not contacted",
+      "specialties": "",
+      "website": ""
+    },
+    {
+      "tier": "C",
+      "facility": "Metro Vein Centers – Stamford & Fairfield",
+      "type": "Vein clinic chain (IAC-accredited)",
+      "address": "2001 W Main St, Ste 225, Stamford, CT 06902; 55 Walls Dr, Ste 405, Fairfield, CT 06824",
+      "phone": "(203) 409-1866 (Stamford, directory); NPI (866) 607-2308",
+      "contact": "Corporate procurement; Matt Kirk – Chief Revenue Officer (NPI authorized official, MVC CT)",
+      "email": "Not public – corporate",
+      "chain": "Metro Vein Centers",
+      "notes": "Chain already logged. Part of a six-clinic CT rollout.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1487397600)",
+        "metroveincenters.com/locations/connecticut/stamford",
+        "metroveincenters.com/locations/connecticut/fairfield",
+        "metroveincenters.com/news/metro-vein-centers-opening-six-connecticut-vein-clinics"
+      ],
+      "status": "Not contacted",
+      "specialties": "",
+      "website": ""
+    },
+    {
+      "tier": "C",
+      "facility": "Center for Vein Restoration – Stamford & Norwalk",
+      "type": "Vein clinic chain",
+      "address": "1290 Summer St, Ste 2100, Stamford, CT 06905; 40 Cross St, Ste 320, Norwalk, CT 06851",
+      "phone": "(855) 830-8346 (NPI); CVR central (240) 249-8250",
+      "contact": "Corporate supply chain (CVR, HQ Maryland)",
+      "email": "Not public – corporate",
+      "chain": "Center for Vein Restoration (CVR)",
+      "notes": "Chain already logged.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1124904651)",
+        "npiregistry.cms.hhs.gov (NPI 1972489425)",
+        "centerforvein.com/our-clinics/locations/stamford-connecticut"
+      ],
+      "status": "Not contacted",
+      "specialties": "",
+      "website": ""
+    },
+    {
+      "tier": "C",
+      "facility": "Vein Treatment Clinic – Stamford (VIP Medical Group)",
+      "type": "Vein clinic chain",
+      "address": "1266 E Main St, Suite 465 (Soundview Plaza), Stamford, CT 06902",
+      "phone": "Not confirmed – use website scheduling",
+      "contact": "Corporate procurement (VIP Medical Group)",
+      "email": "Not public – corporate",
+      "chain": "VIP Medical Group",
+      "notes": "Chain already logged. Address from company site via search snippet – verify.",
+      "sources": [
+        "veintreatmentclinic.com/locations/connecticut/stamford",
+        "veintreatmentclinic.com/blog/finding-a-vein-clinic-in-connecticut"
+      ],
+      "status": "Not contacted",
+      "specialties": "",
+      "website": ""
+    },
+    {
+      "tier": "C",
+      "facility": "Specialty Surgery Center of Connecticut (Summer Street ASC, LLC)",
+      "type": "Multi-specialty ASC (Medicare-certified)",
+      "specialties": "Ortho, podiatry, ENT, GI, general, pain, plastics, urology",
+      "address": "1281 E Main St, Stamford, CT 06902 (CT DPH licensed address; NPI lists 1290 Summer St)",
+      "phone": "(914) 556-6266 (NPI)",
+      "contact": "Karen Vulcano – Chief Administrative Officer (NPI)",
+      "email": "Not public – corporate",
+      "chain": "SCA Health (Surgical Care Affiliates / Optum)",
+      "notes": "Majority stake sold to SCA (via Merritt Healthcare). SCA is a NEW chain for chains.md. CT DPH license 000354, active; licensed address 1281 E Main St, Stamford.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1316317134)",
+        "data.cms.gov ASC Quality Measures",
+        "beckersasc.com – Independent Connecticut ASCs sell majority stakes to SCA",
+        "elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026)",
+        "portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)"
+      ],
+      "status": "Not contacted",
+      "website": ""
+    },
+    {
+      "tier": "C",
+      "facility": "Surgical Center of Ridgefield (Danbury Surgical Center, LP)",
+      "type": "Multi-specialty ASC (Medicare-certified)",
+      "address": "901 Ethan Allen Hwy, Suite 105, Ridgefield, CT 06877",
+      "phone": "(203) 743-2400",
+      "contact": "Karen Vulcano – Chief Administrative Officer (NPI)",
+      "email": "Not public – corporate",
+      "chain": "SCA Health (Surgical Care Affiliates / Optum); Danbury Hospital (Nuvance) affiliate",
+      "notes": "SCA Danbury Surgical Center, LLC held 51% (2008 CON); originally a Danbury Health System affiliate. CT DPH license 000380, effective 05/24/2024.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1558327338)",
+        "portal.ct.gov OHCA CON decision 07-31072",
+        "turquoise.health (SCA Health affiliation)",
+        "elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026)",
+        "portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)"
+      ],
+      "status": "Not contacted",
+      "specialties": "",
+      "website": ""
+    },
+    {
+      "tier": "C",
+      "facility": "Western Connecticut Orthopedic Surgical Center, LLC",
+      "type": "Orthopaedic / spine / pain ASC (Medicare-certified)",
+      "address": "226 White St, Danbury, CT 06810",
+      "phone": "(203) 791-9557",
+      "contact": "Richard Searles – Member/Manager (NPI, 2014)",
+      "email": "Not public – corporate",
+      "chain": "SCA Health (Surgical Care Affiliates / Optum)",
+      "notes": "SCA-Western Connecticut took a 60% controlling interest (2017 CON); 14 physician partners. CT DPH license 000342, active; 4 ORs.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1720227945)",
+        "portal.ct.gov OHCA CON 17-32176",
+        "hartfordbusiness.com – Optum's SCA invests in Western CT Orthopedic Surgery Center",
+        "elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026)",
+        "portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)"
+      ],
+      "status": "Not contacted",
+      "specialties": "",
+      "website": ""
+    },
+    {
+      "tier": "C",
+      "facility": "The Surgical Center of Connecticut",
+      "type": "Multi-specialty ASC (Medicare-certified)",
+      "address": "4920 Main St, Bridgeport, CT 06606",
+      "phone": "(203) 371-2986",
+      "contact": "Charles Wallace – Administrator (NPI, 2015)",
+      "email": "Not public – corporate",
+      "chain": "SCA Health (majority via SCA-Main Street, LLC); Hartford HealthCare seeking board control (2025–26 CON)",
+      "notes": "Hospital-system involvement pending; either way not independent. CT DPH license 000340, active; 2 ORs.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1023113701)",
+        "portal.ct.gov OHCA determination 16-32128",
+        "cthosp.org daily news clip 2026-03-02",
+        "beckersasc.com – SCA partners with Surgical Center of Connecticut",
+        "elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026)",
+        "portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)"
+      ],
+      "status": "Not contacted",
+      "specialties": "",
+      "website": ""
+    },
+    {
+      "tier": "C",
+      "facility": "Surgery Center of Fairfield County",
+      "type": "Multi-specialty ASC (Medicare-certified)",
+      "address": "112 Quarry Rd, Suite 120, Trumbull, CT 06611",
+      "phone": "(203) 374-1515",
+      "contact": "Faith Kycia – Chief Administrative Officer (NPI)",
+      "email": "Not public – corporate",
+      "chain": "Hartford HealthCare (70.59%); earlier SCA management",
+      "notes": "Hospital-system majority owned – no facility fees allowed under OHS settlement. CT DPH license 000337, active to 12/31/2026; 4 ORs.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1487610390)",
+        "beckersasc.com – Connecticut health system acquires 2 ASCs, can't charge facility fees",
+        "portal.ct.gov OHCA CON 17-32176",
+        "elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026)",
+        "portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)"
+      ],
+      "status": "Not contacted",
+      "specialties": "",
+      "website": ""
+    },
+    {
+      "tier": "C",
+      "facility": "Southwest Connecticut Surgery Center",
+      "type": "Orthopaedic / spine / pain ASC (4 ORs, AAAHC, Medicare-certified)",
+      "address": "60 Danbury Rd, Wilton, CT 06897",
+      "phone": "(475) 257-6500",
+      "contact": "Kenneth Rosenquest – COO (NPI)",
+      "email": "Not public – corporate",
+      "chain": "Hartford HealthCare JV; Constitution Surgery Alliance (CSA) partnered center",
+      "notes": "JV of Hartford HealthCare, OrthoConnecticut, Connecticut Orthopaedics and independent physicians. CSA is a NEW chain for chains.md. CT DPH license 000373, licensee SCSC Holdings and HHC Surgery Center Holdings.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1467057372)",
+        "csasurgery.com/partnered-centers/southwest-connecticut-surgery-center (via search)",
+        "data.cms.gov ASC Quality Measures",
+        "elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026)",
+        "portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)"
+      ],
+      "status": "Not contacted",
+      "specialties": "",
+      "website": ""
+    },
+    {
+      "tier": "C",
+      "facility": "Wilton Surgery Center",
+      "type": "Multi-specialty ASC (Medicare-certified)",
+      "address": "195 Danbury Rd, Wilton, CT 06897",
+      "phone": "(203) 563-9470",
+      "contact": "Jeffrey Snodgrass – President (NPI)",
+      "email": "Not public – corporate",
+      "chain": "AmSurg (Stamford Health held a stake per 2008 CON)",
+      "notes": "Chain already logged. 2025 CHA notice lists it among AmSurg centers affected by the AmSurg/Ascension ownership change. CT DPH license 000289, active.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1972532539)",
+        "cthosp.org daily news clip 2025-08-13",
+        "portal.ct.gov OHCA CON 07-30994",
+        "elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026)",
+        "portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)"
+      ],
+      "status": "Not contacted",
+      "specialties": "",
+      "website": ""
+    },
+    {
+      "tier": "C",
+      "facility": "Diagnostic Endoscopy Center (Diagnostic Endoscopy, LLC)",
+      "type": "GI / endoscopy ASC (4 rooms, Medicare-certified)",
+      "address": "778 Long Ridge Rd, Suite 2, Stamford, CT 06902",
+      "phone": "(203) 322-2400 (NPI); alt. (203) 428-4643",
+      "contact": "Jeffrey Snodgrass – President (NPI, updated Nov 2026)",
+      "email": "Not public – corporate",
+      "chain": "Likely AmSurg – verify",
+      "notes": "Same NPI authorized official as AmSurg's Wilton Surgery Center, so probably AmSurg-affiliated (chain already logged) – verify; move to B if independent. Connecticut GI Stamford shares the building. CT DPH license 000301, active; 3 procedure rooms.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1689669418)",
+        "data.cms.gov ASC Quality Measures",
+        "doctor.webmd.com (Diagnostic Endoscopy Center LLC)",
+        "elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026)",
+        "portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)"
+      ],
+      "status": "Not contacted",
+      "specialties": "",
+      "website": ""
+    },
+    {
+      "tier": "C",
+      "facility": "Norwalk Surgery Center, LLC",
+      "type": "Multi-specialty ASC (Medicare-certified)",
+      "address": "40 Cross St, Suite 120, Norwalk, CT 06851",
+      "phone": "(203) 546-3377 (NPI, 2011)",
+      "contact": "Administrator (not public); Paul Protomastro – Board Member (NPI, 2011)",
+      "email": "Not public – call center",
+      "chain": "SCA (historic owner) / Norwalk Hospital – verify",
+      "notes": "2005 CON: wholly owned SCA subsidiary, with Norwalk Hospital proposing to acquire it as an off-site OPD. Current owner not confirmed – verify; reclassify if independent. CT DPH license 000335, active to 06/30/2027.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1164732426)",
+        "portal.ct.gov OHCA CON 05-30439",
+        "data.cms.gov ASC Quality Measures",
+        "elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026)",
+        "portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)"
+      ],
+      "status": "Not contacted",
+      "specialties": "",
+      "website": ""
+    },
+    {
+      "tier": "C",
+      "facility": "Orthopaedic & Neurosurgery Center of Greenwich, LLC",
+      "type": "Ortho/neuro ASC (4 ORs, Medicare-certified) in Greenwich Hospital's Helmsley ASC building",
+      "address": "55 Holly Hill Ln, Greenwich, CT 06830",
+      "phone": "(203) 863-3770",
+      "contact": "Eugene Colucci – CFO (NPI, 2017)",
+      "email": "Not public – corporate",
+      "chain": "Greenwich Hospital (Yale New Haven Health) joint venture",
+      "notes": "Hospital JV with Orthopaedic & Neurosurgery Specialists.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1326356320)",
+        "westfaironline.com/?p=38046",
+        "carelistings.com (Orthopaedic & Neurosurgery Center of Greenwich)"
+      ],
+      "status": "Not contacted",
+      "specialties": "",
+      "website": ""
+    },
+    {
+      "tier": "C",
+      "facility": "Northeast Medical Group Gastroenterology – Trumbull endoscopy ASC (NEMG Gastroenterology, LLC)",
+      "type": "GI / endoscopy ASC (Medicare-certified)",
+      "address": "888 White Plains Rd, Suite 210, Trumbull, CT 06611",
+      "phone": "(203) 268-1193",
+      "contact": "Dr. Edwin Levine – Medical Director (NPI)",
+      "email": "Not public – health-system supply chain",
+      "chain": "Yale New Haven Health (Northeast Medical Group)",
+      "notes": "Hospital-system owned. CT DPH license Fairfield County Endoscopy Center, 000347, active.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1558748996)",
+        "data.cms.gov ASC Quality Measures (listed as Northeast Medical Group, Trumbull)",
+        "elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026)",
+        "portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)"
+      ],
+      "status": "Not contacted",
+      "specialties": "",
+      "website": ""
+    },
+    {
+      "tier": "C",
+      "facility": "New Vision Cataract Center, LLC",
+      "type": "Ophthalmic ASC (2 ORs + laser suite, Medicare-certified)",
+      "address": "605 West Ave, Norwalk, CT 06850",
+      "phone": "(203) 853-1110",
+      "contact": "Dr. Leslie Doctor, MD – Medical Director (directory); Sarah Malaniak – NPI authorized official",
+      "email": "Not public – call center",
+      "chain": "Spectrum Vision Partners (PE-backed) – verify",
+      "notes": "Vision Monday reports NVCC of Norwalk joining PE-backed Spectrum Vision Partners; extent of ownership unconfirmed – move to B if physician-controlled. NEW chain. CT DPH license 000267, active; 2 ORs.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1386794980)",
+        "visionmonday.com – PE-backed Spectrum Vision Partners forms new eyecare partnerships in Connecticut",
+        "data.cms.gov ASC Quality Measures",
+        "elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026)",
+        "portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)"
+      ],
+      "status": "Not contacted",
+      "specialties": "",
+      "website": ""
+    },
+    {
+      "tier": "C",
+      "facility": "ReFocus Eye Surgery Center – Stamford (Refocus Surgical Services, LLC)",
+      "type": "Ophthalmic ASC",
+      "address": "2046 W Main St, Stamford, CT 06902",
+      "phone": "(203) 635-2097",
+      "contact": "Jeffrey Rinkov – CEO (NPI)",
+      "email": "Not public – corporate",
+      "chain": "ReFocus Eye Health (PE-backed ophthalmology MSO, HQ Stamford)",
+      "notes": "NEW chain. HQ in Stamford, so a corporate pitch could happen locally.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1316783608)",
+        "invisionmag.com – ReFocus Eye Health affiliation with Greenwich Ophthalmology Associates",
+        "cbinsights.com/company/refocus-eye-health"
+      ],
+      "status": "Not contacted",
+      "specialties": "",
+      "website": ""
+    },
+    {
+      "tier": "B",
+      "facility": "Bariatric & Specialty Surgery Center of Stamford (Premier Bariatric Group, LLC)",
+      "type": "Bariatric / general surgery ASC (licensed)",
+      "specialties": "Bariatric (sleeve, band), general surgery",
+      "address": "2001 W Main St, Suite 155, Stamford, CT 06902",
+      "phone": "(516) 616-5500 (NPI); patient line (800) 633-8446",
+      "contact": "Administrator (not public); Stephanie Lee – Credentialing Manager (NPI authorized official)",
+      "email": "Not public – call center",
+      "chain": "New York Bariatric Group (physician group, Roslyn Heights NY)",
+      "status": "Not contacted",
+      "website": "",
+      "notes": "Owned by New York Bariatric Group, a multi-site physician practice (Long Island HQ) – physician-owned, so tier B; one pitch to NYBG could also cover its NY sites (check NY area lists). CT DPH license 000379, effective 08/31/2023. Narrow specialty mix (staplers, trocars, packs).",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1588309629)",
+        "elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026)",
+        "portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)",
+        "bariatric.stopobesityforlife.com/the-practice/ambulatory-surgery-center"
+      ]
+    }
+  ]
+}
