@@ -65,6 +65,6 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 ## Open work (slow mode: one at a time, started by the main chat, in this order)
 
 1. **CRM step 5, dashboard** (CRM chat, `claude/crm`): step 4 (pipeline board) is built; waiting for the user's feedback.
-2. **Websites backfill** (required field since 2026-12-11), one fresh state chat each: NY and CT done 2026-12-11; now PA Philadelphia 16, Lehigh Valley 2, Varis Vein check (Venango/Mercer). Until done, `build_area_files.py` refuses those areas.
+2. **Websites cleanup** (rule: a URL or exactly "None found"): NY, CT, PA empty fields done 2026-12-11; CT and PA fully clean. Still holding placeholders ("Not confirmed", "Not found", notes): NJ 95 rows, then NY 114, then FL ~285, one fresh state chat each.
 3. **CRM clean-up list**: `facility_id` field (CRM's SI-xxxxx IDs) in prospects.json; review 83 possible duplicates, 24 chain-tier conflicts, 61 unmapped chain names; older FL areas use non-exact chain strings (e.g. "USPI (Tenet) – NSCH").
 4. **CT small fixes** (from the websites pass, see decisions.md): drop Orthopaedic & Neurosurgery Center of Greenwich; check Avon Cardiology (Dr. Sagiv, Trinity Health?), K&H Medical Cromwell and Modern Vein Care of CT.

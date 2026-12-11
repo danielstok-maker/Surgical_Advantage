@@ -4,6 +4,8 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
 
+- **PA websites backfill merged; all 141 PA rows have a website (41 "None found").** Varis Vein Institute address and phone updated (Hermitage). CT and PA are now fully clean. A check across all states found ~490 rows in NY (114), NJ (95) and FL (~285) holding placeholders such as "Not confirmed" or "Not found" instead of a URL or "None found"; the earlier NY pass only filled empty fields. Cleanup runs next, one state at a time: NJ, NY, FL.
+
 - **CT websites backfill merged; CT now 95 (A 17 · B 24 · C 54).** 53 empty rows filled and 25 rule-breaking values replaced; 11 "None found". CT Eye Surgery Center South (Milford) moved B→C under AmSurg. Left for a later CT pass (open work): drop Orthopaedic & Neurosurgery Center of Greenwich (LLC dissolved 2018; the ASC is Greenwich Hospital's), check whether Avon Cardiology's Dr. Sagiv is now Trinity Health-employed, check K&H Medical Cromwell (no Cromwell office on USA Vein Clinics' pages) and Modern Vein Care of CT (likely a new local practice, not USA Clinics; phone check).
 
 - **NY websites backfill merged.** 53 rows filled (Bronx 14, Buffalo 18, Rochester 7, Syracuse 14): 39 URLs, 14 "None found". All 11 NY areas with prospects.json build. Status set to Closed: Eye Surgery Center of NY (Fromer, Bronx; stopped 2025-09-19) and Sterling Surgical Center (Buffalo; Catholic Health closure announced May 2026, pending DOH approval). Addresses corrected for 3 Rochester/Syracuse rows. Brooklyn left as is (no prospects.json).
