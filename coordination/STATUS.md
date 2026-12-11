@@ -42,7 +42,7 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 | PA | Erie | 8 (A 1, B 1, C 6), list only | [erie_gpo_prospects.xlsx](../states/PA/erie/erie_gpo_prospects.xlsx) | [erie_gpo_outreach.md](../states/PA/erie/erie_gpo_outreach.md) |
 | PA | Venango/Mercer | 4 (A 1, B 2, C 1), list only | [venango_mercer_gpo_prospects.xlsx](../states/PA/venango-mercer/venango_mercer_gpo_prospects.xlsx) | [venango_mercer_gpo_outreach.md](../states/PA/venango-mercer/venango_mercer_gpo_outreach.md) |
 | CT | Fairfield County | 32 (A 7, B 7, C 18), list only | [fairfield_gpo_prospects.xlsx](../states/CT/fairfield/fairfield_gpo_prospects.xlsx) | [fairfield_gpo_outreach.md](../states/CT/fairfield/fairfield_gpo_outreach.md) |
-| CT | New Haven County | 25 (A 6, B 9, C 10), list only | [new_haven_gpo_prospects.xlsx](../states/CT/new-haven/new_haven_gpo_prospects.xlsx) | [new_haven_gpo_outreach.md](../states/CT/new-haven/new_haven_gpo_outreach.md) |
+| CT | New Haven County | 25 (A 6, B 8, C 11), list only | [new_haven_gpo_prospects.xlsx](../states/CT/new-haven/new_haven_gpo_prospects.xlsx) | [new_haven_gpo_outreach.md](../states/CT/new-haven/new_haven_gpo_outreach.md) |
 | CT | Hartford County | 22 (A 2, B 6, C 14), list only | [hartford_gpo_prospects.xlsx](../states/CT/hartford/hartford_gpo_prospects.xlsx) | [hartford_gpo_outreach.md](../states/CT/hartford/hartford_gpo_outreach.md) |
 | CT | Middlesex County | 5 (A 0, B 1, C 4), list only | [middlesex_gpo_prospects.xlsx](../states/CT/middlesex/middlesex_gpo_prospects.xlsx) | [middlesex_gpo_outreach.md](../states/CT/middlesex/middlesex_gpo_outreach.md) |
 | CT | New London County | 7 (A 1, B 1, C 5), list only | [new_london_gpo_prospects.xlsx](../states/CT/new-london/new_london_gpo_prospects.xlsx) | [new_london_gpo_outreach.md](../states/CT/new-london/new_london_gpo_outreach.md) |
@@ -65,5 +65,6 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 ## Open work (slow mode: one at a time, started by the main chat, in this order)
 
 1. **CRM step 5, dashboard** (CRM chat, `claude/crm`): step 4 (pipeline board) is built; waiting for the user's feedback.
-2. **Websites backfill** (required field since 2026-12-11), one fresh state chat each: NY done 2026-12-11; now CT Fairfield 32, Hartford 15, Litchfield 2, Middlesex 4; then PA Philadelphia 16, Lehigh Valley 2, Varis Vein check (Venango/Mercer). Until done, `build_area_files.py` refuses those areas.
+2. **Websites backfill** (required field since 2026-12-11), one fresh state chat each: NY and CT done 2026-12-11; now PA Philadelphia 16, Lehigh Valley 2, Varis Vein check (Venango/Mercer). Until done, `build_area_files.py` refuses those areas.
 3. **CRM clean-up list**: `facility_id` field (CRM's SI-xxxxx IDs) in prospects.json; review 83 possible duplicates, 24 chain-tier conflicts, 61 unmapped chain names; older FL areas use non-exact chain strings (e.g. "USPI (Tenet) – NSCH").
+4. **CT small fixes** (from the websites pass, see decisions.md): drop Orthopaedic & Neurosurgery Center of Greenwich; check Avon Cardiology (Dr. Sagiv, Trinity Health?), K&H Medical Cromwell and Modern Vein Care of CT.
