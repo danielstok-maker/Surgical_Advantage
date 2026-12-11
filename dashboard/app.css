@@ -196,3 +196,25 @@ h3{font-size:14px;margin:12px 0 6px;font-weight:700}
 .near li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:8px;padding:7px 0;border-bottom:1px solid var(--rule2)}
 .near .mi{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
 .row .btn{margin:0}
+/* ---- step 4: pipeline board */
+.board-f{margin-bottom:6px}
+.board{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(230px,1fr);gap:10px;overflow-x:auto;padding-bottom:12px;scroll-snap-type:x proximity;align-items:start}
+.bcol{background:var(--rule2);border:1px solid var(--rule);border-radius:6px;scroll-snap-align:start;min-height:200px;display:flex;flex-direction:column}
+.bcol.over{outline:2px dashed var(--brick);outline-offset:-2px}
+.bcol header{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:9px 10px;border-bottom:2px solid var(--ink);font-size:14px;position:sticky;top:0}
+.bcol.closedcol header{border-bottom-color:var(--rule)}
+.bcol .cnt{font-weight:700;font-variant-numeric:tabular-nums;color:var(--mute)}
+.cards{display:flex;flex-direction:column;gap:6px;padding:8px;max-height:72vh;overflow-y:auto}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:5px;padding:8px 9px;font-size:13px;cursor:grab}
+.card.stalled{box-shadow:inset 3px 0 var(--brick)}
+.card.dragging{opacity:.4}
+.card .ct a{font-weight:700;font-size:14px;text-decoration:none;line-height:1.25;display:block}
+.card .ct a:hover{text-decoration:underline}
+.card .cm{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin-top:5px}
+.av.sm{width:22px;height:22px;font-size:10px}
+.arrow{margin-left:auto;font:inherit;font-weight:700;border:1px solid var(--rule);background:var(--panel);color:var(--ink);border-radius:4px;width:32px;height:28px}
+.arrow:hover{border-color:var(--brick);color:var(--brick)}
+.modal{position:fixed;inset:0;background:color-mix(in srgb,#000 45%,transparent);display:grid;place-items:center;z-index:30;padding:16px}
+.modal-in{background:var(--panel);border-radius:8px;padding:16px;max-width:520px;width:100%;max-height:90vh;overflow:auto}
+.modal-in .movepanel{margin-top:4px}
+main.wide{max-width:none}

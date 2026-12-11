@@ -35,6 +35,7 @@ function App() {
   if (view === "account") body = html`<${AccountPage} id=${arg} key=${arg} />`;
   else if (view === "accounts") body = html`<${Accounts} />`;
   else if (view === "data") body = html`<${DataPage} />`;
+  else if (view === "pipeline") body = html`<${Pipeline} />`;
   else body = html`<${Later} view=${view} />`;
   const mode = S.mode(), st = S.sharedStatus();
   return html`
@@ -54,7 +55,7 @@ function App() {
     ${S.sharedError() && html`<div class="banner warn"><div class="wrap">${S.sharedError()} <button class="link" onClick=${() => S.clearError()}>Dismiss</button></div></div>`}
     ${pend && view !== "data" && html`<div class="banner"><div class="wrap">${pend.first ? html`Research data hasn't been imported yet (${S.R().counts.sites - (S.R().counts.extra_sites || 0)} facilities).` : html`New research data: ${pend.added.length} new facilities, ${pend.changed.length} changed${pend.gone.length ? ", " + pend.gone.length + " no longer listed" : ""}.`} <a href="#data">Review and import</a></div></div>`}
     ${!S.storageOk() && mode === "local" && html`<div class="banner warn"><div class="wrap">This browser is blocking storage, so changes will be lost when the page closes.</div></div>`}
-    <main class="wrap">${body}</main>
+    <main class=${"wrap" + (view === "pipeline" ? " wide" : "")}>${body}</main>
     <footer class="wrap foot">Prototype. Nothing is ever sent from this tool: calls, visits and emails are logged by hand. Research data is read-only and every facility shows its sources.</footer>`;
 }
 
@@ -206,6 +207,102 @@ function Flags({ a }) {
   if (f.has("verify")) out.push(html`<span class="flag light" title=${a.issues.filter((i) => i.kind === "verify").length + " fields to verify"}>verify</span>`);
   if (a.stalled) out.push(html`<span class="flag red">stalled</span>`);
   return out.length ? out : html`<span class="sub">—</span>`;
+}
+
+/* ================================================================ pipeline board */
+const PB_KEY = "sa_crm_board";
+const DRAG = { id: null };    // the card being dragged (a plain variable: drop events fire before a re-render)
+const PB_BLANK = { q: "", owner: "", state: "", tier: "", priority: "", stalled: false, corporate: true, hideTargeted: false, path: "" };
+function Pipeline() {
+  const v = useStore();
+  const [f, setF] = useState(() => { try { return Object.assign({}, PB_BLANK, JSON.parse(localStorage.getItem(PB_KEY) || "{}")); } catch (e) { return Object.assign({}, PB_BLANK); } });
+  const upd = (patch) => { const n = Object.assign({}, f, patch); setF(n); try { localStorage.setItem(PB_KEY, JSON.stringify(n)); } catch (e) {} };
+  const [lim, setLim] = useState({});
+  const [drag, setDrag] = useState(null);
+  const [over, setOver] = useState("");
+  const [moving, setMoving] = useState(null);       // {id, to}
+  const meId = S.me().id;
+  const users = S.users().filter((u) => u.active);
+  const all = useMemo(() => S.R().accounts.filter((a) => S.pitchable(a)).map((a) => S.accountView(a.id)), [v]);
+  const q = f.q.trim().toLowerCase();
+  const rows = all.filter((a) => {
+    if (!f.corporate && a.kind === "corporate") return false;
+    if (f.owner === "@me" && a.owner_id !== meId) return false;
+    if (f.owner === "@none" && a.owner_id) return false;
+    if (f.owner && f.owner[0] !== "@" && a.owner_id !== f.owner) return false;
+    if (f.state && !a.states.includes(f.state)) return false;
+    if (f.tier && a.tier !== f.tier) return false;
+    if (f.priority && a.priority !== f.priority) return false;
+    if (f.stalled && !a.stalled) return false;
+    if (f.path === "new_build" && !a.new_build) return false;
+    if (q && !(a.name + " " + a.id + " " + a.area).toLowerCase().includes(q)) return false;
+    return true;
+  });
+  const cols = SA.STAGES.filter((s) => !(f.hideTargeted && s.key === "targeted")).map((s) => ({ key: s.key, name: s.name, n: s.n, stall: S.settings().stall[s.key] }))
+    .concat([{ key: "closed", name: "Lost / Not now", n: "" }]);
+  const by = Object.fromEntries(cols.map((c) => [c.key, []]));
+  rows.forEach((a) => { const k = a.stage === "lost" || a.stage === "not_now" ? "closed" : a.stage; if (by[k]) by[k].push(a); });
+  const pr = { P1: 0, P2: 1, P3: 2 };
+  Object.values(by).forEach((list) => list.sort((x, y) => (y.stalled - x.stalled) || (pr[x.priority] - pr[y.priority]) || (y.days_in_stage || 0) - (x.days_in_stage || 0) || x.name.localeCompare(y.name)));
+  const canMove = S.can("move_stage");
+  const tryMove = (id, to) => {
+    const a = S.accountView(id); if (!a || !a.opp) return;
+    if (!S.canEditAccount(a) || !canMove) return alertInline("Your role can't move this account.");
+    const from = a.opp.stage;
+    if (to === "closed") { if (from === "lost" || from === "not_now") return; return setMoving({ id, close: true }); }
+    if (to === from) return;
+    if (from === "lost" || from === "not_now") { if (!S.can("close_reopen")) return alertInline("Your role can't reopen accounts."); S.moveStage(id, to, { reason: "Reopened from the board" }); return; }
+    const idx = SA.STAGES.findIndex((s) => s.key === from), toIdx = SA.STAGES.findIndex((s) => s.key === to);
+    const missing = SA.stageChecks(from, a.new_build).filter((c, i) => !(a.opp.checks || {})[from + ":" + i]);
+    if (toIdx === idx + 1 && !missing.length) return S.moveStage(id, to);
+    setMoving({ id, to });
+  };
+  const nextOf = (a) => { const i = SA.STAGES.findIndex((s) => s.key === a.stage); return i >= 0 ? SA.STAGES[i + 1] : null; };
+  const totals = { open: rows.filter((a) => a.stage !== "lost" && a.stage !== "not_now").length, stalled: rows.filter((a) => a.stalled).length };
+  const mv = moving && S.accountView(moving.id);
+  return html`
+    <div class="page-head"><div><h1>Pipeline</h1><p class="sub">${totals.open} open · ${totals.stalled} stalled · ${by.closed.length} lost / not now · tier C chain sites are pitched through their corporate account</p></div></div>
+    <div class="filters board-f">
+      <label class="fl grow"><span>Search</span><input id="pb-q" type="search" value=${f.q} placeholder="Account, ID, area" onInput=${(e) => upd({ q: e.target.value })} /></label>
+      <label class="fl"><span>Owner</span><select id="pb-owner" onChange=${(e) => upd({ owner: e.target.value })}><option value="">Anyone</option>${[["@me", "Me"], ["@none", "Unowned"]].concat(users.map((u) => [u.id, u.name])).map(([k, l]) => html`<option value=${k} selected=${f.owner === k}>${l}</option>`)}</select></label>
+      <label class="fl"><span>State</span><select id="pb-state" onChange=${(e) => upd({ state: e.target.value })}><option value="">All</option>${["NY", "NJ", "PA", "CT", "FL"].map((x) => html`<option selected=${f.state === x}>${x}</option>`)}</select></label>
+      <label class="fl"><span>Tier</span><select id="pb-tier" onChange=${(e) => upd({ tier: e.target.value })}><option value="">All</option>${["A", "B", "C"].map((x) => html`<option selected=${f.tier === x}>${x}</option>`)}</select></label>
+      <label class="fl"><span>Priority</span><select id="pb-pri" onChange=${(e) => upd({ priority: e.target.value })}><option value="">Any</option>${SA.PRIORITIES.map((x) => html`<option selected=${f.priority === x}>${x}</option>`)}</select></label>
+      <label class="fl check"><span>Stalled only</span><input type="checkbox" checked=${f.stalled} onChange=${(e) => upd({ stalled: e.target.checked })} /></label>
+      <label class="fl check"><span>New builds only</span><input type="checkbox" checked=${f.path === "new_build"} onChange=${(e) => upd({ path: e.target.checked ? "new_build" : "" })} /></label>
+      <label class="fl check"><span>Chains (corporate)</span><input type="checkbox" checked=${f.corporate} onChange=${(e) => upd({ corporate: e.target.checked })} /></label>
+      <label class="fl check"><span>Hide Targeted</span><input type="checkbox" checked=${f.hideTargeted} onChange=${(e) => upd({ hideTargeted: e.target.checked })} /></label>
+    </div>
+    <p class="sub small">${canMove ? "Drag a card to another column, or use its arrow. Moving on with checkpoints unticked, moving back, or closing asks for a reason." : "Your role can view the board but not move accounts."}</p>
+    <div class="board" role="list">
+      ${cols.map((c) => { const list = by[c.key], n = lim[c.key] || 20, st = list.filter((a) => a.stalled).length;
+        return html`<section class=${"bcol" + (over === c.key ? " over" : "") + (c.key === "closed" ? " closedcol" : "")} role="listitem"
+            onDragOver=${(e) => { if (DRAG.id) { e.preventDefault(); if (over !== c.key) setOver(c.key); } }} onDragLeave=${() => setOver("")}
+            onDrop=${(e) => { e.preventDefault(); setOver(""); const id = DRAG.id; DRAG.id = null; setDrag(null); if (id) tryMove(id, c.key); }}>
+          <header><b>${c.n ? c.n + ". " : ""}${c.name}</b><span class="cnt">${list.length}</span>${st ? html`<span class="flag red">${st} stalled</span>` : ""}</header>
+          <div class="cards">${list.slice(0, n).map((a) => { const nx = nextOf(a);
+            return html`<article class=${"card" + (a.stalled ? " stalled" : "") + (drag === a.id ? " dragging" : "")} draggable=${canMove && S.canEditAccount(a)}
+                onDragStart=${(e) => { DRAG.id = a.id; setDrag(a.id); try { e.dataTransfer.setData("text/plain", a.id); e.dataTransfer.effectAllowed = "move"; } catch (x) {} }} onDragEnd=${() => { DRAG.id = null; setDrag(null); setOver(""); }}>
+              <div class="ct"><a href=${"#account/" + a.id}>${a.name}</a></div>
+              <div class="cm"><span class=${tierClass(a.tier)}>${a.tier}</span> <span class=${"pri" + (a.priority_is_suggested ? " sugg" : "")}>${a.priority}</span>
+                ${a.kind === "corporate" ? html`<span class="sub">${a.site_ids.length} sites</span>` : html`<span class="sub">${a.state} · ${shortArea(a.area)}</span>`}
+                ${a.new_build ? html`<b class="nb">New build</b>` : ""}</div>
+              <div class="cm">${a.owner_id ? html`<span class="av sm" title=${userName(a.owner_id)}>${userInit(a.owner_id)}</span>` : html`<span class="sub">Unowned</span>`}
+                ${c.key === "closed" ? html`<span class="sub">${SA.stageName(a.stage)}${a.opp.revisit_date ? " · revisit " + fmtDate(a.opp.revisit_date) : ""}</span>`
+                  : html`<span class=${a.stalled ? "late" : "sub"}>${a.days_in_stage}d</span>`}
+                ${a.next_step_date ? html`<span class=${a.next_due ? "late" : "sub"} title=${a.next_step}>→ ${fmtDate(a.next_step_date)}</span>` : ""}
+                ${canMove && S.canEditAccount(a) && nx && c.key !== "closed" ? html`<button class="arrow" title=${"Move to " + SA.stageName(nx.key, a.new_build)} aria-label=${"Move to " + SA.stageName(nx.key, a.new_build)} onClick=${() => tryMove(a.id, nx.key)}>→</button>` : ""}</div>
+            </article>`; })}
+            ${list.length > n && html`<button class="link" onClick=${() => setLim(Object.assign({}, lim, { [c.key]: n + 40 }))}>Show ${Math.min(40, list.length - n)} more of ${list.length - n}</button>`}
+            ${!list.length && html`<p class="sub small">None</p>`}
+          </div></section>`; })}
+    </div>
+    ${mv && html`<div class="modal" onClick=${(e) => { if (e.target.classList.contains("modal")) setMoving(null); }}><div class="modal-in">
+      <p class="sub small">${mv.name}</p>
+      <${MovePanel} a=${mv} panel=${moving.close ? { close: "lost" } : { to: moving.to }} idx=${SA.STAGES.findIndex((s) => s.key === mv.opp.stage)}
+        missing=${SA.stageChecks(mv.opp.stage, mv.new_build).filter((c, i) => !(mv.opp.checks || {})[mv.opp.stage + ":" + i])} close=${() => setMoving(null)} />
+      ${!moving.close && html`<p class="small"><a href=${"#account/" + mv.id}>Open the account to tick its checkpoints instead</a></p>`}
+    </div></div>`}`;
 }
 
 /* ================================================================ account page */

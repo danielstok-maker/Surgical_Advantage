@@ -1,14 +1,14 @@
 {
  "generated_on": "2026-12-11",
- "generated_at": "2026-12-11T20:15:21",
+ "generated_at": "2026-12-11T20:32:02",
  "counts": {
-  "sites": 1160,
-  "accounts": 1109,
+  "sites": 1187,
+  "accounts": 1133,
   "chains": 125,
-  "research_contacts": 1110,
-  "issues": 1707,
-  "extra_sites": 176,
-  "areas": 40
+  "research_contacts": 1148,
+  "issues": 1735,
+  "extra_sites": 179,
+  "areas": 42
  },
  "areas": [
   [
@@ -48,6 +48,11 @@
   ],
   [
    "FL",
+   "Charlotte County",
+   "charlotte"
+  ],
+  [
+   "FL",
    "Fort Myers/Naples",
    "fort-myers-naples"
   ],
@@ -75,6 +80,11 @@
    "FL",
    "Palm Beach",
    "palm-beach"
+  ],
+  [
+   "FL",
+   "Panama City / Bay County",
+   "panama-city"
   ],
   [
    "FL",
@@ -255,6 +265,12 @@
    "searched_on": "2026-12-11",
    "notes": "Email drafts paused (2026-12-11), so this is a list only. 2 facilities: 1 A (weak fit), 1 B (status uncertain), 0 C. This is the thinnest CT area so far, and nothing here is a strong fit. (1) No licensed ASC: the current CT DPH eLicense 'Ambulatory Surgical Center' roster (62 facilities, downloaded 2026-12-11) and OHS Table 6 list no outpatient surgical facility in any Tolland or Windham County town. The CMS ASC quality file (CT) has none either. (2) No independent vascular surgery, IR or vein office. NPI sweeps covered all 28 towns, both organisations and individuals, with vascular surgery, vascular & interventional radiology, phlebology, interventional cardiology and cardiology taxonomies, plus a keyword sweep of all ~1,100 organisation NPIs. Vascular care here is run by hospital systems, and those groups are left out as hospital practices: UConn Health vascular surgery (346 Pomfret St, Putnam; also Storrs); Hartford HealthCare vascular/cardiology at Windham Hospital (112 Mansfield Ave) and 5 Founders St Ste 102, Willimantic; Day Kimball Hospital, Putnam (Dr. Brian Baxt, phlebology, 320 Pomfret St; Day Kimball is in a Yale New Haven Health relationship and plans to join UConn Health, with an April 2026 LOI and a CON pending and reported delayed, so verify); Johnson Memorial Hospital, Stafford Springs (Trinity Health Of New England); and Rockville General, now the Rockville campus of Manchester Memorial. Rockville General became Hartford HealthCare's on 2026-01-01, after the Prospect bankruptcy ($86.1M; OHS approved Dec 2025), so ECHN/Prospect no longer own it. (3) No chain site found. No USA Clinics, Metro Vein, VIP / Vein Treatment Clinic, CVR or Azura site turned up in either county: NPI keyword sweep plus web search. Their location pages could not be reached from this session. DaVita (Total Renal Care) runs dialysis units at 460 Hartford Tpke Ste C, Vernon, and 375 Tuckie Rd, North Windham. These are dialysis units, not access centres, so they are left out. The Vascular Experts' nearest site is 360 Tolland Tpke, Manchester (Hartford County, listed under Fairfield). (4) Independent cardiology practices with no evidence of an office cath lab, left out as weak fits (verify if wanted): Mansfield Cardiovascular Care LLC (Dr. Anthea Woodley, physician owner; 6 Storrs Rd Ste 6, Willimantic; (860) 423-9207; NPI 1225002496); Putnam Cardiology Associates PC (Dr. Alexander Mahendran; 158 Pomfret St, Putnam; (860) 928-3958; NPI 1033142492); Northeastern CT Cardiology Associates PC (Drs. Bradbury, Canter; 37 Kennedy Dr Ste A, Putnam; NPI not updated since 2008, may be defunct or absorbed); Michael R. Sharon MD PC (520 Hartford Tpke, Vernon); Dr. Girish Sharma (43 W Main St, Rockville; NPI 2008). Eastern CT Heart Associates / Windham Cardiology PC (Dr. Fisherkeller) share a phone line with the HHC Founders St office and look absorbed into HHC. (5) Other weak fits left out: GI offices in Vernon (428 Hartford Tpke) and Willimantic (150 Mansfield Ave, formerly Windham GI LLC) now run as Connecticut GI / GI Alliance (chain already logged). No endoscopy suite was found at either; procedures go to Windham Hospital or the Bloomfield / Glastonbury centres listed under Hartford. Solinsky EyeCare (Vernon; 83 Quarry St, Willimantic, the same building as Windham Eye Group) affiliated with ReFocus Eye Health in June 2026 (chain already logged). No surgery centre was found there. Orthopaedic groups (Advanced Orthopedics New England, Orthopedic Associates of Hartford, Ortho New England / Orthopedic Associates of Windham County) have offices only; their ASCs are in Hartford County. Tolland Imaging Center and Windham Radiology Associates do diagnostic imaging only. Directory clean-up 2026-12-11: AAAHC, QuadA and IAC citations removed (their terms forbid commercial/automated use); facts now rest on CMS, CT eLicense/OHS, NPI and other public sources."
   },
+  "FL/charlotte": {
+   "state": "FL",
+   "area": "Charlotte County",
+   "searched_on": "2026-12-11",
+   "notes": "Covers Charlotte County (Port Charlotte, Punta Gorda, Englewood incl. the Sarasota-County side of Englewood not already listed under Sarasota/Bradenton). Small market: 18 facilities (A 12 · B 1 · C 5), not padded; most tier A rows are low-priority cardiology offices without an office lab. AHCA FloridaHealthFinder county search (Charlotte) returns 6 licensed ASCs; all 6 licence profiles read for owners, %, manager and administrator. CMS POS (iQIES Q3 2026) confirms the same ASCs certified; Harborside Surgery Center (610 E Olympia Ave, Punta Gorda) was terminated from Medicare in 2014 and is not AHCA-licensed, so left out. Practices from the NPI registry (vascular, IR, cardiology, cardiac surgery) plus a sweep of 2024 Medicare billing by provider and service (data.cms.gov) for office vein ablation, PAD intervention, angiography, dialysis-access and embolization codes in Charlotte ZIPs (33946–33983) and Englewood (34223/34224). Independence checked with the CMS Revalidation Clinic Group Practice Reassignment file (Dec 2026): each tier-A physician bills only through his or her own PA unless noted. Practice websites could not be reached from this session; directory details are marked verify. Left out as hospital-owned or hospital-employed: Gulf Pointe Surgery Center (Surgery Center of Port Charlotte Ltd, 60% Surgicare of Port Charlotte LLC; NPI official David McKnight, the HCA officer seen on Sarasota HCA ASCs), HCA Florida Fawcett, AdventHealth Port Charlotte / ShorePoint Health Punta Gorda (and the Port Charlotte HMA physician group), Dr. Mamoon Jarrah (vascular surgeon, 2525 Harbor Blvd: no group reassignment on file and only facility-setting work, so probably hospital-employed; verify). Gulf Comprehensive Surgery Center, Englewood is already listed under Sarasota/Bradenton and is not repeated. Leads too weak to list: Gulfview Medical Institute PLLC (Dr. Joseph Ravid, family practice, 51 foam sclerotherapy services in office in 2024, 21942 Edgewater Dr / 315 E Olympia Ave, (941) 505-2100); Foot Ankle and Vein Clinic (podiatry, 17835 Murdock Cir, (941) 624-6300); 'Fort Myers Vein Specialists' at 530 Tamiami Trl (directory listing only, no physician named); All Vein Clinic Inc (NPI not updated since 2010, probably closed); 20/20 RAD2 P.A. (IR, NPI 2007, no recent activity); IR Solutionz LLC (new 2026 IR/pain NPI, 3109 Tamiami Trl, (941) 629-3000, nothing public yet); Cardiology Associates of Charlotte County (2300 Loveland Blvd; no 2024 Medicare billing by its owner, one cardiologist reassigns to CHS/HMA entities: status uncertain); small solo cardiology offices (Paul M. Popper MD PA, Aneley Hundae Port Charlotte Cardiology, O Sambandam MD PA, Pulse PA) with no peripheral work. Reviewed by FL state chat 2026-12-11: websites checked by search (no practice sites found; ASC sites per AHCA), chain names normalised, no duplicates with Fort Myers/Naples or Sarasota/Bradenton (the Fort Myers note on Kartis, De/Lakhani, Joyce, Gruneiro was a lead list only)."
+  },
   "FL/fort-myers-naples": {
    "state": "FL",
    "area": "Fort Myers/Naples",
@@ -291,11 +307,17 @@
    "searched_on": "2026-12-11",
    "notes": "Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export for Palm Beach County (46 licensed ASCs, with owners) plus the CMS ASC quality file and NPI registry, so ownership is primary-source. Most practice websites could not be reached from this session; OBL details come from NPI plus search snippets. Left out: hospital-owned centers (Baptist Health x6, Bascom Palmer/UHealth, Jupiter Medical Center's Jupiter Outpatient Surgery Center, Wellington Regional's Palms Wellington Surgical Center), hospital-employed vascular groups (Prime Vascular Institute and Heart & Vascular Institute Boynton = Tampa General/Palm Beach Health Network; Baptist vascular surgery at 2800 S Seacrest; HCA Florida Heart & Vascular Care), and practices already listed under Miami-Dade & Broward (Palm Vascular Centers incl. its West Palm Beach site at 2580 Metrocentre Blvd (Dr. Warren Swee) and Delray site at 4800 Linton Blvd E-301; South Florida Vascular Associates' Boynton Beach office). No Palm Beach County site found for Azura, Center for Vein Restoration, Metro Vein Centers or Vein Treatment Clinic. Pediatric dental ASC (West Palm Beach Children's Surgery Center, Blue Cloud) left out."
   },
+  "FL/panama-city": {
+   "state": "FL",
+   "area": "Panama City / Bay County",
+   "searched_on": "2026-12-11",
+   "notes": "Thin area: 9 facilities. Covers Bay County (Panama City, Panama City Beach, Lynn Haven, Callaway). Gulf, Washington, Jackson (Marianna) and Calhoun counties were checked: no licensed or Medicare-certified ASC (CMS POS file, July 2026, and AHCA FloridaHealthFinder ASC list), and no 2024 office vascular billing (Medicare Physician & Other Practitioners by Provider and Service, 2024, POS = office, ZIPs 324xx in those counties). So there are no edge rows. Their cardiology is hospital-owned (TMH Physician Partners in Marianna, Chipley and Blountstown). Walton is covered by Pensacola. Bay County has 7 Medicare-certified ASCs (CMS POS): 6 are listed here, and Coastal Tides Surgical Center (1002 N Arnold Rd Ste 401, Panama City Beach 32413; Medicare-certified 2/25/2025; NPI 1609616291, administrator Daniel Stannard, RN; (850) 509-7567) is left out as hospital-owned. Tallahassee Memorial 51% comes from the Pensacola search; its AHCA LID was not found here, so verify. It sits in the TMH Physician Partners medical plaza (tmh.org news, Oct 2024). Mullis Eye Institute ASC (1600 Jenks Ave) closed: CMS POS shows it terminated 10/2019. Tallahassee Orthopedic Clinic (chains.md: Tallahassee Orthopedic Clinic (TOC)) has a Panama City clinic at 2011 Harrison Ave (NPIs 1043074644, 1235912692: clinic, PT, DME). It has no Bay County ASC on AHCA, so it is not listed. Left out as hospital-owned or hospital-employed: Ascension Sacred Heart Bay Heart Institute, cardiology and IR (e.g. Dr. Ryan O'Kelley, IR, 615 N Bonita Ave: office 36561 only, reassigned to Sacred Heart Health System); HCA Florida Gulf Coast Hospital physicians (Gulf Coast Multispeciality Services LLC, 2202 State Ave / 449 W 23rd St: Drs. Syed Mahmood, Rami Heart, Gary Badzinski); TMH cardiology in Marianna and Chipley. Not listed (weak fit, possible add-on): Gulf Coast Heart and Vascular LLC (Dr. Don Davis, 1834 Lisenby Ave / 2428 Jenks Ave, (850) 215-6008; administrator Oscar Moreno per NPI 1578297123). It is an independent cardiology group (6 reassigned clinicians, also 90 Minute Diagnostics LLC, PCB), but its 2024 billing is office echo, nuclear and device checks with no peripheral or vein work; Drs. Labroo and Le also bill for HCA. Also not listed: Richard A. Adelman Jr MD PA (phlebology, 738 Harrison Ave; NPI last updated 2008, no 2024 Medicare billing: probably inactive); Intervasc at Bay Radiology LLC (IR entity, 527 N Palo Alto Ave; NPI 2014, no office IR billing found); Dr. Dinesh Bhatt / NKBH LLC (solo cardiology, no vascular billing). Practice websites cannot be reached from this environment. ASC websites come from the AHCA licence record (WebAddress field). Practice websites were searched and none were found, so those rows say 'None found'."
+  },
   "FL/pensacola": {
    "state": "FL",
    "area": "Pensacola",
    "searched_on": "2026-12-11",
-   "notes": "Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milton, Navarre, Pace, Fort Walton Beach, Destin, Crestview, Niceville. Tier A was thin, so three Bay County (Panama City) leads are added and labelled 'Bay edge'. Walton County has no licensed ASC. The AHCA FloridaHealthFinder county search returns 18 licensed ASCs in the three core counties (Escambia 12, Santa Rosa 1, Okaloosa 5). Each licence profile was read for owners and their %, plus the manager and administrator. Practices come from the NPI registry. In-office vascular work is confirmed with 2024 Medicare billing by provider (data.cms.gov, place of service = office, sweep of ZIPs 324xx-325xx). Left out as hospital-owned: Baptist Medical Park Surgery Center (Baptist Health Ventures 67%) and Andrews Institute ASC (Baptist Health Care 51%). Also left out: Baptist Medical Group, Ascension Sacred Heart Medical Group and HCA (West Cardiology Specialists, Northwest Florida Heart Group / West Florida Cardiology Physicians at 8333 N Davis Hwy 4th floor, Santa Rosa HMA physician groups) cardiologists, vascular surgeons and IR; Radiology Associates of Pensacola (hospital-based radiology); military facilities. Gulf Coast Plastic Surgery Center (539 Fontaine St; three plastic surgeons 33% each, licensed 10/2024) not listed: cosmetic, weak fit (as in Sarasota). Independent cardiology practices with no office PAD/vein billing in 2024, so not listed (possible add-ons if an office lab turns up): Bluewater Cardiology (Niceville, Dr. William Williams), PAX Cardiovascular Specialists (Crestview, Dr. Vishal Gujral), Helen A. Preston MD PA / Fischer Health LLC (Crestview), Destin Cardiology (Dr. Sam Traughber, NPI 2020), Pensacola Cardiology PA (Dr. William Doty, NPI 2017), Accredited Cardiovascular and Arrhythmia LLC (Dr. Hirak Sen). Dr. Ryan Murphy (IR, 1118 Gulf Breeze Pkwy) has no office billing. Bay County ASCs not listed (outside this area; for a future Panama City search): Surgical Center for Excellence (Gulf Coast Surgical Management 36% + DCDS Holdings 36%), Northwest Florida Gastroenterology Center (WRCC Gastro 51%), Northwest Florida Surgery Center (Nationwide Northwest Holdings 51%), The Laser and Surgery Center (EyeSouth Partners), Panama City Surgery Center (SCA, SVHS-SCA JV 55%), Coastal Tides Surgical Center (Tallahassee Memorial 51%). Practice websites could not be reached from this environment; web details come from search snippets: verify phones."
+   "notes": "Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milton, Navarre, Pace, Fort Walton Beach, Destin, Crestview, Niceville. The three Bay County (Panama City) edge rows first listed here moved to states/FL/panama-city/ on 2026-12-11. Walton County has no licensed ASC. The AHCA FloridaHealthFinder county search returns 18 licensed ASCs in the three core counties (Escambia 12, Santa Rosa 1, Okaloosa 5). Each licence profile was read for owners and their %, plus the manager and administrator. Practices come from the NPI registry. In-office vascular work is confirmed with 2024 Medicare billing by provider (data.cms.gov, place of service = office, sweep of ZIPs 324xx-325xx). Left out as hospital-owned: Baptist Medical Park Surgery Center (Baptist Health Ventures 67%) and Andrews Institute ASC (Baptist Health Care 51%). Also left out: Baptist Medical Group, Ascension Sacred Heart Medical Group and HCA (West Cardiology Specialists, Northwest Florida Heart Group / West Florida Cardiology Physicians at 8333 N Davis Hwy 4th floor, Santa Rosa HMA physician groups) cardiologists, vascular surgeons and IR; Radiology Associates of Pensacola (hospital-based radiology); military facilities. Gulf Coast Plastic Surgery Center (539 Fontaine St; three plastic surgeons 33% each, licensed 10/2024) not listed: cosmetic, weak fit (as in Sarasota). Independent cardiology practices with no office PAD/vein billing in 2024, so not listed (possible add-ons if an office lab turns up): Bluewater Cardiology (Niceville, Dr. William Williams), PAX Cardiovascular Specialists (Crestview, Dr. Vishal Gujral), Helen A. Preston MD PA / Fischer Health LLC (Crestview), Destin Cardiology (Dr. Sam Traughber, NPI 2020), Pensacola Cardiology PA (Dr. William Doty, NPI 2017), Accredited Cardiovascular and Arrhythmia LLC (Dr. Hirak Sen). Dr. Ryan Murphy (IR, 1118 Gulf Breeze Pkwy) has no office billing. Bay County ASCs not listed (outside this area; for a future Panama City search): Surgical Center for Excellence (Gulf Coast Surgical Management 36% + DCDS Holdings 36%), Northwest Florida Gastroenterology Center (WRCC Gastro 51%), Northwest Florida Surgery Center (Nationwide Northwest Holdings 51%), The Laser and Surgery Center (EyeSouth Partners), Panama City Surgery Center (SCA, SVHS-SCA JV 55%), Coastal Tides Surgical Center (Tallahassee Memorial 51%). Practice websites could not be reached from this environment; web details come from search snippets: verify phones."
   },
   "FL/sarasota-bradenton": {
    "state": "FL",
@@ -5639,6 +5661,942 @@
    "lng": -71.8968,
    "geo_precision": "zip",
    "source_file": "states/CT/tolland-windham/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-01161",
+   "account_id": "SA-01110",
+   "chain_id": "",
+   "facility": "Thomas Kartis Jr., M.D., P.A.",
+   "tier": "A",
+   "type": "Independent vascular / cardiothoracic surgery office with office-based endovascular lab (OBL)",
+   "category": "Dialysis access",
+   "specialties": "PAD angioplasty/atherectomy/stenting (fem-pop and tibial), iliac/venous stenting, IVUS, vascular access; thoracic surgery",
+   "address": "2327 Aaron St, Port Charlotte, FL 33952",
+   "address_primary": "2327 Aaron St, Port Charlotte, FL 33952",
+   "city": "Port Charlotte",
+   "zip": "33952",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "phone": "(941) 235-4400 (fax (941) 235-4402)",
+   "phone_primary": "9412354400",
+   "website": "",
+   "website_note": "None found",
+   "email": "Not public – call the office",
+   "contact_text": "Dr. Thomas Kartis Jr., MD – Owner, cardiothoracic and vascular surgeon",
+   "notes": "Strongest OBL evidence in the county: 2024 Medicare shows office-setting (POS O) 37227 (22), 37229 (13), 37232 (15), 37238 iliac/venous stent (14), 37253 IVUS (35), 36005/36011 venography, plus more PAD work in facility. Solo practice: Medicare reassignment goes only to his own PA (PAC 8224093943), so not hospital-employed even though AdventHealth and HCA directories list him as affiliated. Directories differ on specialty (vascular vs thoracic); one lists a second office at 2595 Harbor Blvd Ste 102 (verify).",
+   "chain_raw": "",
+   "chain_parent": "",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1265451652)",
+    "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1265451652: 37227/37229/37232/37238/37253 in office)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Thomas Kartis Jr Md Pa)",
+    "zocdoc.com/doctor/thomas-kartis-md-132101 (search snippet)",
+    "care.healthline.com/find-care/provider/dr-thomas-kartis-1265451652 (search snippet)"
+   ],
+   "flags": [
+    {
+     "kind": "verify",
+     "field": "notes",
+     "text": "…vs thoracic); one lists a second office at 2595 Harbor Blvd Ste 102 (verify)."
+    }
+   ],
+   "size_signal": [
+    "IAC",
+    "Office lab"
+   ],
+   "lat": 26.9905,
+   "lng": -82.0964,
+   "geo_precision": "zip",
+   "source_file": "states/FL/charlotte/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-01162",
+   "account_id": "SA-01111",
+   "chain_id": "",
+   "facility": "Apogee Medical Associates, P.A.",
+   "tier": "A",
+   "type": "Independent cardiology practice with office peripheral lab and vein ablation",
+   "category": "Vascular / IR / OBL",
+   "specialties": "Peripheral angiography and PAD intervention (fem-pop, tibial), vein ablation, nuclear cardiology, echo, device clinic",
+   "address": "3028 Caring Way, Unit 4, Port Charlotte, FL 33952 (one listing gives 2484 Caring Way – verify)",
+   "address_primary": "3028 Caring Way, Unit 4, Port Charlotte, FL 33952",
+   "city": "Port Charlotte",
+   "zip": "33952",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "phone": "(941) 212-2748",
+   "phone_primary": "9412122748",
+   "website": "",
+   "website_note": "None found",
+   "email": "Not public – call the office",
+   "contact_text": "Dr. Chitradeep De, MD – Owner (NPI authorized official), cardiologist; Dr. Mayur Lakhani, MD – interventional cardiologist; Dr. Carlos Velez, MD – cardiologist",
+   "notes": "2024 Medicare, office setting: Dr. De 37225 (29), 37229 (22), 75710 (17), 75716 (11); Dr. Lakhani 36475 vein ablation (32). Five Medicare-enrolled clinicians. Dr. Lakhani also reassigns to Carolina Cape Fear Medical Group, PA (NC) and Dr. Velez to Heart Care Associates PA – part-time links, not hospital employment.",
+   "chain_raw": "",
+   "chain_parent": "",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1790232999)",
+    "npiregistry.cms.hhs.gov (NPI 1033354873)",
+    "npiregistry.cms.hhs.gov (NPI 1356596696)",
+    "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPIs 1033354873 and 1356596696: 37225/37229/75710/75716/36475 in office)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Apogee Medical Associates Pa, PAC 9931480993)",
+    "medicaredforall.com/groups-9931480993-apogee-medical-associates-pa.html (search snippet)"
+   ],
+   "flags": [
+    {
+     "kind": "verify",
+     "field": "address",
+     "text": "…Unit 4, Port Charlotte, FL 33952 (one listing gives 2484 Caring Way – verify)"
+    }
+   ],
+   "size_signal": [],
+   "lat": 26.9905,
+   "lng": -82.0964,
+   "geo_precision": "zip",
+   "source_file": "states/FL/charlotte/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": [
+    "PA"
+   ]
+  },
+  {
+   "id": "SI-01163",
+   "account_id": "SA-01112",
+   "chain_id": "",
+   "facility": "Joyce Vein & Aesthetic Institute (Douglas H. Joyce, D.O., P.A.)",
+   "tier": "A",
+   "type": "Independent vein practice (office-based)",
+   "category": "Vascular / IR / OBL",
+   "specialties": "Endovenous laser ablation, venous ultrasound, venous ulcers, spider veins; aesthetic skin services",
+   "address": "25092 Olympia Ave, Suite 500, Punta Gorda, FL 33950",
+   "address_primary": "25092 Olympia Ave, Suite 500, Punta Gorda, FL 33950",
+   "city": "Punta Gorda",
+   "zip": "33950",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "phone": "(941) 575-0123",
+   "phone_primary": "9415750123",
+   "website": "",
+   "website_note": "None found",
+   "email": "Not public – call the office",
+   "contact_text": "Dr. Douglas H. Joyce, DO – Owner, vascular surgeon",
+   "notes": "Highest-volume vein office in the county: 2024 Medicare, office setting, 36478 laser ablation first vein (861) and 36479 additional veins (129), plus 283/253 venous duplex studies. Solo practice (reassigns only to Douglas H Joyce Do Pa, PAC 5890872022). Device fit: ablation fibres/kits, sheaths, ultrasound supplies.",
+   "chain_raw": "",
+   "chain_parent": "",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1255310579)",
+    "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1255310579: 36478/36479 in office)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Douglas H Joyce Do Pa)",
+    "doctor.webmd.com/practice/joyce-vein-and-aesthetic-institute-65fde226-6d9d-e211-b0df-001f29e3eb44 (search snippet)",
+    "superpages.com/punta-gorda-fl/bpp/douglas-joyce-md-4648061 (search snippet)"
+   ],
+   "flags": [],
+   "size_signal": [],
+   "lat": 26.9152,
+   "lng": -82.0532,
+   "geo_precision": "zip",
+   "source_file": "states/FL/charlotte/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-01164",
+   "account_id": "SA-01113",
+   "chain_id": "",
+   "facility": "Laura A. Gruneiro, M.D., P.A.",
+   "tier": "A",
+   "type": "Independent vascular surgery office (vein procedures in office)",
+   "category": "Vascular / IR / OBL",
+   "specialties": "Radiofrequency vein ablation, ambulatory phlebectomy, venous duplex",
+   "address": "18316 Murdock Cir, Suite 107, Port Charlotte, FL 33948",
+   "address_primary": "18316 Murdock Cir, Suite 107, Port Charlotte, FL 33948",
+   "city": "Port Charlotte",
+   "zip": "33948",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "phone": "(941) 627-6700",
+   "phone_primary": "9416276700",
+   "website": "",
+   "website_note": "None found",
+   "email": "Not public – call the office",
+   "contact_text": "Dr. Laura A. Gruneiro, MD – Owner, vascular surgeon",
+   "notes": "2024 Medicare, office setting: 36475 RF ablation (106), 37766 phlebectomy (48), 93970/93971 venous duplex (138/151). Solo practice (reassigns only to her PA, PAC 1658400577). Practice trade name not found; suite number from NPI.",
+   "chain_raw": "",
+   "chain_parent": "",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1295704252)",
+    "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1295704252: 36475/37766 in office)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Laura A Gruneiro Md Pa)",
+    "everydayhealth.care/providers/944405/dr-laura-ann-gruneiro-md (search snippet)"
+   ],
+   "flags": [],
+   "size_signal": [],
+   "lat": 26.9827,
+   "lng": -82.1412,
+   "geo_precision": "zip",
+   "source_file": "states/FL/charlotte/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-01165",
+   "account_id": "SA-01114",
+   "chain_id": "",
+   "facility": "Peace River Cardiovascular Center + Peace River Surgery Center",
+   "tier": "A",
+   "type": "Independent cardiology group that owns a Medicare-certified ASC",
+   "category": "Vascular ASC",
+   "specialties": "Interventional and nuclear cardiology, heart failure; ASC case mix not public (likely cardiac/vascular procedures – verify)",
+   "address": "Practice: 4161 Tamiami Trl, Suite 701, Port Charlotte, FL 33952; ASC: 4130 Tamiami Trl, Suite 301, Port Charlotte, FL 33952",
+   "address_primary": "Practice: 4161 Tamiami Trl, Suite 701, Port Charlotte, FL 33952",
+   "city": "Port Charlotte",
+   "zip": "33952",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "phone": "(941) 629-5356 (practice; NPI also gives it for the ASC); ASC per AHCA (941) 421-0580",
+   "phone_primary": "9416295356",
+   "website": "peaceriversurgerycenter.com",
+   "website_note": "",
+   "email": "Not public – call the office",
+   "contact_text": "Dr. David A. Hotchkiss, MD – 33% owner and officer of the ASC; Dr. Nicolai Mejevoi, MD – 33% owner, ASC medical director (NPI official); Dr. Melody L. Strattan, MD – 33% owner; Chris Arakas – ASC Administrator (AHCA); Adrienne Bandler – Practice Manager (NPI)",
+   "notes": "AHCA licence (LID 476988, licensed 2022-10) shows the three Peace River Cardiovascular cardiologists own 99% of the ASC and no management company; Medicare-certified 2024-06-28 (CMS POS). The only physician-owned cardiology ASC in the county – good fit for cath/peripheral supplies if it does vascular cases. No office peripheral codes in 2024 Medicare for these physicians (ASC professional work would show as facility setting and was below the reporting threshold). The cardiologists also reassign to American Imaging of Southwest Florida (imaging). Practice itself has no website found (directories only); site above is the ASC's per AHCA.",
+   "chain_raw": "",
+   "chain_parent": "",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=476988",
+    "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001741)",
+    "npiregistry.cms.hhs.gov (NPI 1467101907)",
+    "npiregistry.cms.hhs.gov (NPI 1326553793)",
+    "npiregistry.cms.hhs.gov (NPI 1386738425)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Peace River Cardiovascular Center, PAC 1052673910)",
+    "doctor.webmd.com/practice/peace-river-cardiovascular-center-1a3b2340-1013-440a-87c8-5330b551cb94 (search snippet)"
+   ],
+   "flags": [
+    {
+     "kind": "verify",
+     "field": "specialties",
+     "text": "…ailure; ASC case mix not public (likely cardiac/vascular procedures – verify)"
+    }
+   ],
+   "size_signal": [
+    "Medicare-certified",
+    "IAC"
+   ],
+   "lat": 26.9905,
+   "lng": -82.0964,
+   "geo_precision": "zip",
+   "source_file": "states/FL/charlotte/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-01166",
+   "account_id": "SA-01115",
+   "chain_id": "",
+   "facility": "National Cardiac and Vascular Consultant LLC (Dr. Jihad Mustapha)",
+   "tier": "A",
+   "type": "Endovascular / limb-salvage cardiology practice (new FL entity) – verify setting",
+   "category": "Vascular / IR / OBL",
+   "specialties": "Critical limb ischemia, PAD intervention, amputation prevention",
+   "address": "3937 S Access Rd, Unit B, Englewood, FL 34224 (NPI); one directory gives 1107 W Marion Ave, Punta Gorda, FL 33950 (Center for Health of Charlotte's address) – verify",
+   "address_primary": "3937 S Access Rd, Unit B, Englewood, FL 34224",
+   "city": "Englewood",
+   "zip": "34224",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "phone": "(941) 559-8995",
+   "phone_primary": "9415598995",
+   "website": "",
+   "website_note": "None found",
+   "email": "Not public – call the office",
+   "contact_text": "Dr. Jihad A. Mustapha, MD – Founder (NPI authorized official), interventional cardiologist",
+   "notes": "Dr. Mustapha is a nationally known CLI/OBL interventionalist (co-founder and CEO of Advanced Cardiac & Vascular Centers for Amputation Prevention, Grand Rapids MI, per speaker bios). FL LLC enumerated 2025-10; his NPI moved to Englewood in 2026. He reassigns Medicare billing to 9 groups across FL (incl. Center for Health of Charlotte PA in Punta Gorda, Endovascular Associates of Florida, Marion Heart Associates, Space Coast Cardiology Consultants, Keys Cardiology), so he may work as a travelling endovascular consultant rather than run his own lab here. No 2024 Charlotte billing yet. Check whether ACV Centers backs the FL entity. Possible link to Advanced Cardiac & Vascular Centers for Amputation Prevention (Grand Rapids, MI): verify; STATUS UNCERTAIN as a local lab.",
+   "chain_raw": "",
+   "chain_parent": "",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1013885029)",
+    "npiregistry.cms.hhs.gov (NPI 1316938723)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: NPI 1316938723, 9 group reassignments)",
+    "newbizbot.ai/npi/provider/1013885029 (search snippet)",
+    "hmpglobalevents.com/faculty/amptheCLTImeeting/485 (search snippet)"
+   ],
+   "flags": [
+    {
+     "kind": "verify",
+     "field": "type",
+     "text": "Endovascular / limb-salvage cardiology practice (new FL entity) – verify setting"
+    },
+    {
+     "kind": "verify",
+     "field": "address",
+     "text": "…e, Punta Gorda, FL 33950 (Center for Health of Charlotte's address) – verify"
+    },
+    {
+     "kind": "status_uncertain",
+     "field": "notes",
+     "text": "…ascular Centers for Amputation Prevention (Grand Rapids, MI): verify; STATUS UNCERTAIN as a local lab."
+    }
+   ],
+   "size_signal": [
+    "IAC",
+    "Office lab"
+   ],
+   "lat": 26.92,
+   "lng": -82.3048,
+   "geo_precision": "zip",
+   "source_file": "states/FL/charlotte/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": [],
+   "also_listed_as": [
+    "SI-01167"
+   ]
+  },
+  {
+   "id": "SI-01167",
+   "account_id": "SA-01116",
+   "chain_id": "",
+   "facility": "Center for Health of Charlotte, P.A.",
+   "tier": "A",
+   "type": "Independent cardiology practice (vascular testing; endovascular consultant on its roster)",
+   "category": "Vascular / IR / OBL",
+   "specialties": "Cardiology, arterial and carotid duplex, nuclear stress testing, device clinic",
+   "address": "1107 W Marion Ave, Suite 116, Punta Gorda, FL 33950 (alt. 713 E Marion Ave per one directory)",
+   "address_primary": "1107 W Marion Ave, Suite 116, Punta Gorda, FL 33950",
+   "city": "Punta Gorda",
+   "zip": "33950",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "phone": "(941) 637-7000",
+   "phone_primary": "9416377000",
+   "website": "",
+   "website_note": "None found",
+   "email": "Not public – call the office",
+   "contact_text": "Dr. David E. Ruggieri, MD – CEO (NPI authorized official), cardiologist",
+   "notes": "8 Medicare-enrolled clinicians, including Dr. Jihad Mustapha (see National Cardiac and Vascular Consultant row) – suggests peripheral work is planned or done here. 2024 Medicare shows office duplex (93880, 93925) and stress testing but no office interventions yet. Lower priority than the OBLs above; pitch together with Dr. Mustapha's practice.",
+   "chain_raw": "",
+   "chain_parent": "",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1124276167)",
+    "npiregistry.cms.hhs.gov (NPI 1891702965)",
+    "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1891702965)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Center For Health Of Charlotte Pa, PAC 2668530247)",
+    "zocdoc.com/doctor/david-ruggieri-md-103971 (search snippet)"
+   ],
+   "flags": [],
+   "size_signal": [
+    "IAC"
+   ],
+   "lat": 26.9152,
+   "lng": -82.0532,
+   "geo_precision": "zip",
+   "source_file": "states/FL/charlotte/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-01168",
+   "account_id": "SA-01117",
+   "chain_id": "",
+   "facility": "James P. Bartek, M.D., P.L.",
+   "tier": "A",
+   "type": "Independent vascular surgery office (vascular lab)",
+   "category": "Vascular / IR / OBL",
+   "specialties": "Carotid, arterial and venous duplex; open and endovascular surgery done in hospital",
+   "address": "2525 Harbor Blvd, Port Charlotte, FL 33952 (suite not confirmed – verify)",
+   "address_primary": "2525 Harbor Blvd, Port Charlotte, FL 33952",
+   "city": "Port Charlotte",
+   "zip": "33952",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "phone": "Not confirmed – verify via directory or NPI record",
+   "phone_primary": "",
+   "website": "",
+   "website_note": "None found",
+   "email": "Not public – call the office",
+   "contact_text": "Dr. James P. Bartek, MD – Owner, vascular surgeon",
+   "notes": "Solo PA (reassigns only to James P Bartek Md Pl, PAC 5294751087). 2024 Medicare: office vascular lab (93880 150, 93978 76, 93925 70) but no office interventions, so a lower-priority A. Listed in the AdventHealth Port Charlotte physician directory (affiliation; not employed per CMS reassignment).",
+   "chain_raw": "",
+   "chain_parent": "",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1669453270)",
+    "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1669453270)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: James P Bartek Md Pl)",
+    "adventhealth.com/locations/hospitals/port-charlotte/doctors/james-bartek-md-1669453270 (search snippet)"
+   ],
+   "flags": [
+    {
+     "kind": "verify",
+     "field": "address",
+     "text": "2525 Harbor Blvd, Port Charlotte, FL 33952 (suite not confirmed – verify)"
+    },
+    {
+     "kind": "verify",
+     "field": "phone",
+     "text": "Not confirmed – verify via directory or NPI record"
+    }
+   ],
+   "size_signal": [],
+   "lat": 26.9905,
+   "lng": -82.0964,
+   "geo_precision": "zip",
+   "source_file": "states/FL/charlotte/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-01169",
+   "account_id": "SA-01118",
+   "chain_id": "",
+   "facility": "Cardiology & Vascular Care Center, LLC",
+   "tier": "A",
+   "type": "Independent cardiology practice (vascular testing; interventional cardiologist)",
+   "category": "Vascular / IR / OBL",
+   "specialties": "Nuclear cardiology, echo, carotid/arterial/venous duplex; cath and PCI in hospital",
+   "address": "3115 Harbor Blvd, Port Charlotte, FL 33952",
+   "address_primary": "3115 Harbor Blvd, Port Charlotte, FL 33952",
+   "city": "Port Charlotte",
+   "zip": "33952",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "phone": "(941) 258-3635",
+   "phone_primary": "9412583635",
+   "website": "",
+   "website_note": "None found",
+   "email": "Not public – call the office",
+   "contact_text": "Dr. Hiren Patel, MD – President/Manager (NPI authorized official), cardiologist; Dr. Harsh Patel, MD – interventional cardiologist",
+   "notes": "Busiest independent cardiology office in the 2024 Medicare data (Dr. Hiren Patel: 592 stress tests, 592 nuclear studies, 296 carotid duplex, 145 arterial duplex in office). Dr. Harsh Patel does caths/PCI and 75716 angiography in facility. No office peripheral lab seen – lower-priority A; a candidate for an office lab.",
+   "chain_raw": "",
+   "chain_parent": "",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1326201070)",
+    "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPIs 1114951225 and 1831333566)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Cardiology & Vascular Care Center Llc, PAC 8820153455)"
+   ],
+   "flags": [],
+   "size_signal": [],
+   "lat": 26.9905,
+   "lng": -82.0964,
+   "geo_precision": "zip",
+   "source_file": "states/FL/charlotte/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-01170",
+   "account_id": "SA-01119",
+   "chain_id": "",
+   "facility": "Harbor Cardiology & Vascular Center, P.A.",
+   "tier": "A",
+   "type": "Independent cardiology practice",
+   "category": "Vascular / IR / OBL",
+   "specialties": "Cardiology, echo, nuclear, carotid duplex; PCI in hospital",
+   "address": "2400 Harbor Blvd, Suite 12, Port Charlotte, FL 33952 (HCA profile and Medicare billing address); NPI gives 1620 Tamiami Trl, Suite 300, Port Charlotte, FL 33948 – verify",
+   "address_primary": "2400 Harbor Blvd, Suite 12, Port Charlotte, FL 33952",
+   "city": "Port Charlotte",
+   "zip": "33952",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "phone": "(941) 625-6187",
+   "phone_primary": "9416256187",
+   "website": "",
+   "website_note": "None found",
+   "email": "Not public – call the office",
+   "contact_text": "Dr. Bala Nandigam, MD – President (NPI authorized official), cardiologist",
+   "notes": "4 Medicare-enrolled clinicians. No office peripheral work in 2024 Medicare (PCI 92928 in facility). Lower-priority A. A second NPI, Coastal Cardiology & Vascular Center (1033494547), has the same owner and suite. HCA Fawcett and ShorePoint affiliations (not employment per CMS reassignment).",
+   "chain_raw": "",
+   "chain_parent": "",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1922189018)",
+    "npiregistry.cms.hhs.gov (NPI 1033494547)",
+    "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1306879119)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Harbor Cardiology & Vascular Center, Pa, PAC 3274433453)",
+    "hcafloridahealthcare.com/physicians/profile/Dr-Bala-Nandigam-MD (affiliation listing)"
+   ],
+   "flags": [
+    {
+     "kind": "verify",
+     "field": "address",
+     "text": "…s); NPI gives 1620 Tamiami Trl, Suite 300, Port Charlotte, FL 33948 – verify"
+    }
+   ],
+   "size_signal": [],
+   "lat": 26.9905,
+   "lng": -82.0964,
+   "geo_precision": "zip",
+   "source_file": "states/FL/charlotte/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": [],
+   "also_listed_as": [
+    "SI-01171"
+   ]
+  },
+  {
+   "id": "SI-01171",
+   "account_id": "SA-01120",
+   "chain_id": "",
+   "facility": "Charlotte Heart & Vascular Center, P.A. (Dr. Mario Lopez)",
+   "tier": "A",
+   "type": "Cardiology practice – independence to verify",
+   "category": "Vascular / IR / OBL",
+   "specialties": "Cardiology, echo, carotid duplex, nuclear, device clinic",
+   "address": "1620 Tamiami Trl, Suite 308, Port Charlotte, FL 33948",
+   "address_primary": "1620 Tamiami Trl, Suite 308, Port Charlotte, FL 33948",
+   "city": "Port Charlotte",
+   "zip": "33948",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "phone": "(941) 246-2482",
+   "phone_primary": "9412462482",
+   "website": "",
+   "website_note": "None found",
+   "email": "Not public – call the office",
+   "contact_text": "Dr. Mario Lopez, MD – Owner/Physician (NPI authorized official)",
+   "notes": "Practice NPI enumerated 2022-12. Dr. Lopez still also reassigns to Millennium Physician Group (which runs the similarly named Charlotte Heart and Vascular Institute – see tier C row) and Elite Imaging. Confirm he has left Millennium before pitching; if not, this belongs with Millennium. High office diagnostic volume in 2024 (597 ECGs, 596 echoes, 300 carotid duplex) but no peripheral interventions.",
+   "chain_raw": "",
+   "chain_parent": "",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1477266971)",
+    "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1710990882)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Charlotte Heart & Vascular Center Pa, PAC 5799157715; Millennium Physician Group Llc)"
+   ],
+   "flags": [
+    {
+     "kind": "verify",
+     "field": "type",
+     "text": "Cardiology practice – independence to verify"
+    }
+   ],
+   "size_signal": [],
+   "lat": 26.9827,
+   "lng": -82.1412,
+   "geo_precision": "zip",
+   "source_file": "states/FL/charlotte/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-01172",
+   "account_id": "SA-01121",
+   "chain_id": "",
+   "facility": "Cardiology Center of Englewood, P.A.",
+   "tier": "A",
+   "type": "Independent cardiology practice",
+   "category": "Vascular / IR / OBL",
+   "specialties": "Cardiology, echo, carotid duplex, nuclear, device and anticoagulation clinics",
+   "address": "601 Medical Dr, Englewood, FL 34223 (Sarasota County side of Englewood)",
+   "address_primary": "601 Medical Dr, Englewood, FL 34223",
+   "city": "Englewood",
+   "zip": "34223",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "phone": "(941) 475-5621",
+   "phone_primary": "9414755621",
+   "website": "",
+   "website_note": "None found",
+   "email": "Not public – call the office",
+   "contact_text": "Dr. Sailendra Upendram, MD – cardiologist; Dr. Eric Pressman, MD – cardiologist (president not current on NPI – Administrator not public)",
+   "notes": "6 Medicare-enrolled clinicians. Not in the Sarasota/Bradenton list. The NPI's authorized official, Dr. Kenneth Pfahler, opened his own Elite Cardiology Care LLC (2961 Placida Rd Ste 5, Englewood 34224, (941) 280-0499) in 2025 – a possible second small lead. Dr. Pressman also reassigns to Lee Health and AdventHealth (Florida Hospital Physician Group). No office peripheral work in 2024 Medicare. Lower-priority A. Dr. Shui Seto (interventional cardiologist) also listed by directories.",
+   "chain_raw": "",
+   "chain_parent": "",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1437287158)",
+    "npiregistry.cms.hhs.gov (NPI 1255125274)",
+    "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPIs 1205043536, 1891725735, 1295870087)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Cardiology Center Of Englewood Pa, PAC 9537122437)"
+   ],
+   "flags": [
+    {
+     "kind": "verify",
+     "field": "notes",
+     "text": "…(2961 Placida Rd Ste 5, Englewood 34224, (941) 280-0499) in 2025 – a possible second small lead. Dr. Pressman also reassigns to Lee Health and Adve…"
+    }
+   ],
+   "size_signal": [],
+   "lat": 26.9667,
+   "lng": -82.3599,
+   "geo_precision": "zip",
+   "source_file": "states/FL/charlotte/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-01173",
+   "account_id": "SA-01122",
+   "chain_id": "",
+   "facility": "Promenades Surgery Center, LLC",
+   "tier": "B",
+   "type": "Independent single-owner ASC (dermatologic / plastic surgery – verify)",
+   "category": "Multi-specialty ASC",
+   "specialties": "Dermatologic and other surgery ('other' surgery only per CMS POS; 2 ORs)",
+   "address": "3222 Tamiami Trl, Port Charlotte, FL 33952",
+   "address_primary": "3222 Tamiami Trl, Port Charlotte, FL 33952",
+   "city": "Port Charlotte",
+   "zip": "33952",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "phone": "(941) 627-5155",
+   "phone_primary": "9416275155",
+   "website": "promenadessurgerycenter.com",
+   "website_note": "",
+   "email": "Not public – call the center",
+   "contact_text": "Dr. Issa Baroudi, MD – 100% owner and Medical Director; Lina N. Baroudi – Administrator (AHCA)",
+   "notes": "AHCA licence LID 5458 (licensed since 2001), 100% owned by Dr. Baroudi, no management company. Medicare-certified since 2002. A dermatologist (Dr. Bernice Baroudi, DO) practises at the same address, so likely a skin/Mohs/cosmetic ASC – modest supply spend. The only independent tier-B ASC in the county.",
+   "chain_raw": "",
+   "chain_parent": "",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5458",
+    "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001376)",
+    "npiregistry.cms.hhs.gov (NPI 1336181742)",
+    "npiregistry.cms.hhs.gov (NPI 1053806000)"
+   ],
+   "flags": [
+    {
+     "kind": "verify",
+     "field": "type",
+     "text": "Independent single-owner ASC (dermatologic / plastic surgery – verify)"
+    }
+   ],
+   "size_signal": [
+    "2 ORs",
+    "Medicare-certified"
+   ],
+   "lat": 26.9905,
+   "lng": -82.0964,
+   "geo_precision": "zip",
+   "source_file": "states/FL/charlotte/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-01174",
+   "account_id": "SA-01123",
+   "chain_id": "CH-0027",
+   "facility": "Charlotte Surgery Center",
+   "tier": "C",
+   "type": "Chain-owned ASC (endoscopy and ophthalmology)",
+   "category": "Eye ASC",
+   "specialties": "GI endoscopy, ophthalmology (1 OR, 2 procedure rooms per CMS POS)",
+   "address": "23970 Suncoast Blvd, Port Charlotte, FL 33980",
+   "address_primary": "23970 Suncoast Blvd, Port Charlotte, FL 33980",
+   "city": "Port Charlotte",
+   "zip": "33980",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "phone": "(941) 625-3636",
+   "phone_primary": "9416253636",
+   "website": "portcharlottesurgerycenter.com",
+   "website_note": "",
+   "email": "Not public – corporate procurement via USPI",
+   "contact_text": "Bruno Lopez – Administrator (AHCA); Collin LeMaistre – NPI authorized official (USPI)",
+   "notes": "AHCA LID 5467: owner Charlotte Endoscopic Surgery Center LLC; USPI Holding Company 100% at top, National Surgery Center Holdings 50%, physician partners (Drs. Eric Nash 10%, James Amontree 8%, Bahram Ahmadi, Daniel Solano, Ronald DeMasi, Theodore Yaremo 7% each); NSCH manager since 2016. Chain already logged. NSCH: parent to confirm (USPI per owner of record).",
+   "chain_raw": "USPI (Tenet)",
+   "chain_parent": "USPI (Tenet)",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5467",
+    "npiregistry.cms.hhs.gov (NPI 1730175159)",
+    "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001371)"
+   ],
+   "flags": [],
+   "size_signal": [
+    "1 OR",
+    "2 procedure rm"
+   ],
+   "lat": 26.9298,
+   "lng": -82.0454,
+   "geo_precision": "zip",
+   "source_file": "states/FL/charlotte/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-01175",
+   "account_id": "SA-01124",
+   "chain_id": "CH-0027",
+   "facility": "Murdock Ambulatory Surgery Center",
+   "tier": "C",
+   "type": "Chain-owned multi-specialty ASC",
+   "category": "GI ASC",
+   "specialties": "General surgery, endoscopy, port placement (5 ORs per CMS POS)",
+   "address": "1400 Education Way, Port Charlotte, FL 33948",
+   "address_primary": "1400 Education Way, Port Charlotte, FL 33948",
+   "city": "Port Charlotte",
+   "zip": "33948",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "phone": "(941) 625-9800",
+   "phone_primary": "9416259800",
+   "website": "murdocksurgerycenter.com",
+   "website_note": "",
+   "email": "Not public – corporate procurement via USPI",
+   "contact_text": "Susanna Walsh – Administrator (AHCA); Collin LeMaistre – NPI authorized official (USPI)",
+   "notes": "AHCA LID 187494: USPI Holding Company 100% at top, NSCH 51%, physician partners incl. Drs. Matthew Bagan and Stephen Helgemo (5% each); NSCH manager since 2014. Billed 36561 port placements in 2024. Chain already logged. NSCH: parent to confirm (USPI per owner of record).",
+   "chain_raw": "USPI (Tenet)",
+   "chain_parent": "USPI (Tenet)",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=187494",
+    "npiregistry.cms.hhs.gov (NPI 1124125604)",
+    "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001474)",
+    "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1124125604)"
+   ],
+   "flags": [],
+   "size_signal": [
+    "5 ORs"
+   ],
+   "lat": 26.9827,
+   "lng": -82.1412,
+   "geo_precision": "zip",
+   "source_file": "states/FL/charlotte/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-01176",
+   "account_id": "SA-01125",
+   "chain_id": "CH-0030",
+   "facility": "St. Lucy's Eye Surgery Center (Eye Health America)",
+   "tier": "C",
+   "type": "Chain-owned ophthalmic ASC",
+   "category": "Eye ASC",
+   "specialties": "Cataract and ophthalmic surgery (2 ORs)",
+   "address": "21275 Olean Blvd, Port Charlotte, FL 33952",
+   "address_primary": "21275 Olean Blvd, Port Charlotte, FL 33952",
+   "city": "Port Charlotte",
+   "zip": "33952",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "phone": "(941) 625-1325",
+   "phone_primary": "9416251325",
+   "website": "stlucyssurgery.com",
+   "website_note": "",
+   "email": "Not public – corporate procurement via Eye Health America",
+   "contact_text": "Barbara Vivas – Administrator (AHCA); Kevin Becker – CFO (NPI authorized official)",
+   "notes": "AHCA LID 5632 (re-licensed 2025-02 after change of ownership): Eye Health America Holdings LLC 100%. Linked to Community Eye Center (same address). Chain already logged.",
+   "chain_raw": "Eye Health America",
+   "chain_parent": "Eye Health America",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5632",
+    "npiregistry.cms.hhs.gov (NPI 1326047101)",
+    "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001085)"
+   ],
+   "flags": [],
+   "size_signal": [
+    "2 ORs"
+   ],
+   "lat": 26.9905,
+   "lng": -82.0964,
+   "geo_precision": "zip",
+   "source_file": "states/FL/charlotte/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-01177",
+   "account_id": "SA-01126",
+   "chain_id": "CH-0033",
+   "facility": "Charlotte Heart and Vascular Institute (Millennium Physician Group)",
+   "tier": "C",
+   "type": "Corporate multi-specialty group's cardiology practice",
+   "category": "Vascular / IR / OBL",
+   "specialties": "Interventional and general cardiology, echo, nuclear; caths/PCI in hospital",
+   "address": "3340 Tamiami Trl, Port Charlotte, FL 33952; also 25097 Olympia Ave, Punta Gorda, FL 33950",
+   "address_primary": "3340 Tamiami Trl, Port Charlotte, FL 33952",
+   "city": "Port Charlotte",
+   "zip": "33952",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "phone": "(941) 764-5858 (fax (941) 764-1657); Millennium central (844) 225-5674",
+   "phone_primary": "9417645858",
+   "website": "millenniumphysician.com/location/charlotte-heart-and-vascular-institute-port-charlotte-3340-tamiami-trail",
+   "website_note": "",
+   "email": "Not public – via Millennium Physician Group",
+   "contact_text": "Corporate procurement (not public); cardiologists incl. Drs. Ricardo Martinez, Terence Connelly, Ganesh Athappan, Maria Benincasa, Frederick Yturralde",
+   "notes": "Largest cardiology group in the county; its cardiologists reassign to Millennium Physician Group LLC (1,459 clinicians). No office peripheral lab seen in 2024 Medicare. Chain already logged (Fort Myers/Naples: Millennium Physician Group / Mosaic).",
+   "chain_raw": "Millennium Physician Group / Mosaic Health",
+   "chain_parent": "Millennium Physician Group",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1558441550)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Millennium Physician Group Llc, PAC 9830244433)",
+    "millenniumphysician.com/location/charlotte-heart-and-vascular-institute-port-charlotte-3340-tamiami-trail (search snippet)"
+   ],
+   "flags": [],
+   "size_signal": [],
+   "lat": 26.9905,
+   "lng": -82.0964,
+   "geo_precision": "zip",
+   "source_file": "states/FL/charlotte/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-01178",
+   "account_id": "SA-01127",
+   "chain_id": "CH-0061",
+   "facility": "AQUA Vein Center at Water's Edge Dermatology – Port Charlotte",
+   "tier": "C",
+   "type": "Dermatology chain's vein clinic",
+   "category": "Vein chain",
+   "specialties": "Spider and varicose veins, leg ulcers, DVT evaluation",
+   "address": "4255 Kings Hwy, Port Charlotte, FL 33980 (one listing gives 2484 Caring Way – verify)",
+   "address_primary": "4255 Kings Hwy, Port Charlotte, FL 33980",
+   "city": "Port Charlotte",
+   "zip": "33980",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "phone": "(941) 235-2111; scheduling (877) 900-3223",
+   "phone_primary": "9412352111",
+   "website": "wederm.com/location/port-charlotte",
+   "website_note": "",
+   "email": "Not public – via Water's Edge Dermatology",
+   "contact_text": "Corporate procurement (not public)",
+   "notes": "No vein billing under this site reached the 2024 Medicare reporting threshold. Chain already logged (Water's Edge Dermatology, Palm Beach).",
+   "chain_raw": "Water's Edge Dermatology",
+   "chain_parent": "Water's Edge Dermatology",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "wederm.com/location/port-charlotte (search snippet)",
+    "wederm.com/service-type/aqua-vein-center (search snippet)",
+    "doctor.webmd.com/practice/waters-edge-dermatology-a786fff8-043f-e611-9821-001f29e3eb44 (search snippet)"
+   ],
+   "flags": [
+    {
+     "kind": "verify",
+     "field": "address",
+     "text": "…gs Hwy, Port Charlotte, FL 33980 (one listing gives 2484 Caring Way – verify)"
+    }
+   ],
+   "size_signal": [],
+   "lat": 26.9298,
+   "lng": -82.0454,
+   "geo_precision": "zip",
+   "source_file": "states/FL/charlotte/prospects.json",
    "searched_on": "2026-12-11",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
@@ -17988,6 +18946,486 @@
    "mentioned_states": []
   },
   {
+   "id": "SI-00329",
+   "account_id": "SA-00390",
+   "chain_id": "CH-0062",
+   "facility": "Cardiovascular Surgical Institute of Northwest Florida (Econfina Cardiology Group / Cardiovascular Institute of Northwest Florida)",
+   "tier": "A",
+   "type": "Cardiovascular ASC (2 cath labs: coronary, peripheral, EP) owned by a cardiology group",
+   "category": "Vascular ASC",
+   "specialties": "Interventional cardiology, peripheral vascular intervention, electrophysiology/ablation, vascular surgery; office vein ablation by the group's cardiologists",
+   "address": "625 W Baldwin Rd, Suite D, Panama City, FL 32405 (ASC); practice Suite C, same building; practice also at 17745 Ashley Dr, Panama City Beach, FL 32413 (directory)",
+   "address_primary": "625 W Baldwin Rd, Suite D, Panama City, FL 32405",
+   "city": "Panama City",
+   "zip": "32405",
+   "state": "FL",
+   "area": "Panama City / Bay County",
+   "area_slug": "panama-city",
+   "phone": "(850) 769-0329 (practice, NPI); ASC (850) 820-7900 (NPI); AHCA/CMS list (919) 329-2882 (out-of-state, likely Compass)",
+   "phone_primary": "8507690329",
+   "website": "cardiovascularsurgicalinstitute.com",
+   "website_note": "",
+   "email": "Not public – call practice",
+   "contact_text": "Kimberley McIllwain – Administrator (AHCA, spelled 'McLllwain'); Dr. Amir Haghighat – CEO, Econfina Cardiology Group (AHCA board officer); Dr. Samir Patel – board officer; Charles Tomlinson Kline IV – CFO (AHCA)",
+   "notes": "AHCA ASC lic 1561, licensed 12/15/2025; Medicare-certified 1/21/2026 (CMS POS). AHCA shows owners Drs. Ajay Mhatre, Ross Melvin, Samir Patel and Timothy McShurley at 9% each; only 36% is accounted for, so check Compass Surgical Partners' stake. Compass is the development partner. Press says this is the first and only outpatient cath lab within 100 miles, with two Philips cath labs, and that an ablation program has since been added. About 15 to 20 clinicians reassign to Econfina Cardiology Group PA, which is independent (CMS reassignment). 2024 office billing: 36475 x25 (Mhatre) and 36482 x23 (Melvin). A new centre, so its supply contracts may still be open. Top lead in the area.",
+   "chain_raw": "Compass Surgical Partners",
+   "chain_parent": "Compass Surgical Partners",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=512630 (AHCA ASC lic 1561, LICENSED)",
+    "data.cms.gov – Provider of Services file (iQIES), July 2026: ASC certified 2026-01-21",
+    "npiregistry.cms.hhs.gov (NPI 1063131712 – Cardiovascular Surgical Institute of NW Florida LLC; NPI 1609801257 – Econfina Cardiology Group PA)",
+    "data.cms.gov – Revalidation Reassignment List, Dec 2026 (Mhatre, Haghighat → Econfina Cardiology Group PA)",
+    "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPIs 1235227133, 1871856492)",
+    "beckersasc.com/cardiology/cardiovascular-asc-opens-in-florida/",
+    "biospace.com press release: Compass Surgical Partners and Cardiovascular Institute of Northwest Florida bring first outpatient cath lab to region"
+   ],
+   "flags": [],
+   "size_signal": [
+    "Medicare-certified",
+    "Office lab"
+   ],
+   "lat": 30.1949,
+   "lng": -85.6727,
+   "geo_precision": "zip",
+   "source_file": "states/FL/panama-city/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-00330",
+   "account_id": "SA-00392",
+   "chain_id": "CH-0126",
+   "facility": "Vascular Associates, LLC (Dr. Frederick Shuler)",
+   "tier": "A",
+   "type": "Vascular surgery vein office (OBL)",
+   "category": "Vascular / IR / OBL",
+   "specialties": "Vein ablation (RF, laser), venous disease, phlebology",
+   "address": "1836 Florida Ave, Panama City, FL 32405",
+   "address_primary": "1836 Florida Ave, Panama City, FL 32405",
+   "city": "Panama City",
+   "zip": "32405",
+   "state": "FL",
+   "area": "Panama City / Bay County",
+   "area_slug": "panama-city",
+   "phone": "(850) 872-8510 (NPI, Ascension directory); fax (850) 872-7412",
+   "phone_primary": "8508728510",
+   "website": "",
+   "website_note": "None found",
+   "email": "Not public – call office",
+   "contact_text": "Dr. Frederick W. Shuler, MD – Vascular Surgeon (board-certified, phlebology); Kathryn Anderson – Practice Administrator (NPI authorized official, 2016)",
+   "notes": "Highest office vein volume in the Panhandle in 2024: 36471 x406 and 36475 x315 (Shuler), 36471 x429 (PA Natasha Gray) and 36471 x30 (Dr. Marlin Schul), all at 1836 Florida Ave. Vein work only. Ownership check: Shuler, Gray and Schul now reassign Medicare billing to North Florida Surgeons, PA (CMS reassignment, Dec 2026). That is a large multi-site surgical PA (about 400 clinicians; CEO John Berlin per NPI; Jacksonville address; mostly orthopaedic sites across the Panhandle, including 742 Harrison Ave, 1827 Harrison Ave and 2636 Jenks Ave, Panama City). Directories also list North Florida Surgeons at 1836 Florida Ave, so the practice has probably joined that group. It stays tier A as physician-owned unless the PA turns out to be PE- or hospital-owned. Ascension's directory calls Shuler an independent vascular surgeon at Sacred Heart. The Vascular Associates LLC NPI was last updated in 2016: verify the current trading name.",
+   "chain_raw": "North Florida Surgeons, PA",
+   "chain_parent": "North Florida Surgeons, PA",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1821129313 – Vascular Associates LLC; NPI 1215919220 – Frederick Shuler MD)",
+    "npiregistry.cms.hhs.gov (North Florida Surgeons, PA – 41 site NPIs, e.g. 1063210342, 1770327405, 1417755794)",
+    "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPIs 1215919220, 1457710949, 1356300834)",
+    "data.cms.gov – Revalidation Reassignment List, Dec 2026 (Shuler, Gray, Schul → North Florida Surgeons, PA)",
+    "healthcare.ascension.org/doctors/1215919220/frederick-w-shuler-panama-city-fl (phone, independent status)"
+   ],
+   "flags": [
+    {
+     "kind": "verify",
+     "field": "notes",
+     "text": "…cred Heart. The Vascular Associates LLC NPI was last updated in 2016: verify the current trading name."
+    }
+   ],
+   "size_signal": [
+    "Office lab"
+   ],
+   "lat": 30.1949,
+   "lng": -85.6727,
+   "geo_precision": "zip",
+   "source_file": "states/FL/panama-city/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": [
+    "PA"
+   ]
+  },
+  {
+   "id": "SI-01179",
+   "account_id": "SA-01129",
+   "chain_id": "",
+   "facility": "Southern Vascular of Panama City (Dr. Ashish Gupta)",
+   "tier": "A",
+   "type": "Vascular surgery office (OBL): PAD and vein",
+   "category": "Vascular / IR / OBL",
+   "specialties": "Office femoral/popliteal atherectomy (37225), VenaSeal vein closure (36482), carotid and arterial duplex, limb salvage, RF ablation, sclerotherapy",
+   "address": "1399 Jenks Ave, Suite 12, Panama City, FL 32401 (NPI). Directories also list 2202 State Ave Ste 102 and 2175 Jenks Ave, Panama City, a Panama City Beach Pkwy office and Port St. Joe ('five Emerald Coast locations'); verify",
+   "address_primary": "1399 Jenks Ave, Suite 12, Panama City, FL 32401",
+   "city": "Panama City",
+   "zip": "32401",
+   "state": "FL",
+   "area": "Panama City / Bay County",
+   "area_slug": "panama-city",
+   "phone": "(850) 532-6303 (NPI); alt. (850) 390-4991, (850) 402-0202 (directories)",
+   "phone_primary": "8505326303",
+   "website": "",
+   "website_note": "None found",
+   "email": "Not public – call office",
+   "contact_text": "Dr. Ashish K. Gupta, MD, FACS, RVT – Physician/Owner (NPI authorized official), Vascular & Endovascular Surgeon",
+   "notes": "Independent solo vascular surgeon: Gupta reassigns only to Southern Vascular of Panama City PLLC, a 1-member group (CMS reassignment). The only Bay County practice with office arterial (PAD) work in 2024: 37225 x18, 36482 x44, plus office vascular labs (93880, 93925, 93970, 93978). Buys atherectomy devices, balloons, sheaths and VenaSeal kits, so a good device-category fit. One directory marks a Port St. Joe listing 'Closed': confirm active sites and phone.",
+   "chain_raw": "",
+   "chain_parent": "",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1699109181 – Southern Vascular of Panama City PLLC; NPI 1942390729 – Ashish Gupta MD)",
+    "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1942390729, POS = office)",
+    "data.cms.gov – Revalidation Reassignment List, Dec 2026 (Gupta → Southern Vascular of Panama City PLLC, 1 member)",
+    "medicare.gov/care-compare/details/physician/1942390729 (cross-check)"
+   ],
+   "flags": [
+    {
+     "kind": "verify",
+     "field": "address",
+     "text": "…Beach Pkwy office and Port St. Joe ('five Emerald Coast locations'); verify"
+    }
+   ],
+   "size_signal": [
+    "Office lab"
+   ],
+   "lat": 30.1606,
+   "lng": -85.6494,
+   "geo_precision": "zip",
+   "source_file": "states/FL/panama-city/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-00331",
+   "account_id": "SA-00393",
+   "chain_id": "",
+   "facility": "Advanced Vascular Institute, LLC (Dr. Ahmed Farag) (STATUS UNCERTAIN)",
+   "tier": "A",
+   "type": "IR office (embolization, PAD, vein)",
+   "category": "Vascular / IR / OBL",
+   "specialties": "Office arterial embolization (37242: likely genicular/prostate/fibroid), uterine fibroid embolization, PAD, venous disease",
+   "address": "2401 State Ave, Suite 100, Panama City, FL 32405",
+   "address_primary": "2401 State Ave, Suite 100, Panama City, FL 32405",
+   "city": "Panama City",
+   "zip": "32405",
+   "state": "FL",
+   "area": "Panama City / Bay County",
+   "area_slug": "panama-city",
+   "phone": "(850) 481-3124 (Ascension directory); NPI lists (502) 262-5980 (Louisville, KY number)",
+   "phone_primary": "8504813124",
+   "website": "",
+   "website_note": "None found",
+   "email": "Not public – call",
+   "contact_text": "Dr. Ahmed A. Farag, MD – CMO (NPI official), Vascular & Interventional Radiologist",
+   "notes": "STATUS UNCERTAIN. 2024 Medicare shows 145 office arterial embolizations (37242) by Dr. Farag at this address (plus 6,186 units of Q9967 contrast). His individual NPI has since moved to Miami (12/2025). He has 12 reassignments, including Advanced Vascular Institute LLC (3 members), Arthritis Relief Centers PLLC, Galleria Pain Physicians, University of Miami and Sacred Heart Health System. The pain/arthritis links and the Kentucky phone suggest an out-of-state, multi-site embolization (genicular artery) operator. Ascension's directory still shows him accepting patients at this address. Confirm the site still runs, who owns it and who the local physician is now.",
+   "chain_raw": "",
+   "chain_parent": "",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1700640802 – Advanced Vascular Institute LLC, updated 3/2025; NPI 1659722361 – Ahmed Farag MD)",
+    "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1659722361, 37242 POS = office)",
+    "data.cms.gov – Revalidation Reassignment List, Dec 2026 (Farag: 12 group associations)",
+    "healthcare.ascension.org/find-care/provider/1659722361/ahmed-farag (phone, accepting patients)"
+   ],
+   "flags": [
+    {
+     "kind": "status_uncertain",
+     "field": "facility",
+     "text": "Advanced Vascular Institute, LLC (Dr. Ahmed Farag) (STATUS UNCERTAIN)"
+    },
+    {
+     "kind": "status_uncertain",
+     "field": "notes",
+     "text": "STATUS UNCERTAIN. 2024 Medicare shows 145 office arterial embolizations (37242) by Dr.…"
+    }
+   ],
+   "size_signal": [],
+   "lat": 30.1949,
+   "lng": -85.6727,
+   "geo_precision": "zip",
+   "source_file": "states/FL/panama-city/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-01180",
+   "account_id": "SA-01130",
+   "chain_id": "",
+   "facility": "Surgical Center for Excellence",
+   "tier": "B",
+   "type": "Multi-specialty ASC",
+   "category": "Ortho/Spine ASC",
+   "specialties": "Multi-specialty (directory suggests ortho, ENT, plastics, dental; verify); 8 ORs (directory)",
+   "address": "202 Doctors Dr, Panama City, FL 32405",
+   "address_primary": "202 Doctors Dr, Panama City, FL 32405",
+   "city": "Panama City",
+   "zip": "32405",
+   "state": "FL",
+   "area": "Panama City / Bay County",
+   "area_slug": "panama-city",
+   "phone": "(850) 522-1930 (AHCA, CMS POS)",
+   "phone_primary": "8505221930",
+   "website": "surgicalcenterpc.com",
+   "website_note": "",
+   "email": "Not public – call",
+   "contact_text": "Amanda R. Brown – Administrator and 14% owner (AHCA); Andrew D. McAllister – CFO and 14% owner (AHCA)",
+   "notes": "AHCA lic 1222 (since 11/2004), LICENSED to 4/2027; Medicare-certified (CMS POS, 2019). Owners: Gulf Coast Surgical Management Inc 36%, Series 12 of DCDS Holdings LLC 36%, Brown 14%, McAllister 14%. No hospital or national chain is named, so it is treated as independent. Identify Gulf Coast Surgical Management and DCDS Holdings: 'Series 12' suggests a multi-ASC holding vehicle, so verify whether it is a chain. Low reported AHCA volume (688). One MapQuest listing says 'Closed', but the AHCA licence and CMS certification are active.",
+   "chain_raw": "",
+   "chain_parent": "",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=165597 (AHCA ASC lic 1222)",
+    "data.cms.gov – Provider of Services file (iQIES), July 2026 (active ASC)",
+    "npiregistry.cms.hhs.gov (NPI 1174503080 – The Surgical Center for Excellence LLLP)"
+   ],
+   "flags": [
+    {
+     "kind": "verify",
+     "field": "notes",
+     "text": "…d DCDS Holdings: 'Series 12' suggests a multi-ASC holding vehicle, so verify whether it is a chain. Low reported AHCA volume (688). One MapQuest l…"
+    },
+    {
+     "kind": "verify",
+     "field": "specialties",
+     "text": "Multi-specialty (directory suggests ortho, ENT, plastics, dental; verify); 8 ORs (directory)"
+    }
+   ],
+   "size_signal": [
+    "8 ORs",
+    "Medicare-certified"
+   ],
+   "lat": 30.1949,
+   "lng": -85.6727,
+   "geo_precision": "zip",
+   "source_file": "states/FL/panama-city/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-01181",
+   "account_id": "SA-01131",
+   "chain_id": "CH-0008",
+   "facility": "Panama City Surgery Center (SCA Health)",
+   "tier": "C",
+   "type": "Multi-specialty ASC (SCA Health JV)",
+   "category": "Multi-specialty ASC",
+   "specialties": "Multi-specialty (highest AHCA volume in Bay County: 8,277)",
+   "address": "1800 Jenks Ave, Panama City, FL 32405",
+   "address_primary": "1800 Jenks Ave, Panama City, FL 32405",
+   "city": "Panama City",
+   "zip": "32405",
+   "state": "FL",
+   "area": "Panama City / Bay County",
+   "area_slug": "panama-city",
+   "phone": "(850) 769-3191 (AHCA, NPI)",
+   "phone_primary": "8507693191",
+   "website": "pcsurgery.org",
+   "website_note": "",
+   "email": "Not public – call",
+   "contact_text": "Michael P. Madewell – Administrator (AHCA/NPI); Andrew Sparks – CFO (AHCA)",
+   "notes": "AHCA lic 1178. Owner SVHS-SCA Florida JV LLC 55%; physicians hold small stakes (Roger Spencer 3%, Maciej Tumiel 2%, Stephen Berry 1%). Managed by SCA Health (SCAI Holdings) since 2/2020. SVHS is likely Ascension's Sacred Heart system as JV partner (verify). Pitch to SCA corporate.",
+   "chain_raw": "SCA Health (Optum / UnitedHealth)",
+   "chain_parent": "SCA Health (Optum)",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=153418 (AHCA ASC lic 1178)",
+    "data.cms.gov – Provider of Services file (iQIES), July 2026",
+    "npiregistry.cms.hhs.gov (NPI 1023088473)"
+   ],
+   "flags": [
+    {
+     "kind": "verify",
+     "field": "notes",
+     "text": "…2/2020. SVHS is likely Ascension's Sacred Heart system as JV partner (verify). Pitch to SCA corporate."
+    }
+   ],
+   "size_signal": [],
+   "lat": 30.1949,
+   "lng": -85.6727,
+   "geo_precision": "zip",
+   "source_file": "states/FL/panama-city/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-01182",
+   "account_id": "SA-01132",
+   "chain_id": "CH-0008",
+   "facility": "Northwest Florida Surgery Center",
+   "tier": "C",
+   "type": "Multi-specialty ASC (likely SCA Health JV)",
+   "category": "Eye ASC",
+   "specialties": "Multi-specialty, incl. ophthalmology; 3 ORs and 2 procedure rooms",
+   "address": "767 Airport Rd, Panama City, FL 32405",
+   "address_primary": "767 Airport Rd, Panama City, FL 32405",
+   "city": "Panama City",
+   "zip": "32405",
+   "state": "FL",
+   "area": "Panama City / Bay County",
+   "area_slug": "panama-city",
+   "phone": "(850) 747-0400 (AHCA, CMS POS)",
+   "phone_primary": "8507470400",
+   "website": "nwfsc.com",
+   "website_note": "",
+   "email": "Not public – call",
+   "contact_text": "Ron Samuelian – Administrator/CFO (AHCA, NPI official); board: Tran Quang, Zsolt Bansagi",
+   "notes": "AHCA lic 745 (since 1993). Owners: Nationwide Northwest Holdings LLC 51%, NFSC Physician Holdings Inc 22% (rest not shown). Becker's describes a partnership with SCA Health (and AdventHealth); the building was sold to Flagship Healthcare Properties. Nationwide Northwest Holdings is likely an SCA-related entity: verify. Tier C on the 51% non-physician owner.",
+   "chain_raw": "SCA Health (Optum / UnitedHealth)",
+   "chain_parent": "SCA Health (Optum)",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5533 (AHCA ASC lic 745)",
+    "data.cms.gov – Provider of Services file (iQIES), July 2026",
+    "npiregistry.cms.hhs.gov (NPI 1992701049)",
+    "beckersasc.com/asc-transactions-and-valuation-issues/sca-health-leased-asc-real-estate-sold/",
+    "beckersasc.com/asc-transactions-and-valuation-issues/flagship-healthcare-acquires-panama-city-surgery-center/"
+   ],
+   "flags": [
+    {
+     "kind": "verify",
+     "field": "notes",
+     "text": "…rties. Nationwide Northwest Holdings is likely an SCA-related entity: verify. Tier C on the 51% non-physician owner."
+    }
+   ],
+   "size_signal": [
+    "3 ORs",
+    "2 procedure rm"
+   ],
+   "lat": 30.1949,
+   "lng": -85.6727,
+   "geo_precision": "zip",
+   "source_file": "states/FL/panama-city/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-01183",
+   "account_id": "SA-01133",
+   "chain_id": "CH-0010",
+   "facility": "Northwest Florida Gastroenterology Center (AmSurg)",
+   "tier": "C",
+   "type": "GI/endoscopy ASC",
+   "category": "GI ASC",
+   "specialties": "Endoscopy, colonoscopy",
+   "address": "204B E 19th St, Panama City, FL 32405",
+   "address_primary": "204B E 19th St, Panama City, FL 32405",
+   "city": "Panama City",
+   "zip": "32405",
+   "state": "FL",
+   "area": "Panama City / Bay County",
+   "area_slug": "panama-city",
+   "phone": "(850) 769-7599 (AHCA, CMS POS)",
+   "phone_primary": "8507697599",
+   "website": "digestivediseasescenter.com",
+   "website_note": "",
+   "email": "Not public – call",
+   "contact_text": "Kellee Manning – Administrator/CFO (AHCA)",
+   "notes": "AHCA lic 952. Owners: WRCC Gastro LLC 51%; Northwest Florida Gastroenterology Center Inc (physician group) 49%. AHCA's mailing address is 1A Burton Hills Blvd, Ste 300, Nashville TN, which is AmSurg's head office, so the 51% owner is very likely AmSurg (verify). The website on the licence belongs to the GI practice (Digestive Disease Center).",
+   "chain_raw": "AmSurg",
+   "chain_parent": "AmSurg",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5501 (AHCA ASC lic 952)",
+    "data.cms.gov – Provider of Services file (iQIES), July 2026"
+   ],
+   "flags": [
+    {
+     "kind": "verify",
+     "field": "notes",
+     "text": "…hich is AmSurg's head office, so the 51% owner is very likely AmSurg (verify). The website on the licence belongs to the GI practice (Digestive Di…"
+    }
+   ],
+   "size_signal": [],
+   "lat": 30.1949,
+   "lng": -85.6727,
+   "geo_precision": "zip",
+   "source_file": "states/FL/panama-city/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-01184",
+   "account_id": "SA-01134",
+   "chain_id": "CH-0055",
+   "facility": "The Laser and Surgery Center (Eye Center of North Florida / EyeSouth Partners)",
+   "tier": "C",
+   "type": "Ophthalmic ASC",
+   "category": "Eye ASC",
+   "specialties": "Cataract, refractive/laser eye surgery",
+   "address": "2500 Martin Luther King Jr Blvd, Panama City, FL 32405",
+   "address_primary": "2500 Martin Luther King Jr Blvd, Panama City, FL 32405",
+   "city": "Panama City",
+   "zip": "32405",
+   "state": "FL",
+   "area": "Panama City / Bay County",
+   "area_slug": "panama-city",
+   "phone": "(850) 784-3937 (AHCA street address); alt. (850) 747-8507 (AHCA mailing, CMS POS)",
+   "phone_primary": "8507843937",
+   "website": "eyecarenow.com/surgerycenter.html",
+   "website_note": "",
+   "email": "Not public – call",
+   "contact_text": "Nancy Scott – Administrator/CFO (AHCA)",
+   "notes": "AHCA lic 1099. Licence owner: Eye Center of North Florida PA (Dr. Anthony Aker 66%, Drs. David Edinger and Paul Garland 16% each). Management company: EyeSouth Partners (Eye South Holdings Topco, 100%) since 9/2019. Tier C, as with the other EyeSouth sites (Palm Beach, Orlando).",
+   "chain_raw": "EyeSouth Partners",
+   "chain_parent": "EyeSouth Partners",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "Not contacted",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5417 (AHCA ASC lic 1099)",
+    "data.cms.gov – Provider of Services file (iQIES), July 2026"
+   ],
+   "flags": [],
+   "size_signal": [],
+   "lat": 30.1949,
+   "lng": -85.6727,
+   "geo_precision": "zip",
+   "source_file": "states/FL/panama-city/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "kind": "primary",
+   "mentioned_states": []
+  },
+  {
    "id": "SI-00323",
    "account_id": "SA-00384",
    "chain_id": "CH-0003",
@@ -18328,180 +19766,6 @@
    "size_signal": [],
    "lat": 30.4564,
    "lng": -87.2104,
-   "geo_precision": "zip",
-   "source_file": "states/FL/pensacola/prospects.json",
-   "searched_on": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
-   "kind": "primary",
-   "mentioned_states": []
-  },
-  {
-   "id": "SI-00329",
-   "account_id": "SA-00390",
-   "chain_id": "CH-0062",
-   "facility": "Cardiovascular Surgical Institute of Northwest Florida (Econfina Cardiology Group) – Bay edge",
-   "tier": "A",
-   "type": "Cardiovascular ASC (cath/peripheral/EP) owned by a cardiology group",
-   "category": "Vascular ASC",
-   "specialties": "Interventional cardiology, peripheral vascular, electrophysiology, vascular surgery",
-   "address": "625 W Baldwin Rd, Suite D, Panama City, FL 32405 (Bay County)",
-   "address_primary": "625 W Baldwin Rd, Suite D, Panama City, FL 32405",
-   "city": "Panama City",
-   "zip": "32405",
-   "state": "FL",
-   "area": "Pensacola",
-   "area_slug": "pensacola",
-   "phone": "(850) 820-7900 (NPI); AHCA lists (919) 329-2882; practice (850) 769-0329",
-   "phone_primary": "8508207900",
-   "website": "",
-   "website_note": "Not confirmed",
-   "email": "Not public – call office",
-   "contact_text": "Kimberley McIllwain – Administrator (AHCA/NPI); Dr. Amir Haghighat – CEO, Econfina Cardiology Group (AHCA officer); owners Drs. Ajay Mhatre, Ross Melvin, Samir Patel, Timothy McShurley (9% each shown)",
-   "notes": "Bay County – outside the three core counties, added because tier A is thin. Licensed 12/15/2025 (AHCA lic 1561). Opened with Compass Surgical Partners as development partner; described as the only outpatient cath lab within 100 miles (Becker's). Only 36% ownership shown on AHCA – check Compass's stake. New centre: supply contracts may still be open. Dr. Mhatre and Dr. Melvin also billed office vein work in 2024.",
-   "chain_raw": "Compass Surgical Partners (development/management partner)",
-   "chain_parent": "Compass Surgical Partners",
-   "chain_others": [],
-   "chain_unsure": false,
-   "research_status": "Not contacted",
-   "sources": [
-    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=512630 (AHCA ASC lic 1561, LICENSED)",
-    "npiregistry.cms.hhs.gov (NPI 1063131712) – Cardiovascular Surgical Institute of NW Florida LLC",
-    "npiregistry.cms.hhs.gov (NPI 1609801257) – Econfina Cardiology Group PA",
-    "beckersasc.com/cardiology/cardiovascular-asc-opens-in-florida/",
-    "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPIs 1235227133, 1871856492)"
-   ],
-   "flags": [
-    {
-     "kind": "verify",
-     "field": "website",
-     "text": "Not confirmed"
-    }
-   ],
-   "size_signal": [
-    "Office lab"
-   ],
-   "lat": 30.1949,
-   "lng": -85.6727,
-   "geo_precision": "zip",
-   "source_file": "states/FL/pensacola/prospects.json",
-   "searched_on": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
-   "kind": "primary",
-   "mentioned_states": []
-  },
-  {
-   "id": "SI-00330",
-   "account_id": "SA-00392",
-   "chain_id": "",
-   "facility": "Vascular Associates, LLC (Dr. Frederick Shuler) – Bay edge",
-   "tier": "A",
-   "type": "Vascular surgery vein office (OBL)",
-   "category": "Vascular / IR / OBL",
-   "specialties": "Vein ablation (RF), venous disease",
-   "address": "1836 Florida Ave, Panama City, FL 32405 (Bay County)",
-   "address_primary": "1836 Florida Ave, Panama City, FL 32405",
-   "city": "Panama City",
-   "zip": "32405",
-   "state": "FL",
-   "area": "Pensacola",
-   "area_slug": "pensacola",
-   "phone": "(850) 872-8510 (NPI)",
-   "phone_primary": "8508728510",
-   "website": "",
-   "website_note": "Not confirmed",
-   "email": "Not public – call office",
-   "contact_text": "Dr. Frederick Shuler, MD – Vascular Surgeon; Kathryn Anderson – Practice Administrator (NPI official)",
-   "notes": "Bay County edge. Highest office vein volume in the Panhandle in 2024: 36471 406 and 36475 315 (Shuler), plus 36471 429 billed by PA Natasha Gray at the same address. Vein only. Practice NPI last updated 2016: verify still operating under this name.",
-   "chain_raw": "",
-   "chain_parent": "",
-   "chain_others": [],
-   "chain_unsure": false,
-   "research_status": "Not contacted",
-   "sources": [
-    "npiregistry.cms.hhs.gov (NPI 1821129313) – Vascular Associates LLC",
-    "npiregistry.cms.hhs.gov (NPI 1215919220) – Frederick Shuler MD",
-    "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPIs 1215919220, 1457710949)"
-   ],
-   "flags": [
-    {
-     "kind": "verify",
-     "field": "website",
-     "text": "Not confirmed"
-    },
-    {
-     "kind": "verify",
-     "field": "notes",
-     "text": "…Gray at the same address. Vein only. Practice NPI last updated 2016: verify still operating under this name."
-    }
-   ],
-   "size_signal": [
-    "Office lab"
-   ],
-   "lat": 30.1949,
-   "lng": -85.6727,
-   "geo_precision": "zip",
-   "source_file": "states/FL/pensacola/prospects.json",
-   "searched_on": "2026-12-11",
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
-   "kind": "primary",
-   "mentioned_states": []
-  },
-  {
-   "id": "SI-00331",
-   "account_id": "SA-00393",
-   "chain_id": "CH-0063",
-   "facility": "Advanced Vascular Institute, LLC – Bay edge (STATUS UNCERTAIN)",
-   "tier": "A",
-   "type": "IR office (embolization)",
-   "category": "Vascular / IR / OBL",
-   "specialties": "Embolization (37242 – likely genicular/prostate/hemorrhoid), IR",
-   "address": "2401 State Ave, Suite 100, Panama City, FL 32405 (Bay County)",
-   "address_primary": "2401 State Ave, Suite 100, Panama City, FL 32405",
-   "city": "Panama City",
-   "zip": "32405",
-   "state": "FL",
-   "area": "Pensacola",
-   "area_slug": "pensacola",
-   "phone": "(502) 262-5980 (NPI – Louisville number)",
-   "phone_primary": "5022625980",
-   "website": "Not found",
-   "website_note": "",
-   "email": "Not public – call",
-   "contact_text": "Dr. Ahmed Farag – CMO (NPI official)",
-   "notes": "STATUS UNCERTAIN: 2024 Medicare shows 145 office arterial embolizations (37242) by Dr. Farag here, but his individual NPI moved to Miami (12/2025). The Kentucky phone suggests an out-of-state operator (possibly a multi-site embolization group). Confirm whether the site still operates and who owns it.",
-   "chain_raw": "Unknown (out-of-state phone) – verify",
-   "chain_parent": "Unknown",
-   "chain_others": [],
-   "chain_unsure": true,
-   "research_status": "Not contacted",
-   "sources": [
-    "npiregistry.cms.hhs.gov (NPI 1700640802) – Advanced Vascular Institute LLC",
-    "npiregistry.cms.hhs.gov (NPI 1659722361) – Ahmed Farag MD",
-    "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1659722361, 37242 POS=O)"
-   ],
-   "flags": [
-    {
-     "kind": "status_uncertain",
-     "field": "facility",
-     "text": "Advanced Vascular Institute, LLC – Bay edge (STATUS UNCERTAIN)"
-    },
-    {
-     "kind": "status_uncertain",
-     "field": "notes",
-     "text": "STATUS UNCERTAIN: 2024 Medicare shows 145 office arterial embolizations (37242) by Dr.…"
-    },
-    {
-     "kind": "verify",
-     "field": "chain",
-     "text": "Unknown (out-of-state phone) – verify"
-    }
-   ],
-   "size_signal": [],
-   "lat": 30.1949,
-   "lng": -85.6727,
    "geo_precision": "zip",
    "source_file": "states/FL/pensacola/prospects.json",
    "searched_on": "2026-12-11",
@@ -54385,6 +55649,116 @@
    "mentioned_states": []
   },
   {
+   "id": "SI-01185",
+   "account_id": "SA-01114",
+   "chain_id": "",
+   "kind": "extra",
+   "parent_site_id": "SI-01165",
+   "facility": "Peace River Cardiovascular Center + Peace River Surgery Center – Port Charlotte",
+   "tier": "A",
+   "type": "Independent cardiology group that owns a Medicare-certified ASC",
+   "category": "Vascular ASC",
+   "specialties": "",
+   "address": "4130 Tamiami Trl, Port Charlotte, FL 33952",
+   "address_primary": "4130 Tamiami Trl, Port Charlotte, FL 33952",
+   "city": "Port Charlotte",
+   "zip": "33952",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "area_estimated": true,
+   "phone": "",
+   "phone_primary": "",
+   "website": "",
+   "website_note": "",
+   "email": "",
+   "contact_text": "",
+   "notes": "Listed in the research address of Peace River Cardiovascular Center + Peace River Surgery Center (SI-01165): verify it's their site.",
+   "chain_raw": "",
+   "chain_parent": "",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=476988",
+    "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001741)",
+    "npiregistry.cms.hhs.gov (NPI 1467101907)",
+    "npiregistry.cms.hhs.gov (NPI 1326553793)",
+    "npiregistry.cms.hhs.gov (NPI 1386738425)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Peace River Cardiovascular Center, PAC 1052673910)",
+    "doctor.webmd.com/practice/peace-river-cardiovascular-center-1a3b2340-1013-440a-87c8-5330b551cb94 (search snippet)"
+   ],
+   "flags": [
+    {
+     "kind": "verify",
+     "field": "address",
+     "text": "Extra site taken from the research address: verify"
+    }
+   ],
+   "size_signal": [],
+   "lat": 26.9905,
+   "lng": -82.0964,
+   "geo_precision": "zip",
+   "source_file": "states/FL/charlotte/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-01186",
+   "account_id": "SA-01126",
+   "chain_id": "CH-0033",
+   "kind": "extra",
+   "parent_site_id": "SI-01177",
+   "facility": "Charlotte Heart and Vascular Institute (Millennium Physician Group) – Punta Gorda",
+   "tier": "C",
+   "type": "Corporate multi-specialty group's cardiology practice",
+   "category": "Vascular / IR / OBL",
+   "specialties": "",
+   "address": "25097 Olympia Ave, Punta Gorda, FL 33950",
+   "address_primary": "25097 Olympia Ave, Punta Gorda, FL 33950",
+   "city": "Punta Gorda",
+   "zip": "33950",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "area_estimated": true,
+   "phone": "",
+   "phone_primary": "",
+   "website": "",
+   "website_note": "",
+   "email": "",
+   "contact_text": "",
+   "notes": "Listed in the research address of Charlotte Heart and Vascular Institute (Millennium Physician Group) (SI-01177): verify it's their site.",
+   "chain_raw": "Millennium Physician Group / Mosaic Health",
+   "chain_parent": "Millennium Physician Group",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1558441550)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Millennium Physician Group Llc, PAC 9830244433)",
+    "millenniumphysician.com/location/charlotte-heart-and-vascular-institute-port-charlotte-3340-tamiami-trail (search snippet)"
+   ],
+   "flags": [
+    {
+     "kind": "verify",
+     "field": "address",
+     "text": "Extra site taken from the research address: verify"
+    }
+   ],
+   "size_signal": [],
+   "lat": 26.9152,
+   "lng": -82.0532,
+   "geo_precision": "zip",
+   "source_file": "states/FL/charlotte/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "mentioned_states": []
+  },
+  {
    "id": "SI-00999",
    "account_id": "SA-00118",
    "chain_id": "",
@@ -56557,6 +57931,63 @@
    "lng": -80.2414,
    "geo_precision": "zip",
    "source_file": "states/FL/palm-beach/prospects.json",
+   "searched_on": "2026-12-11",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "mentioned_states": []
+  },
+  {
+   "id": "SI-01187",
+   "account_id": "SA-00390",
+   "chain_id": "CH-0062",
+   "kind": "extra",
+   "parent_site_id": "SI-00329",
+   "facility": "Cardiovascular Surgical Institute of Northwest Florida (Econfina Cardiology Group / Cardiovascular Institute of Northwest Florida) – Panama City Beach",
+   "tier": "A",
+   "type": "Cardiovascular ASC (2 cath labs: coronary, peripheral, EP) owned by a cardiology group",
+   "category": "Vascular ASC",
+   "specialties": "",
+   "address": "17745 Ashley Dr, Panama City Beach, FL 32413",
+   "address_primary": "17745 Ashley Dr, Panama City Beach, FL 32413",
+   "city": "Panama City Beach",
+   "zip": "32413",
+   "state": "FL",
+   "area": "Panama City / Bay County",
+   "area_slug": "panama-city",
+   "area_estimated": true,
+   "phone": "",
+   "phone_primary": "",
+   "website": "",
+   "website_note": "",
+   "email": "",
+   "contact_text": "",
+   "notes": "Listed in the research address of Cardiovascular Surgical Institute of Northwest Florida (Econfina Cardiology Group / Cardiovascular Institute of Northwest Florida) (SI-00329): verify it's their site.",
+   "chain_raw": "Compass Surgical Partners",
+   "chain_parent": "Compass Surgical Partners",
+   "chain_others": [],
+   "chain_unsure": false,
+   "research_status": "",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=512630 (AHCA ASC lic 1561, LICENSED)",
+    "data.cms.gov – Provider of Services file (iQIES), July 2026: ASC certified 2026-01-21",
+    "npiregistry.cms.hhs.gov (NPI 1063131712 – Cardiovascular Surgical Institute of NW Florida LLC; NPI 1609801257 – Econfina Cardiology Group PA)",
+    "data.cms.gov – Revalidation Reassignment List, Dec 2026 (Mhatre, Haghighat → Econfina Cardiology Group PA)",
+    "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPIs 1235227133, 1871856492)",
+    "beckersasc.com/cardiology/cardiovascular-asc-opens-in-florida/",
+    "biospace.com press release: Compass Surgical Partners and Cardiovascular Institute of Northwest Florida bring first outpatient cath lab to region"
+   ],
+   "flags": [
+    {
+     "kind": "verify",
+     "field": "address",
+     "text": "Extra site taken from the research address: verify"
+    }
+   ],
+   "size_signal": [],
+   "lat": 30.3105,
+   "lng": -85.9106,
+   "geo_precision": "zip",
+   "source_file": "states/FL/panama-city/prospects.json",
    "searched_on": "2026-12-11",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
@@ -65689,6 +67120,444 @@
    "multi_state": false
   },
   {
+   "id": "SA-01110",
+   "kind": "facility",
+   "name": "Thomas Kartis Jr., M.D., P.A.",
+   "tier": "A",
+   "category": "Dialysis access",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "chain_id": "",
+   "site_ids": [
+    "SI-01161"
+   ],
+   "pitch_via_chain": false,
+   "suggested_priority": "P1",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Charlotte County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false
+  },
+  {
+   "id": "SA-01111",
+   "kind": "facility",
+   "name": "Apogee Medical Associates, P.A.",
+   "tier": "A",
+   "category": "Vascular / IR / OBL",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "chain_id": "",
+   "site_ids": [
+    "SI-01162"
+   ],
+   "pitch_via_chain": false,
+   "suggested_priority": "P1",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Charlotte County"
+   ],
+   "mentioned_states": [
+    "PA"
+   ],
+   "multi_state": true
+  },
+  {
+   "id": "SA-01112",
+   "kind": "facility",
+   "name": "Joyce Vein & Aesthetic Institute (Douglas H. Joyce, D.O., P.A.)",
+   "tier": "A",
+   "category": "Vascular / IR / OBL",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "chain_id": "",
+   "site_ids": [
+    "SI-01163"
+   ],
+   "pitch_via_chain": false,
+   "suggested_priority": "P1",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Charlotte County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false
+  },
+  {
+   "id": "SA-01113",
+   "kind": "facility",
+   "name": "Laura A. Gruneiro, M.D., P.A.",
+   "tier": "A",
+   "category": "Vascular / IR / OBL",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "chain_id": "",
+   "site_ids": [
+    "SI-01164"
+   ],
+   "pitch_via_chain": false,
+   "suggested_priority": "P1",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Charlotte County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false
+  },
+  {
+   "id": "SA-01114",
+   "kind": "facility",
+   "name": "Peace River Cardiovascular Center + Peace River Surgery Center",
+   "tier": "A",
+   "category": "Vascular ASC",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "chain_id": "",
+   "site_ids": [
+    "SI-01165",
+    "SI-01185"
+   ],
+   "pitch_via_chain": false,
+   "suggested_priority": "P1",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Charlotte County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false,
+   "extra_sites": 1
+  },
+  {
+   "id": "SA-01115",
+   "kind": "facility",
+   "name": "National Cardiac and Vascular Consultant LLC (Dr. Jihad Mustapha)",
+   "tier": "A",
+   "category": "Vascular / IR / OBL",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "chain_id": "",
+   "site_ids": [
+    "SI-01166"
+   ],
+   "pitch_via_chain": false,
+   "suggested_priority": "P1",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Charlotte County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false
+  },
+  {
+   "id": "SA-01116",
+   "kind": "facility",
+   "name": "Center for Health of Charlotte, P.A.",
+   "tier": "A",
+   "category": "Vascular / IR / OBL",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "chain_id": "",
+   "site_ids": [
+    "SI-01167"
+   ],
+   "pitch_via_chain": false,
+   "suggested_priority": "P1",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Charlotte County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false
+  },
+  {
+   "id": "SA-01117",
+   "kind": "facility",
+   "name": "James P. Bartek, M.D., P.L.",
+   "tier": "A",
+   "category": "Vascular / IR / OBL",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "chain_id": "",
+   "site_ids": [
+    "SI-01168"
+   ],
+   "pitch_via_chain": false,
+   "suggested_priority": "P1",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Charlotte County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false
+  },
+  {
+   "id": "SA-01118",
+   "kind": "facility",
+   "name": "Cardiology & Vascular Care Center, LLC",
+   "tier": "A",
+   "category": "Vascular / IR / OBL",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "chain_id": "",
+   "site_ids": [
+    "SI-01169"
+   ],
+   "pitch_via_chain": false,
+   "suggested_priority": "P1",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Charlotte County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false
+  },
+  {
+   "id": "SA-01119",
+   "kind": "facility",
+   "name": "Harbor Cardiology & Vascular Center, P.A.",
+   "tier": "A",
+   "category": "Vascular / IR / OBL",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "chain_id": "",
+   "site_ids": [
+    "SI-01170"
+   ],
+   "pitch_via_chain": false,
+   "suggested_priority": "P1",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Charlotte County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false
+  },
+  {
+   "id": "SA-01120",
+   "kind": "facility",
+   "name": "Charlotte Heart & Vascular Center, P.A. (Dr. Mario Lopez)",
+   "tier": "A",
+   "category": "Vascular / IR / OBL",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "chain_id": "",
+   "site_ids": [
+    "SI-01171"
+   ],
+   "pitch_via_chain": false,
+   "suggested_priority": "P1",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Charlotte County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false
+  },
+  {
+   "id": "SA-01121",
+   "kind": "facility",
+   "name": "Cardiology Center of Englewood, P.A.",
+   "tier": "A",
+   "category": "Vascular / IR / OBL",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "chain_id": "",
+   "site_ids": [
+    "SI-01172"
+   ],
+   "pitch_via_chain": false,
+   "suggested_priority": "P1",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Charlotte County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false
+  },
+  {
+   "id": "SA-01122",
+   "kind": "facility",
+   "name": "Promenades Surgery Center, LLC",
+   "tier": "B",
+   "category": "Multi-specialty ASC",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "chain_id": "",
+   "site_ids": [
+    "SI-01173"
+   ],
+   "pitch_via_chain": false,
+   "suggested_priority": "P2",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Charlotte County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false
+  },
+  {
+   "id": "SA-01123",
+   "kind": "facility",
+   "name": "Charlotte Surgery Center",
+   "tier": "C",
+   "category": "Eye ASC",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "chain_id": "CH-0027",
+   "site_ids": [
+    "SI-01174"
+   ],
+   "pitch_via_chain": true,
+   "suggested_priority": "P3",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Charlotte County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false
+  },
+  {
+   "id": "SA-01124",
+   "kind": "facility",
+   "name": "Murdock Ambulatory Surgery Center",
+   "tier": "C",
+   "category": "GI ASC",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "chain_id": "CH-0027",
+   "site_ids": [
+    "SI-01175"
+   ],
+   "pitch_via_chain": true,
+   "suggested_priority": "P3",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Charlotte County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false
+  },
+  {
+   "id": "SA-01125",
+   "kind": "facility",
+   "name": "St. Lucy's Eye Surgery Center (Eye Health America)",
+   "tier": "C",
+   "category": "Eye ASC",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "chain_id": "CH-0030",
+   "site_ids": [
+    "SI-01176"
+   ],
+   "pitch_via_chain": true,
+   "suggested_priority": "P3",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Charlotte County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false
+  },
+  {
+   "id": "SA-01126",
+   "kind": "facility",
+   "name": "Charlotte Heart and Vascular Institute (Millennium Physician Group)",
+   "tier": "C",
+   "category": "Vascular / IR / OBL",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "chain_id": "CH-0033",
+   "site_ids": [
+    "SI-01177",
+    "SI-01186"
+   ],
+   "pitch_via_chain": true,
+   "suggested_priority": "P3",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Charlotte County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false,
+   "extra_sites": 1
+  },
+  {
+   "id": "SA-01127",
+   "kind": "facility",
+   "name": "AQUA Vein Center at Water's Edge Dermatology – Port Charlotte",
+   "tier": "C",
+   "category": "Vein chain",
+   "state": "FL",
+   "area": "Charlotte County",
+   "area_slug": "charlotte",
+   "chain_id": "CH-0061",
+   "site_ids": [
+    "SI-01178"
+   ],
+   "pitch_via_chain": true,
+   "suggested_priority": "P3",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Charlotte County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false
+  },
+  {
    "id": "SA-00118",
    "kind": "facility",
    "name": "Surgical Specialists of Southwest Florida, P.A.",
@@ -71211,6 +73080,226 @@
    "multi_state": false
   },
   {
+   "id": "SA-00390",
+   "kind": "facility",
+   "name": "Cardiovascular Surgical Institute of Northwest Florida (Econfina Cardiology Group / Cardiovascular Institute of Northwest Florida)",
+   "tier": "A",
+   "category": "Vascular ASC",
+   "state": "FL",
+   "area": "Panama City / Bay County",
+   "area_slug": "panama-city",
+   "chain_id": "CH-0062",
+   "site_ids": [
+    "SI-00329",
+    "SI-01187"
+   ],
+   "pitch_via_chain": false,
+   "suggested_priority": "P1",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Panama City / Bay County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false,
+   "extra_sites": 1
+  },
+  {
+   "id": "SA-00392",
+   "kind": "facility",
+   "name": "Vascular Associates, LLC (Dr. Frederick Shuler)",
+   "tier": "A",
+   "category": "Vascular / IR / OBL",
+   "state": "FL",
+   "area": "Panama City / Bay County",
+   "area_slug": "panama-city",
+   "chain_id": "CH-0126",
+   "site_ids": [
+    "SI-00330"
+   ],
+   "pitch_via_chain": false,
+   "suggested_priority": "P1",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Panama City / Bay County"
+   ],
+   "mentioned_states": [
+    "PA"
+   ],
+   "multi_state": true
+  },
+  {
+   "id": "SA-01129",
+   "kind": "facility",
+   "name": "Southern Vascular of Panama City (Dr. Ashish Gupta)",
+   "tier": "A",
+   "category": "Vascular / IR / OBL",
+   "state": "FL",
+   "area": "Panama City / Bay County",
+   "area_slug": "panama-city",
+   "chain_id": "",
+   "site_ids": [
+    "SI-01179"
+   ],
+   "pitch_via_chain": false,
+   "suggested_priority": "P1",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Panama City / Bay County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false
+  },
+  {
+   "id": "SA-00393",
+   "kind": "facility",
+   "name": "Advanced Vascular Institute, LLC (Dr. Ahmed Farag) (STATUS UNCERTAIN)",
+   "tier": "A",
+   "category": "Vascular / IR / OBL",
+   "state": "FL",
+   "area": "Panama City / Bay County",
+   "area_slug": "panama-city",
+   "chain_id": "",
+   "site_ids": [
+    "SI-00331"
+   ],
+   "pitch_via_chain": false,
+   "suggested_priority": "P1",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Panama City / Bay County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false
+  },
+  {
+   "id": "SA-01130",
+   "kind": "facility",
+   "name": "Surgical Center for Excellence",
+   "tier": "B",
+   "category": "Ortho/Spine ASC",
+   "state": "FL",
+   "area": "Panama City / Bay County",
+   "area_slug": "panama-city",
+   "chain_id": "",
+   "site_ids": [
+    "SI-01180"
+   ],
+   "pitch_via_chain": false,
+   "suggested_priority": "P2",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Panama City / Bay County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false
+  },
+  {
+   "id": "SA-01131",
+   "kind": "facility",
+   "name": "Panama City Surgery Center (SCA Health)",
+   "tier": "C",
+   "category": "Multi-specialty ASC",
+   "state": "FL",
+   "area": "Panama City / Bay County",
+   "area_slug": "panama-city",
+   "chain_id": "CH-0008",
+   "site_ids": [
+    "SI-01181"
+   ],
+   "pitch_via_chain": true,
+   "suggested_priority": "P3",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Panama City / Bay County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false
+  },
+  {
+   "id": "SA-01132",
+   "kind": "facility",
+   "name": "Northwest Florida Surgery Center",
+   "tier": "C",
+   "category": "Eye ASC",
+   "state": "FL",
+   "area": "Panama City / Bay County",
+   "area_slug": "panama-city",
+   "chain_id": "CH-0008",
+   "site_ids": [
+    "SI-01182"
+   ],
+   "pitch_via_chain": true,
+   "suggested_priority": "P3",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Panama City / Bay County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false
+  },
+  {
+   "id": "SA-01133",
+   "kind": "facility",
+   "name": "Northwest Florida Gastroenterology Center (AmSurg)",
+   "tier": "C",
+   "category": "GI ASC",
+   "state": "FL",
+   "area": "Panama City / Bay County",
+   "area_slug": "panama-city",
+   "chain_id": "CH-0010",
+   "site_ids": [
+    "SI-01183"
+   ],
+   "pitch_via_chain": true,
+   "suggested_priority": "P3",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Panama City / Bay County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false
+  },
+  {
+   "id": "SA-01134",
+   "kind": "facility",
+   "name": "The Laser and Surgery Center (Eye Center of North Florida / EyeSouth Partners)",
+   "tier": "C",
+   "category": "Eye ASC",
+   "state": "FL",
+   "area": "Panama City / Bay County",
+   "area_slug": "panama-city",
+   "chain_id": "CH-0055",
+   "site_ids": [
+    "SI-01184"
+   ],
+   "pitch_via_chain": true,
+   "suggested_priority": "P3",
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Panama City / Bay County"
+   ],
+   "mentioned_states": [],
+   "multi_state": false
+  },
+  {
    "id": "SA-00384",
    "kind": "facility",
    "name": "Coastal Vascular & Interventional (CVI) / Coastal Vein Institute & Aesthetic Center",
@@ -71355,78 +73444,6 @@
    "mentioned_states": [],
    "multi_state": false,
    "extra_sites": 1
-  },
-  {
-   "id": "SA-00390",
-   "kind": "facility",
-   "name": "Cardiovascular Surgical Institute of Northwest Florida (Econfina Cardiology Group) – Bay edge",
-   "tier": "A",
-   "category": "Vascular ASC",
-   "state": "FL",
-   "area": "Pensacola",
-   "area_slug": "pensacola",
-   "chain_id": "CH-0062",
-   "site_ids": [
-    "SI-00329"
-   ],
-   "pitch_via_chain": false,
-   "suggested_priority": "P1",
-   "states": [
-    "FL"
-   ],
-   "areas": [
-    "Pensacola"
-   ],
-   "mentioned_states": [],
-   "multi_state": false
-  },
-  {
-   "id": "SA-00392",
-   "kind": "facility",
-   "name": "Vascular Associates, LLC (Dr. Frederick Shuler) – Bay edge",
-   "tier": "A",
-   "category": "Vascular / IR / OBL",
-   "state": "FL",
-   "area": "Pensacola",
-   "area_slug": "pensacola",
-   "chain_id": "",
-   "site_ids": [
-    "SI-00330"
-   ],
-   "pitch_via_chain": false,
-   "suggested_priority": "P1",
-   "states": [
-    "FL"
-   ],
-   "areas": [
-    "Pensacola"
-   ],
-   "mentioned_states": [],
-   "multi_state": false
-  },
-  {
-   "id": "SA-00393",
-   "kind": "facility",
-   "name": "Advanced Vascular Institute, LLC – Bay edge (STATUS UNCERTAIN)",
-   "tier": "A",
-   "category": "Vascular / IR / OBL",
-   "state": "FL",
-   "area": "Pensacola",
-   "area_slug": "pensacola",
-   "chain_id": "CH-0063",
-   "site_ids": [
-    "SI-00331"
-   ],
-   "pitch_via_chain": false,
-   "suggested_priority": "P1",
-   "states": [
-    "FL"
-   ],
-   "areas": [
-    "Pensacola"
-   ],
-   "mentioned_states": [],
-   "multi_state": false
   },
   {
    "id": "SA-00395",
@@ -87487,6 +89504,7 @@
     "SI-00249",
     "SI-00276",
     "SI-00316",
+    "SI-01183",
     "SI-00405",
     "SI-00458",
     "SI-00548",
@@ -88010,6 +90028,7 @@
    "area_slug": "",
    "chain_id": "CH-0030",
    "site_ids": [
+    "SI-01176",
     "SI-00143",
     "SI-00220",
     "SI-00365",
@@ -88021,7 +90040,7 @@
     "FL"
    ],
    "multi_state": false,
-   "suggested_priority": "P3"
+   "suggested_priority": "P2"
   },
   {
    "id": "SA-00532",
@@ -88057,6 +90076,7 @@
    "site_ids": [
     "SI-00285",
     "SI-00317",
+    "SI-01184",
     "SI-00822"
    ],
    "pitch_via_chain": false,
@@ -88590,6 +90610,7 @@
    "area_slug": "",
    "chain_id": "CH-0033",
    "site_ids": [
+    "SI-01177",
     "SI-00146"
    ],
    "pitch_via_chain": false,
@@ -88792,6 +90813,27 @@
    "has_c_sites": false,
    "states": [
     "NJ"
+   ],
+   "multi_state": false,
+   "suggested_priority": "P3"
+  },
+  {
+   "id": "SA-01128",
+   "kind": "corporate",
+   "name": "North Florida Surgeons, PA (corporate)",
+   "tier": "A",
+   "category": "Corporate / chain",
+   "state": "",
+   "area": "",
+   "area_slug": "",
+   "chain_id": "CH-0126",
+   "site_ids": [
+    "SI-00330"
+   ],
+   "pitch_via_chain": false,
+   "has_c_sites": false,
+   "states": [
+    "FL"
    ],
    "multi_state": false,
    "suggested_priority": "P3"
@@ -89353,6 +91395,8 @@
     "SI-00247",
     "SI-00279",
     "SI-00314",
+    "SI-01181",
+    "SI-01182",
     "SI-00341",
     "SI-00371",
     "SI-00406",
@@ -89901,6 +91945,8 @@
    "area_slug": "",
    "chain_id": "CH-0027",
    "site_ids": [
+    "SI-01174",
+    "SI-01175",
     "SI-00130",
     "SI-00131",
     "SI-00132",
@@ -89953,27 +91999,6 @@
    ],
    "pitch_via_chain": false,
    "has_c_sites": true,
-   "states": [
-    "FL"
-   ],
-   "multi_state": false,
-   "suggested_priority": "P3"
-  },
-  {
-   "id": "SA-00394",
-   "kind": "corporate",
-   "name": "Unknown (corporate)",
-   "tier": "A",
-   "category": "Corporate / chain",
-   "state": "",
-   "area": "",
-   "area_slug": "",
-   "chain_id": "CH-0063",
-   "site_ids": [
-    "SI-00331"
-   ],
-   "pitch_via_chain": false,
-   "has_c_sites": false,
    "states": [
     "FL"
    ],
@@ -90245,6 +92270,7 @@
    "area_slug": "",
    "chain_id": "CH-0061",
    "site_ids": [
+    "SI-01178",
     "SI-00322"
    ],
    "pitch_via_chain": false,
@@ -90437,6 +92463,7 @@
     "SI-00249",
     "SI-00276",
     "SI-00316",
+    "SI-01183",
     "SI-00405",
     "SI-00458",
     "SI-00548",
@@ -90462,6 +92489,7 @@
     "North Jersey (Bergen, Essex, Hudson, Passaic, Morris, Union)",
     "Orlando",
     "Palm Beach",
+    "Panama City / Bay County",
     "Scranton/Wilkes-Barre",
     "Space Coast",
     "Tampa Bay",
@@ -90891,6 +92919,7 @@
    "name": "Compass Surgical Partners",
    "account_id": "SA-00391",
    "aliases": [
+    "Compass Surgical Partners",
     "Compass Surgical Partners (development/management partner)"
    ],
    "site_ids": [
@@ -90905,7 +92934,7 @@
     "FL"
    ],
    "areas": [
-    "Pensacola",
+    "Panama City / Bay County",
     "Tampa Bay"
    ]
   },
@@ -91013,6 +93042,7 @@
     "Eye Health America (possible – verify)"
    ],
    "site_ids": [
+    "SI-01176",
     "SI-00143",
     "SI-00220",
     "SI-00365",
@@ -91026,6 +93056,7 @@
     "FL"
    ],
    "areas": [
+    "Charlotte County",
     "Fort Myers/Naples",
     "Jacksonville",
     "Sarasota/Bradenton"
@@ -91063,6 +93094,7 @@
    "site_ids": [
     "SI-00285",
     "SI-00317",
+    "SI-01184",
     "SI-00822"
    ],
    "tiers": [
@@ -91075,7 +93107,8 @@
    "areas": [
     "Erie",
     "Orlando",
-    "Palm Beach"
+    "Palm Beach",
+    "Panama City / Bay County"
    ]
   },
   {
@@ -91627,9 +93660,11 @@
    "name": "Millennium Physician Group",
    "account_id": "SA-00179",
    "aliases": [
+    "Millennium Physician Group / Mosaic Health",
     "Millennium Physician Group / Mosaic Health (PE-backed)"
    ],
    "site_ids": [
+    "SI-01177",
     "SI-00146"
    ],
    "tiers": [
@@ -91639,6 +93674,7 @@
     "FL"
    ],
    "areas": [
+    "Charlotte County",
     "Fort Myers/Naples"
    ]
   },
@@ -91838,6 +93874,26 @@
    ],
    "areas": [
     "South Jersey"
+   ]
+  },
+  {
+   "id": "CH-0126",
+   "name": "North Florida Surgeons, PA",
+   "account_id": "SA-01128",
+   "aliases": [
+    "North Florida Surgeons, PA"
+   ],
+   "site_ids": [
+    "SI-00330"
+   ],
+   "tiers": [
+    "A"
+   ],
+   "states": [
+    "FL"
+   ],
+   "areas": [
+    "Panama City / Bay County"
    ]
   },
   {
@@ -92421,6 +94477,8 @@
     "SI-00247",
     "SI-00279",
     "SI-00314",
+    "SI-01181",
+    "SI-01182",
     "SI-00341",
     "SI-00371",
     "SI-00406",
@@ -92459,6 +94517,7 @@
     "North Jersey (Bergen, Essex, Hudson, Passaic, Morris, Union)",
     "Orlando",
     "Palm Beach",
+    "Panama City / Bay County",
     "Pensacola",
     "Philadelphia & suburbs",
     "Pittsburgh",
@@ -93066,6 +95125,8 @@
     "USPI (with Hackensack Meridian Health)"
    ],
    "site_ids": [
+    "SI-01174",
+    "SI-01175",
     "SI-00130",
     "SI-00131",
     "SI-00132",
@@ -93101,6 +95162,7 @@
    ],
    "areas": [
     "Central Jersey",
+    "Charlotte County",
     "Fort Myers/Naples",
     "Gainesville/Ocala",
     "Jacksonville",
@@ -93143,26 +95205,6 @@
     "Sarasota/Bradenton",
     "Space Coast",
     "Tampa Bay"
-   ]
-  },
-  {
-   "id": "CH-0063",
-   "name": "Unknown",
-   "account_id": "SA-00394",
-   "aliases": [
-    "Unknown (out-of-state phone) – verify"
-   ],
-   "site_ids": [
-    "SI-00331"
-   ],
-   "tiers": [
-    "A"
-   ],
-   "states": [
-    "FL"
-   ],
-   "areas": [
-    "Pensacola"
    ]
   },
   {
@@ -93440,9 +95482,11 @@
    "name": "Water's Edge Dermatology",
    "account_id": "SA-00383",
    "aliases": [
+    "Water's Edge Dermatology",
     "Water's Edge Dermatology (multi-site FL dermatology group; ownership not confirmed)"
    ],
    "site_ids": [
+    "SI-01178",
     "SI-00322"
    ],
    "tiers": [
@@ -93452,6 +95496,7 @@
     "FL"
    ],
    "areas": [
+    "Charlotte County",
     "Palm Beach"
    ]
   },
@@ -95206,6 +97251,510 @@
     "npiregistry.cms.hhs.gov (NPI 1003504705 surgical LLC; NPI 1487740411 Eye Care Northeast PC)",
     "npiprofile.com/npi/1003504705",
     "doctor.webmd.com/practice/eye-care-northeast-72f555c8-4703-e211-a42b-001f29e3eb44"
+   ]
+  },
+  {
+   "id": "RC-8d55b6bf",
+   "account_id": "SA-01110",
+   "site_id": "SI-01161",
+   "name": "Dr. Thomas Kartis Jr., MD",
+   "role": "Owner, cardiothoracic and vascular surgeon",
+   "role_kind": "Owner / physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1265451652)",
+    "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1265451652: 37227/37229/37232/37238/37253 in office)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Thomas Kartis Jr Md Pa)"
+   ]
+  },
+  {
+   "id": "RC-3f86c8ad",
+   "account_id": "SA-01111",
+   "site_id": "SI-01162",
+   "name": "Dr. Chitradeep De, MD",
+   "role": "Owner (NPI authorized official), cardiologist",
+   "role_kind": "Owner / physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1790232999)",
+    "npiregistry.cms.hhs.gov (NPI 1033354873)",
+    "npiregistry.cms.hhs.gov (NPI 1356596696)"
+   ]
+  },
+  {
+   "id": "RC-d2564d8c",
+   "account_id": "SA-01111",
+   "site_id": "SI-01162",
+   "name": "Dr. Mayur Lakhani, MD",
+   "role": "interventional cardiologist",
+   "role_kind": "Physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1790232999)",
+    "npiregistry.cms.hhs.gov (NPI 1033354873)",
+    "npiregistry.cms.hhs.gov (NPI 1356596696)"
+   ]
+  },
+  {
+   "id": "RC-dbbe44fb",
+   "account_id": "SA-01111",
+   "site_id": "SI-01162",
+   "name": "Dr. Carlos Velez, MD",
+   "role": "cardiologist",
+   "role_kind": "Physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1790232999)",
+    "npiregistry.cms.hhs.gov (NPI 1033354873)",
+    "npiregistry.cms.hhs.gov (NPI 1356596696)"
+   ]
+  },
+  {
+   "id": "RC-d3c0bfa2",
+   "account_id": "SA-01112",
+   "site_id": "SI-01163",
+   "name": "Dr. Douglas H. Joyce, DO",
+   "role": "Owner, vascular surgeon",
+   "role_kind": "Owner / physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1255310579)",
+    "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1255310579: 36478/36479 in office)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Douglas H Joyce Do Pa)"
+   ]
+  },
+  {
+   "id": "RC-aaa5bafd",
+   "account_id": "SA-01113",
+   "site_id": "SI-01164",
+   "name": "Dr. Laura A. Gruneiro, MD",
+   "role": "Owner, vascular surgeon",
+   "role_kind": "Owner / physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1295704252)",
+    "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1295704252: 36475/37766 in office)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Laura A Gruneiro Md Pa)"
+   ]
+  },
+  {
+   "id": "RC-60868811",
+   "account_id": "SA-01114",
+   "site_id": "SI-01165",
+   "name": "Dr. David A. Hotchkiss, MD",
+   "role": "33% owner and officer of the ASC",
+   "role_kind": "Owner / physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=476988",
+    "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001741)",
+    "npiregistry.cms.hhs.gov (NPI 1467101907)"
+   ]
+  },
+  {
+   "id": "RC-f9732fe6",
+   "account_id": "SA-01114",
+   "site_id": "SI-01165",
+   "name": "Dr. Nicolai Mejevoi, MD",
+   "role": "33% owner, ASC medical director",
+   "role_kind": "Owner / physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "NPI official",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=476988",
+    "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001741)",
+    "npiregistry.cms.hhs.gov (NPI 1467101907)"
+   ]
+  },
+  {
+   "id": "RC-d4e429b8",
+   "account_id": "SA-01114",
+   "site_id": "SI-01165",
+   "name": "Dr. Melody L. Strattan, MD",
+   "role": "33% owner",
+   "role_kind": "Owner / physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=476988",
+    "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001741)",
+    "npiregistry.cms.hhs.gov (NPI 1467101907)"
+   ]
+  },
+  {
+   "id": "RC-25d1bb93",
+   "account_id": "SA-01114",
+   "site_id": "SI-01165",
+   "name": "Chris Arakas",
+   "role": "ASC Administrator",
+   "role_kind": "Administrator",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "AHCA",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=476988",
+    "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001741)",
+    "npiregistry.cms.hhs.gov (NPI 1467101907)"
+   ]
+  },
+  {
+   "id": "RC-2c02d7dc",
+   "account_id": "SA-01114",
+   "site_id": "SI-01165",
+   "name": "Adrienne Bandler",
+   "role": "Practice Manager",
+   "role_kind": "Administrator",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "NPI",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=476988",
+    "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001741)",
+    "npiregistry.cms.hhs.gov (NPI 1467101907)"
+   ]
+  },
+  {
+   "id": "RC-ecff7e10",
+   "account_id": "SA-01115",
+   "site_id": "SI-01166",
+   "name": "Dr. Jihad A. Mustapha, MD",
+   "role": "Founder (NPI authorized official), interventional cardiologist",
+   "role_kind": "Owner / physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1013885029)",
+    "npiregistry.cms.hhs.gov (NPI 1316938723)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: NPI 1316938723, 9 group reassignments)"
+   ]
+  },
+  {
+   "id": "RC-18f0d44d",
+   "account_id": "SA-01116",
+   "site_id": "SI-01167",
+   "name": "Dr. David E. Ruggieri, MD",
+   "role": "CEO (NPI authorized official), cardiologist",
+   "role_kind": "Owner / physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1124276167)",
+    "npiregistry.cms.hhs.gov (NPI 1891702965)",
+    "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1891702965)"
+   ]
+  },
+  {
+   "id": "RC-af92636a",
+   "account_id": "SA-01117",
+   "site_id": "SI-01168",
+   "name": "Dr. James P. Bartek, MD",
+   "role": "Owner, vascular surgeon",
+   "role_kind": "Owner / physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1669453270)",
+    "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1669453270)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: James P Bartek Md Pl)"
+   ]
+  },
+  {
+   "id": "RC-4dae1f1e",
+   "account_id": "SA-01118",
+   "site_id": "SI-01169",
+   "name": "Dr. Hiren Patel, MD",
+   "role": "President/Manager (NPI authorized official), cardiologist",
+   "role_kind": "Owner / physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1326201070)",
+    "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPIs 1114951225 and 1831333566)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Cardiology & Vascular Care Center Llc, PAC 8820153455)"
+   ]
+  },
+  {
+   "id": "RC-52c00b25",
+   "account_id": "SA-01118",
+   "site_id": "SI-01169",
+   "name": "Dr. Harsh Patel, MD",
+   "role": "interventional cardiologist",
+   "role_kind": "Physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1326201070)",
+    "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPIs 1114951225 and 1831333566)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Cardiology & Vascular Care Center Llc, PAC 8820153455)"
+   ]
+  },
+  {
+   "id": "RC-57f0735f",
+   "account_id": "SA-01119",
+   "site_id": "SI-01170",
+   "name": "Dr. Bala Nandigam, MD",
+   "role": "President (NPI authorized official), cardiologist",
+   "role_kind": "Owner / physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1922189018)",
+    "npiregistry.cms.hhs.gov (NPI 1033494547)",
+    "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1306879119)"
+   ]
+  },
+  {
+   "id": "RC-f1132058",
+   "account_id": "SA-01120",
+   "site_id": "SI-01171",
+   "name": "Dr. Mario Lopez, MD",
+   "role": "Owner/Physician",
+   "role_kind": "Owner / physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "NPI authorized official",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1477266971)",
+    "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1710990882)",
+    "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Charlotte Heart & Vascular Center Pa, PAC 5799157715; Millennium Physician Group Llc)"
+   ]
+  },
+  {
+   "id": "RC-e6e513f0",
+   "account_id": "SA-01121",
+   "site_id": "SI-01172",
+   "name": "Dr. Sailendra Upendram, MD",
+   "role": "cardiologist",
+   "role_kind": "Physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1437287158)",
+    "npiregistry.cms.hhs.gov (NPI 1255125274)",
+    "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPIs 1205043536, 1891725735, 1295870087)"
+   ]
+  },
+  {
+   "id": "RC-63bcc429",
+   "account_id": "SA-01121",
+   "site_id": "SI-01172",
+   "name": "Dr. Eric Pressman, MD",
+   "role": "cardiologist",
+   "role_kind": "Physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "president not current on NPI – Administrator not public",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1437287158)",
+    "npiregistry.cms.hhs.gov (NPI 1255125274)",
+    "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPIs 1205043536, 1891725735, 1295870087)"
+   ]
+  },
+  {
+   "id": "RC-e5c62bed",
+   "account_id": "SA-01122",
+   "site_id": "SI-01173",
+   "name": "Dr. Issa Baroudi, MD",
+   "role": "100% owner and Medical Director",
+   "role_kind": "Owner / physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5458",
+    "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001376)",
+    "npiregistry.cms.hhs.gov (NPI 1336181742)"
+   ]
+  },
+  {
+   "id": "RC-00bd385d",
+   "account_id": "SA-01122",
+   "site_id": "SI-01173",
+   "name": "Lina N. Baroudi",
+   "role": "Administrator",
+   "role_kind": "Administrator",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "AHCA",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5458",
+    "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001376)",
+    "npiregistry.cms.hhs.gov (NPI 1336181742)"
+   ]
+  },
+  {
+   "id": "RC-45bafc9b",
+   "account_id": "SA-01123",
+   "site_id": "SI-01174",
+   "name": "Bruno Lopez",
+   "role": "Administrator",
+   "role_kind": "Administrator",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "AHCA",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5467",
+    "npiregistry.cms.hhs.gov (NPI 1730175159)",
+    "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001371)"
+   ]
+  },
+  {
+   "id": "RC-5d7c695b",
+   "account_id": "SA-01123",
+   "site_id": "SI-01174",
+   "name": "Collin LeMaistre",
+   "role": "NPI authorized official",
+   "role_kind": "Administrator",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "USPI",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5467",
+    "npiregistry.cms.hhs.gov (NPI 1730175159)",
+    "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001371)"
+   ]
+  },
+  {
+   "id": "RC-9fabe264",
+   "account_id": "SA-01124",
+   "site_id": "SI-01175",
+   "name": "Susanna Walsh",
+   "role": "Administrator",
+   "role_kind": "Administrator",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "AHCA",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=187494",
+    "npiregistry.cms.hhs.gov (NPI 1124125604)",
+    "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001474)"
+   ]
+  },
+  {
+   "id": "RC-b34d69dc",
+   "account_id": "SA-01124",
+   "site_id": "SI-01175",
+   "name": "Collin LeMaistre",
+   "role": "NPI authorized official",
+   "role_kind": "Administrator",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "USPI",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=187494",
+    "npiregistry.cms.hhs.gov (NPI 1124125604)",
+    "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001474)"
+   ]
+  },
+  {
+   "id": "RC-8a06b092",
+   "account_id": "SA-01125",
+   "site_id": "SI-01176",
+   "name": "Barbara Vivas",
+   "role": "Administrator",
+   "role_kind": "Administrator",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "AHCA",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5632",
+    "npiregistry.cms.hhs.gov (NPI 1326047101)",
+    "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001085)"
+   ]
+  },
+  {
+   "id": "RC-7c9b899e",
+   "account_id": "SA-01125",
+   "site_id": "SI-01176",
+   "name": "Kevin Becker",
+   "role": "CFO",
+   "role_kind": "Finance",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "NPI authorized official",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5632",
+    "npiregistry.cms.hhs.gov (NPI 1326047101)",
+    "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001085)"
    ]
   },
   {
@@ -100576,6 +103125,274 @@
    ]
   },
   {
+   "id": "RC-b192fbd3",
+   "account_id": "SA-00390",
+   "site_id": "SI-00329",
+   "name": "Kimberley McIllwain",
+   "role": "Administrator",
+   "role_kind": "Administrator",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "AHCA, spelled 'McLllwain'",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=512630 (AHCA ASC lic 1561, LICENSED)",
+    "data.cms.gov – Provider of Services file (iQIES), July 2026: ASC certified 2026-01-21",
+    "npiregistry.cms.hhs.gov (NPI 1063131712 – Cardiovascular Surgical Institute of NW Florida LLC; NPI 1609801257 – Econfina Cardiology Group PA)"
+   ]
+  },
+  {
+   "id": "RC-ca7442e8",
+   "account_id": "SA-00390",
+   "site_id": "SI-00329",
+   "name": "Dr. Amir Haghighat",
+   "role": "CEO, Econfina Cardiology Group",
+   "role_kind": "Owner / physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "AHCA board officer",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=512630 (AHCA ASC lic 1561, LICENSED)",
+    "data.cms.gov – Provider of Services file (iQIES), July 2026: ASC certified 2026-01-21",
+    "npiregistry.cms.hhs.gov (NPI 1063131712 – Cardiovascular Surgical Institute of NW Florida LLC; NPI 1609801257 – Econfina Cardiology Group PA)"
+   ]
+  },
+  {
+   "id": "RC-982d3614",
+   "account_id": "SA-00390",
+   "site_id": "SI-00329",
+   "name": "Dr. Samir Patel",
+   "role": "board officer",
+   "role_kind": "Physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=512630 (AHCA ASC lic 1561, LICENSED)",
+    "data.cms.gov – Provider of Services file (iQIES), July 2026: ASC certified 2026-01-21",
+    "npiregistry.cms.hhs.gov (NPI 1063131712 – Cardiovascular Surgical Institute of NW Florida LLC; NPI 1609801257 – Econfina Cardiology Group PA)"
+   ]
+  },
+  {
+   "id": "RC-d6b43b56",
+   "account_id": "SA-00390",
+   "site_id": "SI-00329",
+   "name": "Charles Tomlinson Kline IV",
+   "role": "CFO",
+   "role_kind": "Finance",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "AHCA",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=512630 (AHCA ASC lic 1561, LICENSED)",
+    "data.cms.gov – Provider of Services file (iQIES), July 2026: ASC certified 2026-01-21",
+    "npiregistry.cms.hhs.gov (NPI 1063131712 – Cardiovascular Surgical Institute of NW Florida LLC; NPI 1609801257 – Econfina Cardiology Group PA)"
+   ]
+  },
+  {
+   "id": "RC-b01ef66c",
+   "account_id": "SA-00392",
+   "site_id": "SI-00330",
+   "name": "Dr. Frederick W. Shuler, MD",
+   "role": "Vascular Surgeon",
+   "role_kind": "Physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "board-certified, phlebology",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1821129313 – Vascular Associates LLC; NPI 1215919220 – Frederick Shuler MD)",
+    "npiregistry.cms.hhs.gov (North Florida Surgeons, PA – 41 site NPIs, e.g. 1063210342, 1770327405, 1417755794)",
+    "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPIs 1215919220, 1457710949, 1356300834)"
+   ]
+  },
+  {
+   "id": "RC-e3efab26",
+   "account_id": "SA-00392",
+   "site_id": "SI-00330",
+   "name": "Kathryn Anderson",
+   "role": "Practice Administrator",
+   "role_kind": "Administrator",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "NPI authorized official, 2016",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1821129313 – Vascular Associates LLC; NPI 1215919220 – Frederick Shuler MD)",
+    "npiregistry.cms.hhs.gov (North Florida Surgeons, PA – 41 site NPIs, e.g. 1063210342, 1770327405, 1417755794)",
+    "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPIs 1215919220, 1457710949, 1356300834)"
+   ]
+  },
+  {
+   "id": "RC-d18f0481",
+   "account_id": "SA-01129",
+   "site_id": "SI-01179",
+   "name": "Dr. Ashish K. Gupta, MD, FACS, RVT",
+   "role": "Physician/Owner (NPI authorized official), Vascular & Endovascular Surgeon",
+   "role_kind": "Owner / physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1699109181 – Southern Vascular of Panama City PLLC; NPI 1942390729 – Ashish Gupta MD)",
+    "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1942390729, POS = office)",
+    "data.cms.gov – Revalidation Reassignment List, Dec 2026 (Gupta → Southern Vascular of Panama City PLLC, 1 member)"
+   ]
+  },
+  {
+   "id": "RC-8e4a4b4f",
+   "account_id": "SA-00393",
+   "site_id": "SI-00331",
+   "name": "Dr. Ahmed A. Farag, MD",
+   "role": "CMO (NPI official), Vascular & Interventional Radiologist",
+   "role_kind": "Physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "",
+   "sources": [
+    "npiregistry.cms.hhs.gov (NPI 1700640802 – Advanced Vascular Institute LLC, updated 3/2025; NPI 1659722361 – Ahmed Farag MD)",
+    "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1659722361, 37242 POS = office)",
+    "data.cms.gov – Revalidation Reassignment List, Dec 2026 (Farag: 12 group associations)"
+   ]
+  },
+  {
+   "id": "RC-f75dbfe3",
+   "account_id": "SA-01130",
+   "site_id": "SI-01180",
+   "name": "Amanda R. Brown",
+   "role": "Administrator and 14% owner",
+   "role_kind": "Owner / physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "AHCA",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=165597 (AHCA ASC lic 1222)",
+    "data.cms.gov – Provider of Services file (iQIES), July 2026 (active ASC)",
+    "npiregistry.cms.hhs.gov (NPI 1174503080 – The Surgical Center for Excellence LLLP)"
+   ]
+  },
+  {
+   "id": "RC-0e16eb9b",
+   "account_id": "SA-01130",
+   "site_id": "SI-01180",
+   "name": "Andrew D. McAllister",
+   "role": "CFO and 14% owner",
+   "role_kind": "Owner / physician",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "AHCA",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=165597 (AHCA ASC lic 1222)",
+    "data.cms.gov – Provider of Services file (iQIES), July 2026 (active ASC)",
+    "npiregistry.cms.hhs.gov (NPI 1174503080 – The Surgical Center for Excellence LLLP)"
+   ]
+  },
+  {
+   "id": "RC-e88bfe5a",
+   "account_id": "SA-01131",
+   "site_id": "SI-01181",
+   "name": "Michael P. Madewell",
+   "role": "Administrator",
+   "role_kind": "Administrator",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "AHCA/NPI",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=153418 (AHCA ASC lic 1178)",
+    "data.cms.gov – Provider of Services file (iQIES), July 2026",
+    "npiregistry.cms.hhs.gov (NPI 1023088473)"
+   ]
+  },
+  {
+   "id": "RC-41baa1c2",
+   "account_id": "SA-01131",
+   "site_id": "SI-01181",
+   "name": "Andrew Sparks",
+   "role": "CFO",
+   "role_kind": "Finance",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "AHCA",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=153418 (AHCA ASC lic 1178)",
+    "data.cms.gov – Provider of Services file (iQIES), July 2026",
+    "npiregistry.cms.hhs.gov (NPI 1023088473)"
+   ]
+  },
+  {
+   "id": "RC-88cccfdd",
+   "account_id": "SA-01132",
+   "site_id": "SI-01182",
+   "name": "Ron Samuelian",
+   "role": "Administrator/CFO",
+   "role_kind": "Administrator",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "AHCA, NPI official",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5533 (AHCA ASC lic 745)",
+    "data.cms.gov – Provider of Services file (iQIES), July 2026",
+    "npiregistry.cms.hhs.gov (NPI 1992701049)"
+   ]
+  },
+  {
+   "id": "RC-089f3fe4",
+   "account_id": "SA-01133",
+   "site_id": "SI-01183",
+   "name": "Kellee Manning",
+   "role": "Administrator/CFO",
+   "role_kind": "Administrator",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "AHCA",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5501 (AHCA ASC lic 952)",
+    "data.cms.gov – Provider of Services file (iQIES), July 2026"
+   ]
+  },
+  {
+   "id": "RC-2539fb17",
+   "account_id": "SA-01134",
+   "site_id": "SI-01184",
+   "name": "Nancy Scott",
+   "role": "Administrator/CFO",
+   "role_kind": "Administrator",
+   "phone": "",
+   "email": "",
+   "source": "research",
+   "verified": false,
+   "source_note": "AHCA",
+   "sources": [
+    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5417 (AHCA ASC lic 1099)",
+    "data.cms.gov – Provider of Services file (iQIES), July 2026"
+   ]
+  },
+  {
    "id": "RC-a993a19c",
    "account_id": "SA-00384",
    "site_id": "SI-00323",
@@ -100771,96 +103588,6 @@
     "npiregistry.cms.hhs.gov (NPI 1083699276) – Layne Yonehiro MD",
     "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1083699276)",
     "doctor.webmd.com/practice/legs-by-layne-e486d4c7-4703-e211-a42b-001f29e3eb44"
-   ]
-  },
-  {
-   "id": "RC-b192fbd3",
-   "account_id": "SA-00390",
-   "site_id": "SI-00329",
-   "name": "Kimberley McIllwain",
-   "role": "Administrator",
-   "role_kind": "Administrator",
-   "phone": "",
-   "email": "",
-   "source": "research",
-   "verified": false,
-   "source_note": "AHCA/NPI",
-   "sources": [
-    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=512630 (AHCA ASC lic 1561, LICENSED)",
-    "npiregistry.cms.hhs.gov (NPI 1063131712) – Cardiovascular Surgical Institute of NW Florida LLC",
-    "npiregistry.cms.hhs.gov (NPI 1609801257) – Econfina Cardiology Group PA"
-   ]
-  },
-  {
-   "id": "RC-ca7442e8",
-   "account_id": "SA-00390",
-   "site_id": "SI-00329",
-   "name": "Dr. Amir Haghighat",
-   "role": "CEO, Econfina Cardiology Group",
-   "role_kind": "Owner / physician",
-   "phone": "",
-   "email": "",
-   "source": "research",
-   "verified": false,
-   "source_note": "AHCA officer",
-   "sources": [
-    "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=512630 (AHCA ASC lic 1561, LICENSED)",
-    "npiregistry.cms.hhs.gov (NPI 1063131712) – Cardiovascular Surgical Institute of NW Florida LLC",
-    "npiregistry.cms.hhs.gov (NPI 1609801257) – Econfina Cardiology Group PA"
-   ]
-  },
-  {
-   "id": "RC-5e370bcf",
-   "account_id": "SA-00392",
-   "site_id": "SI-00330",
-   "name": "Dr. Frederick Shuler, MD",
-   "role": "Vascular Surgeon",
-   "role_kind": "Physician",
-   "phone": "",
-   "email": "",
-   "source": "research",
-   "verified": false,
-   "source_note": "",
-   "sources": [
-    "npiregistry.cms.hhs.gov (NPI 1821129313) – Vascular Associates LLC",
-    "npiregistry.cms.hhs.gov (NPI 1215919220) – Frederick Shuler MD",
-    "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPIs 1215919220, 1457710949)"
-   ]
-  },
-  {
-   "id": "RC-e3efab26",
-   "account_id": "SA-00392",
-   "site_id": "SI-00330",
-   "name": "Kathryn Anderson",
-   "role": "Practice Administrator",
-   "role_kind": "Administrator",
-   "phone": "",
-   "email": "",
-   "source": "research",
-   "verified": false,
-   "source_note": "NPI official",
-   "sources": [
-    "npiregistry.cms.hhs.gov (NPI 1821129313) – Vascular Associates LLC",
-    "npiregistry.cms.hhs.gov (NPI 1215919220) – Frederick Shuler MD",
-    "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPIs 1215919220, 1457710949)"
-   ]
-  },
-  {
-   "id": "RC-e7e81c9f",
-   "account_id": "SA-00393",
-   "site_id": "SI-00331",
-   "name": "Dr. Ahmed Farag",
-   "role": "CMO",
-   "role_kind": "Physician",
-   "phone": "",
-   "email": "",
-   "source": "research",
-   "verified": false,
-   "source_note": "NPI official",
-   "sources": [
-    "npiregistry.cms.hhs.gov (NPI 1700640802) – Advanced Vascular Institute LLC",
-    "npiregistry.cms.hhs.gov (NPI 1659722361) – Ahmed Farag MD",
-    "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1659722361, 37242 POS=O)"
    ]
   },
   {
@@ -114238,6 +116965,156 @@
   },
   {
    "kind": "website_missing",
+   "site_id": "SI-01161",
+   "detail": "None found",
+   "id": "DQ-7b6676d3c7"
+  },
+  {
+   "kind": "verify",
+   "site_id": "SI-01161",
+   "detail": "notes: …vs thoracic); one lists a second office at 2595 Harbor Blvd Ste 102 (verify).",
+   "id": "DQ-8563448d35"
+  },
+  {
+   "kind": "website_missing",
+   "site_id": "SI-01162",
+   "detail": "None found",
+   "id": "DQ-0738330b11"
+  },
+  {
+   "kind": "verify",
+   "site_id": "SI-01162",
+   "detail": "address: …Unit 4, Port Charlotte, FL 33952 (one listing gives 2484 Caring Way – verify)",
+   "id": "DQ-20d4b5f810"
+  },
+  {
+   "kind": "website_missing",
+   "site_id": "SI-01163",
+   "detail": "None found",
+   "id": "DQ-2740b65723"
+  },
+  {
+   "kind": "website_missing",
+   "site_id": "SI-01164",
+   "detail": "None found",
+   "id": "DQ-9c06b11afe"
+  },
+  {
+   "kind": "verify",
+   "site_id": "SI-01165",
+   "detail": "specialties: …ailure; ASC case mix not public (likely cardiac/vascular procedures – verify)",
+   "id": "DQ-a3004dae6c"
+  },
+  {
+   "kind": "website_missing",
+   "site_id": "SI-01166",
+   "detail": "None found",
+   "id": "DQ-105803cf59"
+  },
+  {
+   "kind": "verify",
+   "site_id": "SI-01166",
+   "detail": "type: Endovascular / limb-salvage cardiology practice (new FL entity) – verify setting",
+   "id": "DQ-301f18b30e"
+  },
+  {
+   "kind": "verify",
+   "site_id": "SI-01166",
+   "detail": "address: …e, Punta Gorda, FL 33950 (Center for Health of Charlotte's address) – verify",
+   "id": "DQ-bee3e4624d"
+  },
+  {
+   "kind": "status_uncertain",
+   "site_id": "SI-01166",
+   "detail": "notes: …ascular Centers for Amputation Prevention (Grand Rapids, MI): verify; STATUS UNCERTAIN as a local lab.",
+   "id": "DQ-5e0348be20"
+  },
+  {
+   "kind": "website_missing",
+   "site_id": "SI-01167",
+   "detail": "None found",
+   "id": "DQ-b7d931f3c6"
+  },
+  {
+   "kind": "website_missing",
+   "site_id": "SI-01168",
+   "detail": "None found",
+   "id": "DQ-f09f2986ce"
+  },
+  {
+   "kind": "verify",
+   "site_id": "SI-01168",
+   "detail": "address: 2525 Harbor Blvd, Port Charlotte, FL 33952 (suite not confirmed – verify)",
+   "id": "DQ-8e6bf9f1d5"
+  },
+  {
+   "kind": "verify",
+   "site_id": "SI-01168",
+   "detail": "phone: Not confirmed – verify via directory or NPI record",
+   "id": "DQ-f3ac78b3fb"
+  },
+  {
+   "kind": "website_missing",
+   "site_id": "SI-01169",
+   "detail": "None found",
+   "id": "DQ-ff55f68dfd"
+  },
+  {
+   "kind": "website_missing",
+   "site_id": "SI-01170",
+   "detail": "None found",
+   "id": "DQ-f75c98a995"
+  },
+  {
+   "kind": "verify",
+   "site_id": "SI-01170",
+   "detail": "address: …s); NPI gives 1620 Tamiami Trl, Suite 300, Port Charlotte, FL 33948 – verify",
+   "id": "DQ-aa88a41e07"
+  },
+  {
+   "kind": "website_missing",
+   "site_id": "SI-01171",
+   "detail": "None found",
+   "id": "DQ-e3a2d3f11f"
+  },
+  {
+   "kind": "verify",
+   "site_id": "SI-01171",
+   "detail": "type: Cardiology practice – independence to verify",
+   "id": "DQ-617c5a6a1d"
+  },
+  {
+   "kind": "website_missing",
+   "site_id": "SI-01172",
+   "detail": "None found",
+   "id": "DQ-85422fca1e"
+  },
+  {
+   "kind": "verify",
+   "site_id": "SI-01172",
+   "detail": "notes: …(2961 Placida Rd Ste 5, Englewood 34224, (941) 280-0499) in 2025 – a possible second small lead. Dr. Pressman also reassigns to Lee Health and Adve…",
+   "id": "DQ-caa861986b"
+  },
+  {
+   "kind": "verify",
+   "site_id": "SI-01173",
+   "detail": "type: Independent single-owner ASC (dermatologic / plastic surgery – verify)",
+   "id": "DQ-8fe643b868"
+  },
+  {
+   "kind": "chain_unmapped",
+   "site_id": "SI-01177",
+   "detail": "Millennium Physician Group / Mosaic Health",
+   "id": "DQ-5c28a543e0"
+  },
+  {
+   "kind": "verify",
+   "site_id": "SI-01178",
+   "detail": "address: …gs Hwy, Port Charlotte, FL 33980 (one listing gives 2484 Caring Way – verify)",
+   "id": "DQ-f98cb55f6d"
+  },
+  {
+   "kind": "website_missing",
    "site_id": "SI-00096",
    "detail": "Not confirmed (practice site could not be reached from this session) – verify",
    "id": "DQ-81cd8d0b68"
@@ -117027,6 +119904,84 @@
    "id": "DQ-adf388f210"
   },
   {
+   "kind": "chain_unmapped",
+   "site_id": "SI-00330",
+   "detail": "North Florida Surgeons, PA",
+   "id": "DQ-9a7fd9100d"
+  },
+  {
+   "kind": "website_missing",
+   "site_id": "SI-00330",
+   "detail": "None found",
+   "id": "DQ-c1523574e0"
+  },
+  {
+   "kind": "verify",
+   "site_id": "SI-00330",
+   "detail": "notes: …cred Heart. The Vascular Associates LLC NPI was last updated in 2016: verify the current trading name.",
+   "id": "DQ-4e558ad2a5"
+  },
+  {
+   "kind": "website_missing",
+   "site_id": "SI-01179",
+   "detail": "None found",
+   "id": "DQ-b177cb4a35"
+  },
+  {
+   "kind": "verify",
+   "site_id": "SI-01179",
+   "detail": "address: …Beach Pkwy office and Port St. Joe ('five Emerald Coast locations'); verify",
+   "id": "DQ-f4c4ad81d5"
+  },
+  {
+   "kind": "website_missing",
+   "site_id": "SI-00331",
+   "detail": "None found",
+   "id": "DQ-ec5d107c18"
+  },
+  {
+   "kind": "status_uncertain",
+   "site_id": "SI-00331",
+   "detail": "facility: Advanced Vascular Institute, LLC (Dr. Ahmed Farag) (STATUS UNCERTAIN)",
+   "id": "DQ-52a432789a"
+  },
+  {
+   "kind": "status_uncertain",
+   "site_id": "SI-00331",
+   "detail": "notes: STATUS UNCERTAIN. 2024 Medicare shows 145 office arterial embolizations (37242) by Dr.…",
+   "id": "DQ-ccd237fe88"
+  },
+  {
+   "kind": "verify",
+   "site_id": "SI-01180",
+   "detail": "notes: …d DCDS Holdings: 'Series 12' suggests a multi-ASC holding vehicle, so verify whether it is a chain. Low reported AHCA volume (688). One MapQuest l…",
+   "id": "DQ-6b3bd048b6"
+  },
+  {
+   "kind": "verify",
+   "site_id": "SI-01180",
+   "detail": "specialties: Multi-specialty (directory suggests ortho, ENT, plastics, dental; verify); 8 ORs (directory)",
+   "id": "DQ-c13058bfee"
+  },
+  {
+   "kind": "verify",
+   "site_id": "SI-01181",
+   "detail": "notes: …2/2020. SVHS is likely Ascension's Sacred Heart system as JV partner (verify). Pitch to SCA corporate.",
+   "id": "DQ-109a5e18b3"
+  },
+  {
+   "kind": "verify",
+   "site_id": "SI-01182",
+   "detail": "notes: …rties. Nationwide Northwest Holdings is likely an SCA-related entity: verify. Tier C on the 51% non-physician owner.",
+   "id": "DQ-af9f596f62"
+  },
+  {
+   "kind": "verify",
+   "site_id": "SI-01183",
+   "detail": "notes: …hich is AmSurg's head office, so the 51% owner is very likely AmSurg (verify). The website on the licence belongs to the GI practice (Digestive Di…",
+   "id": "DQ-22d0d4959b"
+  },
+  {
    "kind": "chain_unsure",
    "site_id": "SI-00323",
    "detail": "Possible JV with Azura Vascular Care (Lifeline entities) – verify",
@@ -117127,66 +120082,6 @@
    "site_id": "SI-00328",
    "detail": "notes: …addresses conflict (4800 N 9th Ave, 1717 N E St, 1619 Creighton Rd): verify the current office.",
    "id": "DQ-37675cbfd8"
-  },
-  {
-   "kind": "website_missing",
-   "site_id": "SI-00329",
-   "detail": "Not confirmed",
-   "id": "DQ-cab3178966"
-  },
-  {
-   "kind": "verify",
-   "site_id": "SI-00329",
-   "detail": "website: Not confirmed",
-   "id": "DQ-fbdbcc7408"
-  },
-  {
-   "kind": "website_missing",
-   "site_id": "SI-00330",
-   "detail": "Not confirmed",
-   "id": "DQ-89198728c9"
-  },
-  {
-   "kind": "verify",
-   "site_id": "SI-00330",
-   "detail": "website: Not confirmed",
-   "id": "DQ-46461c8632"
-  },
-  {
-   "kind": "verify",
-   "site_id": "SI-00330",
-   "detail": "notes: …Gray at the same address. Vein only. Practice NPI last updated 2016: verify still operating under this name.",
-   "id": "DQ-7d229b8395"
-  },
-  {
-   "kind": "chain_unmapped",
-   "site_id": "SI-00331",
-   "detail": "Unknown (out-of-state phone) – verify",
-   "id": "DQ-0538620073"
-  },
-  {
-   "kind": "chain_unsure",
-   "site_id": "SI-00331",
-   "detail": "Unknown (out-of-state phone) – verify",
-   "id": "DQ-2b0cbbaca8"
-  },
-  {
-   "kind": "status_uncertain",
-   "site_id": "SI-00331",
-   "detail": "facility: Advanced Vascular Institute, LLC – Bay edge (STATUS UNCERTAIN)",
-   "id": "DQ-adbc85fd00"
-  },
-  {
-   "kind": "status_uncertain",
-   "site_id": "SI-00331",
-   "detail": "notes: STATUS UNCERTAIN: 2024 Medicare shows 145 office arterial embolizations (37242) by Dr.…",
-   "id": "DQ-8641b74395"
-  },
-  {
-   "kind": "verify",
-   "site_id": "SI-00331",
-   "detail": "chain: Unknown (out-of-state phone) – verify",
-   "id": "DQ-7056352beb"
   },
   {
    "kind": "website_missing",
