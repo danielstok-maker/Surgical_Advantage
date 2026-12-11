@@ -222,25 +222,6 @@
     },
     {
       "tier": "A",
-      "facility": "Joseph Wasselle, MD – vascular surgery office",
-      "type": "Vascular surgery practice with office vascular lab",
-      "specialties": "Vascular surgery; carotid and arterial duplex, exercise arterial studies",
-      "address": "240 N Wickham Rd, Suite 311, Melbourne, FL 32935 (NPI)",
-      "phone": "(321) 752-1660 (NPI)",
-      "contact": "Dr. Joseph Wasselle, MD – Vascular / General Surgeon",
-      "notes": "2024 Medicare shows only office vascular-lab studies; interventions appear to be done at the hospital. Two NPI records (one with a Tampa practice location, 17 Davis Blvd) and an older practice location at 2222 S Harbor City Blvd (former Osler/HMA medical group, now Orlando Health). Possibly hospital-employed: STATUS UNCERTAIN – verify independence. FLAG: Orlando Health lists him as Orlando Health Medical Group Vascular Surgery - Melbourne (240 N Wickham Rd, Suite 311), so likely hospital-employed.",
-      "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1245295898)",
-        "npiregistry.cms.hhs.gov (NPI 1598260754)",
-        "data.cms.gov 2024 Medicare Physician & Other Practitioners by Provider and Service (NPI 1245295898)"
-      ],
-      "website": "www.orlandohealth.com/physician-finder/joseph-wasselle-jr-md",
-      "chain": "",
-      "status": "Not contacted",
-      "email": "Not public – call the office"
-    },
-    {
-      "tier": "A",
       "facility": "Vascular, Interventional & Vein Associates (Viva Vero Inc. – Pranay Ramdev, MD)",
       "type": "Vascular surgery office (OBL), 2 sites – Indian River edge",
       "specialties": "Office leg atherectomy, vein ablation and sclerotherapy",
@@ -266,11 +247,12 @@
       "address": "3770 7th Ter, Suite 101, Vero Beach, FL 32960",
       "phone": "(772) 567-6602 (NPI)",
       "contact": "Dr. William Beckett, MD – Owner, Vascular Surgeon (NPI authorized official)",
-      "notes": "2024 Medicare: office laser ablation (36478) and phlebectomy (37765/37766). The NPI was last updated in 2009–2010, so contact details may be old: verify. A small vein-only practice. FLAG: website none found (directory listings only) and one directory (MapQuest) shows the listing as closed; NPI data stale - verify still operating.",
+      "notes": "2024 Medicare: office laser ablation (36478) and phlebectomy (37765/37766). The NPI was last updated in 2009–2010, so contact details may be old: verify. A small vein-only practice. 2026-12-11: MapQuest marks the listing closed, but Dr. Beckett billed Medicare in 2024 at 3770 7th Ter #101 (office laser ablation plus hospital vascular surgery) and both NPIs are active; Cleveland Clinic's directory also lists him (Indian River wound centre, probably privileges). Kept; NPI contact data is from 2009, so call to confirm. Website: none found.",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1235101700)",
         "npiregistry.cms.hhs.gov (NPI 1548232333)",
-        "data.cms.gov 2024 Medicare Physician & Other Practitioners by Provider and Service (NPI 1548232333)"
+        "data.cms.gov 2024 Medicare Physician & Other Practitioners by Provider and Service (NPI 1548232333)",
+        "providers.clevelandclinic.org (William Beckett)"
       ],
       "website": "None found",
       "chain": "",

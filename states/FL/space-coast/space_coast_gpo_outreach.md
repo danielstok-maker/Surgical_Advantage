@@ -1,4 +1,4 @@
-# Space Coast, FL GPO outreach: 34 prospects
+# Space Coast, FL GPO outreach: 33 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -24,30 +24,29 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 | 8 | A | Florida Heart and Vascular Specialists, LLC (Amit Sharma, MD) | Interventional cardiology practice (new entity 2024), ASC co-owner | 3155 Suntree Blvd, Unit 102, Rockledge (Viera), FL 32955; also 915 N Courtenay Pkwy, Merritt Island, FL 32953 and 640 Classic Ct, Suite 108, Melbourne, FL | (321) 346-4501 (NPI); Merritt Island (321) 441-8749 (physician NPI) | Dr. Amit Sharma, MD – Owner, Interventional Cardiologist (NPI authorized official) |
 | 9 | A | Advanced Vascular Solutions, LLC / Advanced Surgical Associates (Hadi Shalhoub, DO) | Vascular surgery office-based lab (OBL), 2 sites | 13110 US Highway 1, Sebastian, FL 32958 (Indian River County, main); Melbourne office 1250 S Harbor City Blvd, Suite A, Melbourne, FL 32901 | (772) 581-8900 Sebastian (NPI, Medifind); Melbourne (321) 725-8919 (NPI) | Dr. Hadi Shalhoub, DO, FACOS – Owner, Vascular Surgeon; Stephanie Campion – Administrative Director (NPI authorized official) |
 | 10 | A | Vascular and Embolization Specialists, PLLC (Derek Mittleider, MD) | Interventional radiology practice (embolization / vascular) – new entity 2023 | 2300 State Road 524, Suite 106, Cocoa, FL 32926 | (321) 321-3001 (NPI) | Dr. Derek Mittleider, MD – Owner, Interventional Radiologist (NPI authorized official) |
-| 11 | A | Joseph Wasselle, MD – vascular surgery office | Vascular surgery practice with office vascular lab | 240 N Wickham Rd, Suite 311, Melbourne, FL 32935 (NPI) | (321) 752-1660 (NPI) | Dr. Joseph Wasselle, MD – Vascular / General Surgeon |
-| 12 | A | Vascular, Interventional & Vein Associates (Viva Vero Inc. – Pranay Ramdev, MD) | Vascular surgery office (OBL), 2 sites – Indian River edge | 960 37th Pl, Suite 104, Vero Beach, FL 32960; also 2215 Nebraska Ave, Suites 3-C/3-D, Fort Pierce, FL | (772) 567-8482 (NPI) | Dr. Pranay Ramdev, MD – President, Vascular Surgeon (NPI authorized official) |
-| 13 | A | Vero Vascular Surgery, PA (William Beckett, MD) | Vascular surgery office – vein procedures – Indian River edge | 3770 7th Ter, Suite 101, Vero Beach, FL 32960 | (772) 567-6602 (NPI) | Dr. William Beckett, MD – Owner, Vascular Surgeon (NPI authorized official) |
-| 14 | B | Apollo Surgery Center | Multi-specialty / GI ASC (5 ORs, 13 recovery beds) | 375 S Wickham Rd, West Melbourne, FL 32904 | (321) 726-9393 (AHCA) | Mary Rebecca Allen – Administrator (AHCA); owner Dr. Maged Farid (99%) |
-| 15 | B | Digestive and Liver Center of Melbourne | GI / endoscopy ASC | 25 E Silver Palm Ave, Melbourne, FL 32901 | (321) 725-4150 (AHCA; alt. (321) 726-9393) | Mary Rebecca Allen – Administrator (AHCA); owner Dr. Shireen F. Gadallah (99%) |
-| 16 | B | Eye Institute Surgery Center + Brevard Surgery Center (Tresvision – Rafael Trespalacios, MD) | Ophthalmic ASCs (2 licences, one owner) | Eye Institute SC: 1995 W NASA Blvd, Suite 100, Melbourne, FL 32901 (3 ORs); Brevard Surgery Center: 665 S Apollo Blvd, Melbourne, FL 32901 | Eye Institute SC (321) 450-5566; Brevard Surgery Center (321) 984-3200 (AHCA) | Dr. Rafael Trespalacios – 100% owner of both (administrator of Brevard Surgery Center); Kenneth Edward Whalen – Administrator, Eye Institute SC (AHCA) |
-| 17 | B | Atlantic Surgery & Laser Center (Atlantic Eye Consultants) | Ophthalmic ASC (2 ORs) | 8040 N Wickham Rd, Melbourne, FL 32940 | (321) 757-7276 (AHCA) | Jason Darlington – Administrator and 100% owner of record (AHCA) |
-| 18 | B | Surgery Center of Viera | Spine / orthopedic ASC (3 ORs, 11 recovery beds) | 7955 Spyglass Hill Rd, Suite B, Melbourne (Viera), FL 32940 | (321) 775-0848 (AHCA) | Dr. Ara J. Deukmedjian – Administrator and owner (AHCA) |
-| 19 | B | Advanced Surgical Care of Viera | Multi-specialty ASC (2 ORs, 8 recovery beds; licensed 5/2022) | 8240 Devereux Dr, Suite 100, Melbourne (Viera), FL 32940 | (321) 795-0497 (AHCA; alt. (321) 543-3688) | Danielle Warren – Administrator (AHCA). Physicians listed: Dr. Pasquale Reino (ortho, 9%), Dr. Alexandros Pappas (ophthalmology), Dr. Bassem Eldaif (urology), Dr. Kyle Moyles (hand surgery) |
-| 20 | B | Ambulatory Surgical Care, LLC (The Eye Clinic – Merritt Island) | Ophthalmic ASC (licence dated 3/1/2026) | 1045 N Courtenay Pkwy, Merritt Island, FL 32953 | (321) 452-4448 (AHCA); AHCA mailing line (216) 797-7500 (Ohio) | Janice Wade – Administrator (AHCA); Dr. Joseph J. Ross – officer (AHCA) |
-| 21 | B | Ophthalmology Center of Brevard, LP (ASC of Brevard) | Ophthalmic ASC (2 ORs) | 719 E New Haven Ave, Melbourne, FL 32901 (mailing 502 E New Haven Ave) | (321) 727-2020 (AHCA; alt. (321) 984-4405) | Yvonne Santiago – Administrator (AHCA) |
-| 22 | B | Live Oak Endoscopy Center | GI / endoscopy ASC – Indian River edge | 275 18th St, Vero Beach, FL 32960 | (772) 299-5005 (AHCA) | Elizabeth Hunter – Administrator (AHCA); owners Dr. Pramod Joseph (50%), South Florida Medical Associates LLC (50%); Dr. Allen Licht – officer |
-| 23 | B | Advanced Eye Surgery Center (Center for Advanced Eye Care) | Ophthalmic ASC – Indian River edge | 3500 US Highway 1, Vero Beach, FL 32960 | (772) 299-1404 (AHCA) | Dr. William J. Mallon – Administrator and 85% owner (AHCA); Drs. Alexander Blandford (10%), Derek Ohlstein (5%) |
-| 24 | B | Associates for Surgical Care (Treasure Coast Urology Center) | Urology ASC – Indian River edge | 1255 37th St, Vero Beach, FL 32960 (mailing 1986 35th Ave) | (772) 299-0033 (AHCA) | Dr. Joseph P. Crawford, MD – Administrator and 100% owner (AHCA) |
-| 25 | B | New Vision Surgical Center (New Vision Eye Center) | Ophthalmic ASC – Indian River edge | 1055 37th Pl, Vero Beach, FL 32960 | (772) 257-8700 (AHCA) | Dr. James Allen Hughes – Administrator (AHCA); physician officers Christopher Seery, David John O'Brien, Robert Marshall Reinauer, Stephen Merritt Tate |
-| 26 | B | Riverside Surgery Center (Sebastian) | ASC (2 ORs) – Indian River edge | 14410 US Highway 1, Sebastian, FL 32958 | (772) 589-8111 (AHCA) | Laurie A. Wamsley – Administrator (AHCA); owner Dr. Brett E. Steinwand (100%) |
-| 27 | B | Florida Eye Institute Surgicenter | Ophthalmic ASC – Indian River edge | 2750 Indian River Blvd, Vero Beach, FL 32960 | (772) 569-9500 (AHCA) | Victor Basile – Administrator/CFO (AHCA); owners Florida Eye Institute PA (50%), Dr. Thomas Baudo (50%) |
-| 28 | C | AmSurg centres – Brevard (Space Coast Endoscopy Center; The Surgery Center of Melbourne) | GI endoscopy ASC + ASC, AmSurg majority | Space Coast Endoscopy Center: 1974 Rockledge Blvd, Rockledge, FL 32955. The Surgery Center of Melbourne: 1401 Apollo Blvd, Melbourne, FL 32901 | Space Coast Endoscopy (321) 504-4440; Surgery Center of Melbourne (321) 725-5151 (AHCA); AmSurg Nashville (615) 240-3820 | Patricia Drake – Administrator, Space Coast Endoscopy; Lauren Moreth – Administrator, Surgery Center of Melbourne (AHCA); AmSurg corporate supply chain |
-| 29 | C | SCA Health centres – Brevard (Merritt Island Surgery Center; Melbourne Surgery Center) | Multi-specialty ASCs, SCA-managed | Merritt Island SC: 220 N Sykes Creek Pkwy, Suite 101, Merritt Island, FL 32953 (4 ORs). Melbourne SC: 95 Bulldog Blvd, Melbourne, FL 32901 (5 ORs) | Merritt Island (321) 459-0015; Melbourne (321) 729-9493 (AHCA) | Brian Joseph Rye – Administrator of both (AHCA); SCA Health corporate supply chain |
-| 30 | C | Space Coast Surgery Center (Surgery Partners) | Multi-specialty ASC (2 ORs) | 595 N Courtenay Pkwy, Merritt Island, FL 32953 | (321) 890-1800 (AHCA) | Tiffani Howell – Administrator (AHCA); Surgery Partners corporate supply chain |
-| 31 | C | USPI centres – Space Coast (Titusville Center for Surgical Excellence; Intracoastal Surgery Center; Advanced Center for Surgery – Vero Beach) | Multi-specialty ASCs, USPI-managed | Titusville: 814 S Washington Ave, Titusville, FL 32780. Intracoastal: 2200 W Eau Gallie Blvd, Suite 100, Melbourne, FL 32935. Vero: 3955 Indian River Blvd, Vero Beach, FL 32960 | Titusville (321) 567-6300; Intracoastal (321) 795-6095 (alt. (321) 610-3460); Vero (772) 213-3600 (AHCA) | Jennifer Manteufel (Titusville), John Wheeler (Intracoastal), Ronald Bierman (Vero) – Administrators (AHCA); USPI corporate supply chain |
-| 32 | C | Merritt Island Outpatient Surgery Center (Physician Partners of America) | ASC, pain/spine (2 ORs) | 450 E Merritt Island Cswy, Suite 400, Merritt Island, FL 32952 | (321) 735-6221 (AHCA); PPOA Tampa (813) 549-2134 | Stephanie Smith – Administrator (AHCA); Physician Partners of America corporate |
-| 33 | C | Upperline Healthcare – Melbourne | Podiatry / limb-salvage chain site | 1601 S Apollo Blvd, Melbourne, FL 32901 | (321) 952-1234 (NPI) | Michael King – President (NPI authorized official); corporate |
-| 34 | C | United Vein & Vascular Centers – Vero Beach | Vein / vascular chain site – Indian River edge | 3755 7th Ter, Suite 202, Vero Beach, FL 32960 (practice location on Wazni, PLLC NPI) | (800) 991-6117 (UVVC central line) | Kevin McGovern – CFO (NPI authorized official); corporate procurement, HQ Tampa |
+| 11 | A | Vascular, Interventional & Vein Associates (Viva Vero Inc. – Pranay Ramdev, MD) | Vascular surgery office (OBL), 2 sites – Indian River edge | 960 37th Pl, Suite 104, Vero Beach, FL 32960; also 2215 Nebraska Ave, Suites 3-C/3-D, Fort Pierce, FL | (772) 567-8482 (NPI) | Dr. Pranay Ramdev, MD – President, Vascular Surgeon (NPI authorized official) |
+| 12 | A | Vero Vascular Surgery, PA (William Beckett, MD) | Vascular surgery office – vein procedures – Indian River edge | 3770 7th Ter, Suite 101, Vero Beach, FL 32960 | (772) 567-6602 (NPI) | Dr. William Beckett, MD – Owner, Vascular Surgeon (NPI authorized official) |
+| 13 | B | Apollo Surgery Center | Multi-specialty / GI ASC (5 ORs, 13 recovery beds) | 375 S Wickham Rd, West Melbourne, FL 32904 | (321) 726-9393 (AHCA) | Mary Rebecca Allen – Administrator (AHCA); owner Dr. Maged Farid (99%) |
+| 14 | B | Digestive and Liver Center of Melbourne | GI / endoscopy ASC | 25 E Silver Palm Ave, Melbourne, FL 32901 | (321) 725-4150 (AHCA; alt. (321) 726-9393) | Mary Rebecca Allen – Administrator (AHCA); owner Dr. Shireen F. Gadallah (99%) |
+| 15 | B | Eye Institute Surgery Center + Brevard Surgery Center (Tresvision – Rafael Trespalacios, MD) | Ophthalmic ASCs (2 licences, one owner) | Eye Institute SC: 1995 W NASA Blvd, Suite 100, Melbourne, FL 32901 (3 ORs); Brevard Surgery Center: 665 S Apollo Blvd, Melbourne, FL 32901 | Eye Institute SC (321) 450-5566; Brevard Surgery Center (321) 984-3200 (AHCA) | Dr. Rafael Trespalacios – 100% owner of both (administrator of Brevard Surgery Center); Kenneth Edward Whalen – Administrator, Eye Institute SC (AHCA) |
+| 16 | B | Atlantic Surgery & Laser Center (Atlantic Eye Consultants) | Ophthalmic ASC (2 ORs) | 8040 N Wickham Rd, Melbourne, FL 32940 | (321) 757-7276 (AHCA) | Jason Darlington – Administrator and 100% owner of record (AHCA) |
+| 17 | B | Surgery Center of Viera | Spine / orthopedic ASC (3 ORs, 11 recovery beds) | 7955 Spyglass Hill Rd, Suite B, Melbourne (Viera), FL 32940 | (321) 775-0848 (AHCA) | Dr. Ara J. Deukmedjian – Administrator and owner (AHCA) |
+| 18 | B | Advanced Surgical Care of Viera | Multi-specialty ASC (2 ORs, 8 recovery beds; licensed 5/2022) | 8240 Devereux Dr, Suite 100, Melbourne (Viera), FL 32940 | (321) 795-0497 (AHCA; alt. (321) 543-3688) | Danielle Warren – Administrator (AHCA). Physicians listed: Dr. Pasquale Reino (ortho, 9%), Dr. Alexandros Pappas (ophthalmology), Dr. Bassem Eldaif (urology), Dr. Kyle Moyles (hand surgery) |
+| 19 | B | Ambulatory Surgical Care, LLC (The Eye Clinic – Merritt Island) | Ophthalmic ASC (licence dated 3/1/2026) | 1045 N Courtenay Pkwy, Merritt Island, FL 32953 | (321) 452-4448 (AHCA); AHCA mailing line (216) 797-7500 (Ohio) | Janice Wade – Administrator (AHCA); Dr. Joseph J. Ross – officer (AHCA) |
+| 20 | B | Ophthalmology Center of Brevard, LP (ASC of Brevard) | Ophthalmic ASC (2 ORs) | 719 E New Haven Ave, Melbourne, FL 32901 (mailing 502 E New Haven Ave) | (321) 727-2020 (AHCA; alt. (321) 984-4405) | Yvonne Santiago – Administrator (AHCA) |
+| 21 | B | Live Oak Endoscopy Center | GI / endoscopy ASC – Indian River edge | 275 18th St, Vero Beach, FL 32960 | (772) 299-5005 (AHCA) | Elizabeth Hunter – Administrator (AHCA); owners Dr. Pramod Joseph (50%), South Florida Medical Associates LLC (50%); Dr. Allen Licht – officer |
+| 22 | B | Advanced Eye Surgery Center (Center for Advanced Eye Care) | Ophthalmic ASC – Indian River edge | 3500 US Highway 1, Vero Beach, FL 32960 | (772) 299-1404 (AHCA) | Dr. William J. Mallon – Administrator and 85% owner (AHCA); Drs. Alexander Blandford (10%), Derek Ohlstein (5%) |
+| 23 | B | Associates for Surgical Care (Treasure Coast Urology Center) | Urology ASC – Indian River edge | 1255 37th St, Vero Beach, FL 32960 (mailing 1986 35th Ave) | (772) 299-0033 (AHCA) | Dr. Joseph P. Crawford, MD – Administrator and 100% owner (AHCA) |
+| 24 | B | New Vision Surgical Center (New Vision Eye Center) | Ophthalmic ASC – Indian River edge | 1055 37th Pl, Vero Beach, FL 32960 | (772) 257-8700 (AHCA) | Dr. James Allen Hughes – Administrator (AHCA); physician officers Christopher Seery, David John O'Brien, Robert Marshall Reinauer, Stephen Merritt Tate |
+| 25 | B | Riverside Surgery Center (Sebastian) | ASC (2 ORs) – Indian River edge | 14410 US Highway 1, Sebastian, FL 32958 | (772) 589-8111 (AHCA) | Laurie A. Wamsley – Administrator (AHCA); owner Dr. Brett E. Steinwand (100%) |
+| 26 | B | Florida Eye Institute Surgicenter | Ophthalmic ASC – Indian River edge | 2750 Indian River Blvd, Vero Beach, FL 32960 | (772) 569-9500 (AHCA) | Victor Basile – Administrator/CFO (AHCA); owners Florida Eye Institute PA (50%), Dr. Thomas Baudo (50%) |
+| 27 | C | AmSurg centres – Brevard (Space Coast Endoscopy Center; The Surgery Center of Melbourne) | GI endoscopy ASC + ASC, AmSurg majority | Space Coast Endoscopy Center: 1974 Rockledge Blvd, Rockledge, FL 32955. The Surgery Center of Melbourne: 1401 Apollo Blvd, Melbourne, FL 32901 | Space Coast Endoscopy (321) 504-4440; Surgery Center of Melbourne (321) 725-5151 (AHCA); AmSurg Nashville (615) 240-3820 | Patricia Drake – Administrator, Space Coast Endoscopy; Lauren Moreth – Administrator, Surgery Center of Melbourne (AHCA); AmSurg corporate supply chain |
+| 28 | C | SCA Health centres – Brevard (Merritt Island Surgery Center; Melbourne Surgery Center) | Multi-specialty ASCs, SCA-managed | Merritt Island SC: 220 N Sykes Creek Pkwy, Suite 101, Merritt Island, FL 32953 (4 ORs). Melbourne SC: 95 Bulldog Blvd, Melbourne, FL 32901 (5 ORs) | Merritt Island (321) 459-0015; Melbourne (321) 729-9493 (AHCA) | Brian Joseph Rye – Administrator of both (AHCA); SCA Health corporate supply chain |
+| 29 | C | Space Coast Surgery Center (Surgery Partners) | Multi-specialty ASC (2 ORs) | 595 N Courtenay Pkwy, Merritt Island, FL 32953 | (321) 890-1800 (AHCA) | Tiffani Howell – Administrator (AHCA); Surgery Partners corporate supply chain |
+| 30 | C | USPI centres – Space Coast (Titusville Center for Surgical Excellence; Intracoastal Surgery Center; Advanced Center for Surgery – Vero Beach) | Multi-specialty ASCs, USPI-managed | Titusville: 814 S Washington Ave, Titusville, FL 32780. Intracoastal: 2200 W Eau Gallie Blvd, Suite 100, Melbourne, FL 32935. Vero: 3955 Indian River Blvd, Vero Beach, FL 32960 | Titusville (321) 567-6300; Intracoastal (321) 795-6095 (alt. (321) 610-3460); Vero (772) 213-3600 (AHCA) | Jennifer Manteufel (Titusville), John Wheeler (Intracoastal), Ronald Bierman (Vero) – Administrators (AHCA); USPI corporate supply chain |
+| 31 | C | Merritt Island Outpatient Surgery Center (Physician Partners of America) | ASC, pain/spine (2 ORs) | 450 E Merritt Island Cswy, Suite 400, Merritt Island, FL 32952 | (321) 735-6221 (AHCA); PPOA Tampa (813) 549-2134 | Stephanie Smith – Administrator (AHCA); Physician Partners of America corporate |
+| 32 | C | Upperline Healthcare – Melbourne | Podiatry / limb-salvage chain site | 1601 S Apollo Blvd, Melbourne, FL 32901 | (321) 952-1234 (NPI) | Michael King – President (NPI authorized official); corporate |
+| 33 | C | United Vein & Vascular Centers – Vero Beach | Vein / vascular chain site – Indian River edge | 3755 7th Ter, Suite 202, Vero Beach, FL 32960 (practice location on Wazni, PLLC NPI) | (800) 991-6117 (UVVC central line) | Kevin McGovern – CFO (NPI authorized official); corporate procurement, HQ Tampa |
 
 ## Facility details
 
@@ -194,21 +193,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 
 ---
 
-### 11. Joseph Wasselle, MD – vascular surgery office
-
-- **Tier:** A – Independent vascular / IR / OBL (best fit)
-- **Address:** 240 N Wickham Rd, Suite 311, Melbourne, FL 32935 (NPI)
-- **Phone:** (321) 752-1660 (NPI)
-- **Website:** www.orlandohealth.com/physician-finder/joseph-wasselle-jr-md
-- **Contact:** Dr. Joseph Wasselle, MD – Vascular / General Surgeon
-- **Email:** Not public – call the office
-- **Specialties:** Vascular surgery; carotid and arterial duplex, exercise arterial studies
-- **Notes:** 2024 Medicare shows only office vascular-lab studies; interventions appear to be done at the hospital. Two NPI records (one with a Tampa practice location, 17 Davis Blvd) and an older practice location at 2222 S Harbor City Blvd (former Osler/HMA medical group, now Orlando Health). Possibly hospital-employed: STATUS UNCERTAIN – verify independence. FLAG: Orlando Health lists him as Orlando Health Medical Group Vascular Surgery - Melbourne (240 N Wickham Rd, Suite 311), so likely hospital-employed.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1245295898); npiregistry.cms.hhs.gov (NPI 1598260754); data.cms.gov 2024 Medicare Physician & Other Practitioners by Provider and Service (NPI 1245295898)
-
----
-
-### 12. Vascular, Interventional & Vein Associates (Viva Vero Inc. – Pranay Ramdev, MD)
+### 11. Vascular, Interventional & Vein Associates (Viva Vero Inc. – Pranay Ramdev, MD)
 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 960 37th Pl, Suite 104, Vero Beach, FL 32960; also 2215 Nebraska Ave, Suites 3-C/3-D, Fort Pierce, FL
@@ -222,7 +207,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 
 ---
 
-### 13. Vero Vascular Surgery, PA (William Beckett, MD)
+### 12. Vero Vascular Surgery, PA (William Beckett, MD)
 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 3770 7th Ter, Suite 101, Vero Beach, FL 32960
@@ -231,12 +216,12 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 - **Contact:** Dr. William Beckett, MD – Owner, Vascular Surgeon (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Office laser vein ablation, phlebectomy
-- **Notes:** 2024 Medicare: office laser ablation (36478) and phlebectomy (37765/37766). The NPI was last updated in 2009–2010, so contact details may be old: verify. A small vein-only practice. FLAG: website none found (directory listings only) and one directory (MapQuest) shows the listing as closed; NPI data stale - verify still operating.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1235101700); npiregistry.cms.hhs.gov (NPI 1548232333); data.cms.gov 2024 Medicare Physician & Other Practitioners by Provider and Service (NPI 1548232333)
+- **Notes:** 2024 Medicare: office laser ablation (36478) and phlebectomy (37765/37766). The NPI was last updated in 2009–2010, so contact details may be old: verify. A small vein-only practice. 2026-12-11: MapQuest marks the listing closed, but Dr. Beckett billed Medicare in 2024 at 3770 7th Ter #101 (office laser ablation plus hospital vascular surgery) and both NPIs are active; Cleveland Clinic's directory also lists him (Indian River wound centre, probably privileges). Kept; NPI contact data is from 2009, so call to confirm. Website: none found.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1235101700); npiregistry.cms.hhs.gov (NPI 1548232333); data.cms.gov 2024 Medicare Physician & Other Practitioners by Provider and Service (NPI 1548232333); providers.clevelandclinic.org (William Beckett)
 
 ---
 
-### 14. Apollo Surgery Center
+### 13. Apollo Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 375 S Wickham Rd, West Melbourne, FL 32904
@@ -250,7 +235,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 
 ---
 
-### 15. Digestive and Liver Center of Melbourne
+### 14. Digestive and Liver Center of Melbourne
 
 - **Tier:** B – Independent ASC
 - **Address:** 25 E Silver Palm Ave, Melbourne, FL 32901
@@ -264,7 +249,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 
 ---
 
-### 16. Eye Institute Surgery Center + Brevard Surgery Center (Tresvision – Rafael Trespalacios, MD)
+### 15. Eye Institute Surgery Center + Brevard Surgery Center (Tresvision – Rafael Trespalacios, MD)
 
 - **Tier:** B – Independent ASC
 - **Address:** Eye Institute SC: 1995 W NASA Blvd, Suite 100, Melbourne, FL 32901 (3 ORs); Brevard Surgery Center: 665 S Apollo Blvd, Melbourne, FL 32901
@@ -278,7 +263,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 
 ---
 
-### 17. Atlantic Surgery & Laser Center (Atlantic Eye Consultants)
+### 16. Atlantic Surgery & Laser Center (Atlantic Eye Consultants)
 
 - **Tier:** B – Independent ASC
 - **Address:** 8040 N Wickham Rd, Melbourne, FL 32940
@@ -292,7 +277,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 
 ---
 
-### 18. Surgery Center of Viera
+### 17. Surgery Center of Viera
 
 - **Tier:** B – Independent ASC
 - **Address:** 7955 Spyglass Hill Rd, Suite B, Melbourne (Viera), FL 32940
@@ -307,7 +292,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 
 ---
 
-### 19. Advanced Surgical Care of Viera
+### 18. Advanced Surgical Care of Viera
 
 - **Tier:** B – Independent ASC
 - **Address:** 8240 Devereux Dr, Suite 100, Melbourne (Viera), FL 32940
@@ -321,7 +306,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 
 ---
 
-### 20. Ambulatory Surgical Care, LLC (The Eye Clinic – Merritt Island)
+### 19. Ambulatory Surgical Care, LLC (The Eye Clinic – Merritt Island)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1045 N Courtenay Pkwy, Merritt Island, FL 32953
@@ -335,7 +320,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 
 ---
 
-### 21. Ophthalmology Center of Brevard, LP (ASC of Brevard)
+### 20. Ophthalmology Center of Brevard, LP (ASC of Brevard)
 
 - **Tier:** B – Independent ASC
 - **Address:** 719 E New Haven Ave, Melbourne, FL 32901 (mailing 502 E New Haven Ave)
@@ -350,7 +335,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 
 ---
 
-### 22. Live Oak Endoscopy Center
+### 21. Live Oak Endoscopy Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 275 18th St, Vero Beach, FL 32960
@@ -364,7 +349,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 
 ---
 
-### 23. Advanced Eye Surgery Center (Center for Advanced Eye Care)
+### 22. Advanced Eye Surgery Center (Center for Advanced Eye Care)
 
 - **Tier:** B – Independent ASC
 - **Address:** 3500 US Highway 1, Vero Beach, FL 32960
@@ -378,7 +363,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 
 ---
 
-### 24. Associates for Surgical Care (Treasure Coast Urology Center)
+### 23. Associates for Surgical Care (Treasure Coast Urology Center)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1255 37th St, Vero Beach, FL 32960 (mailing 1986 35th Ave)
@@ -392,7 +377,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 
 ---
 
-### 25. New Vision Surgical Center (New Vision Eye Center)
+### 24. New Vision Surgical Center (New Vision Eye Center)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1055 37th Pl, Vero Beach, FL 32960
@@ -406,7 +391,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 
 ---
 
-### 26. Riverside Surgery Center (Sebastian)
+### 25. Riverside Surgery Center (Sebastian)
 
 - **Tier:** B – Independent ASC
 - **Address:** 14410 US Highway 1, Sebastian, FL 32958
@@ -420,7 +405,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 
 ---
 
-### 27. Florida Eye Institute Surgicenter
+### 26. Florida Eye Institute Surgicenter
 
 - **Tier:** B – Independent ASC
 - **Address:** 2750 Indian River Blvd, Vero Beach, FL 32960
@@ -434,7 +419,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 
 ---
 
-### 28. AmSurg centres – Brevard (Space Coast Endoscopy Center; The Surgery Center of Melbourne)
+### 27. AmSurg centres – Brevard (Space Coast Endoscopy Center; The Surgery Center of Melbourne)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Space Coast Endoscopy Center: 1974 Rockledge Blvd, Rockledge, FL 32955. The Surgery Center of Melbourne: 1401 Apollo Blvd, Melbourne, FL 32901
@@ -449,7 +434,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 
 ---
 
-### 29. SCA Health centres – Brevard (Merritt Island Surgery Center; Melbourne Surgery Center)
+### 28. SCA Health centres – Brevard (Merritt Island Surgery Center; Melbourne Surgery Center)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Merritt Island SC: 220 N Sykes Creek Pkwy, Suite 101, Merritt Island, FL 32953 (4 ORs). Melbourne SC: 95 Bulldog Blvd, Melbourne, FL 32901 (5 ORs)
@@ -464,7 +449,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 
 ---
 
-### 30. Space Coast Surgery Center (Surgery Partners)
+### 29. Space Coast Surgery Center (Surgery Partners)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 595 N Courtenay Pkwy, Merritt Island, FL 32953
@@ -479,7 +464,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 
 ---
 
-### 31. USPI centres – Space Coast (Titusville Center for Surgical Excellence; Intracoastal Surgery Center; Advanced Center for Surgery – Vero Beach)
+### 30. USPI centres – Space Coast (Titusville Center for Surgical Excellence; Intracoastal Surgery Center; Advanced Center for Surgery – Vero Beach)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Titusville: 814 S Washington Ave, Titusville, FL 32780. Intracoastal: 2200 W Eau Gallie Blvd, Suite 100, Melbourne, FL 32935. Vero: 3955 Indian River Blvd, Vero Beach, FL 32960
@@ -494,7 +479,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 
 ---
 
-### 32. Merritt Island Outpatient Surgery Center (Physician Partners of America)
+### 31. Merritt Island Outpatient Surgery Center (Physician Partners of America)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 450 E Merritt Island Cswy, Suite 400, Merritt Island, FL 32952
@@ -509,7 +494,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 
 ---
 
-### 33. Upperline Healthcare – Melbourne
+### 32. Upperline Healthcare – Melbourne
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1601 S Apollo Blvd, Melbourne, FL 32901
@@ -524,7 +509,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 
 ---
 
-### 34. United Vein & Vascular Centers – Vero Beach
+### 33. United Vein & Vascular Centers – Vero Beach
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 3755 7th Ter, Suite 202, Vero Beach, FL 32960 (practice location on Wazni, PLLC NPI)

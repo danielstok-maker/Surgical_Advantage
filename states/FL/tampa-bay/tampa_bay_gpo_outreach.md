@@ -133,7 +133,7 @@ Covers Hillsborough, Pinellas and Pasco (Manatee/Sarasota not needed). The ASC u
 - **Contact:** Jade Duncanson – Practice Administrator (NPI authorized official). Vascular surgeons: Dr. Brett Almond, Dr. Paul Collins, Dr. Mark Conant, Dr. Chun Yang, Dr. Benjamin Szpila
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Endovascular treatment of arterial blockages and aneurysms, aortic disease; also GI cancer and bariatric surgery
-- **Notes:** Independent LLC per NPI, but its surgeons have HCA Florida physician profiles: confirm it is not HCA-employed before pitching. Whether it has an office-based lab is not confirmed. Website: none found; a WellMed (Optum) directory lists the practice, so check for an Optum/WellMed tie.
+- **Notes:** Independent LLC per NPI, but its surgeons have HCA Florida physician profiles: confirm it is not HCA-employed before pitching. Whether it has an office-based lab is not confirmed. Website: none found; a WellMed (Optum) directory lists the practice, so check for an Optum/WellMed tie. (2026-12-11: a WellMed/Optum directory listing is an insurance-network listing, not ownership; tier unchanged.)
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1457348237); doctor.webmd.com/practice/bay-surgical-specialists-ccd7a3c8-4703-e211-a42b-001f29e3eb44; hcafloridahealthcare.com/physicians/profile/Dr-Brett-A-Almond-MD
 
 ---
@@ -175,7 +175,7 @@ Covers Hillsborough, Pinellas and Pasco (Manatee/Sarasota not needed). The ASC u
 - **Contact:** Dr. Sunil Gupta, MD, FACC – Partner (NPI authorized official), Interventional Cardiologist; also Dr. Ketul Chauhan, Dr. Vikas Soma (2016 article)
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Coronary and peripheral angioplasty and stenting, devices
-- **Notes:** Physician-owned. NPI shows a sister ASC, Premier Heart Surgery Center LLC (1470 N Florida Ave Ste 120, Lakeland; Polk County, outside this area). Pitch one agreement for both. Website: none found; a WellMed (Optum) directory lists it, and one listing gives a Wesley Chapel office at 27424 Cashford Cir (verify).
+- **Notes:** Physician-owned. NPI shows a sister ASC, Premier Heart Surgery Center LLC (1470 N Florida Ave Ste 120, Lakeland; Polk County, outside this area). Pitch one agreement for both. Website: none found; a WellMed (Optum) directory lists it, and one listing gives a Wesley Chapel office at 27424 Cashford Cir (verify). (2026-12-11: a WellMed/Optum directory listing is an insurance-network listing, not ownership; tier unchanged.)
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1417060229); npiregistry.cms.hhs.gov (NPI 1497565972) – Premier Heart Surgery Center (Lakeland); doctor.webmd.com/practice/premier-heart-and-vascular-center-ae8b9dc7-4703-e211-a42b-001f29e3eb44; neighborhoodnewsonline.net/premier-heart-vascular-center-choose-a-cardiologist-with-heart-to-care-for-yours/
 
 ---
@@ -217,7 +217,7 @@ Covers Hillsborough, Pinellas and Pasco (Manatee/Sarasota not needed). The ASC u
 - **Contact:** Practice administrator (not public)
 - **Email:** Not public – call office
 - **Specialties:** Vein care, cardiology
-- **Notes:** Lead came from a vein-center accreditation list (source no longer cited). No matching NPI organisation found under this exact name. Verify address, phone and independence before outreach. Website: none found. optum.com lists several 'Tampa Cardiovascular Associate' facilities and WellMed lists this office: possible Optum/WellMed affiliation, verify before outreach (tier unchanged). NPI legal name Vasco M Marques MD PA.
+- **Notes:** Lead came from a vein-center accreditation list (source no longer cited). No matching NPI organisation found under this exact name. Verify address, phone and independence before outreach. Website: none found. optum.com lists several 'Tampa Cardiovascular Associate' facilities and WellMed lists this office: these look like insurance-network listings rather than ownership (checked 2026-12-11); tier A kept, but verify independence along with the address. NPI legal name Vasco M Marques MD PA.
 - **Sources:** doctor.webmd.com/practice/tampa-cardiovascular-associates-d78fe6c7-4703-e211-a42b-001f29e3eb44; optum.com/en/care/facilities/fl/tampa-cardiovascular-associate-12025_18879.html
 
 ---

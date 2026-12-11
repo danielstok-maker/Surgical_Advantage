@@ -47,7 +47,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 | 31 | C | Surgery Partners centres – Laser and Outpatient Surgery Center (NovaMed, Gainesville); Advanced Surgery Center at Brownwood (The Villages) | Chain ASCs | Laser & Outpatient SC, 6925 NW 11th Pl, Gainesville 32605; Advanced SC at Brownwood, 2955 Brownwood Blvd, Suite 208, The Villages 32163 | (352) 331-1590; (352) 775-1734 | Corporate supply chain (Surgery Partners); administrators Kristin A. Herfurth, Alden Joseph Morange III (AHCA) |
 | 32 | C | Santa Fe Surgery Center (Center for Sight / US Eye) | Ophthalmic ASC – PE platform | 8564 County Road 466, Suite 101, Lady Lake (The Villages), FL 32162 | (352) 561-4950 | David W. Shoemaker – Administrator (AHCA); corporate procurement at Center for Sight Management LLC (University Park, FL) |
 | 33 | C | NSCOA The Villages (Prospira PainCare) | Pain-management ASC chain | 13945 N US Hwy 441, The Villages, FL 32159 | (352) 561-2900 | Windy Bowen-Horn – Administrator (AHCA); corporate Delray Beach (561) 241-9300 |
-| 34 | C | The Surgery Center of The Villages – STATUS/OWNER UNCERTAIN | Multispecialty ASC – corporate holding owner | 17560 SE 109th Ter Rd, Summerfield, FL 34491 (mailing 17560 US Hwy 441, Mount Dora) | (352) 735-2020 | Stephanie McKee – Administrator (AHCA); George Neal – President (NPI) |
+| 34 | C | The Surgery Center of The Villages (EyeCare Partners) | Multispecialty ASC – corporate holding owner | 17560 SE 109th Ter Rd, Summerfield, FL 34491 (mailing 17560 US Hwy 441, Mount Dora) | (352) 735-2020 | Stephanie McKee – Administrator (AHCA); George Neal – President (NPI) |
 | 35 | C | USA Vein Clinics / USA Vascular Centers – Lady Lake (USA Clinics Group) | Vein/vascular chain clinic | 13940 N US Hwy 441, Suite 500/500A, Lady Lake, FL 32159 | (352) 218-8638 | Corporate procurement (USA Clinics Group); Yan Katsnelson – Owner (NPI) |
 | 36 | C | Metro Vein Centers – Lady Lake (MVC FL) – verify | Vein chain clinic | 8550 NE 138th Ln, Suite 2000D, Lady Lake, FL 32159 | (866) 607-2308 (NPI – verify) | Corporate procurement; Matt Kirk – Authorized official (NPI; a Matt Kirk is listed as Metro Vein Centers CRO) |
 
@@ -90,8 +90,9 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Contact:** Nishant Nerella, MD – President (NPI); physicians incl. Bernard Topi, MD, Hari Kannam, MD, Stephen Stark, MD, Srinivas Attanti, MD, Abel Rivero, MD, Brian Saluck, DO, Javier Gonzalez, MD
 - **Email:** Not public – call the office
 - **Specialties:** Peripheral angioplasty in office (37225), vein ablation, cardiac caths
-- **Notes:** HQ in Citrus County (optional county, included because it runs the Villages office and holds 56% of Lakewood ASC management). 2024 Medicare in office: Topi 37225×26, Kannam 37225×12, Attanti 37225/37227/37229 (Villages), Abadier 36478×28; Nerella 36475 in facility. One agreement could cover Inverness, Lecanto and The Villages. FLAG: job postings describe the group as a Cardiovascular Associates of America (CVAUSA) partner practice - verify ownership.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1669405379); npiregistry.cms.hhs.gov (NPI 1225940612); npiregistry.cms.hhs.gov (NPI 1851241913); quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=401703; data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1811175391: Topi); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1902889413: Attanti); doctor.webmd.com (Citrus Cardiology Consultants – 910 Old Camp Rd Ste 210); adventhealth.com/find-doctor (Attanti)
+- **Chain:** Cardiovascular Associates of America (CVAUSA)
+- **Notes:** HQ in Citrus County (optional county, included because it runs the Villages office and holds 56% of Lakewood ASC management). 2024 Medicare in office: Topi 37225×26, Kannam 37225×12, Attanti 37225/37227/37229 (Villages), Abadier 36478×28; Nerella 36475 in facility. One agreement could cover Inverness, Lecanto and The Villages. Chain set to CVAUSA 2026-12-11: many CVAUSA job postings call it 'Citrus Cardiology Consultants, a CVAUSA Partner'. Tier A kept (partner model, as with CVICFL); verify how much CVAUSA owns.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1669405379); npiregistry.cms.hhs.gov (NPI 1225940612); npiregistry.cms.hhs.gov (NPI 1851241913); quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=401703; data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1811175391: Topi); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1902889413: Attanti); doctor.webmd.com (Citrus Cardiology Consultants – 910 Old Camp Rd Ste 210); adventhealth.com/find-doctor (Attanti); jobs.practicelink.com (Citrus Cardiology Consultants, a CVAUSA Partner)
 
 ---
 
@@ -105,7 +106,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Email:** Not public – call the office
 - **Specialties:** Outpatient cardiac/peripheral cath lab; ASC billed vein ablation (36475) in 2024
 - **Chain:** Citrus Cardiology Consultants
-- **Notes:** AHCA: owner of record BASCOPCO (100%, identity not confirmed – verify); management entities Citrus Cardiology Consultants PLLC (56%), North American Health Services Inc (15%), Heart of the Villages PLC (7%), Nitza Alvarez (7%); officers include Drs. Couturier, Kannam, Nerella, Attanti, Rivero, Saluck, Gonzalez, Abadier, Pasupuleti, Miryala. A review listing describes a 12-physician cardiology JV with AdventHealth (unconfirmed). If AdventHealth turns out to own it, move to tier C. Pitch with Citrus Cardiology. Citrus Cardiology Consultants is the manager; possible AdventHealth JV: verify. Website per AHCA profile (management company listed as BASCOPCO).
+- **Notes:** AHCA: owner of record BASCOPCO (100%, identity not confirmed – verify); management entities Citrus Cardiology Consultants PLLC (56%), North American Health Services Inc (15%), Heart of the Villages PLC (7%), Nitza Alvarez (7%); officers include Drs. Couturier, Kannam, Nerella, Attanti, Rivero, Saluck, Gonzalez, Abadier, Pasupuleti, Miryala. A review listing describes a 12-physician cardiology JV with AdventHealth (unconfirmed). If AdventHealth turns out to own it, move to tier C. Pitch with Citrus Cardiology. Citrus Cardiology Consultants is the manager; possible AdventHealth JV: verify. Website per AHCA profile (management company listed as BASCOPCO). 2026-12-11: Citrus Cardiology is a CVAUSA partner practice, so CVAUSA sits behind the manager.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=401703; npiregistry.cms.hhs.gov (NPI 1821565706 – Lakewood ASC); npiregistry.cms.hhs.gov (NPI 1922575802 – Lakewood CCL); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1821565706: 36475 in ASC); reviews.birdeye.com (Lakewood CCL); carelistings.com (Lakewood ASC LLC)
 
 ---
@@ -120,7 +121,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Email:** Not public – call the office
 - **Specialties:** Office peripheral interventions (37225/37229), vein ablation, cardiac caths
 - **Chain:** Cardiovascular Associates of America (CVAUSA)
-- **Notes:** ASC licensed 11/2021, 100% owned by The Cardiovascular Institute of Central Florida, LLC. 2024 Medicare in office: Singh 37225×36, 37229×15, 36475×25; Gummadi 37225×35, 37229×13. CROSS-REFERENCE: Dr. Siva Gummadi is listed by AHCA as 100% owner of Lake Nona Surgery Center (states/FL/orlando/, tier A, CVAUSA – verify); no CVAUSA link found for the Ocala group. Coordinate the two pitches. Possible tie to Lake Nona Surgery Center / CVAUSA via Dr. Gummadi: verify. FLAG: job boards and CVAUSA material call CVICFL 'a CVAUSA Partner' (eighth practice to join CVAUSA), contradicting 'no CVAUSA link'; ASC site per AHCA is surgeryccfl.com. Chain set to CVAUSA 2026-12-11 (websites pass): CVAUSA material calls CVICFL a partner practice; tier A kept (ASC still 100% practice-owned per AHCA).
+- **Notes:** ASC licensed 11/2021, 100% owned by The Cardiovascular Institute of Central Florida, LLC. 2024 Medicare in office: Singh 37225×36, 37229×15, 36475×25; Gummadi 37225×35, 37229×13. CROSS-REFERENCE: Dr. Siva Gummadi is listed by AHCA as 100% owner of Lake Nona Surgery Center (states/FL/orlando/, tier A, CVAUSA – verify); no CVAUSA link found for the Ocala group. Coordinate the two pitches. Possible tie to Lake Nona Surgery Center / CVAUSA via Dr. Gummadi: verify. FLAG: job boards and CVAUSA material call CVICFL 'a CVAUSA Partner' (eighth practice to join CVAUSA), contradicting 'no CVAUSA link'; ASC site per AHCA is surgeryccfl.com. Chain set to CVAUSA 2026-12-11 (websites pass): CVAUSA material calls CVICFL a partner practice; tier A kept (ASC still 100% practice-owned per AHCA). 2026-12-11: Comprehensive Vein Center (The Villages, separate row) appears to have joined Solanki Cardiology, whose NPI uses this practice's address: pitch them together.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=445481; npiregistry.cms.hhs.gov (NPI 1679666598); npiregistry.cms.hhs.gov (NPI 1457166571); npiregistry.cms.hhs.gov (NPI 1942884457 – CVI Ambulatory Surgery Center); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1114113719: Singh); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1063448488: Gummadi); doctor.webmd.com (Cardiovascular Institute of Central Florida)
 
 ---
@@ -134,8 +135,8 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Contact:** Asad Qamar, MD – Sole member/owner
 - **Email:** Not public – call the office
 - **Specialties:** PAD/limb salvage, venous disease (May-Thurner, venous ulcers), vein ablation
-- **Notes:** 2024 Medicare in office: 37227×21 (fem-pop atherectomy+stent), 36475×60. Several overlapping entities; Justin Ferns, MD (Florida CardioCare, Summerfield) and Manoranjan Singh, MD appear on related NPIs. Check standing before outreach (e.g. HHS-OIG exclusion list, recent news); nothing confirmed this session. FLAG: OpenSanctions lists Institute of Cardiovascular Excellence PLLC as debarred (SAM/HHS-OIG exclusion records) - verify on SAM.gov/OIG before any outreach; website none found.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1487335055); npiregistry.cms.hhs.gov (NPI 1598924235); npiregistry.cms.hhs.gov (NPI 1295975803); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1033145487: Qamar); medifind.com (Asad Qamar); stedi.com NPI listing
+- **Notes:** 2024 Medicare in office: 37227×21 (fem-pop atherectomy+stent), 36475×60. Several overlapping entities; Justin Ferns, MD (Florida CardioCare, Summerfield) and Manoranjan Singh, MD appear on related NPIs. Sanctions check 2026-12-11: the OpenSanctions 'debarred' entry is the 2016 DOJ settlement (Qamar and Institute of Cardiovascular Excellence paid $2M, forwent $5.3M in suspended claims and accepted a 3-year exclusion from federal programs plus a 3-year OIG integrity agreement). That exclusion should have ended around 2019, and Dr. Qamar billed Medicare in 2024 (CMS data), which an excluded provider cannot do, so he does not appear to be excluded now. The live OIG/SAM lists could not be reached from here: verify current status on oig.hhs.gov/exclusions and sam.gov before outreach. Main to decide whether to pitch given the fraud-settlement history. Website: none found.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1487335055); npiregistry.cms.hhs.gov (NPI 1598924235); npiregistry.cms.hhs.gov (NPI 1295975803); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1033145487: Qamar); medifind.com (Asad Qamar); stedi.com NPI listing; justice.gov/opa/pr/florida-cardiologist-and-his-practice-pay-millions-and-agree-three-years-exclusion-resolve (June 2016)
 
 ---
 
@@ -218,8 +219,8 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Contact:** Tri Tran, PA – Managing member/owner
 - **Email:** Not public – call the office
 - **Specialties:** Vein ablation (36478), sclerotherapy
-- **Notes:** 2024 Medicare in office: 36478×35 (billed by PA Tran). Supervising physician not identified – verify. FLAG: a local magazine says the practice has joined Solanki Cardiology and Associates - verify; website none found (directory listings only).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1417122037); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1780658500: Tran)
+- **Notes:** 2024 Medicare in office: 36478×35 (billed by PA Tran). Supervising physician not identified – verify. Check 2026-12-11: a local health magazine (Akers Media) says the practice has joined Solanki Cardiology and Associates (Dr. Kalpesh Solanki). Solanki Cardiology LLC's NPI (1205163763) sits at 2111 SW 20th Pl, Ocala, the Cardiovascular Institute of Central Florida (CVAUSA) address, and Dr. Solanki is on CVICFL's board, so this vein office is probably now part of CVICFL. PA Tran still billed Medicare under his own NPI at 1050 Old Camp Rd in 2024 (vein ablation, wound care), so the office is open. Kept as its own row until the link is confirmed; pitch together with CVICFL, not separately. Website: none found.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1417122037); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1780658500: Tran); npiregistry.cms.hhs.gov (NPI 1205163763 – Solanki Cardiology LLC); issuu.com/akersmedia (Healthy Living: Comprehensive Vein Center joins Solanki Cardiology)
 
 ---
 
@@ -526,17 +527,17 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 
 ---
 
-### 34. The Surgery Center of The Villages – STATUS/OWNER UNCERTAIN
+### 34. The Surgery Center of The Villages (EyeCare Partners)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 17560 SE 109th Ter Rd, Summerfield, FL 34491 (mailing 17560 US Hwy 441, Mount Dora)
 - **Phone:** (352) 735-2020
-- **Website:** www.midfloridaeye.com/surgery-center.htm
+- **Website:** midfloridaeye.com
 - **Contact:** Stephanie McKee – Administrator (AHCA); George Neal – President (NPI)
 - **Email:** Not public – call the office
 - **Specialties:** Multispecialty
-- **Chain:** Opening Day Borrower 111, LLC
-- **Notes:** AHCA owner and manager: Opening Day Borrower 111, LLC (100%), a financing-vehicle name that suggests a corporate or PE owner; parent not identified – verify before pitching. Licence active. Opening Day Borrower 111, LLC: parent unknown, verify. FLAG: AHCA now lists web address midfloridaeye.com and management company EyeCare Services Partners Management, LLC - appears to be Mid Florida Eye Center's ASC under an EyeSouth-type platform; verify owner.
+- **Chain:** EyeCare Partners
+- **Notes:** AHCA (checked 2026-12-11): licence 1296 active to 9/2028; owner of record Opening Day Borrower 111, LLC (100%); management company EyeCare Services Partners Management, LLC (EyeCare Partners' management entity) since 5/2018; web address midfloridaeye.com/surgery-center.htm, so this is Mid Florida Eye Center's ASC inside EyeCare Partners. Opening Day Borrower 111 looks like an EyeCare Partners financing entity (not confirmed). Tier C: owned/managed by a PE eye platform.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=221178; npiregistry.cms.hhs.gov (NPI 1629262274)
 
 ---

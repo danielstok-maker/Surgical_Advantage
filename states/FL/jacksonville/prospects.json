@@ -225,12 +225,15 @@
       "phone": "Not confirmed – Physician Group Holdings LLC NPI lists (904) 990-8484 (10210 San Jose Blvd Ste 4)",
       "website": "pontevedravein.com",
       "contact": "Dr. Megan Deacon-Casey, MD – Founder / Medical Director, interventional radiologist (former Chief of IR, St. Vincent's)",
-      "notes": "The Point Meadows suite is close to Coastal Vein & Vascular Institute (Units 104–106) – check the two are separate. Cosmetic services heavy; vein supply spend is moderate.",
+      "notes": "The Point Meadows suite is close to Coastal Vein & Vascular Institute (Units 104–106) – check the two are separate. Cosmetic services heavy; vein supply spend is moderate. Merged 2026-12-11: First Coast Vein, LLC (Dr. Shahid Nasir, NPI 1457755373, last updated 2016) shares this practice's suite (330 A1A N #321) and phone (904-280-0600), so it is treated as an older entity of this practice, not a separate prospect. The Jacksonville office (7741 Point Meadows Dr #104) is the suite once registered to Coastal Vein & Vascular Institute, LLC (Dr. Kurt Mori, NPI 1689052359, last updated 2016; Drs. Mori, Bean & Brooks, a Radiology Partners practice); that row was removed as the vein office there now runs as Ponte Vedra Vein. Confirm Ponte Vedra Vein is not tied to Radiology Partners. Other phone seen: (904) 280-0600.",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1003478827)",
         "pontevedravein.com (search snippets)",
         "agelessjax.com/our-team/dr-deacon-casey",
-        "mapquest.com (Ponte Vedra Vein Institute)"
+        "mapquest.com (Ponte Vedra Vein Institute)",
+        "npiregistry.cms.hhs.gov (NPI 1457755373 – First Coast Vein, LLC)",
+        "npiregistry.cms.hhs.gov (NPI 1689052359 – Coastal Vein & Vascular Institute, LLC)",
+        "npiregistry.cms.hhs.gov (NPI 1003478827 – Physician Group Holdings, LLC)"
       ],
       "status": "Not contacted",
       "chain": "",
@@ -245,28 +248,11 @@
       "phone": "(904) 572-3074",
       "website": "veincarecenterofameliaisland.com",
       "contact": "Dr. Gabor Kovacs, MD – Physician / authorized official (surgeon)",
-      "notes": "Only vein practice found in Nassau County. Same address as Amelia Institute of Cardiology and Medicine (NPI 1629263496, Dr. Farid Ullah). NPI last updated 2018 – verify active. FLAG: BizQuest lists the practice for sale ($350,000) and MapQuest shows it closed – verify it still operates and who owns it.",
+      "notes": "Only vein practice found in Nassau County. Same address as Amelia Institute of Cardiology and Medicine (NPI 1629263496, Dr. Farid Ullah). NPI last updated 2018 – verify active. STATUS UNCERTAIN (2026-12-11): BizQuest lists a Fernandina Beach vein practice for sale ($350,000) and MapQuest marks it closed, but Dr. Kovacs billed Medicare in 2024 at 2334 S 8th St (office vein ablation, duplex scans, new-patient visits) and the NPI is still active. Not removed; call before outreach to confirm it operates and who owns it.",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1396257242)",
-        "npiregistry.cms.hhs.gov (NPI 1003955113)"
-      ],
-      "status": "Not contacted",
-      "chain": "",
-      "email": "Not public – call the office or use the website contact form"
-    },
-    {
-      "tier": "A",
-      "facility": "First Coast Vein, LLC",
-      "type": "Vein clinic (radiologist-led) – STATUS UNCERTAIN",
-      "specialties": "Vein treatment (verify)",
-      "address": "330 A1A N, Suite 321, Ponte Vedra Beach, FL 32082",
-      "phone": "(904) 280-0600 (NPI, 2016)",
-      "website": "pontevedravein.com",
-      "contact": "Dr. Shahid Nasir, MD – Owner (NPI authorized official), radiologist",
-      "notes": "Found only in the NPI registry (last updated 2016); no current web presence found. Verify it still operates before any outreach. FLAG: same suite (330 A1A N #321) and phone (904-280-0600) as Ponte Vedra Vein Institute / Ponte Vedra Vein & Aesthetics – appears to operate under that name; verify.",
-      "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1457755373)",
-        "npiregistry.cms.hhs.gov (NPI 1811904238)"
+        "npiregistry.cms.hhs.gov (NPI 1003955113)",
+        "data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1003955113: Kovacs, 36478/93970 in office)"
       ],
       "status": "Not contacted",
       "chain": "",
@@ -501,12 +487,12 @@
       "phone": "(216) 780-1935 (AHCA – Ohio area code)",
       "website": "surgerycenterofdurbin.com",
       "contact": "Jamie Thibodeaux – Administrator (AHCA)",
-      "notes": "Licensed 4/23/2026 to Jacksonville Ambulatory Surgery Center LLC; AHCA lists no owners. May be tied to a hospital or developer (UF Health and Flagler Health+ both have Durbin Park campuses) – check ownership before outreach; drop if hospital-owned. FLAG: the center's For Physicians page describes a relationship with SCA Health (Optum) – check ownership before outreach.",
+      "notes": "Licensed 4/23/2026 to Jacksonville Ambulatory Surgery Center LLC; AHCA lists no owners. May be tied to a hospital or developer (UF Health and Flagler Health+ both have Durbin Park campuses) – check ownership before outreach; drop if hospital-owned. 2026-12-11: the center's own For Physicians page describes a relationship with SCA Health (Optum); no news or filing names SCA as owner, and AHCA lists no owners. Chain set to SCA Health; tier B kept for now. Move to tier C if SCA (or a hospital) holds the majority: check the AHCA owners once listed.",
       "sources": [
         "quality.healthfinder.fl.gov (AHCA ASC profile, licence #1580: owners/administrator)"
       ],
       "status": "Not contacted",
-      "chain": "",
+      "chain": "SCA Health (Optum / UnitedHealth)",
       "email": "Not public – call the office or use the website contact form"
     },
     {
@@ -620,25 +606,6 @@
         "npiregistry.cms.hhs.gov (NPI 1528734969)",
         "npiregistry.cms.hhs.gov (NPI 1831865286)",
         "usaveinclinics.com (Florida locations)"
-      ],
-      "status": "Not contacted",
-      "email": "Not public – call the office or use the website contact form"
-    },
-    {
-      "tier": "C",
-      "facility": "Coastal Vein & Vascular Institute (Drs. Mori, Bean & Brooks – Radiology Partners)",
-      "type": "IR vein / vascular office",
-      "specialties": "Endovascular intervention, vein treatment",
-      "address": "7741 Point Meadows Dr, Units 104–106, Jacksonville, FL 32256",
-      "phone": "(904) 399-5550",
-      "website": "None found",
-      "contact": "Dr. Kurt W. Mori, MD – President (NPI), interventional radiologist; corporate (Radiology Partners)",
-      "notes": "NPI: subpart of Drs. Mori, Bean & Brooks PA, which job ads describe as a Radiology Partners practice. Chain already logged. NPI last updated 2016 – verify the vein office is active. FLAG: Ponte Vedra Vein Institute (pontevedravein.com) lists its Jacksonville office at 7741 Point Meadow Dr #104, the same suite – vein office may now be that practice; no own site found.",
-      "chain": "Radiology Partners",
-      "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1689052359)",
-        "stedi.com NPI record (parent Drs. Mori, Bean & Brooks)",
-        "doximity.com careers (Mori, Bean and Brooks – Radiology Partners)"
       ],
       "status": "Not contacted",
       "email": "Not public – call the office or use the website contact form"
