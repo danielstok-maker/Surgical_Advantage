@@ -3,6 +3,7 @@
 Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
+- Merged NJ Central Jersey: 32 prospects (A 10, B 13, C 9), checked against NPI and the CMS Provider of Services file. Hospital JV ASCs (RWJBarnabas, Virtua, Hackensack Meridian, Atlantic, Hunterdon) are tier C, grouped one row per system. CVR and USPI now span two states.
 - Added ASC/OBL listing sources (user's ask): QuadA, AAAHC, Joint Commission, IAC, Medicare Care Compare, and NJ/PA/CT licensing sites, allowed in the `Surgical_Advantage` environment and listed in `playbook/research-rules.md`.
 - **Continuous mode (user's ask).** Every state chat works through all its areas without stopping: finish an area, commit and push, tell the main chat, start the next. The main chat merges each area as it lands. State chats run on one branch each: `claude/state-<st>` (lowercase).
 - **New cloud environment `Surgical_Advantage`** (personal) for this repo. On top of package registries it allows the NPI registry (npiregistry.cms.hhs.gov), CMS data (data.cms.gov), NYS DOH profiles (profiles.health.ny.gov) and Florida's facility lookup (floridahealthfinder.gov and its redirect hosts). health.ny.gov refuses automated requests itself. NJ, PA and CT state registry sites are not allowed yet; those states use NPI/CMS plus search.

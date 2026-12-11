@@ -28,7 +28,7 @@ _Anything specific to New Jersey: towns to include or skip, local chains, what's
 ## Handoff to main
 _Items for the main chat: new chains (name + parent company + areas), questions, decisions needed. The main chat clears them after `/sync-main`._
 
-**Central Jersey (done 2026-12-11)**
+**Central Jersey (done 2026-12-11)**: Handled by main on 2026-12-11 (chains logged).
 - Logged chains, NJ sites found: USA Clinics Group (Monroe, Toms River, Tinton Falls); CVR (Hamilton, Freehold, Howell, East Brunswick); Metro Vein (Marlboro, Princeton); VIP Medical Group / Vein Treatment Clinic (Princeton, Iselin); Azura (likely: Piscataway Endovascular Center, via NPI official only); USPI (Central Jersey SC Eatontown, Toms River SC, Shrewsbury SC, Northern Monmouth Regional Manalapan; ~7 more likely, verify).
 - **New: Vascular Access Centers** (HQ Philadelphia; CEO Dr. James McGuckin): dialysis access, NJ sites Eatontown, Trenton, West Orange. Tier C.
 - **New: RWJBarnabas Health ASCs** (Advanced Endoscopy & Surgical Center Eatontown, NJ Surgery Center Mercerville, Central Jersey ASC Hillsborough, Toms River West ASC, RWJ Endosurgical East Brunswick; ~8 GI centers likely). Hospital-owned/JV, tier C.
