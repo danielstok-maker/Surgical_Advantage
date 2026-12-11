@@ -65,8 +65,9 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 ## Open work (slow mode: one at a time, started by the main chat, in this order)
 
 1. **CRM step 5, dashboard** (CRM chat, `claude/crm`): step 4 (pipeline board) is built; waiting for the user's feedback.
-2. **Websites cleanup** (rule: a URL or exactly "None found"): NY, CT, PA empty fields done 2026-12-11; CT and PA fully clean. NJ and NY cleaned 2026-12-11. Still holding placeholders ("Not confirmed", "Not found", notes): FL ~285, one fresh state chat each.
+2. ~~Websites cleanup~~: done 2026-12-11, all states; the build tool now enforces it.
 3. **CRM clean-up list**: `facility_id` field (CRM's SI-xxxxx IDs) in prospects.json; review 83 possible duplicates, 24 chain-tier conflicts, 61 unmapped chain names; older FL areas use non-exact chain strings (e.g. "USPI (Tenet) – NSCH").
 4. **CT small fixes** (from the websites pass, see decisions.md): drop Orthopaedic & Neurosurgery Center of Greenwich; check Avon Cardiology (Dr. Sagiv, Trinity Health?), K&H Medical Cromwell and Modern Vein Care of CT.
 5. **NJ ownership checks** (from the websites pass, see decisions.md): Virtua-listed ASCs (Old Bridge, Campus Eye, Bergen-Passaic), Hamilton Endoscopy (RWJBH), Franklin SC (SCA), Teaneck GI (Covenant), North Jersey Vein Laser (CVR), NASPAC (Penn).
 6. **NY checks** (from the websites cleanup, see decisions.md): 5 status-uncertain centers, 3 addresses, Central NY Eye Center (Optum?), Mason Eye → APEX, Frontier at Flushing Endoscopy, Majlessi duplicate.
+7. **FL checks** (from the websites cleanup, see decisions.md): Dr. Qamar debarment (probably drop), 6 possibly closed/moved, 4 possible ties, Ponte Vedra duplicates, chains.md rows for parents not yet listed.
