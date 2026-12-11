@@ -4,6 +4,8 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
 
+- **FL complete: 11/11 areas, 364 prospects (124 A, 130 B, 110 C).** Pensacola: 23 (9 A, 8 B, 6 C), Escambia/Santa Rosa/Okaloosa plus labelled Bay County edge rows. Best lead: Coastal Vascular & Interventional (~13 sites; possible Azura JV at two). Optional follow-ups for the user: Charlotte County (4 office-endovascular leads) and Panama City / Bay County.
+
 - **FL Tallahassee merged: 13 prospects (3 A, 4 B, 6 C).** Thin market, not padded; all 11 licensed ASCs are in Leon County. Only strong lead: Vascular Surgery Associates / The Vein Institute. HCA–TOC ASCs kept tier C, as with HCA Surgery Ventures in Palm Beach. A possible Covenant–USPI link (same USPI official on two Covenant-licensed ASCs) is logged in chains.md to verify.
 
 - **FL Gainesville/Ocala merged: 36 prospects (15 A, 13 B, 8 C)**, Alachua and Marion plus Sumter (The Villages) and Citrus because Alachua alone was thin; all 35 licensed ASCs checked. Best leads: Cardiac and Vascular Consultants + CVC ASC, TCAVI, Cardiovascular Institute of Central Florida, Citrus Cardiology Consultants, Surgical Specialists of Ocala. An unverified remark about one physician was removed; the row says "check standing before outreach".
