@@ -1,0 +1,617 @@
+{
+  "state": "NJ",
+  "area": "Central Jersey",
+  "searched_on": "2026-12-11",
+  "notes": "Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Provider of Services data confirmed; NJ DOH site and most practice websites could not be reached, so many independents have no website listed. Central Jersey has few true office-based labs; several tier A entries are vein/IR practices whose lab capability needs a phone check. Many ASCs that look independent are USPI, RWJBarnabas or Virtua joint ventures (tier C).",
+  "facilities": [
+    {
+      "tier": "A",
+      "facility": "Vein Treatment Access Care, LLC",
+      "type": "Vein-focused ASC (Medicare-certified, 1 OR)",
+      "specialties": "Vein procedures (ablation/phlebectomy – verify service mix)",
+      "address": "215A N Center Dr, North Brunswick, NJ 08902",
+      "phone": "(732) 305-6556",
+      "website": "Not found",
+      "contact": "Alexander Lev – Clinical Director (NPI authorized official)",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "One of the few Medicare-certified vein ASCs in the area; owns its own procedure room and supplies. No website found – confirm services and ownership by phone. Same building as Highland Park Surgical Associates.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1437654084)",
+        "data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001342, active)",
+        "carelistings.com (Vein Treatment Access Care, LLC)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Jersey Shore Surgery and Vein Center",
+      "type": "Vascular surgery / vein practice (office-based)",
+      "specialties": "Varicose vein and venous disease treatment, minimally invasive vein and vascular surgery",
+      "address": "40 Bey Lea Rd, Toms River, NJ 08753 (alt. directory address 529 Lakehurst Rd, Toms River, NJ 08755 – verify)",
+      "phone": "(732) 240-4466",
+      "website": "Not found",
+      "contact": "Dr. Subhash C. Ramnauth, MD – Owner, Vascular Surgeon",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Independent vascular surgeon; profile cites 3,000+ minimally invasive vein/vascular procedures. Affiliated with Community Medical Center. Address conflict between NPI and directories.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1841349230)",
+        "npiregistry (Dr. Ramnauth, NPI 1043221310)",
+        "doximity.com/pub/subhash-ramnauth-md",
+        "cortico.health (Jersey Shore Surgery And Vein Center)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Vascular & Vein Center of New Jersey",
+      "type": "Vascular surgery practice (vein, PAD, dialysis access)",
+      "specialties": "Vein treatment, arterial disease, AV fistula/graft, tunneled dialysis catheters, PICC (per directory)",
+      "address": "10 Industrial Way E, Suite 103, Eatontown, NJ 07724",
+      "phone": "(848) 257-1900",
+      "website": "Not found",
+      "contact": "Dr. Mohammad U. Nasir Khan, MD – Owner, Vascular Surgeon (NYU vascular fellowship)",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Two LLC NPIs (1487209870 and 1396301974) at the same suite. Dr. Khan also appears in Hackensack Meridian and Atlantic Health directories – confirm he is still independent. Vascular Access Centers (chain) has a separate NPI at the same building (see tier C).",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1487209870)",
+        "npiregistry.cms.hhs.gov (NPI 1396301974)",
+        "getcare.hackensackmeridianhealth.org (Mohammad U Nasir Khan)",
+        "vitals.com/doctors/mohammad-nasir-khan-86rth2"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Cardiac & Vascular Interventions of New Jersey",
+      "type": "Interventional cardiology / vascular practice (possible office-based lab)",
+      "specialties": "Peripheral and coronary interventions, PAD, non-healing wounds and leg ulcers",
+      "address": "303 George St, Suite 105, New Brunswick, NJ 08901",
+      "phone": "(732) 993-5500 (NPI); alt. (732) 418-7079",
+      "website": "Not found",
+      "contact": "Dr. Ramzan Zakir, MD – Medical Director, Interventional Cardiologist",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "NPI taxonomy is vascular & interventional radiology. Pinnacle Vascular Institute LLC (NPI 1063216711, owner David O'Connor) and Heartbeat Medical PC share the suite – may be the lab/management entity; verify. One directory says Dr. Zakir directs complex coronary interventions at RWJUH (unverified).",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1841808102)",
+        "npiregistry.cms.hhs.gov (NPI 1063216711)",
+        "tebra.com/care/practice/cardiac-vascular-interventions-of-new-jersey-511075",
+        "yp.com (Cardiac & Vascular Interventions of New Jersey)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Redefine Vascular (Redefine Healthcare) – Edison",
+      "type": "IR-led vascular service in a multi-specialty ortho/spine/pain group",
+      "specialties": "Vein ablation, sclerotherapy, angioplasty, PAD, uterine fibroid embolization, genicular artery embolization",
+      "address": "10 Parsonage Rd, Suite 208, Edison, NJ 08837; 2nd office 10 Forrestal Rd S, Suite 105, Princeton, NJ 08540",
+      "phone": "(732) 808-4024 (vascular line); Princeton (609) 225-4743 (NPI)",
+      "website": "redefinehealthcare.com",
+      "contact": "Dr. Seth Stein, MD – Director of Endovascular Care, Interventional Radiologist",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Dr. Stein's own entity EmboMD LLC (NPI 1285566869) is registered at the Princeton office. Redefine's pages disagree on whether Princeton offers vascular care. Redefine Healthcare has other NJ offices – confirm main office is in Central Jersey (if North Jersey, move).",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1285566869)",
+        "redefinehealthcare.com/vascular-landing-page/",
+        "redefinehealthcare.com/comprehensive-vascular-care-at-redefine-healthcare/",
+        "zocdoc.com/practice/redefine-vascular-134382"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Comprehensive Vascular Center",
+      "type": "Vascular surgery practice",
+      "specialties": "Vein and arterial disease (vascular surgery)",
+      "address": "499 Marlboro Rd, Suite 1, Old Bridge, NJ 08857",
+      "phone": "(732) 307-2300",
+      "website": "Not found",
+      "contact": "Dr. Jennifer Syrek, MD – Owner, Vascular Surgeon",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Independent vascular surgeon (30+ yrs); privileges at HMH Old Bridge, JFK and Raritan Bay. One profile says not accepting new patients – check activity level. Related entity Comprehensive Vascular Care, PA (NPI 1629217393, Monroe Twp).",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1962704791)",
+        "healthgrades.com/group-directory/nj-new-jersey/old-bridge/comprehensive-vascular-center-oyyqybt",
+        "medifind.com/doctors/jennifer-syrek/9415318"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Premier Vein & Vascular, LLC",
+      "type": "Interventional cardiology vein / vascular practice",
+      "specialties": "Varicose veins, vascular disease (interventional cardiology)",
+      "address": "479 County Rd 520, Suite A203, Marlboro, NJ 07746",
+      "phone": "(908) 812-4460 (NPI); alt. (732) 235-7840",
+      "website": "Not found",
+      "contact": "Dr. Isaac Tawfik, MD – Owner, Interventional Cardiologist",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Dr. Tawfik also listed at Monmouth Heart and Vascular (Eatontown) and offices in West Long Branch/Shrewsbury – may be a multi-site group. Phone numbers conflict; verify.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1114425253)",
+        "vitals.com/doctors/isaac-tawfik-86a84w",
+        "medifind.com/doctors/isaac-tawfik/10631973"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Cardio Medical & Vein Center, PC",
+      "type": "Cardiology practice with vein treatment",
+      "specialties": "Cardiovascular care, varicose vein treatment, primary care",
+      "address": "75 Main St, Sayreville, NJ 08872 (2nd office 200 Perrine Rd, Suite 227, Old Bridge)",
+      "phone": "(732) 238-3773 (NPI); alt. (732) 479-5816",
+      "website": "cardiomvc.com (verify)",
+      "contact": "Dr. Puneet Sahgal, MD – Owner, Interventional Cardiologist",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Independent since 1996 per listing. Smaller vein volume than a pure OBL; good secondary A.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1124425772)",
+        "doctor.webmd.com (Cardio Medical And Vein Center Pc)",
+        "find-doctor.ama-assn.org (Puneet Sahgal)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "NJ Meta Endovascular Group, LLC",
+      "type": "Vascular & interventional radiology group",
+      "specialties": "Endovascular / IR (services not published)",
+      "address": "150 Airport Rd, Suite 970, Lakewood, NJ 08701",
+      "phone": "(732) 290-5193",
+      "website": "Not found",
+      "contact": "Administrator (not public); NPI official listed as Richard Daniels, MD – IR (link to this group unconfirmed)",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "IR group with no public website found. Confirm who practices here and whether it runs an office lab.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1093477218)",
+        "npiscan.com/npi/1093477218"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Vascular & Interventional Specialists, PC / ParkMed Associates",
+      "type": "Interventional radiology practice – STATUS UNCERTAIN",
+      "specialties": "PAD, uterine fibroid embolization, IR procedures",
+      "address": "300 Perrine Rd, Suites 301-302, Old Bridge, NJ 08857",
+      "phone": "(732) 727-8346",
+      "website": "Not found",
+      "contact": "Dr. Peter B. Park, MD – Medical Director, Interventional Radiologist",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "STATUS UNCERTAIN – one MapQuest listing marks the office closed and Vitals lists 425 Jack Martin Blvd, Brick. Dr. Park leads UFE at Monmouth Medical Center. Call before pitching.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1134937097)",
+        "npiregistry.cms.hhs.gov (NPI 1245514249)",
+        "doximity.com/pub/peter-park-md-04e2c340",
+        "mapquest.com (Vascular & Interventional Specialists PC)",
+        "rwjbh.org/documents/MMC/ufe.pdf"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "Monmouth Surgi Center",
+      "type": "Single-specialty ASC (Medicare-certified, 1 OR)",
+      "specialties": "Surgical specialty not confirmed (plastic/general – verify)",
+      "address": "370 State Hwy 35, Red Bank, NJ 07701",
+      "phone": "(732) 530-1599",
+      "website": "Not found",
+      "contact": "Dr. Anthony DeGennaro – Medical Director (NPI authorized official)",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Physician-run single-OR center.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1437237997)",
+        "data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001041, active)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "Specialty Surgery of Middletown",
+      "type": "Orthopedic/multi-specialty ASC (Medicare-certified, 2 ORs)",
+      "specialties": "Orthopedics and related specialties",
+      "address": "1270 Route 35, Suite 3, Middletown, NJ 07748",
+      "phone": "(732) 671-5555",
+      "website": "Not found",
+      "contact": "Dr. Ajay Varma – Managing Member",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Physician-owned LLC per NPI.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1770737413)",
+        "data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001260, active)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "Manalapan Surgery Center",
+      "type": "Orthopedic/multi-specialty ASC (Medicare-certified, 2 ORs)",
+      "specialties": "Orthopedics and related specialties",
+      "address": "50 Franklin Ln, Suite 101, Manalapan, NJ 07726",
+      "phone": "(732) 617-5990",
+      "website": "Not found",
+      "contact": "Feliks Kogan – President (NPI authorized official)",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Independent per NPI (Inc. owned by named president).",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1265481147)",
+        "data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001190, active)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "Two Rivers Surgery Center",
+      "type": "ASC (Medicare-certified, 1 OR)",
+      "specialties": "Specialty not confirmed",
+      "address": "194 Route 35 S, Red Bank, NJ 07701",
+      "phone": "(732) 242-4000",
+      "website": "Not found",
+      "contact": "John Taylor – Owner (NPI authorized official)",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Owner-listed independent center.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1841421492)",
+        "data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001310, active)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "Hamilton Endoscopy and Surgery Center",
+      "type": "GI / endoscopy ASC (Medicare-certified, 1 OR + 2 procedure rooms)",
+      "specialties": "Endoscopy, colonoscopy",
+      "address": "1235 Whitehorse-Mercerville Rd, Hamilton, NJ 08619",
+      "phone": "(609) 581-6610",
+      "website": "Not found",
+      "contact": "Dr. Zafar Zamir – Medical Director",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Physician-led GI center. Note the neighbouring New Jersey Surgery Center (1225 Whitehorse-Mercerville) is RWJBarnabas – different facility.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1194770974)",
+        "data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001160, active)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "The Surgery Center at Hamilton (Hamilton Surgery Center LLC)",
+      "type": "Multi-specialty ASC (Medicare-certified, 4 ORs)",
+      "specialties": "Endoscopy, ophthalmology, orthopedics",
+      "address": "1445 Whitehorse-Mercerville Rd, Hamilton, NJ 08619",
+      "phone": "(609) 689-4820",
+      "website": "surgerycenterhamilton.com (verify)",
+      "contact": "Chris S. Wetzel – Administrator/CEO",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Larger independent multi-specialty center; ownership not confirmed – verify no chain partner.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1528016789)",
+        "data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001182, active)",
+        "dnb.com (Hamilton Surgery Center LLC)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "Mercer County Surgery Center",
+      "type": "Multi-specialty ASC (Medicare-certified, 2 ORs)",
+      "specialties": "Endoscopy, orthopedics",
+      "address": "2A Princess Rd, Suite 100, Lawrenceville, NJ 08648",
+      "phone": "(609) 895-0290",
+      "website": "Not found",
+      "contact": "Dr. Fredric Kleinbart – Medical Director",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Physician-led per NPI.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1336112200)",
+        "data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001139, active)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "Campus Eye Group Ambulatory Surgical Center",
+      "type": "Ophthalmic ASC (Medicare-certified, 3 ORs)",
+      "specialties": "Cataract and eye surgery",
+      "address": "1700 Whitehorse-Hamilton Square Rd, Hamilton Square, NJ 08690",
+      "phone": "(609) 587-2020",
+      "website": "Not found",
+      "contact": "Frank Schatz – CEO (NPI authorized official)",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Owned by the Campus Eye Group ophthalmology practice (NPI 1447232913).",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1164404638)",
+        "data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001026, active)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "Seashore Surgical Institute",
+      "type": "Multi-specialty ASC (Medicare-certified, 3 ORs)",
+      "specialties": "Endoscopy, ophthalmology",
+      "address": "495 Jack Martin Blvd, Brick, NJ 08724",
+      "phone": "(732) 836-9800",
+      "website": "Not found",
+      "contact": "Michael Pecoraro – President (NPI authorized official)",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Independent per NPI; confirm no management partner.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1184752305)",
+        "data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001166, active)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "Endo Surgi Center of Old Bridge",
+      "type": "GI / endoscopy ASC (Medicare-certified, 1 OR)",
+      "specialties": "Endoscopy, colonoscopy",
+      "address": "42 Throckmorton Ln, Old Bridge, NJ 08857",
+      "phone": "(732) 679-8808",
+      "website": "Not found",
+      "contact": "Dr. Samiappan Muthusamy – Medical Director",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Physician-owned GI center. Check whether linked to Allied Digestive Health (PE-backed GI group with an Old Bridge office).",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1801987805)",
+        "data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001091, active)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "Metropolitan Surgical Institute",
+      "type": "Orthopedic/multi-specialty ASC (Medicare-certified, 3 ORs)",
+      "specialties": "Orthopedics and related specialties",
+      "address": "540 Bordentown Ave, South Amboy, NJ 08879",
+      "phone": "(732) 525-2227",
+      "website": "Not found",
+      "contact": "Kathryne Anderson – Administrator",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Ownership not confirmed – verify.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1801058292)",
+        "data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001245, active)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "Surgical Institute, LLC",
+      "type": "Multi-specialty ASC (Medicare-certified, 4 ORs)",
+      "specialties": "Orthopedics and related specialties",
+      "address": "3613 Route 33, Neptune, NJ 07753",
+      "phone": "(732) 918-0061",
+      "website": "Not found",
+      "contact": "Charles Conzentino – Managing Partner",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Same official is president of Garden State Surgical Institute LLC (5 Progress St, Edison; NPI 1316800311) – possibly a small multi-site group; one agreement may cover both.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1942231204)",
+        "npiregistry.cms.hhs.gov (NPI 1316800311)",
+        "data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001202, active)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "Princeton Endoscopy Center",
+      "type": "GI / endoscopy ASC (Medicare-certified, 2 ORs)",
+      "specialties": "Endoscopy, colonoscopy",
+      "address": "731 Alexander Rd, Suite 104, Princeton, NJ 08540",
+      "phone": "(609) 452-1111",
+      "website": "Not found",
+      "contact": "Gina Molloy – Administrator",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Ownership not confirmed – verify whether hospital or management-company affiliated.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1578525283)",
+        "data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001189, active)"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "USA Vein Clinics – Toms River, Monroe, Tinton Falls (USA Clinics Group)",
+      "type": "National vein/vascular OBL chain",
+      "specialties": "Vein, vascular, fibroid",
+      "address": "1600 Perrineville Rd, Monroe, NJ 08831; Toms River site (address verify); Tinton Falls site near Shrewsbury Ave & Sycamore Ave (verify)",
+      "phone": "Monroe (732) 333-6953 (NPI); otherwise corporate scheduling line",
+      "website": "usaveinclinics.com",
+      "contact": "Corporate supply chain (USA Clinics Group, Northbrook IL) – not public",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Chain already logged.",
+      "chain": "USA Clinics Group",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1770940280)",
+        "npiregistry.cms.hhs.gov (NPI 1194180315)",
+        "usaveinclinics.com (Tinton Falls page)"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "Center for Vein Restoration – Hamilton (also Freehold, Howell, East Brunswick)",
+      "type": "Vein clinic chain",
+      "specialties": "Vein treatment",
+      "address": "3840 Quakerbridge Rd, Suite 220, Hamilton, NJ 08619; Freehold: 303 W Main St; Howell and East Brunswick sites (verify addresses)",
+      "phone": "(855) 830-8346 (NPI); CVR central (240) 249-8250",
+      "website": "centerforvein.com",
+      "contact": "Corporate supply chain (CVR, HQ Maryland)",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Chain already logged.",
+      "chain": "Center for Vein Restoration (CVR)",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1164308607)",
+        "centerforvein.com/our-clinics/locations/howell-new-jersey",
+        "centerforvein.com/our-clinics/locations/east-brunswick-new-jersey"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "Metro Vein Centers – Marlboro and Princeton",
+      "type": "Vein clinic chain",
+      "specialties": "Vein treatment",
+      "address": "Marlboro and Princeton, NJ (street addresses not confirmed – verify)",
+      "phone": "Use website scheduling",
+      "website": "metroveincenters.com",
+      "contact": "Corporate procurement; Princeton physician Dr. Deepika Garg, MD",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Chain already logged.",
+      "chain": "Metro Vein Centers",
+      "status": "Not contacted",
+      "sources": [
+        "metroveincenters.com/locations/new-jersey/marlboro",
+        "metroveincenters.com/locations/new-jersey-princeton"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "Vein Treatment Clinic – Princeton and Iselin (VIP Medical Group)",
+      "type": "Vein clinic chain",
+      "specialties": "Vein treatment",
+      "address": "8 Forrestal Rd, Suite 203, Princeton, NJ 08540; 517 US Route 1, Suite 1100, Iselin, NJ 08830 (from Zocdoc – verify)",
+      "phone": "Use website scheduling",
+      "website": "veintreatmentclinic.com",
+      "contact": "Corporate procurement; physician listed Dr. Sahil Patel, DO",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Chain already logged.",
+      "chain": "VIP Medical Group",
+      "status": "Not contacted",
+      "sources": [
+        "zocdoc.com/doctor/sahil-patel-do-464777",
+        "veintreatmentclinic.com/vein-treatment-NJ"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "Piscataway Endovascular Center (likely Azura Vascular Care)",
+      "type": "Dialysis-access / endovascular ASC",
+      "specialties": "Dialysis access, endovascular",
+      "address": "1 Wills Way, Piscataway, NJ 08854",
+      "phone": "(732) 564-6351",
+      "website": "Not found",
+      "contact": "Corporate supply chain; NPI official Raymond Figueroa – CEO (same official as on American Access Care / Access Care Physicians NPIs)",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Azura link inferred from the NPI authorized official only – verify. Vascular Access Center of Central New Jersey LLC (NPI 1457757726, CEO Seth Sharpe) is registered at the same address.",
+      "chain": "Azura Vascular Care (verify)",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1922752450)",
+        "npiregistry.cms.hhs.gov (NPI 1457757726)",
+        "npiregistry.cms.hhs.gov (NPI 1124047378)"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "Vascular Access Centers – Eatontown and Trenton",
+      "type": "Dialysis-access / vascular center chain (new chain)",
+      "specialties": "Dialysis access maintenance, vascular procedures",
+      "address": "10 Industrial Way E, Eatontown, NJ 07724; 1450 Parkside Ave, Trenton, NJ 08638",
+      "phone": "Eatontown (732) 380-0730; Trenton (609) 882-1770",
+      "website": "Not found",
+      "contact": "Corporate (Vascular Access Centers, Philadelphia); Eatontown NPI official Dr. James McGuckin – CEO",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "New chain for coordination/chains.md (Philadelphia-based; also West Orange, NJ). Trenton NPI last updated 2009 – status uncertain.",
+      "chain": "Vascular Access Centers",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1255737896)",
+        "npiregistry.cms.hhs.gov (NPI 1740234301)",
+        "newswire.com (Vascular Access Centers expand in NJ)"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "USPI ASCs in Central Jersey (Central Jersey Surgery Center, Toms River Surgery Center, Shrewsbury Surgery Center, Northern Monmouth Regional, others)",
+      "type": "Management-company ASCs (several with hospital partners)",
+      "specialties": "Multi-specialty, orthopedics",
+      "address": "97 Corbett Way, Eatontown 07724; 1430 Hooper Ave, Toms River 08753; 655 Shrewsbury Ave, Shrewsbury 07702; 195 Route 9 S, Manalapan 07726; also likely: 1215 Route 70 Lakewood, 360 Route 70 Lakewood, 136 Main St Princeton, 1 US Hwy 206 Somerville, 121 James St Edison, 225 May St Edison, 27 S Cooks Bridge Rd Jackson",
+      "phone": "Central Jersey Surgery Center (732) 460-2777; Toms River (732) 240-2277; Shrewsbury (732) 450-6000",
+      "website": "uspi.com",
+      "contact": "USPI corporate supply chain",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "Chain already logged. USPI confirmed for Central Jersey, Toms River, Shrewsbury and Northern Monmouth (USPI-hosted documents/job posts); the 'likely' sites share the same NPI authorized official (Jonathan Bailey) – verify. Some are HMH or RWJBarnabas JVs.",
+      "chain": "USPI",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1255361259)",
+        "npiregistry.cms.hhs.gov (NPI 1023070026)",
+        "npiregistry.cms.hhs.gov (NPI 1609907211)",
+        "npiregistry.cms.hhs.gov (NPI 1962435990)",
+        "careers.uspi.com (Northern Monmouth Regional)",
+        "edge.sitecorecloud.io USPI-hosted documents (Toms River, Shrewsbury, Central Jersey)"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "RWJBarnabas Health JV ASCs (Advanced Endoscopy & Surgical Center, New Jersey Surgery Center, Central Jersey Ambulatory Surgical Center, Toms River West ASC, RWJ Endosurgical Center, others)",
+      "type": "Hospital-system JV ASCs",
+      "specialties": "GI/endoscopy, multi-specialty",
+      "address": "142 Route 35, Eatontown 07724; 1225 Whitehorse-Mercerville Rd, Mercerville 08619; 511 Courtyard Dr, Hillsborough 08844; 1251 Hwy 37 W, Toms River 08755; 800 Ryders Ln, East Brunswick 08816; likely also 1907 Hwy 35 Oakhurst, 473/477 Lakehurst Rd and 129 Route 37 W Toms River, 205 May St and 1931 Oak Tree Rd Edison, 1520 US-130 North Brunswick",
+      "phone": "Advanced Endoscopy (732) 935-0031; NJ Surgery Center (609) 581-6200",
+      "website": "rwjbh.org",
+      "contact": "RWJBarnabas Health ASC / supply chain",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "RWJBH lists Advanced Endoscopy, New Jersey Surgery Center and Central Jersey Ambulatory Surgical Center as its locations; 'likely' sites share the same NPI authorized official (Jeffrey Snodgrass) – verify. Partner management company not identified. Several GI centers may also involve Allied Digestive Health.",
+      "chain": "RWJBarnabas Health",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1114965803)",
+        "npiregistry.cms.hhs.gov (NPI 1497749436)",
+        "npiregistry.cms.hhs.gov (NPI 1043297872)",
+        "npiregistry.cms.hhs.gov (NPI 1952131179)",
+        "npiregistry.cms.hhs.gov (NPI 1205875283)",
+        "rwjbh.org/our-locations/outpatient-rehab-center/advanced-endoscopy-surgical-center",
+        "rwjbh.org/our-locations/outpatient-rehab-center/new-jersey-surgery-center/"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "Virtua and Hunterdon/Atlantic JV ASCs (CAMIS Eatontown; Bridgewater Ambulatory Surgery Center)",
+      "type": "Hospital-system JV ASCs",
+      "specialties": "Multi-specialty",
+      "address": "CAMIS: 234 Industrial Way W, Bldg B, Suite 101, Eatontown, NJ 07724; Bridgewater ASC: 1121 US Hwy 22 W, Suite 301, Bridgewater, NJ 08807",
+      "phone": "CAMIS (732) 440-4900; Bridgewater (908) 237-4146 (NPI; alt. 908-237-4016)",
+      "website": "virtua.org/locations/camis; hunterdonhealth.org",
+      "contact": "Health-system supply chain (Virtua; Hunterdon Health/Atlantic Health)",
+      "email": "Not public – call the office or use the website contact form",
+      "notes": "CAMIS is a Virtua joint-venture ASC (Virtua partners with 40+ ASCs; Surgicare of Central Jersey is another). Bridgewater ASC is a Hunterdon Health + Atlantic Health JV (Mid Jersey Health Corp).",
+      "chain": "Virtua Health; Hunterdon Health / Atlantic Health",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1861782591)",
+        "npiregistry.cms.hhs.gov (NPI 1548791593)",
+        "data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001284, active)",
+        "virtua.org/locations/camis",
+        "hunterdonhealth.org/locations/bridgewater-ambulatory-surgery-center"
+      ]
+    }
+  ]
+}
