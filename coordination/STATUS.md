@@ -8,8 +8,8 @@ Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync
 | NJ | 3 / 3 | 96 | — | — |
 | PA | 3 / 3 | 86 | — | — |
 | CT | 3 / 3 | 79 | — | — |
-| FL | 3 / 5 | 98 | Orlando, Jacksonville | — |
-| **Total** | **17 / 21** | **500** | | |
+| FL | 4 / 5 | 136 | Orlando | — |
+| **Total** | **18 / 21** | **538** | | |
 
 Nothing has been sent in any area.
 
@@ -32,7 +32,8 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 | PA | Lehigh Valley | 26 (A 9, B 11, C 6), list only | [lehigh_valley_gpo_prospects.xlsx](../states/PA/lehigh-valley/lehigh_valley_gpo_prospects.xlsx) | [lehigh_valley_gpo_outreach.md](../states/PA/lehigh-valley/lehigh_valley_gpo_outreach.md) |
 | CT | Fairfield County | 32 (A 7, B 7, C 18), list only | [fairfield_gpo_prospects.xlsx](../states/CT/fairfield/fairfield_gpo_prospects.xlsx) | [fairfield_gpo_outreach.md](../states/CT/fairfield/fairfield_gpo_outreach.md) |
 | CT | New Haven County | 25 (A 6, B 9, C 10), list only | [new_haven_gpo_prospects.xlsx](../states/CT/new-haven/new_haven_gpo_prospects.xlsx) | [new_haven_gpo_outreach.md](../states/CT/new-haven/new_haven_gpo_outreach.md) |
-| CT | Hartford County | 22 (A 3, B 6, C 13), list only | [hartford_gpo_prospects.xlsx](../states/CT/hartford/hartford_gpo_prospects.xlsx) | [hartford_gpo_outreach.md](../states/CT/hartford/hartford_gpo_outreach.md) |
+| CT | Hartford County | 22 (A 2, B 6, C 14), list only | [hartford_gpo_prospects.xlsx](../states/CT/hartford/hartford_gpo_prospects.xlsx) | [hartford_gpo_outreach.md](../states/CT/hartford/hartford_gpo_outreach.md) |
 | FL | Miami-Dade & Broward | 27 (A 9, B 10, C 8), list only | [miami_dade_broward_gpo_prospects.xlsx](../states/FL/miami-dade-broward/miami_dade_broward_gpo_prospects.xlsx) | [miami_dade_broward_gpo_outreach.md](../states/FL/miami-dade-broward/miami_dade_broward_gpo_outreach.md) |
 | FL | Palm Beach | 36 (A 12, B 13, C 11), list only | [palm_beach_gpo_prospects.xlsx](../states/FL/palm-beach/palm_beach_gpo_prospects.xlsx) | [palm_beach_gpo_outreach.md](../states/FL/palm-beach/palm_beach_gpo_outreach.md) |
 | FL | Tampa Bay | 35 (A 12, B 13, C 10), list only | [tampa_bay_gpo_prospects.xlsx](../states/FL/tampa-bay/tampa_bay_gpo_prospects.xlsx) | [tampa_bay_gpo_outreach.md](../states/FL/tampa-bay/tampa_bay_gpo_outreach.md) |
+| FL | Jacksonville | 38 (A 13, B 13, C 12), list only | [jacksonville_gpo_prospects.xlsx](../states/FL/jacksonville/jacksonville_gpo_prospects.xlsx) | [jacksonville_gpo_outreach.md](../states/FL/jacksonville/jacksonville_gpo_outreach.md) |
