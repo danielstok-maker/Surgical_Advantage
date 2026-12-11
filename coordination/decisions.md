@@ -4,6 +4,8 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
 
+- **FL Gainesville/Ocala merged: 36 prospects (15 A, 13 B, 8 C)**, Alachua and Marion plus Sumter (The Villages) and Citrus because Alachua alone was thin; all 35 licensed ASCs checked. Best leads: Cardiac and Vascular Consultants + CVC ASC, TCAVI, Cardiovascular Institute of Central Florida, Citrus Cardiology Consultants, Surgical Specialists of Ocala. An unverified remark about one physician was removed; the row says "check standing before outreach".
+
 - **NY Albany / Capital Region merged: 15 prospects (2 A, 10 B, 3 C).** Albany Med, St. Peter's/Trinity and Ellis employ nearly all vascular/IR. Best lead: Vascular Health Partners of Community Care Physicians (Latham), the one independent office lab in 2024 billing. NY Nephrology & Dialysis Access Surgery dropped (hospital-setting only).
 
 - **NY Rochester (13: 0 A, 6 B, 7 C) and Hudson Valley (16: 3 A, 10 B, 3 C) merged.** Rochester has no tier A: 2024 office billing shows no independent office labs outside URMC/RRH. Hudson Valley's best lead is Epic Heart and Vascular Care (6 sites, busy office lab). The Vascular Experts' Cornwall NY site stays a note under CT Fairfield (multi-site rule).
