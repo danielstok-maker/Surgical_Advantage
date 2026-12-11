@@ -17,6 +17,8 @@ Owned by the **FL state chat**. Only that chat edits this folder (helpers write 
 | Gainesville/Ocala | `gainesville-ocala` | Done | 36 (A 15 · B 13 · C 8), 2026-12-11. Alachua, Marion + Sumter (The Villages) and Citrus (Alachua thin). All 35 licensed ASCs via AHCA ownership; NPI; 2024 Medicare office billing. Tier A strong for ~8, rest small vein offices. |
 | Tallahassee | `tallahassee` | Done | 13 (A 3 · B 4 · C 6), 2026-12-11. Leon (Gadsden, Wakulla, Jefferson checked: no ASCs or relevant providers). All 11 licensed ASCs via AHCA ownership. Thin: TMH and HCA employ most vascular/cardiology physicians. |
 | Pensacola | `pensacola` | Done | 23 (A 9 · B 8 · C 6), 2026-12-11. Escambia, Santa Rosa, Okaloosa + Bay (Panama City) edge rows labelled. All 18 licensed core-county ASCs via AHCA ownership; Walton has none. Bay County ASCs noted for a possible Panama City search. |
+| Charlotte County | `charlotte` | Searching | Punta Gorda, Port Charlotte, Englewood. Include the 4 leads noted under Fort Myers/Naples. |
+| Panama City / Bay County | `panama-city` | Searching | Bay (+ Gulf, Walton, Washington if thin). Takes over Pensacola's Bay edge rows. |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search FL <folder>`.
