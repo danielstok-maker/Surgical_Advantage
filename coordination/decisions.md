@@ -4,6 +4,8 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
 
+- **4 optional extras approved by the user.** PA: add the 7 licensed Pittsburgh ASCs not yet listed (to the existing `pittsburgh` area) and a new area Venango/Mercer (`venango-mercer`). FL: new areas Charlotte County (`charlotte`) and Panama City / Bay County (`panama-city`); Bay County edge rows move from Pensacola to the new area rather than being listed twice.
+
 - **FL complete: 11/11 areas, 364 prospects (124 A, 130 B, 110 C).** Pensacola: 23 (9 A, 8 B, 6 C), Escambia/Santa Rosa/Okaloosa plus labelled Bay County edge rows. Best lead: Coastal Vascular & Interventional (~13 sites; possible Azura JV at two). Optional follow-ups for the user: Charlotte County (4 office-endovascular leads) and Panama City / Bay County.
 
 - **FL Tallahassee merged: 13 prospects (3 A, 4 B, 6 C).** Thin market, not padded; all 11 licensed ASCs are in Leon County. Only strong lead: Vascular Surgery Associates / The Vein Institute. HCA–TOC ASCs kept tier C, as with HCA Surgery Ventures in Palm Beach. A possible Covenant–USPI link (same USPI official on two Covenant-licensed ASCs) is logged in chains.md to verify.
