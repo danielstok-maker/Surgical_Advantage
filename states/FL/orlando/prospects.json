@@ -34,7 +34,7 @@
       "phone": "(407) 244-8559 (NPI and directories agree); Lake Mary (407) 936-2671 (directory)",
       "website": "bestveintreatment.com",
       "contact": "Dr. Samuel P. Martin, MD, FACS – Founder & Medical Director, Vascular Surgeon (NPI authorized official)",
-      "notes": "Describes itself as the only stand-alone vascular and vein center in Central Florida dedicated to vascular care; ~6 offices (2013 press release). Related entity VVC Viera LLC (same owner/address). Independent multi-site group: one agreement could cover all offices. No acquisition found. Also listed in the WellMed (Optum) provider directory.",
+      "notes": "Describes itself as the only stand-alone vascular and vein center in Central Florida dedicated to vascular care; ~6 offices (2013 press release). Related entity VVC Viera LLC (same owner/address). Independent multi-site group: one agreement could cover all offices. No acquisition found. Also listed in the WellMed (Optum) provider directory. (2026-12-11: WellMed/Optum directory listings are insurance-network listings, not ownership; tier unchanged.)",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1255331666) – Vascular Center of Orlando, P.A.",
         "npiregistry.cms.hhs.gov (NPI 1891243051) – VVC Viera LLC",
@@ -116,7 +116,7 @@
       "phone": "(407) 990-1921 (NPI and directories agree)",
       "website": "heartveinvascular.com",
       "contact": "Dr. Babak A. Vakili, MD, FACC – President (NPI authorized official), Interventional Cardiologist",
-      "notes": "Office handles most vein procedures including ablation; Dr. Vakili lists peripheral endovascular intervention. Also on AdventHealth's doctor directory (privileges) – practice itself appears independent; verify. Also listed in the WellMed (Optum) provider directory.",
+      "notes": "Office handles most vein procedures including ablation; Dr. Vakili lists peripheral endovascular intervention. Also on AdventHealth's doctor directory (privileges) – practice itself appears independent; verify. Also listed in the WellMed (Optum) provider directory. (2026-12-11: WellMed/Optum directory listings are insurance-network listings, not ownership; tier unchanged.)",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1447782875)",
         "doximity.com/cv/heartveinvascular",
@@ -136,7 +136,7 @@
       "phone": "(407) 767-8554 (Orlando Heart & Vascular Institute, NPI); vein center (407) 865-7091 (NPI)",
       "website": "heartorlando.com",
       "contact": "Dr. Nandkishore (Kishore) Ranadive, MD – President (NPI authorized official), Interventional Cardiologist; Christi Hudiburg – Practice Administrator, Center for Vein and Vascular Disease (NPI, 2013)",
-      "notes": "Vein centre opened 2011 in the same building; one listing marks it CLOSED – STATUS UNCERTAIN for the vein centre. Link between the two entities assumed from shared address – verify. Practice is also listed in the WellMed/Optum directories.",
+      "notes": "Vein centre opened 2011 in the same building; one listing marks it CLOSED – STATUS UNCERTAIN for the vein centre. Link between the two entities assumed from shared address – verify. Practice is also listed in the WellMed/Optum directories. (2026-12-11: WellMed/Optum directory listings are insurance-network listings, not ownership; tier unchanged.)",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1942795000) – Orlando Heart & Vascular Institute LLC",
         "npiregistry.cms.hhs.gov (NPI 1316385404) – Center for Vein and Vascular Disease",
@@ -156,7 +156,7 @@
       "phone": "(407) 518-4982 (NPI); alt. (407) 278-8602 (directory)",
       "website": "None found",
       "contact": "Dr. Scott R. Hannum, DO – President (NPI authorized official), Vascular Surgeon",
-      "notes": "Solo independent vascular surgeon. One aggregator marks the listing closed – verify status. Website: none found in search (Facebook page and directories only; listed in the WellMed/Optum directories).",
+      "notes": "Solo independent vascular surgeon. One aggregator marks the listing closed – verify status. Website: none found in search (Facebook page and directories only; listed in the WellMed/Optum directories). (2026-12-11: WellMed/Optum directory listings are insurance-network listings, not ownership; tier unchanged.)",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1356448534)",
         "veindirectory.org/doctor/the-vascular-clinic-and-cosmetic-vein-center-1090",
@@ -175,7 +175,7 @@
       "phone": "(407) 363-7760 (NPI)",
       "website": "orlandoveins.com",
       "contact": "Dr. Charles S. Garnette, MD – Founder/President, Vascular Surgeon (NPI authorized official)",
-      "notes": "STATUS UNCERTAIN – one MapQuest listing marks the Docs Grove office closed; other directories show it accepting patients. Site looks old (2006 footer). Optum/WellMed list the practice as 'Vascular Surgery and Vein Care Center'.",
+      "notes": "STATUS UNCERTAIN – one MapQuest listing marks the Docs Grove office closed; other directories show it accepting patients. Site looks old (2006 footer). Optum/WellMed list the practice as 'Vascular Surgery and Vein Care Center'. (2026-12-11: WellMed/Optum directory listings are insurance-network listings, not ownership; tier unchanged.)",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1245350388)",
         "hcafloridahealthcare.com/physicians/profile/Dr-Charles-S-Garnette-MD",
@@ -247,14 +247,14 @@
     },
     {
       "tier": "A",
-      "facility": "Vein Clinic of St Cloud, LLC (Jorge Larranaga, MD)",
+      "facility": "Vein Clinic of St Cloud, LLC (Jorge Larranaga, MD) – STATUS UNCERTAIN",
       "type": "IR-led vein clinic (office-based)",
       "specialties": "Vascular & interventional radiology; vein treatment",
       "address": "27 E 13th St, Saint Cloud, FL 34769",
       "phone": "(321) 436-1783 (NPI)",
       "website": "veinclinicofstcloud.com",
       "contact": "Dr. Jorge Larranaga, MD – Owner (NPI authorized official), Interventional Radiologist",
-      "notes": "Only independent IR-owned office found in the area; NPI record updated 11/2026 (possibly new). Nothing found in web search – verify it is open. FLAG: the clinic's site still shows a 'Coming soon to St Cloud' banner, so it may not be open yet. Verify.",
+      "notes": "Only independent IR-owned office found in the area; NPI record updated 11/2026 (possibly new). Nothing found in web search – verify it is open. 2026-12-11: still no sign it has opened. The NPI was created/updated 11/2026, the site shows 'Coming soon to St Cloud', and web search finds no listing, reviews or Medicare billing. Kept as a new-practice lead; call before outreach.",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1003774464)"
       ],

@@ -26,7 +26,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 | 10 | A | Central Florida Vascular Center, PA (Lumina Vein & Aesthetic Institute) | Vascular surgery / vein office | 13528 Summerport Village Pkwy, Windermere, FL 34786 | (407) 612-7738 (NPI and directories agree) | Dr. Lina Vargas Abello (Lina M. Vargas), MD, FACS, RPVI – Vascular Surgeon (NPI authorized official) |
 | 11 | A | Vascular Health Institute, Inc. (Obinna Nwobi, MD) | Vascular office – multi-site (verify scope) | 4355 Bear Gully Rd, Winter Park, FL 32792; 1410 W Broadway St, Suite 105, Oviedo, FL 32765; 572 Ocoee Commerce Pkwy, Ocoee, FL 34761 (all NPI) | (877) 817-8346 (NPI, all three sites) | Dr. Obinna Nwobi, MD – Owner (NPI authorized official) |
 | 12 | A | Dominion Vascular Surgical Specialists (Olubunmi Esan, MD) | Vascular surgery practice | 917 Rinehart Rd, Suite 2041, Lake Mary, FL 32746 (NPI); alt. 1355 S International Pkwy, Suite 1491, Lake Mary (NPI/directories) | Conflicting: (407) 543-6411 (HCA directory); NPI records show non-local numbers – verify | Dr. Olubunmi Esan, MD – Vascular Surgeon (NPI authorized official) |
-| 13 | A | Vein Clinic of St Cloud, LLC (Jorge Larranaga, MD) | IR-led vein clinic (office-based) | 27 E 13th St, Saint Cloud, FL 34769 | (321) 436-1783 (NPI) | Dr. Jorge Larranaga, MD – Owner (NPI authorized official), Interventional Radiologist |
+| 13 | A | Vein Clinic of St Cloud, LLC (Jorge Larranaga, MD) – STATUS UNCERTAIN | IR-led vein clinic (office-based) | 27 E 13th St, Saint Cloud, FL 34769 | (321) 436-1783 (NPI) | Dr. Jorge Larranaga, MD – Owner (NPI authorized official), Interventional Radiologist |
 | 14 | B | Endo-Surgical Center of Florida (and sister Endo Surgical Center of Kissimmee) | GI / endoscopy ASCs – physician-owned (2 sites) | 100 N Dean Rd, Suite 102, Orlando, FL 32825; sister ASC 737 W Oak St, Suite 201, Kissimmee, FL 34741 | (407) 506-0006 (AHCA, both sites) | Dr. Srinivas Seela – Administrator & 50% owner (AHCA, Orlando); Dr. Harinath Sheela – 50% owner. Kissimmee: Dorota Smosny – Administrator; owners Drs. Seela, Sheela, Basher Atiquzzaman, Moin Kola (25% each) |
 | 15 | B | Advanced Joint and Spine Institute Orlando | Orthopedic / spine ASC (5 ORs, AAAHC per AHCA licence) | 7974 Lake Underhill Rd, Orlando, FL 32822 | (321) 710-9899 (AHCA) | Bryon R. Johnson – Administrator/CFO (AHCA). Owners: Max B. Medary 28%, Ronald V. Hudanich 28%, Brian Vickayrous 12%, Robert Meuret 12% |
 | 16 | B | Surgical Institute of Central Florida | Multi-specialty ASC (3 ORs, AAAHC per AHCA licence) | 12363 W Colonial Dr, Suite 100, Winter Garden, FL 34787 | (407) 347-4044 (AHCA) | Dr. Patrick Aaron Wik – Administrator & 50% owner (AHCA); Elizabeth Anne Dovec – 50% owner |
@@ -76,7 +76,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Contact:** Dr. Samuel P. Martin, MD, FACS – Founder & Medical Director, Vascular Surgeon (NPI authorized official)
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Varicose and spider veins, venous insufficiency, vascular surgery
-- **Notes:** Describes itself as the only stand-alone vascular and vein center in Central Florida dedicated to vascular care; ~6 offices (2013 press release). Related entity VVC Viera LLC (same owner/address). Independent multi-site group: one agreement could cover all offices. No acquisition found. Also listed in the WellMed (Optum) provider directory.
+- **Notes:** Describes itself as the only stand-alone vascular and vein center in Central Florida dedicated to vascular care; ~6 offices (2013 press release). Related entity VVC Viera LLC (same owner/address). Independent multi-site group: one agreement could cover all offices. No acquisition found. Also listed in the WellMed (Optum) provider directory. (2026-12-11: WellMed/Optum directory listings are insurance-network listings, not ownership; tier unchanged.)
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1255331666) – Vascular Center of Orlando, P.A.; npiregistry.cms.hhs.gov (NPI 1891243051) – VVC Viera LLC; doctor.webmd.com/practice/vascular-vein-centers-235b8fc8-4703-e211-a42b-001f29e3eb44; ifoundmydoctor.com/practices/vascular-vein-centers/; orlandomagazine.com/?p=254653; pr.com/press-release/471342
 
 ---
@@ -133,7 +133,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Contact:** Dr. Babak A. Vakili, MD, FACC – President (NPI authorized official), Interventional Cardiologist
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Peripheral endovascular cardiology, vascular medicine, vein ablation and sclerotherapy
-- **Notes:** Office handles most vein procedures including ablation; Dr. Vakili lists peripheral endovascular intervention. Also on AdventHealth's doctor directory (privileges) – practice itself appears independent; verify. Also listed in the WellMed (Optum) provider directory.
+- **Notes:** Office handles most vein procedures including ablation; Dr. Vakili lists peripheral endovascular intervention. Also on AdventHealth's doctor directory (privileges) – practice itself appears independent; verify. Also listed in the WellMed (Optum) provider directory. (2026-12-11: WellMed/Optum directory listings are insurance-network listings, not ownership; tier unchanged.)
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1447782875); doximity.com/cv/heartveinvascular; adventhealth.com/doctors/babak-vakili-md-1407877384; vitals.com/doctors/Dr_Babak_A_Vakili.html
 
 ---
@@ -147,7 +147,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Contact:** Dr. Nandkishore (Kishore) Ranadive, MD – President (NPI authorized official), Interventional Cardiologist; Christi Hudiburg – Practice Administrator, Center for Vein and Vascular Disease (NPI, 2013)
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Interventional cardiology, venous disease, peripheral vascular
-- **Notes:** Vein centre opened 2011 in the same building; one listing marks it CLOSED – STATUS UNCERTAIN for the vein centre. Link between the two entities assumed from shared address – verify. Practice is also listed in the WellMed/Optum directories.
+- **Notes:** Vein centre opened 2011 in the same building; one listing marks it CLOSED – STATUS UNCERTAIN for the vein centre. Link between the two entities assumed from shared address – verify. Practice is also listed in the WellMed/Optum directories. (2026-12-11: WellMed/Optum directory listings are insurance-network listings, not ownership; tier unchanged.)
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1942795000) – Orlando Heart & Vascular Institute LLC; npiregistry.cms.hhs.gov (NPI 1316385404) – Center for Vein and Vascular Disease; mapquest.com/us/florida/center-for-vein-and-vascular-disease-365028487; adventhealth.com/doctors/nandkishore-v-ranadive-md-1235150103
 
 ---
@@ -161,7 +161,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Contact:** Dr. Scott R. Hannum, DO – President (NPI authorized official), Vascular Surgeon
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Varicose veins, PAD, DVT, lymphedema
-- **Notes:** Solo independent vascular surgeon. One aggregator marks the listing closed – verify status. Website: none found in search (Facebook page and directories only; listed in the WellMed/Optum directories).
+- **Notes:** Solo independent vascular surgeon. One aggregator marks the listing closed – verify status. Website: none found in search (Facebook page and directories only; listed in the WellMed/Optum directories). (2026-12-11: WellMed/Optum directory listings are insurance-network listings, not ownership; tier unchanged.)
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1356448534); veindirectory.org/doctor/the-vascular-clinic-and-cosmetic-vein-center-1090; hcafloridahealthcare.com/es-US/physicians/profile/Dr-Scott-R-Hannum-DO
 
 ---
@@ -175,7 +175,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Contact:** Dr. Charles S. Garnette, MD – Founder/President, Vascular Surgeon (NPI authorized official)
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Vascular and endovascular surgery, vein care
-- **Notes:** STATUS UNCERTAIN – one MapQuest listing marks the Docs Grove office closed; other directories show it accepting patients. Site looks old (2006 footer). Optum/WellMed list the practice as 'Vascular Surgery and Vein Care Center'.
+- **Notes:** STATUS UNCERTAIN – one MapQuest listing marks the Docs Grove office closed; other directories show it accepting patients. Site looks old (2006 footer). Optum/WellMed list the practice as 'Vascular Surgery and Vein Care Center'. (2026-12-11: WellMed/Optum directory listings are insurance-network listings, not ownership; tier unchanged.)
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1245350388); hcafloridahealthcare.com/physicians/profile/Dr-Charles-S-Garnette-MD; mapquest.com/us/florida/charles-s-garnette-md-vascular-surgery-vein-care-372914471; phppd.providence.org/Intel/Provider/View/560707994860226
 
 ---
@@ -222,7 +222,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 13. Vein Clinic of St Cloud, LLC (Jorge Larranaga, MD)
+### 13. Vein Clinic of St Cloud, LLC (Jorge Larranaga, MD) – STATUS UNCERTAIN
 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 27 E 13th St, Saint Cloud, FL 34769
@@ -231,7 +231,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Contact:** Dr. Jorge Larranaga, MD – Owner (NPI authorized official), Interventional Radiologist
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Vascular & interventional radiology; vein treatment
-- **Notes:** Only independent IR-owned office found in the area; NPI record updated 11/2026 (possibly new). Nothing found in web search – verify it is open. FLAG: the clinic's site still shows a 'Coming soon to St Cloud' banner, so it may not be open yet. Verify.
+- **Notes:** Only independent IR-owned office found in the area; NPI record updated 11/2026 (possibly new). Nothing found in web search – verify it is open. 2026-12-11: still no sign it has opened. The NPI was created/updated 11/2026, the site shows 'Coming soon to St Cloud', and web search finds no listing, reviews or Medicare billing. Kept as a new-practice lead; call before outreach.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1003774464)
 
 ---

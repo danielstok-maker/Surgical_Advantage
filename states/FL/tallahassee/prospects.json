@@ -56,7 +56,7 @@
       "website": "radassociates.com",
       "contact": "John Detelich – CEO (NPI authorized official)",
       "email": "Not public – call office",
-      "notes": "Physician-owned radiology group that also runs Tallahassee Diagnostic Imaging (outpatient centers incl. Crawfordville). A related 'Southeast Radiology Partners Ltd' NPI is registered as Vascular & Interventional Radiology at the same address. No office-setting IR billing found in 2024 Medicare data for Tallahassee, so its IR work probably happens in hospital – verify whether it has an outpatient IR suite before treating as an OBL lead. Lowest-confidence tier A. FLAG: TMH announced in 2022 that it and Radiology Associates formed Southeast Radiology Partners, combining their outpatient imaging (tmh.org), so the imaging business is a hospital JV. Verify ownership.",
+      "notes": "Physician-owned radiology group that also runs Tallahassee Diagnostic Imaging (outpatient centers incl. Crawfordville). A related 'Southeast Radiology Partners Ltd' NPI is registered as Vascular & Interventional Radiology at the same address. No office-setting IR billing found in 2024 Medicare data for Tallahassee, so its IR work probably happens in hospital – verify whether it has an outpatient IR suite before treating as an OBL lead. Lowest-confidence tier A. 2026-12-11: in 2022 Tallahassee Memorial HealthCare and Radiology Associates combined their outpatient imaging into Southeast Radiology Partners (TMH announcement). The radiology practice itself stays physician-owned, so tier A is kept with TMH in `chain` as the imaging JV partner; the imaging centres themselves are a hospital JV.",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1003866773) – Radiology Associates of Tallahassee PA",
         "npiregistry.cms.hhs.gov (NPI 1336866292) – Southeast Radiology Partners Ltd",
@@ -64,7 +64,7 @@
         "data.cms.gov – Medicare Physician & Other Practitioners 2024 (Tallahassee, IR/vascular codes)"
       ],
       "status": "Not contacted",
-      "chain": ""
+      "chain": "Tallahassee Memorial HealthCare"
     },
     {
       "tier": "B",

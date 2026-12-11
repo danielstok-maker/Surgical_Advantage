@@ -1,4 +1,4 @@
-# Jacksonville, FL GPO outreach: 38 prospects
+# Jacksonville, FL GPO outreach: 36 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -26,32 +26,30 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 | 10 | A | One Vein Clinic (Fawzi Farha, MD Inc) | Vein clinic (surgeon-led) – 2 sites | 206 Ashourian Ave, Suite 213, St. Augustine, FL 32092 (NPI); Jacksonville office 6206 Atlantic Blvd, Jacksonville, FL 32211 | (904) 990-0777 (NPI) | Dr. Fawzi Farha, MD – Owner, general/vein surgeon (former chief of surgery, HCA Florida Orange Park Hospital per profile) |
 | 11 | A | Ponte Vedra Vein Institute (Ponte Vedra Vein & Aesthetics) | IR-led vein clinic – 2 sites (also aesthetics) | 330 A1A N, Ponte Vedra Beach, FL 32082 (main); 7741 Point Meadows Dr, Unit 104, Jacksonville, FL 32256 | Not confirmed – Physician Group Holdings LLC NPI lists (904) 990-8484 (10210 San Jose Blvd Ste 4) | Dr. Megan Deacon-Casey, MD – Founder / Medical Director, interventional radiologist (former Chief of IR, St. Vincent's) |
 | 12 | A | Vein Care Center of Amelia Island | Vein clinic (surgeon-led) | 2334 S 8th St, Fernandina Beach, FL 32034 | (904) 572-3074 | Dr. Gabor Kovacs, MD – Physician / authorized official (surgeon) |
-| 13 | A | First Coast Vein, LLC | Vein clinic (radiologist-led) – STATUS UNCERTAIN | 330 A1A N, Suite 321, Ponte Vedra Beach, FL 32082 | (904) 280-0600 (NPI, 2016) | Dr. Shahid Nasir, MD – Owner (NPI authorized official), radiologist |
-| 14 | B | Riverside Endoscopy Center + Kingsley Endoscopy Center (Digestive Disease Consultants) | GI / endoscopy ASCs – 2 sites | 2151 Riverside Ave, Suite 1, Jacksonville, FL 32204; 870 Kingsley Ave, Orange Park, FL 32073 | (904) 388-8686 (Riverside); (904) 406-0633 (Kingsley) | Sherlene Harvey – Administrator, Riverside (AHCA); Edward Tennant – Administrator, Kingsley (AHCA); David McKnight – VP/CFO (NPI) |
-| 15 | B | Southpoint Surgery Center (Florida Eye Specialists) | Ophthalmic ASC (4 ORs, Medicare-certified) | 7051 Southpoint Pkwy, Suite 100, Jacksonville, FL 32216 | (904) 854-4854 | Laurie Brown – Administrator (AHCA); Florida Eye Specialists physician owners (Dr. Rajesh Shetty listed on FES NPI) |
-| 16 | B | East West Surgery Center (Harris, Wilcox & Donovan) | Ophthalmic ASC (3 ORs) | 1855 East-West Pkwy, Suite 1, Fleming Island, FL 32003 | (904) 942-8802 (ASC); practice (904) 272-2020 | Dr. Donald Downer – Administrator and 20% owner (AHCA); other owners Dr. David Hayes, Dr. J. Parker Dupree, Dr. Lawrence Levine, Dr. Russell A. Pecoraro (20% each); Eric King – practice administrator (NPI) |
-| 17 | B | Fleming Island Surgery Center (Clay Eye) | Ophthalmic ASC (4 ORs) | 1670 Eagle Harbor Pkwy, Suite B, Fleming Island, FL 32003 | (904) 644-0711 | Marjana Mullis – Administrator (AHCA) |
-| 18 | B | Eye Surgery Center of St. Augustine | Ophthalmic ASC (2 ORs) | 1400 US Hwy 1 S, Suite B, St. Augustine, FL 32084 | (904) 829-2344 | Kellie White – Administrator (AHCA); Dr. Russell Nelligan, MD – 100% owner, ophthalmologist |
-| 19 | B | Amelia Island Surgery Center | ASC (2 ORs) – ophthalmology-led | 2416 Lynndale Rd, Suite 100, Fernandina Beach, FL 32034 | (904) 775-5280 | Dr. James Russell Stackhouse, MD – Administrator and 100% owner (AHCA), ophthalmologist |
-| 20 | B | Clay Surgery Center | ASC (2 ORs) – pain / spine | 1564 Kingsley Ave, Orange Park, FL 32073 | (904) 264-0400 | Rachel Christine Wolf – Administrator (AHCA); Dr. Kenneth A. Powell, DO – 84% owner (pain medicine); Dr. Christopher R. Manees – 16% owner |
-| 21 | B | River City Surgery Center | ASC (2 ORs) – pain | 4796 Hodges Blvd, Suite 105–108, Jacksonville, FL 32224 | (904) 593-5093 | Heather Morris – Administrator (AHCA); owners Alexis A. Jimenez (60%) and Dr. Jerry R. Foltz, MD (40%, interventional pain) |
-| 22 | B | Centurion Surgery Center of Jacksonville | ASC (4 ORs) – pain / spine | 5191 First Coast Tech Pkwy, Jacksonville, FL 32224 | (904) 593-5146 | Danielle Eilene Bergantino – Administrator (AHCA); owners Drs. Christopher Roberts, Claudio Vincenty, John Carey, Michael Hanes (21% each), Emmanuel G. Gage (16%) |
-| 23 | B | Touchton Surgery Center | ASC (4 ORs, 20 recovery beds) | 9726 Touchton Rd, Suite 305, Jacksonville, FL 32246 | (904) 686-6020 | Andre El-Bahri – Administrator and 100% owner (AHCA) |
-| 24 | B | Old Moultrie Surgical Center | ASC (3 ORs) | 2460 Old Moultrie Rd, Suite 3, St. Augustine, FL 32086 | (904) 797-6627 | Mackenzie Marie Williams – Administrator (AHCA); owners Dr. Jeremy Caudill, DO (34%), James Friedenstein (33%), Joseph Cartwright (33%) |
-| 25 | B | Coastal Surgery Center (Coastal Cosmetic) | ASC (2 ORs) – plastic surgery | 4147 Southpoint Dr E, Jacksonville, FL 32216 | (904) 332-6774 | Stephanie Seran Fee – Administrator (AHCA); Dr. Timothy E. Fee, MD – 100% owner, plastic surgeon |
-| 26 | B | Surgery Center of Durbin | New ASC (4 ORs, 19 recovery beds) – STATUS UNCERTAIN | 75 Barren Way, Saint Johns, FL 32259 | (216) 780-1935 (AHCA – Ohio area code) | Jamie Thibodeaux – Administrator (AHCA) |
-| 27 | C | USPI / Borland Groover endoscopy centers – Jacksonville area | GI / endoscopy ASCs (USPI-managed JVs with Borland Groover) | Jacksonville Center for Endoscopy, 1610 Barrs St Ste B, Jacksonville 32204; Jacksonville Center for Endoscopy–Southside, 4800 Belfort Rd Ste B, Jacksonville 32256; Durbin Crossing Endoscopy Center, 150 Longleaf Pine Pkwy Ste 100, Saint Johns 32259; St. Augustine Endoscopy Center, 40 Groover Loop Ste 100, St. Augustine 32086; Orange Park Endoscopy Center, 805 Wells Rd, Orange Park 32073 | (904) 265-4801 (both Jax Center for Endoscopy sites); (904) 664-0885 (Durbin Crossing); (904) 824-6108 (St. Augustine); (904) 643-3326 (Orange Park) | Corporate supply chain (USPI). Administrators (AHCA): Denise Johnston (Jax Center for Endoscopy, both sites), Jill Tracey Davidson (Durbin Crossing), Sabrina Post (St. Augustine), Nathaniel Jessee (Orange Park) |
-| 28 | C | Surgery Partners ASCs – Jacksonville Beach Surgery Center; Riverside Surgical Center | Multi-specialty ASCs (Surgery Partners) | Jacksonville Beach Surgery Center, 3316 S Third St Ste 200, Jacksonville Beach 32250; Riverside Surgical Center, 7207 Golden Wings Rd Ste 200, Jacksonville 32244 | (904) 247-8181 (Jax Beach); (904) 389-1014 (Riverside Surgical) | Corporate supply chain (Surgery Partners). Administrators (AHCA): Jennifer A. Clayton (Jax Beach), Vanessa Marbry (Riverside Surgical) |
-| 29 | C | First Coast Orthopedic Center (SCA Health / Ascension St. Vincent's JV) | Orthopedic ASC (6 ORs) | 4035 Southpoint Blvd, Jacksonville, FL 32216 | (904) 507-6077 | Nick Lambert – Administrator (AHCA); corporate supply chain (SCA Health) |
-| 30 | C | Jacksonville Outpatient Surgery Center (Physician Partners of America) | ASC (4 ORs, 20 recovery beds) – pain / spine | 1731 Wells Rd, Suite 200, Orange Park, FL 32073 | (904) 385-2162 | Roberto Colon Santiago – Administrator (AHCA); corporate (Physician Partners of America, Tampa) |
-| 31 | C | Azura Surgery Center Jacksonville (American Access Care of Jacksonville) | Dialysis-access / vascular ASC (2 ORs) | 2416 Dunn Ave, Jacksonville, FL 32218 | (904) 353-3664 | Katrina Phillips – Administrator (AHCA); Gregg Miller – Sr VP (NPI); corporate supply chain (Azura) |
-| 32 | C | USA Vein Clinics – Jacksonville sites (USA Clinics Group) | National vein / vascular OBL chain – 2 sites | 13241 Bartram Park Blvd, Suite 801, Jacksonville, FL 32258; 2748 University Blvd W, Suite 101, Jacksonville, FL 32217 | (904) 595-3626 (Bartram Park); (904) 595-3052 (University Blvd) | Corporate supply chain (USA Clinics Group); NPI authorized official Dr. Yan Katsnelson (Owner) |
-| 33 | C | Coastal Vein & Vascular Institute (Drs. Mori, Bean & Brooks – Radiology Partners) | IR vein / vascular office | 7741 Point Meadows Dr, Units 104–106, Jacksonville, FL 32256 | (904) 399-5550 | Dr. Kurt W. Mori, MD – President (NPI), interventional radiologist; corporate (Radiology Partners) |
-| 34 | C | Eye Surgery Center of North Florida (Eye Health America) | Ophthalmic ASC (2 ORs) | 7205 Bentley Rd, Jacksonville, FL 32256 | (904) 296-4331 | Dianne Lynn Burdick – Administrator (AHCA); Dr. Frank W. Bowden – 30% owner |
-| 35 | C | Parkside Surgery Center (HCA – verify) | Multi-specialty ASC (6 ORs) | 2731 Park St, Jacksonville, FL 32205 | (904) 389-1077 | Sherlene Harvey – Administrator (AHCA) |
-| 36 | C | Ponte Vedra Ambulatory Surgery Center (Ascend Plastic Surgery Partners) | Plastic surgery ASC (2 ORs) | 209 Ponte Vedra Park Dr, Ponte Vedra Beach, FL 32082 | (904) 273-6200 | Kelly Parkes-Wilson – Administrator (AHCA); Dr. William J. Hedden – board member |
-| 37 | C | Vascular Access Center of Jacksonville (Vascular Access Centers) – STATUS UNCERTAIN | Dialysis-access center (chain) | 6820 Southpoint Pkwy, Jacksonville, FL 32216 | (215) 382-3680 (NPI – Philadelphia corporate line) | Dr. James McGuckin – CEO (NPI authorized official); corporate (Vascular Access Centers, Philadelphia) |
-| 38 | C | Advanced Vascular Resources of Jacksonville – STATUS UNCERTAIN | Vascular / interventional cardiology office (multi-site group – verify) | 4253 Salisbury Rd, Jacksonville, FL 32216 | (904) 416-1540 (NPI) | Barbara Odare – CEO (NPI authorized official); Dr. Ainsley Freshour listed |
+| 13 | B | Riverside Endoscopy Center + Kingsley Endoscopy Center (Digestive Disease Consultants) | GI / endoscopy ASCs – 2 sites | 2151 Riverside Ave, Suite 1, Jacksonville, FL 32204; 870 Kingsley Ave, Orange Park, FL 32073 | (904) 388-8686 (Riverside); (904) 406-0633 (Kingsley) | Sherlene Harvey – Administrator, Riverside (AHCA); Edward Tennant – Administrator, Kingsley (AHCA); David McKnight – VP/CFO (NPI) |
+| 14 | B | Southpoint Surgery Center (Florida Eye Specialists) | Ophthalmic ASC (4 ORs, Medicare-certified) | 7051 Southpoint Pkwy, Suite 100, Jacksonville, FL 32216 | (904) 854-4854 | Laurie Brown – Administrator (AHCA); Florida Eye Specialists physician owners (Dr. Rajesh Shetty listed on FES NPI) |
+| 15 | B | East West Surgery Center (Harris, Wilcox & Donovan) | Ophthalmic ASC (3 ORs) | 1855 East-West Pkwy, Suite 1, Fleming Island, FL 32003 | (904) 942-8802 (ASC); practice (904) 272-2020 | Dr. Donald Downer – Administrator and 20% owner (AHCA); other owners Dr. David Hayes, Dr. J. Parker Dupree, Dr. Lawrence Levine, Dr. Russell A. Pecoraro (20% each); Eric King – practice administrator (NPI) |
+| 16 | B | Fleming Island Surgery Center (Clay Eye) | Ophthalmic ASC (4 ORs) | 1670 Eagle Harbor Pkwy, Suite B, Fleming Island, FL 32003 | (904) 644-0711 | Marjana Mullis – Administrator (AHCA) |
+| 17 | B | Eye Surgery Center of St. Augustine | Ophthalmic ASC (2 ORs) | 1400 US Hwy 1 S, Suite B, St. Augustine, FL 32084 | (904) 829-2344 | Kellie White – Administrator (AHCA); Dr. Russell Nelligan, MD – 100% owner, ophthalmologist |
+| 18 | B | Amelia Island Surgery Center | ASC (2 ORs) – ophthalmology-led | 2416 Lynndale Rd, Suite 100, Fernandina Beach, FL 32034 | (904) 775-5280 | Dr. James Russell Stackhouse, MD – Administrator and 100% owner (AHCA), ophthalmologist |
+| 19 | B | Clay Surgery Center | ASC (2 ORs) – pain / spine | 1564 Kingsley Ave, Orange Park, FL 32073 | (904) 264-0400 | Rachel Christine Wolf – Administrator (AHCA); Dr. Kenneth A. Powell, DO – 84% owner (pain medicine); Dr. Christopher R. Manees – 16% owner |
+| 20 | B | River City Surgery Center | ASC (2 ORs) – pain | 4796 Hodges Blvd, Suite 105–108, Jacksonville, FL 32224 | (904) 593-5093 | Heather Morris – Administrator (AHCA); owners Alexis A. Jimenez (60%) and Dr. Jerry R. Foltz, MD (40%, interventional pain) |
+| 21 | B | Centurion Surgery Center of Jacksonville | ASC (4 ORs) – pain / spine | 5191 First Coast Tech Pkwy, Jacksonville, FL 32224 | (904) 593-5146 | Danielle Eilene Bergantino – Administrator (AHCA); owners Drs. Christopher Roberts, Claudio Vincenty, John Carey, Michael Hanes (21% each), Emmanuel G. Gage (16%) |
+| 22 | B | Touchton Surgery Center | ASC (4 ORs, 20 recovery beds) | 9726 Touchton Rd, Suite 305, Jacksonville, FL 32246 | (904) 686-6020 | Andre El-Bahri – Administrator and 100% owner (AHCA) |
+| 23 | B | Old Moultrie Surgical Center | ASC (3 ORs) | 2460 Old Moultrie Rd, Suite 3, St. Augustine, FL 32086 | (904) 797-6627 | Mackenzie Marie Williams – Administrator (AHCA); owners Dr. Jeremy Caudill, DO (34%), James Friedenstein (33%), Joseph Cartwright (33%) |
+| 24 | B | Coastal Surgery Center (Coastal Cosmetic) | ASC (2 ORs) – plastic surgery | 4147 Southpoint Dr E, Jacksonville, FL 32216 | (904) 332-6774 | Stephanie Seran Fee – Administrator (AHCA); Dr. Timothy E. Fee, MD – 100% owner, plastic surgeon |
+| 25 | B | Surgery Center of Durbin | New ASC (4 ORs, 19 recovery beds) – STATUS UNCERTAIN | 75 Barren Way, Saint Johns, FL 32259 | (216) 780-1935 (AHCA – Ohio area code) | Jamie Thibodeaux – Administrator (AHCA) |
+| 26 | C | USPI / Borland Groover endoscopy centers – Jacksonville area | GI / endoscopy ASCs (USPI-managed JVs with Borland Groover) | Jacksonville Center for Endoscopy, 1610 Barrs St Ste B, Jacksonville 32204; Jacksonville Center for Endoscopy–Southside, 4800 Belfort Rd Ste B, Jacksonville 32256; Durbin Crossing Endoscopy Center, 150 Longleaf Pine Pkwy Ste 100, Saint Johns 32259; St. Augustine Endoscopy Center, 40 Groover Loop Ste 100, St. Augustine 32086; Orange Park Endoscopy Center, 805 Wells Rd, Orange Park 32073 | (904) 265-4801 (both Jax Center for Endoscopy sites); (904) 664-0885 (Durbin Crossing); (904) 824-6108 (St. Augustine); (904) 643-3326 (Orange Park) | Corporate supply chain (USPI). Administrators (AHCA): Denise Johnston (Jax Center for Endoscopy, both sites), Jill Tracey Davidson (Durbin Crossing), Sabrina Post (St. Augustine), Nathaniel Jessee (Orange Park) |
+| 27 | C | Surgery Partners ASCs – Jacksonville Beach Surgery Center; Riverside Surgical Center | Multi-specialty ASCs (Surgery Partners) | Jacksonville Beach Surgery Center, 3316 S Third St Ste 200, Jacksonville Beach 32250; Riverside Surgical Center, 7207 Golden Wings Rd Ste 200, Jacksonville 32244 | (904) 247-8181 (Jax Beach); (904) 389-1014 (Riverside Surgical) | Corporate supply chain (Surgery Partners). Administrators (AHCA): Jennifer A. Clayton (Jax Beach), Vanessa Marbry (Riverside Surgical) |
+| 28 | C | First Coast Orthopedic Center (SCA Health / Ascension St. Vincent's JV) | Orthopedic ASC (6 ORs) | 4035 Southpoint Blvd, Jacksonville, FL 32216 | (904) 507-6077 | Nick Lambert – Administrator (AHCA); corporate supply chain (SCA Health) |
+| 29 | C | Jacksonville Outpatient Surgery Center (Physician Partners of America) | ASC (4 ORs, 20 recovery beds) – pain / spine | 1731 Wells Rd, Suite 200, Orange Park, FL 32073 | (904) 385-2162 | Roberto Colon Santiago – Administrator (AHCA); corporate (Physician Partners of America, Tampa) |
+| 30 | C | Azura Surgery Center Jacksonville (American Access Care of Jacksonville) | Dialysis-access / vascular ASC (2 ORs) | 2416 Dunn Ave, Jacksonville, FL 32218 | (904) 353-3664 | Katrina Phillips – Administrator (AHCA); Gregg Miller – Sr VP (NPI); corporate supply chain (Azura) |
+| 31 | C | USA Vein Clinics – Jacksonville sites (USA Clinics Group) | National vein / vascular OBL chain – 2 sites | 13241 Bartram Park Blvd, Suite 801, Jacksonville, FL 32258; 2748 University Blvd W, Suite 101, Jacksonville, FL 32217 | (904) 595-3626 (Bartram Park); (904) 595-3052 (University Blvd) | Corporate supply chain (USA Clinics Group); NPI authorized official Dr. Yan Katsnelson (Owner) |
+| 32 | C | Eye Surgery Center of North Florida (Eye Health America) | Ophthalmic ASC (2 ORs) | 7205 Bentley Rd, Jacksonville, FL 32256 | (904) 296-4331 | Dianne Lynn Burdick – Administrator (AHCA); Dr. Frank W. Bowden – 30% owner |
+| 33 | C | Parkside Surgery Center (HCA – verify) | Multi-specialty ASC (6 ORs) | 2731 Park St, Jacksonville, FL 32205 | (904) 389-1077 | Sherlene Harvey – Administrator (AHCA) |
+| 34 | C | Ponte Vedra Ambulatory Surgery Center (Ascend Plastic Surgery Partners) | Plastic surgery ASC (2 ORs) | 209 Ponte Vedra Park Dr, Ponte Vedra Beach, FL 32082 | (904) 273-6200 | Kelly Parkes-Wilson – Administrator (AHCA); Dr. William J. Hedden – board member |
+| 35 | C | Vascular Access Center of Jacksonville (Vascular Access Centers) – STATUS UNCERTAIN | Dialysis-access center (chain) | 6820 Southpoint Pkwy, Jacksonville, FL 32216 | (215) 382-3680 (NPI – Philadelphia corporate line) | Dr. James McGuckin – CEO (NPI authorized official); corporate (Vascular Access Centers, Philadelphia) |
+| 36 | C | Advanced Vascular Resources of Jacksonville – STATUS UNCERTAIN | Vascular / interventional cardiology office (multi-site group – verify) | 4253 Salisbury Rd, Jacksonville, FL 32216 | (904) 416-1540 (NPI) | Barbara Odare – CEO (NPI authorized official); Dr. Ainsley Freshour listed |
 
 ## Facility details
 
@@ -206,8 +204,8 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 - **Contact:** Dr. Megan Deacon-Casey, MD – Founder / Medical Director, interventional radiologist (former Chief of IR, St. Vincent's)
 - **Email:** Not public – call the office or use the website contact form
 - **Specialties:** Vein ablation, sclerotherapy; aesthetics and weight loss (Ageless Rejuvenation, FemmeWell)
-- **Notes:** The Point Meadows suite is close to Coastal Vein & Vascular Institute (Units 104–106) – check the two are separate. Cosmetic services heavy; vein supply spend is moderate.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1003478827); pontevedravein.com (search snippets); agelessjax.com/our-team/dr-deacon-casey; mapquest.com (Ponte Vedra Vein Institute)
+- **Notes:** The Point Meadows suite is close to Coastal Vein & Vascular Institute (Units 104–106) – check the two are separate. Cosmetic services heavy; vein supply spend is moderate. Merged 2026-12-11: First Coast Vein, LLC (Dr. Shahid Nasir, NPI 1457755373, last updated 2016) shares this practice's suite (330 A1A N #321) and phone (904-280-0600), so it is treated as an older entity of this practice, not a separate prospect. The Jacksonville office (7741 Point Meadows Dr #104) is the suite once registered to Coastal Vein & Vascular Institute, LLC (Dr. Kurt Mori, NPI 1689052359, last updated 2016; Drs. Mori, Bean & Brooks, a Radiology Partners practice); that row was removed as the vein office there now runs as Ponte Vedra Vein. Confirm Ponte Vedra Vein is not tied to Radiology Partners. Other phone seen: (904) 280-0600.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1003478827); pontevedravein.com (search snippets); agelessjax.com/our-team/dr-deacon-casey; mapquest.com (Ponte Vedra Vein Institute); npiregistry.cms.hhs.gov (NPI 1457755373 – First Coast Vein, LLC); npiregistry.cms.hhs.gov (NPI 1689052359 – Coastal Vein & Vascular Institute, LLC); npiregistry.cms.hhs.gov (NPI 1003478827 – Physician Group Holdings, LLC)
 
 ---
 
@@ -220,26 +218,12 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 - **Contact:** Dr. Gabor Kovacs, MD – Physician / authorized official (surgeon)
 - **Email:** Not public – call the office or use the website contact form
 - **Specialties:** Venous insufficiency, vein treatment
-- **Notes:** Only vein practice found in Nassau County. Same address as Amelia Institute of Cardiology and Medicine (NPI 1629263496, Dr. Farid Ullah). NPI last updated 2018 – verify active. FLAG: BizQuest lists the practice for sale ($350,000) and MapQuest shows it closed – verify it still operates and who owns it.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1396257242); npiregistry.cms.hhs.gov (NPI 1003955113)
+- **Notes:** Only vein practice found in Nassau County. Same address as Amelia Institute of Cardiology and Medicine (NPI 1629263496, Dr. Farid Ullah). NPI last updated 2018 – verify active. STATUS UNCERTAIN (2026-12-11): BizQuest lists a Fernandina Beach vein practice for sale ($350,000) and MapQuest marks it closed, but Dr. Kovacs billed Medicare in 2024 at 2334 S 8th St (office vein ablation, duplex scans, new-patient visits) and the NPI is still active. Not removed; call before outreach to confirm it operates and who owns it.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1396257242); npiregistry.cms.hhs.gov (NPI 1003955113); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1003955113: Kovacs, 36478/93970 in office)
 
 ---
 
-### 13. First Coast Vein, LLC
-
-- **Tier:** A – Independent vascular / IR / OBL (best fit)
-- **Address:** 330 A1A N, Suite 321, Ponte Vedra Beach, FL 32082
-- **Phone:** (904) 280-0600 (NPI, 2016)
-- **Website:** pontevedravein.com
-- **Contact:** Dr. Shahid Nasir, MD – Owner (NPI authorized official), radiologist
-- **Email:** Not public – call the office or use the website contact form
-- **Specialties:** Vein treatment (verify)
-- **Notes:** Found only in the NPI registry (last updated 2016); no current web presence found. Verify it still operates before any outreach. FLAG: same suite (330 A1A N #321) and phone (904-280-0600) as Ponte Vedra Vein Institute / Ponte Vedra Vein & Aesthetics – appears to operate under that name; verify.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1457755373); npiregistry.cms.hhs.gov (NPI 1811904238)
-
----
-
-### 14. Riverside Endoscopy Center + Kingsley Endoscopy Center (Digestive Disease Consultants)
+### 13. Riverside Endoscopy Center + Kingsley Endoscopy Center (Digestive Disease Consultants)
 
 - **Tier:** B – Independent ASC
 - **Address:** 2151 Riverside Ave, Suite 1, Jacksonville, FL 32204; 870 Kingsley Ave, Orange Park, FL 32073
@@ -253,7 +237,7 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 
 ---
 
-### 15. Southpoint Surgery Center (Florida Eye Specialists)
+### 14. Southpoint Surgery Center (Florida Eye Specialists)
 
 - **Tier:** B – Independent ASC
 - **Address:** 7051 Southpoint Pkwy, Suite 100, Jacksonville, FL 32216
@@ -267,7 +251,7 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 
 ---
 
-### 16. East West Surgery Center (Harris, Wilcox & Donovan)
+### 15. East West Surgery Center (Harris, Wilcox & Donovan)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1855 East-West Pkwy, Suite 1, Fleming Island, FL 32003
@@ -281,7 +265,7 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 
 ---
 
-### 17. Fleming Island Surgery Center (Clay Eye)
+### 16. Fleming Island Surgery Center (Clay Eye)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1670 Eagle Harbor Pkwy, Suite B, Fleming Island, FL 32003
@@ -295,7 +279,7 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 
 ---
 
-### 18. Eye Surgery Center of St. Augustine
+### 17. Eye Surgery Center of St. Augustine
 
 - **Tier:** B – Independent ASC
 - **Address:** 1400 US Hwy 1 S, Suite B, St. Augustine, FL 32084
@@ -309,7 +293,7 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 
 ---
 
-### 19. Amelia Island Surgery Center
+### 18. Amelia Island Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 2416 Lynndale Rd, Suite 100, Fernandina Beach, FL 32034
@@ -323,7 +307,7 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 
 ---
 
-### 20. Clay Surgery Center
+### 19. Clay Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 1564 Kingsley Ave, Orange Park, FL 32073
@@ -337,7 +321,7 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 
 ---
 
-### 21. River City Surgery Center
+### 20. River City Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 4796 Hodges Blvd, Suite 105–108, Jacksonville, FL 32224
@@ -351,7 +335,7 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 
 ---
 
-### 22. Centurion Surgery Center of Jacksonville
+### 21. Centurion Surgery Center of Jacksonville
 
 - **Tier:** B – Independent ASC
 - **Address:** 5191 First Coast Tech Pkwy, Jacksonville, FL 32224
@@ -365,7 +349,7 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 
 ---
 
-### 23. Touchton Surgery Center
+### 22. Touchton Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 9726 Touchton Rd, Suite 305, Jacksonville, FL 32246
@@ -379,7 +363,7 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 
 ---
 
-### 24. Old Moultrie Surgical Center
+### 23. Old Moultrie Surgical Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 2460 Old Moultrie Rd, Suite 3, St. Augustine, FL 32086
@@ -393,7 +377,7 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 
 ---
 
-### 25. Coastal Surgery Center (Coastal Cosmetic)
+### 24. Coastal Surgery Center (Coastal Cosmetic)
 
 - **Tier:** B – Independent ASC
 - **Address:** 4147 Southpoint Dr E, Jacksonville, FL 32216
@@ -407,7 +391,7 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 
 ---
 
-### 26. Surgery Center of Durbin
+### 25. Surgery Center of Durbin
 
 - **Tier:** B – Independent ASC
 - **Address:** 75 Barren Way, Saint Johns, FL 32259
@@ -416,12 +400,13 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 - **Contact:** Jamie Thibodeaux – Administrator (AHCA)
 - **Email:** Not public – call the office or use the website contact form
 - **Specialties:** Not confirmed
-- **Notes:** Licensed 4/23/2026 to Jacksonville Ambulatory Surgery Center LLC; AHCA lists no owners. May be tied to a hospital or developer (UF Health and Flagler Health+ both have Durbin Park campuses) – check ownership before outreach; drop if hospital-owned. FLAG: the center's For Physicians page describes a relationship with SCA Health (Optum) – check ownership before outreach.
+- **Chain:** SCA Health (Optum / UnitedHealth)
+- **Notes:** Licensed 4/23/2026 to Jacksonville Ambulatory Surgery Center LLC; AHCA lists no owners. May be tied to a hospital or developer (UF Health and Flagler Health+ both have Durbin Park campuses) – check ownership before outreach; drop if hospital-owned. 2026-12-11: the center's own For Physicians page describes a relationship with SCA Health (Optum); no news or filing names SCA as owner, and AHCA lists no owners. Chain set to SCA Health; tier B kept for now. Move to tier C if SCA (or a hospital) holds the majority: check the AHCA owners once listed.
 - **Sources:** quality.healthfinder.fl.gov (AHCA ASC profile, licence #1580: owners/administrator)
 
 ---
 
-### 27. USPI / Borland Groover endoscopy centers – Jacksonville area
+### 26. USPI / Borland Groover endoscopy centers – Jacksonville area
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Jacksonville Center for Endoscopy, 1610 Barrs St Ste B, Jacksonville 32204; Jacksonville Center for Endoscopy–Southside, 4800 Belfort Rd Ste B, Jacksonville 32256; Durbin Crossing Endoscopy Center, 150 Longleaf Pine Pkwy Ste 100, Saint Johns 32259; St. Augustine Endoscopy Center, 40 Groover Loop Ste 100, St. Augustine 32086; Orange Park Endoscopy Center, 805 Wells Rd, Orange Park 32073
@@ -436,7 +421,7 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 
 ---
 
-### 28. Surgery Partners ASCs – Jacksonville Beach Surgery Center; Riverside Surgical Center
+### 27. Surgery Partners ASCs – Jacksonville Beach Surgery Center; Riverside Surgical Center
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Jacksonville Beach Surgery Center, 3316 S Third St Ste 200, Jacksonville Beach 32250; Riverside Surgical Center, 7207 Golden Wings Rd Ste 200, Jacksonville 32244
@@ -451,7 +436,7 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 
 ---
 
-### 29. First Coast Orthopedic Center (SCA Health / Ascension St. Vincent's JV)
+### 28. First Coast Orthopedic Center (SCA Health / Ascension St. Vincent's JV)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 4035 Southpoint Blvd, Jacksonville, FL 32216
@@ -466,7 +451,7 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 
 ---
 
-### 30. Jacksonville Outpatient Surgery Center (Physician Partners of America)
+### 29. Jacksonville Outpatient Surgery Center (Physician Partners of America)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1731 Wells Rd, Suite 200, Orange Park, FL 32073
@@ -481,7 +466,7 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 
 ---
 
-### 31. Azura Surgery Center Jacksonville (American Access Care of Jacksonville)
+### 30. Azura Surgery Center Jacksonville (American Access Care of Jacksonville)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2416 Dunn Ave, Jacksonville, FL 32218
@@ -496,7 +481,7 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 
 ---
 
-### 32. USA Vein Clinics – Jacksonville sites (USA Clinics Group)
+### 31. USA Vein Clinics – Jacksonville sites (USA Clinics Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 13241 Bartram Park Blvd, Suite 801, Jacksonville, FL 32258; 2748 University Blvd W, Suite 101, Jacksonville, FL 32217
@@ -511,22 +496,7 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 
 ---
 
-### 33. Coastal Vein & Vascular Institute (Drs. Mori, Bean & Brooks – Radiology Partners)
-
-- **Tier:** C – Chain / corporate (pitch corporate)
-- **Address:** 7741 Point Meadows Dr, Units 104–106, Jacksonville, FL 32256
-- **Phone:** (904) 399-5550
-- **Website:** None found
-- **Contact:** Dr. Kurt W. Mori, MD – President (NPI), interventional radiologist; corporate (Radiology Partners)
-- **Email:** Not public – call the office or use the website contact form
-- **Specialties:** Endovascular intervention, vein treatment
-- **Chain:** Radiology Partners
-- **Notes:** NPI: subpart of Drs. Mori, Bean & Brooks PA, which job ads describe as a Radiology Partners practice. Chain already logged. NPI last updated 2016 – verify the vein office is active. FLAG: Ponte Vedra Vein Institute (pontevedravein.com) lists its Jacksonville office at 7741 Point Meadow Dr #104, the same suite – vein office may now be that practice; no own site found.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1689052359); stedi.com NPI record (parent Drs. Mori, Bean & Brooks); doximity.com careers (Mori, Bean and Brooks – Radiology Partners)
-
----
-
-### 34. Eye Surgery Center of North Florida (Eye Health America)
+### 32. Eye Surgery Center of North Florida (Eye Health America)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 7205 Bentley Rd, Jacksonville, FL 32256
@@ -541,7 +511,7 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 
 ---
 
-### 35. Parkside Surgery Center (HCA – verify)
+### 33. Parkside Surgery Center (HCA – verify)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2731 Park St, Jacksonville, FL 32205
@@ -556,7 +526,7 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 
 ---
 
-### 36. Ponte Vedra Ambulatory Surgery Center (Ascend Plastic Surgery Partners)
+### 34. Ponte Vedra Ambulatory Surgery Center (Ascend Plastic Surgery Partners)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 209 Ponte Vedra Park Dr, Ponte Vedra Beach, FL 32082
@@ -571,7 +541,7 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 
 ---
 
-### 37. Vascular Access Center of Jacksonville (Vascular Access Centers) – STATUS UNCERTAIN
+### 35. Vascular Access Center of Jacksonville (Vascular Access Centers) – STATUS UNCERTAIN
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 6820 Southpoint Pkwy, Jacksonville, FL 32216
@@ -586,7 +556,7 @@ Covers Duval, St. Johns, Clay and Nassau. All 42 licensed ASCs in the four count
 
 ---
 
-### 38. Advanced Vascular Resources of Jacksonville – STATUS UNCERTAIN
+### 36. Advanced Vascular Resources of Jacksonville – STATUS UNCERTAIN
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 4253 Salisbury Rd, Jacksonville, FL 32216

@@ -196,7 +196,7 @@
       "website": "poscmd.com",
       "contact": "Amber Winkis – Administrator (AHCA); Karl Thorpe – Director of Operations (NPI official)",
       "email": "Not public – call office",
-      "notes": "AHCA owners shown: Erik C. Nilssen 13%, Matthew Mai 13% (orthopaedics), Mark Giovanini 10% (neurosurgery), Jason Capra 7% – only 43% listed, no management company named. A USPI job posting places it in the USPI network and the NPI uses a Palm Beach (561) number: may be USPI-managed or part-owned. Tier C if USPI holds the rest – verify. Same building as Panhandle Vascular Surgical Specialists. USPI link from a job posting only: verify. poscmd.com seen in search (surgeons page), not otherwise checked. FLAG: a search summary said the AHCA profile shows a 'Facility Closed' label although the licence is active to 11/2027. Verify it is open.",
+      "notes": "AHCA owners shown: Erik C. Nilssen 13%, Matthew Mai 13% (orthopaedics), Mark Giovanini 10% (neurosurgery), Jason Capra 7% – only 43% listed, no management company named. A USPI job posting places it in the USPI network and the NPI uses a Palm Beach (561) number: may be USPI-managed or part-owned. Tier C if USPI holds the rest – verify. Same building as Panhandle Vascular Surgical Specialists. USPI link from a job posting only: verify. poscmd.com seen in search (surgeons page), not otherwise checked. Status checked 2026-12-11: the AHCA profile shows licence LICENSED, FacilityIsClosed False and no closed date; the 'Facility Closed' text a search tool picked up is page template code. Open.",
       "chain": "USPI (Tenet)",
       "status": "Not contacted",
       "sources": [
