@@ -3,6 +3,8 @@
 Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
+- Merged PA's Philadelphia verification (CMS Provider of Services file + AAAHC; closed centers removed, incl. Azura Langhorne and Elkins Park and Grant Surgicenter; 2 tier B added) and part of Pittsburgh's, plus FL's IAC/NSCH clean-up (counts unchanged). PA added rows for its 3 new areas, so the board now counts 24 areas. Allowed www.pa.gov and imagery.pasda.psu.edu so PA can check state ASC licensure.
+- The CMS Provider of Services ASC file (data.cms.gov) is the best open/closed check: certification and termination dates plus the accreditor for every ASC. Added to research rules.
 - **All 21 original areas done: 615 prospects.** Merged NY Staten Island (20: A 5, B 10, C 5) and NY's pain-only clean-up (Westchester 23, Long Island 33), plus CT's QuadA check (two tier-A leads, Vascular Care CT and CT Vascular Center, match QuadA; Milford Vascular Institute not found).
 - **Vein Specialist Centers** (cross-state, NJ + NY): NJ owns it under the HQ rule. The NJ chat confirms the HQ and lists it once there; until then the Staten Island row stays so it isn't lost, and becomes a note once NJ has it.
 - **NSCH settled: USPI.** FL pulled all 16 AHCA licences naming NSCH; every one lists USPI Holding Company, Inc. at 100% as top owner of record. Surgery Partners' FL centers use other entities (Surgery Center Holdings Inc, SGRY SP Management, Ambulatory Resource Centres, NovaMed).

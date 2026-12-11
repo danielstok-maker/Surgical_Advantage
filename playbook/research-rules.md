@@ -3,7 +3,7 @@
 ## Good sources
 - NPI registry (npiregistry.cms.hhs.gov) and NPI lookup sites: names, addresses, authorized officials.
 - State health department facility listings (NY: NYS DOH; NJ: DOH licensed facilities; PA: DOH ASC list; CT: DPH licensing; FL: AHCA FloridaHealthFinder).
-- CMS Care Compare / Medicare-certified ASC lists.
+- CMS Care Compare / Medicare-certified ASC lists. **Best open/closed check:** the CMS Provider of Services (POS) ASC file on data.cms.gov, which has certification and termination dates and the accreditor for every ASC.
 - Accreditation directories, the best way to **find** ASCs and OBLs in an area (search by state/ZIP, then check each hit):
   - **QuadA** (quada.org): "Find a facility". Accredits many office-based surgery suites and OBLs.
   - **AAAHC** (www.aaahc.org): accredited ASCs and office-based practices.
