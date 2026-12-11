@@ -20,11 +20,11 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 | State | Area | Prospects | Spreadsheet | Readable copy |
 |---|---|---|---|---|
 | NY | Brooklyn | 25 (A 8, B 12, C 5) | [brooklyn_gpo_prospects.xlsx](../states/NY/brooklyn/brooklyn_gpo_prospects.xlsx) | [brooklyn_gpo_outreach.md](../states/NY/brooklyn/brooklyn_gpo_outreach.md) |
-| NY | Queens | 22 (A 6, B 11, C 5), list only | [queens_gpo_prospects.xlsx](../states/NY/queens/queens_gpo_prospects.xlsx) | [queens_gpo_outreach.md](../states/NY/queens/queens_gpo_outreach.md) |
+| NY | Queens | 22 (A 6, B 10, C 6), list only | [queens_gpo_prospects.xlsx](../states/NY/queens/queens_gpo_prospects.xlsx) | [queens_gpo_outreach.md](../states/NY/queens/queens_gpo_outreach.md) |
 | NY | Manhattan | 37 (A 12, B 14, C 11), list only | [manhattan_gpo_prospects.xlsx](../states/NY/manhattan/manhattan_gpo_prospects.xlsx) | [manhattan_gpo_outreach.md](../states/NY/manhattan/manhattan_gpo_outreach.md) |
 | NY | Bronx | 24 (A 6, B 11, C 7), list only | [bronx_gpo_prospects.xlsx](../states/NY/bronx/bronx_gpo_prospects.xlsx) | [bronx_gpo_outreach.md](../states/NY/bronx/bronx_gpo_outreach.md) |
 | NY | Staten Island | 16 (A 3, B 8, C 5), list only | [staten_island_gpo_prospects.xlsx](../states/NY/staten-island/staten_island_gpo_prospects.xlsx) | [staten_island_gpo_outreach.md](../states/NY/staten-island/staten_island_gpo_outreach.md) |
-| NY | Long Island | 31 (A 9, B 13, C 9), list only | [long_island_gpo_prospects.xlsx](../states/NY/long-island/long_island_gpo_prospects.xlsx) | [long_island_gpo_outreach.md](../states/NY/long-island/long_island_gpo_outreach.md) |
+| NY | Long Island | 31 (A 9, B 12, C 10), list only | [long_island_gpo_prospects.xlsx](../states/NY/long-island/long_island_gpo_prospects.xlsx) | [long_island_gpo_outreach.md](../states/NY/long-island/long_island_gpo_outreach.md) |
 | NY | Westchester | 21 (A 8, B 5, C 8), list only | [westchester_gpo_prospects.xlsx](../states/NY/westchester/westchester_gpo_prospects.xlsx) | [westchester_gpo_outreach.md](../states/NY/westchester/westchester_gpo_outreach.md) |
 | NY | Hudson Valley | 16 (A 3, B 10, C 3), list only | [hudson_valley_gpo_prospects.xlsx](../states/NY/hudson-valley/hudson_valley_gpo_prospects.xlsx) | [hudson_valley_gpo_outreach.md](../states/NY/hudson-valley/hudson_valley_gpo_outreach.md) |
 | NY | Albany / Capital Region | 15 (A 2, B 10, C 3), list only | [albany_gpo_prospects.xlsx](../states/NY/albany/albany_gpo_prospects.xlsx) | [albany_gpo_outreach.md](../states/NY/albany/albany_gpo_outreach.md) |
@@ -65,7 +65,8 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 ## Open work (slow mode: one at a time, started by the main chat, in this order)
 
 1. **CRM step 5, dashboard** (CRM chat, `claude/crm`): step 4 (pipeline board) is built; waiting for the user's feedback.
-2. **Websites cleanup** (rule: a URL or exactly "None found"): NY, CT, PA empty fields done 2026-12-11; CT and PA fully clean. NJ cleaned 2026-12-11. Still holding placeholders ("Not confirmed", "Not found", notes): NY 114, then FL ~285, one fresh state chat each.
+2. **Websites cleanup** (rule: a URL or exactly "None found"): NY, CT, PA empty fields done 2026-12-11; CT and PA fully clean. NJ and NY cleaned 2026-12-11. Still holding placeholders ("Not confirmed", "Not found", notes): FL ~285, one fresh state chat each.
 3. **CRM clean-up list**: `facility_id` field (CRM's SI-xxxxx IDs) in prospects.json; review 83 possible duplicates, 24 chain-tier conflicts, 61 unmapped chain names; older FL areas use non-exact chain strings (e.g. "USPI (Tenet) – NSCH").
 4. **CT small fixes** (from the websites pass, see decisions.md): drop Orthopaedic & Neurosurgery Center of Greenwich; check Avon Cardiology (Dr. Sagiv, Trinity Health?), K&H Medical Cromwell and Modern Vein Care of CT.
 5. **NJ ownership checks** (from the websites pass, see decisions.md): Virtua-listed ASCs (Old Bridge, Campus Eye, Bergen-Passaic), Hamilton Endoscopy (RWJBH), Franklin SC (SCA), Teaneck GI (Covenant), North Jersey Vein Laser (CVR), NASPAC (Penn).
+6. **NY checks** (from the websites cleanup, see decisions.md): 5 status-uncertain centers, 3 addresses, Central NY Eye Center (Optum?), Mason Eye → APEX, Frontier at Flushing Endoscopy, Majlessi duplicate.

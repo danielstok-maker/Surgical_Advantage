@@ -4,6 +4,8 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
 
+- **NY websites cleanup merged; all NY rows conform.** 114 rows fixed: 31 URLs, 83 "None found". Island Eye Surgicenter (Long Island) and The Mackool Eye Institute (Queens) moved B→C under Spectrum Vision Partners / OCLI (listed on OCLI's site). Flagged for a later NY pass (open work): status uncertain for Northern GI Endoscopy (Albany), Kips Bay Endoscopy, Retinal ASC of NY, Manhattan Surgery Center, East Side Endoscopy; addresses for Dutchess ASC, Cardiovascular & Medical Associates of HV, Dr. Dossa (Staten Island); Central NY Eye Center maybe Optum; Mason Eye SC now APEX Eye SC; Frontier's role at Flushing Endoscopy unconfirmed; Dr. Majlessi's Rye and Flushing practices likely one group (pitch once).
+
 - **NJ websites cleanup merged.** All 95 placeholder rows fixed: 29 official URLs, 66 "None found"; all 123 NJ rows conform and build. No tiers changed. Possible tier changes left for a later NJ pass (open work): Endo Surgi Center of Old Bridge, Campus Eye Group ASC and Bergen-Passaic Cataract (on Virtua's locations page, likely B→C), Hamilton Endoscopy (on rwjbh.org), Franklin Surgical Center (2018 SCA tie), Teaneck GI & Endoscopy (Covenant), North Jersey Vein Laser Center (same address as CVR North Bergen), NASPAC (Penn Medicine?).
 
 - **PA websites backfill merged; all 141 PA rows have a website (41 "None found").** Varis Vein Institute address and phone updated (Hermitage). CT and PA are now fully clean. A check across all states found ~490 rows in NY (114), NJ (95) and FL (~285) holding placeholders such as "Not confirmed" or "Not found" instead of a URL or "None found"; the earlier NY pass only filled empty fields. Cleanup runs next, one state at a time: NJ, NY, FL.
