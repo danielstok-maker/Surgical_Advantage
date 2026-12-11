@@ -6,10 +6,10 @@ Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync
 |---|---|---|---|---|
 | NY | 12 / 12 | 261 | — | — |
 | NJ | 3 / 3 | 123 | — | — |
-| PA | 6 / 6 | 131 | — | — |
+| PA | 6 / 7 | 137 | Venango/Mercer | — |
 | CT | 7 / 7 | 95 | — | — |
 | FL | 11 / 11 | 364 | — | — |
-| **Total** | **39 / 39** | **974** | | |
+| **Total** | **39 / 40** | **980** | | |
 
 Nothing has been sent in any area.
 
@@ -35,7 +35,7 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 | NJ | Central Jersey | 58 (A 12, B 34, C 12), list only | [central_jersey_gpo_prospects.xlsx](../states/NJ/central-jersey/central_jersey_gpo_prospects.xlsx) | [central_jersey_gpo_outreach.md](../states/NJ/central-jersey/central_jersey_gpo_outreach.md) |
 | NJ | South Jersey | 30 (A 9, B 12, C 9), list only | [south_jersey_gpo_prospects.xlsx](../states/NJ/south-jersey/south_jersey_gpo_prospects.xlsx) | [south_jersey_gpo_outreach.md](../states/NJ/south-jersey/south_jersey_gpo_outreach.md) |
 | PA | Philadelphia & suburbs | 33 (A 13, B 12, C 8), list only | [philadelphia_gpo_prospects.xlsx](../states/PA/philadelphia/philadelphia_gpo_prospects.xlsx) | [philadelphia_gpo_outreach.md](../states/PA/philadelphia/philadelphia_gpo_outreach.md) |
-| PA | Pittsburgh | 26 (A 9, B 10, C 7), list only | [pittsburgh_gpo_prospects.xlsx](../states/PA/pittsburgh/pittsburgh_gpo_prospects.xlsx) | [pittsburgh_gpo_outreach.md](../states/PA/pittsburgh/pittsburgh_gpo_outreach.md) |
+| PA | Pittsburgh | 32 (A 9, B 15, C 8), list only | [pittsburgh_gpo_prospects.xlsx](../states/PA/pittsburgh/pittsburgh_gpo_prospects.xlsx) | [pittsburgh_gpo_outreach.md](../states/PA/pittsburgh/pittsburgh_gpo_outreach.md) |
 | PA | Lehigh Valley | 15 (A 1, B 8, C 6), list only | [lehigh_valley_gpo_prospects.xlsx](../states/PA/lehigh-valley/lehigh_valley_gpo_prospects.xlsx) | [lehigh_valley_gpo_outreach.md](../states/PA/lehigh-valley/lehigh_valley_gpo_outreach.md) |
 | PA | Harrisburg/Lancaster/York | 30 (A 7, B 15, C 8), list only | [harrisburg_lancaster_york_gpo_prospects.xlsx](../states/PA/harrisburg-lancaster-york/harrisburg_lancaster_york_gpo_prospects.xlsx) | [harrisburg_lancaster_york_gpo_outreach.md](../states/PA/harrisburg-lancaster-york/harrisburg_lancaster_york_gpo_outreach.md) |
 | PA | Scranton/Wilkes-Barre | 19 (A 5, B 8, C 6), list only | [scranton_wilkes_barre_gpo_prospects.xlsx](../states/PA/scranton-wilkes-barre/scranton_wilkes_barre_gpo_prospects.xlsx) | [scranton_wilkes_barre_gpo_outreach.md](../states/PA/scranton-wilkes-barre/scranton_wilkes_barre_gpo_outreach.md) |

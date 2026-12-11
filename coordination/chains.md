@@ -155,6 +155,7 @@ _Possible shared management, unconfirmed: Amanda Ricca is CEO of Pain Center of 
 | **WellSpan Health**, **Penn State Health**, **Lancaster General (Penn Medicine)** | PA: Harrisburg/Lancaster/York | Employ most central-PA vascular/IR doctors with UPMC. |
 | **Geisinger**, **Tenor Health Foundation** | PA: Scranton/Wilkes-Barre | With LVHN, employ nearly all NEPA vascular/IR doctors. Tenor (nonprofit) bought the former Commonwealth Health/CHS NEPA hospitals on 2026-02-01. |
 | **UPMC**, **Independence Health System** | PA: Pittsburgh, Erie (UPMC Hamot) (UPMC also central PA) | UPMC: East Side SC, Digestive Health & Endoscopy, +5 more ASCs. Independence: Benbrook (Butler), Laurel Surgical Center (Greensburg). |
+| **Penn Highlands Healthcare / Monongahela Valley Hospital** | PA: Pittsburgh | JV partner in Spartan Health Surgicenter (Monongahela), kept tier B; moves to C if the hospital holds the majority. |
 | **LECOM Health** | PA: Erie | Owns LECOM ASC, which has a cath lab: benchmark contact for a corporate pitch. With UPMC Hamot and AHN Saint Vincent, employs nearly all Erie vascular/IR doctors. |
 | **St. Luke's University Health Network** | PA: Lehigh Valley | Twin Rivers Endoscopy. |
 | Other PA systems (noted only) | PA: Philadelphia | Wills Eye, ChristianaCare, Main Line Health, Holy Redeemer, Grand View. |

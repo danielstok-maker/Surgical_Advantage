@@ -4,6 +4,8 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
 
+- **PA Pittsburgh extras merged: 6 licensed ASCs added (5 B, 1 C); Pittsburgh now 32, PA 137.** Premier Surgery Center of Pittsburgh left off (one plastic-surgery practice's in-office ASC). Venango/Mercer is running.
+
 - **NY complete: 12/12 areas.** Syracuse 17 (3 A, 12 B, 2 C); Buffalo 24 (7 A, 9 B, 8 C). Upstate totals: Hudson Valley 16, Albany 15, Rochester 13, Syracuse 17, Buffalo 24. Best upstate leads: Blessios Medical, The Vein Treatment Center, Venous Institute of Buffalo (Buffalo); A.M.P. of NY IR Center (Syracuse); Epic Heart and Vascular Care (Hudson Valley).
 - **PE-platform affiliates stay tier A/B.** Answer to the NY chat: A.M.P. of NY IR Center, a U.S. Urology Partners affiliate, stays tier A. The ownership rule already covers it: an MSO or PE partner doesn't move a physician-owned practice to C unless the platform owns it. A pending majority sale (Atlas SC, 60% to Ambulatory Partner Holdings) keeps the current tier until it closes.
 
