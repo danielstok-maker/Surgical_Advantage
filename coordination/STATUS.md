@@ -4,12 +4,12 @@ Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync
 
 | State | Areas done / total | Prospects | In progress | Not started |
 |---|---|---|---|---|
-| NY | 10 / 12 | 220 | Buffalo, Syracuse | — |
+| NY | 12 / 12 | 261 | — | — |
 | NJ | 3 / 3 | 123 | — | — |
 | PA | 6 / 6 | 131 | — | — |
 | CT | 7 / 7 | 95 | — | — |
 | FL | 11 / 11 | 364 | — | — |
-| **Total** | **37 / 39** | **933** | | |
+| **Total** | **39 / 39** | **974** | | |
 
 Nothing has been sent in any area.
 
@@ -29,6 +29,8 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 | NY | Hudson Valley | 16 (A 3, B 10, C 3), list only | [hudson_valley_gpo_prospects.xlsx](../states/NY/hudson-valley/hudson_valley_gpo_prospects.xlsx) | [hudson_valley_gpo_outreach.md](../states/NY/hudson-valley/hudson_valley_gpo_outreach.md) |
 | NY | Albany / Capital Region | 15 (A 2, B 10, C 3), list only | [albany_gpo_prospects.xlsx](../states/NY/albany/albany_gpo_prospects.xlsx) | [albany_gpo_outreach.md](../states/NY/albany/albany_gpo_outreach.md) |
 | NY | Rochester | 13 (A 0, B 6, C 7), list only | [rochester_gpo_prospects.xlsx](../states/NY/rochester/rochester_gpo_prospects.xlsx) | [rochester_gpo_outreach.md](../states/NY/rochester/rochester_gpo_outreach.md) |
+| NY | Buffalo | 24 (A 7, B 9, C 8), list only | [buffalo_gpo_prospects.xlsx](../states/NY/buffalo/buffalo_gpo_prospects.xlsx) | [buffalo_gpo_outreach.md](../states/NY/buffalo/buffalo_gpo_outreach.md) |
+| NY | Syracuse / Central NY | 17 (A 3, B 12, C 2), list only | [syracuse_gpo_prospects.xlsx](../states/NY/syracuse/syracuse_gpo_prospects.xlsx) | [syracuse_gpo_outreach.md](../states/NY/syracuse/syracuse_gpo_outreach.md) |
 | NJ | North Jersey | 35 (A 14, B 12, C 9), list only | [north_jersey_gpo_prospects.xlsx](../states/NJ/north-jersey/north_jersey_gpo_prospects.xlsx) | [north_jersey_gpo_outreach.md](../states/NJ/north-jersey/north_jersey_gpo_outreach.md) |
 | NJ | Central Jersey | 58 (A 12, B 34, C 12), list only | [central_jersey_gpo_prospects.xlsx](../states/NJ/central-jersey/central_jersey_gpo_prospects.xlsx) | [central_jersey_gpo_outreach.md](../states/NJ/central-jersey/central_jersey_gpo_outreach.md) |
 | NJ | South Jersey | 30 (A 9, B 12, C 9), list only | [south_jersey_gpo_prospects.xlsx](../states/NJ/south-jersey/south_jersey_gpo_prospects.xlsx) | [south_jersey_gpo_outreach.md](../states/NJ/south-jersey/south_jersey_gpo_outreach.md) |

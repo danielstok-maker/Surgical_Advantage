@@ -4,6 +4,9 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
 
+- **NY complete: 12/12 areas.** Syracuse 17 (3 A, 12 B, 2 C); Buffalo 24 (7 A, 9 B, 8 C). Upstate totals: Hudson Valley 16, Albany 15, Rochester 13, Syracuse 17, Buffalo 24. Best upstate leads: Blessios Medical, The Vein Treatment Center, Venous Institute of Buffalo (Buffalo); A.M.P. of NY IR Center (Syracuse); Epic Heart and Vascular Care (Hudson Valley).
+- **PE-platform affiliates stay tier A/B.** Answer to the NY chat: A.M.P. of NY IR Center, a U.S. Urology Partners affiliate, stays tier A. The ownership rule already covers it: an MSO or PE partner doesn't move a physician-owned practice to C unless the platform owns it. A pending majority sale (Atlas SC, 60% to Ambulatory Partner Holdings) keeps the current tier until it closes.
+
 - **4 optional extras approved by the user.** PA: add the 7 licensed Pittsburgh ASCs not yet listed (to the existing `pittsburgh` area) and a new area Venango/Mercer (`venango-mercer`). FL: new areas Charlotte County (`charlotte`) and Panama City / Bay County (`panama-city`); Bay County edge rows move from Pensacola to the new area rather than being listed twice.
 
 - **FL complete: 11/11 areas, 364 prospects (124 A, 130 B, 110 C).** Pensacola: 23 (9 A, 8 B, 6 C), Escambia/Santa Rosa/Okaloosa plus labelled Bay County edge rows. Best lead: Coastal Vascular & Interventional (~13 sites; possible Azura JV at two). Optional follow-ups for the user: Charlotte County (4 office-endovascular leads) and Panama City / Bay County.
