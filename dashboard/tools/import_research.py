@@ -118,6 +118,10 @@ def category(f):
     if re.search(r"dialysis|access", t): return "Dialysis access"
     if "vein" in t and "chain" in t: return "Vein chain"
     if re.search(r"vascular|vein|endovascular|\bir\b|interventional|obl|cath|fibroid|limb", t): return "Vascular / IR / OBL"
+    n = f.get("facility", "").lower()
+    if re.search(r"endoscopy|colonoscopy|gastro", n): return "GI ASC"
+    if re.search(r"surgery|surgical", n): return "Multi-specialty ASC"
+    if re.search(r"heart|cardi", n): return "Vascular / IR / OBL"
     return "Other"
 
 # ---------------------------------------------------------------- chains: many spellings → one parent
@@ -236,29 +240,67 @@ def parse_contacts(text):
             part = re.sub(r"^(Administrators?|NPI authorized official|Other surgeons?):\s*", "", tail)
         m = re.match(r"^(.+?)\s+[–-]\s+(.+)$", part)
         name, role = (m.group(1), m.group(2)) if m else (part, "")
-        name = name.strip().rstrip(",")
-        if re.search(r"supply chain|not public|procurement|corporate", name, re.I):
-            continue
-        if not re.match(r"^(Dr\.?\s|Drs\.?\s)?[A-Z][\w.'’-]+(\s+[A-Z][\w.'’-]*\.?)+", name) or len(name) > 70:
-            continue
         note = ""
         pm = re.search(r"\(([^)]*)\)\s*$", role)
         if pm:
             note = pm.group(1); role = role[:pm.start()].strip()
-        out.append({"name": name, "role": role.strip().rstrip(","), "source_note": note})
-    return out[:6]
+        # "Dr. A, DO and Dr. B, MD" or "Drs. A (10%), B (5%)": one contact each
+        names = [name]
+        if re.search(r"\s+and\s+Dr\.?\s", name):
+            names = re.split(r"\s+and\s+(?=Dr\.?\s)", name)
+        elif re.match(r"^Drs\.?\s", name):
+            names = ["Dr. " + re.sub(r"\s*\([^)]*\)", "", x).strip() for x in re.split(r",\s*|\s+and\s+", re.sub(r"^Drs\.?\s+", "", name)) if x.strip()]
+        for nm in names:
+            nm = nm.strip().rstrip(",")
+            if re.search(r"supply chain|not public|procurement|corporate", nm, re.I):
+                continue
+            if not re.match(r"^(Dr\.?\s)?[A-Z][\w.'’-]+(\s+[A-Z][\w.'’-]*\.?)+", nm) or len(nm) > 70:
+                continue
+            out.append({"name": nm, "role": role.strip().rstrip(","), "source_note": note})
+    return out[:8]
 
-def contact_role_kind(role):
+def contact_role_kind(role, name=""):
     r = role.lower()
     if re.search(r"owner|founder|president|ceo|managing partner|shareholder", r): return "Owner / physician"
     if re.search(r"administrator|director of operations|practice manager|office manager|coo", r): return "Administrator"
     if re.search(r"materials|supply|purchasing|procurement", r): return "Materials manager"
     if re.search(r"medical director|lab director", r): return "Medical director"
     if re.search(r"cfo|finance", r): return "Finance"
-    if r.startswith("dr") or "surgeon" in r or "radiolog" in r or "cardiolog" in r: return "Physician"
+    if re.search(r"director|manager|executive|operations|business office|chief", r): return "Administrator"
+    if r.startswith("dr") or re.search(r"surgeon|radiolog|cardiolog|physician|ologist|\bmd\b|\bdo\b|partner|member", r): return "Physician"
+    if re.search(r"nurse|\brn\b|charge", r): return "Clinical staff"
+    if name.startswith("Dr"): return "Physician"
+    if re.search(r"official|npi", r): return "Administrator"
     return "Other"
 
+# ---------------------------------------------------------------- extra sites and other states
+
+FULL_ADDR = re.compile(r"(\d{1,6}[A-Za-z]?(?:-\d+)?\s+[A-Z0-9][^,;()]{2,60}?),\s*(?:(?:Suite|Ste|Unit|Fl|Floor|Bldg|Building|#)[^,;()]*,\s*)?"
+                       r"([A-Z][A-Za-z .'-]{1,30}),\s*(NY|NJ|PA|CT|FL|MD|DE|MA|AL|GA|OH|VA|ME|RI|VT|NH)\s+(\d{5})")
+STATE_NAMES = {"New York": "NY", "New Jersey": "NJ", "Pennsylvania": "PA", "Connecticut": "CT", "Florida": "FL"}
+
+def extra_addresses(addr):
+    """Full addresses (with ZIP) after the first one in the address field."""
+    found = FULL_ADDR.findall(addr or "")
+    out, seen = [], set()
+    for street, city, st, z in found[1:]:
+        k = street_norm(street) + z
+        if k in seen: continue
+        seen.add(k)
+        out.append({"street": street.strip(), "city": city.strip(), "state": st, "zip": z,
+                    "line": "%s, %s, %s %s" % (street.strip(), city.strip(), st, z)})
+    return out
+
+def mentioned_states(f, home):
+    text = " ".join(str(f.get(k, "")) for k in ("address", "notes", "chain"))
+    sts = set(re.findall(r"[A-Za-z.]+,\s*(NY|NJ|PA|CT|FL)\b(?!\.)", text))
+    sts |= {v for k, v in STATE_NAMES.items() if k in text}
+    sts |= set(re.findall(r"\b(NY|NJ|CT|FL)\b", f.get("notes", "")))  # PA is left out here: it is also "P.A."
+    return sorted(sts - {home})
+
 # ---------------------------------------------------------------- read research files
+
+AREA_NOTES = {}
 
 def read_json_areas():
     rows = []
@@ -266,6 +308,7 @@ def read_json_areas():
         d = json.load(open(path))
         folder = os.path.basename(os.path.dirname(path))
         st = d.get("state") or path.split(os.sep)[-3]
+        AREA_NOTES[st + "/" + folder] = {"state": st, "area": d.get("area", folder), "searched_on": d.get("searched_on", ""), "notes": d.get("notes", "")}
         for i, f in enumerate(d.get("facilities", [])):
             f = dict(f)
             f["_state"], f["_area"], f["_area_slug"] = st, d.get("area", folder), folder
@@ -360,7 +403,7 @@ def main():
                 ch = idm["chains"][parent] = {"chain_id": "CH-%04d" % idm["next_chain"], "account_id": "SA-%05d" % idm["next_account"]}
                 idm["next_chain"] += 1; idm["next_account"] += 1
             chain_id = ch["chain_id"]
-            chain_members.setdefault(parent, []).append((hit["site_id"], f["tier"], unsure))
+            chain_members.setdefault(parent, []).append((hit["site_id"], f["tier"], unsure))  # primary sites only
 
         website, website_note = clean_website(f.get("website", ""))
         lat = lng = None
@@ -384,6 +427,7 @@ def main():
             "size_signal": size_signal(f), "lat": lat, "lng": lng, "geo_precision": "zip" if lat else "",
             "source_file": f["_source_file"], "searched_on": f["_searched_on"],
             "first_seen": hit["first_seen"], "last_seen": now,
+            "kind": "primary", "mentioned_states": mentioned_states(f, st), "_extras": extra_addresses(f.get("address", "")),
         }
         sites.append(site)
 
@@ -400,7 +444,7 @@ def main():
         for i, c in enumerate(parse_contacts(f.get("contact", ""))):
             cid = "RC-" + hashlib.sha1((hit["site_id"] + norm(c["name"])).encode()).hexdigest()[:8]
             contacts.append({"id": cid, "account_id": hit["account_id"], "site_id": hit["site_id"],
-                             "name": c["name"], "role": c["role"], "role_kind": contact_role_kind(c["role"]),
+                             "name": c["name"], "role": c["role"], "role_kind": contact_role_kind(c["role"], c["name"]),
                              "phone": "", "email": "", "source": "research", "verified": False,
                              "source_note": c["source_note"], "sources": f.get("sources", [])[:3]})
 
@@ -413,6 +457,61 @@ def main():
         for fl in flags:
             issues.append({"kind": fl["kind"], "site_id": hit["site_id"], "detail": fl["field"] + ": " + fl["text"]})
 
+    # Extra sites: further full addresses in a facility's address field become their own Site under the same
+    # account (marked "listed in research address – verify"); area is the nearest researched site's area.
+    idm.setdefault("extras", {})
+    primary_by_addr = {street_norm(x["address_primary"]) + x["zip"]: x["id"] for x in sites if x["zip"]}
+    acc_by_id = {a["id"]: a for a in accounts}
+    def nearest_area(st, lat, lng):
+        best = None
+        for x in sites:
+            if x["state"] != st or x["lat"] is None or x.get("kind") != "primary": continue
+            d = (x["lat"] - lat) ** 2 + (x["lng"] - lng) ** 2
+            if best is None or d < best[0]: best = (d, x["area"], x["area_slug"])
+        return (best[1], best[2]) if best else ("", "")
+    extra_sites = []
+    for x in list(sites):
+        for e in x.pop("_extras", []):
+            key = street_norm(e["street"]) + e["zip"]
+            other = primary_by_addr.get(key)
+            if other and other != x["id"]:
+                x.setdefault("also_listed_as", []).append(other); continue
+            if key == street_norm(x["address_primary"]) + x["zip"]: continue
+            k = x["id"] + "|" + key
+            sid = idm["extras"].get(k)
+            if not sid:
+                sid = idm["extras"][k] = "SI-%05d" % idm["next_site"]; idm["next_site"] += 1
+            lat = lng = None
+            if zipcodes:
+                try:
+                    z = zipcodes.matching(e["zip"])
+                    if z: lat, lng = float(z[0]["lat"]), float(z[0]["long"])
+                except Exception: pass
+            area, slug = (x["area"], x["area_slug"]) if e["state"] == x["state"] and lat is None else nearest_area(e["state"], lat, lng) if lat is not None else ("", "")
+            extra_sites.append({
+                "id": sid, "account_id": x["account_id"], "chain_id": x["chain_id"], "kind": "extra", "parent_site_id": x["id"],
+                "facility": x["facility"] + " – " + e["city"], "tier": x["tier"], "type": x["type"], "category": x["category"],
+                "specialties": "", "address": e["line"], "address_primary": e["line"], "city": e["city"], "zip": e["zip"], "state": e["state"],
+                "area": area, "area_slug": slug, "area_estimated": True,
+                "phone": "", "phone_primary": "", "website": "", "website_note": "", "email": "", "contact_text": "",
+                "notes": "Listed in the research address of " + x["facility"] + " (" + x["id"] + "): verify it's their site.",
+                "chain_raw": x["chain_raw"], "chain_parent": x["chain_parent"], "chain_others": [], "chain_unsure": x["chain_unsure"],
+                "research_status": "", "sources": x["sources"], "flags": [{"kind": "verify", "field": "address", "text": "Extra site taken from the research address: verify"}],
+                "size_signal": [], "lat": lat, "lng": lng, "geo_precision": "zip" if lat else "",
+                "source_file": x["source_file"], "searched_on": x["searched_on"], "first_seen": now, "last_seen": now, "mentioned_states": [],
+            })
+            acc_by_id[x["account_id"]]["site_ids"].append(sid)
+    sites.extend(extra_sites)
+    by_site = {x["id"]: x for x in sites}
+    for a in accounts:
+        if a["kind"] != "facility": continue
+        ss = [by_site[i] for i in a["site_ids"]]
+        a["states"] = sorted({x["state"] for x in ss})
+        a["areas"] = sorted({x["area"] for x in ss if x["area"]})
+        a["mentioned_states"] = sorted(set(ss[0].get("mentioned_states", [])) - set(a["states"]))
+        a["multi_state"] = len(a["states"]) > 1 or bool(a["mentioned_states"])
+        if len(ss) > 1: a["extra_sites"] = len(ss) - 1
+
     # Chains + one corporate account each (the corporate pitch)
     chains = []
     for parent, members in sorted(chain_members.items()):
@@ -423,11 +522,13 @@ def main():
                        "aliases": sorted(set(s["chain_raw"] for s in sites if s["chain_parent"] == parent)),
                        "site_ids": ids, "tiers": tiers,
                        "states": sorted(set(s["state"] for s in sites if s["chain_parent"] == parent)),
-                       "areas": sorted(set(s["area"] for s in sites if s["chain_parent"] == parent))})
+                       "areas": sorted(set(s["area"] for s in sites if s["chain_parent"] == parent and s["area"]))})
         accounts.append({"id": ch["account_id"], "kind": "corporate", "name": parent + " (corporate)",
                          "tier": "C" if "C" in tiers else min(tiers), "category": "Corporate / chain",
                          "state": "", "area": "", "area_slug": "", "chain_id": ch["chain_id"], "site_ids": ids,
                          "pitch_via_chain": False, "has_c_sites": "C" in tiers,
+                         "states": sorted(set(s["state"] for s in sites if s["chain_parent"] == parent and s.get("kind") == "primary")),
+                         "multi_state": len(set(s["state"] for s in sites if s["chain_parent"] == parent and s.get("kind") == "primary")) > 1,
                          "suggested_priority": "P2" if len(ids) >= 5 else "P3"})
         # chain conflict: the same parent listed as owner (C) in some places and as partner (A/B) in others
         if "C" in tiers and len(tiers) > 1:
@@ -440,6 +541,7 @@ def main():
     def dup_check(key, label):
         groups = {}
         for s in sites:
+            if s.get("kind") != "primary": continue
             k = key(s)
             if k: groups.setdefault(k, []).append(s["id"])
         for k, ids in groups.items():
@@ -459,8 +561,10 @@ def main():
         "generated_on": now, "generated_at": datetime.datetime.now().isoformat(timespec="seconds"),
         "counts": {"sites": len(sites), "accounts": len(accounts), "chains": len(chains),
                    "research_contacts": len(contacts), "issues": len(issues),
-                   "areas": len(set((s["state"], s["area_slug"]) for s in sites))},
-        "areas": sorted({(s["state"], s["area"], s["area_slug"]) for s in sites}),
+                   "extra_sites": sum(1 for s in sites if s.get("kind") == "extra"),
+                   "areas": len(set((s["state"], s["area_slug"]) for s in sites if s.get("kind") == "primary"))},
+        "areas": sorted({(s["state"], s["area"], s["area_slug"]) for s in sites if s.get("kind") == "primary"}),
+        "area_notes": AREA_NOTES,
         "sites": sites, "accounts": accounts, "chains": chains, "contacts": contacts, "issues": issues,
         "not_in_research_anymore": [{"site_id": s["site_id"], "facility": s["facility"], "area": s["area"]} for s in removed],
     }

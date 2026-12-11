@@ -192,3 +192,7 @@ h3{font-size:14px;margin:12px 0 6px;font-weight:700}
 .kid{border-top:1px solid var(--rule2);padding:6px 0}
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:6px;font-size:14px;z-index:20}
 @media(max-width:600px){.strip li span{display:none}.keys{width:100%}}
+.near{list-style:none;margin:0;padding:0}
+.near li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:8px;padding:7px 0;border-bottom:1px solid var(--rule2)}
+.near .mi{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.row .btn{margin:0}

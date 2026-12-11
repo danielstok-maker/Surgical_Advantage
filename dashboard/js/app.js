@@ -52,7 +52,7 @@ function App() {
       </div>
     </header>
     ${S.sharedError() && html`<div class="banner warn"><div class="wrap">${S.sharedError()} <button class="link" onClick=${() => S.clearError()}>Dismiss</button></div></div>`}
-    ${pend && view !== "data" && html`<div class="banner"><div class="wrap">${pend.first ? html`Research data hasn't been imported yet (${pend.added.length} facilities).` : html`New research data: ${pend.added.length} new facilities, ${pend.changed.length} changed${pend.gone.length ? ", " + pend.gone.length + " no longer listed" : ""}.`} <a href="#data">Review and import</a></div></div>`}
+    ${pend && view !== "data" && html`<div class="banner"><div class="wrap">${pend.first ? html`Research data hasn't been imported yet (${S.R().counts.sites - (S.R().counts.extra_sites || 0)} facilities).` : html`New research data: ${pend.added.length} new facilities, ${pend.changed.length} changed${pend.gone.length ? ", " + pend.gone.length + " no longer listed" : ""}.`} <a href="#data">Review and import</a></div></div>`}
     ${!S.storageOk() && mode === "local" && html`<div class="banner warn"><div class="wrap">This browser is blocking storage, so changes will be lost when the page closes.</div></div>`}
     <main class="wrap">${body}</main>
     <footer class="wrap foot">Prototype. Nothing is ever sent from this tool: calls, visits and emails are logged by hand. Research data is read-only and every facility shows its sources.</footer>`;
@@ -88,7 +88,7 @@ function Accounts() {
   const upd = (patch) => { const n = Object.assign({}, f, patch); setF(n); setLimit(100); try { localStorage.setItem(FILTER_KEY, JSON.stringify(n)); } catch (e) {} };
   const R = S.R();
   const all = useMemo(() => R.accounts.map((a) => S.accountView(a.id)), [v]);
-  const areas = useMemo(() => [...new Set(R.sites.filter((s) => !f.state || s.state === f.state).map((s) => s.area))].sort(), [f.state]);
+  const areas = useMemo(() => [...new Set(R.sites.filter((s) => s.area && (!f.state || s.state === f.state)).map((s) => s.area))].sort(), [f.state]);
   const chains = useMemo(() => R.chains.filter((c) => c.site_ids.length > 1).map((c) => c.name).sort(), []);
   const cats = useMemo(() => [...new Set(R.accounts.map((a) => a.category))].sort(), []);
   const meId = S.me().id;
@@ -97,8 +97,8 @@ function Accounts() {
     if (f.kind === "workable" && (a.kind === "corporate" || a.pitch_via_chain || a.parent_account_id)) return false;
     if (f.kind === "corporate" && a.kind !== "corporate") return false;
     if (f.kind === "chainsites" && !a.pitch_via_chain) return false;
-    if (f.state && a.state !== f.state && !(a.kind === "corporate" && a.chain && a.chain.states.includes(f.state))) return false;
-    if (f.area && a.area !== f.area) return false;
+    if (f.state && !a.states.includes(f.state)) return false;
+    if (f.area && !a.areas.includes(f.area)) return false;
     if (f.tier && a.tier !== f.tier) return false;
     if (f.category && a.category !== f.category) return false;
     if (f.chain && (!a.chain || a.chain.name !== f.chain)) return false;
@@ -110,9 +110,12 @@ function Accounts() {
     if (f.flag === "@due" && !a.next_due) return false;
     if (f.flag === "@stalled" && !a.stalled) return false;
     if (f.flag === "@clean" && a.issues.length) return false;
+    if (f.flag === "@multistate" && !a.multi_state) return false;
+    if (f.flag === "@mentions" && !a.mentions.length) return false;
+    if (f.flag === "@multisite" && a.all_sites.length < 2) return false;
     if (f.flag && f.flag[0] !== "@" && !a.flags.has(f.flag)) return false;
     if (q) {
-      const hay = (a.id + " " + a.name + " " + a.sites.map((s) => s.address + " " + s.contact_text + " " + s.phone + " " + s.chain_raw + " " + s.specialties).join(" ")).toLowerCase();
+      const hay = (a.id + " " + a.name + " " + a.all_sites.map((s) => s.address + " " + s.contact_text + " " + s.phone + " " + s.chain_raw + " " + s.specialties).join(" ")).toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -153,7 +156,7 @@ function Accounts() {
       <${Sel} k="stage" label="Stage" opts=${SA.STAGES.map((s) => [s.key, s.n + ". " + s.name]).concat(SA.CLOSED.map((s) => [s.key, s.name]))} />
       <${Sel} k="owner" label="Owner" opts=${[["@me", "Me"], ["@none", "Unowned"]].concat(users.map((u) => [u.id, u.name]))} all="Anyone" />
       <${Sel} k="priority" label="Priority" opts=${SA.PRIORITIES} all="Any" />
-      <${Sel} k="flag" label="Flags" opts=${[["@due", "Next step due"], ["@stalled", "Stalled"], ["@clean", "No open flags"]].concat(Object.entries(SA.ISSUE_KINDS).map(([k, x]) => [k, x.name]))} all="Any" />
+      <${Sel} k="flag" label="Flags" opts=${[["@due", "Next step due"], ["@stalled", "Stalled"], ["@multisite", "Several sites"], ["@multistate", "Sites in several states"], ["@mentions", "Mentions another state"], ["@clean", "No open flags"]].concat(Object.entries(SA.ISSUE_KINDS).map(([k, x]) => [k, x.name]))} all="Any" />
       <${Sel} k="kind" label="Show" opts=${[["workable", "Workable accounts"], ["corporate", "Corporate (chain) accounts"], ["chainsites", "Chain-owned sites"]]} all="Everything" />
       <${Sel} k="sort" label="Sort" opts=${[["tier", "Tier, priority"], ["name", "Name"], ["area", "State, area"], ["stage", "Furthest stage"], ["days", "Days in stage"], ["next", "Next step date"], ["activity", "Latest activity"], ["issues", "Most flags"]]} all="Tier, priority" />
     </div>`}
@@ -184,9 +187,9 @@ function Row({ a, sel, toggle }) {
     <td class="cb"><input type="checkbox" aria-label="Select" checked=${sel} onChange=${() => toggle(a.id)} /></td>
     <td class="name"><a href=${"#account/" + a.id}>${a.name}</a>
       <div class="meta">${a.kind === "corporate" ? html`${a.site_ids.length} sites · ${(a.chain.states || []).join(", ")}` : html`${a.category}${s.city ? " · " + s.city : ""}${a.chain ? html` · <span class="chainref">${a.chain.name}</span>` : ""}`}
-        ${a.new_build ? html` · <b class="nb">New build</b>` : ""}${a.children.length ? html` · ${a.children.length + 1} sites` : ""}</div></td>
+        ${a.new_build ? html` · <b class="nb">New build</b>` : ""}${a.kind !== "corporate" && a.all_sites.length > 1 ? html` · ${a.all_sites.length} sites` : ""}${a.multi_state && a.kind !== "corporate" ? html` · <b>${a.states.join("/")}</b>` : ""}</div></td>
     <td><span class=${tierClass(a.tier)}>${a.tier}</span></td>
-    <td class="nowrap">${a.kind === "corporate" ? html`<span class="sub">${a.chain.areas.length} areas</span>` : html`${a.state} · ${shortArea(a.area)}`}</td>
+    <td class="nowrap">${a.kind === "corporate" ? html`<span class="sub">${a.states.join(", ")} · ${a.chain.areas.length} areas</span>` : html`${a.state} · ${shortArea(a.area)}`}</td>
     <td><${StagePill} a=${a} /></td>
     <td>${a.owner_id ? html`<span class="av" title=${userName(a.owner_id)}>${userInit(a.owner_id)}</span>` : html`<span class="sub">—</span>`}</td>
     <td><span class=${"pri" + (a.priority_is_suggested ? " sugg" : "")} title=${a.priority_is_suggested ? "Suggested from tier" : "Set by a rep"}>${a.priority}</span></td>
@@ -222,7 +225,9 @@ function AccountPage({ id }) {
         <h1>${a.name}</h1>
         <p class="sub"><span class=${tierClass(a.tier)} title=${SA.TIERS[a.tier] || ""}>${a.tier}</span> ${a.category}${a.kind !== "corporate" ? " · " + a.state + " · " + shortArea(a.area) : ""}
           ${a.chain && a.kind !== "corporate" ? html` · Chain: <a href=${"#account/" + a.chain.account_id}>${a.chain.name}</a>${a.site.chain_unsure ? " (unconfirmed)" : ""}` : ""}
-          ${parent ? html` · Part of <a href=${"#account/" + parent.id}>${parent.name}</a>` : ""}</p>
+          ${parent ? html` · Part of <a href=${"#account/" + parent.id}>${parent.name}</a>` : ""}
+          ${a.all_sites.length > 1 && a.kind !== "corporate" ? html` · <b>${a.all_sites.length} sites${a.multi_state ? " in " + a.states.join(", ") : ""}</b>` : ""}</p>
+        ${a.mentions.length > 0 && html`<p class="small note">The research also mentions ${a.mentions.join(", ")}: check whether they have sites there (it may only be an owner's or mailing address).</p>`}
       </div>
       <div class="keys">
         <label class="fl"><span>Owner</span><select id="owner" disabled=${!S.can("assign_owner") || !editable} onChange=${(e) => set({ owner_id: e.target.value })}><option value="" selected=${!a.owner_id}>Nobody</option>${users.map((u) => html`<option value=${u.id} selected=${u.id === a.owner_id}>${u.name}</option>`)}</select></label>
@@ -243,7 +248,9 @@ function AccountPage({ id }) {
       <div class="colstack">
         ${a.kind !== "corporate" || a.has_c_sites ? html`<${Qualifying} a=${a} editable=${editable} />` : ""}
         <${Contacts} a=${a} />
+        ${a.kind !== "corporate" && html`<${Nearby} a=${a} />`}
         <${Sites} a=${a} editable=${editable} />
+        <${AreaNotes} a=${a} />
         <section class="panel"><h2>Documents</h2><p class="sub">Upload an invoice or document and have Claude read it: step 3b.</p></section>
         ${a.issues.length > 0 && html`<section class="panel"><h2>Open flags (${a.issues.length})</h2><ul class="issues">${a.issues.map((i) => html`<li><span class="flag">${SA.ISSUE_KINDS[i.kind].name}</span> ${i.detail}</li>`)}</ul><p class="sub">Resolving these comes with the data-quality queue (step 7).</p></section>`}
       </div>
@@ -500,6 +507,7 @@ function Sites({ a, editable }) {
     S.setAccount(a.id, { parent_account_id: pid }); setPick(""); setErr(""); };
   return html`<section class="panel"><h2>${kids.length ? "Sites (" + (kids.length + 1) + ")" : "Site"}</h2>
     <${ResearchCard} s=${a.site} open=${true} />
+    ${a.sites.length > 1 && html`<h3>Other sites listed in the research address (${a.sites.length - 1})</h3><ul class="sitelist">${a.sites.slice(1).map((x) => html`<li>${x.address_primary} <span class="flag light">verify</span><div class="meta">${x.state} · ${shortArea(x.area)}${x.area_estimated ? " (nearest area)" : ""} · ${x.id}</div></li>`)}</ul>`}
     ${kids.map((k) => html`<details class="kid"><summary><a href=${"#account/" + k.id}>${k.name}</a> <span class="sub">${k.site.address_primary}</span>
         ${canMerge && html` <button class="link" onClick=${(e) => { e.preventDefault(); S.setAccount(k.id, { parent_account_id: "" }); }}>Ungroup</button>`}</summary><${ResearchCard} s=${k.site} /></details>`)}
     ${a.parent_account_id ? html`<p class="small">Grouped under <a href=${"#account/" + a.parent_account_id}>${S.accountView(a.parent_account_id).name}</a>. ${canMerge && html`<button class="link" onClick=${() => S.setAccount(a.id, { parent_account_id: "" })}>Ungroup</button>`}</p>`
@@ -509,6 +517,57 @@ function Sites({ a, editable }) {
         ${err && html`<p class="late small">${err}</p>`}
         <p class="sub small">One practice with several sites: group them so they share one pipeline, one owner and one timeline.</p></details>` : ""}
   </section>`;
+}
+
+/* ---------------------------------------------------------------- location: Google Maps + nearest accounts */
+const CLIENT_STAGES = new Set(["signed", "onboarding", "savings_verified"]);
+const gmaps = (addr) => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(addr);
+const gdir = (addr) => "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(addr);
+function miles(a, b) {
+  const R = 3958.8, rad = Math.PI / 180, dLat = (b.lat - a.lat) * rad, dLng = (b.lng - a.lng) * rad;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * rad) * Math.cos(b.lat * rad) * Math.sin(dLng / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+function Nearby({ a }) {
+  const [which, setWhich] = useState("prospects");
+  const [n, setN] = useState(5);
+  const here = a.site;
+  const addr = (here.address_primary || here.address || "").replace(/\s*\(.*?\)/g, "");
+  const nearest = useMemo(() => {
+    if (here.lat == null) return [];
+    const mine = new Set([a.id].concat(a.children, a.parent_account_id ? [a.parent_account_id] : []));
+    const best = {};
+    S.R().sites.forEach((s) => {
+      if (s.lat == null || mine.has(s.account_id)) return;
+      const d = miles(here, s);
+      if (!best[s.account_id] || d < best[s.account_id].d) best[s.account_id] = { d, s };
+    });
+    return Object.entries(best).map(([id, x]) => ({ v: S.accountView(id), d: x.d, s: x.s })).filter((x) => x.v && x.v.kind === "facility")
+      .filter((x) => which === "all" ? true : which === "clients" ? CLIENT_STAGES.has(x.v.stage) : !CLIENT_STAGES.has(x.v.stage) && !x.v.pitch_via_chain && !["lost"].includes(x.v.stage))
+      .sort((x, y) => x.d - y.d);
+  }, [a.id, which, version]);
+  return html`<section class="panel"><h2>Location</h2>
+    <p>${addr || "No address on file."}</p>
+    ${addr && html`<p class="row"><a class="btn" href=${gmaps(addr)} target="_blank" rel="noopener">Open in Google Maps</a><a class="btn" href=${gdir(addr)} target="_blank" rel="noopener">Directions</a></p>`}
+    <div class="pipe-head"><h3>Nearest ${which === "clients" ? "clients" : which === "all" ? "accounts" : "prospects"}</h3>
+      <div class="seg">${[["prospects", "Prospects"], ["clients", "Clients"], ["all", "All"]].map(([k, l]) => html`<label class=${which === k ? "on" : ""}><input type="radio" name="nearby" checked=${which === k} onChange=${() => { setWhich(k); setN(5); }} />${l}</label>`)}</div></div>
+    ${here.lat == null ? html`<p class="sub">No map position for this address yet.</p>`
+      : !nearest.length ? html`<p class="sub">${which === "clients" ? "No clients yet (accounts at Membership signed or later)." : "None found."}</p>`
+      : html`<ol class="near">${nearest.slice(0, n).map((x) => html`<li><span class="mi">${x.d < 0.5 ? "<0.5" : x.d.toFixed(x.d < 10 ? 1 : 0)} mi</span>
+          <div><a href=${"#account/" + x.v.id}>${x.v.name}</a> <span class=${tierClass(x.v.tier)}>${x.v.tier}</span>
+          <div class="meta">${x.s.city || shortArea(x.v.area)} · ${x.v.stage ? SA.stageName(x.v.stage, x.v.new_build) : x.v.via ? "via " + x.v.via : "—"}${x.v.owner_id ? " · " + userName(x.v.owner_id) : ""}
+            · <a href=${gmaps((x.s.address_primary || x.s.address).replace(/\s*\(.*?\)/g, ""))} target="_blank" rel="noopener">map</a></div></div></li>`)}</ol>
+        ${nearest.length > n && html`<button class="link" onClick=${() => setN(n + 5)}>Show 5 more</button>`}`}
+    <p class="sub small">Distances are straight-line from ZIP-code centres, so approximate. Good for planning a visit day.</p>
+  </section>`;
+}
+
+function AreaNotes({ a }) {
+  const keys = [...new Set(a.all_sites.filter((s) => s.kind === "primary").map((s) => s.state + "/" + s.area_slug))];
+  const notes = keys.map((k) => S.R().area_notes && S.R().area_notes[k]).filter((n) => n && n.notes);
+  if (!notes.length || a.kind === "corporate") return "";
+  return html`<section class="panel"><details><summary><b>Area research notes</b> <span class="sub">${notes.map((n) => n.area).join(", ")}</span></summary>
+    ${notes.map((n) => html`<p class="small tln">${n.notes}${n.searched_on ? html` <span class="sub">(searched ${n.searched_on})</span>` : ""}</p>`)}</details></section>`;
 }
 
 function ResearchCard({ s, open }) {
@@ -550,7 +609,8 @@ function DataPage() {
         <h2>Research snapshot</h2>
         <p>Built ${R.generated_at.replace("T", " ")} by <code>dashboard/tools/import_research.py</code> from ${R.counts.areas} areas (every <code>prospects.json</code>, plus Brooklyn's spreadsheet).</p>
         <table class="kv"><tbody>
-          <tr><td>Sites (one per research row)</td><td>${R.counts.sites}</td></tr>
+          <tr><td>Facilities (one per research row)</td><td>${R.counts.sites - (R.counts.extra_sites || 0)}</td></tr>
+          <tr><td>Extra sites taken from research addresses</td><td>${R.counts.extra_sites || 0}</td></tr>
           <tr><td>Accounts (one per site + one corporate account per chain)</td><td>${R.counts.accounts}</td></tr>
           <tr><td>Chains (parents, from ${new Set(R.sites.map((s) => s.chain_raw).filter(Boolean)).size} spellings)</td><td>${R.counts.chains}</td></tr>
           <tr><td>Contacts split from research text</td><td>${R.counts.research_contacts}</td></tr>
@@ -558,7 +618,7 @@ function DataPage() {
         </tbody></table>
         <p class="sub">${Object.entries(ik).sort((x, y) => SA.ISSUE_KINDS[x[0]].rank - SA.ISSUE_KINDS[y[0]].rank).map(([k, c]) => SA.ISSUE_KINDS[k].name + " " + c).join(" · ")}</p>
         <h2>Import latest</h2>
-        ${pend ? html`${pend.first ? html`<p>First import: <b>${pend.added.length}</b> facilities. Days-in-stage start counting from the day you import.</p>`
+        ${pend ? html`${pend.first ? html`<p>First import: <b>${R.counts.sites - (R.counts.extra_sites || 0)}</b> facilities (plus ${R.counts.extra_sites || 0} extra sites listed in their addresses). Days-in-stage start counting from the day you import.</p>`
               : html`<p><b>${pend.added.length}</b> new facilities, <b>${pend.changed.length}</b> with refreshed research${pend.gone.length ? html`, <b>${pend.gone.length}</b> no longer in the research files (kept, never deleted)` : ""}.</p>
             ${pend.added.length ? html`<details><summary>New (${pend.added.length})</summary><ul class="mini">${pend.added.slice(0, 200).map((s) => html`<li>${s.id} ${s.facility} <span class="sub">${s.state} · ${shortArea(s.area)}</span></li>`)}</ul></details>` : ""}
             ${pend.changed.length ? html`<details><summary>Changed (${pend.changed.length})</summary><ul class="mini">${pend.changed.slice(0, 200).map((s) => html`<li>${s.id} ${s.facility}</li>`)}</ul></details>` : ""}`}

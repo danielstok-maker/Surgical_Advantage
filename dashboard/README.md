@@ -45,5 +45,6 @@ Targeted → Contacted → Qualified → Invoices received → Report approved �
 1. ✅ Data model + import (`tools/import_research.py`, permanent IDs, chain mapping, contact split, data-quality list)
 2. ✅ Accounts table: search, filters, saved views, bulk owner/priority, research card per account
 3. ✅ Account page: stage strip + checkpoints, move with reason when boxes are unticked, Lost / Not now (reason + revisit) and reopen, new-build path, next step + date, qualifying facts, contacts (add, edit, confirm, hide, decision maker), log call/visit/email/note (edit, delete), timeline, group sites under a parent account; shared store
-3b. Upload a document or invoice; Claude reads it; review; save invoice, lines and dated prices (cost per each) to the account
-4. Pipeline board · 5. Dashboard · 6. Map · 7. Admin (users, roles and permissions, reports, data-quality queue, export)
+3a. ✅ Import fix-ups: extra addresses become their own sites (176, marked verify, nearest area), "several sites" / "sites in several states" / "mentions another state" filters, area research notes on the account page, combined contacts split, type labels tidied. Location section: Google Maps + directions links and the 5 nearest prospects / clients / all (ZIP-centre distances)
+3b. (after the CRM steps) Upload a document or invoice; Claude reads it; review; save invoice, lines and dated prices (cost per each) to the account
+4. Pipeline board · 5. Dashboard · 6. Map · 7. Admin (users, roles and permissions, reports, data-quality queue, export) · then 3b

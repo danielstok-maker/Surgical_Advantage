@@ -164,8 +164,13 @@
     const days = o && !["lost", "not_now"].includes(o.stage) ? daysBetween(o.stage_entered, today()) : null;
     const issues = a.site_ids.flatMap((s) => IX.issuesBySite[s] || []).filter((i) => !D.issue_resolutions[i.id]);
     const chain = a.chain_id ? IX.chain[a.chain_id] : null;
+    const kids = C.children[id] || [];
+    const allSites = sites.concat(kids.flatMap((k) => (IX.account[k] ? IX.account[k].site_ids.map((s) => IX.site[s]) : [])));
+    const states = a.kind === "corporate" ? (chain ? chain.states : []) : [...new Set(allSites.map((s) => s.state))].sort();
+    const areas = a.kind === "corporate" ? (chain ? chain.areas : []) : [...new Set(allSites.map((s) => s.area).filter(Boolean))];
     return {
-      ...a, rep, sites, site: s0, chain, children: C.children[id] || [],
+      ...a, rep, sites, site: s0, chain, children: kids, all_sites: allSites, states, areas,
+      multi_state: states.length > 1, mentions: (a.mentioned_states || []).filter((x) => !states.includes(x)),
       owner_id: rep.owner_id || "", priority: rep.priority || a.suggested_priority, priority_is_suggested: !rep.priority,
       new_build: !!rep.new_build, parent_account_id: rep.parent_account_id || "",
       opp, parent_opp: parentOpp, via, stage: o ? o.stage : "", days_in_stage: days,
