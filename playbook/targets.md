@@ -20,4 +20,4 @@ ASCs that physicians own but a management company partners with (e.g. Frontier H
 ## Leave out
 - Hospitals and hospital outpatient departments (unless a separately run ASC).
 - Facilities confirmed closed. If status is unclear, include with "STATUS UNCERTAIN".
-- Practices already in another area's list. A multi-site practice goes in the area of its main office, with the other sites noted.
+- Practices already in another area's list. A multi-site practice goes in the area of its main office, with the other sites noted. This holds across states too (e.g. Vascular Access Centers: listed once, PA Philadelphia).

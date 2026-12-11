@@ -12,6 +12,8 @@
   - **Medicare Care Compare** (www.medicare.gov/care-compare): Medicare-certified ASCs.
 - The practice's own website. Directory sites (Zocdoc, WebMD, CareListings) are fine for cross-checks.
 
+Directory search pages that need JavaScript (QuadA, AAAHC, Care Compare) work with the pre-installed Playwright Chromium (`require('playwright')`, `chromium.launch()`); for Medicare-certified ASCs the same data is on data.cms.gov. Joint Commission refuses automated requests.
+
 All the sites above are allowed in the `Surgical_Advantage` cloud environment (also NJ healthapps.nj.gov, PA www.health.pa.gov, CT www.elicense.ct.gov / portal.ct.gov). Some (e.g. health.ny.gov, sais.health.pa.gov) refuse automated requests themselves; use search there.
 
 ## Rules

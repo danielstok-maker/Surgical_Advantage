@@ -44,7 +44,7 @@ Doubtful: Happel Laser & Vein (STATUS UNCERTAIN: physician reportedly died 2020,
 ## Handoff to main
 _Items for the main chat: new chains (name + parent company + areas), questions, decisions needed. The main chat clears them after `/sync-main`._
 
-**Philadelphia & suburbs (done 2026-12-11)**
+**Philadelphia & suburbs (done 2026-12-11)**: Handled by main on 2026-12-11 (chains logged; McGuckin network stays tier A in Philadelphia, see decisions.md; apps.health.pa.gov now allowed).
 - Logged chains, PA sites (all tier C): **Azura** NE Phila (7959 Bustleton Ave), S Phila, Langhorne, Elkins Park ASC (managed); **USA Clinics Group** 8352 Bustleton Ave (possibly 2 S Broad St entities); **CVR** Bensalem, Horsham, King of Prussia, Wayne; **Surgery Partners** ReVaMP Heart & Vascular (510 N Broad St), MUVE West Chester and Chadds Ford (inferred from shared NPI official); **USPI** Grant Surgicenter, Premier at Exton. Not found: Metro Vein, VIP Medical Group, AmSurg.
 - New chains:
   - **SCA Health (Optum)**, incl. **US Digestive Health**: Huntingdon Valley Surgery Center, GI-ASC on Red Lion Rd; Main Line Endoscopy Centers link inferred. Tier C.
