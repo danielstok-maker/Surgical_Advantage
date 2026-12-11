@@ -4,12 +4,12 @@ Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync
 
 | State | Areas done / total | Prospects | In progress | Not started |
 |---|---|---|---|---|
-| NY | 12 / 12 | 261 | — | — |
+| NY | 12 / 12 | 260 | — | — |
 | NJ | 3 / 3 | 123 | — | — |
 | PA | 7 / 7 | 141 | — | — |
 | CT | 7 / 7 | 95 | — | — |
 | FL | 13 / 13 | 385 | — | — |
-| **Total** | **42 / 42** | **1005** | | |
+| **Total** | **42 / 42** | **1004** | | |
 
 Nothing has been sent in any area.
 
@@ -20,13 +20,13 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 | State | Area | Prospects | Spreadsheet | Readable copy |
 |---|---|---|---|---|
 | NY | Brooklyn | 25 (A 8, B 12, C 5) | [brooklyn_gpo_prospects.xlsx](../states/NY/brooklyn/brooklyn_gpo_prospects.xlsx) | [brooklyn_gpo_outreach.md](../states/NY/brooklyn/brooklyn_gpo_outreach.md) |
-| NY | Queens | 22 (A 6, B 10, C 6), list only | [queens_gpo_prospects.xlsx](../states/NY/queens/queens_gpo_prospects.xlsx) | [queens_gpo_outreach.md](../states/NY/queens/queens_gpo_outreach.md) |
+| NY | Queens | 21 (A 5, B 10, C 6), list only | [queens_gpo_prospects.xlsx](../states/NY/queens/queens_gpo_prospects.xlsx) | [queens_gpo_outreach.md](../states/NY/queens/queens_gpo_outreach.md) |
 | NY | Manhattan | 37 (A 12, B 14, C 11), list only | [manhattan_gpo_prospects.xlsx](../states/NY/manhattan/manhattan_gpo_prospects.xlsx) | [manhattan_gpo_outreach.md](../states/NY/manhattan/manhattan_gpo_outreach.md) |
 | NY | Bronx | 24 (A 6, B 11, C 7), list only | [bronx_gpo_prospects.xlsx](../states/NY/bronx/bronx_gpo_prospects.xlsx) | [bronx_gpo_outreach.md](../states/NY/bronx/bronx_gpo_outreach.md) |
 | NY | Staten Island | 16 (A 3, B 8, C 5), list only | [staten_island_gpo_prospects.xlsx](../states/NY/staten-island/staten_island_gpo_prospects.xlsx) | [staten_island_gpo_outreach.md](../states/NY/staten-island/staten_island_gpo_outreach.md) |
 | NY | Long Island | 31 (A 9, B 12, C 10), list only | [long_island_gpo_prospects.xlsx](../states/NY/long-island/long_island_gpo_prospects.xlsx) | [long_island_gpo_outreach.md](../states/NY/long-island/long_island_gpo_outreach.md) |
 | NY | Westchester | 21 (A 8, B 5, C 8), list only | [westchester_gpo_prospects.xlsx](../states/NY/westchester/westchester_gpo_prospects.xlsx) | [westchester_gpo_outreach.md](../states/NY/westchester/westchester_gpo_outreach.md) |
-| NY | Hudson Valley | 16 (A 3, B 10, C 3), list only | [hudson_valley_gpo_prospects.xlsx](../states/NY/hudson-valley/hudson_valley_gpo_prospects.xlsx) | [hudson_valley_gpo_outreach.md](../states/NY/hudson-valley/hudson_valley_gpo_outreach.md) |
+| NY | Hudson Valley | 16 (A 3, B 9, C 4), list only | [hudson_valley_gpo_prospects.xlsx](../states/NY/hudson-valley/hudson_valley_gpo_prospects.xlsx) | [hudson_valley_gpo_outreach.md](../states/NY/hudson-valley/hudson_valley_gpo_outreach.md) |
 | NY | Albany / Capital Region | 15 (A 2, B 10, C 3), list only | [albany_gpo_prospects.xlsx](../states/NY/albany/albany_gpo_prospects.xlsx) | [albany_gpo_outreach.md](../states/NY/albany/albany_gpo_outreach.md) |
 | NY | Rochester | 13 (A 0, B 6, C 7), list only | [rochester_gpo_prospects.xlsx](../states/NY/rochester/rochester_gpo_prospects.xlsx) | [rochester_gpo_outreach.md](../states/NY/rochester/rochester_gpo_outreach.md) |
 | NY | Buffalo | 24 (A 7, B 9, C 8), list only | [buffalo_gpo_prospects.xlsx](../states/NY/buffalo/buffalo_gpo_prospects.xlsx) | [buffalo_gpo_outreach.md](../states/NY/buffalo/buffalo_gpo_outreach.md) |
@@ -65,5 +65,5 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 ## Open work (slow mode: one at a time, started by the main chat, in this order)
 
 1. **CRM step 5, dashboard** (CRM chat, `claude/crm`): step 4 (pipeline board) is built; waiting for the user's feedback.
-2. **State checks** from the websites passes (details in decisions.md), one fresh chat each: FL done 2026-12-11 (Dr. Qamar pitch-or-skip waits for the user); now NY (5 status-uncertain centers, 3 addresses, Central NY Eye/Optum, Mason Eye → APEX, Frontier at Flushing, Majlessi duplicate), then NJ (Virtua-listed ASCs, Hamilton Endoscopy/RWJBH, Franklin SC/SCA, Teaneck GI/Covenant, North Jersey Vein Laser/CVR, NASPAC/Penn), then CT (drop Ortho & Neurosurgery Center of Greenwich; Avon Cardiology/Trinity; K&H Medical Cromwell; Modern Vein Care of CT).
+2. **State checks** from the websites passes (details in decisions.md), one fresh chat each: FL done 2026-12-11 (Dr. Qamar pitch-or-skip waits for the user); NY done 2026-12-11; now NJ (Virtua-listed ASCs, Hamilton Endoscopy/RWJBH, Franklin SC/SCA, Teaneck GI/Covenant, North Jersey Vein Laser/CVR, NASPAC/Penn), then CT (drop Ortho & Neurosurgery Center of Greenwich; Avon Cardiology/Trinity; K&H Medical Cromwell; Modern Vein Care of CT).
 3. **CRM clean-up list**: `facility_id` field (CRM's SI-xxxxx IDs) in prospects.json; review the CRM's possible duplicates, chain-tier conflicts and unmapped chain names (re-count after the state checks).
