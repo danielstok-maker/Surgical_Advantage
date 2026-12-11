@@ -8,7 +8,6 @@
   - **QuadA** (quada.org): "Find a facility". Accredits many office-based surgery suites and OBLs.
   - **AAAHC** (www.aaahc.org): accredited ASCs and office-based practices.
   - **Joint Commission** (www.jointcommission.org, formerly qualitycheck.org): accredited ASCs and office-based surgery.
-  - **IAC** (intersocietal.org): vascular testing / vein center accreditation; good for finding vein practices and OBLs.
   - **Medicare Care Compare** (www.medicare.gov/care-compare): Medicare-certified ASCs.
 - The practice's own website. Directory sites (Zocdoc, WebMD, CareListings) are fine for cross-checks.
 
@@ -17,6 +16,7 @@ Directory search pages that need JavaScript (QuadA, AAAHC, Care Compare) work wi
 All the sites above are allowed in the `Surgical_Advantage` cloud environment (also NJ healthapps.nj.gov, PA www.health.pa.gov, CT www.elicense.ct.gov / portal.ct.gov). Some (e.g. health.ny.gov, sais.health.pa.gov) refuse automated requests themselves; use search there.
 
 ## Rules
+0. **Respect each site's terms.** If a directory says its list may not be used for marketing or solicitation (IAC's locator says this), don't use it to find prospects. IAC was dropped as a source on 2026-12-11 for that reason.
 1. **No guessed emails.** Only an address published by the facility. Otherwise "Not public – use web form / call".
 2. **List every source** for each facility (bare domains/paths are fine).
 3. **When sources disagree**, give the best-supported value and the alternate ("alt. (718) …").

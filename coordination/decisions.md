@@ -3,6 +3,11 @@
 Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
+- **IAC dropped as a source**: its locator says the list may not be used for marketing (NY found this). New research rule 0: respect each directory's terms of use. Earlier areas that cite IAC keep those citations as historical, but no new prospecting from it.
+- **Pain-only practices** (NY question on New York Pain Consultants): left off. They are outside our device categories; a pain group's ASC that also does other specialties can go in as tier B.
+- Merged FL Orlando (36: A 13, B 11, C 12), FL's Miami-Dade & Broward re-check (now 26: A 9, B 8, C 9; every row checked against AHCA + NPI) and NY Westchester (25: A 8, B 9, C 8). **FL complete: 5 areas, 161 prospects.** Board: 20 / 21 original areas, 598 prospects.
+- Chain corrections from the re-checks: Surgery Center at Doral is SCA (not Surgery Partners); Coral Gables SC is USPI (NSCH manager); Miami Surgical Suites is USPI-owned (B→C); WESTMED is Summit Health/VillageMD (not Optum); Scarsdale Medical Group is White Plains Hospital/Montefiore.
+- FL confirms AHCA places NSCH under USPI in three areas, which matches the correction above.
 - **NSCH correction.** Earlier today I filed National Surgery Center Holdings under Surgery Partners. Jacksonville again shows NSCH as owner of record on centers USPI manages, which points to USPI. The parent isn't confirmed either way, so: **keep NSCH-licensed centers under USPI**, with "NSCH: parent to confirm" in notes. FL does not need to move any rows.
 - Merged FL Jacksonville (38: A 13, B 13, C 12; all 42 licensed ASCs in Duval/St. Johns/Clay/Nassau reviewed) and CT's verification pass (Starling now C; AAAHC confirms 36 CT ASCs and turned up no misses; Hartford now A 2, B 6, C 14). Board: 18 / 21 original areas, 538 prospects.
 - Cardiology MSO platforms: Cardiovascular Logistics and CVA USA are now in 3 areas each (FL + PA/NJ). Practices stay tier A with the platform in `chain`.
