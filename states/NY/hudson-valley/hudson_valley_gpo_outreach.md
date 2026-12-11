@@ -1,4 +1,4 @@
-# Hudson Valley, NY GPO outreach: 17 prospects
+# Hudson Valley, NY GPO outreach: 16 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -8,7 +8,7 @@ Priority tiers: **A** = independent vascular/IR/OBL (best fit) · **B** = indepe
 
 Searched on 2026-12-11.
 
-Email drafts paused – list only. Hudson Valley (Orange, Rockland, Dutchess, Ulster, Putnam) is thin and hospital-dominated: most vascular surgery, IR and interventional cardiology is employed by WMCHealth (MidHudson Regional, HealthAlliance Kingston, Good Samaritan/Bon Secours), Northwell (ex-Nuvance: Vassar Brothers, Putnam, Northern Dutchess), Montefiore (Nyack, St. Luke's Cornwall), Garnet Health, ColumbiaDoctors and Optum/Crystal Run. Office labs were found by querying 2024 Medicare by-provider-and-service data for every office-setting (POS O) claim in area ZIPs (109xx, 124xx-127xx, Putnam 105xx) for PAD angioplasty/stent/atherectomy, vein ablation, dialysis-circuit, embolization and leg-angiography codes; only 4 independent practices qualified. ASCs come from the CMS POS iQIES Q3 2026 file and CMS ASC quality data: 11 active Medicare ASCs in the five counties, all listed (accreditor from CMS POS). Terminated: Kingston Ambulatory Surgical Center (40 Hurley Ave, 2019), Foxhall ASC (Kingston, 2015), Hudson Valley Center at St. Francis (Poughkeepsie, 2014). Left off (hospital/system): Northwell Health Surgery Center at Vassar Brothers Medical Mall, 200 Westage Ctr, Fishkill (hospital extension clinic); Good Samaritan Hospital ASC, Suffern (WMCHealth/Bon Secours, not in CMS ASC file); Garnet Health Vein Treatment Program and Dr. Raghuram Gorti (Middletown); Vascular Surgeons of Westchester (New Windsor, Carmel – WMCHealth); Dutchess Surgical Associates / WMCHealth vascular at MidHudson Regional; Nuvance/Health Quest vascular and cardiology (Hudson Valley Cardiovascular Practice); Cardiology Consultants of Westchester sites (WMCHealth); Rockland Heart and Vascular Associates (Bon Secours MG); Dr. Dan Anghelescu IR (HealthAlliance campus, office port placements only); Northwell IR in Poughkeepsie. Left off (other area / not a local site): The Vascular Group, PLLC, 117 Marys Ave, Kingston (Dr. Ralph Darling; Albany-based independent vascular group – list under NY: Albany with Kingston in notes); Dr. Alexander Parpas (nephrologist, NPI at Montefiore Nyack's address; his office dialysis-access billing most likely comes from Advanced Access Medical Care in the Bronx, already in the Bronx list under RMS Lifeline); Epic site in Monticello is Sullivan County (noted on the Epic row). Left off (stale/weak): Hudson Valley Thoracic & Vascular Assoc. PLLC (Goshen; NPI 2013, Dr. Ginsburg); Stephen G. Hurst MD PC (Suffern, NPI 2007 – doctor now with USA Vein); Paul Cathcart (Carmel, NPI 2012, no 2024 billing); Heritage Medical Services PLLC (Poughkeepsie, Georgia phone) and Victory Medical of Maryland PC (Monsey) – vascular-surgery taxonomy but no billing or web presence; IR Drs. Glicklich and Perez (Brewster, no 2024 billing); Dr. Jignesh Modi (New City, ultrasound only); Stoneleigh Medical Endoscopy OBS (Carmel, NPI 2008); Cheema Eye OBS (Kingston, office-based eye surgery suite, not an ASC); 'vein-center-doctor.pages.dev' pages (unverifiable marketing). Pain-only practices excluded (Mid Hudson Interventional Pain Management, etc.). No QuadA/AAAHC/IAC directories or cached dumps were used. Blocked from this session: zocdoc.com, montefiorenyack.org, hudsonvalleypress.com, health.ny.gov (facts from those come from search snippets).
+Email drafts paused – list only. Hudson Valley (Orange, Rockland, Dutchess, Ulster, Putnam) is thin and hospital-dominated: most vascular surgery, IR and interventional cardiology is employed by WMCHealth (MidHudson Regional, HealthAlliance Kingston, Good Samaritan/Bon Secours), Northwell (ex-Nuvance: Vassar Brothers, Putnam, Northern Dutchess), Montefiore (Nyack, St. Luke's Cornwall), Garnet Health, ColumbiaDoctors and Optum/Crystal Run. Office labs were found by querying 2024 Medicare by-provider-and-service data for every office-setting (POS O) claim in area ZIPs (109xx, 124xx-127xx, Putnam 105xx) for PAD angioplasty/stent/atherectomy, vein ablation, dialysis-circuit, embolization and leg-angiography codes; only 4 independent practices qualified. ASCs come from the CMS POS iQIES Q3 2026 file and CMS ASC quality data: 11 active Medicare ASCs in the five counties, all listed (accreditor from CMS POS). Terminated: Kingston Ambulatory Surgical Center (40 Hurley Ave, 2019), Foxhall ASC (Kingston, 2015), Hudson Valley Center at St. Francis (Poughkeepsie, 2014). Left off (hospital/system): Northwell Health Surgery Center at Vassar Brothers Medical Mall, 200 Westage Ctr, Fishkill (hospital extension clinic); Good Samaritan Hospital ASC, Suffern (WMCHealth/Bon Secours, not in CMS ASC file); Garnet Health Vein Treatment Program and Dr. Raghuram Gorti (Middletown); Vascular Surgeons of Westchester (New Windsor, Carmel – WMCHealth); Dutchess Surgical Associates / WMCHealth vascular at MidHudson Regional; Nuvance/Health Quest vascular and cardiology (Hudson Valley Cardiovascular Practice); Cardiology Consultants of Westchester sites (WMCHealth); Rockland Heart and Vascular Associates (Bon Secours MG); Dr. Dan Anghelescu IR (HealthAlliance campus, office port placements only); Northwell IR in Poughkeepsie. Left off (other area / not a local site): The Vascular Group, PLLC, 117 Marys Ave, Kingston (Dr. Ralph Darling; Albany-based independent vascular group – list under NY: Albany with Kingston in notes); Dr. Alexander Parpas (nephrologist, NPI at Montefiore Nyack's address; his office dialysis-access billing most likely comes from Advanced Access Medical Care in the Bronx, already in the Bronx list under RMS Lifeline); Epic site in Monticello is Sullivan County (noted on the Epic row). Left off (stale/weak): Hudson Valley Thoracic & Vascular Assoc. PLLC (Goshen; NPI 2013, Dr. Ginsburg); Stephen G. Hurst MD PC (Suffern, NPI 2007 – doctor now with USA Vein); Paul Cathcart (Carmel, NPI 2012, no 2024 billing); Heritage Medical Services PLLC (Poughkeepsie, Georgia phone) and Victory Medical of Maryland PC (Monsey) – vascular-surgery taxonomy but no billing or web presence; IR Drs. Glicklich and Perez (Brewster, no 2024 billing); Dr. Jignesh Modi (New City, ultrasound only); Stoneleigh Medical Endoscopy OBS (Carmel, NPI 2008); Cheema Eye OBS (Kingston, office-based eye surgery suite, not an ASC); 'vein-center-doctor.pages.dev' pages (unverifiable marketing). Pain-only practices excluded (Mid Hudson Interventional Pain Management, etc.). No QuadA/AAAHC/IAC directories or cached dumps were used. Blocked from this session: zocdoc.com, montefiorenyack.org, hudsonvalleypress.com, health.ny.gov (facts from those come from search snippets). New York Vascular Group PLLC (Dr. Sae Hahm, NPI 1730121120; 19 Laurel Ave Ste 102, Cornwall, (845) 822-8100) is not listed here: its NPI mailing address and phone (6 Research Dr Ste 105, Shelton CT; 203-210-6340) are The Vascular Experts' admin office, so it is a site of The Vascular Experts, listed once under CT: Fairfield. Its 2024 Medicare billing shows office leg atherectomy (37225/37229), dialysis-circuit angioplasty and vein ablation at Cornwall – useful evidence of an office lab for that group.
 
 ## Prospect list
 
@@ -16,21 +16,20 @@ Email drafts paused – list only. Hudson Valley (Orange, Rockland, Dutchess, Ul
 |---|---|---|---|---|---|---|
 | 1 | A | Epic Heart and Vascular Care / RB Heart and Vascular Care, PLLC (Dr. Rishi Bajaj) | Interventional cardiology / endovascular practice with in-office peripheral lab (OBL – confirmed by 2024 Medicare data) | NPI address: 79 Route 59, Suffern, NY 10901. Practice sites per directories: 4 Hudson Valley Professional Plaza, Ste 2, Newburgh, NY 12550; 528 E Main St, Middletown, NY 10940; 400 NY-17M, Monroe, NY 10950; 156 Pike St, Port Jervis, NY 12771; 14 Harris-Bushville Rd, Monticello, NY 12701 (Sullivan Co.) | (781) 530-0070 (NPI); alt. (508) 765-9771 (Everyday Health) – both out-of-area numbers, verify; ask for the Newburgh office | Dr. Rishi Bajaj, MD – Founder/Owner, interventional cardiologist and endovascular specialist (NPI authorized official) |
 | 2 | A | Rockland Thoracic & Vascular Associates, P.C. / Rockland Center for Vascular Surgery (incl. Palisades Vein Center & Medical Spa) | Vascular surgery practice with office-based dialysis-access and vein procedures (OBL – confirmed by 2024 Medicare data) | 5A Medical Park Dr, Pomona, NY 10970 (vein center: 873 Route 45, Ste 105, New City, NY 10956; NJ: Palisades Vein Center, 25 Rockwood Pl, Englewood, NJ 07631 – verify) | (845) 362-0075 (NPI and directories) | Dr. Mark Ginsburg, MD – President (NPI authorized official). Vascular surgeons: Dr. Sean Wengerter, Dr. Hung (Michael) Choi, Dr. Michael Schwartz |
-| 3 | A | New York Vascular Group, PLLC (Dr. Sae Hahm) | Vascular surgery practice with in-office endovascular lab (OBL – confirmed by 2024 Medicare data) | 19 Laurel Ave, Suite 102, Cornwall, NY 12518 | (845) 822-8100 (NPI); alt. (203) 210-6340 (directory – a Connecticut line, see notes) | Dr. Sae Hahm, MD – Owner, Vascular Surgeon (NPI authorized official). Also Dr. Mohamed Elsagga, DO (vascular surgery) |
-| 4 | A | Cardiovascular and Medical Associates of the Hudson Valley, P.C. (Dr. Philip Totonelly) | Interventional cardiology office with in-office vein ablation (confirmed by 2024 Medicare data) | 841 Route 52, Suite 6, Fishkill, NY 12524 (second office: 560 Route 52, Suite 102, Beacon, NY 12508) | (845) 831-0471 (NPI) | Dr. Philip Totonelly, MD – interventional cardiologist (NPI authorized official listed as 'Billing') |
-| 5 | B | Bridgeview Endoscopy (21 Reade Place ASC, LLC) | GI/endoscopy ASC (Medicare-certified) | 21 Reade Place, Suite 3300, Poughkeepsie, NY 12601 | (845) 454-0222 (CMS/NPI); AO line (845) 451-7217 | Dr. Sunil Khurana – Member (NPI authorized official) |
-| 6 | B | Dutchess Ambulatory Surgical Center, LLC | Multi-specialty ASC (Medicare-certified) | 325 Founders Way, Poughkeepsie, NY 12603 (older/licensed address 23 Davis Ave, Poughkeepsie 12603) | (845) 473-6144 (CMS/NPI) | Lisa McCloskey – Business Manager (NPI authorized official); Naixi Li, MD – Director (state directory) |
-| 7 | B | Hudson Valley Endoscopy Center, Inc. (Hudson Valley Endoscopic Center) | Multi-specialty ASC (Medicare-certified; despite the name, CMS lists ortho, eye, ENT, foot, pain) | 400 Westage Business Center Dr, Suite 202, Fishkill, NY 12524 | (845) 896-3636 (CMS/NPI) | Dr. Anil Singhani – Administrator (NPI authorized official). Dr. Ravi Hotchandani listed at the center |
-| 8 | B | Putnam GI, LLC (Westchester Putnam Gastroenterology) | GI/endoscopy ASC (Medicare-certified) | 667 Stoneleigh Ave, Building A, Suite 201, Carmel, NY 10512 | (845) 278-5223 (NPI); alt. (845) 582-0371 (CMS POS) | Kerry Cooney – Administrator (NPI authorized official). Physicians listed: Dr. Sunil Gupta, Dr. Jack Brenner, Dr. Michael Kushner |
-| 9 | B | Eastern Orange Ambulatory Surgery Center, LLC | Multi-specialty ASC (Medicare-certified) | 21 Laurel Ave, Suite 120, Cornwall, NY 12518 | (845) 458-7800 (CMS/NPI); AO line (845) 561-2920 | Dr. Michael Sayegh, MD – President (NPI authorized official; cataract/laser eye surgeon, Cataract & Laser Eye Surgeons of Hudson Valley, same building) |
-| 10 | B | The Surgery Center at Orthopedic Associates, LLC | Orthopedic ASC (Medicare-certified) | 1910 South Rd, Poughkeepsie, NY 12601 | (845) 218-4211 (CMS); practice (845) 454-0120 (NPI) | Mariana Sekosan – Practice Administrator (NPI authorized official) |
-| 11 | B | Grand Street Gastroenterology, Inc. | GI/endoscopy ASC (Medicare-certified) | 33 Grand St, Kingston, NY 12401 | (845) 338-2300 (CMS/directory); alt. (845) 853-8106 (NPI) | Stephanie Clearwater – Office Manager/Administrator (NPI authorized official) |
-| 12 | B | Hudson Valley Ambulatory Surgery, LLC | Multi-specialty ASC (Medicare-certified) | 75 Crystal Run Rd, Bldg B, Suite 225, Middletown, NY 10941 | (845) 692-9900 (CMS/NPI) | Randy Hagen – Administrator (NPI authorized official, record dated 2008 – verify) |
-| 13 | B | Advanced Surgery Center, LLC (Rockland Ambulatory Surgery) | Plastic-surgery ASC (Medicare-certified, 1 OR) | 150 S Pearl St, Pearl River, NY 10965 | (845) 623-6141 (CMS/NPI); alt. (845) 623-8800 (Rockland Ambulatory Surgery PC NPI) | Dr. Michael Fiorillo – Owner (NPI authorized official) |
-| 14 | B | Central New York Eye Center, Ltd. | Ophthalmic ASC (Medicare-certified, 2 ORs) | 22 Green St, Poughkeepsie, NY 12601 (NPI: 23 Davis Ave, Poughkeepsie 12603) | (845) 471-3977 (NPI); CMS lists (914) 471-3720 (old area code) | Phyllis Norton – Administrator (NPI authorized official, updated 2026-11) |
-| 15 | C | Crystal Run Healthcare (Optum) – Crystal Run Ambulatory Surgery Center of Middletown and vascular surgery | Multi-specialty ASC (Medicare-certified) of an Optum-owned physician group | ASC: 95 Crystal Run Rd, Middletown, NY 10941; group HQ 155 Crystal Run Rd, Middletown 10941 (also Newburgh, Rock Hill and other sites) | (845) 703-3800 (CMS); group (845) 703-6999 | Corporate supply chain (Optum); ASC: David Ortiz – Administrator (NPI authorized official) |
-| 16 | C | USA Vein Clinics – Suffern (USA Clinics Group) | Vein clinic (national OBL chain) | 156 Route 59, Suite B1–B2 (Airmont Professional Center), Suffern, NY 10901 | (845) 547-1555 (company page); alt. (845) 357-8118 (WebMD – same number as the old Stephen G. Hurst, MD PC) | Corporate supply chain / procurement (USA Clinics Group) |
-| 17 | C | Montefiore Nyack – Montefiore Einstein Comprehensive Orthopedic & Spine Center ambulatory surgery center | Hospital-owned ambulatory surgery center (not in the CMS ASC file – likely runs under the hospital's licence) | 3 Centerock Rd, Suite 4, West Nyack, NY 10994 | Not confirmed – via Montefiore Nyack Hospital main line | Corporate supply chain (Montefiore Health System) |
+| 3 | A | Cardiovascular and Medical Associates of the Hudson Valley, P.C. (Dr. Philip Totonelly) | Interventional cardiology office with in-office vein ablation (confirmed by 2024 Medicare data) | 841 Route 52, Suite 6, Fishkill, NY 12524 (second office: 560 Route 52, Suite 102, Beacon, NY 12508) | (845) 831-0471 (NPI) | Dr. Philip Totonelly, MD – interventional cardiologist (NPI authorized official listed as 'Billing') |
+| 4 | B | Bridgeview Endoscopy (21 Reade Place ASC, LLC) | GI/endoscopy ASC (Medicare-certified) | 21 Reade Place, Suite 3300, Poughkeepsie, NY 12601 | (845) 454-0222 (CMS/NPI); AO line (845) 451-7217 | Dr. Sunil Khurana – Member (NPI authorized official) |
+| 5 | B | Dutchess Ambulatory Surgical Center, LLC | Multi-specialty ASC (Medicare-certified) | 325 Founders Way, Poughkeepsie, NY 12603 (older/licensed address 23 Davis Ave, Poughkeepsie 12603) | (845) 473-6144 (CMS/NPI) | Lisa McCloskey – Business Manager (NPI authorized official); Naixi Li, MD – Director (state directory) |
+| 6 | B | Hudson Valley Endoscopy Center, Inc. (Hudson Valley Endoscopic Center) | Multi-specialty ASC (Medicare-certified; despite the name, CMS lists ortho, eye, ENT, foot, pain) | 400 Westage Business Center Dr, Suite 202, Fishkill, NY 12524 | (845) 896-3636 (CMS/NPI) | Dr. Anil Singhani – Administrator (NPI authorized official). Dr. Ravi Hotchandani listed at the center |
+| 7 | B | Putnam GI, LLC (Westchester Putnam Gastroenterology) | GI/endoscopy ASC (Medicare-certified) | 667 Stoneleigh Ave, Building A, Suite 201, Carmel, NY 10512 | (845) 278-5223 (NPI); alt. (845) 582-0371 (CMS POS) | Kerry Cooney – Administrator (NPI authorized official). Physicians listed: Dr. Sunil Gupta, Dr. Jack Brenner, Dr. Michael Kushner |
+| 8 | B | Eastern Orange Ambulatory Surgery Center, LLC | Multi-specialty ASC (Medicare-certified) | 21 Laurel Ave, Suite 120, Cornwall, NY 12518 | (845) 458-7800 (CMS/NPI); AO line (845) 561-2920 | Dr. Michael Sayegh, MD – President (NPI authorized official; cataract/laser eye surgeon, Cataract & Laser Eye Surgeons of Hudson Valley, same building) |
+| 9 | B | The Surgery Center at Orthopedic Associates, LLC | Orthopedic ASC (Medicare-certified) | 1910 South Rd, Poughkeepsie, NY 12601 | (845) 218-4211 (CMS); practice (845) 454-0120 (NPI) | Mariana Sekosan – Practice Administrator (NPI authorized official) |
+| 10 | B | Grand Street Gastroenterology, Inc. | GI/endoscopy ASC (Medicare-certified) | 33 Grand St, Kingston, NY 12401 | (845) 338-2300 (CMS/directory); alt. (845) 853-8106 (NPI) | Stephanie Clearwater – Office Manager/Administrator (NPI authorized official) |
+| 11 | B | Hudson Valley Ambulatory Surgery, LLC | Multi-specialty ASC (Medicare-certified) | 75 Crystal Run Rd, Bldg B, Suite 225, Middletown, NY 10941 | (845) 692-9900 (CMS/NPI) | Randy Hagen – Administrator (NPI authorized official, record dated 2008 – verify) |
+| 12 | B | Advanced Surgery Center, LLC (Rockland Ambulatory Surgery) | Plastic-surgery ASC (Medicare-certified, 1 OR) | 150 S Pearl St, Pearl River, NY 10965 | (845) 623-6141 (CMS/NPI); alt. (845) 623-8800 (Rockland Ambulatory Surgery PC NPI) | Dr. Michael Fiorillo – Owner (NPI authorized official) |
+| 13 | B | Central New York Eye Center, Ltd. | Ophthalmic ASC (Medicare-certified, 2 ORs) | 22 Green St, Poughkeepsie, NY 12601 (NPI: 23 Davis Ave, Poughkeepsie 12603) | (845) 471-3977 (NPI); CMS lists (914) 471-3720 (old area code) | Phyllis Norton – Administrator (NPI authorized official, updated 2026-11) |
+| 14 | C | Crystal Run Healthcare (Optum) – Crystal Run Ambulatory Surgery Center of Middletown and vascular surgery | Multi-specialty ASC (Medicare-certified) of an Optum-owned physician group | ASC: 95 Crystal Run Rd, Middletown, NY 10941; group HQ 155 Crystal Run Rd, Middletown 10941 (also Newburgh, Rock Hill and other sites) | (845) 703-3800 (CMS); group (845) 703-6999 | Corporate supply chain (Optum); ASC: David Ortiz – Administrator (NPI authorized official) |
+| 15 | C | USA Vein Clinics – Suffern (USA Clinics Group) | Vein clinic (national OBL chain) | 156 Route 59, Suite B1–B2 (Airmont Professional Center), Suffern, NY 10901 | (845) 547-1555 (company page); alt. (845) 357-8118 (WebMD – same number as the old Stephen G. Hurst, MD PC) | Corporate supply chain / procurement (USA Clinics Group) |
+| 16 | C | Montefiore Nyack – Montefiore Einstein Comprehensive Orthopedic & Spine Center ambulatory surgery center | Hospital-owned ambulatory surgery center (not in the CMS ASC file – likely runs under the hospital's licence) | 3 Centerock Rd, Suite 4, West Nyack, NY 10994 | Not confirmed – via Montefiore Nyack Hospital main line | Corporate supply chain (Montefiore Health System) |
 
 ## Facility details
 
@@ -62,21 +61,7 @@ Email drafts paused – list only. Hudson Valley (Orange, Rockland, Dutchess, Ul
 
 ---
 
-### 3. New York Vascular Group, PLLC (Dr. Sae Hahm)
-
-- **Tier:** A – Independent vascular / IR / OBL (best fit)
-- **Address:** 19 Laurel Ave, Suite 102, Cornwall, NY 12518
-- **Phone:** (845) 822-8100 (NPI); alt. (203) 210-6340 (directory – a Connecticut line, see notes)
-- **Website:** Not confirmed
-- **Contact:** Dr. Sae Hahm, MD – Owner, Vascular Surgeon (NPI authorized official). Also Dr. Mohamed Elsagga, DO (vascular surgery)
-- **Email:** Not public – call (845) 822-8100
-- **Specialties:** PAD atherectomy, dialysis access, vein ablation and sclerotherapy, vascular ultrasound
-- **Notes:** 2024 Medicare billing for Dr. Hahm (NPI 1730121120) in the office setting: leg atherectomy (37225, 21; 37229, 23), dialysis-circuit angioplasty (36902, 46), RF vein ablation (36475, 23), sclerotherapy (36465, 36471), IVUS (37252/3), plus large office vascular-ultrasound volume; Dr. Elsagga (NPI 1649551607) RF ablation (36475). CHECK LINK: directories also put Dr. Hahm in Stratford and Southbury, CT, and the alternate number (203) 210-6340 is the admin/mailing line of The Vascular Experts (CT, already listed under CT: Fairfield). If NY Vascular Group belongs to The Vascular Experts, drop this row and add Cornwall to the CT row's notes. Privileges: St. Luke's Cornwall (Montefiore). Org NPI 1073128971.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1073128971, 1730121120, 1649551607); data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPIs 1730121120, 1649551607; medifind.com/doctors/sae-j-hahm/8138493; everydayhealth.care/providers/676483/sae-joon-hahm-md; mapquest.com (New York Vascular Group, Cornwall)
-
----
-
-### 4. Cardiovascular and Medical Associates of the Hudson Valley, P.C. (Dr. Philip Totonelly)
+### 3. Cardiovascular and Medical Associates of the Hudson Valley, P.C. (Dr. Philip Totonelly)
 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 841 Route 52, Suite 6, Fishkill, NY 12524 (second office: 560 Route 52, Suite 102, Beacon, NY 12508)
@@ -90,7 +75,7 @@ Email drafts paused – list only. Hudson Valley (Orange, Rockland, Dutchess, Ul
 
 ---
 
-### 5. Bridgeview Endoscopy (21 Reade Place ASC, LLC)
+### 4. Bridgeview Endoscopy (21 Reade Place ASC, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 21 Reade Place, Suite 3300, Poughkeepsie, NY 12601
@@ -104,7 +89,7 @@ Email drafts paused – list only. Hudson Valley (Orange, Rockland, Dutchess, Ul
 
 ---
 
-### 6. Dutchess Ambulatory Surgical Center, LLC
+### 5. Dutchess Ambulatory Surgical Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 325 Founders Way, Poughkeepsie, NY 12603 (older/licensed address 23 Davis Ave, Poughkeepsie 12603)
@@ -118,7 +103,7 @@ Email drafts paused – list only. Hudson Valley (Orange, Rockland, Dutchess, Ul
 
 ---
 
-### 7. Hudson Valley Endoscopy Center, Inc. (Hudson Valley Endoscopic Center)
+### 6. Hudson Valley Endoscopy Center, Inc. (Hudson Valley Endoscopic Center)
 
 - **Tier:** B – Independent ASC
 - **Address:** 400 Westage Business Center Dr, Suite 202, Fishkill, NY 12524
@@ -132,7 +117,7 @@ Email drafts paused – list only. Hudson Valley (Orange, Rockland, Dutchess, Ul
 
 ---
 
-### 8. Putnam GI, LLC (Westchester Putnam Gastroenterology)
+### 7. Putnam GI, LLC (Westchester Putnam Gastroenterology)
 
 - **Tier:** B – Independent ASC
 - **Address:** 667 Stoneleigh Ave, Building A, Suite 201, Carmel, NY 10512
@@ -146,7 +131,7 @@ Email drafts paused – list only. Hudson Valley (Orange, Rockland, Dutchess, Ul
 
 ---
 
-### 9. Eastern Orange Ambulatory Surgery Center, LLC
+### 8. Eastern Orange Ambulatory Surgery Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 21 Laurel Ave, Suite 120, Cornwall, NY 12518
@@ -160,7 +145,7 @@ Email drafts paused – list only. Hudson Valley (Orange, Rockland, Dutchess, Ul
 
 ---
 
-### 10. The Surgery Center at Orthopedic Associates, LLC
+### 9. The Surgery Center at Orthopedic Associates, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 1910 South Rd, Poughkeepsie, NY 12601
@@ -175,7 +160,7 @@ Email drafts paused – list only. Hudson Valley (Orange, Rockland, Dutchess, Ul
 
 ---
 
-### 11. Grand Street Gastroenterology, Inc.
+### 10. Grand Street Gastroenterology, Inc.
 
 - **Tier:** B – Independent ASC
 - **Address:** 33 Grand St, Kingston, NY 12401
@@ -189,7 +174,7 @@ Email drafts paused – list only. Hudson Valley (Orange, Rockland, Dutchess, Ul
 
 ---
 
-### 12. Hudson Valley Ambulatory Surgery, LLC
+### 11. Hudson Valley Ambulatory Surgery, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 75 Crystal Run Rd, Bldg B, Suite 225, Middletown, NY 10941
@@ -203,7 +188,7 @@ Email drafts paused – list only. Hudson Valley (Orange, Rockland, Dutchess, Ul
 
 ---
 
-### 13. Advanced Surgery Center, LLC (Rockland Ambulatory Surgery)
+### 12. Advanced Surgery Center, LLC (Rockland Ambulatory Surgery)
 
 - **Tier:** B – Independent ASC
 - **Address:** 150 S Pearl St, Pearl River, NY 10965
@@ -217,7 +202,7 @@ Email drafts paused – list only. Hudson Valley (Orange, Rockland, Dutchess, Ul
 
 ---
 
-### 14. Central New York Eye Center, Ltd.
+### 13. Central New York Eye Center, Ltd.
 
 - **Tier:** B – Independent ASC
 - **Address:** 22 Green St, Poughkeepsie, NY 12601 (NPI: 23 Davis Ave, Poughkeepsie 12603)
@@ -231,7 +216,7 @@ Email drafts paused – list only. Hudson Valley (Orange, Rockland, Dutchess, Ul
 
 ---
 
-### 15. Crystal Run Healthcare (Optum) – Crystal Run Ambulatory Surgery Center of Middletown and vascular surgery
+### 14. Crystal Run Healthcare (Optum) – Crystal Run Ambulatory Surgery Center of Middletown and vascular surgery
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** ASC: 95 Crystal Run Rd, Middletown, NY 10941; group HQ 155 Crystal Run Rd, Middletown 10941 (also Newburgh, Rock Hill and other sites)
@@ -246,7 +231,7 @@ Email drafts paused – list only. Hudson Valley (Orange, Rockland, Dutchess, Ul
 
 ---
 
-### 16. USA Vein Clinics – Suffern (USA Clinics Group)
+### 15. USA Vein Clinics – Suffern (USA Clinics Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 156 Route 59, Suite B1–B2 (Airmont Professional Center), Suffern, NY 10901
@@ -261,7 +246,7 @@ Email drafts paused – list only. Hudson Valley (Orange, Rockland, Dutchess, Ul
 
 ---
 
-### 17. Montefiore Nyack – Montefiore Einstein Comprehensive Orthopedic & Spine Center ambulatory surgery center
+### 16. Montefiore Nyack – Montefiore Einstein Comprehensive Orthopedic & Spine Center ambulatory surgery center
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 3 Centerock Rd, Suite 4, West Nyack, NY 10994
