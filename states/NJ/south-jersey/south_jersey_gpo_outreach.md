@@ -52,11 +52,11 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 994 W Sherman Ave, Bldg 2, Vineland, NJ 08360 (NPI; one listing gives 1051 W Sherman Ave Unit 4 – verify)
 - **Phone:** (631) 534-7246 (NPI); alt. (856) 212-1730 (directory)
-- **Website:** pulsevascular.net (per directory – verify; site not reachable from here)
+- **Website:** pulsevascular.net
 - **Contact:** Dr. Scott Hollander, DO – Owner, Interventional Radiologist (NPI authorized official). Other physicians at Vineland: Dr. Ezra Bobo, Dr. Paul Brady, Dr. Daniel Burritt (IR), Dr. Michael Chu (vascular surgery), Dr. Ahmed Qavi (interventional cardiology)
 - **Email:** Not public – use website contact form or call the office
 - **Specialties:** PAD (angioplasty/atherectomy), venous disease, dialysis access, knee embolization (GAE)
-- **Notes:** Strongest OBL lead in South Jersey: HQ Vineland, with offices reported in Blackwood, Bridgeton, Cape May Court House, Cherry Hill, Manahawkin, Mullica Hill, Pennsauken, Salem, Somers Point, Swedesboro, Voorhees; job posts also list Kearny, Long Branch, Middle Twp, Millville. One agreement could cover all. ACR-accredited. Long Island (631) main number – check whether the group has outside investors. Listed here because main office is Vineland; North/Central Jersey sites should not be listed again.
+- **Notes:** Strongest OBL lead in South Jersey: HQ Vineland, with offices reported in Blackwood, Bridgeton, Cape May Court House, Cherry Hill, Manahawkin, Mullica Hill, Pennsauken, Salem, Somers Point, Swedesboro, Voorhees; job posts also list Kearny, Long Branch, Middle Twp, Millville. One agreement could cover all. ACR-accredited. Long Island (631) main number – check whether the group has outside investors. Listed here because main office is Vineland; North/Central Jersey sites should not be listed again. Website domain comes from a directory; pulsevascular.com has also been cited. Neither is indexed or reachable from here – verify.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1255899704, org; NPI 1609030758, Dr. Hollander); zoominfo.com/c/pulse-vascular (HQ Vineland, multi-site NJ); expectedhealthcare.com (Pulse Vascular, Vineland – ACR accreditation); doctor.webmd.com (Pulse Vascular – Freehold, Salem, Vineland); reviews.birdeye.com (Pulse Vascular)
 
 ---
@@ -66,7 +66,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1101 White Horse Rd, Suite C, Voorhees, NJ 08043 (NPI org record: 1000 White Horse Rd, Suite 703 – verify current suite)
 - **Phone:** (856) 309-9777 (NPI); alt. (856) 827-7294 (Virtua profile)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Dr. Charles L. Dietzek, DO, FACOS – Founder & President, Vascular Surgeon; Delores DeBruce – Practice Manager (NPI)
 - **Email:** Not public – use website contact form or call the office
 - **Specialties:** Varicose vein ablation (ClosureFast), venous insufficiency, ulcers, diabetic foot, vascular surgery
@@ -80,7 +80,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 442 Bethel Rd, Somers Point, NJ 08244
 - **Phone:** (609) 927-3030
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Dr. Jeffrey Gosin, MD, FACS – heads the practice, Vascular Surgeon; Dr. Stephen Gosin – President (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Varicose vein treatment, vascular surgery; aesthetic laser center at same address
@@ -122,7 +122,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1245 Brace Rd, Cherry Hill, NJ 08034
 - **Phone:** (856) 429-7779
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Amrit P. Nayar, MD – President, Cardiothoracic Surgeon (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Varicose vein treatment, vascular surgery
@@ -136,12 +136,12 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 404 Creek Crossing Blvd, Hainesport, NJ 08036
 - **Phone:** (267) 699-3075 (NPI)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Renee Bogdol – Revenue Cycle Director (NPI authorized official); physician lead not public
 - **Email:** Not public – call the office
 - **Specialties:** Vein and arterial procedures (service mix not confirmed)
 - **Chain:** North American Spine & Pain Consultants (NASPAC) – physician group
-- **Notes:** Shares address and staff with North American Spine & Pain Consultants (NASPAC, Dr. Abhijeet Rastogi), which owns Burlington ASC LLC in the same building (see tier B). No website or physician list found – confirm it is operating. NASPAC also has NJ offices in Sewell and Lawrenceville.
+- **Notes:** Shares address and staff with North American Spine & Pain Consultants (NASPAC, Dr. Abhijeet Rastogi), which owns Burlington ASC LLC in the same building (see tier B). No website or physician list found – confirm it is operating. NASPAC also has NJ offices in Sewell and Lawrenceville. Penn Medicine lists a North American Spine and Pain Hainesport practice page (pennmedicine.org/practices/north-american-spine-and-pain-hainesport) – check whether NASPAC has a Penn affiliation.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1487514147; NASPAC1 LLC NPI 1528483245); npiscan.com (NPI 1487514147); pennmedicine.org/practices/north-american-spine-and-pain-hainesport
 
 ---
@@ -151,7 +151,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 301 Stone Harbor Blvd, Unit A, Cape May Court House, NJ 08210
 - **Phone:** (609) 465-2221 (fax (609) 465-4939)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Vinayak Sabnis, MD – President, Vascular/General Surgeon
 - **Email:** Not public – call the office
 - **Specialties:** Vascular surgery (office procedures not confirmed)
@@ -165,12 +165,12 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 210 W Atlantic Ave, Haddon Heights, NJ 08035; Elmer office 525 State St, Suite 3, Elmer, NJ 08318
 - **Phone:** (856) 546-3003; alt. (856) 547-0539 (NPI); Elmer (856) 358-2363
-- **Website:** Not confirmed
+- **Website:** hearthousenj.com
 - **Contact:** Kim Dawson – Director of Business Office (NPI); interventional cardiologists include Dr. Adam Levine, Dr. Douglas Rheam
 - **Email:** Not public – call the office
 - **Specialties:** Peripheral arterial intervention, peripheral angioplasty, cardiac catheterization
 - **Chain:** Cardiovascular Associates of America (CVAUSA)
-- **Notes:** Re-tiered C→A (2026-12-11, ownership rule in playbook/targets.md): joined Cardiovascular Associates of America (CVAUSA), a physician management services organization (MSO) run by Webster Equity Partners, as a 'partner practice'. Under the MSO model the clinical practice normally stays physician-owned; the deal terms are not public – verify ownership and whether purchasing runs through CVAUSA. Confirm it runs an office peripheral lab. Pitch the practice and CVAUSA corporate together. Formerly Cardiovascular Associates of the Delaware Valley.
+- **Notes:** Re-tiered C→A (2026-12-11, ownership rule in playbook/targets.md): joined Cardiovascular Associates of America (CVAUSA), a physician management services organization (MSO) run by Webster Equity Partners, as a 'partner practice'. Under the MSO model the clinical practice normally stays physician-owned; the deal terms are not public – verify ownership and whether purchasing runs through CVAUSA. Confirm it runs an office peripheral lab. Pitch the practice and CVAUSA corporate together. Formerly Cardiovascular Associates of the Delaware Valley. Website domain from a 2017 press release; may now redirect to CVAUSA (cvausa.com) – verify.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1366495632); employer.practicematch.com (The Heart House, a CVAUSA Partner); doctor.webmd.com (The Heart House Haddon Heights); mapquest.com (The Heart House, Elmer); citybiz.co (CVAUSA announces The Heart House of NJ joins its network); beckersasc.com / healthcaredive.com (CVAUSA is a Webster Equity-backed MSO); patch.com (Heart House, formerly Cardiovascular Associates of the Delaware Valley)
 
 ---
@@ -180,7 +180,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 - **Tier:** B – Independent ASC
 - **Address:** 2090 Springdale Rd, Suite A, Cherry Hill, NJ 08003
 - **Phone:** (856) 751-4555
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Jonathan Bailey – Authorized Official (NPI); Administrator (not public)
 - **Email:** Not public – call the office
 - **Specialties:** Orthopedics, spine, pain, plastics, podiatry
@@ -209,7 +209,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 - **Tier:** B – Independent ASC
 - **Address:** One Greentree Centre, 10000 Lincoln Dr E, Suite 301, Marlton, NJ 08053
 - **Phone:** (856) 797-8333
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Todd Lipschultz – President (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Orthopedics, pain
@@ -223,7 +223,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 - **Tier:** B – Independent ASC
 - **Address:** 225 Sunset Rd, Willingboro, NJ 08046 (3 ORs); 2nd ASC 1205 N High St, Millville, NJ 08332 (1 OR)
 - **Phone:** Willingboro (609) 880-9000; Millville (856) 825-3937
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Dr. Gregory H. Scimeca, MD – Medical Director (NPI authorized official, both centers); Steven Rodis – President (older Millville NPI records)
 - **Email:** Not public – call the office
 - **Specialties:** Cataract, refractive, glaucoma
@@ -237,11 +237,11 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 - **Tier:** B – Independent ASC
 - **Address:** 26 E Red Bank Ave, Woodbury, NJ 08096 (older listing: 17 W Red Bank Ave, Suite 302)
 - **Phone:** (856) 848-4464
-- **Website:** Not found
+- **Website:** dkpgastro.com
 - **Contact:** Mitchell Conn – ASC Administrator (NPI)
 - **Email:** Not public – call the office
 - **Specialties:** Colonoscopy, upper endoscopy
-- **Notes:** Owned with DiMarino-Kroop-Prieto Gastrointestinal Associates (about 12 gastroenterologists). Independent GI group – check it has not joined a GI platform.
+- **Notes:** Owned with DiMarino-Kroop-Prieto Gastrointestinal Associates (about 12 gastroenterologists). Independent GI group – check it has not joined a GI platform. Website (DiMarino-Kroop-Prieto GI Associates) taken from a price-transparency listing (turquoise.health); couldn't be opened here – verify.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1689633588); data.cms.gov Provider of Services file (iQIES) Q3 2026 (CCN 31C0001059, active); business.gc-chamber.com (DiMarino-Kroop-Prieto GI Associates); carelistings.com (South Jersey Endoscopy Center)
 
 ---
@@ -251,7 +251,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 - **Tier:** B – Independent ASC
 - **Address:** 336 Salem Woodstown Rd, Salem, NJ 08079
 - **Phone:** (856) 878-3440 (CMS); alt. (856) 434-7573 (NPI)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** William Colgan – Owner/Managing Partner (NPI); Georgianne Maxwell, CPC – Administrator (NJ DOH letter, 2025)
 - **Email:** Not public – call the office
 - **Specialties:** Ophthalmology, orthopedics, pain, ENT
@@ -265,7 +265,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 - **Tier:** B – Independent ASC
 - **Address:** 405 Bethel Rd, Somers Point, NJ 08244
 - **Phone:** (609) 601-7601
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Martha McKinley – Business Manager (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** GI, ophthalmology, orthopedics, pain, plastics, podiatry, ENT
@@ -279,11 +279,11 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 - **Tier:** B – Independent ASC
 - **Address:** 251 S Lincoln Ave, Vineland, NJ 08361
 - **Phone:** (856) 691-8188
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Lauren Magnifico – VP ASC Operations (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Cataract and eye surgery
-- **Notes:** The NPI official's title (VP ASC Operations) suggests a management company or eye-care platform – identify the parent before pitching; may belong in tier C.
+- **Notes:** The NPI official's title (VP ASC Operations) suggests a management company or eye-care platform – identify the parent before pitching; may belong in tier C. Directory listings tie it to the Eye Associates practice at the same address (251 S Lincoln Ave).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1457538639); data.cms.gov Provider of Services file (iQIES) Q3 2026 (CCN 31C0001228, active); nj.gov/health ASC accreditation list (AAAHC)
 
 ---
@@ -293,11 +293,11 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 - **Tier:** B – Independent ASC
 - **Address:** 352 S Delsea Dr, Suite 2, Vineland, NJ 08360
 - **Phone:** (856) 690-1750 (CMS); alt. (856) 690-1616 (NPI)
-- **Website:** Not found
+- **Website:** poasnj.com
 - **Contact:** Thomas Dwyer – CEO (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Orthopedics, pain
-- **Notes:** ASC of an orthopedic physician group (Premier Orthopaedic Associates).
+- **Notes:** ASC of an orthopedic physician group (Premier Orthopaedic Associates). Website (Premier Orthopaedic Associates) linked from its directory profile; couldn't be opened here – verify.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1326272774); data.cms.gov Provider of Services file (iQIES) Q3 2026 (CCN 31C0001254, active)
 
 ---
@@ -307,7 +307,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 - **Tier:** B – Independent ASC
 - **Address:** 412 Creek Crossing Blvd, Hainesport, NJ 08036
 - **Phone:** (856) 764-7660
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Chike Obianwu – Owner (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Pain, plastics, OB/GYN
@@ -321,12 +321,12 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 - **Tier:** B – Independent ASC
 - **Address:** 404 Creek Crossing Blvd, Suite 404B, Hainesport, NJ 08036
 - **Phone:** (609) 521-2776 (CMS); alt. (609) 845-3988 (NPI)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Abhijeet Rastogi – Owner (NPI authorized official); NASPAC managing member
 - **Email:** Not public – call the office
 - **Specialties:** Orthopedics, pain (spine procedures)
 - **Chain:** North American Spine & Pain Consultants (NASPAC) – physician group
-- **Notes:** ASC of North American Spine & Pain Consultants (NASPAC); same building as North American Vein & Artery (tier A). One NASPAC conversation could cover both.
+- **Notes:** ASC of North American Spine & Pain Consultants (NASPAC); same building as North American Vein & Artery (tier A). One NASPAC conversation could cover both. Penn Medicine lists a NASPAC Hainesport practice page – check for a Penn affiliation.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1962283556; NASPAC1 NPI 1235525742); data.cms.gov Provider of Services file (iQIES) Q3 2026 (CCN 31C0001382, active)
 
 ---
@@ -351,7 +351,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 200 Century Pkwy, Suite E, Mount Laurel, NJ 08054
 - **Phone:** (856) 482-2800
-- **Website:** Not reachable from here (listed on virtua.org)
+- **Website:** virtua.org/locations/south-jersey-vascular-surgery-center
 - **Contact:** Jeffrey Turek – Business Manager (NPI authorized official); IR Dr. Brian A. Bianco
 - **Email:** Not public – use website contact form or call the office
 - **Specialties:** Dialysis access, PAD, varicose veins, ports/catheters
@@ -471,12 +471,12 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1133 E Chestnut Ave, Vineland, NJ 08360
 - **Phone:** (856) 507-0800
-- **Website:** Not confirmed
+- **Website:** inspirahealthnetwork.org/locations/surgical-vascular-center-vineland
 - **Contact:** Administrator (not public)
 - **Email:** Not public – call the office
 - **Specialties:** GI, ophthalmology, pain, OB/GYN, podiatry
 - **Chain:** Inspira Health (verify)
-- **Notes:** Directories also list it as Inspira Surgery Center East Vineland – likely Inspira-affiliated (verify). CMS 2024 survey cited infection control.
+- **Notes:** Directories also list it as Inspira Surgery Center East Vineland – likely Inspira-affiliated (verify). CMS 2024 survey cited infection control. Inspira's own locations page lists the center (Inspira Health Surgical and Vascular Center, formerly Oak and Main Surgical Center per Inspira news), which supports the Inspira tie.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1528024114); data.cms.gov Provider of Services file (iQIES) Q3 2026 (CCN 31C0001100, active); carelistings.com (Ambulatory Care Center); qcor.cms.gov (ASC 2567 report, 09/03/2024)
 
 ---
