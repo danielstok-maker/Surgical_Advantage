@@ -2,7 +2,7 @@
   "state": "PA",
   "area": "Lehigh Valley",
   "searched_on": "2026-12-11",
-  "notes": "Lehigh and Northampton counties (Allentown, Bethlehem, Easton), plus a few Monroe and Carbon county sites (East Stroudsburg, Stroudsburg, Lehighton) because the core area is thin. NJ (Phillipsburg/Lopatcong) left out. The area is dominated by two systems, LVHN (now Jefferson Health) and St. Luke's, which own or staff nearly all vascular, vein and IR services, so there are very few independent OBLs. No independent vein clinic or office-based cath lab was confirmed in Lehigh/Northampton. Tier A is therefore weak: several rows are small or solo practices known mainly from NPI records, and two are STATUS UNCERTAIN. Not padded further. Peripheral Vascular Surgeons, PC (Dr. Victor Celani; 1259 S Cedar Crest) now operates as LVPG Vascular Surgery (LVHN), so it is not listed. The Heart Care Group, PC (Allentown) is an independent cardiology group but does non-invasive cardiology only, so it is not listed. Precision Vein Care (Bethlehem office) is already listed under Philadelphia. Children's Surgery Center of Lehigh Valley (89 S Commerce Way, Bethlehem; Nashville mailing address) is probably a pediatric dental surgery chain and is left out (verify if wanted). The IAC locator could not be queried automatically. Prospect list only; email drafts are paused.",
+  "notes": "Lehigh and Northampton counties (Allentown, Bethlehem, Easton), plus a few Monroe and Carbon county sites (East Stroudsburg, Stroudsburg, Lehighton) because the core area is thin. NJ (Phillipsburg/Lopatcong) left out. The area is dominated by two systems, LVHN (now Jefferson Health) and St. Luke's, which own or staff nearly all vascular, vein and IR services, so there are very few independent OBLs. No independent vein clinic or office-based cath lab was confirmed in Lehigh/Northampton. Tier A is therefore weak: several rows are small or solo practices known mainly from NPI records, and two are STATUS UNCERTAIN. Not padded further. Peripheral Vascular Surgeons, PC (Dr. Victor Celani; 1259 S Cedar Crest) now operates as LVPG Vascular Surgery (LVHN), so it is not listed. The Heart Care Group, PC (Allentown) is an independent cardiology group but does non-invasive cardiology only, so it is not listed. Precision Vein Care (Bethlehem office) is already listed under Philadelphia. Children's Surgery Center of Lehigh Valley (89 S Commerce Way, Bethlehem; Nashville mailing address) is probably a pediatric dental surgery chain and is left out (verify if wanted). The IAC locator could not be queried automatically. Prospect list only; email drafts are paused. McGuckin's Vascular Access Centers site(s) in this area are a note on its single tier A row under Philadelphia (main-chat decision 2026-12-11), not a row here.",
   "facilities": [
     {
       "tier": "A",
@@ -465,24 +465,6 @@
         "npiregistry.cms.hhs.gov (NPI 1548927056, 1831856343, 1558808287, 1316361132)",
         "azuravascularcare.com/center/lehighvalley",
         "carelistings.com (Lifeline Valley Access Center)"
-      ]
-    },
-    {
-      "tier": "C",
-      "facility": "Vascular Access Centers (McGuckin) – Lehigh Valley Vascular Institute / Minimally Invasive Care Institute of LV / PA Vascular Institute",
-      "type": "IR / vascular OBL and ASC sites (dialysis access, PAD, vein)",
-      "specialties": "Dialysis access, PAD, vein, podiatry",
-      "address": "3450 High Point Blvd (Suite F), Bethlehem, PA 18017; 505 Independence Rd, Suite E, East Stroudsburg, PA 18301 (Lehigh Valley Vascular Center Ltd / PA Vascular Institute)",
-      "phone": "Bethlehem (484) 896-9880; corporate (215) 382-3680; East Stroudsburg (570) 421-5997; national line (800) 296-9294 (search snippet – verify)",
-      "website": "",
-      "contact": "Dr. James McGuckin – CEO (NPI authorized official on all four entities); Dr. Boris Paul (East Stroudsburg, NPI)",
-      "email": "Not public – call the office (no email published)",
-      "notes": "Chain already logged – main entry under Philadelphia (Peripheral Vascular Institute of Philadelphia / Vascular Access Centers). Four NPIs registered to Dr. McGuckin here; whether all sites are still active is unconfirmed – verify.",
-      "chain": "Vascular Access Centers (McGuckin)",
-      "status": "Not contacted",
-      "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1861857906, 1477083335, 1841691169, 1326310806)",
-        "web search snippet (Pennsylvania Vascular Institute, Bethlehem, 800-296-9294)"
       ]
     },
     {

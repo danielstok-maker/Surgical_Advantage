@@ -1,4 +1,4 @@
-# Pittsburgh, PA GPO outreach: 30 prospects
+# Pittsburgh, PA GPO outreach: 29 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -8,7 +8,7 @@ Priority tiers: **A** = independent vascular/IR/OBL (best fit) · **B** = indepe
 
 Searched on 2026-12-11.
 
-Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmoreland and Beaver counties. UPMC and AHN (which absorbed Heritage Valley in July 2026) dominate; independent vascular OBLs are few, and most tier-A vein practices are small, solo, and known mainly from NPI records. Verify each by phone. Prospect list only; email drafts are paused. Other independent ASCs seen in NPI/CMS data but not listed (fewer vascular-relevant or lower priority): 20/20 Surgery Center (Greensburg, ophthalmic), Spartan Health Surgicenter (Monongahela), Radiance (Bridgeville), Western PA Surgery Center (Wexford & Aliquippa), Premier Plastic Surgery Center of Pittsburgh (Wexford), Aestique ASC (Greensburg), Laurel Surgical Center (Greensburg), Mt Pleasant Surgery Center, Southwestern PA Eye Surgery Center (Washington), Tri-County Outpatient Surgical Facility (Natrona Heights). Zitelli & Brodland, Leo McCafferty and Dermatology & Cosmetic Surgery Center are dermatology/plastics office ASCs. Cross-checked on 2026-12-11 against the AAAHC public directory (aaahc.org). The IAC and QuadA locators load results through a site-internal search call that was blocked in this session, so they were not checked. Joint Commission (403) and PA DOH (pa.gov blocked) were not reachable. Medicare Care Compare data was checked through its data.cms.gov dataset. Also seen: Sono Bello Pittsburgh (Aesthetic Physicians, PC), 51 Dutilh Rd Ste 300, Cranberry – a national body-contouring chain, not a fit.
+Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmoreland and Beaver counties. UPMC and AHN (which absorbed Heritage Valley in July 2026) dominate; independent vascular OBLs are few, and most tier-A vein practices are small, solo, and known mainly from NPI records. Verify each by phone. Prospect list only; email drafts are paused. Other independent ASCs seen in NPI/CMS data but not listed (fewer vascular-relevant or lower priority): 20/20 Surgery Center (Greensburg, ophthalmic), Spartan Health Surgicenter (Monongahela), Radiance (Bridgeville), Western PA Surgery Center (Wexford & Aliquippa), Premier Plastic Surgery Center of Pittsburgh (Wexford), Aestique ASC (Greensburg), Laurel Surgical Center (Greensburg), Mt Pleasant Surgery Center, Southwestern PA Eye Surgery Center (Washington), Tri-County Outpatient Surgical Facility (Natrona Heights). Zitelli & Brodland, Leo McCafferty and Dermatology & Cosmetic Surgery Center are dermatology/plastics office ASCs. Cross-checked on 2026-12-11 against the AAAHC public directory (aaahc.org). The IAC and QuadA locators load results through a site-internal search call that was blocked in this session, so they were not checked. Joint Commission (403) and PA DOH (pa.gov blocked) were not reachable. Medicare Care Compare data was checked through its data.cms.gov dataset. Also seen: Sono Bello Pittsburgh (Aesthetic Physicians, PC), 51 Dutilh Rd Ste 300, Cranberry – a national body-contouring chain, not a fit. McGuckin's Vascular Access Centers site(s) in this area are a note on its single tier A row under Philadelphia (main-chat decision 2026-12-11), not a row here.
 
 ## Prospect list
 
@@ -40,10 +40,9 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 | 24 | B | Four Seasons Endoscopy Center, Inc. | GI / endoscopy ASC (Medicare-certified, AAAHC) | 100 Knowlson Ave, Beaver Falls, PA 15010 | (724) 891-2100 (NPI) | Dr. Sean Connelly, DO – Medical Director (NPI) |
 | 25 | C | USA Vein Clinics – Pittsburgh sites (USA Clinics Group) | National vein chain – 3 Pittsburgh-area clinics | 300 Chapel Harbor Dr, Suite 102, Pittsburgh, PA 15238 (Fox Chapel); 1000 Stonewood Dr, Suite 210, Wexford, PA 15090; South Hills office (address not captured) | (412) 356-0110 (NPI, Fox Chapel); alt. (412) 593-5650 (company page) | Corporate supply chain (USA Clinics Group); Dr. Yan Katsnelson – President/CEO (NPI authorized official) |
 | 26 | C | American Access Care of Pittsburgh (Azura Vascular Care) | Dialysis-access center – national network | 5910 Kirkwood St, Pittsburgh, PA 15206 | (412) 441-9729 | Azura Vascular Care corporate supply chain; Raymond Figueroa – CEO (NPI authorized official) |
-| 27 | C | Vascular Access Center of Pittsburgh (Vascular Access Centers – Dr. James McGuckin) | Vascular/dialysis-access center – Philadelphia-based multi-state network | 51 Dutilh Rd, Suite 100, Cranberry Township, PA 16066 | (412) 683-4504 (NPI); alt. (215) 382-3680 (Philadelphia HQ) | Seth Sharpe – Chief Executive Officer (NPI authorized official); founder Dr. James McGuckin (Philadelphia) |
-| 28 | C | Allegheny Health Network (Highmark Health) ASCs – incl. former Heritage Valley centers | Health-system-owned ASCs – 8 sites | Bethel Park Surgery Center, 990 Higbee Dr, Bethel Park 15102; AHN Monroeville Surgery Center, 4121 Monroeville Blvd, Monroeville 15146; Wexford Surgery Center (Allegheny Clinic), 12311 Perry Hwy, Wexford 15090; AHN Endoscopy Center Westmoreland, 118 Nature Park Rd Ste 200, Greensburg 15601; AHN Surgery Center at Waterfront (Waterfront Surgery Center LLC), 495 E Waterfront Dr Ste 110, Homestead 15120; Surgery Center at Edgeworth Commons, 301 Ohio River Blvd Ste 100, Sewickley 15143; Beaver Valley Ambulatory Surgery Center, 79 Wagner Rd Ste 101, Monaca 15061; AHN North Fayette Surgery Center (Allegheny Clinic), 200 Quinn Dr, Suite 140, Pittsburgh, PA 15275 | Bethel Park (412) 854-7910; Monroeville (412) 544-0914; Allegheny Clinic (412) 980-1620; Waterfront (412) 325-2174; Edgeworth (412) 741-1170; Beaver Valley (724) 624-9901; North Fayette (724) 986-8619 (AAAHC) | AHN / Highmark Health system supply chain |
-| 29 | C | UPMC East Side Surgery Center | Health-system-owned ASC (Medicare-certified) | 5800 Centre Ave, Pittsburgh, PA 15206 | (412) 924-0054 (NPI); alt. (412) 661-5500 (Centre Avenue Group LLC, same address) | UPMC system supply chain; Ronald Deems – CFO (NPI authorized official) |
-| 30 | C | The Surgery Center at Benbrook (Butler Ambulatory Surgery Center) | Hospital–physician joint-venture ASC (6 ORs, Medicare-certified, AAAHC) | 102 Technology Dr, Suite 130, Butler, PA 16001 | (724) 431-0740 | Administrator (not public); Alex Byers – Executive Director (NPI, 2008 – may be dated) |
+| 27 | C | Allegheny Health Network (Highmark Health) ASCs – incl. former Heritage Valley centers | Health-system-owned ASCs – 8 sites | Bethel Park Surgery Center, 990 Higbee Dr, Bethel Park 15102; AHN Monroeville Surgery Center, 4121 Monroeville Blvd, Monroeville 15146; Wexford Surgery Center (Allegheny Clinic), 12311 Perry Hwy, Wexford 15090; AHN Endoscopy Center Westmoreland, 118 Nature Park Rd Ste 200, Greensburg 15601; AHN Surgery Center at Waterfront (Waterfront Surgery Center LLC), 495 E Waterfront Dr Ste 110, Homestead 15120; Surgery Center at Edgeworth Commons, 301 Ohio River Blvd Ste 100, Sewickley 15143; Beaver Valley Ambulatory Surgery Center, 79 Wagner Rd Ste 101, Monaca 15061; AHN North Fayette Surgery Center (Allegheny Clinic), 200 Quinn Dr, Suite 140, Pittsburgh, PA 15275 | Bethel Park (412) 854-7910; Monroeville (412) 544-0914; Allegheny Clinic (412) 980-1620; Waterfront (412) 325-2174; Edgeworth (412) 741-1170; Beaver Valley (724) 624-9901; North Fayette (724) 986-8619 (AAAHC) | AHN / Highmark Health system supply chain |
+| 28 | C | UPMC East Side Surgery Center | Health-system-owned ASC (Medicare-certified) | 5800 Centre Ave, Pittsburgh, PA 15206 | (412) 924-0054 (NPI); alt. (412) 661-5500 (Centre Avenue Group LLC, same address) | UPMC system supply chain; Ronald Deems – CFO (NPI authorized official) |
+| 29 | C | The Surgery Center at Benbrook (Butler Ambulatory Surgery Center) | Hospital–physician joint-venture ASC (6 ORs, Medicare-certified, AAAHC) | 102 Technology Dr, Suite 130, Butler, PA 16001 | (724) 431-0740 | Administrator (not public); Alex Byers – Executive Director (NPI, 2008 – may be dated) |
 
 ## Facility details
 
@@ -412,22 +411,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 27. Vascular Access Center of Pittsburgh (Vascular Access Centers – Dr. James McGuckin)
-
-- **Tier:** C – Chain / corporate (pitch corporate)
-- **Address:** 51 Dutilh Rd, Suite 100, Cranberry Township, PA 16066
-- **Phone:** (412) 683-4504 (NPI); alt. (215) 382-3680 (Philadelphia HQ)
-- **Website:** vacofpittsburgh.com (from directory – not loaded)
-- **Contact:** Seth Sharpe – Chief Executive Officer (NPI authorized official); founder Dr. James McGuckin (Philadelphia)
-- **Email:** Not public – corporate
-- **Specialties:** Dialysis access, PAD, venous therapy, diagnostic imaging (per directory)
-- **Chain:** Vascular Access Centers (Philadelphia; Dr. James McGuckin)
-- **Notes:** NEW CHAIN for chains.md: NPI mailing address 2929 Arch St, Suite 1705, Philadelphia (Vascular Access Centers HQ). Also Pittsburgh Vascular Institute LLC, 128 N Craig St, Suite 100, Pittsburgh 15213 (NPI 1710218128, CEO James McGuckin, record from 2010 – probably inactive; verify). HQ belongs to the Philadelphia search – pitch corporate once.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1447204128); npiregistry.cms.hhs.gov (NPI 1710218128); ibegin.com directory (Vascular Access Centers, Cranberry); npichecker.com (Vascular Access Center of Pittsburgh LLC)
-
----
-
-### 28. Allegheny Health Network (Highmark Health) ASCs – incl. former Heritage Valley centers
+### 27. Allegheny Health Network (Highmark Health) ASCs – incl. former Heritage Valley centers
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Bethel Park Surgery Center, 990 Higbee Dr, Bethel Park 15102; AHN Monroeville Surgery Center, 4121 Monroeville Blvd, Monroeville 15146; Wexford Surgery Center (Allegheny Clinic), 12311 Perry Hwy, Wexford 15090; AHN Endoscopy Center Westmoreland, 118 Nature Park Rd Ste 200, Greensburg 15601; AHN Surgery Center at Waterfront (Waterfront Surgery Center LLC), 495 E Waterfront Dr Ste 110, Homestead 15120; Surgery Center at Edgeworth Commons, 301 Ohio River Blvd Ste 100, Sewickley 15143; Beaver Valley Ambulatory Surgery Center, 79 Wagner Rd Ste 101, Monaca 15061; AHN North Fayette Surgery Center (Allegheny Clinic), 200 Quinn Dr, Suite 140, Pittsburgh, PA 15275
@@ -442,7 +426,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 29. UPMC East Side Surgery Center
+### 28. UPMC East Side Surgery Center
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 5800 Centre Ave, Pittsburgh, PA 15206
@@ -457,7 +441,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 30. The Surgery Center at Benbrook (Butler Ambulatory Surgery Center)
+### 29. The Surgery Center at Benbrook (Butler Ambulatory Surgery Center)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 102 Technology Dr, Suite 130, Butler, PA 16001

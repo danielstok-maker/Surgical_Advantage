@@ -9,8 +9,8 @@ Owned by the **NY state chat**. Only that chat edits this folder (helpers write 
 | Brooklyn | `brooklyn` | Done | 25 prospects (A 8, B 12, C 5). Searched 2026-12-10. #8 Vascular Institute of NY may be closed. Chains already logged in coordination/chains.md. |
 | Queens | `queens` | Done | 20 prospects (A 6, B 9, C 5), list only, no drafts. Searched 2026-12-11. Thin on independent OBLs (most vascular/IR is hospital-based). Top leads: Medex DTC (Forest Hills), Heart Vein NYC (Flushing), NY Heart & Vascular Care (Ozone Park). Status uncertain: #3 Flushing Vascular Center, #12 Queens Surgical Center. |
 | Manhattan | `manhattan` | Done | 37 prospects (A 12, B 14, C 11), list only. Searched 2026-12-11. ~30 Medicare ASCs; hospital JV ASCs share tier-C rows. NPIs and CMS numbers in sources. Tier A thin (most PAD/IR is hospital-based; #7–#9 have no office lab confirmed). Top leads: OMNY Medical Group (may link to Alpha ASC, Fox Vein, Dr. Sartawi's Empire Vascular — verify, pitch once), Gotham Vascular Surgery (Dr. Pamoukian, office-based suite), Fox Vein & Vascular, The Vein Treatment Center (Dr. Navarro), Vein & Knee Pain Vascular Group (Dr. Salem). B: Gramercy Surgery Center (Flushing site noted), Fifth Avenue Surgery Center, West Side GI (Frontier). Uncertain: MetroVascular LLC, Elite Veins NY, Manhattan Surgery Center, Harlem Cardiology. |
-| Bronx | `bronx` | Searching |  |
-| Staten Island | `staten-island` | Not started |  |
+| Bronx | `bronx` | Done | 25 prospects (A 7, B 11, C 7), list only. Searched 2026-12-11. Independent OBLs thin: 2 strong A, 5 weaker (3 NPI-only cardiology, office lab unconfirmed). B solid from CMS POS data (all Bronx ASCs). Top leads: Swift Vein and Vascular (Dr. Goyal, IR, QuadA suite; same building as 6-OR Crotona Parkway ASC), East Tremont Vascular Health Care (Dr. Mayank Patel, QuadA suite), Interboro Heart & Vascular, NYVC & Co (status uncertain). Uncertain: Pelham Parkway SC (not in CMS file yet), East Tremont ASC (possible new operator). |
+| Staten Island | `staten-island` | Searching |  |
 | Long Island (Nassau & Suffolk) | `long-island` | Done | 34 prospects (A 12, B 14, C 8), list only. Searched 2026-12-11. Over 25 because LI has ~30 Medicare ASCs; hospital/Optum JV ASCs grouped into 4 tier-C rows. NPIs in sources. Top leads: Suffolk Vascular Associates (Dr. Pollina, 3 QuadA sites), LI Heart & Vascular Specialists (Westbury), Renal Focus ASC (Plainview; may be Azura-linked, verify), Vascular Surgery Associates of Suffolk (Patchogue). Uncertain: LI Vein Care & Surgery (Garden City), Medford Dialysis Access. |
 | Westchester | `westchester` | Searching |  |
 
@@ -30,12 +30,13 @@ _Anything specific to New York: towns to include or skip, local chains, what's w
 - Empire Vascular / Integravascular (Dr. Rami Sartawi; Cedarhurst/Woodmere + 635 Madison Ave) and Pear Vascular Care (Dr. Vicken Pamoukian; Bellmore NPI, 212 phone) were left off Long Island for Manhattan. Zarcone Vein & Aesthetics is on Long Island; it also has a Staten Island office, so don't list it again there. LI Heart & Vascular Specialists (Westbury) has Queens offices (Richmond Hill, Ridgewood) not on the Queens list.
 - Manhattan HQ practices with Bronx/Brooklyn/LI sites (listed once, in Manhattan): Fox Vein & Vascular (Bronx, Brooklyn), OMNY Medical Group (Bronx, Washington Heights), Empire Vascular/Integravascular (Dr. Sartawi; Cedarhurst, Woodmere, 2361 Nostrand Ave Brooklyn, Bronx), Gotham Vascular / Pear Vascular Care (Dr. Pamoukian; Hicksville, Bellmore).
 - Brooklyn note: American Endovascular's Harlem site (NY Endovascular Center, 505 E 116th St) is a 2-OR Medicare-certified ASC; add that to the Brooklyn entry if Brooklyn is redone. SoHo Ambulatory Surgery Center (168 Centre St) is run by Flushing Endoscopy Center LLC (Queens list).
+- Bronx sites of practices listed elsewhere (not repeated): OMNY Medical Group (3620 E Tremont Ave; NY Surgical & Anesthesia Suites PC and Premier Endoscopy Suites at the same address may be OMNY's), Astra Vein (869 E Tremont Ave as American Vascular Medical PLLC; maybe closed), Premier Vascular NY (Nirav Patel Medical PC, 4256 Bronx Blvd; verify same doctor). Interboro Heart & Vascular (Bronx) has a Richmond Hill, Queens office; NYVC & Co (Bronx) has 2 Bennett Ave, Manhattan.
 - Network blocks profiles.health.ny.gov, opengovny.com and health.ny.gov, so state-record details came from search snippets. A verify pass with those sites allowed would confirm ASC statuses.
 
 ## Handoff to main
 _Items for the main chat: new chains (name + parent company + areas), questions, decisions needed. The main chat clears them after `/sync-main`._
 
-> Handled by main on 2026-12-11: everything below, through Manhattan and Long Island (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
+> Handled by main on 2026-12-11: everything below, through Bronx (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
 
 **From Queens (2026-12-11)**: Handled by main on 2026-12-11 (chains updated; Frontier centers stay tier B, see decisions.md).
 - Brooklyn chains that also have Queens sites (please add "NY: Queens" to Areas seen):
@@ -75,3 +76,15 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
   - **Covenant Physician Partners**: Kips Bay Endoscopy (tier B, verify).
   - **Summit Health / Gotham Gastroenterology**: Manhattan Endoscopy Center & Liberty Endoscopy (tier B, verify).
 - Access note: intersocietal.org and aaahc.org didn't resolve from the helper; Joint Commission returned 403.
+
+**From Bronx (2026-12-11)**:
+- Chains already logged, with Bronx sites (please add "NY: Bronx"):
+  - USA Clinics Group: ~7–9 sites (Fordham, Foxhurst, Marble Hill, Mott Haven, Jerome Ave, Westchester Ave, White Plains Rd, Powell Ave). AAAHC lists Jerome Ave and Southern Blvd as Medicare-certified ASCs. Likely affiliated entities: K & H Medical, Primary Vascular Care, St. Nicholas Professional Medical Services (1949 Westchester Ave), Vascular Radiology Medical Care PC (4770 White Plains Rd; uses the chain's 888 line).
+  - Metro Vein Centers: 34 Marconi St, 522 Courtlandt Ave.
+  - VIP Medical Group / Vein Treatment Clinic: 2100 Bartow Ave.
+  - **Center for Vein Restoration**: 1749 Grand Concourse + Pelham Bay — first NY site after Brooklyn (row currently says no Queens site).
+  - Azura / American Access Care: 3250 Westchester Ave, Rm 102.
+  - PE GI Solutions / Physicians Endoscopy: Mid-Bronx Endoscopy Center (BronxCare JV, tier C). Now in LI, Manhattan, Bronx.
+- New chains / partners:
+  - **RMS Lifeline Inc. / Lifeline Vascular Access**: manages Advanced Access Medical Care (dialysis access, 1733 Eastchester Rd); parent unconfirmed, possibly DaVita. "Bronx Endovascular Center LLC" got an NPI at the same suite in Apr 2026. Tier C.
+  - **ASCOA (Ambulatory Surgical Centers of America)**: manages Empire State ASC, "Sinai" named as clinical partner. Listed tier B; moves to C if a hospital owns equity.
