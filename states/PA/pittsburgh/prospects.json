@@ -2,7 +2,7 @@
   "state": "PA",
   "area": "Pittsburgh",
   "searched_on": "2026-12-11",
-  "notes": "Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmoreland and Beaver counties. UPMC and AHN (which absorbed Heritage Valley in July 2026) dominate; independent vascular OBLs are few, and most tier-A vein practices are small, solo, and known mainly from NPI records. Verify each by phone. Prospect list only; email drafts are paused. Other independent ASCs seen in NPI/CMS data but not listed (fewer vascular-relevant or lower priority): 20/20 Surgery Center (Greensburg, ophthalmic), Spartan Health Surgicenter (Monongahela), Radiance (Bridgeville), Western PA Surgery Center (Wexford & Aliquippa), Premier Plastic Surgery Center of Pittsburgh (Wexford), Aestique ASC (Greensburg), Mt Pleasant Surgery Center (not found in PA DOH survey lists 2024–2026 – verify open), Southwestern PA Eye Surgery Center (Washington), Tri-County Outpatient Surgical Facility (Natrona Heights). Zitelli & Brodland, Leo McCafferty and Dermatology & Cosmetic Surgery Center are dermatology/plastics office ASCs. Also seen: Sono Bello Pittsburgh (Aesthetic Physicians, PC), 51 Dutilh Rd Ste 300, Cranberry – a national body-contouring chain, not a fit. McGuckin's Vascular Access Centers site(s) in this area are a note on its single tier A row under Philadelphia (main-chat decision 2026-12-11), not a row here. VERIFICATION PASS 2026-12-11: (1) PA DOH: the facility locator on apps.health.pa.gov could not be found (root 403, guessed paths 404; pa.gov and the PASDA map layer are blocked; sais.health.pa.gov not used). Instead used the DOH Division of Acute & Ambulatory Care \"Surveys Posted\" monthly lists on apps.health.pa.gov (Jan 2024–Nov 2026): every listed ASC except Digestive Health (now UPMC) and Mt Pleasant appears as a surveyed, licensed ASF. Being surveyed shows a current licence but is not a formal licence lookup. (2) QuadA: the directory loads, but QuadA's Terms of Use bar commercial use and automated access, so no QuadA results are used here (downloaded data deleted). (3) IAC: not used (terms forbid marketing use). (4) AAAHC: its site terms allow personal, non-commercial use only, so AAAHC-only details (accreditation labels, some websites/phones/specialty lists) were removed from rows; main chat to decide whether to restore. (5) Medicare Care Compare (medicare.gov) renders blank in the headless browser – not checked; CMS public data on data.cms.gov used instead, incl. 2024 Medicare Physician & Other Practitioners by Provider and Service (vein ablation, peripheral intervention and dialysis-access codes; rows under 11 patients are suppressed). CHANGES: Dropped Happel Laser & Vein Center (McMurray) – very likely closed: Dr. John Happel reported deceased 24 Sep 2020 (Crunchbase) and his individual NPI no longer appears in the NPI registry; the corporate NPI has not been updated since Aug 2020. Merged Vein Wellness Clinic PLLC (Aliquippa) into the TMA row (its official is a TMA nephrologist; no sign it operates on its own). Moved Digestive Health and Endoscopy Center into the UPMC row (UPMC-owned). Added The Surgery Center at Cranberry (SCAC LLC, tier B). Also licensed but system-owned (not listed as rows): Laurel Surgical Center, Greensburg – now \"Independence Health System Laurel Surgical\" (same address as Latrobe Area Hospital); Independence Health System Norwin Medical Commons (formerly Excela Health Norwin). Ambulatory Surgery Center of Jefferson Pain & Rehab (4735 Clairton Blvd) is a pain-procedure center – not a fit. McGuckin's Vascular Access Centers also has a Pittsburgh (Oakland) site: \"Pittsbrugh [sic] Vascular Institute LLC\", 128 N Craig St, Suite 100, Pittsburgh 15213 (NPI 1710218128, CEO James McGuckin); a nephrologist billed 141 office-based and 85 ASC dialysis-access angioplasties at that address in 2024 – for the Philadelphia row's note, not a row here. DOH LICENCE CHECK 2026-12-11: every ASC row was checked against the PA DOH licensed ASC list (Sep 2025, PASDA mirror, imagery.pasda.psu.edu) and its listed website used to look for owners. Changes: McCandless Endoscopy & North Shore Endoscopy (B) → merged into the AHN row (DOH website ahn.org; both lost CMS certification in 2025); Associates Surgery Centers (B → C, DOH website ocli.net = Spectrum Vision Partners); Pittsburgh North Surgical Center (B → C, DOH website lifelinevascular.com; Wallace Vascular / IVIR flagged as possibly Lifeline-affiliated); Delmont Surgery Center is Artisan Plastic Surgery's ASC; UPMC row addresses/phones filled in; phones fixed for TMA, Delmont, Pittsburgh North and several AHN sites. Pittsburgh Orthopaedic Surgical Suites is newer than the list but DOH-surveyed. American Access Care of Pittsburgh is not a licensed ASC (office-based). Licensed ASCs on the DOH list that are not rows (for the state chat to consider): Western Pennsylvania Surgery Center (6001 Stonewood Dr, Wexford, wpasc.com, + Beaver County branch, Aliquippa), Radiance outpatient surgery (Bridgeville), Spartan Health Surgicenter (Monongahela), Southwestern PA Eye Surgery Center (Washington), 20/20 Surgery Center (Greensburg, Hartman Eye), Premier Surgery Center of Pittsburgh (plastic, Wexford) and Southwestern Endoscopy Center (Uniontown, usdigestivehealth.com – USDH/SCA).",
+  "notes": "Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmoreland and Beaver counties. UPMC and AHN (which absorbed Heritage Valley in July 2026) dominate; independent vascular OBLs are few, and most tier-A vein practices are small, solo, and known mainly from NPI records. Verify each by phone. Prospect list only; email drafts are paused. Other independent ASCs seen in NPI/CMS data but not listed (fewer vascular-relevant or lower priority): Premier Surgery Center of Pittsburgh (Wexford, plastics), Aestique ASC (Greensburg), Mt Pleasant Surgery Center (not found in PA DOH survey lists 2024–2026 – verify open), Southwestern PA Eye Surgery Center (Washington), Tri-County Outpatient Surgical Facility (Natrona Heights). Zitelli & Brodland, Leo McCafferty and Dermatology & Cosmetic Surgery Center are dermatology/plastics office ASCs. Also seen: Sono Bello Pittsburgh (Aesthetic Physicians, PC), 51 Dutilh Rd Ste 300, Cranberry – a national body-contouring chain, not a fit. McGuckin's Vascular Access Centers site(s) in this area are a note on its single tier A row under Philadelphia (main-chat decision 2026-12-11), not a row here. VERIFICATION PASS 2026-12-11: (1) PA DOH: the facility locator on apps.health.pa.gov could not be found (root 403, guessed paths 404; pa.gov and the PASDA map layer are blocked; sais.health.pa.gov not used). Instead used the DOH Division of Acute & Ambulatory Care \"Surveys Posted\" monthly lists on apps.health.pa.gov (Jan 2024–Nov 2026): every listed ASC except Digestive Health (now UPMC) and Mt Pleasant appears as a surveyed, licensed ASF. Being surveyed shows a current licence but is not a formal licence lookup. (2) QuadA: the directory loads, but QuadA's Terms of Use bar commercial use and automated access, so no QuadA results are used here (downloaded data deleted). (3) IAC: not used (terms forbid marketing use). (4) AAAHC: its site terms allow personal, non-commercial use only, so AAAHC-only details (accreditation labels, some websites/phones/specialty lists) were removed from rows; main chat to decide whether to restore. (5) Medicare Care Compare (medicare.gov) renders blank in the headless browser – not checked; CMS public data on data.cms.gov used instead, incl. 2024 Medicare Physician & Other Practitioners by Provider and Service (vein ablation, peripheral intervention and dialysis-access codes; rows under 11 patients are suppressed). CHANGES: Dropped Happel Laser & Vein Center (McMurray) – very likely closed: Dr. John Happel reported deceased 24 Sep 2020 (Crunchbase) and his individual NPI no longer appears in the NPI registry; the corporate NPI has not been updated since Aug 2020. Merged Vein Wellness Clinic PLLC (Aliquippa) into the TMA row (its official is a TMA nephrologist; no sign it operates on its own). Moved Digestive Health and Endoscopy Center into the UPMC row (UPMC-owned). Added The Surgery Center at Cranberry (SCAC LLC, tier B). Also licensed but system-owned (not listed as rows): Laurel Surgical Center, Greensburg – now \"Independence Health System Laurel Surgical\" (same address as Latrobe Area Hospital); Independence Health System Norwin Medical Commons (formerly Excela Health Norwin). Ambulatory Surgery Center of Jefferson Pain & Rehab (4735 Clairton Blvd) is a pain-procedure center – not a fit. McGuckin's Vascular Access Centers also has a Pittsburgh (Oakland) site: \"Pittsbrugh [sic] Vascular Institute LLC\", 128 N Craig St, Suite 100, Pittsburgh 15213 (NPI 1710218128, CEO James McGuckin); a nephrologist billed 141 office-based and 85 ASC dialysis-access angioplasties at that address in 2024 – for the Philadelphia row's note, not a row here. DOH LICENCE CHECK 2026-12-11: every ASC row was checked against the PA DOH licensed ASC list (Sep 2025, PASDA mirror, imagery.pasda.psu.edu) and its listed website used to look for owners. Changes: McCandless Endoscopy & North Shore Endoscopy (B) → merged into the AHN row (DOH website ahn.org; both lost CMS certification in 2025); Associates Surgery Centers (B → C, DOH website ocli.net = Spectrum Vision Partners); Pittsburgh North Surgical Center (B → C, DOH website lifelinevascular.com; Wallace Vascular / IVIR flagged as possibly Lifeline-affiliated); Delmont Surgery Center is Artisan Plastic Surgery's ASC; UPMC row addresses/phones filled in; phones fixed for TMA, Delmont, Pittsburgh North and several AHN sites. Pittsburgh Orthopaedic Surgical Suites is newer than the list but DOH-surveyed. American Access Care of Pittsburgh is not a licensed ASC (office-based). DOH-LIST ADDITIONS 2026-12-11: added six licensed ASCs from the DOH list as rows – Western Pennsylvania Surgery Center (Wexford + Aliquippa branch, B), Radiance (Bridgeville, B), Spartan Health Surgicenter (Monongahela, B; hospital JV partner noted), Southwestern PA Eye Surgery Center (Washington, B), 20/20 Surgery Center (Greensburg, B) and Southwestern Endoscopy Center (Uniontown, Fayette County, C – US Digestive Health). All six are Medicare-certified with no CMS termination. Left out: Premier Surgery Center of Pittsburgh (14000 Perry Hwy, Ste 100, Wexford; DOH ID 23641501; CMS 39C0001302, active; NPI 1396012845, Medical Director Dr. Brian Heil) – it is the in-office ASC of a single plastic-surgery practice (DOH website premierplasticsurgerypa.com), a poor device fit, treated like the other plastics/dermatology office ASCs above. Websites of the added centers could not be opened from this session (hosts blocked), so ownership and specialty details rest on NPI, CMS, DOH and directory/search sources – verify by phone.",
   "facilities": [
     {
       "tier": "A",
@@ -565,6 +565,135 @@
         "npiregistry.cms.hhs.gov (NPI 1902876212 – SCAC LLC, other name Surgery Center at Cranberry)",
         "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; licensed ASF: Surgery Center at Cranberry (Oct 2024–Nov 2026); checked 2026-12-11)",
         "doctor.webmd.com (Surgery Center at Cranberry)"
+      ]
+    },
+    {
+      "chain": "",
+      "status": "Not contacted",
+      "email": "Not public – call the center",
+      "tier": "B",
+      "facility": "Western Pennsylvania Surgery Center (Wexford + Beaver County Branch, Aliquippa)",
+      "type": "ASC – appears physician-owned (verify); 2 licensed sites",
+      "specialties": "Orthopedic hand/upper-extremity surgery likely core (medical director Dr. Glenn Buterbaugh is a hand surgeon with Western Pennsylvania Hand Center / Hand & UpperEx Center in the same buildings); full specialty mix not confirmed – verify. CMS lists 5 ORs (Wexford) and 4 (Aliquippa).",
+      "address": "6001 Stonewood Dr, Wexford, PA 15090 (branch: 103 Pleasant Dr, Aliquippa, PA 15001)",
+      "phone": "(724) 933-3800 Wexford (DOH, CMS, NPI); Aliquippa (724) 203-3340 (DOH, CMS), alt. (724) 933-3810 (NPI)",
+      "website": "wpasc.com; wpasc-bcb.com (DOH-listed; not opened – host blocked here)",
+      "contact": "Dr. Glenn Buterbaugh – Medical Director (NPI authorized official, both LLCs)",
+      "notes": "Allegheny (Wexford) and Beaver (Aliquippa) counties. Both sites on the Sep 2025 DOH list and DOH-surveyed (Wexford Oct 2024–Oct 2026; Aliquippa Feb 2024–Apr 2026). Medicare-certified: Wexford since Nov 2000, Aliquippa since Jun 2021; neither terminated. Owners not public – a hand/orthopedic group practice appears to run it (verify). Hand/ortho is a moderate device fit (implants, packs, not vascular). One agreement could cover both sites.",
+      "sources": [
+        "PA DOH licensed ASC list, Sep 2025 (imagery.pasda.psu.edu DepHealth layer 'DOH Ambulatory Surgery Centers 202509'; ID 20221501 Wexford, website wpasc.com; ID 50531501 Beaver County Branch, website wpasc-bcb.com)",
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; Western PA Surgery Center (Oct 2024–Oct 2026) and Beaver County branch (Feb 2024–Apr 2026); checked 2026-12-11)",
+        "data.cms.gov Provider of Services file, ASC extract (CCN 39C0001095 Wexford, certified 11/15/2000; 5 ORs; no termination, accreditation per CMS: none listed (state-surveyed)); CCN 39C0001367 Aliquippa, certified 06/02/2021, 4 ORs",
+        "npiregistry.cms.hhs.gov (NPI 1447220082 – Western PA Surgery Center, Wexford Branch, LLC; NPI 1568060655 – Beaver County Branch, LLC; AO Glenn Buterbaugh, Medical Director)",
+        "medifind.com / doctor.webmd.com (Dr. Glenn Buterbaugh, hand surgeon, 6001 Stonewood Dr and 103 Pleasant Dr Ste 209)"
+      ]
+    },
+    {
+      "chain": "",
+      "status": "Not contacted",
+      "email": "Not public – call the center",
+      "tier": "B",
+      "facility": "Radiance – A Private Outpatient Surgery Center, LLC",
+      "type": "ASC – physician-led (NPI official is President/CEO Dr. Sudhir Rao); ownership not public",
+      "specialties": "Orthopedic, pain, podiatry and plastic surgery (CareListings); Radiance Plastic Surgery (Dr. Lori Cherup) uses the building – verify current mix. 2 ORs.",
+      "address": "701 Boyce Rd (at Washington Pike), Bridgeville, PA 15017",
+      "phone": "(412) 220-2336 (DOH, CMS, NPI); alt. (412) 220-8181 (directories – verify)",
+      "website": "radiancesurgerycenter.com (DOH-listed; not opened – host blocked here)",
+      "contact": "Dr. Sudhir Rao – President/CEO (NPI authorized official)",
+      "notes": "Allegheny County (South Hills). On the Sep 2025 DOH list; DOH-surveyed Jan 2024–Nov 2026. Medicare-certified since Jan 2005, not terminated. A related Radiance Anesthesia, LLC (NPI 1023330032) shares the address and official. Some directories give 607 Washington Rd – use the DOH/CMS address. Mixed specialty; moderate fit.",
+      "sources": [
+        "PA DOH licensed ASC list, Sep 2025 (imagery.pasda.psu.edu DepHealth layer 'DOH Ambulatory Surgery Centers 202509'; ID 17601501; website radiancesurgerycenter.com)",
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; Radiance – A Private Outpatient Surgery (Jan 2024–Nov 2026); checked 2026-12-11)",
+        "data.cms.gov Provider of Services file, ASC extract (CCN 39C0001179; certified 01/21/2005, 2 ORs; no termination, accreditation per CMS: none listed (state-surveyed))",
+        "npiregistry.cms.hhs.gov (NPI 1770599136 – Radiance-A Private Outpatient Surgery Center LLC, other name Radiance Surgery Center; AO Sudhir Rao, President/CEO)",
+        "carelistings.com (Radiance – A Private Outpatient Surgery Center)",
+        "plasticsurgerypractice.com (Dr. Lori Cherup's practice in the center)"
+      ]
+    },
+    {
+      "chain": "Penn Highlands Healthcare / Monongahela Valley Hospital (JV partner – share not public, verify)",
+      "status": "Not contacted",
+      "email": "Not public – call the center",
+      "tier": "B",
+      "facility": "Spartan Health Surgicenter, LLC",
+      "type": "ASC – physician/hospital joint venture (physicians with Monongahela Valley Hospital / Penn Highlands Mon Valley; shares not public – verify)",
+      "specialties": "Multi-specialty: GI/endoscopy, colorectal, ophthalmology, ENT, orthopedics, pain, podiatry (directory lists vary – verify). 4 ORs.",
+      "address": "100 Stoops Dr, Ground Floor, Monongahela, PA 15063",
+      "phone": "(724) 483-2760 (DOH, CMS, NPI)",
+      "website": "spartanhealthsurgicenter.com (DOH-listed); also spartansurg.com (local ads) – not opened",
+      "contact": "Patrick Garman – Administrator (NPI authorized official; NPI last updated 2014 – verify)",
+      "notes": "Washington County (Mon Valley, Carroll Twp). On the Sep 2025 DOH list; DOH-surveyed May 2024–Aug 2026. Medicare-certified since Sep 2005, not terminated; local ads say Joint Commission accredited (center's own claim). A local profile calls it independently owned by physicians and community leaders as a JV with Monongahela Valley Hospital; Penn Highlands Healthcare lists it among its outpatient surgery centers. Kept tier B because physicians appear to hold ownership – if the hospital system holds a majority, move to C.",
+      "sources": [
+        "PA DOH licensed ASC list, Sep 2025 (imagery.pasda.psu.edu DepHealth layer 'DOH Ambulatory Surgery Centers 202509'; ID 15521501; website spartanhealthsurgicenter.com)",
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; Spartan Health Surgicenter, LLC (May 2024–Aug 2026); checked 2026-12-11)",
+        "data.cms.gov Provider of Services file, ASC extract (CCN 39C0001192; certified 09/09/2005, 4 ORs; no termination, accreditation per CMS: none listed (state-surveyed))",
+        "npiregistry.cms.hhs.gov (NPI 1548223654 – Spartan Health Surgicenter LLC; AO Patrick Garman, Administrator)",
+        "phhealthcare.org/location/outpatient-surgery-centers/spartan-health-surgicenter-mon-valley-874",
+        "local.observer-reporter.com (Spartan Health Surgicenter profile/ads, 2021–2023; via search snippet)",
+        "carelistings.com; vitals.com; doctor.webmd.com (specialty cross-checks)"
+      ]
+    },
+    {
+      "chain": "",
+      "status": "Not contacted",
+      "email": "Not public – call the center",
+      "tier": "B",
+      "facility": "Southwestern Pennsylvania Eye Surgery Center (E. Ronald Salvitti, M.D., Inc.)",
+      "type": "ASC – ophthalmic, physician-owned (founder's professional corporation)",
+      "specialties": "Ophthalmology: cataract, LASIK, glaucoma, cornea, retina, eyelid surgery. 2 ORs.",
+      "address": "750 E Beau St, Washington, PA 15301",
+      "phone": "(724) 228-7477 (DOH, CMS); practice (724) 228-2982 (NPI)",
+      "website": "swpaeyecenter.com (DOH-listed; not opened – host blocked here)",
+      "contact": "Dr. E. Ronald Salvitti – Founder/Medical Director (NPI authorized official); Dr. Jennifer Salvitti-Davis – ophthalmologist",
+      "notes": "Washington County. On the Sep 2025 DOH list; DOH-surveyed Feb 2024–Nov 2026. Medicare-certified since Oct 1988, not terminated. Second office in Waynesburg (343 E Roy Furman Hwy, Ste 103; office, not an ASC). Eye-only: weak device fit (IOLs, packs, viscoelastics).",
+      "sources": [
+        "PA DOH licensed ASC list, Sep 2025 (imagery.pasda.psu.edu DepHealth layer 'DOH Ambulatory Surgery Centers 202509'; ID 79921500; website swpaeyecenter.com)",
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; Southwestern Pennsylvania Eye Surgery Center (Feb 2024–Nov 2026); checked 2026-12-11)",
+        "data.cms.gov Provider of Services file, ASC extract (CCN 39C0001027; certified 10/14/1988, 2 ORs; no termination, accreditation per CMS: none listed (state-surveyed))",
+        "npiregistry.cms.hhs.gov (NPI 1578567954 – E. Ronald Salvitti, M.D., Inc., other name Southwestern PA Eye Surgery Center; AO E. Salvitti, Medical Director)",
+        "whs.org/physicians (Dr. E. Ronald Salvitti; Dr. Jennifer Salvitti-Davis)"
+      ]
+    },
+    {
+      "chain": "",
+      "status": "Not contacted",
+      "email": "Not public – call the center",
+      "tier": "B",
+      "facility": "20/20 Surgery Center, LLC (Hartman Eye)",
+      "type": "ASC – ophthalmic, physician-owned (NPI lists owner/physician as official)",
+      "specialties": "Ophthalmology (cataract/refractive likely – verify). 1 OR.",
+      "address": "516 Pellis Rd, Greensburg, PA 15601",
+      "phone": "(724) 836-1177 (DOH, CMS, NPI)",
+      "website": "hartmaneye.com (DOH-listed; not opened – host blocked here)",
+      "contact": "Dr. H. Hartman – Owner/Medical Doctor (NPI authorized official; first name not given in NPI – verify)",
+      "notes": "Westmoreland County. On the Sep 2025 DOH list; DOH-surveyed Jan 2024–Oct 2026. Medicare-certified since Nov 2004, not terminated. NPI record not updated since 2008. Small eye-only center: weak device fit.",
+      "sources": [
+        "PA DOH licensed ASC list, Sep 2025 (imagery.pasda.psu.edu DepHealth layer 'DOH Ambulatory Surgery Centers 202509'; ID 17611501; website hartmaneye.com)",
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; 20/20 Surgery Center, LLC (Jan 2024–Oct 2026); checked 2026-12-11)",
+        "data.cms.gov Provider of Services file, ASC extract (CCN 39C0001177; certified 11/22/2004, 1 OR; no termination, accreditation per CMS: none listed (state-surveyed))",
+        "npiregistry.cms.hhs.gov (NPI 1194718940 – 20-20 Surgery Center LLC; AO H. Hartman, Owner Medical Doctor)"
+      ]
+    },
+    {
+      "chain": "US Digestive Health (filed under SCA Health / Optum in coordination/chains.md)",
+      "status": "Not contacted",
+      "email": "Not public – call the center",
+      "tier": "C",
+      "facility": "Southwestern Endoscopy Center, LLC (Southwestern Gastrointestinal Specialists – US Digestive Health)",
+      "type": "ASC – GI/endoscopy, part of US Digestive Health network",
+      "specialties": "GI endoscopy: colonoscopy, EGD, endoscopic ultrasound. 2 ORs.",
+      "address": "300 Spring Creek Ln, Lower Level, Uniontown, PA 15401",
+      "phone": "(724) 439-8906 (DOH, CMS); alt. (724) 437-8840 (NPI); practice line (724) 437-7677",
+      "website": "usdigestivehealth.com (DOH-listed); usdhealth.com/for-patients/locations/southwestern-endoscopy-center",
+      "contact": "Robert Stokes – Secretary (NPI authorized official); corporate: US Digestive Health supply chain (not public)",
+      "notes": "Fayette County (outside the core metro; listed as a chain site). On the Sep 2025 DOH list; DOH-surveyed Oct 2024–Nov 2026. Medicare-certified since Dec 2003, not terminated. US Digestive Health added Southwestern Gastrointestinal Specialists (Uniontown, Connellsville) to its network (Becker's). Chain already logged: coordination/chains.md lists Uniontown under SCA Health / US Digestive Health. Pitch through corporate.",
+      "sources": [
+        "PA DOH licensed ASC list, Sep 2025 (imagery.pasda.psu.edu DepHealth layer 'DOH Ambulatory Surgery Centers 202509'; ID 17291501; website usdigestivehealth.com)",
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; Southwestern Endoscopy Center, LLC (Oct 2024–Nov 2026); checked 2026-12-11)",
+        "data.cms.gov Provider of Services file, ASC extract (CCN 39C0001151; certified 12/10/2003, 2 ORs; no termination, accreditation per CMS: none listed (state-surveyed))",
+        "npiregistry.cms.hhs.gov (NPI 1538242649 – Southwestern Endoscopy Center, LLC; AO Robert Stokes, Secretary)",
+        "usdhealth.com/for-patients/locations/southwestern-endoscopy-center",
+        "beckersasc.com (US Digestive Health adds Southwestern Gastrointestinal Specialists)"
       ]
     }
   ]
