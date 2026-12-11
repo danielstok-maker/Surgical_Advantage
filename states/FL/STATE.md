@@ -11,11 +11,17 @@ Owned by the **FL state chat**. Only that chat edits this folder (helpers write 
 | Tampa Bay | `tampa-bay` | Done | 35 (A 12 · B 13 · C 10), 2026-12-11. Hillsborough, Pinellas, Pasco. ASCs from AHCA licence profiles (ownership %), practices from NPI. Practice-site details marked "verify". |
 | Orlando | `orlando` | Done | 36 (A 13 · B 11 · C 12), 2026-12-11. Orange, Seminole, Osceola. All 50 licensed ASCs reviewed via AHCA ownership (17 hospital-owned left out); practices via NPI; QuadA checked (cosmetic suites only). Tier A thin past top 5. |
 | Jacksonville | `jacksonville` | Done | 38 (A 13 · B 13 · C 12), 2026-12-11. Duval, St. Johns, Clay, Nassau. All 42 licensed ASCs reviewed via AHCA ownership; practices via NPI. Nassau/Clay thin; hospital systems dominate. |
+| Fort Myers/Naples | `fort-myers-naples` | Searching | Lee, Collier (Charlotte edge if thin). |
+| Sarasota/Bradenton | `sarasota-bradenton` | Searching | Sarasota, Manatee. |
+| Space Coast | `space-coast` | Searching | Brevard (Indian River edge if thin). |
+| Gainesville/Ocala | `gainesville-ocala` | Not started | Alachua, Marion. |
+| Tallahassee | `tallahassee` | Not started | Leon and surrounding. |
+| Pensacola | `pensacola` | Not started | Escambia, Santa Rosa, Okaloosa. |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search FL <folder>`.
 
-All five areas done. Miami-Dade & Broward verification pass done 2026-12-11 (see its row).
+Six more areas approved 2026-12-11: Fort Myers/Naples, Sarasota/Bradenton, Space Coast searching; then Gainesville/Ocala, Tallahassee, Pensacola.
 
 ### Orlando: top leads
 1. Vascular Specialists of Central Florida (80 W Michigan St, Orlando; Clermont office): oldest/largest private vascular group in Central FL, own ASCs + OBL. Dr. Charles S. Thompson (NPI AO). He also has an Orlando Health profile: confirm independence.
