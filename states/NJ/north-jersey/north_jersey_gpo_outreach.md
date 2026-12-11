@@ -39,7 +39,7 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 | 23 | B | Linden Surgical Center | Multi-specialty ASC (1 OR, Medicare-certified) | 210 W Saint Georges Ave, Suite 101, Linden, NJ 07036 | (908) 587-1888 (NPI) | Jeff Brown – Practice Administrator (NPI authorized official, 2019 record). Physician listed at center: Dr. Carole A. Wischusen |
 | 24 | B | New Jersey Eye Center | Ophthalmic ASC (Medicare-certified) | 1 N Washington Ave, Bergenfield, NJ 07621 | (201) 384-7333 (NPI) | Dr. Joseph Dello Russo – Medical Director (NPI authorized official) |
 | 25 | B | Northern New Jersey Eye Institute | Ophthalmic ASC (Medicare-certified) | 71 2nd St, South Orange, NJ 07079 | (973) 763-2203 (NPI) | Dr. Bernard Spier, MD – Owner (NPI authorized official) |
-| 26 | B | Bergen-Passaic Cataract Laser and Surgery Center (Bergen-Passaic Eye Surgery Center) | Ophthalmic ASC (Medicare-certified) | 18-01 Pollitt Dr, Suite 4, Fair Lawn, NJ 07410 | (201) 414-5649 (NPI) | Caroline Hauser – Administrator (NPI authorized official, 2017 record) |
+| 26 | C | Bergen-Passaic Cataract Laser and Surgery Center (Bergen-Passaic Eye Surgery Center) | Ophthalmic ASC (Medicare-certified) | 18-01 Pollitt Dr, Suite 4, Fair Lawn, NJ 07410 | (201) 414-5649 (NPI) | Caroline Hauser – Administrator (NPI authorized official, 2017 record) |
 | 27 | C | USA Vascular Centers / USA Vein Clinics – North Jersey sites (USA Clinics Group) | National OBL chain – PAD, vein, fibroid | 272 Main St, Suite A, Orange, NJ 07050 (USA Vascular Center of New Jersey LLC – NPI); 4201 Bergenline Ave, Union City, NJ (verify); 700 Main Ave, Passaic, NJ (verify); a Paramus page also exists (verify) | (847) 593-8460 (NPI – corporate line); use website scheduling | Corporate supply chain (USA Clinics Group). NPI authorized official: Ami Almeda |
 | 28 | C | Center for Vein Restoration – North Jersey sites | Vein clinic chain | 211 Essex St, Suite 403, Hackensack, NJ 07601; 8901 Kennedy Blvd, Suite 3E, North Bergen, NJ 07047; 206 Bergen Ave, Suite 206, Kearny, NJ 07032; 205 Browertown Rd, Suite 2, Woodland Park, NJ 07424; 25 Lindsley Dr, Suite 310, Morristown, NJ 07960; also a Union site (address not confirmed) | (855) 830-8346 (NPI, all sites); CVR central (240) 249-8250 | Corporate supply chain (CVR, HQ Maryland). NPI authorized officials: Dr. Sanjiv Lakhanpal; Lorena Thomas |
 | 29 | C | Vein Treatment Clinic – North Jersey sites (VIP Medical Group) | Vein clinic chain | 1117 US-46, Suite 205, Clifton, NJ 07013 (Vein Treatment NJ LLC – NPI); 342 Hamburg Tpke, Suite 203, Wayne, NJ 07470 (VIP Medical Group of NJ – NPI); 140 NJ-17, Paramus, NJ 07652 (suite 269 or 103 – verify); 405 Northfield Ave, Suite 204, West Orange, NJ 07052; Woodland Park (address not confirmed); 310 Madison Ave, Fl 3, Morristown, NJ 07960 (NJ Vein Medical LLC – NPI 1851169841, same CEO and phone as Vein Treatment NJ) | Clifton (973) 435-0533; Paramus (551) 258-2628; central (844) 690-1788 (all from website snippets – verify); NPI Clifton (973) 500-6768 | Corporate procurement (VIP Medical Group). NPI authorized official: Dr. Michael Nguyen. West Orange physician: Dr. Kyle Mele (vascular surgeon) |
@@ -61,8 +61,8 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 - **Contact:** Dr. Clifford Sales, MD – Managing Director / Managing Business Partner (NPI authorized official). Other surgeons named publicly: Dr. Andrew Cha, Dr. Scott Sundick, Dr. Salvador Cuadra, Dr. Mark Kumar, Dr. Michael Ombrellino, Dr. Bruce Brener (joined 2016)
 - **Email:** Not public – use tcvcg.com contact form / call main office
 - **Specialties:** PAD (angioplasty/stenting), carotid, aortic aneurysm, dialysis access, vein ablation; noninvasive vascular labs; clinical trials
-- **Chain:** The Cardiovascular Care Group (independent regional group)
-- **Notes:** Founded 1963; independent physician group with 'multiple outpatient procedure suites'. CCG Medical Group LLC is registered in NPI as an ambulatory surgical center at the Westfield office. Acquired the Vein Institute of New Jersey (Morristown) in 2013. Hudson Vascular Group LLC (301 Willow Ave, Hoboken; NPI 1508011909, phone (973) 759-8700) may be part of CCG – verify. One agreement could cover every site, including the Shrewsbury office (tell Central Jersey not to list it).
+- **Chain:** Cardiovascular Care Group / Vein Institute of NJ
+- **Notes:** Founded 1963; independent physician group with 'multiple outpatient procedure suites'. CCG Medical Group LLC is registered in NPI as an ambulatory surgical center at the Westfield office. Acquired the Vein Institute of New Jersey (Morristown) in 2013. Hudson Vascular Group LLC (301 Willow Ave, Hoboken; NPI 1508011909, phone (973) 759-8700) may be part of CCG – verify. One agreement could cover every site, including the Shrewsbury office (tell Central Jersey not to list it). Independent regional physician group (listed once, HQ Westfield).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1720871635 CCG Medical Group LLC – ASC; NPI 1831262997 Cardiovascular Care Group PC; NPI 1376721829 Vein Institute of New Jersey); doctor.webmd.com/practice/cardiovascular-care-group-90a81dc8-4703-e211-a42b-001f29e3eb44-overview; cardiovascularbusiness.com/topics/clinical/vascular-endovascular/cardiovascular-care-group-acquires-vein-institute-new-jersey; hobokengirl.com/vein-institute-hoboken-new-jersey-nj/ (Hoboken office, via search snippet); zocdoc.com/practice/the-cardiovascular-care-group-113467; tcvcg.com/our-practice/noninvasive-vascular-laboratory/
 
 ---
@@ -230,8 +230,8 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 - **Contact:** Dr. Ziad Hadaya – Owner (NPI authorized official)
 - **Email:** Not public – call
 - **Specialties:** Endovenous laser treatment
-- **Notes:** STATUS UNCERTAIN: NPI last updated 2011, no website or current listing found, and Center for Vein Restoration now runs a clinic in the same building (8901 Kennedy Blvd, Suite 3E) – may have closed or been absorbed. Call before any outreach. Center for Vein Restoration's North Bergen clinic is at the same address (8901 Kennedy Blvd, Suite 3E) – this practice may have closed or been absorbed by CVR (tier C); verify before pitching.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1528349701)
+- **Notes:** STATUS UNCERTAIN: NPI last updated 2011, no website or current listing found, and Center for Vein Restoration now runs a clinic in the same building (8901 Kennedy Blvd, Suite 3E) – may have closed or been absorbed. Call before any outreach. Center for Vein Restoration's North Bergen clinic is at the same address (8901 Kennedy Blvd, Suite 3E) – this practice may have closed or been absorbed by CVR (tier C); verify before pitching. Ownership pass 2026-12-11: no source links Dr. Hadaya or this practice to Center for Vein Restoration; directories now list Dr. Hadaya mainly in Trenton/Hamilton NJ and Huntingdon Valley PA, and CVR's own page lists Suite 3E at 8901 Kennedy Blvd as its clinic. Most likely the practice has wound down rather than become a CVR site. Left as tier A, STATUS UNCERTAIN, chain blank – call (201) 453-8900 before pitching; drop if disconnected.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1528349701); centerforvein.com/our-clinics/locations/north-bergen-new-jersey (search snippet)
 
 ---
 
@@ -244,8 +244,8 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 - **Contact:** Physicians named publicly: Dr. Faisal Siddiqi, MD; Dr. Simon Smith; Dr. Claudia Rios; Dr. Ankur Aggarwal. Owner/administrator not public.
 - **Email:** Not public – use website contact form or call
 - **Specialties:** Spider and varicose vein treatment (endovenous ablation, sclerotherapy – verify service list)
-- **Chain:** Possibly VIP Medical Group (verify)
-- **Notes:** Describes itself as a physician-owned, physician-led group of vein clinics in NJ and NY (NY sites per main chat: Great Neck, Syosset, Manhattan, Staten Island). Listed once here; the NY and Princeton sites are notes, not rows. Placed in North Jersey because 3 of its 4 confirmed NJ offices (Livingston, Wayne, Paramus) are here; the HQ isn't confirmed. The website is blocked here, and no group NPI was found under this name. Dr. Faisal Siddiqi's individual NPI 1861676678 (cardiology/electrophysiology) still shows a Cherry Hill address last updated 2017. OWNERSHIP FLAG: VIP Medical Group (Vein Treatment Clinic, chain already logged) registers the same Wayne suite (342 Hamburg Tpke, Suite 203) in NPI, and VIP's Princeton clinic is at 8 Forrestal Rd, next to this group's 10 Forrestal Rd S. This may be a VIP sister brand. If so, it is tier C. Confirm ownership before pitching. All addresses and phones are from directory listings only – verify. Website couldn't be opened from this session – verify.
+- **Chain:** VIP Medical Group
+- **Notes:** Describes itself as a physician-owned, physician-led group of vein clinics in NJ and NY (NY sites per main chat: Great Neck, Syosset, Manhattan, Staten Island). Listed once here; the NY and Princeton sites are notes, not rows. Placed in North Jersey because 3 of its 4 confirmed NJ offices (Livingston, Wayne, Paramus) are here; the HQ isn't confirmed. The website is blocked here, and no group NPI was found under this name. Dr. Faisal Siddiqi's individual NPI 1861676678 (cardiology/electrophysiology) still shows a Cherry Hill address last updated 2017. OWNERSHIP FLAG: VIP Medical Group (Vein Treatment Clinic, chain already logged) registers the same Wayne suite (342 Hamburg Tpke, Suite 203) in NPI, and VIP's Princeton clinic is at 8 Forrestal Rd, next to this group's 10 Forrestal Rd S. This may be a VIP sister brand. If so, it is tier C. Confirm ownership before pitching. All addresses and phones are from directory listings only – verify. Website couldn't be opened from this session – verify. chain: VIP Medical Group tie is POSSIBLE only (shared Wayne suite, neighbouring Princeton offices) – verify; stays tier A until confirmed.
 - **Sources:** jobs.aapc.com/company/20192/vein-specialist-centers/ (physician-owned, NJ & NY; physician names); zocdoc.com/doctor/faisal-siddiqi-md-434050 (Princeton, Wayne, Livingston, Paramus offices); superpages.com/livingston-nj/bpp/vein-specialist-centers-570424028 (Livingston address, phone); vitals.com/doctors/faisal-siddiqi-rlryvv (offices incl. 08830, Manalapan); medifind.com/doctors/faisal-siddiqi/7313731 (alt. phone); mapquest.com/us/new-york/vein-specialist-centers-484634397 (NY listing); npiregistry.cms.hhs.gov (NPI 1861676678 Faisal Siddiqi; VIP Medical Group of NJ at the same Wayne suite)
 
 ---
@@ -315,8 +315,9 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 - **Contact:** Administrator (not public). NPI lists Linda Dixon – billing manager (2008 record)
 - **Email:** Not public – call
 - **Specialties:** Colonoscopy, upper endoscopy
-- **Notes:** 1,295 Medicare cases in 2025 CMS file. NPI record is old – verify contact and whether part of a GI platform (e.g. Allied Digestive Health). A price-transparency listing (turquoise.health) shows it as affiliated with Covenant Physician Partners (PE-backed GI platform) – verify; if so it is tier C.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1326136177); data.cms.gov ASC quality file (CCN 31C0001067)
+- **Chain:** Allied Digestive Health
+- **Notes:** 1,295 Medicare cases in 2025 CMS file. NPI record is old – verify contact and whether part of a GI platform (e.g. Allied Digestive Health). A price-transparency listing (turquoise.health) shows it as affiliated with Covenant Physician Partners (PE-backed GI platform) – verify; if so it is tier C. Ownership pass 2026-12-11: several Allied Digestive Health job postings (2025–26) call Teaneck Gastroenterology 'a division of Allied Digestive Health' (4 GIs, one site, Bergen County). Allied Digestive Health is a PE-backed GI platform (Assured Healthcare Partners) filed in chains.md §3 as a practice partner, so the center stays tier B with Allied in chain. The Covenant Physician Partners tie rests on one price-transparency listing (turquoise.health) and no Covenant source – likely stale; verify who owns the ASC entity before pitching (if Allied or Covenant holds the majority of the ASC → C).
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1326136177); data.cms.gov ASC quality file (CCN 31C0001067); jobs.recruiter.com (Allied Digestive Health postings: "Teaneck Gastroenterology, a division of Allied Digestive Health"); turquoise.health/care/providers/24228 (lists Covenant Physician Partners affiliation; unconfirmed)
 
 ---
 
@@ -406,15 +407,16 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 
 ### 26. Bergen-Passaic Cataract Laser and Surgery Center (Bergen-Passaic Eye Surgery Center)
 
-- **Tier:** B – Independent ASC
+- **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 18-01 Pollitt Dr, Suite 4, Fair Lawn, NJ 07410
 - **Phone:** (201) 414-5649 (NPI)
 - **Website:** virtua.org/locations/bergen-passaic-cataract-laser-surgery-center
 - **Contact:** Caroline Hauser – Administrator (NPI authorized official, 2017 record)
 - **Email:** Not public – call
 - **Specialties:** Cataract and laser eye surgery
-- **Notes:** Verify current administrator and ownership. Virtua lists this ASC on its locations page (Virtua JV partners appear there) – likely a Virtua JV; verify, would be tier C.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1376536417); data.cms.gov ASC quality file (CCN 31C0001023)
+- **Chain:** SCA Health (Optum / UnitedHealth); Virtua Health
+- **Notes:** Verify current administrator and ownership. Virtua lists this ASC on its locations page (Virtua JV partners appear there) – likely a Virtua JV; verify, would be tier C. Ownership pass 2026-12-11: moved B → C. Becker's ASC Review and an SCA press release (c. 2016) report SCA and Virtua Health partnered with the center and that it is jointly owned by SCA, Virtua and physician investors (expanding the SCA–Virtua NJ partnership to nine centers). Chain + hospital stake → tier C. Stake split not public. One map listing says closed, but Virtua still lists it – confirm it is open.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1376536417); data.cms.gov ASC quality file (CCN 31C0001023); beckersasc.com (SCA, Virtua Health partner with Bergen-Passaic Cataract Laser and Surgery Center – 4 highlights); marketscreener.com (Surgical Care Affiliates and Virtua Health Partner With Bergen Passaic Cataract Laser and Surgery Center)
 
 ---
 
@@ -517,7 +519,7 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 - **Contact:** Corporate supply chain (USPI / Hackensack Meridian). NPI authorized officials: Kristen O'Connor (Paramus); Jonathan Bailey (Hackensack, Metropolitan, Suburban)
 - **Email:** Not public – corporate
 - **Specialties:** Endoscopy
-- **Chain:** USPI (with Hackensack Meridian Health)
+- **Chain:** USPI (Tenet); Hackensack Meridian Health
 - **Notes:** Chain already logged (USPI). HackensackUMC + USPI formed the JV with physicians in 2012 (Paramus and Hackensack centers). Metropolitan and Suburban are linked only by the shared authorized official – verify.
 - **Sources:** npiregistry.cms.hhs.gov (NPIs 1396009346, 1770847717, 1184900102, 1235178146); news-medical.net/news/20120929/Hackensack-University-Medical-Center-announces-joint-venture-with-community-physicians-and-USPI.aspx; data.cms.gov ASC quality file
 
@@ -532,8 +534,8 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 - **Contact:** Corporate (PE GI Solutions / SCA Health). Administrators named in NPI: Carmen Ragusa (ACE / Hudson Bergen); Elaina Haase (Englewood Cliffs)
 - **Email:** Not public – corporate
 - **Specialties:** Endoscopy
-- **Chain:** PE GI Solutions / SCA Health
-- **Notes:** NEW chain for chains.md. PE acquired majority ownership of ACE in 2012; PE GI Solutions was bought by SCA Health (Optum) in 2022 (secondary source – verify). Englewood Cliffs center has the highest Medicare volume in the area (4,276 cases); one directory says closed but NPI updated Nov 2025. Website is the parent's site (SCA Health); ACE's own site is reported as ace-endoscopy.com (from a directory, verify).
+- **Chain:** SCA Health (Optum / UnitedHealth)
+- **Notes:** NEW chain for chains.md. PE acquired majority ownership of ACE in 2012; PE GI Solutions was bought by SCA Health (Optum) in 2022 (secondary source – verify). Englewood Cliffs center has the highest Medicare volume in the area (4,276 cases); one directory says closed but NPI updated Nov 2025. Website is the parent's site (SCA Health); ACE's own site is reported as ace-endoscopy.com (from a directory, verify). chain: PE GI Solutions / Physicians Endoscopy is filed under SCA Health in chains.md; several centers are JVs with Holy Name, Englewood Health and RWJBarnabas.
 - **Sources:** npiregistry.cms.hhs.gov (NPIs 1003842626, 1184009326, 1346621893, 1780747394); prnewswire.com/news-releases/physicians-endoscopy-acquires-majority-ownership-in-asc-north-bergen-nj-174943571.html; prnewswire.com/news-releases/pe-gi-solutions-and-ambulatory-center-for-endoscopy-llc-expand-their-existing-partnership-in-the-acquisition-of-hudson-bergen-medical-center-llc-301255023.html; beckersasc.com/asc-transactions-and-valuation-issues/northern-new-jersey-center-for-advanced-endoscopy-opens-3-takeaways.html; beckersasc.com/gastroenterology-and-endoscopy/pe-gi-solutions-garden-state-endoscopy-form-joint-venture-with-robert-wood-johnson-barnabas
 
 ---
