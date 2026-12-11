@@ -7,9 +7,9 @@ Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync
 | NY | 7 / 7 | 185 | — | — |
 | NJ | 3 / 3 | 123 | — | — |
 | PA | 4 / 6 | 116 | Scranton/Wilkes-Barre, Erie | — |
-| CT | 5 / 7 | 91 | Litchfield County, Tolland/Windham Counties | — |
+| CT | 7 / 7 | 95 | — | — |
 | FL | 5 / 5 | 171 | — | — |
-| **Total** | **24 / 28** | **686** | | |
+| **Total** | **26 / 28** | **690** | | |
 
 Nothing has been sent in any area.
 
@@ -38,6 +38,8 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 | CT | Hartford County | 22 (A 2, B 6, C 14), list only | [hartford_gpo_prospects.xlsx](../states/CT/hartford/hartford_gpo_prospects.xlsx) | [hartford_gpo_outreach.md](../states/CT/hartford/hartford_gpo_outreach.md) |
 | CT | Middlesex County | 5 (A 0, B 1, C 4), list only | [middlesex_gpo_prospects.xlsx](../states/CT/middlesex/middlesex_gpo_prospects.xlsx) | [middlesex_gpo_outreach.md](../states/CT/middlesex/middlesex_gpo_outreach.md) |
 | CT | New London County | 7 (A 1, B 1, C 5), list only | [new_london_gpo_prospects.xlsx](../states/CT/new-london/new_london_gpo_prospects.xlsx) | [new_london_gpo_outreach.md](../states/CT/new-london/new_london_gpo_outreach.md) |
+| CT | Litchfield County | 2 (A 0, B 0, C 2), list only | [litchfield_gpo_prospects.xlsx](../states/CT/litchfield/litchfield_gpo_prospects.xlsx) | [litchfield_gpo_outreach.md](../states/CT/litchfield/litchfield_gpo_outreach.md) |
+| CT | Tolland/Windham Counties | 2 (A 1, B 1, C 0), list only | [tolland_windham_gpo_prospects.xlsx](../states/CT/tolland-windham/tolland_windham_gpo_prospects.xlsx) | [tolland_windham_gpo_outreach.md](../states/CT/tolland-windham/tolland_windham_gpo_outreach.md) |
 | FL | Miami-Dade & Broward | 26 (A 9, B 8, C 9), list only | [miami_dade_broward_gpo_prospects.xlsx](../states/FL/miami-dade-broward/miami_dade_broward_gpo_prospects.xlsx) | [miami_dade_broward_gpo_outreach.md](../states/FL/miami-dade-broward/miami_dade_broward_gpo_outreach.md) |
 | FL | Palm Beach | 36 (A 12, B 13, C 11), list only | [palm_beach_gpo_prospects.xlsx](../states/FL/palm-beach/palm_beach_gpo_prospects.xlsx) | [palm_beach_gpo_outreach.md](../states/FL/palm-beach/palm_beach_gpo_outreach.md) |
 | FL | Tampa Bay | 35 (A 12, B 13, C 10), list only | [tampa_bay_gpo_prospects.xlsx](../states/FL/tampa-bay/tampa_bay_gpo_prospects.xlsx) | [tampa_bay_gpo_outreach.md](../states/FL/tampa-bay/tampa_bay_gpo_outreach.md) |

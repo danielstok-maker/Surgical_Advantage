@@ -1,6 +1,6 @@
 # Chains and corporate groups
 
-Kept by the **main chat**. One row per parent company. A chain seen in several areas is worth one corporate pitch instead of one per site. Helpers read this before searching; state chats report new chains in their "Handoff to main" section. Last rebuilt 2026-12-11, after 24 areas.
+Kept by the **main chat**. One row per parent company. A chain seen in several areas is worth one corporate pitch instead of one per site. Helpers read this before searching; state chats report new chains in their "Handoff to main" section. Last rebuilt 2026-12-11, after 26 areas.
 
 Tier rules (see `playbook/targets.md` and `decisions.md`): a facility a chain, hospital, PE platform or management company **owns** is tier C. A facility physicians still own, even with a management partner, MSO or minority investor, keeps its tier (A or B) with the partner in `chain`. An independent multi-site physician group is tier A, **listed once in its HQ area**; other sites are notes.
 
@@ -52,7 +52,7 @@ Tier rules (see `playbook/targets.md` and `decisions.md`): a facility a chain, h
 | **Cardiovascular Associates of America (CVAUSA)** | The Heart House (NJ South, tier A, ownership verify; backed by Webster Equity); SurgiCath (Palm Beach, A); First Coast Heart & Vascular (Jacksonville, A, office cath lab) | NJ: South · FL: Palm Beach, Jacksonville, Orlando (HQ; possibly Lake Nona SC) | PE cardiology MSO ("CVA USA Management"), Orlando HQ. **2 states, 4 areas.** |
 | **Cardiovascular Logistics** (Lee Equity) | Clearwater Cardiovascular Consultants (Tampa, A, owns its ASC); First Coast Cardiovascular Institute + ASC (Jacksonville, A); partner in Ambulatory Cardiovascular Center of PA (Wayne) | FL: Tampa Bay, Jacksonville · PA: Philadelphia | **2 states, 3 areas.** |
 | **Heart Beat Health / CCA OpCo** | Investor in Cardiovascular Surgery Center of the Palm Beaches (tier A) | FL: Palm Beach | |
-| **ReFocus Eye Health** | ReFocus Eye Surgery Center Stamford (C); 40% of Waterbury eye ASC (B) | CT: Fairfield, New Haven | PE ophthalmology MSO, HQ Stamford. |
+| **ReFocus Eye Health** | ReFocus Eye Surgery Center Stamford (C); 40% of Waterbury eye ASC (B) | CT: Fairfield, New Haven | PE ophthalmology MSO, HQ Stamford. Also partnered with Solinsky EyeCare (no ASC). |
 | **Vision Innovation Partners** (PE) | Eyes of York; likely PA Eye Surgery Center, Harrisburg | PA: Harrisburg/Lancaster/York | |
 | **Spectrum Vision Partners** | Valley Eye Surgical Center, Bethlehem (verify); maybe New Vision Cataract Center, Norwalk | PA: Lehigh Valley · CT: Fairfield | PE eye-ASC group. **2 states.** |
 | **EyeCare Partners** | Largo ASC, St. Pete Eye SC | FL: Tampa Bay | Also seen: Medivision. |
@@ -82,7 +82,7 @@ Tier rules (see `playbook/targets.md` and `decisions.md`): a facility a chain, h
 | **Gastro Health** (OMERS since 2021) | Westland Endoscopy Center (Hialeah; previously logged as "GI Center of Hialeah"); many South FL endoscopy centers; shares Wellington Endoscopy with USPI; 51% of CFAGI Surgery Center, Maitland (with Covenant) | FL: Miami-Dade & Broward, Palm Beach, Orlando | |
 | **Solara Surgical Partners / HealthNet** | New Tampa SC, two Wiregrass Ranch centers | FL: Tampa Bay | |
 | **Legent** | Delray Beach Surgical Suites (64%) | FL: Palm Beach | |
-| **Constitution Surgery Alliance (CSA)** (possible corporate address from QuadA: 100 Avon Meadow Lane, Avon CT; verify) | Southwest CT SC (Wilton); CT Orthopaedic SC (Milford); Orthopedic Associates SC (B), HHC Hartford, Glastonbury, Rocky Hill (Hartford); LOG Surgery Center (first PA site) | CT: Fairfield, New Haven, Hartford, New London · PA: Harrisburg/Lancaster/York | Often partnered with Hartford HealthCare. |
+| **Constitution Surgery Alliance (CSA)** | Southwest CT SC (Wilton); CT Orthopaedic SC (Milford); Orthopedic Associates SC (B), HHC Hartford, Glastonbury, Rocky Hill (Hartford); LOG Surgery Center (first PA site) | CT: Fairfield, New Haven, Hartford, New London · PA: Harrisburg/Lancaster/York | Often partnered with Hartford HealthCare. |
 | **ASCOA** (Ambulatory Surgical Centers of America) | Manages Empire State ASC ("Sinai" named as clinical partner) | NY: Bronx | Listed B; moves to C if a hospital owns equity. |
 | **GI Alliance / Cardinal Health** | Appears partnered with Connecticut GI (Bloomfield, Glastonbury endoscopy); Coastal Digestive Care JV (New London) | CT: Hartford, New London | Deal date not found. |
 | **Prism Vision Group** | PE eye-care management: Freehold Surgical Center | NJ: Central | |
@@ -98,13 +98,13 @@ Tier rules (see `playbook/targets.md` and `decisions.md`): a facility a chain, h
 
 | System | Areas seen | Notes |
 |---|---|---|
-| **Hartford HealthCare** | CT: Fairfield, New Haven, Hartford, New London (Constitution Surgery Center East, 51%, CSA manages), Middlesex (bought Middlesex Cardiology Associates 2026) | **10+ ASCs statewide: one corporate pitch / benchmark contact.** Trumbull 70.59%, Wilton JV, Hamden (with SCA), Wallingford, Milford, Cheshire, Hartford SC, Glastonbury SC, Rocky Hill SC; Hartford Hospital JVs at CT GI Endoscopy (Bloomfield) and Glastonbury Endoscopy. Employs most Hartford-area vascular/IR doctors. |
-| **Yale New Haven Health** | CT: Fairfield, New Haven | Greenwich JV, Trumbull endoscopy, Shoreline (Guilford). |
+| **Hartford HealthCare** | CT: Fairfield, New Haven, Hartford, New London (Constitution Surgery Center East, 51%, CSA manages), Middlesex (bought Middlesex Cardiology Associates 2026), Litchfield (Litchfield Hills Surgery Center 51%; Endoscopy Center of NW CT, Torrington) | **10+ ASCs statewide: one corporate pitch / benchmark contact.** Trumbull 70.59%, Wilton JV, Hamden (with SCA), Wallingford, Milford, Cheshire, Hartford SC, Glastonbury SC, Rocky Hill SC; Hartford Hospital JVs at CT GI Endoscopy (Bloomfield) and Glastonbury Endoscopy. Employs most Hartford-area vascular/IR doctors. Owns Rockville General (Vernon) since 2026-01-01. |
+| **Yale New Haven Health** | CT: Fairfield, New Haven | Greenwich JV, Trumbull endoscopy, Shoreline (Guilford). Day Kimball (Putnam) still YNHH; letter of intent to join UConn Health, pending. |
 | **Trinity Health** (Of New England; Mid-Atlantic) | CT: New Haven, Hartford · PA: Philadelphia | Naugatuck Valley SC (status uncertain); Saint Francis GI Endoscopy (Windsor), Enfield SC, minority in Lighthouse; St. Mary, Nazareth. |
 | **Middlesex Health** (independent; Mayo Clinic Care Network) | CT: Middlesex | Middlesex Center for Advanced Orthopedic Surgery (50/50 with surgeons → C). |
-| **UConn Health**, **ECHN / Prospect Medical** | CT: Hartford | ECHN lists Evergreen Endoscopy Center (South Windsor); ownership unconfirmed. |
+| **UConn Health**, **ECHN / Prospect Medical** | CT: Hartford | ECHN lists Evergreen Endoscopy Center (South Windsor); ownership unconfirmed. Rockville General moved to Hartford HealthCare on 2026-01-01. |
 | **BronxCare** | NY: Bronx | Mid-Bronx Endoscopy JV with PE GI Solutions. |
-| **Northwell Health** | NY: Long Island, Manhattan, Westchester | 20% of Surgical Specialty Center of Westchester (kept B; C if now 51%), possibly Yorktown; Melville, Bay Shore, Garden City, Syosset, Endoscopy Center of LI, Huntington, Greenwich Village; maybe SurgiCare of Manhattan. |
+| **Northwell Health** | NY: Long Island, Manhattan, Westchester · CT (via Nuvance: Danbury, Norwalk, Sharon hospitals only) | 20% of Surgical Specialty Center of Westchester (kept B; C if now 51%), possibly Yorktown; Melville, Bay Shore, Garden City, Syosset, Endoscopy Center of LI, Huntington, Greenwich Village; maybe SurgiCare of Manhattan. |
 | **Mount Sinai Health System / NYEE** | NY: Queens, Manhattan | North Queens SC; East Side Endoscopy, Carnegie Hill, Upper West Side Endoscopy, Derfner, Peakpoint. |
 | **Hospital for Special Surgery (HSS)** | NY: Manhattan, Long Island · NJ: Mahwah · FL: Palm Beach (with USPI) | **3 states.** |
 | **Catholic Health** (LI) | NY: Long Island | With Regent. |

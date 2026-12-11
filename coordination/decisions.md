@@ -3,6 +3,8 @@
 Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
+
+- **CT complete: 7/7 areas, 95 prospects (17 A, 25 B, 53 C).** Litchfield (2 C, both Hartford HealthCare-controlled Torrington ASCs) and Tolland/Windham (1 A, a weak fit; 1 B, status uncertain; no licensed ASCs in its 28 towns). AAAHC/QuadA/IAC citations were removed from 48 rows; no facility depended only on them. The CSA Avon address came only from QuadA and was withdrawn.
 - **Dashboard chat planned** (user): sales + admin interface. Reps update status, notes and owner; everyone sees everything; Google sign-in, small team; day-one views are the prospect list, pipeline, chains and map; admin gets users, activity/reports, a data-quality queue and export; an "Import latest" action from the repo never overwrites rep fields; email templates in a later phase, never auto-send. The dashboard chat recommends the stack. It owns `dashboard/`. Opener in `chat-starters.md`.
 - FL and NJ finished the QuadA/AAAHC clean-up; counts unchanged (FL 171, NJ 123). An accreditor named on a **state licence record** (AHCA, NJ DOH) may be kept and credited to the state ("AAAHC per AHCA licence"). News articles (e.g. Becker's) about a center's accreditation are fine as news sources. NJ dropped one USA Vascular site (Trenton) found only via AAAHC.
 - Merged PA Harrisburg/Lancaster/York (30: A 7, B 15, C 8), built with no QuadA/AAAHC/IAC, using PA DOH Surveys Posted. Board: 24 / 28 areas. Independent pool is small; UPMC, Penn State Health, WellSpan and LGH employ most vascular/IR. Note: chain websites (centerforvein.com, usaveinclinics.com, metroveincenters.com) are blocked in the environment; not needed, since chains are pitched corporately.
