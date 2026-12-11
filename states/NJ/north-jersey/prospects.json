@@ -665,6 +665,29 @@
         "npiregistry.cms.hhs.gov (NPIs 1346997426, 1356767289, 1356643944, 1255728499)",
         "data.cms.gov ASC quality file (CCN 31C0001275; 31C0001313)"
       ]
+    },
+    {
+      "tier": "A",
+      "facility": "Vein Specialist Centers",
+      "type": "Vein practice group (multi-site, NJ and NY)",
+      "specialties": "Spider and varicose vein treatment (endovenous ablation, sclerotherapy – verify service list)",
+      "address": "22 Old Short Hills Rd, Suite 111, Livingston, NJ 07039 (Superpages main listing; HQ not confirmed – verify). Other NJ offices (Zocdoc): 342 Hamburg Tpke, Suite 203, Wayne, NJ 07470; 2 Sears Dr, Suite 101, Paramus, NJ 07652; 10 Forrestal Rd S, Princeton, NJ 08540. Vitals also lists Iselin/Woodbridge (08830) and Manalapan.",
+      "phone": "(973) 200-7330 (Livingston, Superpages – verify); alt. (973) 870-0777 (Dr. Siddiqi, MediFind – verify)",
+      "website": "veinspecialistcenters.com (not reachable from this session)",
+      "contact": "Physicians named publicly: Dr. Faisal Siddiqi, MD; Dr. Simon Smith; Dr. Claudia Rios; Dr. Ankur Aggarwal. Owner/administrator not public.",
+      "email": "Not public – use website contact form or call",
+      "notes": "Describes itself as a physician-owned, physician-led group of vein clinics in NJ and NY (NY sites per main chat: Great Neck, Syosset, Manhattan, Staten Island). Listed once here; the NY and Princeton sites are notes, not rows. Placed in North Jersey because 3 of its 4 confirmed NJ offices (Livingston, Wayne, Paramus) are here; the HQ isn't confirmed. The website is blocked here, and no group NPI was found under this name. Dr. Faisal Siddiqi's individual NPI 1861676678 (cardiology/electrophysiology) still shows a Cherry Hill address last updated 2017. OWNERSHIP FLAG: VIP Medical Group (Vein Treatment Clinic, chain already logged) registers the same Wayne suite (342 Hamburg Tpke, Suite 203) in NPI, and VIP's Princeton clinic is at 8 Forrestal Rd, next to this group's 10 Forrestal Rd S. This may be a VIP sister brand. If so, it is tier C. Confirm ownership before pitching. All addresses and phones are from directory listings only – verify.",
+      "chain": "Possibly VIP Medical Group (verify)",
+      "status": "Not contacted",
+      "sources": [
+        "jobs.aapc.com/company/20192/vein-specialist-centers/ (physician-owned, NJ & NY; physician names)",
+        "zocdoc.com/doctor/faisal-siddiqi-md-434050 (Princeton, Wayne, Livingston, Paramus offices)",
+        "superpages.com/livingston-nj/bpp/vein-specialist-centers-570424028 (Livingston address, phone)",
+        "vitals.com/doctors/faisal-siddiqi-rlryvv (offices incl. 08830, Manalapan)",
+        "medifind.com/doctors/faisal-siddiqi/7313731 (alt. phone)",
+        "mapquest.com/us/new-york/vein-specialist-centers-484634397 (NY listing)",
+        "npiregistry.cms.hhs.gov (NPI 1861676678 Faisal Siddiqi; VIP Medical Group of NJ at the same Wayne suite)"
+      ]
     }
   ]
 }
