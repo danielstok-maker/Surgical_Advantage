@@ -15,7 +15,7 @@ The same targets as the Brooklyn search (December 2026), for every area unless a
 
 Aim for roughly 8+ A, 10+ B, and the rest C, in that order of effort.
 
-ASCs that physicians own but a management company partners with (e.g. Frontier Healthcare) are **tier B**. Put the management company in `chain` and report it for `coordination/chains.md`. Tier C is for ASCs a chain, hospital or management company **owns**.
+Ownership decides the tier. A practice or ASC that physicians still own keeps tier A or B even with a management partner, MSO, PE platform partner or minority investor (e.g. Frontier Healthcare, Mangrove, a 40% ReFocus stake). Put the management company in `chain` and report it for `coordination/chains.md`. Tier C is for ASCs a chain, hospital or management company **owns**.
 
 ## Leave out
 - Hospitals and hospital outpatient departments (unless a separately run ASC).

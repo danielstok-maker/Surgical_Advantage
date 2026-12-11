@@ -3,6 +3,18 @@
 Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
+- **Starling, follow-up** (CT asked again: Starling says it's still physician-owned): stays **tier C**. VillageMD *acquired* Starling in 2023; an acquisition is ownership, unlike an MSO "partner practice" (The Heart House / CVAUSA, now tier A with "verify").
+- Renal Focus ASC is an Azura brand (NY found it through NPI records); its Long Island row moved to C. Fox Vein (Manhattan) is flagged to verify its independence.
+- Merged NY Bronx (25: A 7, B 11, C 7), CT Hartford County (22: A 3, B 6, C 13; **CT complete**, 79 total) and PA's McGuckin fix (PA now 86). Board: 17 / 21 areas, 500 prospects.
+- **Starling Physicians Access Center** (CT question): VillageMD owns it, so under the ownership rule it is **tier C**, with VillageMD in `chain`.
+- AmSurg reported as owned by Ascension since 2026 (CT chat); recorded with "verify".
+- Open (for the user): PA and CT chats suggested extra areas (PA: Harrisburg/Lancaster/York, Scranton/Wilkes-Barre, Erie; CT: Middlesex, New London, Litchfield, Tolland/Windham). Not started until the user decides.
+- **Merged 10 more areas** (NY Manhattan, Long Island; NJ North, South; PA Pittsburgh, Lehigh Valley; CT Fairfield, New Haven; FL Tampa Bay, Palm Beach). Board: 15 / 21 areas, 455 prospects. NJ and PA are complete.
+- **Ownership rule, generalized** (CT question on Vascular Care CT / Mangrove MSO; CT question on ReFocus's 40% of a Waterbury eye ASC; FL CVAUSA/Cardiovascular Logistics cases): a practice or ASC that physicians still own keeps its tier (A or B) even with an MSO, PE platform partner or minority investor. Record the partner in `chain` and log it in `chains.md` §3, since purchasing may sit with the platform and it is worth its own pitch. It is tier C only when the chain, hospital, PE platform or management company **owns** the facility (majority or outright). So Vascular Care CT stays A; the Waterbury eye ASC stays B. NJ to re-check The Heart House (CVAUSA) under this rule.
+- **National Surgery Center Holdings** (FL question) is a Surgery Partners subsidiary. Centers whose AHCA licence names NSCH go under Surgery Partners, not USPI; the licence owner of record decides.
+- `chains.md` rebuilt into five groups (vein/vascular chains, independent multi-site groups, MSO/PE platforms, ASC operators, health systems). Top corporate pitches: **USA Clinics Group** (14 areas, 5 states) and **Azura** (11 areas, 5 states), then SCA Health/Optum, CVR, Metro Vein, VIP Medical Group, USPI.
+- `tools/status_board.py` rebuilds the STATUS.md board and spreadsheet index from the state files; `/sync-main` runs it.
+- Known source gaps: QuadA and IAC locators need an in-page search (use Playwright); permission prompts blocked some locator calls in the PA chat; healthapps.nj.gov search returned 404; PA DOH licensure still unchecked; Joint Commission refuses automated requests.
 - **Independent multi-site physician groups across states** (PA question on Dr. McGuckin's Vascular Access Centers, ~21 sites): treated like American Endovascular. **Tier A, listed once in the HQ area** (PA: Philadelphia); sites in other areas or states are noted in that row and in `chains.md`, not listed again (NJ's Eatontown/Trenton/West Orange rows and PA's Cranberry row become notes). If a PE or corporate owner turns up, it moves to tier C.
 - Directory sites that render with JavaScript (QuadA, AAAHC, Care Compare) can be read with the pre-installed Playwright Chromium; Care Compare's ASC data is also on data.cms.gov. Joint Commission refuses automated requests (403). Added apps.health.pa.gov (PA licensure) to the environment.
 - Merged PA Philadelphia & suburbs: 31 (A 12, B 11, C 8). PA licensure not yet checked. Azura now in 4 areas across 3 states.

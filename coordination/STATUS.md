@@ -2,14 +2,14 @@
 
 Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync-main`. Last updated: 2026-12-11.
 
-| State | Areas done / total | Prospects | In progress | Next |
+| State | Areas done / total | Prospects | In progress | Not started |
 |---|---|---|---|---|
-| NY | 2 / 7 | 45 | Running (continuous) | Manhattan, Long Island, Bronx, Westchester, Staten Island |
-| NJ | 1 / 3 | 32 | North, South (continuous) | — |
-| PA | 1 / 3 | 31 | Pittsburgh, Lehigh Valley (continuous) | — |
-| CT | 0 / 3 | 0 | Running (continuous) | Fairfield, New Haven, Hartford |
-| FL | 1 / 5 | 27 | Running (continuous) | Palm Beach, Tampa Bay, Orlando, Jacksonville |
-| **Total** | **5 / 21** | **135** | | |
+| NY | 5 / 7 | 141 | Staten Island, Westchester | — |
+| NJ | 3 / 3 | 96 | — | — |
+| PA | 3 / 3 | 86 | — | — |
+| CT | 3 / 3 | 79 | — | — |
+| FL | 3 / 5 | 98 | Orlando, Jacksonville | — |
+| **Total** | **17 / 21** | **500** | | |
 
 Nothing has been sent in any area.
 
@@ -21,6 +21,18 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 |---|---|---|---|---|
 | NY | Brooklyn | 25 (A 8, B 12, C 5) | [brooklyn_gpo_prospects.xlsx](../states/NY/brooklyn/brooklyn_gpo_prospects.xlsx) | [brooklyn_gpo_outreach.md](../states/NY/brooklyn/brooklyn_gpo_outreach.md) |
 | NY | Queens | 20 (A 6, B 9, C 5), list only | [queens_gpo_prospects.xlsx](../states/NY/queens/queens_gpo_prospects.xlsx) | [queens_gpo_outreach.md](../states/NY/queens/queens_gpo_outreach.md) |
-| FL | Miami-Dade & Broward | 27 (A 9, B 10, C 8), list only | [miami_dade_broward_gpo_prospects.xlsx](../states/FL/miami-dade-broward/miami_dade_broward_gpo_prospects.xlsx) | [miami_dade_broward_gpo_outreach.md](../states/FL/miami-dade-broward/miami_dade_broward_gpo_outreach.md) |
+| NY | Manhattan | 37 (A 12, B 14, C 11), list only | [manhattan_gpo_prospects.xlsx](../states/NY/manhattan/manhattan_gpo_prospects.xlsx) | [manhattan_gpo_outreach.md](../states/NY/manhattan/manhattan_gpo_outreach.md) |
+| NY | Bronx | 25 (A 7, B 11, C 7), list only | [bronx_gpo_prospects.xlsx](../states/NY/bronx/bronx_gpo_prospects.xlsx) | [bronx_gpo_outreach.md](../states/NY/bronx/bronx_gpo_outreach.md) |
+| NY | Long Island | 34 (A 11, B 14, C 9), list only | [long_island_gpo_prospects.xlsx](../states/NY/long-island/long_island_gpo_prospects.xlsx) | [long_island_gpo_outreach.md](../states/NY/long-island/long_island_gpo_outreach.md) |
+| NJ | North Jersey | 34 (A 13, B 12, C 9), list only | [north_jersey_gpo_prospects.xlsx](../states/NJ/north-jersey/north_jersey_gpo_prospects.xlsx) | [north_jersey_gpo_outreach.md](../states/NJ/north-jersey/north_jersey_gpo_outreach.md) |
 | NJ | Central Jersey | 32 (A 10, B 13, C 9), list only | [central_jersey_gpo_prospects.xlsx](../states/NJ/central-jersey/central_jersey_gpo_prospects.xlsx) | [central_jersey_gpo_outreach.md](../states/NJ/central-jersey/central_jersey_gpo_outreach.md) |
+| NJ | South Jersey | 30 (A 9, B 12, C 9), list only | [south_jersey_gpo_prospects.xlsx](../states/NJ/south-jersey/south_jersey_gpo_prospects.xlsx) | [south_jersey_gpo_outreach.md](../states/NJ/south-jersey/south_jersey_gpo_outreach.md) |
 | PA | Philadelphia & suburbs | 31 (A 12, B 11, C 8), list only | [philadelphia_gpo_prospects.xlsx](../states/PA/philadelphia/philadelphia_gpo_prospects.xlsx) | [philadelphia_gpo_outreach.md](../states/PA/philadelphia/philadelphia_gpo_outreach.md) |
+| PA | Pittsburgh | 29 (A 11, B 13, C 5), list only | [pittsburgh_gpo_prospects.xlsx](../states/PA/pittsburgh/pittsburgh_gpo_prospects.xlsx) | [pittsburgh_gpo_outreach.md](../states/PA/pittsburgh/pittsburgh_gpo_outreach.md) |
+| PA | Lehigh Valley | 26 (A 9, B 11, C 6), list only | [lehigh_valley_gpo_prospects.xlsx](../states/PA/lehigh-valley/lehigh_valley_gpo_prospects.xlsx) | [lehigh_valley_gpo_outreach.md](../states/PA/lehigh-valley/lehigh_valley_gpo_outreach.md) |
+| CT | Fairfield County | 32 (A 7, B 7, C 18), list only | [fairfield_gpo_prospects.xlsx](../states/CT/fairfield/fairfield_gpo_prospects.xlsx) | [fairfield_gpo_outreach.md](../states/CT/fairfield/fairfield_gpo_outreach.md) |
+| CT | New Haven County | 25 (A 6, B 9, C 10), list only | [new_haven_gpo_prospects.xlsx](../states/CT/new-haven/new_haven_gpo_prospects.xlsx) | [new_haven_gpo_outreach.md](../states/CT/new-haven/new_haven_gpo_outreach.md) |
+| CT | Hartford County | 22 (A 3, B 6, C 13), list only | [hartford_gpo_prospects.xlsx](../states/CT/hartford/hartford_gpo_prospects.xlsx) | [hartford_gpo_outreach.md](../states/CT/hartford/hartford_gpo_outreach.md) |
+| FL | Miami-Dade & Broward | 27 (A 9, B 10, C 8), list only | [miami_dade_broward_gpo_prospects.xlsx](../states/FL/miami-dade-broward/miami_dade_broward_gpo_prospects.xlsx) | [miami_dade_broward_gpo_outreach.md](../states/FL/miami-dade-broward/miami_dade_broward_gpo_outreach.md) |
+| FL | Palm Beach | 36 (A 12, B 13, C 11), list only | [palm_beach_gpo_prospects.xlsx](../states/FL/palm-beach/palm_beach_gpo_prospects.xlsx) | [palm_beach_gpo_outreach.md](../states/FL/palm-beach/palm_beach_gpo_outreach.md) |
+| FL | Tampa Bay | 35 (A 12, B 13, C 10), list only | [tampa_bay_gpo_prospects.xlsx](../states/FL/tampa-bay/tampa_bay_gpo_prospects.xlsx) | [tampa_bay_gpo_outreach.md](../states/FL/tampa-bay/tampa_bay_gpo_outreach.md) |

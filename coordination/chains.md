@@ -1,35 +1,107 @@
 # Chains and corporate groups
 
-Kept by the **main chat**. One row per parent company. A chain that shows up in several areas is worth one corporate pitch instead of one per site. Helpers read this before searching; state chats report new chains in their "Handoff to main" section.
+Kept by the **main chat**. One row per parent company. A chain seen in several areas is worth one corporate pitch instead of one per site. Helpers read this before searching; state chats report new chains in their "Handoff to main" section. Last rebuilt 2026-12-11, after 17 areas.
+
+Tier rules (see `playbook/targets.md` and `decisions.md`): a facility a chain, hospital, PE platform or management company **owns** is tier C. A facility physicians still own, even with a management partner, MSO or minority investor, keeps its tier (A or B) with the partner in `chain`. An independent multi-site physician group is tier A, **listed once in its HQ area**; other sites are notes.
+
+## 1. Vein / vascular / dialysis-access chains: corporate pitch first
 
 | Parent company | Brands | Areas seen | Corporate contact | Notes |
 |---|---|---|---|---|
-| USA Clinics Group | USA Vascular Centers, USA Vein Clinics, USA Fibroid Centers | NY: Brooklyn, Queens; FL: Miami-Dade & Broward; NJ: Central Jersey; PA: Philadelphia | Corporate supply chain (not public) | National OBL chain; 3+ Brooklyn sites, 5 Queens sites (Astoria, Forest Hills, Elmhurst/Jackson Heights, Jamaica, Ridgewood), 6 Miami-Dade & Broward sites (Doral, North Miami, SW Miami/Kendall, Hialeah, Hallandale Beach, Tamarac). **3 areas, 2 states: top corporate pitch.** NJ Central: Monroe, Toms River, Tinton Falls. PA: 8352 Bustleton Ave (possibly 2 S Broad St too). |
-| Metro Vein Centers | Metro Vein Centers | NY: Brooklyn, Queens; NJ: Central Jersey | Corporate procurement (not public) | IAC-accredited vein chain; Queens: Forest Hills, Astoria (verify). **2+ areas: corporate pitch.** NJ Central: Marlboro, Princeton. |
-| VIP Medical Group | Vein Treatment Clinic | NY: Brooklyn, Queens; NJ: Central Jersey | Corporate procurement (not public) | Parent named on the Astoria site. Queens: Astoria (23-25 31st St). **2+ areas: corporate pitch.** NJ Central: Princeton, Iselin. |
-| Center for Vein Restoration (CVR) | Center for Vein Restoration | NY: Brooklyn (no Queens site); NJ: Central Jersey; PA: Philadelphia | Central line (240) 249-8250; HQ Maryland | Largest US vein network; strong in FL and mid-Atlantic, but no Miami-Dade & Broward site found NJ Central: Hamilton, Freehold, Howell, East Brunswick. **Now 2 states: corporate pitch.** PA: Bensalem, Horsham, King of Prussia, Wayne. |
-| Azura Vascular Care | American Access Care | NY: Brooklyn, Queens; FL: Miami-Dade & Broward; NJ: Central Jersey (likely); PA: Philadelphia | Corporate supply chain (not public) | Dialysis access; national network. Queens Village (206-06 Hillside Ave; a second address conflicts). Miami: 9200 S Dadeland Blvd (status uncertain). **3 areas, 2 states: corporate pitch.** NJ: Piscataway Endovascular Center (likely Azura, via NPI official only; verify). PA: NE Phila (7959 Bustleton Ave), S Phila, Langhorne, Elkins Park ASC (managed). **4 states-areas: top corporate pitch.** |
-| American Endovascular (independent group) | American Endovascular & Amputation Prevention, American Fibroid Centers | NY: Brooklyn (also LIC, Queens office; one listing says closed) | Dr. Elsie Koh (CMO) | Tier A, multi-site NY group, not a national chain; one agreement could cover all sites. Listed once, under Brooklyn. |
-| Frontier Healthcare | ASC management partner of physician-owned GI ASCs: Flushing Endoscopy Center, Queens Endoscopy ASC (Fresh Meadows), Queens Boulevard Endoscopy Center (Rego Park) | NY: Queens | Not public | NY ASC management company. Its centers stay tier B (physician-owned; see decisions 2026-12-11); Frontier itself is worth one pitch covering all its centers. |
-| Mount Sinai Health System / New York Eye and Ear Infirmary | North Queens Surgical Center (Bayside) | NY: Queens | Health-system supply chain | Hospital-owned ASC, tier C. |
-| Gastro Health (owned by OMERS since 2021) | Gastro Health endoscopy centers, e.g. Gastrointestinal Center of Hialeah | FL: Miami-Dade & Broward | Corporate (Miami HQ; not public) | Many South FL endoscopy centers; tier C. |
-| Surgery Partners (National Surgery Center Holdings) | The Surgery Center at Doral; Coral Gables Surgery Center (2645 Douglas Rd) | FL: Miami-Dade & Broward; PA: Philadelphia | Corporate supply chain | National ASC operator; tier C. PA: ReVaMP Heart & Vascular (510 N Broad St); MUVE West Chester and Chadds Ford (inferred from shared NPI official). Encardia (name on ReVaMP NPI) may be a Surgery Partners entity. |
-| Radiology Partners | Miami Vascular Specialists | FL: Miami-Dade & Broward | Corporate | National radiology group; tier C. |
-| AmSurg | Weston Outpatient Surgical Center | FL: Miami-Dade & Broward | Corporate | Affiliation from an older source: verify. Tier C. |
-| USPI (United Surgical Partners International) | The Surgery Center of Fort Lauderdale (Lauderdale Lakes) | FL: Miami-Dade & Broward; NJ: Central Jersey; PA: Philadelphia | Corporate | National ASC operator; tier C. NJ Central: Central Jersey SC (Eatontown), Toms River SC, Shrewsbury SC, Northern Monmouth Regional (Manalapan); ~7 more likely. **Now 2 states.** PA: Grant Surgicenter (one listing says closed), Premier at Exton. |
-| SurgCenter Development | Development partner of Miami Surgical Suites | FL: Miami-Dade & Broward | Not public | Majority physician-owned centers stay tier B (same rule as Frontier). |
-| Vascular Access Centers / Peripheral Vascular Institute (Dr. James McGuckin) | Vascular Access Centers, Peripheral Vascular Institute, Main Line Vascular Institute (PAD, dialysis access) | PA: Philadelphia (HQ; also Cranberry); NJ: Central Jersey (Eatontown, Trenton), West Orange | Dr. James McGuckin (founder); 4220 Market St, Philadelphia | ~21 sites, multi-state, physician-led. **Tier A, listed once under PA: Philadelphia**; other sites are noted, not listed (decision 2026-12-11). Confirm no PE/corporate owner before pitching. |
-| RWJBarnabas Health | Hospital-owned/JV ASCs: Advanced Endoscopy & Surgical Center (Eatontown), NJ Surgery Center (Mercerville), Central Jersey ASC (Hillsborough), Toms River West ASC, RWJ Endosurgical (East Brunswick); ~8 GI centers likely | NJ: Central Jersey | Health-system supply chain | Tier C; one row per system in area lists. |
-| Virtua Health | JV ASCs: CAMIS (Eatontown), Surgicare of Central Jersey; 40+ ASC partners | NJ: Central Jersey | Health-system supply chain | Tier C. Expect many South Jersey sites. |
-| Hunterdon Health + Atlantic Health (JV) | Bridgewater Ambulatory Surgery Center | NJ: Central Jersey | Health-system supply chain | Tier C. |
-| SCA Health (Optum), incl. US Digestive Health | Huntingdon Valley Surgery Center; GI-ASC Red Lion Rd; Main Line Endoscopy Centers (inferred) | PA: Philadelphia | Corporate supply chain | Tier C. National ASC operator (UnitedHealth/Optum). |
-| Ambulatory Cardiovascular Center of Pennsylvania (JV) | Wayne cardiovascular ASC: Penn Medicine + Cardiology Consultants of Philadelphia + Cardiovascular Logistics + SCA Health | PA: Philadelphia | Not public | Tier C. |
-| Physicians Endoscopy | Majority owner of PGC Endoscopy (since 2015) | PA: Philadelphia | Corporate | National GI ASC partner; PGC not listed. |
+| **Azura Vascular Care** (Fresenius-linked) | American Access Care, AAA Vascular Care, **Renal Focus ASC** (Plainview NY; Brooklyn 960 40th St; Oklahoma), Fresenius Vascular Care / Lifeline sites | **12 areas, 5 states.** NY: Brooklyn, Queens, Manhattan, Long Island, Bronx (3250 Westchester Ave) · NJ: Central (likely), North, South · PA: Philadelphia, Pittsburgh, Lehigh Valley · CT: Fairfield · FL: Miami-Dade & Broward | HQ Malvern PA, (610) 644-8900 (from NPI records) | Dialysis access. JVs with hospitals/nephrology groups (Virtua, Mount Laurel NJ, likely; Valley Kidney Specialists, Bethlehem PA). Renal Focus confirmed as an Azura brand via NPI (same authorized official and HQ line); LI row moved to C. Manhattan's Fox Vein & Vascular has two extra NPI addresses at Azura sites: verify its independence. **Top pitch.** |
+| **USA Clinics Group** | USA Vascular Centers, USA Vein Clinics, USA Fibroid Centers; absorbed Vein Clinics of America (2022) | **15 areas, 5 states.** NY: Brooklyn, Queens, Manhattan (~7), Long Island, Bronx (~7–9; 2 AAAHC ASCs: Jerome Ave, Southern Blvd) · NJ: all 3 · PA: Philadelphia, Pittsburgh · CT: Fairfield, New Haven · FL: Miami-Dade & Broward (6), Tampa Bay, Palm Beach | Corporate supply chain (not public) | National OBL chain, the most sites of anyone. Likely Bronx affiliates: K & H Medical, Primary Vascular Care, St. Nicholas Professional Medical Services, Vascular Radiology Medical Care PC. None found in Hartford County. **Top pitch.** |
+| **Center for Vein Restoration (CVR)** | Center for Vein Restoration | **11 areas, 4 states.** NY: Brooklyn, Bronx (1749 Grand Concourse, Pelham Bay) · NJ: Central (4), North (6), South · PA: Philadelphia (4) · CT: Fairfield, New Haven, Hartford (3) | Central line (240) 249-8250; HQ Maryland | None found in Queens, Manhattan, Long Island, Pittsburgh, Lehigh Valley or FL so far. |
+| **Metro Vein Centers** | Metro Vein Centers | **12 areas, 3 states.** NY: Brooklyn, Queens, Manhattan, Long Island (5), Bronx · NJ: all 3 · CT: all 3 | Corporate procurement (not public) | IAC-accredited. None in PA or FL. |
+| **VIP Medical Group** | Vein Treatment Clinic; likely NJ Vein & Cosmetic Surgery Center | **11 areas, 3 states.** NY: Brooklyn, Queens, Manhattan (flagships 290 Madison, 156 William), Long Island, Bronx · NJ: Central, North (6) · CT: all 3 | Corporate procurement (not public) | None in PA or FL. |
+| **United Vein & Vascular Centers** (Amulet Capital Partners) | United Vein & Vascular Centers | FL: Tampa Bay (~9, HQ), Palm Beach (4); 7 other states | Central line (800) 991-6117; HQ Tampa | **2 FL areas: corporate pitch.** |
+| **Radiology Partners** | Miami Vascular Specialists; Jefferson Radiology IR clinic, Farmington (fibroid embolization, venous) | FL: Miami-Dade & Broward · CT: Hartford | Corporate | National radiology group. **2 states.** One report says Hartford HealthCare holds 49% of the CT site via Connecticut Imaging Partners. |
+| **Panoramic Health / Florida Kidney Physicians** | FKP Tampa ASC (Brandon), dialysis access | FL: Tampa Bay | Corporate | Opened 2024. |
+| **RMS Lifeline / Lifeline Vascular Access** | Manages Advanced Access Medical Care (1733 Eastchester Rd); Bronx Endovascular Center LLC at the same suite (NPI Apr 2026) | NY: Bronx | Not public | Dialysis access; parent unconfirmed (possibly DaVita). Azura's Bethlehem PA site also runs as "Lifeline": check whether they're linked. |
+| **VillageMD** (Walgreens-backed) | Starling Physicians Access Center, Newington (office dialysis access) | CT: Hartford | Corporate | VillageMD acquired Starling in 2023 → **tier C** (decision 2026-12-11), even though Starling still calls itself physician-owned. |
+| **Water's Edge Dermatology** | Vein centers WPB, Jupiter, Boca | FL: Palm Beach | Corporate | Ownership unconfirmed. |
 
-**Brooklyn independents with offices in other areas** (not chains; each is listed once, in its main-office area): Astra Vein (Astoria), Premier Vascular NY (Jackson Heights), Chinatown Cardiology (Flushing). Gramercy Surgery Center (Manhattan HQ, Flushing site) is left for the Manhattan search.
+## 2. Independent multi-site physician groups (tier A, listed once)
 
-**FL independents with sites in other areas:** Palm Vascular Centers and South Florida Vascular Associates (both have Palm Beach County sites). Listed once, under Miami-Dade & Broward.
+| Group | Listed under | Other sites (noted, not listed) | Lead | Notes |
+|---|---|---|---|---|
+| **Vascular Access Centers / Peripheral Vascular Institute / Main Line Vascular Institute** | PA: Philadelphia | PA: Cranberry (Pittsburgh), Bethlehem, East Stroudsburg (Lehigh Valley) · NJ: Eatontown, Trenton, West Orange, South Orange, Mays Landing | Dr. James McGuckin, 4220 Market St | ~21 sites, multi-state. Shares a West Orange suite with American Endovascular. Confirm no PE owner. |
+| **American Endovascular** (American Endovascular & Amputation Prevention, American Fibroid Centers) | NY: Brooklyn | NY: LIC (Queens; one listing says closed) · NJ: West Orange (NJ Endovascular & Amputation Prevention) | Dr. Elsie Koh (CMO) | One agreement could cover all sites. |
+| **Pulse Vascular** | NJ: South Jersey (Vineland HQ) | NJ: ~12 South Jersey offices, Kearny, Long Branch, Freehold | — | (631) main line hints at outside investors: verify. |
+| **The Vascular Experts** | CT: Fairfield | 14+ CT sites | Dr. Huribal | |
+| **Cardiovascular Care Group / Vein Institute of NJ** | NJ: North Jersey (Westfield) | 5 more NJ sites | — | |
+| **Greater Pittsburgh Vascular Associates / Jefferson Cardiology** | PA: Pittsburgh | ~7 sites, office cath lab + 2 ASCs | Dr. Geskin | |
+| **Midstate Radiology / Vein Centers of CT** | CT: New Haven (Meriden) | 3 vein sites | Dr. Dee | |
+| **Suffolk Vascular Associates** | NY: Long Island | 3 QuadA-accredited sites | — | |
+| **Palm Vascular Centers** | FL: Miami-Dade & Broward | FL: Palm Beach (2580 Metrocentre Blvd WPB, Dr. Warren Swee; 4800 Linton Blvd Delray) | — | |
+| **South Florida Vascular Associates** | FL: Miami-Dade & Broward | FL: Palm Beach County (Boynton Beach) | Dr. William Julien | |
+| **OMNY Medical Group** (may link with Alpha ASC, Fox Vein, Empire Vascular / Dr. Sartawi) | NY: Manhattan | — | — | Pitch once; links unverified. |
+| Brooklyn independents with Queens offices | NY: Brooklyn | Astra Vein (Astoria), Premier Vascular NY (Jackson Heights), Chinatown Cardiology (Flushing) | | |
+| **Gramercy Surgery Center** (tier B) | NY: Manhattan | Flushing (Queens) | | |
+| **Precision Vein Care** | PA: Philadelphia (Lansdale) | Bethlehem | | |
 
-**Watch (unconfirmed, not listed):** Allied Digestive Health (West Long Branch, NJ GI group, PE-backed by Assured Healthcare Partners); possible ties to Monmouth/Ocean endoscopy centers.
+## 3. MSOs and PE platforms that partner with physician practices (practice keeps A/B; pitch the platform too)
 
-**PA health-system ASCs (noted, not listed as rows):** Jefferson (Navy Yard, Bala, Langhorne, Einstein Montgomery), Wills Eye Surgery Centers, ChristianaCare (Brinton Lake, Havertown), Trinity Health Mid-Atlantic, Main Line Health (Riddle, Bryn Mawr Ortho), Holy Redeemer, Grand View. Penn Medicine/Chester County Hospital is a minority partner in Turks Head Surgery Center (kept tier B).
+| Platform | Practices / centers | Areas seen | Notes |
+|---|---|---|---|
+| **The Vascular Care Group / Mangrove Management Partners** | Vascular Care Connecticut (Dr. Gagne) | CT: Fairfield; also MA, ME | Vascular MSO. Practice kept tier A; purchasing may sit with the MSO: pitch both. |
+| **Cardiovascular Associates of America (CVAUSA)** | The Heart House (NJ South, tier A since 2026-12-11, ownership verify; CVAUSA backed by Webster Equity); SurgiCath (FL, tier A, 75% Cardiology Partners PL) | NJ: South · FL: Palm Beach | PE cardiology platform (MSO). **2 states.** |
+| **Cardiovascular Logistics** (Lee Equity) | Clearwater Cardiovascular Consultants (tier A, owns its ASC); partner in Ambulatory Cardiovascular Center of PA (Wayne) | FL: Tampa Bay · PA: Philadelphia | **2 states.** |
+| **Heart Beat Health / CCA OpCo** | Investor in Cardiovascular Surgery Center of the Palm Beaches (tier A) | FL: Palm Beach | |
+| **ReFocus Eye Health** | ReFocus Eye Surgery Center Stamford (C); 40% of Waterbury eye ASC (B) | CT: Fairfield, New Haven | PE ophthalmology MSO, HQ Stamford. |
+| **Spectrum Vision Partners** | Valley Eye Surgical Center, Bethlehem (verify); maybe New Vision Cataract Center, Norwalk | PA: Lehigh Valley · CT: Fairfield | PE eye-ASC group. **2 states.** |
+| **EyeCare Partners** | Largo ASC, St. Pete Eye SC | FL: Tampa Bay | Also seen: Eye Health America, Medivision. |
+| **EyeSouth Partners** | Boynton Beach ASC | FL: Palm Beach | |
+| **Axia Women's Health** | FPM Urogynecology Center, Allentown | PA: Lehigh Valley | PE women's health. |
+| **Allied Digestive Health** (Assured Healthcare Partners) | Gastroenterology Group of Northern NJ; possible Monmouth/Ocean endoscopy ties | NJ: Central, North | PE GI group; not listed as rows. |
+| **Summit Health** | Gotham Gastroenterology: Manhattan Endoscopy Center, Liberty Endoscopy (B, verify) | NY: Manhattan · NJ: North | |
+| **New York Bariatric Group** | Bariatric & Specialty Surgery Center of Stamford (B) | CT: Fairfield | Physician group, Roslyn Heights NY. |
+| **North American Spine & Pain / Relievus / Wills Eye** | Burlington, Cherry Hill ASCs (B) | NJ: South | Physician groups kept tier B. Wills Eye also PA (health-system). |
+| **Prospira PainCare** (NSCOA), **CPF Trias** (DISC SC) | Pain/spine ASCs | FL: Palm Beach | |
+
+## 4. ASC operators and management companies
+
+| Parent company | Centers seen | Areas seen | Notes |
+|---|---|---|---|
+| **SCA Health (Optum / UnitedHealth)**, incl. **US Digestive Health** and **PE GI Solutions / Physicians Endoscopy** | Stamford, Ridgefield, Danbury, Bridgeport (CT); North East Alliance Hamden (with Hartford HealthCare); Huntingdon Valley, Red Lion Rd, Wayne JV (PA); 4 North Jersey endoscopy JVs; Great South Bay Endoscopy (LI), East Side Endoscopy (Manhattan); PGC Endoscopy (PA); Tampa (3), Palm Beach (3) | **11 areas, 5 states.** NY: Long Island, Manhattan, Bronx (Mid-Bronx Endoscopy, BronxCare JV) · NJ: North · PA: Philadelphia · CT: all 3 (Bloomfield ASC in Hartford) · FL: Tampa Bay, Palm Beach | Largest ASC operator seen. **Corporate pitch (benchmark).** Also **Optum / ProHEALTH**: ProHEALTH ASC (Lake Success), Day-OP (Woodbury) on Long Island. |
+| **USPI (Tenet)** | 4+ Central NJ (~7 more likely); Hackensack Meridian JV GI centers (North NJ); Grant Surgicenter, Premier at Exton (PA); Fort Lauderdale; 15+ Tampa Bay; 10 Palm Beach (incl. HSS Palm Beach, Paley, Wellington Endoscopy with Gastro Health; Tampa General–USPI JV) | **7 areas, 3 states.** NJ: Central, North · PA: Philadelphia · FL: Miami-Dade & Broward, Tampa Bay, Palm Beach | Some Tampa centers name National Surgery Center Holdings on AHCA licences: those belong under Surgery Partners (see below). |
+| **Surgery Partners** (subsidiaries National Surgery Center Holdings, National Surgical Hospitals; possibly Encardia) | Gramercy Park Digestive Disease Center (Manhattan); ReVaMP Heart & Vascular, MUVE (PA, inferred); Fairfield Surgery Center stake (CT, B); Doral, Coral Gables (Miami); Lake Worth (Palm Beach); AHCA-NSCH Tampa centers | **6+ areas, 4 states.** NY: Manhattan · PA: Philadelphia · CT: Fairfield · FL: Miami-Dade & Broward, Tampa Bay, Palm Beach | |
+| **AmSurg** (owned by **Ascension** since 2026, per CT chat: $3.9B, FTC-cleared June 2026; verify) | Weston (Miami); 12+ North Jersey (many co-branded RWJBarnabas; Florham Park Endoscopy from Envision 2025); Wilton, Diagnostic Endoscopy Stamford, The Eye Surgery Center Bloomfield (CT); Tampa Bay Endoscopy; Outpatient SC of Boca (51%) | **6 areas, 3 states.** NJ: North · CT: Fairfield, Hartford · FL: Miami-Dade & Broward, Tampa Bay, Palm Beach | |
+| **HCA Healthcare Surgery Ventures** | Atlantis, Palms West, North County (Palm Beach); HCA Surgicare (Tampa, left out) | FL: Palm Beach, Tampa Bay | |
+| **Physician Partners of America** (HQ Tampa) | Armenia, Sun City Center, West Park ASCs; Palm Beach site | FL: Tampa Bay, Palm Beach | |
+| **Gastro Health** (OMERS since 2021) | GI Center of Hialeah; many South FL endoscopy centers; shares Wellington Endoscopy with USPI | FL: Miami-Dade & Broward, Palm Beach | |
+| **Solara Surgical Partners / HealthNet** | New Tampa SC, two Wiregrass Ranch centers | FL: Tampa Bay | |
+| **Legent** | Delray Beach Surgical Suites (64%) | FL: Palm Beach | |
+| **Constitution Surgery Alliance (CSA)** | Southwest CT SC (Wilton); CT Orthopaedic SC (Milford); Orthopedic Associates SC (B), HHC Hartford, Glastonbury, Rocky Hill (Hartford) | CT: all 3 | Often partnered with Hartford HealthCare. |
+| **ASCOA** (Ambulatory Surgical Centers of America) | Manages Empire State ASC ("Sinai" named as clinical partner) | NY: Bronx | Listed B; moves to C if a hospital owns equity. |
+| **GI Alliance / Cardinal Health** | Appears partnered with Connecticut GI (Bloomfield, Glastonbury endoscopy) | CT: Hartford | Deal date not found. |
+| **Merritt Healthcare** (Ridgefield CT) | Peakpoint centers with Mount Sinai (Midtown West, Flatiron, Central Nassau) | NY: Manhattan, Long Island | |
+| **Regent Surgical Health** (+ Catholic Health) | East Hills SC, PrecisionCare SC | NY: Long Island | |
+| **Covenant Physician Partners** | Kips Bay Endoscopy (B, verify) | NY: Manhattan | |
+| Management/development partners of physician-owned (tier B) centers | **Frontier Healthcare** (Queens GI ASCs; West Side GI, Manhattan) · **SurgCenter Development** (Miami Surgical Suites; Westchase SC, Tampa) · **Compass Surgical Partners** (Legacy SC, Skyway SC, Tampa) · **Pinnacle III** (Port Jefferson SC, LI) · **SightMD** (Long Island ASC, Brentwood; Laser and Vision Surgery Center, Manchester CT, verify) · **SCFASC Holdco** (Palm Beach Gardens Regional SC) | NY: Queens, Manhattan, Long Island · CT: Hartford · FL: Miami-Dade & Broward, Tampa Bay, Palm Beach | Centers stay tier B. Frontier and SurgCenter Development are each in 2 areas. |
+| Unknown operator | Pittsburgh North Surgical Center (GPS Cranberry LLC; NPI mailing address Deerfield, IL) | PA: Pittsburgh | Kept B, verify. Pennsylvania Phlebology Group (Exton; Oak Brook IL address) left out as a likely chain. |
+
+## 5. Health systems (hospital-owned or JV ASCs, tier C)
+
+| System | Areas seen | Notes |
+|---|---|---|
+| **Hartford HealthCare** | CT: all 3 | **10+ ASCs statewide: one corporate pitch / benchmark contact.** Trumbull 70.59%, Wilton JV, Hamden (with SCA), Wallingford, Milford, Cheshire, Hartford SC, Glastonbury SC, Rocky Hill SC; Hartford Hospital JVs at CT GI Endoscopy (Bloomfield) and Glastonbury Endoscopy. Employs most Hartford-area vascular/IR doctors. |
+| **Yale New Haven Health** | CT: Fairfield, New Haven | Greenwich JV, Trumbull endoscopy, Shoreline (Guilford). |
+| **Trinity Health** (Of New England; Mid-Atlantic) | CT: New Haven, Hartford · PA: Philadelphia | Naugatuck Valley SC (status uncertain); Saint Francis GI Endoscopy (Windsor), Enfield SC, minority in Lighthouse; St. Mary, Nazareth. |
+| **UConn Health**, **ECHN / Prospect Medical** | CT: Hartford | ECHN lists Evergreen Endoscopy Center (South Windsor); ownership unconfirmed. |
+| **BronxCare** | NY: Bronx | Mid-Bronx Endoscopy JV with PE GI Solutions. |
+| **Northwell Health** | NY: Long Island, Manhattan | Melville, Bay Shore, Garden City, Syosset, Endoscopy Center of LI, Huntington, Greenwich Village; maybe SurgiCare of Manhattan. |
+| **Mount Sinai Health System / NYEE** | NY: Queens, Manhattan | North Queens SC; East Side Endoscopy, Carnegie Hill, Upper West Side Endoscopy, Derfner, Peakpoint. |
+| **Hospital for Special Surgery (HSS)** | NY: Manhattan, Long Island · NJ: Mahwah · FL: Palm Beach (with USPI) | **3 states.** |
+| **Catholic Health** (LI) | NY: Long Island | With Regent. |
+| **RWJBarnabas Health** | NJ: Central, North | ~8 GI centers; many co-branded with AmSurg. |
+| **Virtua Health** | NJ: Central, South (~10) | 40+ ASC partners; likely Virtua + Azura vascular ASC, Mount Laurel. |
+| **Atlantic Health System** | NJ: Central (with Hunterdon), North | Paramus, Pompton Lakes, Union, Florham Park, Bridgewater. |
+| **Hackensack Meridian Health** | NJ: North | JV GI centers with USPI. |
+| **AtlantiCare, Inspira, Hunterdon, Holy Name, Englewood Health, Hudson Regional** | NJ | Smaller JVs. |
+| **Jefferson Health** (incl. **Lehigh Valley Health Network**) | PA: Philadelphia, Lehigh Valley · NJ: South | LVHN ASCs + 4 endoscopy JVs (GI group joined LVHN 2024-12-31). |
+| **Penn Medicine** | PA: Philadelphia | Wayne cardiovascular JV; minority in Turks Head SC (kept B). Cardiology Consultants of Philadelphia ownership to check. |
+| **Allegheny Health Network (Highmark)** | PA: Pittsburgh | 8 ASCs; took over Heritage Valley 2026-07-01. |
+| **UPMC**, **Independence Health System** | PA: Pittsburgh | East Side SC; Benbrook (Butler). |
+| **St. Luke's University Health Network** | PA: Lehigh Valley | Twin Rivers Endoscopy. |
+| Other PA systems (noted only) | PA: Philadelphia | Wills Eye, ChristianaCare, Main Line Health, Holy Redeemer, Grand View. |
+| FL systems (left out) | FL | Baptist, Memorial, Cleveland Clinic, UHealth, BayCare, AdventHealth, Tampa General (now runs former Tenet Palm Beach network), Orlando Health. |
