@@ -58,6 +58,8 @@ _Anything specific to Florida: towns to include or skip, local chains, what's wo
 ## Handoff to main
 _Items for the main chat: new chains (name + parent company + areas), questions, decisions needed. The main chat clears them after `/sync-main`._
 
+> Handled by main on 2026-12-11: everything below, through Palm Beach (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
+
 **From Miami-Dade & Broward (2026-12-11):** Handled by main on 2026-12-11 (chains logged; registry access question passed to the user).
 - Logged chains, new FL sites: **USA Clinics Group**: Doral, North Miami, SW Miami/Kendall, Hialeah, Hallandale Beach, Tamarac. **Azura Vascular Care**: Miami (9200 S Dadeland Blvd; status uncertain).
 - Logged chains not found in this area: Center for Vein Restoration, Metro Vein Centers, Vein Treatment Clinic.

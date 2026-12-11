@@ -31,6 +31,8 @@ _Anything specific to New Jersey: towns to include or skip, local chains, what's
 ## Handoff to main
 _Items for the main chat: new chains (name + parent company + areas), questions, decisions needed. The main chat clears them after `/sync-main`._
 
+> Handled by main on 2026-12-11: everything below, through South Jersey (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
+
 **Central Jersey (done 2026-12-11)**: Handled by main on 2026-12-11 (chains logged).
 - Logged chains, NJ sites found: USA Clinics Group (Monroe, Toms River, Tinton Falls); CVR (Hamilton, Freehold, Howell, East Brunswick); Metro Vein (Marlboro, Princeton); VIP Medical Group / Vein Treatment Clinic (Princeton, Iselin); Azura (likely: Piscataway Endovascular Center, via NPI official only); USPI (Central Jersey SC Eatontown, Toms River SC, Shrewsbury SC, Northern Monmouth Regional Manalapan; ~7 more likely, verify).
 - Vascular Access Centers (HQ Philadelphia; Dr. James McGuckin): NJ sites Eatontown, Trenton, West Orange, South Orange, Mays Landing. Per main-chat decision it is listed once as tier A under PA Philadelphia; NJ sites are area notes, not rows (rows removed 2026-12-11).

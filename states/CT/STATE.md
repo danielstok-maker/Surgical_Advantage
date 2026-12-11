@@ -49,6 +49,8 @@ Doubtful: Modern Vein Care of CT (Southbury) has almost no public footprint and 
 ## Handoff to main
 _Items for the main chat: new chains (name + parent company + areas), questions, decisions needed. The main chat clears them after `/sync-main`._
 
+> Handled by main on 2026-12-11: everything below, through New Haven County (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
+
 **Fairfield County (2026-12-11), logged chains with CT sites (tier C):**
 - USA Clinics Group: Fairfield (1 Sasco Hill Rd); two Stamford registrations last updated 2020, may be stale.
 - Metro Vein Centers: Stamford, Fairfield.
