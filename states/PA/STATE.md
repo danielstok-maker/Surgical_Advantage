@@ -7,8 +7,8 @@ Owned by the **PA state chat**. Only that chat edits this folder (helpers write 
 | Area | Folder | Status | Notes |
 |---|---|---|---|
 | Philadelphia & suburbs | `philadelphia` | Done | 31 (A 12, B 11, C 8). Philadelphia + Bucks, Montgomery, Delaware, Chester. 2026-12-11 |
-| Pittsburgh | `pittsburgh` | Done | 30 (A 11, B 13, C 6). Allegheny + Butler, Washington, Westmoreland, Beaver. Independent vascular is thin: most A are small vein offices. 2026-12-11 |
-| Lehigh Valley | `lehigh-valley` | Done | 27 (A 9, B 11, C 7). Lehigh + Northampton, plus a few Monroe/Carbon sites (area thin). Tier A weak: LVHN/Jefferson and St. Luke's dominate vascular care. 2026-12-11 |
+| Pittsburgh | `pittsburgh` | Done | 29 (A 11, B 13, C 5). Allegheny + Butler, Washington, Westmoreland, Beaver. Independent vascular is thin: most A are small vein offices. 2026-12-11 |
+| Lehigh Valley | `lehigh-valley` | Done | 26 (A 9, B 11, C 6). Lehigh + Northampton, plus a few Monroe/Carbon sites (area thin). Tier A weak: LVHN/Jefferson and St. Luke's dominate vascular care. 2026-12-11 |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search PA <folder>`.
@@ -20,7 +20,7 @@ PA DOH ambulatory surgical facility list, NPI registry, CMS ASC list.
 
 ## State notes
 - Sources that work here: NPI registry API, data.cms.gov ASC list, IAC vein-center list. Care Compare, AAAHC, QuadA and Joint Commission search pages need a browser or block automated requests (JC 403); apps.health.pa.gov is blocked by the proxy, so **PA state licensure is not yet checked** for any area.
-- Dr. James McGuckin's network (Peripheral Vascular Institute / Main Line Vascular Institute / Vascular Access Centers, HQ Philadelphia) is listed once as tier A under Philadelphia; its other sites (e.g. Cranberry) are tier C pointing back to it.
+- Dr. James McGuckin's network (Peripheral Vascular Institute / Main Line Vascular Institute / Vascular Access Centers, HQ Philadelphia) is listed once as tier A under Philadelphia (main-chat decision 2026-12-11); its Cranberry, Bethlehem and East Stroudsburg sites are notes in that row, not rows of their own. If a PE/corporate owner turns up, move it to tier C and tell the main chat.
 - Precision Vein Care (Lansdale, also Bethlehem) is listed under Philadelphia; Lehigh Valley skips it.
 
 ### Philadelphia & suburbs: top leads
@@ -66,7 +66,7 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 
 **Pittsburgh (done 2026-12-11)**
 - Logged chains, PA sites (tier C): **USA Clinics Group** USA Vein Clinics Fox Chapel (300 Chapel Harbor Dr), Wexford (1000 Stonewood Dr), South Hills; **Azura** American Access Care of Pittsburgh (5910 Kirkwood St). Not found: CVR, Metro Vein, VIP, Surgery Partners, USPI, AmSurg.
-- **Vascular Access Centers (McGuckin)**: second area, Vascular Access Center of Pittsburgh, 51 Dutilh Rd Ste 100, Cranberry (tier C, main entry under Philadelphia).
+- **Vascular Access Centers (McGuckin)**: second area, Vascular Access Center of Pittsburgh, 51 Dutilh Rd Ste 100, Cranberry (now a note in the Philadelphia row, per main decision).
 - New chains:
   - **Allegheny Health Network (Highmark Health)**: 8 ASCs: Bethel Park, Monroeville, Wexford, North Fayette, Greensburg (endoscopy), Homestead (Waterfront), Sewickley (Edgeworth Commons), Monaca (Beaver Valley). AHN took over Heritage Valley Health System 2026-07-01. Tier C.
   - **UPMC**: UPMC East Side Surgery Center. Tier C.
@@ -75,7 +75,7 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 
 **Lehigh Valley (done 2026-12-11)**
 - Logged chains (tier C): **Azura** Valley Access Center, 2014 City Line Rd, Bethlehem (also runs as Fresenius Vascular Care / Lifeline; JV with Valley Kidney Specialists). No other logged chain found.
-- **Vascular Access Centers (McGuckin)**: third PA area: 3450 High Point Blvd, Bethlehem and 505 Independence Rd, East Stroudsburg (tier C, main entry under Philadelphia).
+- **Vascular Access Centers (McGuckin)**: third PA area: 3450 High Point Blvd, Bethlehem and 505 Independence Rd, East Stroudsburg (now notes in the Philadelphia row, per main decision).
 - New chains:
   - **Lehigh Valley Health Network (Jefferson Health)**: ASCs Tilghman (formerly Westfield), Fairgrounds Surgical Center, Coordinated Health ASC Bethlehem, Pocono ASC Stroudsburg; plus endoscopy JVs now system-controlled (GI group joined LVHN 2024-12-31): Eastern PA Endoscopy (Allentown), Nazareth (Easton), Monroe (East Stroudsburg), Carbon-Schuylkill (Lehighton). Tier C. Jefferson also seen in Philadelphia notes.
   - **St. Luke's University Health Network**: St. Luke's Endoscopy Center–Twin Rivers, Easton. Tier C.
@@ -83,4 +83,4 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
   - **Axia Women's Health** (PE women's health): FPM Urogynecology Center, Allentown. Tier C.
   - Possible: **Genesis Vascular** (parent in West Berlin, NJ, unknown), kept tier A, verify.
 
-**All PA areas done.** Summary for the board: Philadelphia 31 (A12 B11 C8), Pittsburgh 30 (A11 B13 C6), Lehigh Valley 27 (A9 B11 C7) = 88 facilities. Cross-area chains in PA: Vascular Access Centers/McGuckin (3 areas), Azura (Philadelphia, Pittsburgh, Lehigh Valley), USA Clinics (Philadelphia, Pittsburgh). PA licensure (DOH) not checked in any area; IAC/QuadA locators not queryable automatically.
+**All PA areas done.** Summary for the board: Philadelphia 31 (A12 B11 C8), Pittsburgh 29 (A11 B13 C5), Lehigh Valley 26 (A9 B11 C6) = 86 facilities (McGuckin site rows folded into the Philadelphia row). Cross-area chains in PA: Vascular Access Centers/McGuckin (3 areas), Azura (Philadelphia, Pittsburgh, Lehigh Valley), USA Clinics (Philadelphia, Pittsburgh). PA licensure (DOH) not checked in any area; IAC/QuadA locators not queryable automatically.
