@@ -3,6 +3,7 @@
 Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
+- Added ASC/OBL listing sources (user's ask): QuadA, AAAHC, Joint Commission, IAC, Medicare Care Compare, and NJ/PA/CT licensing sites, allowed in the `Surgical_Advantage` environment and listed in `playbook/research-rules.md`.
 - **Continuous mode (user's ask).** Every state chat works through all its areas without stopping: finish an area, commit and push, tell the main chat, start the next. The main chat merges each area as it lands. State chats run on one branch each: `claude/state-<st>` (lowercase).
 - **New cloud environment `Surgical_Advantage`** (personal) for this repo. On top of package registries it allows the NPI registry (npiregistry.cms.hhs.gov), CMS data (data.cms.gov), NYS DOH profiles (profiles.health.ny.gov) and Florida's facility lookup (floridahealthfinder.gov and its redirect hosts). health.ny.gov refuses automated requests itself. NJ, PA and CT state registry sites are not allowed yet; those states use NPI/CMS plus search.
 - The first NY and FL chats (Queens, Miami-Dade & Broward) ran on the Default environment and are retired. New state chats for all five states run on `Surgical_Advantage`.

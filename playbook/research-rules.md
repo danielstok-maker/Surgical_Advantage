@@ -4,8 +4,15 @@
 - NPI registry (npiregistry.cms.hhs.gov) and NPI lookup sites: names, addresses, authorized officials.
 - State health department facility listings (NY: NYS DOH; NJ: DOH licensed facilities; PA: DOH ASC list; CT: DPH licensing; FL: AHCA FloridaHealthFinder).
 - CMS Care Compare / Medicare-certified ASC lists.
-- Accreditation directories (AAAHC, Joint Commission, IAC).
+- Accreditation directories, the best way to **find** ASCs and OBLs in an area (search by state/ZIP, then check each hit):
+  - **QuadA** (quada.org): "Find a facility". Accredits many office-based surgery suites and OBLs.
+  - **AAAHC** (www.aaahc.org): accredited ASCs and office-based practices.
+  - **Joint Commission** (www.jointcommission.org, formerly qualitycheck.org): accredited ASCs and office-based surgery.
+  - **IAC** (intersocietal.org): vascular testing / vein center accreditation; good for finding vein practices and OBLs.
+  - **Medicare Care Compare** (www.medicare.gov/care-compare): Medicare-certified ASCs.
 - The practice's own website. Directory sites (Zocdoc, WebMD, CareListings) are fine for cross-checks.
+
+All the sites above are allowed in the `Surgical_Advantage` cloud environment (also NJ healthapps.nj.gov, PA www.health.pa.gov, CT www.elicense.ct.gov / portal.ct.gov). Some (e.g. health.ny.gov, sais.health.pa.gov) refuse automated requests themselves; use search there.
 
 ## Rules
 1. **No guessed emails.** Only an address published by the facility. Otherwise "Not public – use web form / call".
