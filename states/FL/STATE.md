@@ -11,17 +11,30 @@ Owned by the **FL state chat**. Only that chat edits this folder (helpers write 
 | Tampa Bay | `tampa-bay` | Done | 35 (A 12 · B 13 · C 10), 2026-12-11. Hillsborough, Pinellas, Pasco. ASCs from AHCA licence profiles (ownership %), practices from NPI. Practice-site details marked "verify". |
 | Orlando | `orlando` | Done | 36 (A 13 · B 11 · C 12), 2026-12-11. Orange, Seminole, Osceola. All 50 licensed ASCs reviewed via AHCA ownership (17 hospital-owned left out); practices via NPI; QuadA checked (cosmetic suites only). Tier A thin past top 5. |
 | Jacksonville | `jacksonville` | Done | 38 (A 13 · B 13 · C 12), 2026-12-11. Duval, St. Johns, Clay, Nassau. All 42 licensed ASCs reviewed via AHCA ownership; practices via NPI. Nassau/Clay thin; hospital systems dominate. |
-| Fort Myers/Naples | `fort-myers-naples` | Searching | Lee, Collier (Charlotte edge if thin). |
+| Fort Myers/Naples | `fort-myers-naples` | Done | 55 (A 13 · B 21 · C 21), 2026-12-11. Lee, Collier. All 51 licensed ASCs via AHCA ownership (independents listed rather than dropped); NPI; 2024 Medicare office billing sweep. Charlotte County not covered (leads noted below). |
 | Sarasota/Bradenton | `sarasota-bradenton` | Done | 32 (A 12 · B 12 · C 8), 2026-12-11. Sarasota, Manatee. All 26 licensed ASCs via AHCA ownership; NPI; 2024 Medicare office billing. No independent IR office lab confirmed. |
 | Space Coast | `space-coast` | Done | 34 (A 13 · B 14 · C 7), 2026-12-11. Brevard + Indian River edge (rows labelled). All 28 licensed ASCs reviewed via AHCA ownership; NPI; 2024 Medicare billing for office procedures. |
 | Gainesville/Ocala | `gainesville-ocala` | Searching | Alachua, Marion. |
 | Tallahassee | `tallahassee` | Searching | Leon and surrounding. |
-| Pensacola | `pensacola` | Not started | Escambia, Santa Rosa, Okaloosa. |
+| Pensacola | `pensacola` | Searching | Escambia, Santa Rosa, Okaloosa. |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search FL <folder>`.
 
 Six more areas approved 2026-12-11: Fort Myers/Naples, Sarasota/Bradenton, Space Coast searching; then Gainesville/Ocala, Tallahassee, Pensacola.
+
+### Fort Myers/Naples: top leads
+1. Surgical Specialists of Southwest Florida (6821 Palisades Park Ct / 13731 Metropolis Ave, Fort Myers; (239) 936-8555): Dr. Ajay Kalra, managing partner; five vascular surgeons; office fem-pop/tibial interventions and dialysis access (2024 Medicare). One surgeon in HCA's directory: confirm not HCA-employed.
+2. The Vascular Group of Naples (2450 Goodlette Rd N; (239) 643-8794): Dr. Hiranya Rajasinghe; office atherectomy, iliac stents; two physicians added 11/2026 (one listing says closed: conflict).
+3. Vascular Center of Naples (1875 Veterans Park Dr; (239) 431-5884): Dr. Russell Becker, DO; office fem-pop angioplasty, dialysis access, vein.
+4. Vascular & Vein Center at Gulfcoast Surgeons (Fort Myers, Cape Coral, Bonita Springs): Dr. Abraham Sadighi; three offices.
+5. Vein Specialists, Dr. Joseph Magnant (Fort Myers, Bonita Springs): highest vein volume (~530 ablations + ~196 Varithena, 2024).
+Best tier B: Park Center for Procedures (Dr. Jonathan Daitch 100%), Dr. Jonathan Frantz's two eye ASCs, Snead eye ASCs, Fort Myers / Collier / Premier endoscopy centres.
+Lost lead: Florida Heart Associates + its Heart & Vascular ASC were acquired by Lee Health (May 2026), left out.
+
+Doubtful: Specialist in Vascular Care and Center for Vascular Medicine FL (stale NPIs, no 2024 billing); Georgina Health (NPI 9/2026, billing from California); Naples Cardiac & Endovascular (facility-only billing, three addresses); Florida Radiology Consultants (Lee Health hospital coverage, low priority); odd phones at Continuum SC (LA), Florida St. Barbara's SC (WI), Sun Coast Surgical Suites (Broward), Lumiere Vein (three numbers); NASA SC of Naples (only 8% owner shown); Pacaya Bay case mix unknown; Cape Coral SC attributed to Surgery Partners/Symbion from owner name only.
+
+Charlotte County leads (not yet listed; strong 2024 office endovascular/vein billing): Dr. Thomas Kartis (Port Charlotte); Drs. Chitradeep De and Mayur Lakhani (3028 Caring Way, Port Charlotte); Dr. Douglas Joyce (Punta Gorda, ~860 vein ablations); Dr. Laura Gruneiro (Port Charlotte). Candidate for a small follow-up.
 
 ### Sarasota/Bradenton: top leads
 1. Cardiovascular Solutions Institute (2210 61st St W, Bradenton): Dr. Gino Sedillo, owner; own lab entity (CSI Outpatient Services LLC); 2024 office iliac/femoral angioplasty and atherectomy. Best fit.
@@ -185,3 +198,16 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - Chains seen again (add Sarasota/Bradenton sites): **USPI/NSCH** (Advanced SC of Sarasota 52%, Premier SC of Sarasota 55%, Bradenton SC; Gulf Coast Endoscopy of Venice is physician-owned with a USPI management contract, kept B), **SCA Health** (Sarasota Physicians Surgical Center; Manatee Surgical Center probable), **Surgery Partners** (Sarasota Ambulatory SC 64%), **Covenant Surgical Partners** (Gulf Comprehensive SC, Englewood 62%; possible USPI change), **Eye Health America** (EHA Surgery Center Sarasota 100%), **United Vein & Vascular Centers** (University Park, Venice: now 4 FL areas), **USA Clinics Group** (Fruitville Rd). Not found: Azura, CVR, Metro Vein.
 - Florida Lakes Vein Center (HQ Sebring, outside our areas) listed here.
 - Left out: Intercoastal, Doctors Same Day, Surgery Center at St Andrews (HCA per NPI official); SMH First Physicians Group, HCA, Intercoastal, UHS Manatee Physician Alliance (incl. Bradenton Cardiology Center) employees; two cosmetic ASCs.
+
+**From Fort Myers/Naples (2026-12-11):**
+- New chains to log:
+  - **United Digestive** (PE, Kohlberg): co-owns four USPI-managed GI ASCs (Cape Health, Fort Myers SC, Barkley, Gulfshore Endoscopy) and owns the local GI groups.
+  - **RadNet**: bought Radiology Regional (1/2026), incl. RRC Vascular Specialists (IR).
+  - **GenesisCare**: Associates in General & Vascular Surgery, Fort Myers.
+  - **Millennium Physician Group / Mosaic Health** (PE; CD&R per directories, verify): Millennium Surgery Center at Riverwalk.
+  - **National Spine & Pain Centers**: Fort Myers spine ASC.
+  - **Riverchase Dermatology**: vein centre, Naples (ownership to verify).
+  - **Nexus Practice Partners** (50% of Naples Premier SC, unidentified) and **Nova Development** (manages Advanced SC of Fort Myers): partners on tier-B centres.
+  - Possible: **Center for Vascular Medicine** (Maryland group) with a Fort Myers PLLC.
+- Chains seen again: **USPI** (Seaside via NSCH, Bonita Springs SC), **SCA Health** (Colonial, Physicians Day, Trails Edge, Gladiolus; "Nationwide" holding entities), **AmSurg + Gastro Health** (Gulf Coast Endoscopy South), **Eye Health America** (St. John's, Surgicare), **US Eye** (92% Center for Sight Naples: now 2 FL areas), **Blue Cloud** (Fort Myers Children's SC), **Regent** (Center for Specialized Surgery, 39% Lee Health), **USA Clinics Group** (Fort Myers), **Surgery Partners/Symbion** (Cape Coral SC, inferred), **SurgCenter Development + USPI 8%** (Advanced Surgical Care of Fort Myers, physicians ~53%, tier B). Not found: CVR, Azura, UVVC, Metro Vein, VIP.
+- Hospital-owned left out: Lee Health and NCH ASCs (incl. Florida Heart Associates' ASC), HSS at NCH, Bascom Palmer Naples; HCA Riverwalk SC, Performance Health SC, Surgery Center of Naples; Lee Physician Group, NCH Heart Institute, Physicians Regional (Collier HMA).
