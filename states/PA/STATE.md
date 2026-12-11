@@ -187,3 +187,8 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - New: **Meadville Medical Center** owns Shenango Valley Cardiology (Hermitage); hospital-owned, no row.
 - Systems, no rows: **Tenor Health Foundation** owns Sharon Regional since March 2025 (incl. Vein Center, 2395 Garden Way, Hermitage; cardiac services run with Butler Memorial / Independence Health since Jan 2026); UPMC Northwest and Horizon; AHN Grove City.
 - PA total: 141 (A 37, B 61, C 43) across 7 areas.
+
+**Websites backfill (done 2026-12-11)**
+- Every row in all 7 PA areas now has `website` (141 rows): 104 rows filled or cleaned (18 were empty: Philadelphia 16, Lehigh Valley 2; the rest held notes like "Not found"/"DOH-listed"). 41 rows are "None found". Sources: PA DOH ASC layer (PASDA) websites and search results on the official domain; no directory links. All 7 areas rebuilt.
+- Changed rows: **Varis Vein Institute** (Venango/Mercer) now has its Hermitage address, 701 N Hermitage Rd Ste 3, and phone (724) 979-4664 from varisvein.com. **Pittsburgh Cardiac & Vascular Associates** (Pittsburgh): AHN lists AGH Cardiology at the same suite, so it may now be part of AHN (Highmark). Tier unchanged; marked "verify" in notes.
+- Note: the DOH layer's premierexton.com for Premier Surgical Center (Erie) is a data error; Erie row set to "None found".

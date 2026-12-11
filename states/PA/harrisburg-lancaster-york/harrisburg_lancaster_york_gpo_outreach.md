@@ -52,7 +52,7 @@ Dauphin, Cumberland, Lancaster and York counties (plus Lebanon/Adams sites that 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 3040 Market St, Camp Hill, PA 17011
 - **Phone:** (717) 727-0480 (practice); ASC (717) 727-0490
-- **Website:** Not confirmed – no official site found
+- **Website:** None found
 - **Contact:** Dr. Rajesh Dave, MD – Interventional Cardiologist (lead physician per directories); Angela Brooks – Practice Administrator (NPI authorized official); Aissa Miller – ASC Administrator (NPI authorized official)
 - **Email:** Not public – call the office or use the practice website
 - **Specialties:** Peripheral angiography/angioplasty, atherectomy (fem-pop and tibial), limb salvage, interventional cardiology
@@ -66,7 +66,7 @@ Dauphin, Cumberland, Lancaster and York counties (plus Lebanon/Adams sites that 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 195 Stock St, Suite 305, Hanover, PA 17331 (some listings say Suite 307)
 - **Phone:** (717) 814-5052 (NPI); mailing line (717) 870-8282; older listings (717) 637-1738 – that number now belongs to a UPMC cardiology office, don't use it
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. David M. Gilbert, DO – Owner, Interventional Cardiologist (NPI authorized official)
 - **Email:** Not public – call the office or use the practice website
 - **Specialties:** Office PAD atherectomy/angioplasty (fem-pop), vein ablation (RF, VenaSeal, Varithena), coronary/venous interventions
@@ -80,7 +80,7 @@ Dauphin, Cumberland, Lancaster and York counties (plus Lebanon/Adams sites that 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 191 Leaders Heights Rd, York, PA 17402 (Advanced Vein and Laser Center, Inc.); 896A Plaza Blvd, Lancaster, PA 17601 (Advanced Vein and Laser Center Lancaster, LLC)
 - **Phone:** York (717) 741-2214; Lancaster (717) 682-0705 (alt. (717) 295-8346)
-- **Website:** Not confirmed
+- **Website:** https://veinsbegone.com/
 - **Contact:** Dr. Steven B. Heird, MD, FACS – President, Vascular Surgeon (York); Dr. David A. Winand, MD, FACS – Owner, Vascular Surgeon (Lancaster)
 - **Email:** Not public – call the office or use the practice website
 - **Specialties:** Endovenous RF/laser ablation, Varithena, phlebectomy, sclerotherapy
@@ -94,7 +94,7 @@ Dauphin, Cumberland, Lancaster and York counties (plus Lebanon/Adams sites that 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1600 6th Ave, Suite 116A, York, PA 17403
 - **Phone:** (410) 200-7415 (NPI)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Nancy L. Harthun, MD, FACS – Owner, Vascular Surgeon
 - **Email:** Not public – call the office or use the practice website
 - **Specialties:** Vein ablation, Varithena, PAD evaluation, open/endovascular surgery (hospital)
@@ -108,7 +108,7 @@ Dauphin, Cumberland, Lancaster and York counties (plus Lebanon/Adams sites that 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 629D Lowther Rd, Lewisberry, PA 17339 (HQ/office); QITA ASC-Harrisburg, LLC: 815 Sir Thomas Ct, Harrisburg, PA 17109
 - **Phone:** (717) 938-2765
-- **Website:** qita.com (not opened – from press release link)
+- **Website:** https://qita.com/
 - **Contact:** Dr. Elizabeth A. Bergey, MD – President (NPI authorized official); Benjamin Slater – Chief Product & Strategy Officer (QITA ASC NPI official)
 - **Email:** Not public – call the office or use the practice website
 - **Specialties:** Dialysis access (fistulagram/angioplasty), embolization, vascular & interventional radiology
@@ -122,7 +122,7 @@ Dauphin, Cumberland, Lancaster and York counties (plus Lebanon/Adams sites that 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 250 Fame Ave, Suite 204, Hanover, PA 17331; 2350 Freedom Way, Suite 253, York, PA 17402; also 121 Chambers Hill Dr, Chambersburg, PA
 - **Phone:** Hanover (717) 316-0900; York (717) 781-8420; central (844) 687-6334
-- **Website:** Not opened
+- **Website:** https://mvsdoctors.com/locations/hanover-pa/
 - **Contact:** Dr. Samer Saiedy, MD – Vascular Surgeon, group lead; Melissa Coster – Billing Manager (NPI official)
 - **Email:** Not public – call the office or use the practice website
 - **Specialties:** Vascular surgery, vein ablation, PAD, dialysis access
@@ -137,7 +137,7 @@ Dauphin, Cumberland, Lancaster and York counties (plus Lebanon/Adams sites that 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 20 S 36th St, Suite 101, Camp Hill, PA 17011 (mailing 43 Eastgate Dr, Suite 300, Carlisle, PA 17015)
 - **Phone:** (717) 884-6369
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Aditya C. Sharma, MD – Owner, Interventional Cardiologist
 - **Email:** Not public – call the office or use the practice website
 - **Specialties:** Interventional cardiology, vascular (per NPI taxonomy)
@@ -207,7 +207,7 @@ Dauphin, Cumberland, Lancaster and York counties (plus Lebanon/Adams sites that 
 - **Tier:** B – Independent ASC
 - **Address:** 1855 Powder Mill Rd, York, PA 17402 (ASC); Good Hope Surgery Center, Good Hope Rd, Enola/Mechanicsburg area (Cumberland County) – exact address verify
 - **Phone:** (717) 848-4800 (OSS main)
-- **Website:** osshealth.com (not opened)
+- **Website:** https://osshealth.com
 - **Contact:** Chad Rutter – President, OSS Orthopaedic Hospital LLC (NPI authorized official)
 - **Email:** Not public – call the office or use the practice website
 - **Specialties:** Orthopedics, spine
@@ -249,7 +249,7 @@ Dauphin, Cumberland, Lancaster and York counties (plus Lebanon/Adams sites that 
 - **Tier:** B – Independent ASC
 - **Address:** 10 Capital Dr, Suite 200, Harrisburg, PA 17110
 - **Phone:** (717) 233-3937 (alt. (717) 547-3850)
-- **Website:** vistauraeye.com (per PA DOH list)
+- **Website:** https://vistauraeye.com
 - **Contact:** Brett Ernst – Owner (NPI authorized official, 2013 record)
 - **Email:** Not public – call the office or use the practice website
 - **Specialties:** Ophthalmology, plastic surgery, podiatry (per directories)
@@ -347,7 +347,7 @@ Dauphin, Cumberland, Lancaster and York counties (plus Lebanon/Adams sites that 
 - **Tier:** B – Independent ASC
 - **Address:** 924 Red Rose Ct, Lancaster, PA 17601
 - **Phone:** (717) 689-7003
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Bethany Rommel – Treasurer (NPI authorized official)
 - **Email:** Not public – call the office or use the practice website
 - **Specialties:** Ophthalmology (per job postings)
@@ -376,7 +376,7 @@ Dauphin, Cumberland, Lancaster and York counties (plus Lebanon/Adams sites that 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 90 Good Dr, Suite 301, Lancaster, PA 17603
 - **Phone:** (888) 782-8346 (NPI); office (717) 394-5401
-- **Website:** physiciansveinclinics.com (not opened)
+- **Website:** https://physiciansveinclinics.com/location/pennsylvania/
 - **Contact:** Corporate (Physicians Vein Clinics, HQ Sioux Falls SD); physician Dr. Glenn Kline, DO
 - **Email:** Not public – corporate
 - **Specialties:** Vein ablation (high-volume VenaSeal)
@@ -466,7 +466,7 @@ Dauphin, Cumberland, Lancaster and York counties (plus Lebanon/Adams sites that 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Eyes of York Surgical Center, 1880 Kenneth Rd, Suite 2, York 17404; Pennsylvania Eye Surgery Center, 4100 Linglestown Rd, Harrisburg 17112
 - **Phone:** Eyes of York (717) 767-2001; PA Eye Surgery Center (717) 657-2020
-- **Website:** Not opened
+- **Website:** http://eyesofyork.com
 - **Contact:** Corporate (Vision Innovation Partners, backed by Centre Partners); Michael Pascetta – CFO (NPI official for both)
 - **Email:** Not public – corporate
 - **Specialties:** Cataract, ophthalmology

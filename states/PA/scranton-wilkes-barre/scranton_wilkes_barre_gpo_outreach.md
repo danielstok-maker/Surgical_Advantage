@@ -41,7 +41,7 @@ Lackawanna and Luzerne counties (Scranton, Wilkes-Barre, Hazleton, Kingston, Dun
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** ASC: 1327 Highway 315 Blvd, Suite 1, Wilkes-Barre, PA 18702; NEPA Vascular Institute: 1918 W Front St, Berwick, PA 18603 (Columbia Co.); Vascular & Vein Clinics of NEPA: 1789 N Keyser Ave, Scranton, PA 18508
 - **Phone:** ASC (570) 855-7002 (CMS/PA DOH; alt. NPI (570) 814-3926); NEPA Vascular (570) 616-8589; Scranton clinic (570) 231-4480 (alt. (570) 231-4489)
-- **Website:** isswb.com (per PA DOH list; not reachable from this session)
+- **Website:** https://www.isswb.com
 - **Contact:** Dr. John Guerriero, DO – vascular surgeon, owner (NPI official, NEPA Vascular Institute / NEPA Vascular LLC); Dr. Luis Nadal, MD – interventional radiologist, Medical Director (NPI official for ISSWB and the Scranton clinic); Dr. Anton Georgiev, DO – surgeon (Berwick/Wilkes-Barre, per newspaper ad)
 - **Email:** Not public – call the ASC or NEPA Vascular line
 - **Specialties:** Vascular and endovascular surgery, interventional radiology, vein ablation (Medtronic VenaSeal/ClosureFast-type ads), wound care
@@ -55,7 +55,7 @@ Lackawanna and Luzerne counties (Scranton, Wilkes-Barre, Hazleton, Kingston, Dun
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 200 S River St, Plains, PA 18705 (other listed offices: 545 N River St Ste 10, Wilkes-Barre; 4 E Main St, Nanticoke – verify)
 - **Phone:** (570) 821-1100
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Juan DeRojas, MD – vascular surgeon; Dr. Chester Yavorski, MD – vascular/general surgeon; Marie Thomas – Administrator (NPI official)
 - **Email:** Not public – call the office
 - **Specialties:** Vascular surgery (carotid, PAD, venous), wound care, general surgery
@@ -69,7 +69,7 @@ Lackawanna and Luzerne counties (Scranton, Wilkes-Barre, Hazleton, Kingston, Dun
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 667 N River St, Suite 201, Plains, PA 18705 (some listings say S River St); Dr. Briskie also at 142 Mundy St, Wilkes-Barre, PA 18702
 - **Phone:** (570) 823-1111; Dr. Briskie (570) 825-7700
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. John H. Ellis IV, MD – Physician Administrator (NPI official); physicians incl. Dr. David Dalessandro, Dr. Joseph Briskie, DO, Dr. Michael Rupp (interventional)
 - **Email:** Not public – call the office
 - **Specialties:** Interventional cardiology, electrophysiology, nuclear, echo, carotid and venous duplex
@@ -83,7 +83,7 @@ Lackawanna and Luzerne counties (Scranton, Wilkes-Barre, Hazleton, Kingston, Dun
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 401 N State St, Clarks Summit, PA 18411 (older NPI for Samir B Pancholy LLC: 286 Main St, Olyphant, PA 18447)
 - **Phone:** (570) 587-7817 (NPI; verify)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Samir Pancholy, MD – interventional cardiologist, owner; Dr. Haitham Abughnia, MD – cardiologist
 - **Email:** Not public – call the office
 - **Specialties:** Interventional cardiology (radial-access specialist), nuclear, echo, device follow-up
@@ -97,7 +97,7 @@ Lackawanna and Luzerne counties (Scranton, Wilkes-Barre, Hazleton, Kingston, Dun
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 2603 Stafford Ave, Scranton, PA 18505
 - **Phone:** (570) 558-5558 (NPI, may be dated)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Kevin H. Olsen, MD – owner (44+ years in practice per directory)
 - **Email:** Not public – call the office
 - **Specialties:** Cardiology, nuclear stress testing, echo; cath/PCI in hospital
@@ -125,7 +125,7 @@ Lackawanna and Luzerne counties (Scranton, Wilkes-Barre, Hazleton, Kingston, Dun
 - **Tier:** B – Independent ASC
 - **Address:** 11 Gallagher Dr, Plains, PA 18705
 - **Phone:** (570) 970-1030
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Administrator (not public); Robin Santasania – Billing Supervisor (NPI contact)
 - **Email:** Not public – call the center
 - **Specialties:** Pain management; listings also show orthopedic and hernia procedures
@@ -139,7 +139,7 @@ Lackawanna and Luzerne counties (Scranton, Wilkes-Barre, Hazleton, Kingston, Dun
 - **Tier:** B – Independent ASC
 - **Address:** 142 Mundy St, Wilkes-Barre, PA 18702
 - **Phone:** (570) 270-2013 (CMS/PA DOH); alt. NPI (570) 270-5712 / (570) 270-5700
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Amanda Ricca – CEO (NPI official)
 - **Email:** Not public – call the center
 - **Specialties:** Interventional pain
@@ -154,7 +154,7 @@ Lackawanna and Luzerne counties (Scranton, Wilkes-Barre, Hazleton, Kingston, Dun
 - **Tier:** B – Independent ASC
 - **Address:** 20 Montage Mountain Rd, Suite 1, Moosic, PA 18507 (practice HQ: 5 Morgan Hwy, Suite 4, Scranton, PA 18508)
 - **Phone:** (570) 344-3789 (ASC); practice (570) 344-3788
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Lisa Monahan-Gatto – CEO, Northeastern Rehabilitation Associates (NPI official); Renee Murphy – Administrator, ASC (NPI official)
 - **Email:** Not public – call the practice
 - **Specialties:** Interventional pain, physical medicine & rehabilitation
@@ -196,7 +196,7 @@ Lackawanna and Luzerne counties (Scranton, Wilkes-Barre, Hazleton, Kingston, Dun
 - **Tier:** B – Independent ASC
 - **Address:** 1062 N Church St, Hazleton, PA 18202
 - **Phone:** (570) 459-5102
-- **Website:** hazletonsc.com (per PA DOH list – the same site as Hazleton Surgery Center)
+- **Website:** https://hazletonsc.com
 - **Contact:** Dr. Nicholas J. Barna, MD – CEO (NPI official, record dated 2008)
 - **Email:** Not public – call the center
 - **Specialties:** Ophthalmology / plastics per directories (unconfirmed)
@@ -224,7 +224,7 @@ Lackawanna and Luzerne counties (Scranton, Wilkes-Barre, Hazleton, Kingston, Dun
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Scranton Endoscopy: 517 Ash St, Suite 1, Scranton, PA 18509; Surgical Specialty Center of NEPA: 190 Welles St, Forty Fort, PA 18704
 - **Phone:** Scranton Endoscopy (570) 969-0151 (alt. NPI (570) 969-6100); Surgical Specialty Center (570) 331-7615
-- **Website:** scrantonendoscopy.com; surgicalspecialtycenterofnepa.com
+- **Website:** https://scrantonendoscopy.com
 - **Contact:** Jeffrey Snodgrass – President (NPI official on both; he is AmSurg's President & CEO); corporate procurement
 - **Email:** Not public – AmSurg corporate
 - **Specialties:** Endoscopy; orthopedic, ENT, ophthalmic, dental
@@ -239,7 +239,7 @@ Lackawanna and Luzerne counties (Scranton, Wilkes-Barre, Hazleton, Kingston, Dun
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Hazleton Surgery Center: 50 Moisey Dr, Suite 100, Hazleton, PA 18202; Gateway Surgery Center: 494 Northampton St, Suite 2, Edwardsville, PA 18704 (CMS: 490 Northampton)
 - **Phone:** Hazleton (570) 501-6500; Gateway (570) 718-6692
-- **Website:** hazletonsc.com; gateway-asc.com
+- **Website:** https://hazletonsc.com
 - **Contact:** Jonathan Bailey – Officer / Medicare Authorized Official on both NPI records (CT phone); corporate procurement
 - **Email:** Not public – corporate
 - **Specialties:** Multi-specialty (Hazleton, 6 ORs); endoscopy/multi-specialty (Gateway, 2 ORs)
