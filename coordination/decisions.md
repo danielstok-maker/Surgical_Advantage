@@ -4,6 +4,8 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
 
+- **NJ websites cleanup merged.** All 95 placeholder rows fixed: 29 official URLs, 66 "None found"; all 123 NJ rows conform and build. No tiers changed. Possible tier changes left for a later NJ pass (open work): Endo Surgi Center of Old Bridge, Campus Eye Group ASC and Bergen-Passaic Cataract (on Virtua's locations page, likely B→C), Hamilton Endoscopy (on rwjbh.org), Franklin Surgical Center (2018 SCA tie), Teaneck GI & Endoscopy (Covenant), North Jersey Vein Laser Center (same address as CVR North Bergen), NASPAC (Penn Medicine?).
+
 - **PA websites backfill merged; all 141 PA rows have a website (41 "None found").** Varis Vein Institute address and phone updated (Hermitage). CT and PA are now fully clean. A check across all states found ~490 rows in NY (114), NJ (95) and FL (~285) holding placeholders such as "Not confirmed" or "Not found" instead of a URL or "None found"; the earlier NY pass only filled empty fields. Cleanup runs next, one state at a time: NJ, NY, FL.
 
 - **CT websites backfill merged; CT now 95 (A 17 · B 24 · C 54).** 53 empty rows filled and 25 rule-breaking values replaced; 11 "None found". CT Eye Surgery Center South (Milford) moved B→C under AmSurg. Left for a later CT pass (open work): drop Orthopaedic & Neurosurgery Center of Greenwich (LLC dissolved 2018; the ASC is Greenwich Hospital's), check whether Avon Cardiology's Dr. Sagiv is now Trinity Health-employed, check K&H Medical Cromwell (no Cromwell office on USA Vein Clinics' pages) and Modern Vein Care of CT (likely a new local practice, not USA Clinics; phone check).
