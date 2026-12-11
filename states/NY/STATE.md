@@ -168,3 +168,14 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - **Metro Vein Centers**: Buffalo, 6245 Sheridan Dr — first upstate Metro Vein site; add NY: Buffalo. No USA Clinics, CVR, VIP, Azura or RadNet sites in Buffalo.
 - Millard Fillmore Surgery Center (Kaleida) closed 2025-10-01 but still active in CMS; left out.
 
+
+**From websites backfill (2026-12-11)**:
+- `website` filled for all 53 rows that lacked it (Bronx 14, Buffalo 18, Rochester 7, Syracuse 14); no other NY area was missing it. 39 got a URL, 14 are "None found" (Bronx 8, Buffalo 3, Syracuse 3). All 11 NY areas with prospects.json rebuild cleanly.
+- Page fetching is blocked in this environment, so URLs were taken only from official-domain search results (or, for Center for Ambulatory Surgery, the site listed on the NYS DOH ambulatory surgery list). No directory links, no guessed domains.
+- Rows changed (each explained in its notes):
+  - Bronx #13 Eye Surgery Center of NY (Mark Fromer LLC) → status Closed: Fromer Eye Centers stopped operating 2025-09-19 (fromereye.com). Verify with NYS DOH.
+  - Buffalo #17 Sterling Surgical Center (Catholic Health) → status Closed: closure announced May 2026, cases moving to Amherst/Cheektowaga/Lockport; needs DOH approval.
+  - Rochester #12 Finger Lakes Gastroenterology → address now 1150 State Route 5 & 20, Geneva (moved 2023, per flhealth.org).
+  - Syracuse #3 Specialists' One-Day Surgery Center (SOS) → address now 5801 East Taft Rd, North Syracuse (per sosbones.com). CMS/NPI still show 190 Intrepid Lane.
+  - Syracuse #6 Syracuse Endoscopy Associates → address now 5000 Campuswood Dr, East Syracuse (Irving Ave office closed July 2024).
+- For chains.md: Intrepid Lane ASC (Syracuse #4) is 72% AMP ASC Holdings, LLC per the 2021 NYS PHHPC exhibit (confirms the "A.M.P. of NY" link). Griffiss Surgery Center (Syracuse #13) site is co-branded with Rome Health. ASC of Niagara (Buffalo #12) is Fichte, Endl & Elmer Eye Care's center; it is not Catholic Health's "Niagara Ambulatory Surgery Center" (Lockport).
