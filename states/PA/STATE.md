@@ -93,7 +93,7 @@ Doubtful: Pine Grove ASC (Russell) closed Dec 2024, left out; Saint Vincent's tw
 ## Handoff to main
 _Items for the main chat: new chains (name + parent company + areas), questions, decisions needed. The main chat clears them after `/sync-main`._
 
-> Handled by main on 2026-12-11: everything below, through Erie (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
+> Handled by main on 2026-12-11: everything below, through the final verification pass (PA complete) (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
 
 **Philadelphia & suburbs (done 2026-12-11)**: Handled by main on 2026-12-11 (chains logged; McGuckin network stays tier A in Philadelphia, see decisions.md; apps.health.pa.gov now allowed).
 - Logged chains, PA sites (all tier C): **Azura** NE Phila (7959 Bustleton Ave), S Phila, Langhorne, Elkins Park ASC (managed); **USA Clinics Group** 8352 Bustleton Ave (possibly 2 S Broad St entities); **CVR** Bensalem, Horsham, King of Prussia, Wayne; **Surgery Partners** ReVaMP Heart & Vascular (510 N Broad St), MUVE West Chester and Chadds Ford (inferred from shared NPI official); **USPI** Grant Surgicenter, Premier at Exton. Not found: Metro Vein, VIP Medical Group, AmSurg.
