@@ -321,8 +321,8 @@
       "address": "50 George Karl Blvd, Suite 200, Williamsville (Amherst), NY 14221",
       "phone": "(716) 218-1000",
       "contact": "Michael Cournyea – CEO (NPI authorized official); Dr. Elad Levy, MD – neurosurgeon owner quoted by Becker's",
-      "notes": "Owned by UBNS-affiliated neurosurgeons (UBNS is the neurosurgery group within UBMD). CMS: 6 ORs, certified 2022-07, AAAHC per accreditation code. Becker's reported the owners proposed selling 60% to Ambulatory Partner Holdings LLC (former UnitedHealth subsidiary) for $54M; if it closes, move to tier C.",
-      "chain": "Ambulatory Partner Holdings LLC (proposed majority buyer)",
+      "notes": "Owned by UBNS-affiliated neurosurgeons (UBNS is the neurosurgery group within UBMD). CMS: 6 ORs, certified 2022-07, AAAHC per accreditation code. Becker's reported the owners proposed selling 60% to Ambulatory Partner Holdings LLC (former UnitedHealth subsidiary) for $54M; if it closes, move to tier C. Chain detail: Ambulatory Partner Holdings LLC (proposed majority buyer).",
+      "chain": "Ambulatory Partner Holdings",
       "sources": [
         "CMS POS ASC file, Oct 2026 processing (data.cms.gov) (CCN 33C0001207)",
         "npiregistry.cms.hhs.gov (NPI 1922676667)",
@@ -402,7 +402,7 @@
       "phone": "(716) 817-0450",
       "contact": "Ronald Mornelli – CEO (NPI authorized official); corporate, Kaleida Health",
       "notes": "Opened Oct 2024; JV of Kaleida Health, UBMD Physicians' Group and physician owners. Not yet in the Oct 2026 CMS POS ASC file: verify Medicare certification.",
-      "chain": "Kaleida Health / UBMD",
+      "chain": "Kaleida Health",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1073384855)",
         "ormanager.com/briefs/new-smart-asc-opens-to-advance-outpatient-care-in-western-new-york",
@@ -441,8 +441,8 @@
       "phone": "(716) 929-9484 (IR/vein line); main (716) 631-2500",
       "website": "windsongwny.com",
       "contact": "Corporate, US Radiology Specialists; Dr. Janet Sung – President, Windsong Radiology Group PC (NPI authorized official)",
-      "notes": "New chain: US Radiology Specialists (Welsh, Carson, Anderson & Stowe) bought the owners' interests in Dec 2020 (owners kept stock in the parent). $1.2M office IR suite at the main campus. US Radiology may now trade as Lumexa Imaging: verify.",
-      "chain": "US Radiology Specialists (Welsh Carson)",
+      "notes": "New chain: US Radiology Specialists (Welsh, Carson, Anderson & Stowe) bought the owners' interests in Dec 2020 (owners kept stock in the parent). $1.2M office IR suite at the main campus. US Radiology may now trade as Lumexa Imaging: verify. Chain detail: US Radiology Specialists (Welsh Carson).",
+      "chain": "US Radiology Specialists / Windsong",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1821048562)",
         "prnewswire.com/news-releases/us-radiology-enters-new-york-state-in-partnership-with-windsong-radiology-grows-national-physician-practice-301182089.html",

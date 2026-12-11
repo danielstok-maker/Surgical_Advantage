@@ -150,8 +150,8 @@
       "website": "None found",
       "contact": "Anthony DeGradi – Managing Partner (NPI authorized official)",
       "email": "Not public – call the office",
-      "notes": "Opened 2015 (NYS operator Bronx SC, LLC). A news item says Ambulatory Surgical Centers of America (ASCOA) administers it, with a Sinai hospital as clinical partner. If a hospital holds equity it should move to tier C: verify ownership.",
-      "chain": "ASCOA – Ambulatory Surgical Centers of America (management, per news item – verify); hospital clinical partner (Mount Sinai per news item – verify)",
+      "notes": "Opened 2015 (NYS operator Bronx SC, LLC). A news item says Ambulatory Surgical Centers of America (ASCOA) administers it, with a Sinai hospital as clinical partner. If a hospital holds equity it should move to tier C: verify ownership. Chain detail: ASCOA – Ambulatory Surgical Centers of America (management, per news item – verify); hospital clinical partner (Mount Sinai per news item – verify).",
+      "chain": "ASCOA",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1720407273; NPI updated 2026-12-10)",
@@ -361,8 +361,8 @@
       "website": "https://midbronxendo.com/",
       "contact": "Celine Vasquez – Administrator (NPI authorized official); Dr. Prospere Remy, MD – Medical Director (Becker's)",
       "email": "Not public – call the office",
-      "notes": "JV of BronxCare (Bronx-Lebanon Hospital), Morris Heights Health Center and 8 GI physicians. Physicians Endoscopy / PE GI Solutions manages it. Hospital JV, so tier C; PE GI Solutions is the corporate pitch.",
-      "chain": "BronxCare Health System (JV) + PE GI Solutions / Physicians Endoscopy (manager)",
+      "notes": "JV of BronxCare (Bronx-Lebanon Hospital), Morris Heights Health Center and 8 GI physicians. Physicians Endoscopy / PE GI Solutions manages it. Hospital JV, so tier C; PE GI Solutions is the corporate pitch. Chain detail: BronxCare Health System (JV) + PE GI Solutions / Physicians Endoscopy (manager).",
+      "chain": "BronxCare; PE GI Solutions / Physicians Endoscopy",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1023551413)",
@@ -440,7 +440,7 @@
       "contact": "Corporate supply chain (CVR, HQ Maryland)",
       "email": "Not public – corporate",
       "notes": "Chain already logged. Note for chains.md: CVR does have Bronx sites (there is none in Queens). A Highbridge page also exists, and an old 1245 Edward L Grant Hwy listing is marked closed.",
-      "chain": "Center for Vein Restoration",
+      "chain": "Center for Vein Restoration (CVR)",
       "status": "Not contacted",
       "sources": [
         "centerforvein.com/our-clinics/locations/bronx-new-york (search snippet; site blocked)",
@@ -479,8 +479,8 @@
       "website": "advanced-access.squarespace.com",
       "contact": "Dr. Zaher Hamadeh, MD – director (NYS Wadsworth lab record); Robert Lynn – shareholder (NPI); Deborah Helmer – manager (Bronx Endovascular Center NPI)",
       "email": "info@aamcaccess.com (published on practice website, seen in search snippet – verify)",
-      "notes": "The practice's own site says RMS Lifeline Inc. (Lifeline Vascular Access) manages it, so it is tier C. The NPI for 'Bronx Endovascular Center LLC' (nephrology + IR) at the same suite was issued in April 2026: possibly a new office lab or ASC entity. New chain for chains.md. Lifeline's parent is unclear: its press releases are on DaVita's newsroom.",
-      "chain": "RMS Lifeline Inc. / Lifeline Vascular Access (manager; parent unconfirmed – DaVita-linked)",
+      "notes": "The practice's own site says RMS Lifeline Inc. (Lifeline Vascular Access) manages it, so it is tier C. The NPI for 'Bronx Endovascular Center LLC' (nephrology + IR) at the same suite was issued in April 2026: possibly a new office lab or ASC entity. New chain for chains.md. Lifeline's parent is unclear: its press releases are on DaVita's newsroom. Chain detail: RMS Lifeline Inc. / Lifeline Vascular Access (manager; parent unconfirmed – DaVita-linked).",
+      "chain": "RMS Lifeline / Lifeline Vascular Access",
       "status": "Not contacted",
       "sources": [
         "advanced-access.squarespace.com (practice site: managed by RMS Lifeline Inc., Joint Commission)",

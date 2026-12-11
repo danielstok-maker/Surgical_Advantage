@@ -148,8 +148,8 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Contact:** Anthony DeGradi – Managing Partner (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Multi-specialty same-day surgery
-- **Chain:** ASCOA – Ambulatory Surgical Centers of America (management, per news item – verify); hospital clinical partner (Mount Sinai per news item – verify)
-- **Notes:** Opened 2015 (NYS operator Bronx SC, LLC). A news item says Ambulatory Surgical Centers of America (ASCOA) administers it, with a Sinai hospital as clinical partner. If a hospital holds equity it should move to tier C: verify ownership.
+- **Chain:** ASCOA
+- **Notes:** Opened 2015 (NYS operator Bronx SC, LLC). A news item says Ambulatory Surgical Centers of America (ASCOA) administers it, with a Sinai hospital as clinical partner. If a hospital holds equity it should move to tier C: verify ownership. Chain detail: ASCOA – Ambulatory Surgical Centers of America (management, per news item – verify); hospital clinical partner (Mount Sinai per news item – verify).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1720407273; NPI updated 2026-12-10); data.cms.gov POS iQIES Q3 2026 file (CCN 33C0001148, 4 ORs); data.cms.gov ASC Quality Measures – Facility (4jcv-atw7); norwoodnews.org (Webster Avenue surgery center opening; ASCOA to administer, 'Sinai' clinical partner); carelistings.com (Empire State Ambulatory Surgery Center)
 
 ---
@@ -289,8 +289,8 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Contact:** Celine Vasquez – Administrator (NPI authorized official); Dr. Prospere Remy, MD – Medical Director (Becker's)
 - **Email:** Not public – call the office
 - **Specialties:** Gastroenterology
-- **Chain:** BronxCare Health System (JV) + PE GI Solutions / Physicians Endoscopy (manager)
-- **Notes:** JV of BronxCare (Bronx-Lebanon Hospital), Morris Heights Health Center and 8 GI physicians. Physicians Endoscopy / PE GI Solutions manages it. Hospital JV, so tier C; PE GI Solutions is the corporate pitch.
+- **Chain:** BronxCare; PE GI Solutions / Physicians Endoscopy
+- **Notes:** JV of BronxCare (Bronx-Lebanon Hospital), Morris Heights Health Center and 8 GI physicians. Physicians Endoscopy / PE GI Solutions manages it. Hospital JV, so tier C; PE GI Solutions is the corporate pitch. Chain detail: BronxCare Health System (JV) + PE GI Solutions / Physicians Endoscopy (manager).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1023551413); data.cms.gov POS iQIES Q3 2026 file (CCN 33C0001168, 2017); data.cms.gov ASC Quality Measures – Facility (4jcv-atw7); beckersasc.com (Mid-Bronx Endoscopy Center officially opens after lengthy CON process); turquoise.health (affiliation: PE GI Solutions); prnewswire.com (Mid-Bronx Endoscopy Center commencement of operations)
 
 ---
@@ -349,7 +349,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Contact:** Corporate supply chain (CVR, HQ Maryland)
 - **Email:** Not public – corporate
 - **Specialties:** Vein treatment
-- **Chain:** Center for Vein Restoration
+- **Chain:** Center for Vein Restoration (CVR)
 - **Notes:** Chain already logged. Note for chains.md: CVR does have Bronx sites (there is none in Queens). A Highbridge page also exists, and an old 1245 Edward L Grant Hwy listing is marked closed.
 - **Sources:** centerforvein.com/our-clinics/locations/bronx-new-york (search snippet; site blocked); centerforvein.com/our-clinics/locations/bronx-new-york-1; centerforvein.com/locations/bronx-highbridge/; doctor.webmd.com (Center for Vein Restoration)
 
@@ -379,8 +379,8 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Contact:** Dr. Zaher Hamadeh, MD – director (NYS Wadsworth lab record); Robert Lynn – shareholder (NPI); Deborah Helmer – manager (Bronx Endovascular Center NPI)
 - **Email:** info@aamcaccess.com (published on practice website, seen in search snippet – verify)
 - **Specialties:** Dialysis access, ultrasound flow studies, PAD
-- **Chain:** RMS Lifeline Inc. / Lifeline Vascular Access (manager; parent unconfirmed – DaVita-linked)
-- **Notes:** The practice's own site says RMS Lifeline Inc. (Lifeline Vascular Access) manages it, so it is tier C. The NPI for 'Bronx Endovascular Center LLC' (nephrology + IR) at the same suite was issued in April 2026: possibly a new office lab or ASC entity. New chain for chains.md. Lifeline's parent is unclear: its press releases are on DaVita's newsroom.
+- **Chain:** RMS Lifeline / Lifeline Vascular Access
+- **Notes:** The practice's own site says RMS Lifeline Inc. (Lifeline Vascular Access) manages it, so it is tier C. The NPI for 'Bronx Endovascular Center LLC' (nephrology + IR) at the same suite was issued in April 2026: possibly a new office lab or ASC entity. New chain for chains.md. Lifeline's parent is unclear: its press releases are on DaVita's newsroom. Chain detail: RMS Lifeline Inc. / Lifeline Vascular Access (manager; parent unconfirmed – DaVita-linked).
 - **Sources:** advanced-access.squarespace.com (practice site: managed by RMS Lifeline Inc., Joint Commission); npiregistry.cms.hhs.gov (Advanced Access Medical Care 1689014987; Bronx Endovascular Center LLC 1740124411, issued 2026-04-15); wadsworth.org/node/559689 (Bronx Endovascular, Zaher Hamadeh MD); mapquest.com (Zaher Hamadeh, MD)
 
 ---

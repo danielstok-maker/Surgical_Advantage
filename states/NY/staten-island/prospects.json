@@ -27,21 +27,22 @@
     {
       "tier": "A",
       "facility": "Christos D. Dossa, MD (vascular surgery office)",
-      "type": "Vascular & endovascular surgeon office – office-procedure capability unconfirmed",
+      "type": "Vascular & endovascular surgeon office (office vein ablation and dialysis-access angioplasty confirmed by 2024 Medicare billing)",
       "specialties": "Vascular and endovascular surgery, venous disease, limb ischemia",
-      "address": "1101 Victory Blvd, Staten Island, NY 10301 (NPI); alt. 2460 Hylan Blvd, Staten Island, NY 10306 (other directories)",
+      "address": "1101 Victory Blvd, Staten Island, NY 10301",
       "phone": "(718) 667-7927",
       "website": "None found",
       "contact": "Dr. Christos D. Dossa, MD, FACS – Vascular & Endovascular Surgeon",
       "email": "Not public – call the office",
-      "notes": "Directories tie him to SIUH (Northwell). Verify that he runs an independent practice and is not Northwell-employed; if employed, drop him. No organization NPI found. The NPI registry gives 2460 Hylan Blvd as the current practice address – verify which office is current.",
+      "notes": "Address settled 2026-12-11: the NPI (updated 2025-06) and 2024 Medicare billing both give 1101 Victory Blvd; 2460 Hylan Blvd appears only in third-party directories (earlier note that the NPI says Hylan Blvd was wrong). 2024 office-setting billing: dialysis-circuit angioplasty (36902, 27), vein ablation (36475) and sclerotherapy (36471), ~1,000 vascular duplex studies – a real office lab. Office (non-facility) billing points to a private practice, but directories tie him to SIUH (Northwell) – confirm he is not Northwell-employed before pitching. No organization NPI found.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1205815727, updated 2025-06-17)",
         "medifind.com/doctors/christos-dossa/10558313",
         "vitals.com/doctors/christos-dossa-3h66ec",
-        "npifinder.com/1205815727/christos-dean-dossa"
+        "npifinder.com/1205815727/christos-dean-dossa",
+        "data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1205815727"
       ]
     },
     {
@@ -92,8 +93,8 @@
       "website": "statenislandgsc.com",
       "contact": "Dr. Alexander Brun, MD – Gastroenterologist, Vice President (NPI authorized official)",
       "email": "Not public – use website / call",
-      "notes": "Affiliated with Triborough GI PLLC, a GI group with Brooklyn, SI and Bronx offices; anesthesia staff listed under Triborough GI at this address. CMS participation 2025-11-26. No management company found; verify ownership. Triborough GI is on no other list as a row (Bronx list mentions its office suite only).",
-      "chain": "Triborough GI PLLC (physician group)",
+      "notes": "Affiliated with Triborough GI PLLC, a GI group with Brooklyn, SI and Bronx offices; anesthesia staff listed under Triborough GI at this address. CMS participation 2025-11-26. No management company found; verify ownership. Triborough GI is on no other list as a row (Bronx list mentions its office suite only). Chain detail: Triborough GI PLLC (physician group).",
+      "chain": "Triborough GI PLLC",
       "status": "Not contacted",
       "sources": [
         "data.cms.gov Provider of Services file (CCN 33C0001228) – accreditor AAAASF per CMS POS (acrdtn_type_cd 4)",

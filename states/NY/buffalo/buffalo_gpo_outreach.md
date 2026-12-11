@@ -260,8 +260,8 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Contact:** Michael Cournyea – CEO (NPI authorized official); Dr. Elad Levy, MD – neurosurgeon owner quoted by Becker's
 - **Email:** Not public – call the office
 - **Specialties:** Spine fusion, disc surgery, compression fractures, movement disorders, pain procedures
-- **Chain:** Ambulatory Partner Holdings LLC (proposed majority buyer)
-- **Notes:** Owned by UBNS-affiliated neurosurgeons (UBNS is the neurosurgery group within UBMD). CMS: 6 ORs, certified 2022-07, AAAHC per accreditation code. Becker's reported the owners proposed selling 60% to Ambulatory Partner Holdings LLC (former UnitedHealth subsidiary) for $54M; if it closes, move to tier C.
+- **Chain:** Ambulatory Partner Holdings
+- **Notes:** Owned by UBNS-affiliated neurosurgeons (UBNS is the neurosurgery group within UBMD). CMS: 6 ORs, certified 2022-07, AAAHC per accreditation code. Becker's reported the owners proposed selling 60% to Ambulatory Partner Holdings LLC (former UnitedHealth subsidiary) for $54M; if it closes, move to tier C. Chain detail: Ambulatory Partner Holdings LLC (proposed majority buyer).
 - **Sources:** CMS POS ASC file, Oct 2026 processing (data.cms.gov) (CCN 33C0001207); npiregistry.cms.hhs.gov (NPI 1922676667); beckersasc.com/asc-transactions-and-valuation-issues/surgeon-owners-propose-54m-sale-of-majority-stake-in-asc/; beckersasc.com/new-asc-development/17m-new-york-asc-is-region-s-first-for-neurosurgery/; wgrz.com/article/news/local/atlas-surgery-center-to-open-as-regions-first-outpatient-neurosurgery-center-buffalo-business-first/71-e32b75d3-421b-4c92-8786-2a258c1e591a (search snippet)
 
 ---
@@ -320,7 +320,7 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Contact:** Ronald Mornelli – CEO (NPI authorized official); corporate, Kaleida Health
 - **Email:** Not public – call the office
 - **Specialties:** Orthopedics, general surgery, GI endoscopy
-- **Chain:** Kaleida Health / UBMD
+- **Chain:** Kaleida Health
 - **Notes:** Opened Oct 2024; JV of Kaleida Health, UBMD Physicians' Group and physician owners. Not yet in the Oct 2026 CMS POS ASC file: verify Medicare certification.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1073384855); ormanager.com/briefs/new-smart-asc-opens-to-advance-outpatient-care-in-western-new-york; beckersasc.com/new-asc-development/states-largest-asc-opening-in-new-york/
 
@@ -350,8 +350,8 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Contact:** Corporate, US Radiology Specialists; Dr. Janet Sung – President, Windsong Radiology Group PC (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Uterine fibroid embolization, pelvic congestion, varicose veins (RFA, VenaSeal, microphlebectomy, sclerotherapy)
-- **Chain:** US Radiology Specialists (Welsh Carson)
-- **Notes:** New chain: US Radiology Specialists (Welsh, Carson, Anderson & Stowe) bought the owners' interests in Dec 2020 (owners kept stock in the parent). $1.2M office IR suite at the main campus. US Radiology may now trade as Lumexa Imaging: verify.
+- **Chain:** US Radiology Specialists / Windsong
+- **Notes:** New chain: US Radiology Specialists (Welsh, Carson, Anderson & Stowe) bought the owners' interests in Dec 2020 (owners kept stock in the parent). $1.2M office IR suite at the main campus. US Radiology may now trade as Lumexa Imaging: verify. Chain detail: US Radiology Specialists (Welsh Carson).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1821048562); prnewswire.com/news-releases/us-radiology-enters-new-york-state-in-partnership-with-windsong-radiology-grows-national-physician-practice-301182089.html; radiologybusiness.com/topics/healthcare-management/leadership/us-radiology-specialists-expands-new-york-state-imaging; windsongwny.com/?p=2099 (search snippet)
 
 ---

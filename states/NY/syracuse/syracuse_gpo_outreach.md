@@ -43,8 +43,8 @@ Counties covered: Onondaga (core), Oneida (Utica/Rome/Westmoreland), Cortland, M
 - **Contact:** Angelo DeRosalia – CEO (NPI authorized official); Dr. Shelby A. Holland, DO and Dr. Daniel Alvarez Valero, MD – interventional radiologists at the IR Center
 - **Email:** Not public – call main line or use website contact form
 - **Specialties:** Prostate artery embolization (PAE); selective pelvic and leg arteriography; embolization; urology (9 CNY offices)
-- **Chain:** U.S. Urology Partners (affiliate; PE-backed platform) – collaboration with Prostate Centers USA
-- **Notes:** Best device lead in the area. 2024 Medicare office (POS O) billing for Dr. Holland: 36247 x185, 36248 x314, 37242 x69, 37243 x88, 75726 x96, 75774 x409. This is a busy office embolization suite that uses microcatheters, embolics, wires/sheaths and contrast. IR Center opened 2024 with Prostate Centers USA. AMP is an affiliate of U.S. Urology Partners (PE-backed urology platform). Per the targets rule, the physician group keeps tier A with the platform in 'chain'. Other AMP offices (from NPI): Liverpool (5100 W Taft Rd; 8100 Oswego Rd), Camillus (5700 W Genesee St), Fayetteville, N. Syracuse, Fulton, Oneida, Rome, New Hartford, Auburn, Cortland. AMP also appears to run the Intrepid Lane Endoscopy and Surgery Center (tier B row, its CMO is AMP urologist Dr. Elan Salzhauer): pitch them together. The website showed a phone/power-outage notice when searched, so verify the number.
+- **Chain:** U.S. Urology Partners
+- **Notes:** Best device lead in the area. 2024 Medicare office (POS O) billing for Dr. Holland: 36247 x185, 36248 x314, 37242 x69, 37243 x88, 75726 x96, 75774 x409. This is a busy office embolization suite that uses microcatheters, embolics, wires/sheaths and contrast. IR Center opened 2024 with Prostate Centers USA. AMP is an affiliate of U.S. Urology Partners (PE-backed urology platform). Per the targets rule, the physician group keeps tier A with the platform in 'chain'. Other AMP offices (from NPI): Liverpool (5100 W Taft Rd; 8100 Oswego Rd), Camillus (5700 W Genesee St), Fayetteville, N. Syracuse, Fulton, Oneida, Rome, New Hartford, Auburn, Cortland. AMP also appears to run the Intrepid Lane Endoscopy and Surgery Center (tier B row, its CMO is AMP urologist Dr. Elan Salzhauer): pitch them together. The website showed a phone/power-outage notice when searched, so verify the number. Chain detail: U.S. Urology Partners (affiliate; PE-backed platform) – collaboration with Prostate Centers USA.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1467659060 and 1053586560 AMP of NY at 1226 E Water St; NPI 1558896126 Dr. Shelby Holland; NPI 1649791575 Dr. Daniel Alvarez Valero); data.cms.gov Medicare Physician & Other Practitioners by Provider and Service 2024 (NPI 1558896126, POS O); ampofny.com/ir-centers-at-amp/ (search snippet); ampofny.com/associated-medical-professionals-of-ny-revolutionizes-mens-health-care-with-groundbreaking-new-ir-center-and-bph-treatment-initiative/ (search snippet); businesswire.com/news/home/20240305227840/en/ (U.S. Urology Partners affiliation; search snippet)
 
 ---
@@ -58,8 +58,8 @@ Counties covered: Onondaga (core), Oneida (Utica/Rome/Westmoreland), Cortland, M
 - **Contact:** Dr. Syed N. Zaman, MD – President (NPI authorized official); Dr. J. Timothy Riley, MD – vascular surgeon (office vein ablation); also Dr. Lawrence Semel, Dr. Muhammad Khan, Dr. Stuart Blackwood
 - **Email:** Not public – call office
 - **Specialties:** Endovenous vein ablation (radiofrequency 36475-type and 36473/36482), sclerotherapy, venous duplex; arterial and dialysis-access surgery done at the hospital
-- **Chain:** St. Joseph's Health (Trinity Health) – strategic alliance since 2016; possible employment, verify
-- **Notes:** OWNERSHIP – VERIFY BEFORE PITCHING. 2024 Medicare office (POS O) billing, Dr. Riley: 36482 x58, 36473 x34, 36465 x105, 36470 x22, all in-office (no facility billing), so he runs his own office vein procedures. 2016: the group merged with Cardiac Surgery Associates into 'Vascular, Cardiac and Thoracic Surgeons of CNY, PLLC', described as independent with a strategic alliance with St. Joseph's. But directories now list the doctors under 'St Joseph's Medical PC' at the same suite, and St. Joseph's press releases describe later vascular surgeons as joining St. Joseph's Health. If the group is now employed by St. Joseph's (Trinity Health), drop it or move it to tier C. If so, Dr. Riley's vein work may still be pitchable on its own. Riley's NPI was last updated 2007: confirm he is still active.
+- **Chain:** Trinity Health
+- **Notes:** OWNERSHIP – VERIFY BEFORE PITCHING. 2024 Medicare office (POS O) billing, Dr. Riley: 36482 x58, 36473 x34, 36465 x105, 36470 x22, all in-office (no facility billing), so he runs his own office vein procedures. 2016: the group merged with Cardiac Surgery Associates into 'Vascular, Cardiac and Thoracic Surgeons of CNY, PLLC', described as independent with a strategic alliance with St. Joseph's. But directories now list the doctors under 'St Joseph's Medical PC' at the same suite, and St. Joseph's press releases describe later vascular surgeons as joining St. Joseph's Health. If the group is now employed by St. Joseph's (Trinity Health), drop it or move it to tier C. If so, Dr. Riley's vein work may still be pitchable on its own. Riley's NPI was last updated 2007: confirm he is still active. Chain detail: St. Joseph's Health (Trinity Health) – strategic alliance since 2016; possible employment, verify.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1669547915 Vascular Surgeons of CNY PLLC; NPI 1609076629 Dr. J. Riley; NPI 1053490045 Dr. Zaman; NPI 1861561953 Dr. Semel; NPI 1659530343 Dr. Khan); data.cms.gov Medicare Physician & Other Practitioners by Provider and Service 2024 and 2023 (NPI 1609076629, POS O); sjhsyr.org/newsroom/press-releases/introducing-vascular-cardiac-and-thoracic-surgeons-cny; sjhsyr.org/provider/lawrence-semel-md-vascular-surgery; medifind.com/doctors/muhammad-a-khan/7478305 (lists St Josephs Medical PC); care.healthline.com/find-care/provider/dr-muhammad-khan-1659530343
 
 ---
@@ -87,8 +87,8 @@ Counties covered: Onondaga (core), Oneida (Utica/Rome/Westmoreland), Cortland, M
 - **Contact:** Dr. Todd Battaglia – President, Syracuse Orthopedic Specialists PLLC (NPI authorized official); Alan Lemley – President, Specialists One-Day Surgery LLC (NPI, older 5801 E Taft Rd entity)
 - **Email:** Not public – call main line
 - **Specialties:** Orthopedics incl. outpatient joint replacement, spine, sports medicine, hand; pain
-- **Chain:** St. Joseph's Health (Trinity Health) – 25% minority owner
-- **Notes:** Largest independent ortho ASC in the area. CMS: certified 2018-01-10, AAAHC per CMS accreditor code 3. PHHPC project 221280-E (approved Feb 2023): ASC Holdings sells 25% to St. Joseph's Hospital Health Center. Owners become SOS ASC Holdings, LLC (physicians, ~75%) and St. Joseph's (25%), so it stays tier B (physician majority). SOS has ~25 physicians across Syracuse, Liverpool, Fayetteville, Camillus, Cicero, Baldwinsville and N. Syracuse. Its older pain-only ASC at 5801 E Taft Rd (CCN 33C0001182) was left out. WEBSITE CHECK 2026-12-11: address changed from 190 Intrepid Lane – SOS's own site puts the One-Day Surgery Center at 5801 East Taft Rd (opened April 2019); the Intrepid Lane building now houses Intrepid Lane ASC (separate row). CMS/NPI still show Intrepid Lane – verify.
+- **Chain:** Trinity Health
+- **Notes:** Largest independent ortho ASC in the area. CMS: certified 2018-01-10, AAAHC per CMS accreditor code 3. PHHPC project 221280-E (approved Feb 2023): ASC Holdings sells 25% to St. Joseph's Hospital Health Center. Owners become SOS ASC Holdings, LLC (physicians, ~75%) and St. Joseph's (25%), so it stays tier B (physician majority). SOS has ~25 physicians across Syracuse, Liverpool, Fayetteville, Camillus, Cicero, Baldwinsville and N. Syracuse. Its older pain-only ASC at 5801 E Taft Rd (CCN 33C0001182) was left out. WEBSITE CHECK 2026-12-11: address changed from 190 Intrepid Lane – SOS's own site puts the One-Day Surgery Center at 5801 East Taft Rd (opened April 2019); the Intrepid Lane building now houses Intrepid Lane ASC (separate row). CMS/NPI still show Intrepid Lane – verify. Chain detail: St. Joseph's Health (Trinity Health) – 25% minority owner.
 - **Sources:** CMS POS iQIES file Q3 2026 (CCN 33C0001063); npiregistry.cms.hhs.gov (NPI 1194734632 SOS PC at 190 Intrepid Ln; NPI 1669410379 SOS PLLC; NPI 1639261365 Specialists One-Day Surgery LLC); health.ny.gov PHHPC 2023-01-26 revised_221280e.pdf (search snippet); beckersasc.com/new-asc-development/syracuse-orthopedic-specialists-opens-8-or-asc-fit-for-joint-replacements-5-insights/; opengovny.com/health-facility/10265; sosbones.com (locations; SOS announces opening of the new Specialists' One-Day Surgery Center)
 
 ---
@@ -102,8 +102,8 @@ Counties covered: Onondaga (core), Oneida (Utica/Rome/Westmoreland), Cortland, M
 - **Contact:** Dr. Elan W. Salzhauer, MD – CMO (NPI authorized official), urologist with AMP of NY
 - **Email:** Not public – call main line
 - **Specialties:** Endoscopy (CMS flag); likely urologic endoscopy/cystoscopy (CMO is an AMP urologist) – verify case mix
-- **Chain:** Possibly A.M.P. of NY / U.S. Urology Partners – verify
-- **Notes:** Opened 2022-10-04 (NYS), certified 2022-12-15. The CMO being an AMP of NY urologist points to AMP (U.S. Urology Partners affiliate) as owner or anchor. It sits in the same building as the SOS ASC, so SOS may also be involved. Owner not confirmed. Pitch with the AMP IR Center (tier A). NYS PHHPC 2021 exhibit lists AMP ASC Holdings, LLC as 72% member.
+- **Chain:** AMP ASC Holdings
+- **Notes:** Opened 2022-10-04 (NYS), certified 2022-12-15. The CMO being an AMP of NY urologist points to AMP (U.S. Urology Partners affiliate) as owner or anchor. It sits in the same building as the SOS ASC, so SOS may also be involved. Owner not confirmed. Pitch with the AMP IR Center (tier A). NYS PHHPC 2021 exhibit lists AMP ASC Holdings, LLC as 72% member. Chain detail: Possibly A.M.P. of NY / U.S. Urology Partners – verify.
 - **Sources:** CMS POS iQIES file Q3 2026 (CCN 33C0001210); npiregistry.cms.hhs.gov (NPI 1184378846); opengovny.com/health-facility/15358; crouse.org/elansalzhauer; ampofny.com/doctors/elan-w-salzhauer-md/ (search snippets); health.ny.gov PHHPC 2021-03-18 exhibits.pdf (Intrepid Lane ASC, LLC)
 
 ---
@@ -201,8 +201,8 @@ Counties covered: Onondaga (core), Oneida (Utica/Rome/Westmoreland), Cortland, M
 - **Contact:** Jon Van Valkenburg – Executive Director (NPI authorized official)
 - **Email:** Not public – call main line
 - **Specialties:** Orthopedics, sports medicine, hand, pain
-- **Chain:** Upstate Orthopedics LLP (SUNY Upstate faculty group) – verify no hospital equity
-- **Notes:** Open since 2009, certified 2010-02-11, AAAHC per CMS code 3. Upstate Medical University's own site calls it a 'privately owned, freestanding' center. Its surgeons are the Upstate Orthopedics LLP faculty group (NPI official is the orthopedics department chairman), so it is physician-owned but closely tied to SUNY Upstate. Verify that Upstate University Hospital holds no equity; if it does, move to C.
+- **Chain:** SUNY Upstate
+- **Notes:** Open since 2009, certified 2010-02-11, AAAHC per CMS code 3. Upstate Medical University's own site calls it a 'privately owned, freestanding' center. Its surgeons are the Upstate Orthopedics LLP faculty group (NPI official is the orthopedics department chairman), so it is physician-owned but closely tied to SUNY Upstate. Verify that Upstate University Hospital holds no equity; if it does, move to C. Chain detail: Upstate Orthopedics LLP (SUNY Upstate faculty group) – verify no hospital equity.
 - **Sources:** CMS POS iQIES file Q3 2026 (CCN 33C0001104); npiregistry.cms.hhs.gov (NPI 1427282771; NPI 1740228311 Upstate Orthopedics LLP); upstate.edu/anesthesiology/patient-care/ambulatory-surgery/ambulatory-surgery.php (search snippet); opengovny.com/health-facility/9089
 
 ---
@@ -230,8 +230,8 @@ Counties covered: Onondaga (core), Oneida (Utica/Rome/Westmoreland), Cortland, M
 - **Contact:** Kathleen C. Barretta, RN – Clinical Director (NPI authorized official); Dr. Alexander R. Harris – Slocum-Dickson eye surgeon who operates there
 - **Email:** Not public – call main line
 - **Specialties:** Cataract and eye surgery; CMS also flags endoscopy and other
-- **Chain:** Possibly Rome Health (minority) / Slocum-Dickson Medical Group – verify
-- **Notes:** Certified 2020-10-21. Slocum-Dickson Medical Group (independent multispecialty group, New Hartford) lists it as its eye surgery site. Becker's described a Rome eye ASC joint venture with ophthalmologists Drs. John J. Costello Jr., Patrick A. Costello and Joseph F. Femia as majority owners and Rome Memorial Hospital (now Rome Health) as minority owner. It is unconfirmed whether that is this center. Physician majority either way, so tier B. Griffiss Surgery Center site is co-branded with Rome Health – verify ownership.
+- **Chain:** Rome Health
+- **Notes:** Certified 2020-10-21. Slocum-Dickson Medical Group (independent multispecialty group, New Hartford) lists it as its eye surgery site. Becker's described a Rome eye ASC joint venture with ophthalmologists Drs. John J. Costello Jr., Patrick A. Costello and Joseph F. Femia as majority owners and Rome Memorial Hospital (now Rome Health) as minority owner. It is unconfirmed whether that is this center. Physician majority either way, so tier B. Griffiss Surgery Center site is co-branded with Rome Health – verify ownership. Chain detail: Possibly Rome Health (minority) / Slocum-Dickson Medical Group – verify.
 - **Sources:** CMS POS iQIES file Q3 2026 (CCN 33C0001121); npiregistry.cms.hhs.gov (NPI 1831484567); sdmg.com/?p=3259 (search snippet); beckersasc.com/asc-transactions-and-valuation-issues/new-york-eye-surgery-center-joint-venture-breaks-ground-in-rome/ (search snippet)
 
 ---
@@ -259,8 +259,8 @@ Counties covered: Onondaga (core), Oneida (Utica/Rome/Westmoreland), Cortland, M
 - **Contact:** Administrator (not public) – Upstate Gastroenterology, LLC
 - **Email:** Not public – call clinic
 - **Specialties:** Colonoscopy, upper endoscopy, advanced endoscopy
-- **Chain:** Upstate University Hospital (SUNY Upstate Medical University)
-- **Notes:** CMS lists it as a certified ASC (2022-06-06, AAAHC code 3, proprietary), but NYS records describe it as a hospital extension clinic tied to University Hospital (SUNY), and its billing notice states an Upstate affiliation. Tier C (academic system). One directory marks the location closed, but CMS still lists it as certified. Status: verify.
+- **Chain:** SUNY Upstate
+- **Notes:** CMS lists it as a certified ASC (2022-06-06, AAAHC code 3, proprietary), but NYS records describe it as a hospital extension clinic tied to University Hospital (SUNY), and its billing notice states an Upstate affiliation. Tier C (academic system). One directory marks the location closed, but CMS still lists it as certified. Status: verify. Chain detail: Upstate University Hospital (SUNY Upstate Medical University).
 - **Sources:** CMS POS iQIES file Q3 2026 (CCN 33C0001129); opengovny.com/health-facility/9358; upstate.edu/gi/pdf/holtzapple_endo_billing-insurance.pdf (search snippet); upstate.edu/gi
 
 ---
@@ -274,8 +274,8 @@ Counties covered: Onondaga (core), Oneida (Utica/Rome/Westmoreland), Cortland, M
 - **Contact:** Thomas Fiorentino – CFO (NPI authorized official, 2011 record); Digestive Disease Medicine physicians (Drs. Sklar, Copelin, Allen, R. and N. Pavelock)
 - **Email:** Not public – call main line
 - **Specialties:** Colonoscopy, upper endoscopy
-- **Chain:** Mohawk Valley Health System (MVHS / Wynn Hospital)
-- **Notes:** Opened 2011 as a JV of Digestive Disease Medicine, Faxton-St. Luke's and St. Elizabeth. MVHS says it became an MVHS outpatient department on 2023-09-01, so tier C. CMS POS still shows it certified (2021-05-26, AAAHC code 3): CMS record may lag. Its GI doctors still bill office-setting endoscopy at this address in 2024.
+- **Chain:** MVHS
+- **Notes:** Opened 2011 as a JV of Digestive Disease Medicine, Faxton-St. Luke's and St. Elizabeth. MVHS says it became an MVHS outpatient department on 2023-09-01, so tier C. CMS POS still shows it certified (2021-05-26, AAAHC code 3): CMS record may lag. Its GI doctors still bill office-setting endoscopy at this address in 2024. Chain detail: Mohawk Valley Health System (MVHS / Wynn Hospital).
 - **Sources:** CMS POS iQIES file Q3 2026 (CCN 33C0001118); npiregistry.cms.hhs.gov (NPI 1972894962); mvhealthsystem.org/service/mohawk-valley-endoscopy-center/ (search snippet); beckersasc.com/gastroenterology-and-endoscopy/new-endoscopy-center-opens-in-utica-ny; data.cms.gov Medicare Physician & Other Practitioners by Provider and Service 2024 (NPIs 1003899261, 1063894343, 1154381838, 1629337878, 1891777413)
 
 ---

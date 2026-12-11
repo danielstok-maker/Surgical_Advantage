@@ -168,8 +168,8 @@ Monroe County plus Ontario, Wayne, Livingston and Genesee counties. THIN AREA, N
 - **Contact:** Dr. Anil Sharma – Managing Partner (NPI authorized official, GGR LLP); Dr. William Chey – Medical Director of the Alexander St center (NPI, may be dated)
 - **Email:** Not public – call office
 - **Specialties:** Colonoscopy, upper endoscopy, capsule endoscopy, fecal transplant
-- **Chain:** GI Alliance (Cardinal Health)
-- **Notes:** Dec 2024 press release says GGR is part of GI Alliance (majority-owned by Cardinal Health), so tier C. Sister entity 'Texas Digestive Disease Consultants PLLC' (NPI 1568283422, 2024) shares GGR's address and phone. NPI also shows 919 Westfall Rd Bldg C-100. The Alexander St center now uses GGR's phone in one directory, so it was probably absorbed. STATUS UNCERTAIN: no current CMS ASC record.
+- **Chain:** GI Alliance / Cardinal Health
+- **Notes:** Dec 2024 press release says GGR is part of GI Alliance (majority-owned by Cardinal Health), so tier C. Sister entity 'Texas Digestive Disease Consultants PLLC' (NPI 1568283422, 2024) shares GGR's address and phone. NPI also shows 919 Westfall Rd Bldg C-100. The Alexander St center now uses GGR's phone in one directory, so it was probably absorbed. STATUS UNCERTAIN: no current CMS ASC record. Chain detail: GI Alliance (Cardinal Health).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1366535940 GGR LLP; NPI 1366640575 Greater Rochester Digestive & Liver Diseases Center; NPI 1568283422); manilatimes.net/2024/12/18 (GlobeNewswire: Gastroenterology Group of Rochester welcomes new physicians, GI Alliance); cortico.health/clinics/city-of-rochester-ny/greater-rochester-digestive-liver-diseases-center-76530/; freida.ama-assn.org/institution/350007
 
 ---

@@ -59,7 +59,7 @@
       "website": "None found",
       "contact": "Dr. Philip Totonelly, MD – interventional cardiologist (NPI authorized official listed as 'Billing')",
       "email": "Not public – call (845) 831-0471",
-      "notes": "Smaller lead: 2024 Medicare billing for Dr. Totonelly (NPI 1821180399) shows office RF vein ablation (36475, 38) and venous duplex; no office arterial intervention seen. Ask whether peripheral angiography is planned in-office. Org NPI 1689088742 (updated 2022). Only an unofficial-looking pages.dev page found. One directory lists the office at 200 Westage Business Ctr Dr, Ste 320, Fishkill – verify current address.",
+      "notes": "Smaller lead: 2024 Medicare billing for Dr. Totonelly (NPI 1821180399) shows office RF vein ablation (36475, 38) and venous duplex; no office arterial intervention seen. Ask whether peripheral angiography is planned in-office. Org NPI 1689088742 (updated 2022). Only an unofficial-looking pages.dev page found. Address settled 2026-12-11: the org and physician NPIs and the 2024 Medicare billing record all give 841 Route 52, Suite 6, Fishkill (Beacon second site per NPI). 200 Westage Business Center Dr, Ste 320 appears only in third-party directories (likely an older office) – not used.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
@@ -93,12 +93,12 @@
       "facility": "Dutchess Ambulatory Surgical Center, LLC",
       "type": "Multi-specialty ASC (Medicare-certified)",
       "specialties": "General, orthopedic, GI, ophthalmic (incl. laser cataract), podiatry, gyn, dental, pain; 5 ORs per CMS",
-      "address": "325 Founders Way, Poughkeepsie, NY 12603 (older/licensed address 23 Davis Ave, Poughkeepsie 12603)",
+      "address": "325 Founders Way, Poughkeepsie, NY 12603 (Eastdale Village; moved from 23 Davis Ave)",
       "phone": "(845) 473-6144 (CMS/NPI)",
       "website": "None found",
       "contact": "Lisa McCloskey – Business Manager (NPI authorized official); Naixi Li, MD – Director (state directory)",
       "email": "Not public – call (845) 473-6144",
-      "notes": "Privately owned since 1998 (>15,000 cases). A 2026 NYS PHHPC item (261017 E) was a transfer of a 6.666% membership interest – consistent with ~15 physician members. Laser Cataract Surgery of New York (Dr. Satish Modi, NPI 1326815044) operates at this center. Accredited by AAAHC per CMS POS. CCN 33C0001034; NPI 1043246077 (also 1366484776 'Dutchess Surgical Center'). A Becker's ASC report says the center is moving to a larger facility in town – verify current address.",
+      "notes": "Privately owned since 1998 (>15,000 cases). A 2026 NYS PHHPC item (261017 E) was a transfer of a 6.666% membership interest – consistent with ~15 physician members. Laser Cataract Surgery of New York (Dr. Satish Modi, NPI 1326815044) operates at this center. Accredited by AAAHC per CMS POS. CCN 33C0001034; NPI 1043246077 (also 1366484776 'Dutchess Surgical Center'). Address settled 2026-12-11: the center relocated from 23 Davis Ave to a new 5-OR, 12,000 sq ft building in Eastdale Village (Becker's 2022 groundbreaking, move planned July 2023); NPI (updated 2024-03) and CMS now give 325 Founders Way. 2024 Medicare billing ~4,600 services.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
@@ -107,7 +107,9 @@
         "data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7)",
         "opengovny.com/health-facility/7660",
         "beckersasc.com/ophthalmology/laser-cataract-surgery-of-new-york-offers-lensx-surgery/",
-        "health.ny.gov PHHPC agenda 2026-05-07 (search snippet)"
+        "health.ny.gov PHHPC agenda 2026-05-07 (search snippet)",
+        "beckersasc.com/new-asc-development/new-york-asc-breaks-ground-relocates",
+        "data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1043246077"
       ]
     },
     {
@@ -182,8 +184,8 @@
       "website": "orthoadc.com",
       "contact": "Mariana Sekosan – Practice Administrator (NPI authorized official)",
       "email": "Not public – call (845) 218-4211",
-      "notes": "ASC of Orthopedic Associates of Dutchess County (24 physicians, 5 sites). In Feb 2023 the group partnered with Spire Orthopedic Partners (majority physician-owned MSO backed by Kohlberg & Company); the ASC was part of the deal. Kept tier B as physician-owned with an MSO partner – pitch Spire too. Accredited by AAAHC per CMS POS. CCN 33C0001137; NPI 1649511577. Website: parent practice Orthopedic Associates of Dutchess County (domain from a company directory; not opened – verify). No separate page found for the ASC.",
-      "chain": "Spire Orthopedic Partners (Kohlberg & Company)",
+      "notes": "ASC of Orthopedic Associates of Dutchess County (24 physicians, 5 sites). In Feb 2023 the group partnered with Spire Orthopedic Partners (majority physician-owned MSO backed by Kohlberg & Company); the ASC was part of the deal. Kept tier B as physician-owned with an MSO partner – pitch Spire too. Accredited by AAAHC per CMS POS. CCN 33C0001137; NPI 1649511577. Website: parent practice Orthopedic Associates of Dutchess County (domain from a company directory; not opened – verify). No separate page found for the ASC. Chain detail: Spire Orthopedic Partners (Kohlberg & Company).",
+      "chain": "Spire Orthopedic Partners",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1649511577)",
@@ -255,7 +257,7 @@
       ]
     },
     {
-      "tier": "B",
+      "tier": "C",
       "facility": "Central New York Eye Center, Ltd.",
       "type": "Ophthalmic ASC (Medicare-certified, 2 ORs)",
       "specialties": "Ophthalmology",
@@ -264,14 +266,18 @@
       "website": "None found",
       "contact": "Phyllis Norton – Administrator (NPI authorized official, updated 2026-11)",
       "email": "Not public – call (845) 471-3977",
-      "notes": "STATUS UNCERTAIN – one MapQuest listing marks it closed, but CMS POS shows it active (certified 2021-11) and the NPI was updated Nov 2026. Same Davis Ave address as Dutchess Surgical Center/Laser Cataract of NY – may be linked to that group. CCN 33C0001013; NPI 1568433142. Directories also list \"Optum Ophthalmology – Poughkeepsie Green St\" at 22 Green St – check whether the practice is now part of Optum.",
-      "chain": "",
+      "notes": "Moved B → C (2026-12-11): likely Optum-owned. The physician group (Central New York Eye Physicians) merged into Mid-Hudson Medical Group, and Becker's noted the group owned this ASC; the practice at 22 Green St now trades as Optum Ophthalmology – Poughkeepsie Green St, and the ASC's NYS DOH director, Dr. Lawrence Fox, has an Optum provider page. The ASC's operator of record is still Central New York Eye Center, Ltd (NPI updated 2026-11) – confirm the ownership chain with NYS DOH before treating it as final. Open: ~1,320 Medicare services billed in 2024 (mostly cataract); the MapQuest 'closed' label is stale. CMS POS active (certified 2021-11). CCN 33C0001013; NPI 1568433142.",
+      "chain": "Optum / CareMount (Mount Kisco Medical Group)",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1568433142)",
         "data.cms.gov Provider of Services File – iQIES Q3 2026 (ASC records) – CCN 33C0001013 (accreditor not available)",
         "data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7)",
-        "carelistings.com/surgical-centers/poughkeepsie-ny/central-new-york-eye-center/5ace88a293efd2372f988300"
+        "carelistings.com/surgical-centers/poughkeepsie-ny/central-new-york-eye-center/5ace88a293efd2372f988300",
+        "data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1568433142",
+        "beckersasc.com – Two New York physician groups join larger practice (Central New York Eye → Mid-Hudson Medical Group)",
+        "east.optum.com/providers/lawrence-fox/ (search result)",
+        "mapquest.com – Optum Ophthalmology-Poughkeepsie Green St (22 Green St)"
       ]
     },
     {
@@ -284,8 +290,8 @@
       "website": "crystalrunhealthcare.com",
       "contact": "Corporate supply chain (Optum); ASC: David Ortiz – Administrator (NPI authorized official)",
       "email": "Not public – call (845) 703-3800",
-      "notes": "Optum (UnitedHealth) bought Crystal Run Healthcare effective 2023-02-22; the group 'will no longer have physician owners' (CEO Hal Teitelbaum). Tier C – pitch through Optum with ProHEALTH (LI) and CareMount (Westchester). Accredited by The Joint Commission per CMS POS. CCN 33C0001109; ASC NPI 1922230853; group NPI 1952376410; Dr. Fiorianti NPI 1619172871.",
-      "chain": "Optum (UnitedHealth Group)",
+      "notes": "Optum (UnitedHealth) bought Crystal Run Healthcare effective 2023-02-22; the group 'will no longer have physician owners' (CEO Hal Teitelbaum). Tier C – pitch through Optum with ProHEALTH (LI) and CareMount (Westchester). Accredited by The Joint Commission per CMS POS. CCN 33C0001109; ASC NPI 1922230853; group NPI 1952376410; Dr. Fiorianti NPI 1619172871. Chain detail: Optum (UnitedHealth Group).",
+      "chain": "Optum / CareMount (Mount Kisco Medical Group)",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1922230853, 1952376410, 1619172871)",
@@ -327,7 +333,7 @@
       "contact": "Corporate supply chain (Montefiore Health System)",
       "email": "Not public – use hospital contact page",
       "notes": "Opened April–June 2024 in a 60,000 sq ft building. Montefiore is already logged (Westchester: White Plains Hospital JVs). Benchmark contact only; may be a hospital outpatient department rather than a separate ASC.",
-      "chain": "Montefiore Health System",
+      "chain": "Montefiore Health System / White Plains Hospital",
       "status": "Not contacted",
       "sources": [
         "beckersasc.com/new-asc-development/new-york-hospital-welcomes-patients-to-new-asc/",

@@ -97,8 +97,8 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 - **Contact:** Dr. Frank Congiusta – Medical Director (NPI authorized official)
 - **Email:** Not public – call (518) 689-6100
 - **Specialties:** Orthopedics (hip, knee, spine, shoulder, hand, ankle), adult and pediatric ENT, pain
-- **Chain:** OrthoNY (52%); Albany ENT & Allergy Services (28%); St. Peter's Health Partners / Trinity Health (20%)
-- **Notes:** Ownership per Becker's (state approval report): OrthoNY 52%, Albany ENT & Allergy Services 28%, St. Peter's Health Partners 20% – physicians hold 80%, so kept tier B; St. Peter's (Trinity Health) is a minority partner. CMS 33C0001186, certified 2021-07-01, 6 ORs, accreditor code 3 (AAAHC per CMS POS). Same OrthoNY decision-makers as the OrthoNY row – pitch together.
+- **Chain:** OrthoNY; Trinity Health
+- **Notes:** Ownership per Becker's (state approval report): OrthoNY 52%, Albany ENT & Allergy Services 28%, St. Peter's Health Partners 20% – physicians hold 80%, so kept tier B; St. Peter's (Trinity Health) is a minority partner. CMS 33C0001186, certified 2021-07-01, 6 ORs, accreditor code 3 (AAAHC per CMS POS). Same OrthoNY decision-makers as the OrthoNY row – pitch together. Chain detail: OrthoNY (52%); Albany ENT & Allergy Services (28%); St. Peter's Health Partners / Trinity Health (20%).
 - **Sources:** data.cms.gov Provider of Services File – iQIES Q3 2026 (dataset 086e48c4-87a6-4be1-8823-29e8da8f225b) – CCN 33C0001186; npiregistry.cms.hhs.gov (NPI 1164083911); beckersasc.com/new-asc-development/8-4m-joint-venture-asc-gets-new-york-state-approval-4-insights/ (search snippet); healthcarefacilitiestoday.com (Albany ENT & Allergy Services and Everett ASC break ground)
 
 ---
@@ -154,8 +154,8 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 - **Contact:** James Torre – Executive Director/Administrator (NPI authorized official)
 - **Email:** Not public – call (518) 533-3420
 - **Specialties:** GI endoscopy, general, gynecology, ENT, plastics
-- **Chain:** Albany Gastroenterology Consultants / Allied Digestive Health; St. Peter's Hospital (Trinity Health) co-owner – share to verify
-- **Notes:** Ownership (2024 NYS PHHPC filing, project 232204): JV of AGC Associates, LLC – the physicians of Albany Gastroenterology Consultants – and St. Peter's Hospital; the filing moved an 84.57% interest in a member LLC to 16 new physician members, which points to physician majority, but the hospital's exact share was not visible. Albany Gastroenterology Consultants is partnered with Allied Digestive Health (PE-backed GI group, already logged for NJ). Kept B; move to C if St. Peter's/Trinity holds the majority. CMS 33C0001064, certified 2019-04-17. NPI 1750376836. No site found for the center itself; co-owner St. Peter's Health Partners is at sphp.com.
+- **Chain:** Trinity Health; Allied Digestive Health
+- **Notes:** Ownership (2024 NYS PHHPC filing, project 232204): JV of AGC Associates, LLC – the physicians of Albany Gastroenterology Consultants – and St. Peter's Hospital; the filing moved an 84.57% interest in a member LLC to 16 new physician members, which points to physician majority, but the hospital's exact share was not visible. Albany Gastroenterology Consultants is partnered with Allied Digestive Health (PE-backed GI group, already logged for NJ). Kept B; move to C if St. Peter's/Trinity holds the majority. CMS 33C0001064, certified 2019-04-17. NPI 1750376836. No site found for the center itself; co-owner St. Peter's Health Partners is at sphp.com. Chain detail: Albany Gastroenterology Consultants / Allied Digestive Health; St. Peter's Hospital (Trinity Health) co-owner – share to verify.
 - **Sources:** data.cms.gov Provider of Services File – iQIES Q3 2026 (dataset 086e48c4-87a6-4be1-8823-29e8da8f225b) – CCN 33C0001064; npiregistry.cms.hhs.gov (NPI 1750376836); health.ny.gov PHHPC 2024-06-06 revised_232204.pdf (search snippet; file blocked); practicelink.com job posting – Albany Gastroenterology Consultants / Allied Digestive Health (search snippet)
 
 ---
@@ -169,8 +169,8 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 - **Contact:** Dr. Kevin Herlihy – Managing Physician (NPI authorized official)
 - **Email:** Not public – call (518) 793-5034
 - **Specialties:** Colonoscopy, EGD
-- **Notes:** Warren County. CMS 33C0001161, certified 2016-03-22, 3 ORs, accreditor code 3 (AAAHC per CMS POS). Gastroenterology Associates of Northern New York, PC practices at the same address – likely the physician owners (verify). NPI 1629461934. Status uncertain: one map listing marks the center closed – verify it still operates.
-- **Sources:** data.cms.gov Provider of Services File – iQIES Q3 2026 (dataset 086e48c4-87a6-4be1-8823-29e8da8f225b) – CCN 33C0001161; npiregistry.cms.hhs.gov (NPI 1629461934); opengovny.com/health-facility/9848 (search snippet)
+- **Notes:** Warren County. CMS 33C0001161, certified 2016-03-22, 3 ORs, accreditor code 3 (AAAHC per CMS POS). Gastroenterology Associates of Northern New York, PC practices at the same address – likely the physician owners (verify). NPI 1629461934. Open (checked 2026-12-11): billed Medicare in 2024 as an ASC (NPI 1629461934, ~990 services) and reported 1,492 colonoscopy cases in the 2025 CMS ASC quality release; the 'closed' map label is stale.
+- **Sources:** data.cms.gov Provider of Services File – iQIES Q3 2026 (dataset 086e48c4-87a6-4be1-8823-29e8da8f225b) – CCN 33C0001161; npiregistry.cms.hhs.gov (NPI 1629461934); opengovny.com/health-facility/9848 (search snippet); data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1629461934; data.cms.gov/provider-data ASC Quality Measures – Facility, 2025 release (dataset 4jcv-atw7) – CCN 33C0001161
 
 ---
 
@@ -183,8 +183,8 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 - **Contact:** Amjad Hammad – CEO (NPI authorized official)
 - **Email:** Not public – call (518) 580-0553
 - **Specialties:** Cataract and ophthalmic surgery
-- **Chain:** EyesNY (physician group); Glens Falls Hospital / Albany Med minority (verify)
-- **Notes:** Opened 2013 as a JV of local ophthalmologists (majority) and Glens Falls Hospital (Glens Falls Hospital is now part of Albany Med Health System); later reports say EyesNY partners own and operate it. CMS 33C0001134, certified 2013-09-28, accreditor code 1 (The Joint Commission per CMS POS). Verify current hospital share. NPI 1093053381. Website: EyesNY (physician group) site; the center's own page and its EyesNY tie were not confirmed – verify.
+- **Chain:** EyesNY
+- **Notes:** Opened 2013 as a JV of local ophthalmologists (majority) and Glens Falls Hospital (Glens Falls Hospital is now part of Albany Med Health System); later reports say EyesNY partners own and operate it. CMS 33C0001134, certified 2013-09-28, accreditor code 1 (The Joint Commission per CMS POS). Verify current hospital share. NPI 1093053381. Website: EyesNY (physician group) site; the center's own page and its EyesNY tie were not confirmed – verify. Chain detail: EyesNY (physician group); Glens Falls Hospital / Albany Med minority (verify).
 - **Sources:** data.cms.gov Provider of Services File – iQIES Q3 2026 (dataset 086e48c4-87a6-4be1-8823-29e8da8f225b) – CCN 33C0001134; npiregistry.cms.hhs.gov (NPI 1093053381); beckersasc.com (New NY joint-venture ophthalmology surgery center coming to Wilton; search snippet); glensfalls.com/glensfallsbusinessjournal/2013/02/new-eye-care-center/ (search snippet); opengovny.com/health-facility/9518 (search snippet)
 
 ---
@@ -212,8 +212,8 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 - **Contact:** Administrator (not public)
 - **Email:** Not public – call (518) 438-7638
 - **Specialties:** Orthopedics, spine, pain
-- **Chain:** Albany Med Health System (Albany Med + Saratoga Hospital) with The Bone & Joint Center
-- **Notes:** Partnership of The Bone & Joint Center, Albany Med and Saratoga Hospital (Saratoga Hospital is part of Albany Med Health System), opened 2021 ($19.1M). Ownership split not published – two hospital partners, so tier C; would be B if the Bone & Joint Center holds the majority. CMS 33C0001195, certified 2021-06-17, 6 ORs, accreditor code 3 (AAAHC per CMS POS). Same phone as Capital Region ASC (B row). Also listed at albanymed.org/location/center-for-advanced-ambulatory-surgery/.
+- **Chain:** Albany Med Health System
+- **Notes:** Partnership of The Bone & Joint Center, Albany Med and Saratoga Hospital (Saratoga Hospital is part of Albany Med Health System), opened 2021 ($19.1M). Ownership split not published – two hospital partners, so tier C; would be B if the Bone & Joint Center holds the majority. CMS 33C0001195, certified 2021-06-17, 6 ORs, accreditor code 3 (AAAHC per CMS POS). Same phone as Capital Region ASC (B row). Also listed at albanymed.org/location/center-for-advanced-ambulatory-surgery/. Chain detail: Albany Med Health System (Albany Med + Saratoga Hospital) with The Bone & Joint Center.
 - **Sources:** data.cms.gov Provider of Services File – iQIES Q3 2026 (dataset 086e48c4-87a6-4be1-8823-29e8da8f225b) – CCN 33C0001195; beckersasc.com/asc-news/partners-not-competitors-orthopedic-group-hospitals-open-19-1m-asc/ (search snippet); saratoga.com/saratogabusinessjournal/2021/10/center-for-advanced-ambulatory-surgery/ (search snippet)
 
 ---
