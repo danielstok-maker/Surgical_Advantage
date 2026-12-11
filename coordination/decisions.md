@@ -3,6 +3,8 @@
 Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
+- **Starling, follow-up** (CT asked again: Starling says it's still physician-owned): stays **tier C**. VillageMD *acquired* Starling in 2023; an acquisition is ownership, unlike an MSO "partner practice" (The Heart House / CVAUSA, now tier A with "verify").
+- Renal Focus ASC is an Azura brand (NY found it through NPI records); its Long Island row moved to C. Fox Vein (Manhattan) is flagged to verify its independence.
 - Merged NY Bronx (25: A 7, B 11, C 7), CT Hartford County (22: A 3, B 6, C 13; **CT complete**, 79 total) and PA's McGuckin fix (PA now 86). Board: 17 / 21 areas, 500 prospects.
 - **Starling Physicians Access Center** (CT question): VillageMD owns it, so under the ownership rule it is **tier C**, with VillageMD in `chain`.
 - AmSurg reported as owned by Ascension since 2026 (CT chat); recorded with "verify".
