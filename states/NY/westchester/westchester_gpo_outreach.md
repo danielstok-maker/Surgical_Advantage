@@ -1,4 +1,4 @@
-# Westchester County, NY GPO outreach: 25 prospects
+# Westchester County, NY GPO outreach: 23 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -8,7 +8,7 @@ Priority tiers: **A** = independent vascular/IR/OBL (best fit) · **B** = indepe
 
 Searched on 2026-12-11.
 
-Email drafts paused – list only. Westchester is heavily consolidated: most vascular surgery, IR and interventional cardiology is employed by hospital systems (WMCHealth/Westchester Heart & Vascular, Columbia/NYP, Montefiore incl. White Plains Hospital, Northwell/Phelps/Northern Westchester, St. John's Riverside, St. Joseph's), so independent tier-A leads are thin: 5 solid, 3 weak registry-only. ASC list from the CMS Provider of Services file (iQIES Q3 2026) and CMS ASC quality data: 7 active Medicare ASCs in Westchester (+2 terminated: White Plains ASC 226 Westchester Ave; Hudson Valley Center for Digestive Health, Cortlandt Manor). Office suites from the QuadA and AAAHC directories (AAAHC searched for 26 Westchester towns; it confirmed Surgical Specialty Center, Eye Surgery Center of Westchester, Rye ASC, Gastroenterology of Westchester and Yorktown's Northern Westchester Facility Project as AAAHC-accredited); practices from NPI taxonomy sweeps (Vascular Surgery, V&IR, Interventional Cardiology, Cardiovascular Disease, Ambulatory Surgical) over ZIPs 105xx-108xx. Corrections to the brief: WESTMED belongs to Summit Health/VillageMD (not Optum); Scarsdale Medical Group belongs to White Plains Hospital/Montefiore (not Summit Health). Left off (hospital-employed): Vascular Surgeons of Westchester PLLC and Cardiology Consultants of Westchester PC (19 Bradhurst Ave, Hawthorne; absorbed into WMCHealth's Westchester Heart & Vascular), Westchester Heart Specialists LLP (New Rochelle; part of Montefiore since 2012), Westchester Cardiology Associates (now NYP Medical Group/WPH), Westchester Surgical Specialists PLLC Yonkers (ColumbiaDoctors), Dr. Rajiv Chander (St. Joseph's Medical Practice), Sleepy Hollow vascular surgeons at 755 N Broadway (Phelps/Northwell), Dr. Richard Karanfilian (Montefiore New Rochelle). Left off (other area lists): Premier Vascular NY – Yonkers office of Dr. Nirav Patel, 125 Corporate Blvd Ste 307 (Brooklyn list); K & H Medical PLLC QuadA suite at 88 Ashford Ave, Dobbs Ferry (USA Clinics physician entity – added to the USA Clinics row); New York Pain Consultants (AAAHC suite at 550 Mamaroneck Ave, Ste 503, Harrison; multi-site pain group with Manhattan/LI offices and a corporate RCM office – HQ is not Westchester, possibly PE-backed); Sono Bello Westchester (AAAHC, cosmetic chain); Swift Vein and Vascular / South Westchester Vein & Vascular (Bronx list) – no Westchester office found in NPI or search. Left off (stale/closed/out of area): Dahlia Plummer, MD PC and Lockwood Endoscopy & Office Based Surgery PC (New Rochelle; NPIs 2008-2009, physicians appear to have moved); Cortlandt Medical Endoscopy OBS PC (NPI 2008); Putnam GI and Westchester Putnam Gastroenterology (Carmel – Putnam County); plastic-surgery office suites (Central Avenue OBS, Westchester Plastic Surgery, 10 Chester Ave, 12 Greenridge Ave, etc.); Boro Medical (Yonkers; allergy/derm despite vascular taxonomy); Rye Brook Cardiology & Vascular Medicine (NPI 2015; physician now uses a WMC line). Blocked from this session: practice websites (ccwpc.com, jaincv.com, perfectleg.com, metroveincenters.com, optum.com), health.ny.gov, montefioreeinstein.org, beckershospitalreview.com. The IAC locator works but its page says the list may not be used for marketing – not used for prospecting.
+Email drafts paused – list only. Westchester is heavily consolidated: most vascular surgery, IR and interventional cardiology is employed by hospital systems (WMCHealth/Westchester Heart & Vascular, Columbia/NYP, Montefiore incl. White Plains Hospital, Northwell/Phelps/Northern Westchester, St. John's Riverside, St. Joseph's), so independent tier-A leads are thin: 5 solid, 3 weak registry-only. ASC list from the CMS Provider of Services file (iQIES Q3 2026) and CMS ASC quality data: 7 active Medicare ASCs in Westchester (+2 terminated: White Plains ASC 226 Westchester Ave; Hudson Valley Center for Digestive Health, Cortlandt Manor). Office suites from the QuadA and AAAHC directories (AAAHC searched for 26 Westchester towns; it confirmed Surgical Specialty Center, Eye Surgery Center of Westchester, Rye ASC, Gastroenterology of Westchester and Yorktown's Northern Westchester Facility Project as AAAHC-accredited); practices from NPI taxonomy sweeps (Vascular Surgery, V&IR, Interventional Cardiology, Cardiovascular Disease, Ambulatory Surgical) over ZIPs 105xx-108xx. Corrections to the brief: WESTMED belongs to Summit Health/VillageMD (not Optum); Scarsdale Medical Group belongs to White Plains Hospital/Montefiore (not Summit Health). Left off (hospital-employed): Vascular Surgeons of Westchester PLLC and Cardiology Consultants of Westchester PC (19 Bradhurst Ave, Hawthorne; absorbed into WMCHealth's Westchester Heart & Vascular), Westchester Heart Specialists LLP (New Rochelle; part of Montefiore since 2012), Westchester Cardiology Associates (now NYP Medical Group/WPH), Westchester Surgical Specialists PLLC Yonkers (ColumbiaDoctors), Dr. Rajiv Chander (St. Joseph's Medical Practice), Sleepy Hollow vascular surgeons at 755 N Broadway (Phelps/Northwell), Dr. Richard Karanfilian (Montefiore New Rochelle). Left off (other area lists): Premier Vascular NY – Yonkers office of Dr. Nirav Patel, 125 Corporate Blvd Ste 307 (Brooklyn list); K & H Medical PLLC QuadA suite at 88 Ashford Ave, Dobbs Ferry (USA Clinics physician entity – added to the USA Clinics row); New York Pain Consultants (AAAHC suite at 550 Mamaroneck Ave, Ste 503, Harrison; multi-site pain group with Manhattan/LI offices and a corporate RCM office – HQ is not Westchester, possibly PE-backed); Sono Bello Westchester (AAAHC, cosmetic chain); Swift Vein and Vascular / South Westchester Vein & Vascular (Bronx list) – no Westchester office found in NPI or search. Left off (stale/closed/out of area): Dahlia Plummer, MD PC and Lockwood Endoscopy & Office Based Surgery PC (New Rochelle; NPIs 2008-2009, physicians appear to have moved); Cortlandt Medical Endoscopy OBS PC (NPI 2008); Putnam GI and Westchester Putnam Gastroenterology (Carmel – Putnam County); plastic-surgery office suites (Central Avenue OBS, Westchester Plastic Surgery, 10 Chester Ave, 12 Greenridge Ave, etc.); Boro Medical (Yonkers; allergy/derm despite vascular taxonomy); Rye Brook Cardiology & Vascular Medicine (NPI 2015; physician now uses a WMC line). Blocked from this session: practice websites (ccwpc.com, jaincv.com, perfectleg.com, metroveincenters.com, optum.com), health.ny.gov, montefioreeinstein.org, beckershospitalreview.com. The IAC locator works but its page says the list may not be used for marketing – not used for prospecting. Pain-only practices removed 2026-12-11 (outside device categories, per main chat): Interventional Pain Management Services, Spine and Pain Medical.
 
 ## Prospect list
 
@@ -28,17 +28,15 @@ Email drafts paused – list only. Westchester is heavily consolidated: most vas
 | 12 | B | Eye Surgery Center of Westchester, Inc. | Ophthalmic ASC (Medicare-certified, 4 ORs) | 838 Pelhamdale Rd, New Rochelle, NY 10801 | (914) 626-9600 (CMS); alt. (914) 576-9600 (directory) | Dr. Jay Lippman, MD – Director (Wadsworth listing); administrator not public |
 | 13 | B | Rye Eye Surgery, LLC (Rye Eye Associates) | Ophthalmic office-based surgery suite (QuadA 'Outpatient Surgical') | 167 Purchase St, Rye, NY 10580 | (914) 921-6966 (NPI/QuadA) | Alka Jain – Manager (NPI authorized official) |
 | 14 | B | Northeast Surgery, P.C. | General surgery office-based surgery suite (QuadA 'Outpatient Surgical') | 666 Lexington Ave, Suite 104, Mount Kisco, NY 10549 | (914) 241-7111 (QuadA); alt. (914) 588-2665 (NPI) | Dr. John Farella – Owner (NPI authorized official) |
-| 15 | B | Interventional Pain Management Services, PLLC (Hudson Valley Pain Management) | Pain-management office procedure suite (QuadA 'Outpatient Procedural') | 1940 Commerce St, Suite 212, Yorktown Heights, NY 10598 | (914) 245-3060 (NPI/QuadA) | Dr. Christian Piccolo – Owner (NPI authorized official) |
-| 16 | B | Spine and Pain Medical, PLLC | Pain-management office procedure suite (QuadA 'Outpatient Procedural') | 83 Montgomery Ave, Scarsdale, NY 10583 | (914) 681-9089 (NPI/QuadA) | Administrator (not public); Dae Kang – Billing Manager (NPI contact) |
-| 17 | B | Greater New York Urology / Yonkers Urology, P.C. | Urology office procedure suite (QuadA 'Outpatient Procedural') | 944 N Broadway, Yonkers, NY 10701 | (914) 968-0000 (QuadA) | Administrator (not public) |
-| 18 | C | Montefiore / White Plains Hospital ASCs (New York Endoscopy Center JV; WPH Outpatient Surgery Center, Harrison; Scarsdale Medical Group Endoscopy & Surgery Center) | Hospital-owned / hospital JV ASCs and office surgery suite | New York Endoscopy Center: 2 Westchester Park Dr, White Plains 10604 (NPI: 2 Gannett Dr, Ste 104); WPH outpatient surgery center: 226 Westchester Ave, (West) Harrison 10604; Scarsdale Medical Group Endoscopy & Surgery Center: 600 Mamaroneck Ave, Harrison 10528 | NY Endoscopy Center (914) 683-1619 (CMS); Scarsdale Medical Group (914) 723-8100 | White Plains Hospital / Montefiore supply chain (not public) |
-| 19 | C | Summit Health (VillageMD) / WESTMED – The Rye Ambulatory Surgery Center and WESTMED office procedure suites | Corporate medical group ASC and accredited office suites | Rye ASC: 1 Theall Rd, Rye 10580; WESTMED QuadA suites: 210 Westchester Ave, White Plains 10604; 3030 Westchester Ave, Purchase 10577; 73 Market St, Yonkers 10710 | Rye ASC (914) 848-8980 (CMS/NPI); WESTMED (914) 681-5297 / (914) 607-5869 (QuadA) | Summit Health corporate supply chain (not public); Rye ASC: Patricia Calayag – CMO (NPI official) |
-| 20 | C | Optum (CareMount / Mount Kisco Medical Group) – The Ambulatory Surgery Center of Westchester and Optum office surgery suites | Corporate medical group ASC and accredited office suites | ASC: 34 S Bedford Rd, Mount Kisco 10549 (operator Mt Kisco Surgery Centers LLC); Optum QuadA suites: 90, 100 and 110 S Bedford Rd, Mount Kisco 10549 | ASC (914) 244-6789 (CMS/NPI); Optum Mount Kisco (914) 241-1050 | Optum supply chain (not public); ASC: Donna Moccio – Administrator (NPI official) |
-| 21 | C | USA Vein Clinics – Yonkers (USA Clinics Group) | National vein/vascular OBL chain site | 2369B Central Park Ave, Suites A/B, Yonkers, NY 10710; probable second site: 88 Ashford Ave, Dobbs Ferry, NY 10522 (K & H Medical PLLC QuadA suite) | Central line (not confirmed locally) | USA Clinics Group corporate supply chain (not public) |
-| 22 | C | Metro Vein Centers – Westchester (Purchase) & Yonkers | Vein chain sites | 3010 Westchester Ave, Suite 401, Purchase, NY 10577; 1086 N Broadway, Suite 70, Yonkers, NY 10701 | Purchase (914) 483-5765; Yonkers (914) 228-7624 (Superpages) | Metro Vein Centers corporate procurement (not public) |
-| 23 | C | Vein Treatment Clinic – Westchester (Hartsdale) & Yonkers (VIP Medical Group) | Vein chain sites | 280 N Central Ave, Suite 450, Hartsdale, NY 10530; Yonkers: 124 New Main St, Yonkers, NY 10701 (clinic page only – verify) | Central line (not confirmed locally) | VIP Medical Group corporate procurement (not public) |
-| 24 | C | Center for Vein Restoration – Scarsdale | Vein chain site | 700 White Plains Rd, Suite 241, Scarsdale, NY 10583 | (855) 830-8346 (NPI); alt. (855) 565-8346 / (240) 249-8250 (CVR central) | CVR corporate (central line (240) 249-8250) |
-| 25 | C | American Access Care of Westchester, LLC (Azura Vascular Care) | Dialysis vascular access center | 15 N Broadway, White Plains, NY 10601 (NPI) | (732) 553-9729 (NPI – NJ corporate line) | Raymond Figueroa – CEO (NPI authorized official); Azura corporate supply chain |
+| 15 | B | Greater New York Urology / Yonkers Urology, P.C. | Urology office procedure suite (QuadA 'Outpatient Procedural') | 944 N Broadway, Yonkers, NY 10701 | (914) 968-0000 (QuadA) | Administrator (not public) |
+| 16 | C | Montefiore / White Plains Hospital ASCs (New York Endoscopy Center JV; WPH Outpatient Surgery Center, Harrison; Scarsdale Medical Group Endoscopy & Surgery Center) | Hospital-owned / hospital JV ASCs and office surgery suite | New York Endoscopy Center: 2 Westchester Park Dr, White Plains 10604 (NPI: 2 Gannett Dr, Ste 104); WPH outpatient surgery center: 226 Westchester Ave, (West) Harrison 10604; Scarsdale Medical Group Endoscopy & Surgery Center: 600 Mamaroneck Ave, Harrison 10528 | NY Endoscopy Center (914) 683-1619 (CMS); Scarsdale Medical Group (914) 723-8100 | White Plains Hospital / Montefiore supply chain (not public) |
+| 17 | C | Summit Health (VillageMD) / WESTMED – The Rye Ambulatory Surgery Center and WESTMED office procedure suites | Corporate medical group ASC and accredited office suites | Rye ASC: 1 Theall Rd, Rye 10580; WESTMED QuadA suites: 210 Westchester Ave, White Plains 10604; 3030 Westchester Ave, Purchase 10577; 73 Market St, Yonkers 10710 | Rye ASC (914) 848-8980 (CMS/NPI); WESTMED (914) 681-5297 / (914) 607-5869 (QuadA) | Summit Health corporate supply chain (not public); Rye ASC: Patricia Calayag – CMO (NPI official) |
+| 18 | C | Optum (CareMount / Mount Kisco Medical Group) – The Ambulatory Surgery Center of Westchester and Optum office surgery suites | Corporate medical group ASC and accredited office suites | ASC: 34 S Bedford Rd, Mount Kisco 10549 (operator Mt Kisco Surgery Centers LLC); Optum QuadA suites: 90, 100 and 110 S Bedford Rd, Mount Kisco 10549 | ASC (914) 244-6789 (CMS/NPI); Optum Mount Kisco (914) 241-1050 | Optum supply chain (not public); ASC: Donna Moccio – Administrator (NPI official) |
+| 19 | C | USA Vein Clinics – Yonkers (USA Clinics Group) | National vein/vascular OBL chain site | 2369B Central Park Ave, Suites A/B, Yonkers, NY 10710; probable second site: 88 Ashford Ave, Dobbs Ferry, NY 10522 (K & H Medical PLLC QuadA suite) | Central line (not confirmed locally) | USA Clinics Group corporate supply chain (not public) |
+| 20 | C | Metro Vein Centers – Westchester (Purchase) & Yonkers | Vein chain sites | 3010 Westchester Ave, Suite 401, Purchase, NY 10577; 1086 N Broadway, Suite 70, Yonkers, NY 10701 | Purchase (914) 483-5765; Yonkers (914) 228-7624 (Superpages) | Metro Vein Centers corporate procurement (not public) |
+| 21 | C | Vein Treatment Clinic – Westchester (Hartsdale) & Yonkers (VIP Medical Group) | Vein chain sites | 280 N Central Ave, Suite 450, Hartsdale, NY 10530; Yonkers: 124 New Main St, Yonkers, NY 10701 (clinic page only – verify) | Central line (not confirmed locally) | VIP Medical Group corporate procurement (not public) |
+| 22 | C | Center for Vein Restoration – Scarsdale | Vein chain site | 700 White Plains Rd, Suite 241, Scarsdale, NY 10583 | (855) 830-8346 (NPI); alt. (855) 565-8346 / (240) 249-8250 (CVR central) | CVR corporate (central line (240) 249-8250) |
+| 23 | C | American Access Care of Westchester, LLC (Azura Vascular Care) | Dialysis vascular access center | 15 N Broadway, White Plains, NY 10601 (NPI) | (732) 553-9729 (NPI – NJ corporate line) | Raymond Figueroa – CEO (NPI authorized official); Azura corporate supply chain |
 
 ## Facility details
 
@@ -239,35 +237,7 @@ Email drafts paused – list only. Westchester is heavily consolidated: most vas
 
 ---
 
-### 15. Interventional Pain Management Services, PLLC (Hudson Valley Pain Management)
-
-- **Tier:** B – Independent ASC
-- **Address:** 1940 Commerce St, Suite 212, Yorktown Heights, NY 10598
-- **Phone:** (914) 245-3060 (NPI/QuadA)
-- **Website:** hvpainmd.com
-- **Contact:** Dr. Christian Piccolo – Owner (NPI authorized official)
-- **Email:** Not public – call (914) 245-3060
-- **Specialties:** Interventional pain procedures
-- **Notes:** Independent pain practice with an accredited procedure suite and an Ambulatory Surgical NPI taxonomy. Pitch fluoroscopy supplies, needles, injectables, packs. Org NPI 1083045629.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1083045629); quada.org/en/facility-directory (hubspot-cache.json)
-
----
-
-### 16. Spine and Pain Medical, PLLC
-
-- **Tier:** B – Independent ASC
-- **Address:** 83 Montgomery Ave, Scarsdale, NY 10583
-- **Phone:** (914) 681-9089 (NPI/QuadA)
-- **Website:** nypainandspine.com
-- **Contact:** Administrator (not public); Dae Kang – Billing Manager (NPI contact)
-- **Email:** Not public – call (914) 681-9089
-- **Specialties:** Interventional spine and pain procedures
-- **Notes:** Accredited office procedure suite; Ambulatory Surgical NPI taxonomy. Org NPI 1538510466.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1538510466); quada.org/en/facility-directory (hubspot-cache.json)
-
----
-
-### 17. Greater New York Urology / Yonkers Urology, P.C.
+### 15. Greater New York Urology / Yonkers Urology, P.C.
 
 - **Tier:** B – Independent ASC
 - **Address:** 944 N Broadway, Yonkers, NY 10701
@@ -281,7 +251,7 @@ Email drafts paused – list only. Westchester is heavily consolidated: most vas
 
 ---
 
-### 18. Montefiore / White Plains Hospital ASCs (New York Endoscopy Center JV; WPH Outpatient Surgery Center, Harrison; Scarsdale Medical Group Endoscopy & Surgery Center)
+### 16. Montefiore / White Plains Hospital ASCs (New York Endoscopy Center JV; WPH Outpatient Surgery Center, Harrison; Scarsdale Medical Group Endoscopy & Surgery Center)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** New York Endoscopy Center: 2 Westchester Park Dr, White Plains 10604 (NPI: 2 Gannett Dr, Ste 104); WPH outpatient surgery center: 226 Westchester Ave, (West) Harrison 10604; Scarsdale Medical Group Endoscopy & Surgery Center: 600 Mamaroneck Ave, Harrison 10528
@@ -296,7 +266,7 @@ Email drafts paused – list only. Westchester is heavily consolidated: most vas
 
 ---
 
-### 19. Summit Health (VillageMD) / WESTMED – The Rye Ambulatory Surgery Center and WESTMED office procedure suites
+### 17. Summit Health (VillageMD) / WESTMED – The Rye Ambulatory Surgery Center and WESTMED office procedure suites
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Rye ASC: 1 Theall Rd, Rye 10580; WESTMED QuadA suites: 210 Westchester Ave, White Plains 10604; 3030 Westchester Ave, Purchase 10577; 73 Market St, Yonkers 10710
@@ -311,7 +281,7 @@ Email drafts paused – list only. Westchester is heavily consolidated: most vas
 
 ---
 
-### 20. Optum (CareMount / Mount Kisco Medical Group) – The Ambulatory Surgery Center of Westchester and Optum office surgery suites
+### 18. Optum (CareMount / Mount Kisco Medical Group) – The Ambulatory Surgery Center of Westchester and Optum office surgery suites
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** ASC: 34 S Bedford Rd, Mount Kisco 10549 (operator Mt Kisco Surgery Centers LLC); Optum QuadA suites: 90, 100 and 110 S Bedford Rd, Mount Kisco 10549
@@ -326,7 +296,7 @@ Email drafts paused – list only. Westchester is heavily consolidated: most vas
 
 ---
 
-### 21. USA Vein Clinics – Yonkers (USA Clinics Group)
+### 19. USA Vein Clinics – Yonkers (USA Clinics Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2369B Central Park Ave, Suites A/B, Yonkers, NY 10710; probable second site: 88 Ashford Ave, Dobbs Ferry, NY 10522 (K & H Medical PLLC QuadA suite)
@@ -341,7 +311,7 @@ Email drafts paused – list only. Westchester is heavily consolidated: most vas
 
 ---
 
-### 22. Metro Vein Centers – Westchester (Purchase) & Yonkers
+### 20. Metro Vein Centers – Westchester (Purchase) & Yonkers
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 3010 Westchester Ave, Suite 401, Purchase, NY 10577; 1086 N Broadway, Suite 70, Yonkers, NY 10701
@@ -356,7 +326,7 @@ Email drafts paused – list only. Westchester is heavily consolidated: most vas
 
 ---
 
-### 23. Vein Treatment Clinic – Westchester (Hartsdale) & Yonkers (VIP Medical Group)
+### 21. Vein Treatment Clinic – Westchester (Hartsdale) & Yonkers (VIP Medical Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 280 N Central Ave, Suite 450, Hartsdale, NY 10530; Yonkers: 124 New Main St, Yonkers, NY 10701 (clinic page only – verify)
@@ -371,7 +341,7 @@ Email drafts paused – list only. Westchester is heavily consolidated: most vas
 
 ---
 
-### 24. Center for Vein Restoration – Scarsdale
+### 22. Center for Vein Restoration – Scarsdale
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 700 White Plains Rd, Suite 241, Scarsdale, NY 10583
@@ -386,7 +356,7 @@ Email drafts paused – list only. Westchester is heavily consolidated: most vas
 
 ---
 
-### 25. American Access Care of Westchester, LLC (Azura Vascular Care)
+### 23. American Access Care of Westchester, LLC (Azura Vascular Care)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 15 N Broadway, White Plains, NY 10601 (NPI)
