@@ -2,7 +2,7 @@
   "state": "CT",
   "area": "New London County",
   "searched_on": "2026-12-11",
-  "notes": "Email drafts paused (2026-12-11), so this is a list only. 7 facilities: 1 A, 1 B, 5 C. This is a very thin area for us. All 4 DPH-licensed outpatient surgical facilities in the county (Constitution Surgery Center East, River Valley ASC, Eastern CT Endoscopy Center, Coastal Digestive Care Center) are owned or co-owned by a hospital system, a chain or a PE-backed platform. Cardiology here is employed by the hospital systems: the old Eastern Conn. Cardiology Group (196 Parkway S, Waterford) now runs as Northeast Medical Group / YNHHS (L+M). Hartford HealthCare runs the cardiology offices at 164 Otrobando Ave, 111 Salem Tpke and 79 Wawecus St Ste 106 in Norwich (Yale Medicine also lists Ste 106), plus 100 Perkins Farm Dr in Mystic. All are left out as hospital practices. No office-based peripheral cath lab and no dialysis-access center was found. Not listed here, per the dedup notes: (1) The Vascular Experts / Southern CT Vascular Center (listed under Fairfield) has sites at 2 Shaws Cove Ste 203, New London (Dr. Harry Ma; also given as 3 Shaws Cove Ste 211, (860) 772-0380/0382) and 79 Wawecus St Ste 104, Norwich (Dr. Adam Stein, (860) 886-1949). (2) Midstate Radiology (listed under New Haven) has an imaging NPI at 565 Long Hill Rd, Groton, as Diagnostic Imaging Services of CT, LLC (Dr. Gary Dee). Also left out: Lawrence + Memorial (YNHHS) and Backus (HHC) hospital vascular, IR and radiology groups (Ocean Radiology Associates; Norwich Diagnostic Imaging Associates); Premise Health, Groton (an AAAHC-accredited employer clinic, weak fit); USCG Academy Clinic (federal); the Mashantucket Pequot tribal health center. No Metro Vein, CVR, VIP / Vein Treatment Clinic or Azura site was found in the county (NPI name searches and web search). Practice websites, Becker's and PR Newswire were not reachable from this session: ownership comes from CT OHCA CON filings (portal.ct.gov), NPI and search snippets.",
+  "notes": "Email drafts paused (2026-12-11), so this is a list only. 7 facilities: 1 A, 1 B, 5 C. This is a very thin area for us. All 4 DPH-licensed outpatient surgical facilities in the county (Constitution Surgery Center East, River Valley ASC, Eastern CT Endoscopy Center, Coastal Digestive Care Center) are owned or co-owned by a hospital system, a chain or a PE-backed platform. Cardiology here is employed by the hospital systems: the old Eastern Conn. Cardiology Group (196 Parkway S, Waterford) now runs as Northeast Medical Group / YNHHS (L+M). Hartford HealthCare runs the cardiology offices at 164 Otrobando Ave, 111 Salem Tpke and 79 Wawecus St Ste 106 in Norwich (Yale Medicine also lists Ste 106), plus 100 Perkins Farm Dr in Mystic. All are left out as hospital practices. No office-based peripheral cath lab and no dialysis-access center was found. Not listed here, per the dedup notes: (1) The Vascular Experts / Southern CT Vascular Center (listed under Fairfield) has sites at 2 Shaws Cove Ste 203, New London (Dr. Harry Ma; also given as 3 Shaws Cove Ste 211, (860) 772-0380/0382) and 79 Wawecus St Ste 104, Norwich (Dr. Adam Stein, (860) 886-1949). (2) Midstate Radiology (listed under New Haven) has an imaging NPI at 565 Long Hill Rd, Groton, as Diagnostic Imaging Services of CT, LLC (Dr. Gary Dee). No Metro Vein, CVR, VIP / Vein Treatment Clinic or Azura site was found in the county (NPI name searches and web search). Practice websites, Becker's and PR Newswire were not reachable from this session: ownership comes from CT OHCA CON filings (portal.ct.gov), NPI and search snippets. Directory clean-up 2026-12-11: AAAHC, QuadA and IAC citations removed (their terms forbid commercial/automated use); facts now rest on CMS, CT eLicense/OHS, NPI and other public sources.",
   "facilities": [
     {
       "tier": "A",
@@ -34,7 +34,7 @@
       "website": "None found",
       "contact": "Dr. Anthony Romania, MD – Medical Director (NPI authorized official); solo ophthalmologist",
       "email": "Not public – call the office",
-      "notes": "LOW PRIORITY / VERIFY. A solo surgeon's in-office surgery suite (NPI registered 2022). It is not on the CT DPH licensed outpatient surgical facility roster or the CMS ASC list, so how large it is and how it is accredited are unknown. It was not found on the QuadA CT list either. No hospital or chain owner was found. Matching categories: IOLs, viscoelastics, phaco packs.",
+      "notes": "LOW PRIORITY / VERIFY. A solo surgeon's in-office surgery suite (NPI registered 2022). It is not on the CT DPH licensed outpatient surgical facility roster or the CMS ASC list, so how large it is and how it is accredited are unknown. No hospital or chain owner was found. Matching categories: IOLs, viscoelastics, phaco packs. [accreditation detail removed]",
       "chain": "",
       "status": "Not contacted",
       "sources": [
@@ -47,7 +47,7 @@
     {
       "tier": "C",
       "facility": "Constitution Surgery Center East, LLC",
-      "type": "Multi-specialty ASC (Medicare-certified, AAAHC)",
+      "type": "Multi-specialty ASC (Medicare-certified)",
       "specialties": "Ophthalmology origins (formerly Constitution Eye Surgery Center East); now multi-specialty incl. orthopedics",
       "address": "140 Cross Rd, Waterford, CT 06385",
       "phone": "(860) 701-0140",
@@ -58,7 +58,6 @@
       "chain": "Hartford HealthCare (51%) / Constitution Surgery Alliance",
       "status": "Not contacted",
       "sources": [
-        "aaahc.org CT list (Constitution Surgery Center East, Waterford)",
         "npiregistry.cms.hhs.gov (NPI 1588681373)",
         "data.cms.gov ASC quality dataset (07C0001030)",
         "elicense.ct.gov OSF roster (licence 000357)",
@@ -91,7 +90,7 @@
     {
       "tier": "C",
       "facility": "Eastern Connecticut Endoscopy Center, LLC",
-      "type": "GI / endoscopy ASC (Medicare-certified, AAAHC)",
+      "type": "GI / endoscopy ASC (Medicare-certified)",
       "specialties": "Endoscopy / colonoscopy",
       "address": "79 Wawecus St, Suite 107, Norwich, CT 06360",
       "phone": "(860) 886-7800",
@@ -102,7 +101,6 @@
       "chain": "AmSurg (Ascension) – 51%",
       "status": "Not contacted",
       "sources": [
-        "aaahc.org CT list (Eastern Connecticut Endoscopy Center, Norwich)",
         "npiregistry.cms.hhs.gov (NPI 1609864883)",
         "data.cms.gov ASC quality dataset (07C0001025)",
         "elicense.ct.gov OSF roster (licence 000295)",
@@ -113,7 +111,7 @@
     {
       "tier": "C",
       "facility": "Coastal Digestive Care Center, LLC",
-      "type": "GI / endoscopy ASC (2 endoscopy suites, Medicare-certified, AAAHC)",
+      "type": "GI / endoscopy ASC (2 endoscopy suites, Medicare-certified)",
       "specialties": "Endoscopy / colonoscopy",
       "address": "5 Dayton Rd, Waterford, CT 06385 (CT DPH licence address, effective 07/22/2025). CMS and NPI still give the old site, 234A Bank St, 4th Fl, New London, CT 06320",
       "phone": "(860) 447-0402 (NPI, old site); alt. (860) 442-0261 (Medicare directory) – verify after the move",
@@ -124,7 +122,6 @@
       "chain": "GI Alliance (Cardinal Health majority) JV with CTGI physicians",
       "status": "Not contacted",
       "sources": [
-        "aaahc.org CT list (Coastal Digestive Care Center, Waterford)",
         "elicense.ct.gov OSF roster (licence 000382, 5 Dayton Rd)",
         "npiregistry.cms.hhs.gov (NPI 1811929300)",
         "data.cms.gov ASC quality dataset (07C0001035)",
