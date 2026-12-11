@@ -2,10 +2,10 @@
   "state": "CT",
   "area": "Hartford County",
   "searched_on": "2026-12-11",
-  "notes": "Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. Hartford County has very few independent OBLs: vascular, IR and interventional cardiology here are almost all employed by Hartford HealthCare (Hartford Hospital, HOCC), Trinity Health Of New England (Saint Francis / Saint Francis Medical Group, incl. 'Vascular Associates of CT' at 1000 Asylum Ave) or UConn Health (263 Farmington Ave) – all left out as hospital practices. No office-based peripheral cath lab at a cardiology group was found. Hospitals own or JV most ASCs: HHC (directly or with Constitution Surgery Alliance) and Trinity. Cross-checked against the current CT DPH eLicense 'Ambulatory Surgical Center' roster (downloaded 2026-12-11) and OHS 2022 Table 6: every licensed Hartford County ASC is listed here except Center for Advanced Reproductive Services (Farmington, fertility – weak fit). HHC centers that run under a hospital license (e.g. West Hartford Surgery Center at Blue Back Square, Hartford Hospital Eye Surgery Center in Newington) and Farmington Surgery Center LLC (1 Circle Dr, UConn campus; not on the DPH ASC roster) were left out as hospital outpatient departments – verify if the state chat wants them. NOT listed here (listed elsewhere): The Vascular Experts / Southern Connecticut Vascular Center (Fairfield list) – Hartford County sites are 55 South Rd Ste 110, Farmington (NPI main location) and 360 Tolland Tpke Ste 1A, Manchester (Drs. Pietropaoli, Ranaudo, Litzendorf); Midstate Radiology / Vein Centers of Connecticut (New Haven list) – Hartford County sites 23 Cedar St, New Britain and Vein Centers, LLC NPI at 22 Pine St, Bristol. No USA Clinics Group or Azura site found in Hartford County. Two vein entities in NPI look defunct and were left out: Glastonbury Vascular Associates PC (95 Glastonbury Blvd Ste 202 – now the Metro Vein suite) and Canton Interventional Radiologist Group PC (110 Albany Tpke Ste 209, Canton – a Vein Clinics of America address); both share one billing contact and have NPI records unchanged since 2019. Chain and practice websites (metroveincenters.com, centerforvein.com, veintreatmentclinic.com, jeffersonradiology.com, starlingphysicians.com, hartfordhealthcare.org) could not be reached from this session; their data comes from the NPI registry and search snippets and is marked verify. The QuadA, AAAHC, IAC and Joint Commission locators were not used: earlier helpers found they could not be queried.",
+  "notes": "Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. Hartford County has very few independent OBLs: vascular, IR and interventional cardiology here are almost all employed by Hartford HealthCare (Hartford Hospital, HOCC), Trinity Health Of New England (Saint Francis / Saint Francis Medical Group, incl. 'Vascular Associates of CT' at 1000 Asylum Ave) or UConn Health (263 Farmington Ave) – all left out as hospital practices. No office-based peripheral cath lab at a cardiology group was found. Hospitals own or JV most ASCs: HHC (directly or with Constitution Surgery Alliance) and Trinity. Cross-checked against the current CT DPH eLicense 'Ambulatory Surgical Center' roster (downloaded 2026-12-11) and OHS 2022 Table 6: every licensed Hartford County ASC is listed here except Center for Advanced Reproductive Services (Farmington, fertility – weak fit). HHC centers that run under a hospital license (e.g. West Hartford Surgery Center at Blue Back Square, Hartford Hospital Eye Surgery Center in Newington) and Farmington Surgery Center LLC (1 Circle Dr, UConn campus; not on the DPH ASC roster) were left out as hospital outpatient departments – verify if the state chat wants them. NOT listed here (listed elsewhere): The Vascular Experts / Southern Connecticut Vascular Center (Fairfield list) – Hartford County sites are 55 South Rd Ste 110, Farmington (NPI main location) and 360 Tolland Tpke Ste 1A, Manchester (Drs. Pietropaoli, Ranaudo, Litzendorf); Midstate Radiology / Vein Centers of Connecticut (New Haven list) – Hartford County sites 23 Cedar St, New Britain and Vein Centers, LLC NPI at 22 Pine St, Bristol. No USA Clinics Group or Azura site found in Hartford County. Two vein entities in NPI look defunct and were left out: Glastonbury Vascular Associates PC (95 Glastonbury Blvd Ste 202 – now the Metro Vein suite) and Canton Interventional Radiologist Group PC (110 Albany Tpke Ste 209, Canton – a Vein Clinics of America address); both share one billing contact and have NPI records unchanged since 2019. Chain and practice websites (metroveincenters.com, centerforvein.com, veintreatmentclinic.com, jeffersonradiology.com, starlingphysicians.com, hartfordhealthcare.org) could not be reached from this session; their data comes from the NPI registry and search snippets and is marked verify. The QuadA, AAAHC, IAC and Joint Commission locators were not used: earlier helpers found they could not be queried. Verification pass 2026-12-11: AAAHC CT directory cross-checked; 12 facilities confirmed AAAHC-accredited. Facilities without that note were not found in AAAHC (they may hold Joint Commission/QuadA/Medicare accreditation instead).",
   "facilities": [
     {
-      "tier": "A",
+      "tier": "C",
       "facility": "Starling Physicians Access Center (dialysis access) + Starling Vein Center",
       "type": "Physician-group office-based interventional/vascular access center (OBL-type) + office vein practice",
       "specialties": "Dialysis access: fistula/graft creation and maintenance, fistulagram, angioplasty, thrombectomy (per Starling news pages); office-based varicose vein procedures (Vein Center, launched 2016)",
@@ -14,7 +14,7 @@
       "website": "starlingphysicians.com/accesscenter (not reached from this session)",
       "contact": "Administrator (not public). Jeffrey Lebenger – CEO (NPI authorized official on Starling records, 2024); Dr. Jarrod Post named CEO in a Hartford Business Journal headline (verify who is current). Vein Center: Dr. Robert Napoletano (introduced the center, 2016) and Dr. Mathur (office-based vein procedures) – verify",
       "email": "Not public – call (860) 258-3470",
-      "notes": "Best OBL-type device buyer found in the county: Starling calls it one of the only dedicated vascular access centers in CT and says 'we operate our own Surgery Access Center in Newington'. OWNERSHIP FLAG: Starling (≈30 CT sites, HQ Rocky Hill) was acquired by VillageMD (Walgreens-backed) in March 2023; Starling says it remains physician owned and led. Kept tier A as an office-based lab inside a physician group – state chat may prefer C under the 'chain-owned' rule. No 2024–26 report of VillageMD selling Starling was found. CT OHS opened an inquiry into the 2023 deal; outcome not found. No separate NPI found for the Access Center.",
+      "notes": "Best OBL-type device buyer found in the county: Starling calls it one of the only dedicated vascular access centers in CT and says 'we operate our own Surgery Access Center in Newington'. OWNERSHIP FLAG: Starling (≈30 CT sites, HQ Rocky Hill) was acquired by VillageMD (Walgreens-backed) in March 2023; Starling says it remains physician owned and led. Kept tier A as an office-based lab inside a physician group – state chat may prefer C under the 'chain-owned' rule. No 2024–26 report of VillageMD selling Starling was found. CT OHS opened an inquiry into the 2023 deal; outcome not found. No separate NPI found for the Access Center. Tier C per main chat (2026-12-11): VillageMD owns Starling (ownership rule).",
       "chain": "VillageMD (acquired Starling Physicians, 2023)",
       "status": "Not contacted",
       "sources": [
@@ -76,7 +76,7 @@
       "website": "",
       "contact": "Dr. Michael Joyce – President/CEO (NPI authorized official), Lighthouse Surgery Holdings",
       "email": "Not public – call center",
-      "notes": "Opened Feb 2020 ($26M, ~33–35k sq ft). Proposed split: Lighthouse Surgery Holdings (independent orthopedic surgeons, pain specialists, anesthesiologists) 65%, Saint Francis 35% – final split not confirmed. Physician-majority, so tier B; Trinity Health Of New England is the minority partner. CT DPH licence 000369, active to 12/31/2027.",
+      "notes": "Opened Feb 2020 ($26M, ~33–35k sq ft). Proposed split: Lighthouse Surgery Holdings (independent orthopedic surgeons, pain specialists, anesthesiologists) 65%, Saint Francis 35% – final split not confirmed. Physician-majority, so tier B; Trinity Health Of New England is the minority partner. CT DPH licence 000369, active to 12/31/2027. AAAHC-accredited (listed as Lighthouse Surgery Center, LLC; checked 2026-12-11).",
       "chain": "Trinity Health Of New England (Saint Francis, minority JV partner)",
       "status": "Not contacted",
       "sources": [
@@ -85,7 +85,8 @@
         "npiregistry.cms.hhs.gov (NPI 1902459084)",
         "hartfordbusiness.com/article/st-francis-doc-group-propose-new-265m-orthopedic-surgery-center",
         "beckersasc.com/new-asc-development/26m-joint-venture-asc-opens-in-connecticut",
-        "hartfordbusiness.com/article/qa-with-dr-michael-joyce-of-lighthouse-surgery-holdings"
+        "hartfordbusiness.com/article/qa-with-dr-michael-joyce-of-lighthouse-surgery-holdings",
+        "aaahc.org/find-accredited-organizations/?state=CT"
       ]
     },
     {
@@ -98,7 +99,7 @@
       "website": "",
       "contact": "Anna Gengel – Chief Administrative Officer (NPI authorized official)",
       "email": "Not public – call center",
-      "notes": "Moved from Hartford to a new 50,000 sq ft Farmington building (DPH licence dated 01/22/2020). OWNERSHIP NOT CONFIRMED – a limited partnership; no source found naming HHC, Trinity, SCA or another chain as owner. Starling Physicians told its surgeons their privileges carry over to the new site. Same building as The Vascular Experts' Farmington office (Ste 110). A separate NPI for 'Hartford Surgery Center LLC' at 100 Retreat Ave, Hartford (NPI 1194783332) is probably this center's old Hartford entity – verify.",
+      "notes": "Moved from Hartford to a new 50,000 sq ft Farmington building (DPH licence dated 01/22/2020). OWNERSHIP NOT CONFIRMED – a limited partnership; no source found naming HHC, Trinity, SCA or another chain as owner. Starling Physicians told its surgeons their privileges carry over to the new site. Same building as The Vascular Experts' Farmington office (Ste 110). A separate NPI for 'Hartford Surgery Center LLC' at 100 Retreat Ave, Hartford (NPI 1194783332) is probably this center's old Hartford entity – verify. AAAHC-accredited (listed as Connecticut Surgery Center, LP (Farmington); checked 2026-12-11).",
       "chain": "",
       "status": "Not contacted",
       "sources": [
@@ -106,7 +107,8 @@
         "portal.ct.gov OHS 2022 inventory Table 6",
         "npiregistry.cms.hhs.gov (NPI 1871550392)",
         "hartfordbusiness.com/article/ct-surgery-center-plans-move-from-hartford-to-new-50000-sq-ft-facility-in-farmington",
-        "starlingphysicians.com/new-surgery-center-opening-in-farmington (search snippet)"
+        "starlingphysicians.com/new-surgery-center-opening-in-farmington (search snippet)",
+        "aaahc.org/find-accredited-organizations/?state=CT"
       ]
     },
     {
@@ -119,7 +121,7 @@
       "website": "",
       "contact": "Kenneth Rosenquest – COO (NPI authorized official; same official on several CSA/HHC centers)",
       "email": "Not public – call center",
-      "notes": "Developed 2004 by Orthopedic Associates of Hartford with Constitution Surgery Alliance as the region's first physician-owned orthopedic ASC; named to Newsweek's best ASCs 2027 list. No HHC stake found for this centre (HHC's stake is in HHC Hartford Surgery Center, also with OAH and CSA) – verify. LICENCE CHECK: DPH roster shows it ACTIVE but with expiration 09/30/2026 – confirm renewal.",
+      "notes": "Developed 2004 by Orthopedic Associates of Hartford with Constitution Surgery Alliance as the region's first physician-owned orthopedic ASC; named to Newsweek's best ASCs 2027 list. No HHC stake found for this centre (HHC's stake is in HHC Hartford Surgery Center, also with OAH and CSA) – verify. LICENCE CHECK: DPH roster shows it ACTIVE but with expiration 09/30/2026 – confirm renewal. AAAHC-accredited (listed as Orthopedic Associates Surgery Center, LLC; checked 2026-12-11).",
       "chain": "Constitution Surgery Alliance (CSA, management partner)",
       "status": "Not contacted",
       "sources": [
@@ -127,7 +129,8 @@
         "portal.ct.gov OHS 2022 inventory Table 6",
         "npiregistry.cms.hhs.gov (NPI 1457370447)",
         "beckersspine.com (Orthopedic Associates of Hartford opens $30M outpatient surgery center)",
-        "webull.com/news/15740938708329472 (Newsweek 2027 list press release)"
+        "webull.com/news/15740938708329472 (Newsweek 2027 list press release)",
+        "aaahc.org/find-accredited-organizations/?state=CT"
       ]
     },
     {
@@ -182,7 +185,7 @@
       "website": "",
       "contact": "Meaghan Watson – Administrator (NPI authorized official, 2020)",
       "email": "Not public – call center",
-      "notes": "Single-specialty endoscopy centre (CON 2004). Hartford HealthCare's digestive-health pages list it among its locations, but no ownership document found – if HHC holds a stake, move to tier C (state chat's call). DPH licence 000291, active to 09/30/2027.",
+      "notes": "Single-specialty endoscopy centre (CON 2004). Hartford HealthCare's digestive-health pages list it among its locations, but no ownership document found – if HHC holds a stake, move to tier C (state chat's call). DPH licence 000291, active to 09/30/2027. AAAHC-accredited (listed as Central Connecticut Endoscopy Center, LLC; checked 2026-12-11).",
       "chain": "Hartford HealthCare (listed as HHC-affiliated – ownership verify)",
       "status": "Not contacted",
       "sources": [
@@ -190,7 +193,8 @@
         "portal.ct.gov OHS 2022 inventory Table 6",
         "npiregistry.cms.hhs.gov (NPI 1124131636)",
         "hartfordhealthcare.org/services/digestive-health-institute/locations (search snippet)",
-        "portal.ct.gov/-/media/ohs/ohca/condecisions/0330187pdf.pdf"
+        "portal.ct.gov/-/media/ohs/ohca/condecisions/0330187pdf.pdf",
+        "aaahc.org/find-accredited-organizations/?state=CT"
       ]
     },
     {
@@ -203,14 +207,15 @@
       "website": "",
       "contact": "Cheryl Parent – Administrator (NPI authorized official; also on Glastonbury Surgery Center)",
       "email": "Not public – call center",
-      "notes": "Founded 2017 as a JV of Hartford HealthCare, Orthopedic Associates of Hartford and CSA. Pitch through HHC / CSA corporate.",
+      "notes": "Founded 2017 as a JV of Hartford HealthCare, Orthopedic Associates of Hartford and CSA. Pitch through HHC / CSA corporate. AAAHC-accredited (listed as HHC Hartford Surgery Center, LLC; checked 2026-12-11).",
       "chain": "Hartford HealthCare; Constitution Surgery Alliance (CSA)",
       "status": "Not contacted",
       "sources": [
         "elicense.ct.gov roster – Ambulatory Surgical Center (licence 000355)",
         "portal.ct.gov OHS 2022 inventory Table 6",
         "npiregistry.cms.hhs.gov (NPI 1336695188)",
-        "patch.com/connecticut/hartford/hartford-healthcare-surgery-center-earns-dual-advanced-certification-joint"
+        "patch.com/connecticut/hartford/hartford-healthcare-surgery-center-earns-dual-advanced-certification-joint",
+        "aaahc.org/find-accredited-organizations/?state=CT"
       ]
     },
     {
@@ -223,7 +228,7 @@
       "website": "",
       "contact": "Cheryl Parent – Administrator (NPI authorized official)",
       "email": "Not public – call center",
-      "notes": "Opened 2010 as a 50/50 JV of Hartford Hospital and orthopedic surgeons (developed by HVP); now listed by Hartford HealthCare as one of its surgery centers and by CSA as a partnered center.",
+      "notes": "Opened 2010 as a 50/50 JV of Hartford Hospital and orthopedic surgeons (developed by HVP); now listed by Hartford HealthCare as one of its surgery centers and by CSA as a partnered center. AAAHC-accredited (listed as Glastonbury Surgery Center, LLC; checked 2026-12-11).",
       "chain": "Hartford HealthCare; Constitution Surgery Alliance (CSA)",
       "status": "Not contacted",
       "sources": [
@@ -232,7 +237,8 @@
         "npiregistry.cms.hhs.gov (NPI 1669701157)",
         "hartfordhospital.org/locations/hartford-healthcare-surgery-centers/glastonbury-surgery-center",
         "csasurgery.com/partnered-centers/glastonbury-surgery-center",
-        "beckersasc.com (New Connecticut Surgery Center Opens in Glastonbury, 2010)"
+        "beckersasc.com (New Connecticut Surgery Center Opens in Glastonbury, 2010)",
+        "aaahc.org/find-accredited-organizations/?state=CT"
       ]
     },
     {
@@ -245,7 +251,7 @@
       "website": "csasurgery.com/partnered-centers/rocky-hill-surgery-center-2",
       "contact": "Kenneth Rosenquest – COO (NPI authorized official)",
       "email": "Not public – call center",
-      "notes": "Owned by 13 surgeons and CSA; HHC's Hospital of Central Connecticut sought a 51% stake and HHC lists it as a JV. If that stake was never completed, it is physician-owned and should move to tier B – verify.",
+      "notes": "Owned by 13 surgeons and CSA; HHC's Hospital of Central Connecticut sought a 51% stake and HHC lists it as a JV. If that stake was never completed, it is physician-owned and should move to tier B – verify. AAAHC-accredited (listed as Rocky Hill Surgery Center LLC; checked 2026-12-11).",
       "chain": "Hartford HealthCare (HOCC, 51% sought); Constitution Surgery Alliance (CSA)",
       "status": "Not contacted",
       "sources": [
@@ -253,7 +259,8 @@
         "portal.ct.gov OHS 2022 inventory Table 6",
         "npiregistry.cms.hhs.gov (NPI 1083188478)",
         "hartfordbusiness.com/article/hospital-of-central-ct-eyes-stake-in-rocky-hill-surgery-facility",
-        "beckersasc.com (Hartford HealthCare, Constitution Surgery open new ASC – 4 insights)"
+        "beckersasc.com (Hartford HealthCare, Constitution Surgery open new ASC – 4 insights)",
+        "aaahc.org/find-accredited-organizations/?state=CT"
       ]
     },
     {
@@ -288,14 +295,15 @@
       "website": "",
       "contact": "Dr. Jeffrey Nestler – Medical Director (NPI authorized official; also President of Connecticut GI PLLC)",
       "email": "Not public – call center",
-      "notes": "2008 CON names Hartford Hospital and CTGI Glastonbury Endoscopy Center, LLC as applicants; HHC lists it under Connecticut GI locations. Same group as Connecticut GI Endoscopy Center (Bloomfield) – one pitch could cover both.",
+      "notes": "2008 CON names Hartford Hospital and CTGI Glastonbury Endoscopy Center, LLC as applicants; HHC lists it under Connecticut GI locations. Same group as Connecticut GI Endoscopy Center (Bloomfield) – one pitch could cover both. AAAHC-accredited (listed as Glastonbury Endoscopy Center, LLC; checked 2026-12-11).",
       "chain": "Hartford HealthCare (Hartford Hospital JV); GI Alliance / Cardinal Health (via Connecticut GI – verify)",
       "status": "Not contacted",
       "sources": [
         "elicense.ct.gov roster – Ambulatory Surgical Center (licence 000327)",
         "portal.ct.gov OHS 2022 inventory Table 6",
         "npiregistry.cms.hhs.gov (NPI 1659525020)",
-        "portal.ct.gov/-/media/ohs/ohca/condecisions/decisions_2008/0830920mdfpdf.pdf"
+        "portal.ct.gov/-/media/ohs/ohca/condecisions/decisions_2008/0830920mdfpdf.pdf",
+        "aaahc.org/find-accredited-organizations/?state=CT"
       ]
     },
     {
@@ -308,14 +316,15 @@
       "website": "",
       "contact": "Carissa Beaulieu – Administrator (NPI authorized official)",
       "email": "Not public – call center",
-      "notes": "Surgical Care Affiliates (Optum) filed a CON in 2021 to take a controlling interest and took over management in Dec 2020/21. Pitch through SCA corporate.",
+      "notes": "Surgical Care Affiliates (Optum) filed a CON in 2021 to take a controlling interest and took over management in Dec 2020/21. Pitch through SCA corporate. AAAHC-accredited (listed as Bloomfield ASC, LLC; checked 2026-12-11).",
       "chain": "SCA Health (Surgical Care Affiliates / Optum)",
       "status": "Not contacted",
       "sources": [
         "elicense.ct.gov roster – Ambulatory Surgical Center (licence 000350)",
         "portal.ct.gov OHS 2022 inventory Table 6",
         "npiregistry.cms.hhs.gov (NPI 1255797726)",
-        "hartfordbusiness.com/article/optum-move-to-buy-bloomfield-surgical-center-highlights-post-pandemic-shifts-in-care"
+        "hartfordbusiness.com/article/optum-move-to-buy-bloomfield-surgical-center-highlights-post-pandemic-shifts-in-care",
+        "aaahc.org/find-accredited-organizations/?state=CT"
       ]
     },
     {
@@ -328,7 +337,7 @@
       "website": "",
       "contact": "Jeffrey Snodgrass – President (NPI authorized official; AmSurg officer also on Wilton Surgery Center and Diagnostic Endoscopy, Fairfield list)",
       "email": "Not public – call center",
-      "notes": "Physicians hold 49% through a holding company and AmSurg Holdings 51%; included in Ascension's $3.9B AmSurg acquisition (FTC approved June 2026; closed). ReFocus Eye Health's Bloomfield practice is in the same building.",
+      "notes": "Physicians hold 49% through a holding company and AmSurg Holdings 51%; included in Ascension's $3.9B AmSurg acquisition (FTC approved June 2026; closed). ReFocus Eye Health's Bloomfield practice is in the same building. AAAHC-accredited (listed as Bloomfield Eye Surgery Center; checked 2026-12-11).",
       "chain": "AmSurg (Ascension)",
       "status": "Not contacted",
       "sources": [
@@ -337,7 +346,8 @@
         "npiregistry.cms.hhs.gov (NPI 1265405203)",
         "bloomfieldct.gov/DocumentCenter/View/7504/Public-Notice-Ascension-4896-8248-2804-2",
         "cthosp.org/daily-news-clip/5-ct-surgical-centers-included-in-ascensions-3-9b-bid-to-acquire-amsurg",
-        "about.ascension.org/news/2026/06/ftc-approves-ascensions-acquisition-of-amsurg-ascs"
+        "about.ascension.org/news/2026/06/ftc-approves-ascensions-acquisition-of-amsurg-ascs",
+        "aaahc.org/find-accredited-organizations/?state=CT"
       ]
     },
     {
@@ -350,14 +360,15 @@
       "website": "",
       "contact": "Ellen Kelting – Billing Manager (NPI authorized official); Administrator (not public)",
       "email": "Not public – call center",
-      "notes": "Saint Francis (Trinity Health Of New England) endoscopy centre. Pitch through Trinity supply chain.",
+      "notes": "Saint Francis (Trinity Health Of New England) endoscopy centre. Pitch through Trinity supply chain. AAAHC-accredited (listed as Saint Francis GI Endoscopy, LLC; checked 2026-12-11).",
       "chain": "Trinity Health Of New England (Saint Francis)",
       "status": "Not contacted",
       "sources": [
         "elicense.ct.gov roster – Ambulatory Surgical Center (licence 000321)",
         "portal.ct.gov OHS 2022 inventory Table 6",
         "npiregistry.cms.hhs.gov (NPI 1558524298)",
-        "doctor.webmd.com/practice/saint-francis-gi-endoscopy-llc-2bc078c7-4703-e211-a42b-001f29e3eb44"
+        "doctor.webmd.com/practice/saint-francis-gi-endoscopy-llc-2bc078c7-4703-e211-a42b-001f29e3eb44",
+        "aaahc.org/find-accredited-organizations/?state=CT"
       ]
     },
     {
@@ -370,14 +381,15 @@
       "website": "",
       "contact": "Deborah Bitsoli – President (NPI authorized official; also President of Trinity Health Of New England Provider Network)",
       "email": "Not public – call center",
-      "notes": "Newest licensed ASC in the county (DPH licence 11/19/2024). Planned 51/49 Trinity/physician JV was dropped; now wholly owned by Trinity, which may invite physicians later. The old Johnson Surgery Center NPI (1255338232, same address) is likely superseded.",
+      "notes": "Newest licensed ASC in the county (DPH licence 11/19/2024). Planned 51/49 Trinity/physician JV was dropped; now wholly owned by Trinity, which may invite physicians later. The old Johnson Surgery Center NPI (1255338232, same address) is likely superseded. AAAHC-accredited (listed as Enfield Surgery Center, LLC; checked 2026-12-11).",
       "chain": "Trinity Health Of New England (Johnson Memorial Hospital)",
       "status": "Not contacted",
       "sources": [
         "elicense.ct.gov roster – Ambulatory Surgical Center (licence 000381)",
         "npiregistry.cms.hhs.gov (NPI 1144001181)",
         "beckersasc.com/new-asc-development/johnson-memorial-hospital-opens-asc",
-        "hartfordbusiness.com/article/johnson-memorial-hospital-eyes-178m-enfield-surgical-center-to-be-partially-owned-by"
+        "hartfordbusiness.com/article/johnson-memorial-hospital-eyes-178m-enfield-surgical-center-to-be-partially-owned-by",
+        "aaahc.org/find-accredited-organizations/?state=CT"
       ]
     },
     {

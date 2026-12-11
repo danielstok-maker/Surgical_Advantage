@@ -8,7 +8,7 @@ Priority tiers: **A** = independent vascular/IR/OBL (best fit) · **B** = indepe
 
 Searched on 2026-12-11.
 
-Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. New Haven County is thin on independent OBLs: most vascular/IR work is in Yale New Haven Health, Hartford HealthCare (HHC/MidState) or Trinity (Saint Mary's) hospital programs, which are excluded. HHC is unusually present in the ASC market here (JV or affiliated centers in Hamden, Wallingford, Milford and Cheshire) – all tier C. Listed under Fairfield County, not here (coordinator dedup note 2026-12-11): The Vascular Experts / Southern Connecticut Vascular Center (one group, admin office Shelton; all sites incl. Southbury 1449 Old Waterbury Rd Ste 101–102) and Vein Institute of Connecticut (HQ Newtown; all sites incl. Milford, 51 Roses Mill Rd). CVR's other CT sites are outside this county. Yale's Temple Surgical Center (60 Temple St) is now a hospital division – excluded as HOPD. Several sites (CT DPH, hartfordhealthcare.org, the chain websites) could not be fetched; their data came from NPI registry, CMS ASC dataset and search snippets. Cross-check (coordinator's new sources): CT OHS 2022 inventory Table 6 (DPH licensed outpatient surgical facilities) was downloaded from portal.ct.gov and lists 12 New Haven County OSFs – all already on this list; no new ASCs found. The QuadA, AAAHC, IAC and Medicare Care Compare facility searches are interactive search apps (JS/recaptcha/token-based) that could not be queried from this session, and jointcommission.org returned 403; accreditation claims therefore remain from practice/directory pages. Care Compare's ASC data is the same CMS dataset already used (data.cms.gov 4jcv-atw7). Yale Health Center Outpatient Services (55 Lock St, Yale University student health OSF) left out – university facility, not a fit.
+Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. New Haven County is thin on independent OBLs: most vascular/IR work is in Yale New Haven Health, Hartford HealthCare (HHC/MidState) or Trinity (Saint Mary's) hospital programs, which are excluded. HHC is unusually present in the ASC market here (JV or affiliated centers in Hamden, Wallingford, Milford and Cheshire) – all tier C. Listed under Fairfield County, not here (coordinator dedup note 2026-12-11): The Vascular Experts / Southern Connecticut Vascular Center (one group, admin office Shelton; all sites incl. Southbury 1449 Old Waterbury Rd Ste 101–102) and Vein Institute of Connecticut (HQ Newtown; all sites incl. Milford, 51 Roses Mill Rd). CVR's other CT sites are outside this county. Yale's Temple Surgical Center (60 Temple St) is now a hospital division – excluded as HOPD. Several sites (CT DPH, hartfordhealthcare.org, the chain websites) could not be fetched; their data came from NPI registry, CMS ASC dataset and search snippets. Cross-check (coordinator's new sources): CT OHS 2022 inventory Table 6 (DPH licensed outpatient surgical facilities) was downloaded from portal.ct.gov and lists 12 New Haven County OSFs – all already on this list; no new ASCs found. The QuadA, AAAHC, IAC and Medicare Care Compare facility searches are interactive search apps (JS/recaptcha/token-based) that could not be queried from this session, and jointcommission.org returned 403; accreditation claims therefore remain from practice/directory pages. Care Compare's ASC data is the same CMS dataset already used (data.cms.gov 4jcv-atw7). Yale Health Center Outpatient Services (55 Lock St, Yale University student health OSF) left out – university facility, not a fit. Verification pass 2026-12-11: AAAHC CT directory cross-checked; 10 facilities confirmed AAAHC-accredited. Facilities without that note were not found in AAAHC (they may hold Joint Commission/QuadA/Medicare accreditation instead).
 
 ## Prospect list
 
@@ -135,8 +135,8 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Contact:** Susan Bader – CEO (NPI authorized official, practice and ASC)
 - **Email:** Not public – call (203) 483-2024
 - **Specialties:** Orthopedics, sports medicine, hand, spine
-- **Notes:** Physician-owned ortho group's ASC; NPI updated 2026-05. Check whether the group is part of Connecticut Orthopaedics (the HHC JV partner at the Milford ortho ASC) – if so, note the relationship. DPH-licensed OSF: 4 ORs, 1 procedure room (2022).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1811318785 ASC; 1609167261 practice); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001019); portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022)
+- **Notes:** Physician-owned ortho group's ASC; NPI updated 2026-05. Check whether the group is part of Connecticut Orthopaedics (the HHC JV partner at the Milford ortho ASC) – if so, note the relationship. DPH-licensed OSF: 4 ORs, 1 procedure room (2022). AAAHC-accredited (listed as Connecticut Orthopaedic Specialists Outpatient Surgical Center LLC; checked 2026-12-11).
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1811318785 ASC; 1609167261 practice); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001019); portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022); aaahc.org/find-accredited-organizations/?state=CT
 
 ---
 
@@ -163,8 +163,8 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Contact:** Dr. Christopher Illick – Partner (NPI authorized official). Physicians listed: Dr. Kenneth Barshop, Dr. Michael Dorfman.
 - **Email:** Not public – call (203) 481-0315
 - **Specialties:** Colonoscopy, endoscopy
-- **Notes:** Physician-owned GI practice ASC. Addresses conflict between directories. DPH-licensed OSF at 687 Main St (confirms this address).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1972758183); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001054); carelistings.com/surgical-centers/branford-ct/digestive-disease-associates-endoscopy-suite/5ace87ea93efd2372f978b0a; portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022)
+- **Notes:** Physician-owned GI practice ASC. Addresses conflict between directories. DPH-licensed OSF at 687 Main St (confirms this address). AAAHC-accredited (listed as Digestive Disease Associates Endoscopy Suite, LLC; checked 2026-12-11).
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1972758183); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001054); carelistings.com/surgical-centers/branford-ct/digestive-disease-associates-endoscopy-suite/5ace87ea93efd2372f978b0a; portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022); aaahc.org/find-accredited-organizations/?state=CT
 
 ---
 
@@ -177,8 +177,8 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Contact:** Diane Youd – Administrator (NPI authorized official)
 - **Email:** Not public – call (203) 756-6422
 - **Specialties:** Colonoscopy, upper endoscopy, polypectomy
-- **Notes:** Linked to Naugatuck Valley Gastroenterology Consultants (Drs. Leventhal, Schore, Rockoff); some physicians also listed at 166 Waterbury Rd, Prospect. Physician-owned per available info – verify. DPH licenses it as Waterbury Surgery Center, LLC, 1312 W Main St Ste 101: 3 ORs, 2 procedure rooms (2022) – more than endoscopy only; ask about specialty mix.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1043283906); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001040); newchoicehealth.com/f/1043283906/naugatuck-valley-endoscopy-group; portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022)
+- **Notes:** Linked to Naugatuck Valley Gastroenterology Consultants (Drs. Leventhal, Schore, Rockoff); some physicians also listed at 166 Waterbury Rd, Prospect. Physician-owned per available info – verify. DPH licenses it as Waterbury Surgery Center, LLC, 1312 W Main St Ste 101: 3 ORs, 2 procedure rooms (2022) – more than endoscopy only; ask about specialty mix. AAAHC-accredited (listed as Naugatuck Valley Endoscopy Center, LLC; checked 2026-12-11).
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1043283906); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001040); newchoicehealth.com/f/1043283906/naugatuck-valley-endoscopy-group; portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022); aaahc.org/find-accredited-organizations/?state=CT
 
 ---
 
@@ -205,8 +205,8 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Contact:** Lori Woodworth – CEO (NPI authorized official)
 - **Email:** Not public – call (203) 453-0416
 - **Specialties:** Not confirmed (WebMD: 18 physicians in 11 specialties)
-- **Notes:** Separate from the Yale Shoreline Surgery Center at 111 Goose Ln. Specialty mix and ownership not public – verify. DPH-licensed OSF: 3 ORs (2022).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1962879932); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001062); doctor.webmd.com/practice/guilford-surgery-center-llc-bc175380-5699-4a58-9023-1b860c8ddf8f; portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022)
+- **Notes:** Separate from the Yale Shoreline Surgery Center at 111 Goose Ln. Specialty mix and ownership not public – verify. DPH-licensed OSF: 3 ORs (2022). AAAHC-accredited (listed as Guilford Surgery Center, LLC; checked 2026-12-11).
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1962879932); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001062); doctor.webmd.com/practice/guilford-surgery-center-llc-bc175380-5699-4a58-9023-1b860c8ddf8f; portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022); aaahc.org/find-accredited-organizations/?state=CT
 
 ---
 
@@ -219,8 +219,8 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Contact:** Dr. Jeffrey Snodgrass – President (NPI authorized official). Dr. James R. Pinke listed at the site.
 - **Email:** Not public – call (203) 878-2010
 - **Specialties:** Cataract and ophthalmic surgery
-- **Notes:** 2006 state filing: 100% owned by 13 physicians. Check for any later sale (CT ophthalmology has PE-backed buyers, e.g. ReFocus). DPH-licensed OSF: 2 ORs, 1 procedure room (2022).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1689693970); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001031); portal.ct.gov/-/media/ohs/ohca/condeterminations/0630687dtrpdf.pdf; portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022)
+- **Notes:** 2006 state filing: 100% owned by 13 physicians. Check for any later sale (CT ophthalmology has PE-backed buyers, e.g. ReFocus). DPH-licensed OSF: 2 ORs, 1 procedure room (2022). AAAHC-accredited (listed as Connecticut Eye Surgery Center South, LLC; checked 2026-12-11).
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1689693970); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001031); portal.ct.gov/-/media/ohs/ohca/condeterminations/0630687dtrpdf.pdf; portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022); aaahc.org/find-accredited-organizations/?state=CT
 
 ---
 
@@ -234,8 +234,8 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Email:** Not public – call (203) 574-2020
 - **Specialties:** Cataract and ophthalmic surgery
 - **Chain:** ReFocus Eye Health (PE-backed ophthalmology MSO)
-- **Notes:** State filing: ReFocus Eye Health of CT, P.C. (physician-owned) 60%, ReFocus Management Services 40%. ReFocus Eye Health is a PE-backed ophthalmology MSO that bought OptiCare. Kept tier B (physician-majority, MSO partner, same rule as Frontier) – the main chat may prefer C. Pitch could go to ReFocus corporate for all its centers. DPH-licensed OSF: 2 ORs, 1 procedure room (2022).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1083228365); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001007); dphconwebportal.ct.gov/Report/CONAttachment_Download?aid=2912 (search snippet); prnewswire.com/news-releases/refocus-eye-health-acquires-opticare-eye-health--vision-centers-301104068.html; portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022)
+- **Notes:** State filing: ReFocus Eye Health of CT, P.C. (physician-owned) 60%, ReFocus Management Services 40%. ReFocus Eye Health is a PE-backed ophthalmology MSO that bought OptiCare. Kept tier B (physician-majority, MSO partner, same rule as Frontier) – the main chat may prefer C. Pitch could go to ReFocus corporate for all its centers. DPH-licensed OSF: 2 ORs, 1 procedure room (2022). AAAHC-accredited (listed as Refocus Surgery Centers, LLC (Waterbury); checked 2026-12-11).
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1083228365); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001007); dphconwebportal.ct.gov/Report/CONAttachment_Download?aid=2912 (search snippet); prnewswire.com/news-releases/refocus-eye-health-acquires-opticare-eye-health--vision-centers-301104068.html; portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022); aaahc.org/find-accredited-organizations/?state=CT
 
 ---
 
@@ -323,8 +323,8 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Email:** Not public – call
 - **Specialties:** Orthopedics, spine, total joints, podiatry, pain, ophthalmology, plastics, GI
 - **Chain:** SCA Health (Optum) / Hartford HealthCare
-- **Notes:** Opened by Surgical Care Affiliates (SCA Health, Optum) with local physicians (Hartford Business); Hartford HealthCare lists this address as a digestive-health ASC. Ownership split not public. CMS complaint/recertification survey in 2025. DPH-licensed OSF (2022).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1922576818); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001068); hartfordbusiness.com/article/outpatient-surgery-center-to-open-in-hamden-this-fall/; beckersasc.com (North East Alliance Surgery Center to open – 5 key points); portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022)
+- **Notes:** Opened by Surgical Care Affiliates (SCA Health, Optum) with local physicians (Hartford Business); Hartford HealthCare lists this address as a digestive-health ASC. Ownership split not public. CMS complaint/recertification survey in 2025. DPH-licensed OSF (2022). AAAHC-accredited (listed as Greater New Haven ASC, LLC (Hamden); checked 2026-12-11).
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1922576818); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001068); hartfordbusiness.com/article/outpatient-surgery-center-to-open-in-hamden-this-fall/; beckersasc.com (North East Alliance Surgery Center to open – 5 key points); portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022); aaahc.org/find-accredited-organizations/?state=CT
 
 ---
 
@@ -338,8 +338,8 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Email:** Not public
 - **Specialties:** Colonoscopy, endoscopy
 - **Chain:** Hartford HealthCare (MidState Medical Center JV)
-- **Notes:** 2016 CON: joint venture of MidState Endoscopy Center Holdings and MidState Medical Center (Hartford HealthCare). HHC lists it as 'Wallingford Surgery Center'. DPH-licensed OSF: 3 procedure rooms (2022).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1255820544); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001066); portal.ct.gov/-/media/ohs/ohca/conapplications/2016/1632136conpdf.pdf; portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022)
+- **Notes:** 2016 CON: joint venture of MidState Endoscopy Center Holdings and MidState Medical Center (Hartford HealthCare). HHC lists it as 'Wallingford Surgery Center'. DPH-licensed OSF: 3 procedure rooms (2022). AAAHC-accredited (listed as Wallingford Endoscopy Center LLC; checked 2026-12-11).
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1255820544); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001066); portal.ct.gov/-/media/ohs/ohca/conapplications/2016/1632136conpdf.pdf; portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022); aaahc.org/find-accredited-organizations/?state=CT
 
 ---
 
@@ -353,8 +353,8 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Email:** Not public
 - **Specialties:** Orthopedics, spine, podiatry, pain management
 - **Chain:** Hartford HealthCare (JV; CSA Surgery partner)
-- **Notes:** JV of Hartford HealthCare, Connecticut Orthopaedics and Milford Podiatry Associates; managed through CSA Surgery (csasurgery.com). CMS file shows ZIP 06037 in error. DPH-licensed OSF: 3 ORs, 1 procedure room (2022).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1477017648); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001069); csasurgery.com/partnered-centers/connecticut-orthopaedic-surgery-center/ (search snippet); portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022)
+- **Notes:** JV of Hartford HealthCare, Connecticut Orthopaedics and Milford Podiatry Associates; managed through CSA Surgery (csasurgery.com). CMS file shows ZIP 06037 in error. DPH-licensed OSF: 3 ORs, 1 procedure room (2022). AAAHC-accredited (listed as Connecticut Orthopaedic Surgery Center (Milford); checked 2026-12-11).
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1477017648); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001069); csasurgery.com/partnered-centers/connecticut-orthopaedic-surgery-center/ (search snippet); portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022); aaahc.org/find-accredited-organizations/?state=CT
 
 ---
 
@@ -368,8 +368,8 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Email:** Not public
 - **Specialties:** Gastroenterology, orthopedics, pain management
 - **Chain:** Hartford HealthCare
-- **Notes:** CMS lists the city as Southington (06489) while NPI and HHC list Cheshire – verify. Hartford HealthCare-branded ASC; Hartford County search should not re-list. DPH licenses it as 'Cheshire Surgery Center' at 765 W Johnson Ave, Cheshire – confirms Cheshire location.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1528479664); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001060); hartfordhealthcare.org/locations-partners/ambulatory-centers (search snippet); portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022)
+- **Notes:** CMS lists the city as Southington (06489) while NPI and HHC list Cheshire – verify. Hartford HealthCare-branded ASC; Hartford County search should not re-list. DPH licenses it as 'Cheshire Surgery Center' at 765 W Johnson Ave, Cheshire – confirms Cheshire location. AAAHC-accredited (listed as HHC Southington Surgery Center, LLC (Cheshire); checked 2026-12-11).
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1528479664); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001060); hartfordhealthcare.org/locations-partners/ambulatory-centers (search snippet); portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022); aaahc.org/find-accredited-organizations/?state=CT
 
 ---
 
