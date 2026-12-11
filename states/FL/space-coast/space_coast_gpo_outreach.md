@@ -345,7 +345,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 - **Email:** Not public – call the office
 - **Specialties:** Cataract / eye surgery
 - **Chain:** Health First (29% minority)
-- **Notes:** AHCA: ASC of Brevard II LLC 70%, Health First Shared Services Inc. 29% (hospital minority). Kept B as physician-majority. Move to C if the state chat treats a Health First stake as a hospital JV.
+- **Notes:** AHCA: ASC of Brevard II LLC 70%, Health First Shared Services Inc. 29% (hospital minority stake). Tier B confirmed by main 2026-12-11: a minority hospital stake doesn't move a centre to tier C.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5498
 
 ---

@@ -165,7 +165,7 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 
 **From Space Coast (2026-12-11):**
 - Possible new groups: **Privia Health** (may be behind Dr. Akash Patel's SCVIR / Elite Vascular Care; verify). **Star Medical LLC** (manages Surgery Center of Viera; family-linked, kept tier B).
-- Question: Ophthalmology Center of Brevard is 29% owned by Health First (hospital). Kept tier B; should a hospital minority stake move it to C?
+- Ophthalmology Center of Brevard (29% Health First): main confirmed tier B (minority stake).
 - Health systems: **Orlando Health** bought the former Steward hospitals (Rockledge, Melbourne Regional, Sebastian River) in 2024. **Health First** executive is an officer of both SCA Health Brevard centres (likely Health First JVs).
 - Chains seen again (add Space Coast sites): **AmSurg** (Space Coast Endoscopy, Surgery Center of Melbourne), **SCA Health** (Merritt Island SC, Melbourne SC), **Surgery Partners** (Space Coast SC), **USPI** (Titusville/Titan Health; Intracoastal, SCD #4 57%, USP manages; Advanced Center for Surgery–Vero), **Physician Partners of America** (Merritt Island Outpatient SC), **Upperline Healthcare** (Melbourne), **United Vein & Vascular Centers** (Vero Beach: now 3 FL areas), **Heart Beat Health / CCA OpCo** (Cardio Solz, Space Coast HVSC; both tier A; now 2 FL areas). Not found: USA Clinics, CVR, Azura, Metro Vein.
 - Left out: Health First Babcock, Cleveland Clinic Grove Place (hospital); Vascular Vein Centers' Viera office (listed under Orlando).
