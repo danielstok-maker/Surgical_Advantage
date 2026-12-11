@@ -4,6 +4,8 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
 
+- **PA complete: 6/6 areas, 131 prospects (36 A, 54 B, 41 C).** Final pass checked every ASC against the PA DOH licensed list, CMS POS and DOH surveys. Lehigh Valley fell from 26 to 15: 8 tier A rows dropped (2024 Medicare billing shows retired, absorbed or non-interventional practices) and 3 closed ASCs. Pittsburgh 26: McCandless and North Shore Endoscopy now AHN; Associates Surgery Centers is Spectrum/OCLI (C); Pittsburgh North Surgical Center is Lifeline Vascular (C). Optional extras, not started: 7 licensed Pittsburgh ASCs not yet rows (listed in PA STATE.md), and Venango/Mercer.
+
 - **FL Sarasota/Bradenton merged: 32 prospects (12 A, 12 B, 8 C)**; all 26 licensed ASCs checked against AHCA ownership. Best leads: Cardiovascular Solutions Institute, Sarasota Vascular Specialists, Coastal Cardiovascular Consultants, Florida Vein Center, Florida Lakes Vein Center. Open checks: Gulf Comprehensive SC (Covenant or USPI), The Eye Associates SC (possibly Eye Health America).
 
 - **The existing Base44 app is not a baseline.** The user started it but isn't happy with what was built. Every section (CRM, catalog, invoices) treats it and the mockups as ideas to learn from, may rebuild, and doesn't assume Base44 stays. "Stays in Base44 for now" only means nothing replaces it until that section starts.
