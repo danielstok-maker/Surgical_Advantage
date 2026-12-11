@@ -23,11 +23,11 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 | 7 | A | Florida Endovascular and Interventional | IR group practice – outpatient image-guided procedures (Miami Lakes & Plantation) | 15600 NW 67th Ave, Suite 101, Miami Lakes, FL 33014 (Plantation office also listed – address not confirmed) | (786) 534-2555 (Vitals); alt. (954) 805-3764 (NPI) | Practice administrator (not public). Physicians listed: Dr. Shaun L. Samuels, Dr. Curtis L. Anderson, Dr. Nicholas J. Hendricks, Dr. Vinayak Thakur and others (8 listed on WebMD) (NPI authorized official: Curtis Anderson) |
 | 8 | A | Vivid Vascular (Adam S. Gropper, MD) | Vein / vascular office practice (office-based) | 11760 Bird Rd (SW 40th St), Suite 506, Miami, FL 33175 (former Aventura site at 15400 Biscayne Blvd, Suite 103 listed as closed) | (305) 957-7277 (Dr. Gropper NPI, updated 6/2025, at the Aventura address) | Dr. Adam S. Gropper, MD – Founder |
 | 9 | A | Fox Vein & Laser Experts (Susan B. Fox, DO) | Vein / vascular medicine office practice – 2 sites | 2699 Stirling Rd, Suite 301-302, Hollywood (Fort Lauderdale), FL 33312; 603 N Flamingo Rd, Suite 365, Pembroke Pines, FL 33028 | (954) 965-4922 (alt. Miami New Times: Hollywood (954) 627-1045, Pembroke Pines (954) 737-5949); Dr. Fox NPI (updated 11/24/2026) lists (305) 595-6488 at 8501 SW 124th Ave Ste 211, Miami, FL 33183 | Dr. Susan B. Fox, DO – Founder; board certified in internal medicine, vascular medicine and phlebology |
-| 10 | B | The Palmetto Surgery Center (Digestive Medicine Associates) | GI / endoscopy ASC (physician-owned, AAAHC) | 2140 W 68th St, Suite 102, Hialeah, FL 33016 | (305) 512-8220; DMA practice lines (305) 825-7181 (Kendall) / (305) 822-4107 (Hialeah) | Yariela Castro – Administrator (AHCA) |
+| 10 | B | The Palmetto Surgery Center (Digestive Medicine Associates) | GI / endoscopy ASC (physician-owned, AAAHC per AHCA licence) | 2140 W 68th St, Suite 102, Hialeah, FL 33016 | (305) 512-8220; DMA practice lines (305) 825-7181 (Kendall) / (305) 822-4107 (Hialeah) | Yariela Castro – Administrator (AHCA) |
 | 11 | B | Surgery Center of Miami, LLC (Hialeah) | GI-focused ASC | 2140 W 68th St, Suite 300, Hialeah, FL 33016 | (305) 822-4107 (AHCA + NPI); alt. (305) 330-1974 (AHCA mailing line) | Yariela Castro – Administrator (AHCA); owners Drs. Francisco Maderal, Jeff L. Gonzalez, Joel Kertznus-Schwarz, Jorge Castaneda, Jose Martinez, Victor Padilla (16% each, AHCA) |
 | 12 | B | Center for Eye Surgery, LLC | Ophthalmic ASC (Medicare-certified, 2 ORs) | 6660 SW 117th Ave, Miami, FL 33183 | (305) 661-8588 (NPI; fax (305) 661-4963); alt. (786) 475-3856 (WebMD) | Barbara Cabrera – Administrator (AHCA); Dr. Zachary Segal – 95% owner (AHCA) |
 | 13 | B | Aran Eye Holdings ASCs: Douglas Laser and Surgery Center + Surgery Center of Coral Gables | Ophthalmic / laser ASC | 2550 S Douglas Rd, Suite 100, Coral Gables, FL 33134; and 1097 S Le Jeune Rd, 2nd Floor, Coral Gables, FL 33134 (owner office 7600 Corporate Center Dr, Miami 33126) | Douglas Laser (786) 924-1745 (AHCA); Surgery Center of Coral Gables (305) 461-1300 (AHCA + NPI); Aran Eye office (305) 815-3556 (AHCA) | Lucelia Plaza – Administrator of both ASCs (AHCA); Dr. Alberto Aran – board member (AHCA) |
-| 14 | B | Cypress Creek Outpatient Surgical Center | Multispecialty ASC (AAAHC) | 2122 W Cypress Creek Rd, Suite 120, Fort Lauderdale, FL 33309 | (954) 900-3382 (AHCA) | Liliana R. Lehmann – Administrator (AHCA) |
+| 14 | B | Cypress Creek Outpatient Surgical Center | Multispecialty ASC (AAAHC per AHCA licence) | 2122 W Cypress Creek Rd, Suite 120, Fort Lauderdale, FL 33309 | (954) 900-3382 (AHCA) | Liliana R. Lehmann – Administrator (AHCA) |
 | 15 | B | Hallandale Outpatient Surgical Center | Multispecialty ASC | 306 E Hallandale Beach Blvd, Hallandale Beach, FL 33009 | (954) 458-1689 | Maday L. Ramos – Administrator (AHCA) |
 | 16 | B | Rand Surgical Pavilion (Rand Eye Institute) | Ophthalmic ASC | 5 W Sample Rd, Pompano Beach (Deerfield Beach per NPI), FL 33064 | (954) 782-1700 (fax (954) 782-3432) | Deborah G. Rand – Administrator (AHCA); Dr. William J. Rand – owner (AHCA) |
 | 17 | B | South Florida Same Day Surgery Center | Multispecialty ASC | 150 SW 12th Ave, Suite 450, Pompano Beach, FL 33069 (owner mailing: 7171 N University Dr, Tamarac) | (954) 708-1184 (AHCA) | Jessica Schlembach – Administrator (AHCA) |
@@ -37,8 +37,8 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 | 21 | C | Miami Vascular Specialists (Radiology Partners) | IR / vascular radiology group – part of a national radiology platform | 8950 N Kendall Dr, Miami, FL 33176 (alt. listing 1120 NW 14th St, Miami, FL 33136) | (305) 274-2030 | Corporate procurement (Radiology Partners) – not public. Physicians listed: Dr. Italo Linfante, Dr. Abilio A. Coello |
 | 22 | C | Westland Endoscopy Center (Gastro Health) | GI / endoscopy ASC (Joint Commission) – PE-backed GI platform | 135 W 49th St, Hialeah, FL 33012 | (305) 825-1487 (AHCA) | Eduardo Soler – Administrator (AHCA) |
 | 23 | C | The Surgery Center at Doral (SCA Health) | Multispecialty ASC – management-company affiliated | 3650 NW 82nd Ave, Suite 101, Doral, FL 33166 | (305) 341-7280 (fax (305) 341-7290) | Daniel Navarro – Administrator (AHCA); Dr. Alejandro Badia – 24% owner (AHCA) |
-| 24 | C | Coral Gables Surgery Center (USPI / National Surgery Center Holdings) | Multispecialty ASC (AAAHC, Medicare-certified, ~21 ORs per one listing) | 2645 Douglas Rd (SW 37th Ave), Suite 400, Miami (Coral Gables), FL 33133 | (305) 461-3229 (AHCA + NPI); alt. (305) 606-9252 (AHCA) | Liliana Cabal – Administrator (AHCA) |
-| 25 | C | Weston Outpatient Surgical Center (AmSurg affiliate) | Multispecialty ASC (AAAHC, Medicare-certified) | 2229 N Commerce Pkwy, Weston, FL 33326 | (954) 703-3000 (AHCA); AmSurg corporate (615) 240-3820 | Ashley Manresa – Administrator (AHCA) |
+| 24 | C | Coral Gables Surgery Center (USPI / National Surgery Center Holdings) | Multispecialty ASC (AAAHC per AHCA licence, Medicare-certified, ~21 ORs per one listing) | 2645 Douglas Rd (SW 37th Ave), Suite 400, Miami (Coral Gables), FL 33133 | (305) 461-3229 (AHCA + NPI); alt. (305) 606-9252 (AHCA) | Liliana Cabal – Administrator (AHCA) |
+| 25 | C | Weston Outpatient Surgical Center (AmSurg affiliate) | Multispecialty ASC (AAAHC per AHCA licence, Medicare-certified) | 2229 N Commerce Pkwy, Weston, FL 33326 | (954) 703-3000 (AHCA); AmSurg corporate (615) 240-3820 | Ashley Manresa – Administrator (AHCA) |
 | 26 | C | The Surgery Center of Fort Lauderdale (USPI) | Multispecialty ASC (Medicare-certified, 8 ORs) | 4485 N State Road 7, Lauderdale Lakes, FL 33319 | (954) 735-0096 | Estella Castoreno – Administrator (AHCA) |
 
 ## Facility details
@@ -180,7 +180,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Contact:** Yariela Castro – Administrator (AHCA)
 - **Email:** Not public – call center
 - **Specialties:** Colonoscopy, upper endoscopy, other GI endoscopic procedures
-- **Notes:** Verified 2026-12-11: AHCA lic. 1055 LICENSED to 3/30/2027, AAAHC; owner GI Endoscopy Partners, Inc (100%); same administrator as The Surgery Center of Miami. Becker's: DMA practices are physician-owned and run; opened a fourth facility in Kendall and earned AAAHC accreditation for its ASC. Good independent GI target – not part of Gastro Health.
+- **Notes:** Verified 2026-12-11: AHCA lic. 1055 LICENSED to 3/30/2027, AAAHC per AHCA licence; owner GI Endoscopy Partners, Inc (100%); same administrator as The Surgery Center of Miami. Becker's: DMA practices are physician-owned and run; opened a fourth facility in Kendall and earned AAAHC accreditation for its ASC. Good independent GI target – not part of Gastro Health.
 - **Sources:** doctor.webmd.com/practice/the-palmetto-surgery-center-8fb178c7-4703-e211-a42b-001f29e3eb44; vitals.com/practice/the-palmetto-surgery-center-8fb178c7-4703-e211-a42b-001f29e3eb44; cortico.health/clinics/hialeah-fl/palmetto-asc-72655/; beckersasc.com/asc-transactions-and-valuation-issues/digestive-medicine-associates-opens-fourth-facility-4-key-notes/; superpages.com/miami-fl/bpp/digestive-medicine-associates-509695583; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5359
 
 ---
@@ -194,7 +194,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Contact:** Yariela Castro – Administrator (AHCA); owners Drs. Francisco Maderal, Jeff L. Gonzalez, Joel Kertznus-Schwarz, Jorge Castaneda, Jose Martinez, Victor Padilla (16% each, AHCA)
 - **Email:** Not public – call center
 - **Specialties:** Endoscopic and surgical GI procedures
-- **Notes:** Verified 2026-12-11: AHCA lic. 1573 LICENSED to 5/21/2028, AAAHC; six physicians own 16% each; mailing address 21 SW 57th Ave, Miami 33144. Shares administrator with The Palmetto Surgery Center (DMA) – pitch together. Same building (and same phone as DMA's Hialeah office) as The Palmetto Surgery Center – may be related to Digestive Medicine Associates; confirm before pitching separately. Ownership not public.
+- **Notes:** Verified 2026-12-11: AHCA lic. 1573 LICENSED to 5/21/2028, AAAHC per AHCA licence; six physicians own 16% each; mailing address 21 SW 57th Ave, Miami 33144. Shares administrator with The Palmetto Surgery Center (DMA) – pitch together. Same building (and same phone as DMA's Hialeah office) as The Palmetto Surgery Center – may be related to Digestive Medicine Associates; confirm before pitching separately. Ownership not public.
 - **Sources:** cortico.health/clinics/hialeah-fl/surgery-center-of-miami-72654/; stedi.com/site/npi-registry/npis/1669971495; incerto.ai/ascs/surgery-center-of-miami-llc-1669971495; doctor.webmd.com/practice/digestive-medicine-associates-49c430c8-4703-e211-a42b-001f29e3eb44-overview; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=414213
 
 ---
@@ -208,7 +208,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Contact:** Barbara Cabrera – Administrator (AHCA); Dr. Zachary Segal – 95% owner (AHCA)
 - **Email:** Not public – call center
 - **Specialties:** Cataract / IOL surgery and other ophthalmic procedures
-- **Notes:** Verified 2026-12-11: AHCA lic. 1412 LICENSED to 9/4/2028, AAAHC; Dr. Zachary Segal 95%, Sanjay Smith 5% – independent. Owner not public (12 physicians listed on WebMD). Check Sunbiz/NPI authorized official before outreach.
+- **Notes:** Verified 2026-12-11: AHCA lic. 1412 LICENSED to 9/4/2028, AAAHC per AHCA licence; Dr. Zachary Segal 95%, Sanjay Smith 5% – independent. Owner not public (12 physicians listed on WebMD). Check Sunbiz/NPI authorized official before outreach.
 - **Sources:** carelistings.com/surgical-centers/miami-fl/center-for-eye-surgery/619b15d04ddd7966636bfdde; npifinder.com/1134677990/center-for-eye-surgery-llc; doctor.webmd.com/practice/center-for-eye-surgery-b7a6e8b5-8cbd-45b9-bd08-2b2fd6d2d565; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=387255
 
 ---
@@ -223,7 +223,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Email:** Not public – call center
 - **Specialties:** Ophthalmic surgery (cataract, refractive)
 - **Chain:** Aran Eye Holdings LLC (owner of both ASCs)
-- **Notes:** Verified 2026-12-11: AHCA shows both ASCs (lic. 867 Douglas Laser, lic. 836 Surgery Center of Coral Gables, both LICENSED, AAAHC) are 100% owned by Aran Eye Holdings LLC with the same administrator – one pitch covers both. Merged the two former rows. Earlier sources tied Douglas Laser to Beraja; AHCA now names Aran Eye. Board members include Collin LeMaistre and Lee Scott Stern (check whether Aran Eye has an outside investor).
+- **Notes:** Verified 2026-12-11: AHCA shows both ASCs (lic. 867 Douglas Laser, lic. 836 Surgery Center of Coral Gables, both LICENSED, AAAHC per AHCA licence) are 100% owned by Aran Eye Holdings LLC with the same administrator – one pitch covers both. Merged the two former rows. Earlier sources tied Douglas Laser to Beraja; AHCA now names Aran Eye. Board members include Collin LeMaistre and Lee Scott Stern (check whether Aran Eye has an outside investor).
 - **Sources:** doctor.webmd.com/practice/beraja-clinics-laser-and-surgery-center-53b9d02d-c9ae-4abd-a643-9bfe55685740; vitals.com/practice/beraja-clinics-laser-and-surgery-center-53b9d02d-c9ae-4abd-a643-9bfe55685740; stedi.com/site/npi-registry/npis/1386654630; doximity.com/pub/victor-beraja-md; yellowpages.com/coral-gables-fl/mip/beraja-medical-institute-479350737; npiscan.com/npi/1487627642; npino.org/npi/surgery-center-of-coral-gables-llc-1487627642.html; cortico.health/clinics/coral-gables-fl/surgery-center-of-coral-gables-72355/; doctor.webmd.com/practice/surgery-center-of-coral-gables-1f552d0f-241f-4b4c-bd1a-ab069f041f3a; npifinder.com/1588669204/surgery-center-of-coral-gables-llc; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5582; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5517
 
 ---
@@ -238,7 +238,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Email:** Not public – call center
 - **Specialties:** Orthopedic/hand, ENT, general surgery, ophthalmology, pain management, podiatry, neurosurgery
 - **Chain:** Axis Health Care Partners LLC (management company; also manages Hallandale Outpatient SC and Surgery Center of Weston)
-- **Notes:** Verified 2026-12-11: AHCA lic. 1414 LICENSED to 9/25/2028, AAAHC (not closed). Owners: Lehmann family (LJL Member Holdings 40%, Liliana R. Lehmann) and physicians via a holding company; Axis Health Care Partners LLC manages (since 2/2018) and holds 15%.
+- **Notes:** Verified 2026-12-11: AHCA lic. 1414 LICENSED to 9/25/2028, AAAHC per AHCA licence (not closed). Owners: Lehmann family (LJL Member Holdings 40%, Liliana R. Lehmann) and physicians via a holding company; Axis Health Care Partners LLC manages (since 2/2018) and holds 15%.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=372597; stedi.com/site/npi-registry/npis/1679086078; carelistings.com/surgical-centers/fort-lauderdale-fl/cypress-creek-outpatient-surgical-center/619b15d04ddd7966636bfddb; incerto.ai/ascs/cypress-creek-outpatient-surgical-center-1679086078; turquoise.health/care/providers/28729/
 
 ---
@@ -253,7 +253,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Email:** Not public – call center
 - **Specialties:** Multispecialty incl. ophthalmic (cataract) cases
 - **Chain:** Axis Health Care Partners LLC (management company)
-- **Notes:** Verified 2026-12-11: AHCA lic. 1256 LICENSED to 12/2/2028, AAAHC. Owners: Hallandale Surgical Group LLCs (physicians) and LJL Member Holdings (Lehmann, 40%); managed by Axis Health Care Partners since 3/2017 – same group as Cypress Creek; pitch together.
+- **Notes:** Verified 2026-12-11: AHCA lic. 1256 LICENSED to 12/2/2028, AAAHC per AHCA licence. Owners: Hallandale Surgical Group LLCs (physicians) and LJL Member Holdings (Lehmann, 40%); managed by Axis Health Care Partners since 3/2017 – same group as Cypress Creek; pitch together.
 - **Sources:** quality.dev.healthfinder.fl.gov/Facility-Provider/Profile/?LID=165491; npichecker.com/npi/1659443042/hallandale-outpatient-surgical-center-ltd; doctor.webmd.com/practice/hallandale-outpatient-surgical-center-08ec58c7-4703-e211-a42b-001f29e3eb44; carelistings.com/surgical-centers/hallandale-fl/hallandale-outpatient-surgical-center/5ace87ff93efd2372f97a6e2; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=165491
 
 ---
@@ -282,7 +282,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Email:** Not public – call center
 - **Specialties:** Spine / pain (per owner name – verify)
 - **Chain:** VBC Spine OpCo, LLC (100% owner, per AHCA)
-- **Notes:** Verified 2026-12-11: AHCA lic. 1015 LICENSED to 11/30/2028, AAAHC; 100% owned by VBC Spine OpCo, LLC – if that is a corporate spine platform, move to tier C. Opened per Becker's (date shown only as 'April 17', year not confirmed). Ownership not stated.
+- **Notes:** Verified 2026-12-11: AHCA lic. 1015 LICENSED to 11/30/2028, AAAHC per AHCA licence; 100% owned by VBC Spine OpCo, LLC – if that is a corporate spine platform, move to tier C. Opened per Becker's (date shown only as 'April 17', year not confirmed). Ownership not stated.
 - **Sources:** beckersasc.com/new-asc-development/multispecialty-asc-opens-in-florida/; npifinder.com/1831807288/south-florida-same-day-surgery-center; npino.org/npi/south-florida-same-day-surgery-center-1831807288.html; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5527
 
 ---
@@ -357,7 +357,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Email:** Not public – corporate
 - **Specialties:** Endoscopy, colonoscopy
 - **Chain:** Gastro Health (OMERS)
-- **Notes:** Verified 2026-12-11: no licensed ASC named "Gastrointestinal Center of Hialeah" in the AHCA list; Gastro Health's licensed Hialeah ASC is Westland Endoscopy Center, owned by GastroHealth Endoscopy LLC (lic. 1006 LICENSED to 10/28/2027, AAAHC). Chain already logged.
+- **Notes:** Verified 2026-12-11: no licensed ASC named "Gastrointestinal Center of Hialeah" in the AHCA list; Gastro Health's licensed Hialeah ASC is Westland Endoscopy Center, owned by GastroHealth Endoscopy LLC (lic. 1006 LICENSED to 10/28/2027, AAAHC per AHCA licence). Chain already logged.
 - **Sources:** prweb.com/releases/gastro_health_acquires_hialeah_ambulatory_surgical_center/prweb14568232.htm; beckersasc.com/gastroenterology-and-endoscopy/gastro-health-acquires-gastrointestinal-center-of-hialeah-4-insights.html; beckersasc.com/gastroenterology-and-endoscopy/what-to-know-about-gastro-health; beckersasc.com/gastroenterology-and-endoscopy/gastro-health-to-recapitalize-with-audax-private-equity-5-things-to-know; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5303
 
 ---
@@ -372,7 +372,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Email:** Not public – corporate
 - **Specialties:** Orthopedics/sports medicine, urology, general surgery, pain management
 - **Chain:** SCA Health (Optum)
-- **Notes:** Verified 2026-12-11, chain corrected: AHCA lists SCAI Holdings, LLC (SCA Health) as owner and SCA Health as manager since 12/2016 (Surgery Center Holdings 45%, Dr. Alejandro Badia 24%) – not Surgery Partners. Lic. 1301 LICENSED to 2/28/2027, AAAHC.
+- **Notes:** Verified 2026-12-11, chain corrected: AHCA lists SCAI Holdings, LLC (SCA Health) as owner and SCA Health as manager since 12/2016 (Surgery Center Holdings 45%, Dr. Alejandro Badia 24%) – not Surgery Partners. Lic. 1301 LICENSED to 2/28/2027, AAAHC per AHCA licence.
 - **Sources:** surgerycenteratdoral.com/about-us/contact-and-directions/; surgerycenteratdoral.com/physicians; freida.ama-assn.org/institution/119840; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=232936
 
 ---
@@ -387,7 +387,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Email:** Not public – corporate
 - **Specialties:** Orthopedics, ophthalmology, pain management, plastics, podiatry
 - **Chain:** USPI (USPI Holding Company owner of record; National Surgery Center Holdings 74% and manager)
-- **Notes:** Verified 2026-12-11: AHCA lists USPI Holding Company, Inc at 100% above National Surgery Center Holdings, Inc. (74%), which manages it since 12/2020; physicians hold small stakes. Lic. 1163 LICENSED to 12/8/2028, AAAHC. NSCH check 2026-12-11: on every AHCA licence that names National Surgery Center Holdings (NSCH), the owner of record at the top is USPI Holding Company, Inc. (100%), with NSCH as intermediate owner and manager; filed under USPI. NSCH (USPI entity, per AHCA licence).
+- **Notes:** Verified 2026-12-11: AHCA lists USPI Holding Company, Inc at 100% above National Surgery Center Holdings, Inc. (74%), which manages it since 12/2020; physicians hold small stakes. Lic. 1163 LICENSED to 12/8/2028, AAAHC per AHCA licence. NSCH check 2026-12-11: on every AHCA licence that names National Surgery Center Holdings (NSCH), the owner of record at the top is USPI Holding Company, Inc. (100%), with NSCH as intermediate owner and manager; filed under USPI. NSCH (USPI entity, per AHCA licence).
 - **Sources:** fhf-new-uat.azurewebsites.net/Facility-Provider/Profile/?LID=143380 (AHCA FloridaHealthFinder profile); beckersasc.com/uncategorized/aaahc-awards-coral-gables-surgery-center-three-year-accreditation-4-things-to-know/; communitynewspapers.com/?p=132952; mapquest.com/us/florida/coral-gables-surgery-center-373238825; carelistings.com/surgical-centers/miami-fl/coral-gables-surgery-center/5ace87ff93efd2372f97a64c; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=143380
 
 ---
@@ -402,7 +402,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Email:** Not public – corporate
 - **Specialties:** GI, general surgery, gynecology, orthopedics, ENT, pain, plastics, urology, podiatry, ophthalmology
 - **Chain:** AmSurg
-- **Notes:** Verified 2026-12-11: AHCA owner AmSurg FCHN ASC Ventures LLC (AmSurg confirmed); lic. 1102 LICENSED to 6/13/2027, AAAHC.
+- **Notes:** Verified 2026-12-11: AHCA owner AmSurg FCHN ASC Ventures LLC (AmSurg confirmed); lic. 1102 LICENSED to 6/13/2027, AAAHC per AHCA licence.
 - **Sources:** beckersasc.com/asc-accreditation-and-patient-safety/aaahc-accredits-weston-outpatient-surgical-center-in-florida-5-key-notes/; stedi.com/site/npi-registry/npis/1700888658; carelistings.com/surgical-centers/weston-fl/weston-outpatient-surgical-center/5ace87fe93efd2372f97a5f9; mapquest.com/us/florida/weston-outpatient-surgical-center-274310373; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5422
 
 ---
