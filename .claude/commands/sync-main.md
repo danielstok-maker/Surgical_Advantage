@@ -11,7 +11,8 @@ Merge these state chat branches into `main`: $ARGUMENTS
 4. Read each merged state's "Handoff to main" section:
    - add new chains to `coordination/chains.md` (one row per parent company, with the areas seen),
    - add decisions to `coordination/decisions.md` with today's date,
-   - update `coordination/STATUS.md` from every `states/*/STATE.md`.
+   - update `coordination/STATUS.md` from every `states/*/STATE.md`,
+   - for every area marked **Done**, check its `<area>_gpo_prospects.xlsx` and `<area>_gpo_outreach.md` are now on `main` (if only `prospects.json` came over, run `python3 tools/build_area_files.py` on it and commit the output), and add a row for it to the "Spreadsheets on `main`" table in `STATUS.md`.
    Then clear the handled items from each handoff section ("Handled by main on <date>").
 5. Commit ("Sync <states> into main") and push `main`. This needs the user's say-so for this session; ask once if you don't have it.
-6. Tell the user what merged, the new totals, and any chain that now appears in 2+ areas (worth one corporate pitch).
+6. Tell the user what merged, the new totals, the new spreadsheets now on `main`, and any chain that now appears in 2+ areas (worth one corporate pitch).
