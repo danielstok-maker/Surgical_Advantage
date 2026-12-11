@@ -2,7 +2,7 @@
   "state": "PA",
   "area": "Pittsburgh",
   "searched_on": "2026-12-11",
-  "notes": "Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmoreland and Beaver counties. UPMC and AHN (which absorbed Heritage Valley in July 2026) dominate; independent vascular OBLs are few, and most tier-A vein practices are small, solo, and known mainly from NPI records. Verify each by phone. Prospect list only; email drafts are paused. Other independent ASCs seen in NPI/CMS data but not listed (fewer vascular-relevant or lower priority): 20/20 Surgery Center (Greensburg, ophthalmic), Spartan Health Surgicenter (Monongahela), Radiance (Bridgeville), Western PA Surgery Center (Wexford & Aliquippa), Premier Plastic Surgery Center of Pittsburgh (Wexford), Aestique ASC (Greensburg), Laurel Surgical Center (Greensburg), Mt Pleasant Surgery Center, Southwestern PA Eye Surgery Center (Washington), Tri-County Outpatient Surgical Facility (Natrona Heights). Zitelli & Brodland, Leo McCafferty and Dermatology & Cosmetic Surgery Center are dermatology/plastics office ASCs. Cross-checked on 2026-12-11 against the AAAHC public directory (aaahc.org). The IAC and QuadA locators load results through a site-internal search call that was blocked in this session, so they were not checked. Joint Commission (403) and PA DOH (pa.gov blocked) were not reachable. Medicare Care Compare data was checked through its data.cms.gov dataset. Also seen: Sono Bello Pittsburgh (Aesthetic Physicians, PC), 51 Dutilh Rd Ste 300, Cranberry – a national body-contouring chain, not a fit.",
+  "notes": "Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmoreland and Beaver counties. UPMC and AHN (which absorbed Heritage Valley in July 2026) dominate; independent vascular OBLs are few, and most tier-A vein practices are small, solo, and known mainly from NPI records. Verify each by phone. Prospect list only; email drafts are paused. Other independent ASCs seen in NPI/CMS data but not listed (fewer vascular-relevant or lower priority): 20/20 Surgery Center (Greensburg, ophthalmic), Spartan Health Surgicenter (Monongahela), Radiance (Bridgeville), Western PA Surgery Center (Wexford & Aliquippa), Premier Plastic Surgery Center of Pittsburgh (Wexford), Aestique ASC (Greensburg), Laurel Surgical Center (Greensburg), Mt Pleasant Surgery Center, Southwestern PA Eye Surgery Center (Washington), Tri-County Outpatient Surgical Facility (Natrona Heights). Zitelli & Brodland, Leo McCafferty and Dermatology & Cosmetic Surgery Center are dermatology/plastics office ASCs. Cross-checked on 2026-12-11 against the AAAHC public directory (aaahc.org). The IAC and QuadA locators load results through a site-internal search call that was blocked in this session, so they were not checked. Joint Commission (403) and PA DOH (pa.gov blocked) were not reachable. Medicare Care Compare data was checked through its data.cms.gov dataset. Also seen: Sono Bello Pittsburgh (Aesthetic Physicians, PC), 51 Dutilh Rd Ste 300, Cranberry – a national body-contouring chain, not a fit. McGuckin's Vascular Access Centers site(s) in this area are a note on its single tier A row under Philadelphia (main-chat decision 2026-12-11), not a row here.",
   "facilities": [
     {
       "tier": "A",
@@ -485,26 +485,6 @@
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1285672725)"
-      ]
-    },
-    {
-      "tier": "C",
-      "facility": "Vascular Access Center of Pittsburgh (Vascular Access Centers – Dr. James McGuckin)",
-      "type": "Vascular/dialysis-access center – Philadelphia-based multi-state network",
-      "specialties": "Dialysis access, PAD, venous therapy, diagnostic imaging (per directory)",
-      "address": "51 Dutilh Rd, Suite 100, Cranberry Township, PA 16066",
-      "phone": "(412) 683-4504 (NPI); alt. (215) 382-3680 (Philadelphia HQ)",
-      "website": "vacofpittsburgh.com (from directory – not loaded)",
-      "contact": "Seth Sharpe – Chief Executive Officer (NPI authorized official); founder Dr. James McGuckin (Philadelphia)",
-      "email": "Not public – corporate",
-      "notes": "NEW CHAIN for chains.md: NPI mailing address 2929 Arch St, Suite 1705, Philadelphia (Vascular Access Centers HQ). Also Pittsburgh Vascular Institute LLC, 128 N Craig St, Suite 100, Pittsburgh 15213 (NPI 1710218128, CEO James McGuckin, record from 2010 – probably inactive; verify). HQ belongs to the Philadelphia search – pitch corporate once.",
-      "chain": "Vascular Access Centers (Philadelphia; Dr. James McGuckin)",
-      "status": "Not contacted",
-      "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1447204128)",
-        "npiregistry.cms.hhs.gov (NPI 1710218128)",
-        "ibegin.com directory (Vascular Access Centers, Cranberry)",
-        "npichecker.com (Vascular Access Center of Pittsburgh LLC)"
       ]
     },
     {

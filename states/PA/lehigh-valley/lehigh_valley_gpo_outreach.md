@@ -1,4 +1,4 @@
-# Lehigh Valley, PA GPO outreach: 27 prospects
+# Lehigh Valley, PA GPO outreach: 26 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -8,7 +8,7 @@ Priority tiers: **A** = independent vascular/IR/OBL (best fit) · **B** = indepe
 
 Searched on 2026-12-11.
 
-Lehigh and Northampton counties (Allentown, Bethlehem, Easton), plus a few Monroe and Carbon county sites (East Stroudsburg, Stroudsburg, Lehighton) because the core area is thin. NJ (Phillipsburg/Lopatcong) left out. The area is dominated by two systems, LVHN (now Jefferson Health) and St. Luke's, which own or staff nearly all vascular, vein and IR services, so there are very few independent OBLs. No independent vein clinic or office-based cath lab was confirmed in Lehigh/Northampton. Tier A is therefore weak: several rows are small or solo practices known mainly from NPI records, and two are STATUS UNCERTAIN. Not padded further. Peripheral Vascular Surgeons, PC (Dr. Victor Celani; 1259 S Cedar Crest) now operates as LVPG Vascular Surgery (LVHN), so it is not listed. The Heart Care Group, PC (Allentown) is an independent cardiology group but does non-invasive cardiology only, so it is not listed. Precision Vein Care (Bethlehem office) is already listed under Philadelphia. Children's Surgery Center of Lehigh Valley (89 S Commerce Way, Bethlehem; Nashville mailing address) is probably a pediatric dental surgery chain and is left out (verify if wanted). The IAC locator could not be queried automatically. Prospect list only; email drafts are paused.
+Lehigh and Northampton counties (Allentown, Bethlehem, Easton), plus a few Monroe and Carbon county sites (East Stroudsburg, Stroudsburg, Lehighton) because the core area is thin. NJ (Phillipsburg/Lopatcong) left out. The area is dominated by two systems, LVHN (now Jefferson Health) and St. Luke's, which own or staff nearly all vascular, vein and IR services, so there are very few independent OBLs. No independent vein clinic or office-based cath lab was confirmed in Lehigh/Northampton. Tier A is therefore weak: several rows are small or solo practices known mainly from NPI records, and two are STATUS UNCERTAIN. Not padded further. Peripheral Vascular Surgeons, PC (Dr. Victor Celani; 1259 S Cedar Crest) now operates as LVPG Vascular Surgery (LVHN), so it is not listed. The Heart Care Group, PC (Allentown) is an independent cardiology group but does non-invasive cardiology only, so it is not listed. Precision Vein Care (Bethlehem office) is already listed under Philadelphia. Children's Surgery Center of Lehigh Valley (89 S Commerce Way, Bethlehem; Nashville mailing address) is probably a pediatric dental surgery chain and is left out (verify if wanted). The IAC locator could not be queried automatically. Prospect list only; email drafts are paused. McGuckin's Vascular Access Centers site(s) in this area are a note on its single tier A row under Philadelphia (main-chat decision 2026-12-11), not a row here.
 
 ## Prospect list
 
@@ -38,9 +38,8 @@ Lehigh and Northampton counties (Allentown, Bethlehem, Easton), plus a few Monro
 | 22 | C | LVHN–gastroenterologist JV endoscopy centers (former EPGI centers) | Hospital JV endoscopy ASCs | Eastern Pennsylvania Endoscopy Center, 1501 N Cedar Crest Blvd, Suite 100, Allentown 18104; Nazareth Endoscopy Center, 2401 Northampton St, Suite 220, Easton 18045; Monroe Endoscopy Center, 511 VNA Rd, Suite 200, East Stroudsburg 18301; Carbon-Schuylkill Endoscopy Center, 400 S 9th St, Lehighton 18235 (Carbon Co.) | EPEC (610) 289-2172; Nazareth (610) 756-9900; Monroe (610) 756-9900; Carbon-Schuylkill (610) 377-9680 | Patricia Lombardo – practice administrator, EPEC (NPI); Melinda Lopez – Administrator / Director of Endoscopy Services, Nazareth & Monroe (NPI) |
 | 23 | C | St. Luke's Endoscopy Center – Twin Rivers (St. Luke's University Health Network) | Hospital-owned endoscopy ASC | 20 Community Dr, Easton, PA 18045 | (484) 822-5800 (St. Luke's); alt. (610) 258-0982 / (610) 258-6635 (older listings) | Health-system supply chain (not public) |
 | 24 | C | Azura Valley Access Center (Fresenius Vascular Care Lehigh Valley / Lifeline Valley Access Center) | Dialysis-access ASC (Medicare-certified, 2 ORs) | 2014 City Line Rd, Suite 101, Bethlehem, PA 18017 | (610) 264-5199 | Gregg Miller – Authorized Official (Azura, NPI); Dr. Ravindra Bollu – President, Valley Kidney Access Center LLC (NPI); Dr. Eric Fels – Medical Director, Valley Kidney Specialists (NPI) |
-| 25 | C | Vascular Access Centers (McGuckin) – Lehigh Valley Vascular Institute / Minimally Invasive Care Institute of LV / PA Vascular Institute | IR / vascular OBL and ASC sites (dialysis access, PAD, vein) | 3450 High Point Blvd (Suite F), Bethlehem, PA 18017; 505 Independence Rd, Suite E, East Stroudsburg, PA 18301 (Lehigh Valley Vascular Center Ltd / PA Vascular Institute) | Bethlehem (484) 896-9880; corporate (215) 382-3680; East Stroudsburg (570) 421-5997; national line (800) 296-9294 (search snippet – verify) | Dr. James McGuckin – CEO (NPI authorized official on all four entities); Dr. Boris Paul (East Stroudsburg, NPI) |
-| 26 | C | Valley Eye Surgical Center (SLTLBK Associates, LLC) | Ophthalmic ASC (Medicare-certified) | 1685 Valley Center Pkwy, Unit 200, Bethlehem, PA 18017 | (610) 867-8760 | Tami Santora – AO (NPI; Garden City, NY office); lead physician named in one listing: Dr. Joseph Kavchok Jr., MD |
-| 27 | C | FPM Urogynecology Center, LLC (Institute for Female Pelvic Medicine & Reconstructive Surgery) | Urogynecology ASC (Medicare-certified, 1 OR; AAAHC-accredited) | 3050 Hamilton Blvd, Suite 200, Allentown, PA 18103 | (610) 435-9575 | Dr. Vincent R. Lucente, MD – Medical Director (practice bio); Colleen Carbo – ASU Coordinator (NPI); Michelle Jared – Revenue Cycle Director (NPI) |
+| 25 | C | Valley Eye Surgical Center (SLTLBK Associates, LLC) | Ophthalmic ASC (Medicare-certified) | 1685 Valley Center Pkwy, Unit 200, Bethlehem, PA 18017 | (610) 867-8760 | Tami Santora – AO (NPI; Garden City, NY office); lead physician named in one listing: Dr. Joseph Kavchok Jr., MD |
+| 26 | C | FPM Urogynecology Center, LLC (Institute for Female Pelvic Medicine & Reconstructive Surgery) | Urogynecology ASC (Medicare-certified, 1 OR; AAAHC-accredited) | 3050 Hamilton Blvd, Suite 200, Allentown, PA 18103 | (610) 435-9575 | Dr. Vincent R. Lucente, MD – Medical Director (practice bio); Colleen Carbo – ASU Coordinator (NPI); Michelle Jared – Revenue Cycle Director (NPI) |
 
 ## Facility details
 
@@ -368,21 +367,7 @@ Lehigh and Northampton counties (Allentown, Bethlehem, Easton), plus a few Monro
 
 ---
 
-### 25. Vascular Access Centers (McGuckin) – Lehigh Valley Vascular Institute / Minimally Invasive Care Institute of LV / PA Vascular Institute
-
-- **Tier:** C – Chain / corporate (pitch corporate)
-- **Address:** 3450 High Point Blvd (Suite F), Bethlehem, PA 18017; 505 Independence Rd, Suite E, East Stroudsburg, PA 18301 (Lehigh Valley Vascular Center Ltd / PA Vascular Institute)
-- **Phone:** Bethlehem (484) 896-9880; corporate (215) 382-3680; East Stroudsburg (570) 421-5997; national line (800) 296-9294 (search snippet – verify)
-- **Contact:** Dr. James McGuckin – CEO (NPI authorized official on all four entities); Dr. Boris Paul (East Stroudsburg, NPI)
-- **Email:** Not public – call the office (no email published)
-- **Specialties:** Dialysis access, PAD, vein, podiatry
-- **Chain:** Vascular Access Centers (McGuckin)
-- **Notes:** Chain already logged – main entry under Philadelphia (Peripheral Vascular Institute of Philadelphia / Vascular Access Centers). Four NPIs registered to Dr. McGuckin here; whether all sites are still active is unconfirmed – verify.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1861857906, 1477083335, 1841691169, 1326310806); web search snippet (Pennsylvania Vascular Institute, Bethlehem, 800-296-9294)
-
----
-
-### 26. Valley Eye Surgical Center (SLTLBK Associates, LLC)
+### 25. Valley Eye Surgical Center (SLTLBK Associates, LLC)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1685 Valley Center Pkwy, Unit 200, Bethlehem, PA 18017
@@ -396,7 +381,7 @@ Lehigh and Northampton counties (Allentown, Bethlehem, Easton), plus a few Monro
 
 ---
 
-### 27. FPM Urogynecology Center, LLC (Institute for Female Pelvic Medicine & Reconstructive Surgery)
+### 26. FPM Urogynecology Center, LLC (Institute for Female Pelvic Medicine & Reconstructive Surgery)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 3050 Hamilton Blvd, Suite 200, Allentown, PA 18103
