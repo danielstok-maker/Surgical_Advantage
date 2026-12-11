@@ -10,8 +10,10 @@ import json
 import sys
 from pathlib import Path
 
-REQUIRED = ["tier", "facility", "type", "address", "phone", "contact",
-            "email", "sources"]
+REQUIRED = ["tier", "facility", "type", "address", "phone", "website",
+            "contact", "email", "sources"]
+# website: the facility's own site (for a chain site, its location page), or
+# "None found" when there is none. Required since 2026-12-11.
 # Email drafts are optional (paused since 2026-12-11). If any facility has
 # email_subject + email_body, the drafts tab and section are written.
 TIER_LABEL = {

@@ -7,16 +7,17 @@ Owned by the **PA state chat**. Only that chat edits this folder (helpers write 
 | Area | Folder | Status | Notes |
 |---|---|---|---|
 | Philadelphia & suburbs | `philadelphia` | Done | 33 (A 13, B 12, C 8). Verified 2026-12-11: CMS POS, DOH licensed-ASC list (PASDA) + surveys, 2024 Medicare billing, NPI. Philadelphia + Bucks, Montgomery, Delaware, Chester. |
-| Pittsburgh | `pittsburgh` | Done | 26 (A 9, B 10, C 7). Verified 2026-12-11: CMS POS, DOH licensed-ASC list + surveys, 2024 Medicare billing, NPI. Allegheny + Butler, Washington, Westmoreland, Beaver. Independent vascular thin. |
+| Pittsburgh | `pittsburgh` | Done | 32 (A 9, B 15, C 8); +6 DOH-licensed ASCs 2026-12-11. Verified 2026-12-11: CMS POS, DOH licensed-ASC list + surveys, 2024 Medicare billing, NPI. Allegheny + Butler, Washington, Westmoreland, Beaver. Independent vascular thin. |
 | Lehigh Valley | `lehigh-valley` | Done | 15 (A 1, B 8, C 6). Verified 2026-12-11: 8 tier A dropped (no office vascular billing / retired / absorbed), 3 B dropped (closed). LVHN/Jefferson and St. Luke's employ all office vein/vascular doctors; the one A is weak. |
 | Harrisburg/Lancaster/York | `harrisburg-lancaster-york` | Done | 30 (A 7, B 15, C 8), ASCs checked against PA DOH licensed-ASC list (PASDA, Sep 2025). Dauphin, Cumberland, Lancaster, York. Small independent pool: UPMC, Penn State Health, WellSpan and LGH employ most vascular/IR. 2026-12-11 |
 | Scranton/Wilkes-Barre | `scranton-wilkes-barre` | Done | 19 (A 5, B 8, C 6). Lackawanna + Luzerne (+1 Wayne ASC). Thin: Geisinger, LVHN/Jefferson and Tenor Health employ nearly all vascular/IR; A2–A5 weak. ASCs checked vs DOH list, DOH surveys, CMS POS. 2026-12-11 |
 | Erie | `erie` | Done | 8 (A 1, B 1, C 6). Erie + Crawford + Warren. Very thin: UPMC Hamot, AHN Saint Vincent and LECOM employ nearly all vascular/cardiology; no independent office PAD/dialysis-access billing in 2024. 2026-12-11 |
+| Venango/Mercer | `venango-mercer` | Done | 4 (A 1, B 2, C 1). Venango + Mercer. Very thin: only 3 licensed ASCs; no in-office vein/PAD/dialysis-access billing in 2024. 2026-12-11 |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search PA <folder>`.
 
-Original three areas done (2026-12-11); verification passes running. All six PA areas searched and verified (2026-12-11): 131 facilities (A 36, B 54, C 41). Next: verification calls, or Venango/Mercer if the main chat wants more.
+Original three areas done (2026-12-11); verification passes running. All six PA areas searched and verified (2026-12-11): 141 facilities (A 37, B 61, C 43) across 7 areas incl. Venango/Mercer. Next: verification calls, or Venango/Mercer if the main chat wants more.
 
 ## Where to look
 PA DOH ambulatory surgical facility list, NPI registry, CMS ASC list.
@@ -64,6 +65,8 @@ Doubtful: Northwood Surgery Center (building for sale, not on CMS list), Valley 
 - Philadelphia: counts unchanged. Vincera tagged Rothman Orthopaedics (B, verify); Trevose is Delaware Valley Pain & Spine; Turks Head also runs Vision One Laser & Surgery Center (Exton), so one pitch covers both; Philadelphia Surgi Center is Dr. Gabay's cosmetic practice; SCA/USDH row gained Sellersville, Lansdale, Downingtown, Pottstown; Main Line Endoscopy East STATUS UNCERTAIN (DOH-listed, CMS ended 2024). Atlas, PVI and Mid-Atlantic Vein are not DOH-licensed ASCs (office-based).
 - Pittsburgh: McCandless and North Shore Endoscopy merged into the AHN row (ahn.org; CMS ended 2025); Associates Surgery Centers B to C (Spectrum Vision Partners/OCLI); Pittsburgh North Surgical Center B to C (DOH website lifelinevascular.com; back to B if Lifeline only manages it); Wallace Vascular / Integrated VIR row flagged as possibly Lifeline-affiliated (same phone); Delmont retyped plastic surgery; American Access Care of Pittsburgh (Azura) not on DOH/CMS lists, STATUS UNCERTAIN. Licensed ASCs not yet rows (candidates if wanted): Western Pennsylvania Surgery Center (Wexford, Aliquippa), Radiance (Bridgeville), Spartan Health Surgicenter (Monongahela), Southwestern PA Eye Surgery Center (Washington), 20/20 Surgery Center (Greensburg), Premier Surgery Center of Pittsburgh (Wexford), Southwestern Endoscopy Center (Uniontown, US Digestive Health).
 
+**Pittsburgh DOH-list additions (2026-12-11, approved by main):** added B: Western Pennsylvania Surgery Center (Wexford + Aliquippa; likely hand/upper-extremity ortho), Radiance (Bridgeville; ortho, pain, podiatry, plastics), Spartan Health Surgicenter (Monongahela; multi-specialty JV with Monongahela Valley Hospital / Penn Highlands; C if hospital holds majority), Southwestern PA Eye Surgery Center (Washington; eye-only), 20/20 Surgery Center (Greensburg; eye-only); added C: Southwestern Endoscopy Center (Uniontown, US Digestive Health). Left out: Premier Surgery Center of Pittsburgh (single plastic-surgery practice's in-office ASC). All 7 CMS-active and DOH-surveyed through 2026.
+
 ### Harrisburg/Lancaster/York: top leads
 1. Cardiovascular Experts of PA / Advanced Limb Salvage Center (Camp Hill; Dr. Rajesh Dave): physician-owned cardiovascular ASC (CCN 39C0001378, DOH surveyed Nov 2026) billing atherectomy in 2024. Check Dr. Dave isn't Penn State Health-employed.
 2. Cardiovascular Specialists of York (Hanover; Dr. David Gilbert, owner): office atherectomy plus high-volume vein ablation. Use (717) 814-5052 (old number now UPMC).
@@ -90,10 +93,17 @@ Doubtful: Hazleton Ambulatory Surgical Center (B) shares a DOH-listed website wi
 
 Doubtful: Pine Grove ASC (Russell) closed Dec 2024, left out; Saint Vincent's two centers DOH-licensed but Medicare ASC certification ended (2012, 2003); Premier's DOH website (premierexton.com) looks like a data error; Vista Veins' Erie address (2409 State St) unconfirmed, no row. Out of scope for later: The Surgery & Laser Center (Seneca, Venango Co.), Varis Vein Institute (Hermitage, Mercer Co.).
 
+### Venango/Mercer: leads
+1. Varis Vein Institute, Hermitage office (A): Ohio-based physician-owned vein group, Dr. Mehrdad Zarrinmakan (main office 8952 E Market St, Warren OH, (330) 856-5334); only independent vein practice in the two counties. Hermitage address not found; procedures likely billed from Ohio.
+2. Hermitage Endoscopy Center (B): 949 N Hermitage Rd, (724) 979-8515, CCN 39C0001371; physician-owned (Dr. Adel Youssef, also Warren Gastro Endoscopy, OH).
+3. LindenPointe Surgical Center (B): oral/maxillofacial ASC, Hermitage; newly licensed 2026, weak fit.
+4. The Surgery & Laser Center, Seneca (C): 4-OR multi-specialty ASC, likely AmSurg JV (B if physician-majority).
+Left out: Surgery Center at Linden Pointe / Advanced Pain and Rehab ASC (Medicare ended 2019, not licensed); Dr. Jon Henwood (hospital work only). pasurgerylaser.com, varisvein.com, northeastohiogastro.com blocked here.
+
 ## Handoff to main
 _Items for the main chat: new chains (name + parent company + areas), questions, decisions needed. The main chat clears them after `/sync-main`._
 
-> Handled by main on 2026-12-11: everything below, through the final verification pass (PA complete) (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
+> Handled by main on 2026-12-11: everything below, through Venango/Mercer (PA complete) (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
 
 **Philadelphia & suburbs (done 2026-12-11)**: Handled by main on 2026-12-11 (chains logged; McGuckin network stays tier A in Philadelphia, see decisions.md; apps.health.pa.gov now allowed).
 - Logged chains, PA sites (all tier C): **Azura** NE Phila (7959 Bustleton Ave), S Phila, Langhorne, Elkins Park ASC (managed); **USA Clinics Group** 8352 Bustleton Ave (possibly 2 S Broad St entities); **CVR** Bensalem, Horsham, King of Prussia, Wayne; **Surgery Partners** ReVaMP Heart & Vascular (510 N Broad St), MUVE West Chester and Chadds Ford (inferred from shared NPI official); **USPI** Grant Surgicenter, Premier at Exton. Not found: Metro Vein, VIP Medical Group, AmSurg.
@@ -167,3 +177,13 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - **US Digestive Health (SCA)**: + Sellersville, Lansdale, Downingtown, Pottstown, Uniontown.
 - Twin Rivers (St. Luke's) and Grant (USPI) are closed as ASCs; Azura's Pittsburgh site is not on DOH/CMS lists.
 - PA totals: Philadelphia 33, Pittsburgh 26, Lehigh Valley 15, Harrisburg/Lancaster/York 30, Scranton/Wilkes-Barre 19, Erie 8 = 131 (A 36, B 54, C 41).
+
+**Pittsburgh additions (2026-12-11)**
+- New: **Penn Highlands Healthcare / Monongahela Valley Hospital**, hospital JV partner in Spartan Health Surgicenter (kept B pending ownership split).
+- US Digestive Health Uniontown now a row (already in chains.md).
+
+**Venango/Mercer (done 2026-12-11)**
+- Logged: **AmSurg** (likely) The Surgery & Laser Center, Seneca (LLC president a former AmSurg SVP; split unconfirmed).
+- New: **Meadville Medical Center** owns Shenango Valley Cardiology (Hermitage); hospital-owned, no row.
+- Systems, no rows: **Tenor Health Foundation** owns Sharon Regional since March 2025 (incl. Vein Center, 2395 Garden Way, Hermitage; cardiac services run with Butler Memorial / Independence Health since Jan 2026); UPMC Northwest and Horizon; AHN Grove City.
+- PA total: 141 (A 37, B 61, C 43) across 7 areas.

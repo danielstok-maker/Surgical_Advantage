@@ -20,7 +20,7 @@ You are a search helper for Surgical Advantage. You research **one area** and no
 
 ## Do
 1. Search public sources for the area (see `playbook/research-rules.md`). Work through tier A first, then B, then C.
-2. Write `<area folder>/prospects.json` with every facility. **Don't write email drafts** (leave out `email_subject`, `email_to`, `email_body`); they are paused until the main chat says otherwise. Do still record the public email address or "Not public – …".
+2. Write `<area folder>/prospects.json` with every facility. **Don't write email drafts** (leave out `email_subject`, `email_to`, `email_body`); they are paused until the main chat says otherwise. Do still record the public email address or "Not public – …", and the facility's official website (location page for chain sites) or "None found".
 3. Run `python3 tools/build_area_files.py <area folder>/prospects.json` and fix any problems it reports.
 
 ## Don't

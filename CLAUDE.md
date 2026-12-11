@@ -9,13 +9,13 @@ Surgical Advantage recruits outpatient surgical and vascular providers (office-b
 | **Main chat** (coordinator) | Keeps the big picture: the status board, cross-state decisions, chains seen in several areas, merging state work into `main`. Does not do area research itself. | `coordination/`, `CLAUDE.md`, `playbook/` |
 | **State chats** (one each: NY, NJ, PA, CT, FL) | Owns one state: picks the next areas, launches search helpers, reviews their output, keeps `states/<ST>/STATE.md` current. | `states/<ST>/` only |
 | **Helper agents** (`area-prospector`) | Launched by a state chat only when an area needs researching. Researches one area, writes its two files, reports back. Never edits status files. | `states/<ST>/<area>/` only |
-| **CRM chat** | Builds the sales CRM (accounts, contacts, pipeline, activity, dashboard) over the research data: the first section of one app that later adds the catalog and invoice/savings sections (still in Base44 for now). Reads `states/` and `coordination/`; never edits them. | `dashboard/` only |
+| **CRM chat** | Builds the sales CRM (accounts, contacts, pipeline, activity, dashboard, map, admin) over the research data. **Secondary, after the core CRM:** invoice capture (upload, Claude reads it, review, save lines and dated prices against the account) for internal before/after savings; catalog matching and savings reports come later. Reads `states/` and `coordination/`; never edits them. | `dashboard/` only |
 
 Rules for who touches what:
 - A state chat edits only its own `states/<ST>/` folder. It reports to the main chat through `states/<ST>/STATE.md` (the "Handoff to main" section), not by editing `coordination/`.
 - Only the main chat edits `coordination/`, `playbook/`, `CLAUDE.md` and `.claude/`, and only it creates a new state folder.
-- **Continuous mode (since 2026-12-11):** a state chat keeps going through all its areas without waiting for the user: finish an area, commit, push its `claude/state-<st>` branch, tell the main chat, start the next.
-- Helpers are optional. Launch one per area, and only when that area is next. Run up to 3 at once in a state chat; more burns tokens for little gain.
+- **Slow mode (since 2026-12-11, replaces continuous mode):** to keep usage down, only one chat works at a time, with at most one helper, and the main chat starts each job. Finished chats are archived; reopen one (or start a fresh one from `main`) when it has work. Open work waits in `coordination/STATUS.md` under "Open work".
+- Helpers are optional: one at a time, only when an area is next.
 
 Copy-paste openers for each chat are in `coordination/chat-starters.md`.
 
@@ -52,6 +52,7 @@ Brooklyn (`states/NY/brooklyn/`) was made before this format and has no `prospec
 - **Nothing is ever sent.** All emails are drafts. No tool in this repo emails, calls or submits forms.
 - **Never guess an email address.** If none is public, write "Not public" and say how to reach them (web form, phone).
 - Every facility lists its sources. Mark anything unconfirmed ("verify", "status uncertain").
+- **Real prices and invoices never go in git.** They live only in the app's data store (the CRM's shared store for now), are internal (before/after savings per client, averages across clients) and are never shown to other prospects.
 - Placeholders stay as placeholders: `[GPO Name]`, `[X–Y]%`, `[Your Name]`, `[Title]`, `[Phone]`, `[Email]`, `[Website]`.
 - Before adding a facility, check `coordination/chains.md` and the state's other areas so the same practice isn't pitched twice.
 
