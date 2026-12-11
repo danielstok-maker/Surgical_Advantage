@@ -3,6 +3,8 @@
 Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
+- **All 21 original areas done: 615 prospects.** Merged NY Staten Island (20: A 5, B 10, C 5) and NY's pain-only clean-up (Westchester 23, Long Island 33), plus CT's QuadA check (two tier-A leads, Vascular Care CT and CT Vascular Center, match QuadA; Milford Vascular Institute not found).
+- **Vein Specialist Centers** (cross-state, NJ + NY): NJ owns it under the HQ rule. The NJ chat confirms the HQ and lists it once there; until then the Staten Island row stays so it isn't lost, and becomes a note once NJ has it.
 - **NSCH settled: USPI.** FL pulled all 16 AHCA licences naming NSCH; every one lists USPI Holding Company, Inc. at 100% as top owner of record. Surgery Partners' FL centers use other entities (Surgery Center Holdings Inc, SGRY SP Management, Ambulatory Resource Centres, NovaMed).
 - **IAC dropped as a source**: its locator says the list may not be used for marketing (NY found this). New research rule 0: respect each directory's terms of use. Earlier areas that cite IAC keep those citations as historical, but no new prospecting from it.
 - **Pain-only practices** (NY question on New York Pain Consultants): left off. They are outside our device categories; a pain group's ASC that also does other specialties can go in as tier B.
