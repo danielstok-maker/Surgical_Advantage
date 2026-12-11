@@ -9,7 +9,7 @@ Owned by the **PA state chat**. Only that chat edits this folder (helpers write 
 | Philadelphia & suburbs | `philadelphia` | Done | 33 (A 13, B 12, C 8), verified 2026-12-11 (CMS POS, DOH surveys, 2024 Medicare billing, NPI). Philadelphia + Bucks, Montgomery, Delaware, Chester. 2026-12-11 |
 | Pittsburgh | `pittsburgh` | Done | 27 (A 9, B 13, C 5), verified 2026-12-11 (DOH surveys, CMS billing/POS, NPI). Allegheny + Butler, Washington, Westmoreland, Beaver. Independent vascular is thin: most A are small vein offices. 2026-12-11 |
 | Lehigh Valley | `lehigh-valley` | Done | 26 (A 9, B 11, C 6). Lehigh + Northampton, plus a few Monroe/Carbon sites (area thin). Tier A weak: LVHN/Jefferson and St. Luke's dominate vascular care. 2026-12-11 |
-| Harrisburg/Lancaster/York | `harrisburg-lancaster-york` | Done | 31 (A 7, B 16, C 8). Dauphin, Cumberland, Lancaster, York. Small independent pool: UPMC, Penn State Health, WellSpan and LGH employ most vascular/IR. 2026-12-11 |
+| Harrisburg/Lancaster/York | `harrisburg-lancaster-york` | Done | 30 (A 7, B 15, C 8), ASCs checked against PA DOH licensed-ASC list (PASDA, Sep 2025). Dauphin, Cumberland, Lancaster, York. Small independent pool: UPMC, Penn State Health, WellSpan and LGH employ most vascular/IR. 2026-12-11 |
 | Scranton/Wilkes-Barre | `scranton-wilkes-barre` | Searching | Approved 2026-12-11 |
 | Erie | `erie` | Searching | Approved 2026-12-11 |
 
@@ -66,6 +66,7 @@ Doubtful: Northwood Surgery Center (building for sale, not on CMS list), Valley 
 4. QITA, Quantum Imaging & Therapeutic Associates (Lewisberry): independent IR/radiology group (~60–80 radiologists), office dialysis-access work; its ASC entity has no current Medicare certification.
 5. Vascular Health Specialists (York; Dr. Nancy Harthun): solo vascular surgeon, office ablations; only a Maryland phone listed.
 
+PA DOH licence check (2026-12-11): the DOH licensed ASC list is on the PASDA mirror (DepHealth map service, layer "DOH Ambulatory Surgery Centers 202509"; public state data, no use limits found) and gives each ASC's website. Changes: Carlisle Endoscopy Center moved to C (US Digestive Health/SCA); Hanover Surgicenter is UPMC (STATUS UNCERTAIN, Medicare ended 2025-07-10); QITA's ASC probably not running (UPMC Community Surgery Center in that building); Capital Surgery and Laser Center (website vistauraeye.com) may belong to a PE eye platform, verify; Pennsylvania Eye Surgery Center confirmed Memorial Eye Institute (Vision Innovation Partners). Owning groups found: Premier Eye Care, Susquehanna Pain Center, Keystone Urology Specialists (check for PE/MSO partner), GI Associates of Central PA, Hillside Pain.
 Doubtful: Apple Hill Surgical Center put in C (WellSpan stake, split not public; B if physicians hold majority); North Pointe Surgery Center ownership unknown (kept B); Medicare terminated and left out: Grandview Surgery & Laser (2024), Hillside Endoscopy (2024), Hanover Surgicenter (2025); UPMC Leader Surgery Center lost its Medicare number 2023 but still DOH-surveyed; a BBB listing puts USA Vein Clinics at 896 Plaza Blvd, Lancaster (same building as Advanced Vein & Laser), possibly stale. centerforvein.com, usaveinclinics.com and metroveincenters.com are blocked here.
 
 ## Handoff to main
