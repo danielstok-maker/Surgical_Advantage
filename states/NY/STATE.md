@@ -15,8 +15,8 @@ Owned by the **NY state chat**. Only that chat edits this folder (helpers write 
 | Westchester | `westchester` | Done | 21 prospects (A 8, B 5, C 8), list only. Searched 2026-12-11. Very consolidated; CMS shows 7 active Medicare ASCs. Office work confirmed by 2024 billing: Jain Cardiovascular (Yonkers), MAJ Surgery / Rye Vein Laser Center (Dr. Majlessi, active), Special Procedures Physicians (Dr. Katz, Mount Kisco — ~820 office dialysis-access procedures), Westchester Vascular (Dobbs Ferry, active). Also Vein Institute of Westchester (Dr. Gioscia). B: Surgical Specialty Center of Westchester (20% Northwell). Dropped: 2 pain-only practices, Rye Eye Surgery and Northeast Surgery (inactive). |
 | Hudson Valley (Orange, Rockland, Dutchess, Ulster, Putnam) | `hudson-valley` | Searching | Approved 2026-12-11. Westchester list already covers some Rockland/Putnam groups. |
 | Albany / Capital Region | `albany` | Searching | Approved 2026-12-11. |
-| Rochester | `rochester` | Not started | Approved 2026-12-11. |
-| Buffalo | `buffalo` | Not started | Approved 2026-12-11. |
+| Rochester | `rochester` | Done | 13 prospects (A 0, B 6, C 7), list only. Searched 2026-12-11. No tier A: 2024 Medicare billing shows no office-based peripheral/vein/dialysis-access work outside URMC and Rochester Regional Health (RRH). CMS lists 6 Medicare ASCs (3 RRH, 3 independent). Top B: Brighton Surgery Center (multi-specialty), Cornerstone Surgery Center (eye, Dr. Steve Park), Finger Lakes Ophthalmology (Canandaigua, office cataract suite), Rochester Gastroenterology Associates (3 sites, office endoscopy), Gastroenterology Associates of Rochester. Uncertain: USA Vein Rochester (may not be open), GGR Alexander St center, Lindsay House (shares a CMS phone with RRH). |
+| Buffalo | `buffalo` | Searching | Approved 2026-12-11. |
 | Syracuse | `syracuse` | Not started | Approved 2026-12-11. |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
@@ -131,4 +131,10 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - New counts: Queens 22 (A 6, B 11, C 5), Manhattan 37 (A 12, B 14, C 11), Bronx 24 (A 6, B 11, C 7), Staten Island 16 (A 3, B 8, C 5), Long Island 31 (A 9, B 13, C 9), Westchester 21 (A 8, B 5, C 8). Brooklyn unchanged at 25.
 - Dropped as inactive or refuted by billing: Rye Eye Surgery, Northeast Surgery (Westchester); Victory Endoscopy, DLD Endoscopy, BG Medical (SI); LI Vein Care & Surgery, Heart and Health Medical (LI). Bronx NY Cardiac and Vascular Medical became a note on LI's Dr. Gujja row (same owner). Vein Specialist Centers SI row is now a note (NJ owns it).
 - CMS POS correction: Empire State ASC (Bronx) is Joint Commission, not AAAHC. Westchester's Special Procedures Physicians (Dr. Katz) is really a dialysis-access OBL (~820 office procedures in 2024).
+
+**From Rochester (2026-12-11)**:
+- Already-logged chains, first upstate NY sites: **USA Clinics Group** (USA Vein Clinics Rochester, 1892 S Winton Rd; status uncertain, site says "coming soon"); **GI Alliance (Cardinal Health)** — Gastroenterology Group of Rochester / Greater Rochester Digestive & Liver Diseases Center (tier C); first NY site.
+- New chain: **RadNet** — Borg & Ide Imaging (tier C).
+- Health systems for section 5: **Rochester Regional Health** (3 ASCs: Westfall SC, Rochester Surgery Center/GRHS LLC, Unity Linden Oaks SC; employs most vascular/IR/GI), **URMC / UR Medicine** (Sawgrass Surgery Center, Strong West — hospital sites, left out), **Finger Lakes Health** (FLH Medical GI, Geneva).
+- Note: no tier-A OBLs found in Rochester (billing data checked across Monroe, Ontario, Wayne, Livingston, Genesee).
 
