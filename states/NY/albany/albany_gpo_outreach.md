@@ -1,4 +1,4 @@
-# Albany / Capital Region, NY GPO outreach: 16 prospects
+# Albany / Capital Region, NY GPO outreach: 15 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -8,7 +8,7 @@ Priority tiers: **A** = independent vascular/IR/OBL (best fit) · **B** = indepe
 
 Searched on 2026-12-11.
 
-Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Saratoga (core), plus Warren (Northern GI Endoscopy, Glens Falls; Vascular Health Partners' Queensbury office) and Columbia/Greene (nothing qualifying found). The Capital Region is highly consolidated: Albany Med Health System (incl. Saratoga Hospital, Glens Falls Hospital, Columbia Memorial, and the former The Vascular Group), St. Peter's Health Partners/Trinity Health (incl. St. Peter's Vascular Associates, Albany Associates in Cardiology, Cardiology Associates of Schenectady, Saratoga Cardiology Associates/Spa Vein Center, and the Prime Care Physicians PLLC entities) and Ellis Medicine employ almost all vascular surgeons, IRs and interventional cardiologists. 2024 Medicare office-setting billing (all PAD, vein, dialysis-access, embolization and angiography codes, NY, filtered to 120-123/128 ZIPs and Hudson/Catskill) shows only ONE independent office lab: Vascular Health Partners (Community Care Physicians, Latham). Other office billers were hospital-owned (Albany Med Vascular Surgery; St. Peter's – Drs. Amery, Raible, Byrne) or small-volume vein work at Capital Cardiology Associates. ASC list from the CMS POS iQIES Q3 2026 file: 13 Medicare ASCs in the area, all active; 11 listed here. Left out: The Northway Surgery and Pain Center (Clifton Park; CMS lists pain only, pain-only rule); Mohawk Valley Eye Surgery Center (Amsterdam, Montgomery County) and Fulton County ASC (Johnstown) – outside the four core counties. Left off (no peripheral/office lab in 2024 Medicare data, weak fits): Tri-City Cardiology Care PLLC (Dr. Hussain Khawaja, 258 Hoosick St, Troy), Capital Region Cardiology Associates PC (Dr. Igal Zuravicky, 854 Madison Ave, Albany; a Times Union item says he joined Capital Cardiology Associates), Mahendra Ganjhu MD PC (Watervliet), Upstate Cardiology PLLC (Dr. Princewill Ogbuji, Valatie, Columbia Co.), Twin County Medical Associates and EYW Medical (Hudson, Columbia Co.), Same Day Surgery of Latham Inc (NPI 2006, not Medicare-certified, specialty unknown). No national vein/vascular chain sites found (USA Clinics, Metro Vein, VIP/Vein Treatment Clinic, CVR, Azura/American Access Care) – nearest are Hudson Valley/Rochester. Blocked from this session: most practice and hospital sites (communitycare.com, capitalcardiology, orthony.com, albanymed.org, sphp.com, saratogahospital.org), beckersasc.com, opengovny.com, health.ny.gov PHHPC PDFs, health.data.ny.gov – details from those are from search snippets. Accreditation comes only from the CMS POS accreditor code. Accreditation directories (QuadA, AAAHC, IAC) and Joint Commission were not used.
+Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Saratoga (core), plus Warren (Northern GI Endoscopy, Glens Falls; Vascular Health Partners' Queensbury office) and Columbia/Greene (nothing qualifying found). The Capital Region is highly consolidated: Albany Med Health System (incl. Saratoga Hospital, Glens Falls Hospital, Columbia Memorial, and the former The Vascular Group), St. Peter's Health Partners/Trinity Health (incl. St. Peter's Vascular Associates, Albany Associates in Cardiology, Cardiology Associates of Schenectady, Saratoga Cardiology Associates/Spa Vein Center, and the Prime Care Physicians PLLC entities) and Ellis Medicine employ almost all vascular surgeons, IRs and interventional cardiologists. 2024 Medicare office-setting billing (all PAD, vein, dialysis-access, embolization and angiography codes, NY, filtered to 120-123/128 ZIPs and Hudson/Catskill) shows only ONE independent office lab: Vascular Health Partners (Community Care Physicians, Latham). Other office billers were hospital-owned (Albany Med Vascular Surgery; St. Peter's – Drs. Amery, Raible, Byrne) or small-volume vein work at Capital Cardiology Associates. ASC list from the CMS POS iQIES Q3 2026 file: 13 Medicare ASCs in the area, all active; 11 listed here. Left out: The Northway Surgery and Pain Center (Clifton Park; CMS lists pain only, pain-only rule); Mohawk Valley Eye Surgery Center (Amsterdam, Montgomery County) and Fulton County ASC (Johnstown) – outside the four core counties. Left off (no peripheral/office lab in 2024 Medicare data, weak fits): Tri-City Cardiology Care PLLC (Dr. Hussain Khawaja, 258 Hoosick St, Troy), Capital Region Cardiology Associates PC (Dr. Igal Zuravicky, 854 Madison Ave, Albany; a Times Union item says he joined Capital Cardiology Associates), Mahendra Ganjhu MD PC (Watervliet), Upstate Cardiology PLLC (Dr. Princewill Ogbuji, Valatie, Columbia Co.), Twin County Medical Associates and EYW Medical (Hudson, Columbia Co.), Same Day Surgery of Latham Inc (NPI 2006, not Medicare-certified, specialty unknown). No national vein/vascular chain sites found (USA Clinics, Metro Vein, VIP/Vein Treatment Clinic, CVR, Azura/American Access Care) – nearest are Hudson Valley/Rochester. Blocked from this session: most practice and hospital sites (communitycare.com, capitalcardiology, orthony.com, albanymed.org, sphp.com, saratogahospital.org), beckersasc.com, opengovny.com, health.ny.gov PHHPC PDFs, health.data.ny.gov – details from those are from search snippets. Accreditation comes only from the CMS POS accreditor code. Accreditation directories (QuadA, AAAHC, IAC) and Joint Commission were not used. NY Nephrology and Dialysis Access Surgery PC (62 Hackett Blvd, Albany; Dr. Gallichio) dropped 2026-12-11: its dialysis-access work is billed in hospital settings, with no office procedures in 2024 Medicare data, so it doesn't fit tier A.
 
 ## Prospect list
 
@@ -16,20 +16,19 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 |---|---|---|---|---|---|---|
 | 1 | A | Vascular Health Partners of Community Care Physicians (incl. Community Vein Care / CCP Interventional Radiology) | Vascular surgery practice with in-office interventional suite (OBL) – part of an independent multispecialty physician group | 6 Wellness Way, Suite G02, Latham, NY 12110 (formerly 6 Autopark Dr; one listing gives 713 Troy Schenectady Rd Ste 125). Other VHP offices: Queensbury, Amsterdam, Saratoga Springs. Community Vein Care: 6 Wellness Way, Suite G05, Latham | (518) 782-3900 (VHP, per practice listing – verify); CCP main (518) 782-3700 (NPI); Community Vein Care (518) 262-5149 | Dr. Manish Mehta, MD, MPH – Director & Co-founder, Vascular Surgeon; Dr. Philip Paty, MD – Vascular Surgeon (co-founder, joined CCP 2015) |
 | 2 | A | Capital Cardiology Associates, PC | Large independent cardiology group (in-office imaging and limited office vein ablation; no office peripheral lab found) | 7 Southwoods Blvd, Albany, NY 12211 (Corporate Woods; main office). Other offices incl. 2231 Burdett Ave Ste 160, Troy, NY 12180 | (518) 292-6000 (NPI/main); Troy (518) 292-6200 | Dr. Augustin DeLago, MD – President & CEO (NPI authorized official), interventional/structural cardiologist |
-| 3 | A | New York Nephrology and Dialysis Access Surgery, P.C. | Independent nephrology + dialysis-access surgery practice (procedures done in facility; no office lab found) | 62 Hackett Blvd, Albany, NY 12209 | (518) 434-2244 (NPI); alt. (518) 434-4659 | Megan Guinn – Practice Manager (NPI authorized official); Dr. Michael Gallichio, MD – access surgeon (NPI 1508956400) |
-| 4 | B | Saratoga-Schenectady Endoscopy Center (Saratoga Schenectady Endoscopy Center, LLC) | GI / endoscopy ASC (Medicare-certified, 10 rooms per CMS) | 1 Wellness Dr, Burnt Hills, NY 12027 (Saratoga County) | (518) 831-1550 (CMS/NPI) | Dr. George B. Boyar, MD – Medical Director (NPI authorized official); Deborah Hunt, RN – Administrator (2016 article, verify current) |
-| 5 | B | OrthoNY surgery centers – Executive Woods ASC, OrthoNY Surgical Suites (Clifton Park) and OrthoNY Surgical Suites at Saratoga | Orthopedic ASCs (physician-owned group, 3 sites) | Executive Woods ASC: 3 Atrium Dr, Suite 150, Albany, NY 12205. Clifton Park: 16 Maxwell Dr, Clifton Park, NY 12065. Saratoga: 612 Maple Ave, Suite 260, Saratoga Springs, NY 12866 (new 2026) | Executive Woods (518) 453-2361 (CMS/NPI); Clifton Park (518) 453-9088 (CMS), alt. (518) 557-1800 (NPI); Saratoga (518) 489-2663 (NPI) | Dr. Kyle Flik, MD – Medical Director, Executive Woods (NPI authorized official); Dr. George Silver – Medical Director, Clifton Park ASC LLC (NPI authorized official) |
-| 6 | B | Everett Road Surgery Center (Everett Road ASC, LLC) | Multi-specialty ASC (orthopedic + ENT), physician-majority JV | 123 Everett Rd, Albany, NY 12205 | (518) 689-6100 (CMS); alt. (518) 489-2663 (NPI) | Dr. Frank Congiusta – Medical Director (NPI authorized official) |
-| 7 | B | Capital Region Ambulatory Surgery Center, LLC (The Bone & Joint Center) | Orthopedic / spine ASC (Medicare-certified, 6 ORs) | 1367 Washington Ave, Suite 401, Albany, NY 12206 | (518) 438-7638 (CMS/NPI); alt. (518) 489-2666 (directory) | Dr. Shankar P. Das, MD – Medical Director (NPI authorized official) |
-| 8 | B | Albany Regional Eye Surgery Center, LLC | Ophthalmic ASC (Medicare-certified, 5 ORs) | 5 Johnson Rd, Latham, NY 12110 | (518) 782-1181 (CMS) | Dr. Aida S. Wakil, MD – Director (NYS DOH Wadsworth listing); Dr. Robert E. Brass, MD named as leading physician in one listing |
-| 9 | B | Specialty Eye Surgery and Laser Center of the Capital Region (Colonie ASC, LLC) | Ophthalmic ASC (Medicare-certified) | 207 Troy-Schenectady Rd, Latham, NY 12110 | (518) 423-7784 (CMS/NPI) | Dr. Glenn W. Thompson, MD – Director (NYS DOH Wadsworth listing); Dr. Edward Wladis – Medical Director (NPI authorized official) |
-| 10 | B | St. Peter's Surgery & Endoscopy Center (St. Peter's Ambulatory Surgery Center, LLC) | Multi-specialty ASC with GI focus (Medicare-certified, 8 rooms) – physician/hospital JV | 1375 Washington Ave, Suite 201, Albany, NY 12206 | (518) 533-3420 (CMS/NPI) | James Torre – Executive Director/Administrator (NPI authorized official) |
-| 11 | B | Northern GI Endoscopy Center (Northern EC, LLC) | GI / endoscopy ASC (Medicare-certified, 3 rooms) | 5 Irongate Center, Glens Falls, NY 12801 (Warren County) | (518) 793-5034 (CMS); alt. (518) 745-5423 (NPI) | Dr. Kevin Herlihy – Managing Physician (NPI authorized official) |
-| 12 | B | The New York Eye Surgical Center (North Country EC, LLC; CMS name 'Northeastern New York Surgical Center') | Ophthalmic ASC (Medicare-certified, 4 ORs), physician-majority JV | 135 North Rd, Building 2, Wilton, NY 12831 (Saratoga County; relocating to a new Wilton building in 2026 per one profile) | (518) 580-0553 (CMS/NPI) | Amjad Hammad – CEO (NPI authorized official) |
-| 13 | B | New England Laser & Cosmetic Surgery Center, LLC | Plastic / cosmetic surgery ASC (Medicare-certified, 2 ORs) | 1072 Troy Schenectady Rd, Latham, NY 12110 | (518) 786-7000 (CMS/NPI); alt. (518) 783-0035 | Dr. Edwin Williams – Owner (NPI authorized official); Tammy Quinn – Director of Nursing (older NPI) |
-| 14 | C | Center for Advanced Ambulatory Surgery (Malta) | Orthopedic / spine ASC – hospital/physician JV | 4 Medical Park Dr, Malta, NY 12020 (Saratoga Medical Park) | (518) 438-7638 (CMS) | Administrator (not public) |
-| 15 | C | Albany Med Niskayuna Ambulatory Endoscopy and Surgery Center | Hospital-owned endoscopy / surgery center (incl. same-day vein procedures) | 1769 Union St, 3rd Floor, Niskayuna, NY 12309 | (518) 688-1880 (NPI) | Frances Albert – EVP, COO & CFO, Albany Medical Center (NPI authorized official) |
-| 16 | C | Albany Med Vascular Surgery (formerly The Vascular Group, PLLC) – office vascular suite | Hospital-owned vascular surgery practice with office procedure suite | 391 Myrtle Ave, 5th Floor (Suite 5), Albany, NY 12208; ~6 offices incl. Glens Falls (102 Park St) and Niskayuna | (518) 262-5640 (NPI) | Dr. Ralph Darling, MD – Chief (The Vascular Group NPI authorized official); Frances Albert – EVP/COO/CFO (clinic NPI) |
+| 3 | B | Saratoga-Schenectady Endoscopy Center (Saratoga Schenectady Endoscopy Center, LLC) | GI / endoscopy ASC (Medicare-certified, 10 rooms per CMS) | 1 Wellness Dr, Burnt Hills, NY 12027 (Saratoga County) | (518) 831-1550 (CMS/NPI) | Dr. George B. Boyar, MD – Medical Director (NPI authorized official); Deborah Hunt, RN – Administrator (2016 article, verify current) |
+| 4 | B | OrthoNY surgery centers – Executive Woods ASC, OrthoNY Surgical Suites (Clifton Park) and OrthoNY Surgical Suites at Saratoga | Orthopedic ASCs (physician-owned group, 3 sites) | Executive Woods ASC: 3 Atrium Dr, Suite 150, Albany, NY 12205. Clifton Park: 16 Maxwell Dr, Clifton Park, NY 12065. Saratoga: 612 Maple Ave, Suite 260, Saratoga Springs, NY 12866 (new 2026) | Executive Woods (518) 453-2361 (CMS/NPI); Clifton Park (518) 453-9088 (CMS), alt. (518) 557-1800 (NPI); Saratoga (518) 489-2663 (NPI) | Dr. Kyle Flik, MD – Medical Director, Executive Woods (NPI authorized official); Dr. George Silver – Medical Director, Clifton Park ASC LLC (NPI authorized official) |
+| 5 | B | Everett Road Surgery Center (Everett Road ASC, LLC) | Multi-specialty ASC (orthopedic + ENT), physician-majority JV | 123 Everett Rd, Albany, NY 12205 | (518) 689-6100 (CMS); alt. (518) 489-2663 (NPI) | Dr. Frank Congiusta – Medical Director (NPI authorized official) |
+| 6 | B | Capital Region Ambulatory Surgery Center, LLC (The Bone & Joint Center) | Orthopedic / spine ASC (Medicare-certified, 6 ORs) | 1367 Washington Ave, Suite 401, Albany, NY 12206 | (518) 438-7638 (CMS/NPI); alt. (518) 489-2666 (directory) | Dr. Shankar P. Das, MD – Medical Director (NPI authorized official) |
+| 7 | B | Albany Regional Eye Surgery Center, LLC | Ophthalmic ASC (Medicare-certified, 5 ORs) | 5 Johnson Rd, Latham, NY 12110 | (518) 782-1181 (CMS) | Dr. Aida S. Wakil, MD – Director (NYS DOH Wadsworth listing); Dr. Robert E. Brass, MD named as leading physician in one listing |
+| 8 | B | Specialty Eye Surgery and Laser Center of the Capital Region (Colonie ASC, LLC) | Ophthalmic ASC (Medicare-certified) | 207 Troy-Schenectady Rd, Latham, NY 12110 | (518) 423-7784 (CMS/NPI) | Dr. Glenn W. Thompson, MD – Director (NYS DOH Wadsworth listing); Dr. Edward Wladis – Medical Director (NPI authorized official) |
+| 9 | B | St. Peter's Surgery & Endoscopy Center (St. Peter's Ambulatory Surgery Center, LLC) | Multi-specialty ASC with GI focus (Medicare-certified, 8 rooms) – physician/hospital JV | 1375 Washington Ave, Suite 201, Albany, NY 12206 | (518) 533-3420 (CMS/NPI) | James Torre – Executive Director/Administrator (NPI authorized official) |
+| 10 | B | Northern GI Endoscopy Center (Northern EC, LLC) | GI / endoscopy ASC (Medicare-certified, 3 rooms) | 5 Irongate Center, Glens Falls, NY 12801 (Warren County) | (518) 793-5034 (CMS); alt. (518) 745-5423 (NPI) | Dr. Kevin Herlihy – Managing Physician (NPI authorized official) |
+| 11 | B | The New York Eye Surgical Center (North Country EC, LLC; CMS name 'Northeastern New York Surgical Center') | Ophthalmic ASC (Medicare-certified, 4 ORs), physician-majority JV | 135 North Rd, Building 2, Wilton, NY 12831 (Saratoga County; relocating to a new Wilton building in 2026 per one profile) | (518) 580-0553 (CMS/NPI) | Amjad Hammad – CEO (NPI authorized official) |
+| 12 | B | New England Laser & Cosmetic Surgery Center, LLC | Plastic / cosmetic surgery ASC (Medicare-certified, 2 ORs) | 1072 Troy Schenectady Rd, Latham, NY 12110 | (518) 786-7000 (CMS/NPI); alt. (518) 783-0035 | Dr. Edwin Williams – Owner (NPI authorized official); Tammy Quinn – Director of Nursing (older NPI) |
+| 13 | C | Center for Advanced Ambulatory Surgery (Malta) | Orthopedic / spine ASC – hospital/physician JV | 4 Medical Park Dr, Malta, NY 12020 (Saratoga Medical Park) | (518) 438-7638 (CMS) | Administrator (not public) |
+| 14 | C | Albany Med Niskayuna Ambulatory Endoscopy and Surgery Center | Hospital-owned endoscopy / surgery center (incl. same-day vein procedures) | 1769 Union St, 3rd Floor, Niskayuna, NY 12309 | (518) 688-1880 (NPI) | Frances Albert – EVP, COO & CFO, Albany Medical Center (NPI authorized official) |
+| 15 | C | Albany Med Vascular Surgery (formerly The Vascular Group, PLLC) – office vascular suite | Hospital-owned vascular surgery practice with office procedure suite | 391 Myrtle Ave, 5th Floor (Suite 5), Albany, NY 12208; ~6 offices incl. Glens Falls (102 Park St) and Niskayuna; Kingston office at 117 Marys Ave, Kingston, NY (left off the Hudson Valley list for this row) | (518) 262-5640 (NPI) | Dr. Ralph Darling, MD – Chief (The Vascular Group NPI authorized official); Frances Albert – EVP/COO/CFO (clinic NPI) |
 
 ## Facility details
 
@@ -61,21 +60,7 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 
 ---
 
-### 3. New York Nephrology and Dialysis Access Surgery, P.C.
-
-- **Tier:** A – Independent vascular / IR / OBL (best fit)
-- **Address:** 62 Hackett Blvd, Albany, NY 12209
-- **Phone:** (518) 434-2244 (NPI); alt. (518) 434-4659
-- **Website:** Not found
-- **Contact:** Megan Guinn – Practice Manager (NPI authorized official); Dr. Michael Gallichio, MD – access surgeon (NPI 1508956400)
-- **Email:** Not public – call (518) 434-2244
-- **Specialties:** AV fistula/graft creation, fistulagram/angioplasty, access stenting, dialysis catheters; nephrology
-- **Notes:** WEAK A. Only independent dialysis-access practice found in the area. 2024 Medicare: Dr. Gallichio bills AV fistula/graft creation (36821, 36832), fistulagram with angioplasty (36902, 68) and stent (36907/36908) in a facility setting, and 36589 (catheter removal) in the office. No office-based access lab, so they likely don't buy the devices themselves today – good candidate only if they plan an access center. Nephrologists billing here: Drs. Dhanani, Cortazar, Cerda, Monzur. Confirm it is not hospital-affiliated (address is near Albany Med's South Clinical Campus). Org NPI 1558338806.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1558338806, 1508956400); data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – street 62 Hackett Blvd; cortico.health/clinics/city-of-albany-ny/new-york-nephrology-and-dialysis-access-surgery-69928/
-
----
-
-### 4. Saratoga-Schenectady Endoscopy Center (Saratoga Schenectady Endoscopy Center, LLC)
+### 3. Saratoga-Schenectady Endoscopy Center (Saratoga Schenectady Endoscopy Center, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1 Wellness Dr, Burnt Hills, NY 12027 (Saratoga County)
@@ -89,7 +74,7 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 
 ---
 
-### 5. OrthoNY surgery centers – Executive Woods ASC, OrthoNY Surgical Suites (Clifton Park) and OrthoNY Surgical Suites at Saratoga
+### 4. OrthoNY surgery centers – Executive Woods ASC, OrthoNY Surgical Suites (Clifton Park) and OrthoNY Surgical Suites at Saratoga
 
 - **Tier:** B – Independent ASC
 - **Address:** Executive Woods ASC: 3 Atrium Dr, Suite 150, Albany, NY 12205. Clifton Park: 16 Maxwell Dr, Clifton Park, NY 12065. Saratoga: 612 Maple Ave, Suite 260, Saratoga Springs, NY 12866 (new 2026)
@@ -103,7 +88,7 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 
 ---
 
-### 6. Everett Road Surgery Center (Everett Road ASC, LLC)
+### 5. Everett Road Surgery Center (Everett Road ASC, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 123 Everett Rd, Albany, NY 12205
@@ -118,7 +103,7 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 
 ---
 
-### 7. Capital Region Ambulatory Surgery Center, LLC (The Bone & Joint Center)
+### 6. Capital Region Ambulatory Surgery Center, LLC (The Bone & Joint Center)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1367 Washington Ave, Suite 401, Albany, NY 12206
@@ -132,7 +117,7 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 
 ---
 
-### 8. Albany Regional Eye Surgery Center, LLC
+### 7. Albany Regional Eye Surgery Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 5 Johnson Rd, Latham, NY 12110
@@ -146,7 +131,7 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 
 ---
 
-### 9. Specialty Eye Surgery and Laser Center of the Capital Region (Colonie ASC, LLC)
+### 8. Specialty Eye Surgery and Laser Center of the Capital Region (Colonie ASC, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 207 Troy-Schenectady Rd, Latham, NY 12110
@@ -160,7 +145,7 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 
 ---
 
-### 10. St. Peter's Surgery & Endoscopy Center (St. Peter's Ambulatory Surgery Center, LLC)
+### 9. St. Peter's Surgery & Endoscopy Center (St. Peter's Ambulatory Surgery Center, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1375 Washington Ave, Suite 201, Albany, NY 12206
@@ -175,7 +160,7 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 
 ---
 
-### 11. Northern GI Endoscopy Center (Northern EC, LLC)
+### 10. Northern GI Endoscopy Center (Northern EC, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 5 Irongate Center, Glens Falls, NY 12801 (Warren County)
@@ -189,7 +174,7 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 
 ---
 
-### 12. The New York Eye Surgical Center (North Country EC, LLC; CMS name 'Northeastern New York Surgical Center')
+### 11. The New York Eye Surgical Center (North Country EC, LLC; CMS name 'Northeastern New York Surgical Center')
 
 - **Tier:** B – Independent ASC
 - **Address:** 135 North Rd, Building 2, Wilton, NY 12831 (Saratoga County; relocating to a new Wilton building in 2026 per one profile)
@@ -204,7 +189,7 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 
 ---
 
-### 13. New England Laser & Cosmetic Surgery Center, LLC
+### 12. New England Laser & Cosmetic Surgery Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 1072 Troy Schenectady Rd, Latham, NY 12110
@@ -218,7 +203,7 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 
 ---
 
-### 14. Center for Advanced Ambulatory Surgery (Malta)
+### 13. Center for Advanced Ambulatory Surgery (Malta)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 4 Medical Park Dr, Malta, NY 12020 (Saratoga Medical Park)
@@ -233,7 +218,7 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 
 ---
 
-### 15. Albany Med Niskayuna Ambulatory Endoscopy and Surgery Center
+### 14. Albany Med Niskayuna Ambulatory Endoscopy and Surgery Center
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1769 Union St, 3rd Floor, Niskayuna, NY 12309
@@ -248,17 +233,17 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 
 ---
 
-### 16. Albany Med Vascular Surgery (formerly The Vascular Group, PLLC) – office vascular suite
+### 15. Albany Med Vascular Surgery (formerly The Vascular Group, PLLC) – office vascular suite
 
 - **Tier:** C – Chain / corporate (pitch corporate)
-- **Address:** 391 Myrtle Ave, 5th Floor (Suite 5), Albany, NY 12208; ~6 offices incl. Glens Falls (102 Park St) and Niskayuna
+- **Address:** 391 Myrtle Ave, 5th Floor (Suite 5), Albany, NY 12208; ~6 offices incl. Glens Falls (102 Park St) and Niskayuna; Kingston office at 117 Marys Ave, Kingston, NY (left off the Hudson Valley list for this row)
 - **Phone:** (518) 262-5640 (NPI)
 - **Website:** albanymed.org (Vascular Surgery)
 - **Contact:** Dr. Ralph Darling, MD – Chief (The Vascular Group NPI authorized official); Frances Albert – EVP/COO/CFO (clinic NPI)
 - **Email:** Not public – call (518) 262-5640
 - **Specialties:** Vascular surgery, dialysis access, vein, angiography
 - **Chain:** Albany Med Health System
-- **Notes:** Albany Medical Center fully absorbed The Vascular Group (15 surgeons) and renamed it Albany Med Vascular Surgery. A separate 'Vascular Surgery Clinic of AMCH' NPI (2019) carries an ambulatory-surgical taxonomy at the same suite; 2024 Medicare shows office-setting fistulagram/angioplasty (36902) and angiography by Drs. Hnath and Kreienberg. Hospital-owned – corporate/benchmark only.
-- **Sources:** beckersasc.com (Albany Medical Center buys The Vascular Group — 3 insights; search snippet); npiregistry.cms.hhs.gov (NPI 1124018478, 1134773401); data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1326206640, 1780674564
+- **Notes:** Albany Medical Center fully absorbed The Vascular Group (15 surgeons) and renamed it Albany Med Vascular Surgery. A separate 'Vascular Surgery Clinic of AMCH' NPI (2019) carries an ambulatory-surgical taxonomy at the same suite; 2024 Medicare shows office-setting fistulagram/angioplasty (36902) and angiography by Drs. Hnath and Kreienberg. Hospital-owned – corporate/benchmark only. Ownership check for the Hudson Valley list: The Vascular Group, PLLC is NOT independent – Becker's reports Albany Medical Center absorbed it wholly (all 15 surgeons stayed), so it stays tier C here, listed once with Kingston and other sites in this row. The PLLC NPI (1124018478, Dr. Ralph Darling as authorized official) is still active.
+- **Sources:** beckersasc.com (Albany Medical Center buys The Vascular Group — 3 insights; search snippet); npiregistry.cms.hhs.gov (NPI 1124018478, 1134773401); data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1326206640, 1780674564; states/NY/hudson-valley/prospects.json notes (Kingston office, 117 Marys Ave)
 
 ---
