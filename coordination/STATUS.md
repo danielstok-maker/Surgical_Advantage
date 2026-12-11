@@ -65,9 +65,5 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 ## Open work (slow mode: one at a time, started by the main chat, in this order)
 
 1. **CRM step 5, dashboard** (CRM chat, `claude/crm`): step 4 (pipeline board) is built; waiting for the user's feedback.
-2. ~~Websites cleanup~~: done 2026-12-11, all states; the build tool now enforces it.
-3. **CRM clean-up list**: `facility_id` field (CRM's SI-xxxxx IDs) in prospects.json; review 83 possible duplicates, 24 chain-tier conflicts, 61 unmapped chain names; older FL areas use non-exact chain strings (e.g. "USPI (Tenet) – NSCH").
-4. **CT small fixes** (from the websites pass, see decisions.md): drop Orthopaedic & Neurosurgery Center of Greenwich; check Avon Cardiology (Dr. Sagiv, Trinity Health?), K&H Medical Cromwell and Modern Vein Care of CT.
-5. **NJ ownership checks** (from the websites pass, see decisions.md): Virtua-listed ASCs (Old Bridge, Campus Eye, Bergen-Passaic), Hamilton Endoscopy (RWJBH), Franklin SC (SCA), Teaneck GI (Covenant), North Jersey Vein Laser (CVR), NASPAC (Penn).
-6. **NY checks** (from the websites cleanup, see decisions.md): 5 status-uncertain centers, 3 addresses, Central NY Eye Center (Optum?), Mason Eye → APEX, Frontier at Flushing Endoscopy, Majlessi duplicate.
-7. **FL checks** (from the websites cleanup, see decisions.md): Dr. Qamar debarment (probably drop), 6 possibly closed/moved, 4 possible ties, Ponte Vedra duplicates, chains.md rows for parents not yet listed.
+2. **State checks** from the websites passes (details in decisions.md), one fresh chat each: FL (Dr. Qamar debarment, 6 possibly closed/moved, 4 possible ties, Ponte Vedra duplicates, missing chains.md parents), then NY (5 status-uncertain centers, 3 addresses, Central NY Eye/Optum, Mason Eye → APEX, Frontier at Flushing, Majlessi duplicate), then NJ (Virtua-listed ASCs, Hamilton Endoscopy/RWJBH, Franklin SC/SCA, Teaneck GI/Covenant, North Jersey Vein Laser/CVR, NASPAC/Penn), then CT (drop Ortho & Neurosurgery Center of Greenwich; Avon Cardiology/Trinity; K&H Medical Cromwell; Modern Vein Care of CT).
+3. **CRM clean-up list**: `facility_id` field (CRM's SI-xxxxx IDs) in prospects.json; review the CRM's possible duplicates, chain-tier conflicts and unmapped chain names (re-count after the state checks).
