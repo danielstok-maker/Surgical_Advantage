@@ -17,12 +17,12 @@ Owned by the **NY state chat**. Only that chat edits this folder (helpers write 
 | Albany / Capital Region | `albany` | Done | 15 prospects (A 2, B 10, C 3), list only. Searched 2026-12-11. Albany Med (incl. Saratoga, Glens Falls, Columbia Memorial and the former Vascular Group), St. Peter's/Trinity and Ellis employ nearly all vascular/IR/interventional cardiology. One real independent office lab: Vascular Health Partners of Community Care Physicians (Latham; Dr. Mehta, office atherectomy/stents/IVUS in 2024 billing; CCP is physician-owned, one deal could cover its vein and endoscopy suites). Weak A: Capital Cardiology Associates (imaging + little vein work; Dr. DeLago also an Albany Med director). B: OrthoNY ASCs (4 sites, 52% of Everett Road SC), Saratoga-Schenectady Endoscopy, eye ASCs. Uncertain: St. Peter's Surgery & Endoscopy Center (C if hospital majority), Malta Center (B if Bone & Joint majority), new OrthoNY Saratoga site. NY Nephrology & Dialysis Access Surgery dropped (hospital-setting only). |
 | Rochester | `rochester` | Done | 13 prospects (A 0, B 6, C 7), list only. Searched 2026-12-11. No tier A: 2024 Medicare billing shows no office-based peripheral/vein/dialysis-access work outside URMC and Rochester Regional Health (RRH). CMS lists 6 Medicare ASCs (3 RRH, 3 independent). Top B: Brighton Surgery Center (multi-specialty), Cornerstone Surgery Center (eye, Dr. Steve Park), Finger Lakes Ophthalmology (Canandaigua, office cataract suite), Rochester Gastroenterology Associates (3 sites, office endoscopy), Gastroenterology Associates of Rochester. Uncertain: USA Vein Rochester (may not be open), GGR Alexander St center, Lindsay House (shares a CMS phone with RRH). |
 | Buffalo | `buffalo` | Searching | Approved 2026-12-11. |
-| Syracuse | `syracuse` | Searching | Approved 2026-12-11. |
+| Syracuse / Central NY | `syracuse` | Done | 17 prospects (A 3, B 12, C 2), list only. Searched 2026-12-11. Counties: Onondaga, Oneida (Utica/Rome), Cortland, Madison, Oswego, Cayuga; Broome left out. No office atherectomy/stent/dialysis-access billing in the area (all at Upstate, St. Joseph's, Crouse). Top A: A.M.P. of NY Interventional Radiology Center (busy office embolization suite in a 9-office urology group; U.S. Urology Partners affiliate — stays A unless the platform owns it), Vascular Surgeons of CNY (office vein ablation; may be St. Joseph's-employed, verify), Surgical Care West / The Vein Center (Camillus, small). B: Specialists' One-Day Surgery Center (SOS, 75% physicians / 25% St. Joseph's), Digestive Disease Center of CNY, Intrepid Lane Endoscopy & Surgery Center (likely AMP — pitch with AMP). |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search NY <folder>`.
 
-NYC area done. Upstate order (continuous mode, up to 3 helpers): Hudson Valley, Albany, Rochester, Buffalo, Syracuse.
+NYC area done. Upstate: Hudson Valley, Albany, Rochester, Syracuse done; Buffalo searching.
 
 ## Where to look
 NYS DOH facility listings (profiles.health.ny.gov), NPI registry, CMS ASC list.
@@ -151,4 +151,12 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - Existing rows, new area (NY: Albany): **Trinity Health / St. Peter's Health Partners** (20% of Everett Road SC; co-owner of St. Peter's Surgery & Endoscopy Center; absorbed Albany Associates in Cardiology, Cardiology Associates of Schenectady, Saratoga Cardiology / Spa Vein Center); **Allied Digestive Health** (partnered with Albany Gastroenterology Consultants, whose doctors co-own the St. Peter's center).
 - Physician groups worth one pitch each: **OrthoNY** (4 ASCs), **Community Care Physicians** (vascular lab, vein/IR, endoscopy suite), **EyesNY** (NY Eye Surgical Center, Wilton).
 - No national vein chains (USA Clinics, Metro Vein, VIP, CVR, Azura) in the Capital Region.
+
+**From Syracuse / Central NY (2026-12-11)**:
+- New: **U.S. Urology Partners** (PE-backed urology platform) — affiliate partner of A.M.P. of NY (urology group with an office IR/embolization suite, tier A) and probably Intrepid Lane Endoscopy & Surgery Center (B); works with **Prostate Centers USA** on the IR center. Question: is an affiliate of a PE urology platform still tier A? Kept A per the "physicians still own it" rule; AMP's ownership after the deal isn't public.
+- **Trinity Health / St. Joseph's Health**: 25% of Specialists' One-Day Surgery Center (B); 2016 alliance with Vascular Surgeons of CNY (may now be employed). Add NY: Syracuse.
+- **Mohawk Valley Health System (MVHS)**: Mohawk Valley Endoscopy Center, Utica (became a hospital outpatient department Sept 2023; tier C).
+- **SUNY Upstate**: University Gastroenterology / Holtzapple Endoscopy Center (tier C); Upstate Orthopedics ASC listed B (faculty-group owned; check hospital equity).
+- Possible: Rome Health (minority) and Slocum-Dickson Medical Group at Griffiss Eye Surgery Center, Rome.
+- No national vein/vascular/dialysis-access chains in Central NY.
 
