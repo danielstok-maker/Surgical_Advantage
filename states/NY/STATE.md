@@ -13,11 +13,11 @@ Owned by the **NY state chat**. Only that chat edits this folder (helpers write 
 | Staten Island | `staten-island` | Done | 16 prospects (A 3, B 8, C 5), list only. Searched 2026-12-11. Small area: 3 Medicare ASCs (pain ASC removed). Top A: NY Cardiac & Vascular PLLC (office atherectomy/stenting confirmed by 2024 billing). B: Empire Center for Special Surgery, Staten Island Endoscopy Center (Triborough GI). Vein Specialist Centers is a note (listed under NJ North Jersey). Dropped in clean-up: BG Medical (no office procedures billed), Victory Endoscopy and DLD Endoscopy (inactive). |
 | Long Island (Nassau & Suffolk) | `long-island` | Done | 31 prospects (A 9, B 13, C 9), list only. Searched 2026-12-11. ~30 Medicare ASCs; hospital/Optum JV ASCs grouped into tier-C rows. Office labs confirmed by 2024 billing: Suffolk Vascular Associates (Dr. Pollina), LI Heart & Vascular Specialists (Dr. Gujja; also a Bronx site), Vascular Surgery Associates of Suffolk (Dr. Pulipati). Renal Focus ASC moved to C (Azura). Dropped: Ainsworth (pain-only), LI Vein Care & Surgery (inactive), Heart and Health Medical (no office procedures billed). |
 | Westchester | `westchester` | Done | 21 prospects (A 8, B 5, C 8), list only. Searched 2026-12-11. Very consolidated; CMS shows 7 active Medicare ASCs. Office work confirmed by 2024 billing: Jain Cardiovascular (Yonkers), MAJ Surgery / Rye Vein Laser Center (Dr. Majlessi, active), Special Procedures Physicians (Dr. Katz, Mount Kisco — ~820 office dialysis-access procedures), Westchester Vascular (Dobbs Ferry, active). Also Vein Institute of Westchester (Dr. Gioscia). B: Surgical Specialty Center of Westchester (20% Northwell). Dropped: 2 pain-only practices, Rye Eye Surgery and Northeast Surgery (inactive). |
-| Hudson Valley (Orange, Rockland, Dutchess, Ulster, Putnam) | `hudson-valley` | Searching | Approved 2026-12-11. Westchester list already covers some Rockland/Putnam groups. |
+| Hudson Valley (Orange, Rockland, Dutchess, Ulster, Putnam) | `hudson-valley` | Done | 16 prospects (A 3, B 10, C 3), list only. Searched 2026-12-11. Thin, mostly hospital-owned. Tier A from 2024 office Medicare billing (PAD, vein, dialysis-access codes) — only 3 independents qualify: Epic Heart and Vascular Care (Dr. Rishi Bajaj, Suffern + 5 Orange/Sullivan sites; busy office lab), Rockland Thoracic & Vascular / Palisades Vein Center (Pomona; office dialysis access + vein; confirm independent of Columbia), Cardiovascular & Medical Assoc. of the Hudson Valley (Fishkill; vein only). All 11 Medicare ASCs listed (10 B, Crystal Run C). Top B: Bridgeview Endoscopy, Dutchess Ambulatory Surgical Center, Putnam GI. Uncertain: Grand Street GI (may be WMCHealth), Hudson Valley Ambulatory Surgery (Garnet stake?), Central NY Eye Center. |
 | Albany / Capital Region | `albany` | Searching | Approved 2026-12-11. |
-| Rochester | `rochester` | Not started | Approved 2026-12-11. |
-| Buffalo | `buffalo` | Not started | Approved 2026-12-11. |
-| Syracuse | `syracuse` | Not started | Approved 2026-12-11. |
+| Rochester | `rochester` | Done | 13 prospects (A 0, B 6, C 7), list only. Searched 2026-12-11. No tier A: 2024 Medicare billing shows no office-based peripheral/vein/dialysis-access work outside URMC and Rochester Regional Health (RRH). CMS lists 6 Medicare ASCs (3 RRH, 3 independent). Top B: Brighton Surgery Center (multi-specialty), Cornerstone Surgery Center (eye, Dr. Steve Park), Finger Lakes Ophthalmology (Canandaigua, office cataract suite), Rochester Gastroenterology Associates (3 sites, office endoscopy), Gastroenterology Associates of Rochester. Uncertain: USA Vein Rochester (may not be open), GGR Alexander St center, Lindsay House (shares a CMS phone with RRH). |
+| Buffalo | `buffalo` | Searching | Approved 2026-12-11. |
+| Syracuse | `syracuse` | Searching | Approved 2026-12-11. |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search NY <folder>`.
@@ -131,4 +131,18 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - New counts: Queens 22 (A 6, B 11, C 5), Manhattan 37 (A 12, B 14, C 11), Bronx 24 (A 6, B 11, C 7), Staten Island 16 (A 3, B 8, C 5), Long Island 31 (A 9, B 13, C 9), Westchester 21 (A 8, B 5, C 8). Brooklyn unchanged at 25.
 - Dropped as inactive or refuted by billing: Rye Eye Surgery, Northeast Surgery (Westchester); Victory Endoscopy, DLD Endoscopy, BG Medical (SI); LI Vein Care & Surgery, Heart and Health Medical (LI). Bronx NY Cardiac and Vascular Medical became a note on LI's Dr. Gujja row (same owner). Vein Specialist Centers SI row is now a note (NJ owns it).
 - CMS POS correction: Empire State ASC (Bronx) is Joint Commission, not AAAHC. Westchester's Special Procedures Physicians (Dr. Katz) is really a dialysis-access OBL (~820 office procedures in 2024).
+
+**From Rochester (2026-12-11)**:
+- Already-logged chains, first upstate NY sites: **USA Clinics Group** (USA Vein Clinics Rochester, 1892 S Winton Rd; status uncertain, site says "coming soon"); **GI Alliance (Cardinal Health)** — Gastroenterology Group of Rochester / Greater Rochester Digestive & Liver Diseases Center (tier C); first NY site.
+- New chain: **RadNet** — Borg & Ide Imaging (tier C).
+- Health systems for section 5: **Rochester Regional Health** (3 ASCs: Westfall SC, Rochester Surgery Center/GRHS LLC, Unity Linden Oaks SC; employs most vascular/IR/GI), **URMC / UR Medicine** (Sawgrass Surgery Center, Strong West — hospital sites, left out), **Finger Lakes Health** (FLH Medical GI, Geneva).
+- Note: no tier-A OBLs found in Rochester (billing data checked across Monroe, Ontario, Wayne, Livingston, Genesee).
+
+**From Hudson Valley (2026-12-11)**:
+- Already logged: **USA Clinics Group** — USA Vein Clinics, 156 Route 59, Suffern (tier C). No Metro Vein, VIP, CVR or Azura sites in the five counties.
+- **Optum (UnitedHealth)**: Crystal Run Healthcare, Middletown (bought Feb 2023; Crystal Run ASC, Joint Commission). Tier C.
+- **Montefiore Health System**: Montefiore Nyack orthopedic/spine center ASC, West Nyack (opened 2024; not in CMS ASC file). Tier C.
+- New partner: **Spire Orthopedic Partners** (Kohlberg & Company) — partnered 2023 with Orthopedic Associates of Dutchess County; The Surgery Center at Orthopedic Associates (Poughkeepsie) stays tier B.
+- **Cross-state (CT): The Vascular Experts** has a NY site: New York Vascular Group PLLC, Dr. Sae Hahm, 19 Laurel Ave Ste 102, Cornwall NY (NPI 1730121120; mailing = TVE's Shelton admin office). Left off Hudson Valley. Its 2024 billing shows office atherectomy, dialysis-circuit angioplasty and vein ablation at Cornwall — please pass to the CT chat for the CT: Fairfield row (adds a NY site and evidence of an office lab).
+- The Vascular Group PLLC (Albany-based) Kingston office left for the Albany list.
 
