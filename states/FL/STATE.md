@@ -16,12 +16,22 @@ Owned by the **FL state chat**. Only that chat edits this folder (helpers write 
 | Space Coast | `space-coast` | Done | 34 (A 13 · B 14 · C 7), 2026-12-11. Brevard + Indian River edge (rows labelled). All 28 licensed ASCs reviewed via AHCA ownership; NPI; 2024 Medicare billing for office procedures. |
 | Gainesville/Ocala | `gainesville-ocala` | Done | 36 (A 15 · B 13 · C 8), 2026-12-11. Alachua, Marion + Sumter (The Villages) and Citrus (Alachua thin). All 35 licensed ASCs via AHCA ownership; NPI; 2024 Medicare office billing. Tier A strong for ~8, rest small vein offices. |
 | Tallahassee | `tallahassee` | Done | 13 (A 3 · B 4 · C 6), 2026-12-11. Leon (Gadsden, Wakulla, Jefferson checked: no ASCs or relevant providers). All 11 licensed ASCs via AHCA ownership. Thin: TMH and HCA employ most vascular/cardiology physicians. |
-| Pensacola | `pensacola` | Searching | Escambia, Santa Rosa, Okaloosa. |
+| Pensacola | `pensacola` | Done | 23 (A 9 · B 8 · C 6), 2026-12-11. Escambia, Santa Rosa, Okaloosa + Bay (Panama City) edge rows labelled. All 18 licensed core-county ASCs via AHCA ownership; Walton has none. Bay County ASCs noted for a possible Panama City search. |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search FL <folder>`.
 
-Six more areas approved 2026-12-11: Fort Myers/Naples, Sarasota/Bradenton, Space Coast searching; then Gainesville/Ocala, Tallahassee, Pensacola.
+All 11 FL areas done 2026-12-11: 364 prospects (A 124 · B 130 · C 110). Possible follow-ups: Charlotte County (4 leads noted under Fort Myers/Naples), Panama City/Bay County.
+
+### Pensacola: top leads
+1. Coastal Vascular & Interventional (CVI) (5149 N 9th Ave Ste 120, Pensacola; (850) 479-1805): largest vascular/IR group, ~13 NPI sites across all three counties; heavy 2024 office PAD (fem-pop, tibial), vein and dialysis access. Danelle Fischer (Administrator, NPI AO), Dr. Christopher LeCroy (owner). Two CVI addresses are also Lifeline/Fresenius sites: possible Azura JV, verify.
+2. Panhandle Vascular Surgical Specialists (Dr. Lincoln Roland, 1502 Creighton Rd Ste A; (850) 437-3777): 47 fem-pop and 60 tibial atherectomies in office (2024).
+3. Vascular and Vitality Institute (Dr. Shonak Patel, 9440 Scenic Hwy): left CVI 12/2025 to open his own practice; new lab buying from scratch. NPI phone is a 321 number: confirm open.
+4. The Vein Center of Florida (Dr. James Jimenez, IR; Miramar Beach/Destin, Pensacola, Foley AL): high office vein volume.
+5. Cardiovascular Surgical Institute of NW Florida (Bay edge, Panama City): cardiology cath/peripheral ASC licensed 12/15/2025; Compass Surgical Partners development partner; only 36% ownership shown.
+Best tier B: Northwest Florida Surgical Center (three physicians 29% each), The Surgery Center at Woodlands (five urologists 20% each), Cornerstone Surgicare.
+
+Doubtful: Clearway Pain Solutions put in C as PE platform but owner of record is the practice company (B if physician-majority); Panhandle Outpatient SC (only 43% shown; USPI job posting and 561 phone suggest USPI); Advanced Vascular Institute (NPI moved to Miami, Kentucky phone: may be closed); Emerald Coast SC licence "IN REVIEW"; Vascular Associates (Shuler) NPI 2016; Legs by Layne three addresses; out-of-area ASC phones (678, 919, 610, 561). Most cardiology is Baptist, Ascension or HCA employed.
 
 ### Tallahassee: top leads
 1. Vascular Surgery Associates, P.A. / The Vein Institute (2631 and 2623 Centennial Blvd; (850) 877-8539, (850) 531-8346): only independent vascular group; 2024 office dialysis-access angioplasty and angiography (Dr. Robert Brumberg, Dr. Lawrence Kaelin). Brumberg is Vein Institute medical director. Confirm independence.
@@ -241,3 +251,8 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - Possible new groups (unconfirmed): **Tallahassee Memorial HealthCare**: new "Center for Cardiac & Vascular Intervention LLC" ASC entity (no licence yet). **Tallahassee Orthopedic Clinic (TOC) parent**: TOC's practice entity now registers sites in Tampa, Orlando, Gainesville and Panama City under CEO Ravi Chari; statewide ortho group, parent unidentified.
 - Chains seen again: **USPI** (Southeastern Surgery Center, 51% USPSolaris Surgery Center II LLC), **Covenant Surgical Partners** (Capital City SC 51%; NPI official is USPI's LeMaistre: Covenant–USPI link?), **Ascend Plastic Surgery Partners** (Tallahassee Plastic Surgery Center 100%), **HCA Healthcare Surgery Ventures** (Tallahassee Outpatient SC, TOC Spine & Joint Center: Surgicare of Tallahassee 51%, TOC surgeons 47%; kept tier C like Palm Beach's HCA ASCs). Not found: USA Clinics, Azura, CVR, UVVC.
 - Left out: Red Hills Surgical Center (TMH JV), Mahan Oaks SC (Caduceus Properties; tmh.org site), TMH/Southern Medical Group and HCA Capital Cardiology employees.
+
+**From Pensacola (2026-12-11):**
+- New chains to log: **Clearway Pain Solutions** (NexPhase Capital; Pensacola HQ): 2 ASCs here plus a new Sarasota NPI (explains "Clearway Surgery Center of Sarasota" watched under Sarasota/Bradenton). **Kain Capital** (PE): White-Wilson Medical Center, Fort Walton Beach, after its Chapter 11 ended 3/2026; White-Wilson owns 32% of Emerald Coast SC. **Blue Cloud Ascension Holdings LLC**: 100% of Interventional Rehabilitation Center (link to Blue Cloud Pediatric unconfirmed).
+- Chains seen again: **Azura/Fresenius** (Renalus Pensacola ASC; Lifeline/FVC Crestview, Niceville), **SCA Health** (Summit SC, Emerald Coast SC: SVHS-SCA JVs with Ascension), **USPI** (Destin SC, USP Destin 50%), **Compass Surgical Partners** (CSI NW Florida). Minority stakes only, kept B: Gastro Health 8% of Endoscopy Center of Pensacola; HCA 25% of Surgical Specialists ASC (Fort Walton Beach).
+- Left out: Baptist Medical Park SC, Andrews Institute ASC (Baptist); Baptist/Ascension/HCA-employed cardiology incl. Northwest Florida Heart Group (HCA West campus).
