@@ -4,6 +4,8 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
 
+- **CRM starts now, built here first.** The CRM chat builds a working prototype in `dashboard/` to settle the information and workflow; once the user is happy, it may move to Base44. Keep plain entities with stable IDs and a per-entity JSON/CSV export.
+
 - **PA Pittsburgh extras merged: 6 licensed ASCs added (5 B, 1 C); Pittsburgh now 32, PA 137.** Premier Surgery Center of Pittsburgh left off (one plastic-surgery practice's in-office ASC). Venango/Mercer is running.
 
 - **NY complete: 12/12 areas.** Syracuse 17 (3 A, 12 B, 2 C); Buffalo 24 (7 A, 9 B, 8 C). Upstate totals: Hudson Valley 16, Albany 15, Rochester 13, Syracuse 17, Buffalo 24. Best upstate leads: Blessios Medical, The Vein Treatment Center, Venous Institute of Buffalo (Buffalo); A.M.P. of NY IR Center (Syracuse); Epic Heart and Vascular Care (Hudson Valley).

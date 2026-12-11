@@ -108,8 +108,11 @@ RULES
 
 HOW TO START
 1. Read the above. Ask me every question you need before choosing anything.
-2. Recommend a stack for a new build (hosting, database, Google auth, map) that rebuilt catalog
-   and invoice sections can join later. Don't assume Base44 is kept. Wait for my OK.
+2. Build it HERE first, as a working prototype in dashboard/ that I can open and click through,
+   so we can get the information and workflow right. Once I'm happy, we may move it to Base44,
+   so keep the data model as plain entities (Account, Site, Contact, Opportunity, Activity, User)
+   with stable IDs, and include an export (JSON/CSV per entity) that Base44 could import.
+   Propose the simplest prototype setup and wait for my OK; logins and hosting can come later.
 3. Build in small steps (data model + import, accounts, account page, pipeline, dashboard, map,
    admin), showing each working. Commit under dashboard/ on your session branch, push, and tell
    the main chat what's ready.
