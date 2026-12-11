@@ -1,0 +1,257 @@
+{
+  "state": "FL",
+  "area": "Tallahassee",
+  "searched_on": "2026-12-11",
+  "notes": "Covers Leon County (Tallahassee). Gadsden, Wakulla and Jefferson were included in the AHCA search but have no licensed ASCs, and the NPI registry shows no vascular, cardiology or ASC providers in Quincy, Havana, Crawfordville or Monticello. Thomasville GA practices are out of scope. AHCA FloridaHealthFinder lists 11 open ASCs in these counties (all in Tallahassee 32308); each licence profile was read for owners and their %. Thin market: as expected, almost all vascular, IR and cardiology physicians are hospital-employed. Left out as hospital-owned/employed: Red Hills Surgical Center (1608 Surgeons Dr; TMH–physician JV opened 2011; AHCA owners Health Ventures Surgical Center LLC 51%, Forty-Nine Percent Operating Company 49%); Mahan Oaks Surgery Center (2824-2 Mahan Dr; 100% Caduceus Properties LLC, website on tmh.org – TMH pain management); TMH Physician Partners / Southern Medical Group cardiology and vascular surgery (1300 Medical Dr, 1401 Centerville Rd Ste 504: Drs. Griggs, McEntire, Heidepriem, Dixon, Katopodis, Vargas Estrada, who bill office vein ablations and PAD in TMH settings); HCA Florida Capital Hospital physicians incl. Capital Cardiology Specialists (2770 Capital Medical Blvd 109C: Drs. Pandit, Harris, Solanki) and HCA vascular surgeon Dr. Jeffrey Kirk (2770 Capital Medical Blvd Ste 200). The two HCA–TOC ortho ASCs are kept as tier C (HCA Healthcare Surgery Ventures, an ASC operator already logged) – drop them if HCA ASCs count as hospital-owned. Closed per AHCA: Tallahassee Single Day Surgery, Alpha Ambulatory Surgery, Webster Surgical Center of Tallahassee, Tallahassee Outpatient Surgery Center at Capital Medical Commons. No logged vein/vascular/dialysis-access chain (USA Clinics, Azura, CVR, United Vein) was found in Tallahassee. Independent cardiology offices with no evidence of peripheral work were not listed: Cardiology Associates of Tallahassee (Dr. Jyotsna Dalal, 1626 Riggins Rd, NPI 1376560078) and Earl B. Britt MD PA (1625 Physicians Dr; NPI not updated since 2011). Practice websites were not reachable from this environment; details from them are marked 'verify'.",
+  "facilities": [
+    {
+      "tier": "A",
+      "facility": "Vascular Surgery Associates, P.A. / The Vein Institute",
+      "type": "Independent vascular surgery practice with office-based lab (OBL) + vein center",
+      "specialties": "Office angiography, dialysis-access interventions, PAD, vein ablation/sclerotherapy, vascular ultrasound",
+      "address": "2631 Centennial Blvd, Ste 100, Tallahassee, FL 32308 (Vein Institute: 2623 Centennial Blvd, Ste 101/102, Tallahassee, FL 32308)",
+      "phone": "(850) 877-8539 (VSA, NPI); Vein Institute (850) 531-8346 ('531-VEIN')",
+      "website": "Not confirmed (practice site not reachable from this environment)",
+      "contact": "Dr. Robert S. Brumberg, DO, FACOS – Vascular Surgeon, Medical Director of The Vein Institute; Juan Fuentes – Practice Administrator (NPI record, 2017 – verify current)",
+      "email": "Not public – call office",
+      "notes": "Best fit in the area and the only independent vascular group found. 2024 Medicare data shows office-setting (POS=O) work: Brumberg 36901 12, 36902 16 (dialysis-access angioplasty), 75710 angiography 20, plus office vascular lab studies; Kaelin 75710 16 in office. Physicians: Brumberg, Lawrence Kaelin, Nicholas Govsyeyev, Aaron Hayson (Vein Institute suite); Robert Hoyne, Mitchell Massie, Thomas Lawhorn also on NPI (no 2024 billing – may have retired). ThorVasc PA (Dr. Moses DeGraft-Johnson, NPI 1831589803, 2623 Centennial Ste 102) shares the Vein Institute suite, no 2024 billing – check whether still active. Vein Institute markets itself as Tallahassee's only IAC-accredited vein center (practice's own sponsored profile). A TMH provider page lists Brumberg at the VSA address; no acquisition by TMH or HCA found, but confirm independence.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1407953771) – Vascular Surgery Associates, P.A.",
+        "npiregistry.cms.hhs.gov (NPI 1417037193) – Robert Brumberg DO",
+        "npiregistry.cms.hhs.gov (NPI 1629463195) – Aaron Hayson MD",
+        "npiregistry.cms.hhs.gov (NPI 1073540282) – Lawrence Kaelin MD",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPIs 1417037193, 1073540282, 1629463195)",
+        "tallahasseemagazine.com/?p=93970 (2024 Medical Profile: The Vein Institute Specialists)",
+        "superpages.com/tallahassee-fl/bpp/vascular-surgery-associates-pa-392216"
+      ],
+      "status": "Not contacted",
+      "chain": ""
+    },
+    {
+      "tier": "A",
+      "facility": "Tallahassee Vein & Face Clinic, Inc.",
+      "type": "Vein clinic within a family-medicine practice – STATUS UNCERTAIN",
+      "specialties": "Varicose vein closure (VNUS/RF), cosmetic vein and facial treatments",
+      "address": "3301 Thomasville Rd, Ste 102, Tallahassee, FL 32308 (directories); NPI address 2822 Remington Green Cir, Ste 102, Tallahassee, FL 32308",
+      "phone": "(850) 561-8346 (NPI); alt. (850) 391-9622 (Dr. Kent's family practice listing)",
+      "website": "Not found",
+      "contact": "Dr. Charles W. Kent, MD – Owner (NPI authorized official), family physician",
+      "email": "Not public – call office",
+      "notes": "Small, weak fit: family physician offering vein closure. NPI record not updated since 2008 and no 2024 Medicare vein-ablation billing found – STATUS UNCERTAIN, verify it still treats veins before any outreach.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1639344765) – Tallahassee Vein & Face Clinic Inc",
+        "mapquest.com (Charles W Kent MD listing)",
+        "superpages.com (Tallahassee Vein Clinic listing)"
+      ],
+      "status": "Not contacted",
+      "chain": ""
+    },
+    {
+      "tier": "A",
+      "facility": "Radiology Associates of Tallahassee, P.A. (Tallahassee Diagnostic Imaging)",
+      "type": "Independent radiology group incl. interventional radiologists – office IR not confirmed",
+      "specialties": "Diagnostic imaging; interventional radiology (setting to verify)",
+      "address": "1600 Phillips Rd, Tallahassee, FL 32308",
+      "phone": "(850) 878-4127 (NPI)",
+      "website": "Not confirmed",
+      "contact": "John Detelich – CEO (NPI authorized official)",
+      "email": "Not public – call office",
+      "notes": "Physician-owned radiology group that also runs Tallahassee Diagnostic Imaging (outpatient centers incl. Crawfordville). A related 'Southeast Radiology Partners Ltd' NPI is registered as Vascular & Interventional Radiology at the same address. No office-setting IR billing found in 2024 Medicare data for Tallahassee, so its IR work probably happens in hospital – verify whether it has an outpatient IR suite before treating as an OBL lead. Lowest-confidence tier A.",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1003866773) – Radiology Associates of Tallahassee PA",
+        "npiregistry.cms.hhs.gov (NPI 1336866292) – Southeast Radiology Partners Ltd",
+        "npiregistry.cms.hhs.gov (NPI 1639129521) – Tallahassee Diag Imaging Ctr Ltd",
+        "data.cms.gov – Medicare Physician & Other Practitioners 2024 (Tallahassee, IR/vascular codes)"
+      ],
+      "status": "Not contacted",
+      "chain": ""
+    },
+    {
+      "tier": "B",
+      "facility": "Tallahassee Endoscopy Center",
+      "type": "GI / endoscopy ASC (4 ORs, Medicare-certified; AAAHC per AHCA licence)",
+      "specialties": "Colonoscopy, upper endoscopy",
+      "address": "2400 Miccosukee Rd, Tallahassee, FL 32308",
+      "phone": "(850) 205-4470 (AHCA); alt. (850) 942-4706 (AHCA), (850) 205-8404 (NPI)",
+      "website": "tallahasseeendoscopycenter.com (from AHCA – not checked)",
+      "contact": "Gregory Schleif – Administrator (AHCA licence)",
+      "email": "Not public – call center",
+      "notes": "AHCA: 8 physicians at 12% each (Andres Rodriguez, Charles Cottrell, Hardeep Singh, Hong Gao, Joshua Somerset, Manoela Mota, Michael Mangan, Prashanth Vennalaganti); no management company. Linked GI group is Digestive Disease Clinic at the same address (formerly Stockwell Reisman Paulk & Taylor PA, NPI 1871549998). Licence 749, valid to 6/24/2027.",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5311",
+        "npiregistry.cms.hhs.gov (NPI 1740201607)",
+        "npiregistry.cms.hhs.gov (NPI 1871549998)",
+        "carelistings.com (Tallahassee Endoscopy Center)"
+      ],
+      "status": "Not contacted",
+      "chain": ""
+    },
+    {
+      "tier": "B",
+      "facility": "Seven Hills Surgery Center (Eye Associates of Tallahassee / Eye Associates of North Florida)",
+      "type": "Ophthalmic ASC (AAAHC per AHCA licence)",
+      "specialties": "Cataract and other eye surgery",
+      "address": "2010 Fleischmann Rd, Tallahassee, FL 32308",
+      "phone": "(850) 552-0608 (AHCA/NPI); alt. (850) 583-3874 (AHCA)",
+      "website": "eyeassociatesoftallahassee.com/surgery-center.htm (from AHCA – not checked)",
+      "contact": "Victoria O'Sullivan – Administrator (AHCA); Dr. Tony Weaver – Owner (NPI official)",
+      "email": "Not public – call center",
+      "notes": "AHCA: 5 ophthalmologists at 20% each (Deanna Louie, Fang Sarah Ko, Jerry Ford, Tony Weaver, Viet Bui). Practice: Eye Associates of Tallahassee PA dba Eye Associates of North Florida, 2020 Fleischmann Rd, (850) 878-6161. No PE partner found – verify. Licence 1240, valid to 1/15/2028.",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=165474",
+        "npiregistry.cms.hhs.gov (NPI 1790736502)",
+        "npiregistry.cms.hhs.gov (NPI 1750388203)"
+      ],
+      "status": "Not contacted",
+      "chain": ""
+    },
+    {
+      "tier": "B",
+      "facility": "Advanced Surgery Center of Tallahassee",
+      "type": "Multi-specialty ASC – eye and plastics (opened 2024–25; Joint Commission per AHCA licence)",
+      "specialties": "Cataract/ophthalmic surgery, plastic surgery",
+      "address": "2535 Capital Medical Blvd, Ste 101, Tallahassee, FL 32308",
+      "phone": "(850) 597-0070 (AHCA); alt. (850) 800-7425 (AHCA), (448) 230-2311 (NPI)",
+      "website": "tallahasseesurgery.com (from AHCA – not checked)",
+      "contact": "Joy Williams – Administrator / Clinical Director (AHCA, NPI)",
+      "email": "Not public – call center",
+      "notes": "AHCA: 25% each to Dr. Amanda Matthews (ophthalmology), Dr. Laurence Rosenberg (plastic surgery), Dr. Leo DeRosier (plastic surgery), Dr. Nicholas Farber (ophthalmology). Newest ASC in the area: licensed 12/23/2024, licence 1547 valid to 4/2/2027. Rosenberg also co-owns Southeastern Outpatient Surgery Center.",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=523732",
+        "npiregistry.cms.hhs.gov (NPI 1205658754)",
+        "npiregistry.cms.hhs.gov (NPI 1982866638) – Amanda Matthews MD",
+        "npiregistry.cms.hhs.gov (NPI 1265708127) – Nicholas Farber MD"
+      ],
+      "status": "Not contacted",
+      "chain": ""
+    },
+    {
+      "tier": "B",
+      "facility": "Southeastern Outpatient Surgery Center (Southeastern Plastic Surgery)",
+      "type": "Plastic surgery ASC (AAAHC per AHCA licence)",
+      "specialties": "Cosmetic and reconstructive plastic surgery",
+      "address": "2030 Fleischmann Rd, Tallahassee, FL 32308",
+      "phone": "(850) 219-2000 (AHCA/NPI)",
+      "website": "se-plasticsurgery.com (from AHCA – not checked)",
+      "contact": "Virginia P. Darling – Administrator (AHCA); Dr. Ben J. Kirbo – Owner/President (NPI)",
+      "email": "Not public – call center",
+      "notes": "AHCA: Dr. Ben Kirbo 50%, Dr. Laurence Rosenberg 50%. Weaker fit (plastics: packs, implants, general surgical supplies). Licence 1216, valid to 2/28/2027.",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=165485",
+        "npiregistry.cms.hhs.gov (NPI 1033223367)",
+        "npiregistry.cms.hhs.gov (NPI 1801989884) – Southeastern Plastic Surgery PA"
+      ],
+      "status": "Not contacted",
+      "chain": ""
+    },
+    {
+      "tier": "C",
+      "facility": "Southeastern Surgery Center (USPI / Southeastern Urological)",
+      "type": "Urology ASC – USPI majority (AAAHC per AHCA licence)",
+      "specialties": "Urology",
+      "address": "2000 Centre Pointe Blvd, Tallahassee, FL 32308",
+      "phone": "(850) 878-9992 (AHCA/NPI)",
+      "website": "southeasternsurgerycenter.com (from AHCA – not checked)",
+      "contact": "Janna Matautia – Administrator (AHCA); Collin LeMaistre – President (NPI official, Dallas line)",
+      "email": "Not public – corporate (USPI)",
+      "notes": "Chain already logged (USPI). AHCA: USPSolaris Surgery Center II LLC 51%; five physician LLCs (DEB-, JAS-, JER-, JPT-, RSB-SSC LLC) 6% each. NPI entity is Southeastern Urological Partners LLC.",
+      "chain": "USPI (Tenet)",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5383",
+        "npiregistry.cms.hhs.gov (NPI 1801844386)"
+      ],
+      "status": "Not contacted"
+    },
+    {
+      "tier": "C",
+      "facility": "Capital City Surgery Center of Florida (Covenant Surgical Partners)",
+      "type": "ASC – management-company majority (AAAHC per AHCA licence)",
+      "specialties": "Endoscopy / surgery (an 'M&R Endoscopy LLC' holds 20%)",
+      "address": "2807 Capital Medical Blvd, Ste 2, Tallahassee, FL 32308",
+      "phone": "(850) 402-4107 (AHCA/NPI)",
+      "website": "capitalcitysurgical.com (from AHCA – not checked)",
+      "contact": "Donald Greener – Administrator (AHCA)",
+      "email": "Not public – corporate (Covenant)",
+      "notes": "Chain already logged (Covenant). AHCA: Covenant Surgical Partners Inc 51%, Dr. Robert Glickenberger 29%, M&R Endoscopy LLC 20%; managed by Covenant Surgical Parent Corporation since 2/1/2019. Flag: the NPI official is Collin LeMaistre (Dallas 214 line), the same person who signs for the USPI-owned Southeastern Surgery Center – Covenant and USPI may share an officer here; verify which parent buys supplies.",
+      "chain": "Covenant Surgical Partners",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=188755",
+        "npiregistry.cms.hhs.gov (NPI 1326453325)"
+      ],
+      "status": "Not contacted"
+    },
+    {
+      "tier": "C",
+      "facility": "Tallahassee Plastic Surgery Center (Ascend Plastic Surgery Partners)",
+      "type": "Plastic surgery ASC – 100% Ascend (AAAHC per AHCA licence)",
+      "specialties": "Cosmetic and reconstructive plastic surgery",
+      "address": "2452 Mahan Dr, Ste 102, Tallahassee, FL 32308",
+      "phone": "(850) 325-6500 (AHCA/NPI)",
+      "website": "tlhplasticsurgery.com (from AHCA – not checked)",
+      "contact": "Carrie Swearingin – Administrator (AHCA)",
+      "email": "Not public – corporate (Ascend)",
+      "notes": "Chain already logged (Ascend Plastic Surgery Partners; also 100% of Ponte Vedra ASC, Jacksonville). AHCA: Ascend Plastic Surgery Partners MSO LLC 100%. NPI entity Alamarcon Holdings LLC.",
+      "chain": "Ascend Plastic Surgery Partners",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=206129",
+        "npiregistry.cms.hhs.gov (NPI 1326181314)"
+      ],
+      "status": "Not contacted"
+    },
+    {
+      "tier": "C",
+      "facility": "Tallahassee Outpatient Surgery Center (HCA / Tallahassee Orthopedic Clinic JV)",
+      "type": "Orthopedic/multi-specialty ASC – HCA majority (AAAHC per AHCA licence)",
+      "specialties": "Orthopedics, sports medicine",
+      "address": "3334 Capital Medical Blvd, Ste 500, Tallahassee, FL 32308",
+      "phone": "(850) 877-4688 (AHCA/NPI)",
+      "website": "tallahasseeoutpatient.com (from AHCA – not checked)",
+      "contact": "Denice Elizabeth Knight – Administrator (AHCA); David McKnight – VP/CFO (NPI official, HCA)",
+      "email": "Not public – corporate (HCA)",
+      "notes": "Chain already logged (HCA Healthcare Surgery Ventures). AHCA: Surgicare of Tallahassee Inc 51%, Tallahassee Orthopedic Surgery Center LLC (TOC physicians) 47%. NPI entity Tallahassee Orthopaedic Surgery Partners Ltd, signed by David McKnight, VP/CFO – the same HCA officer seen in Sarasota. HCA ASC JV, not the hospital itself; drop if the state chat treats all HCA ASCs as hospital-owned. Note: TOC's practice entity (Tallahassee Orthopedic Clinic III PL) now registers sites in Tampa, Orlando, Gainesville and Panama City under CEO Ravi Chari – it appears to be part of a statewide orthopedic group; verify the parent.",
+      "chain": "HCA Healthcare Surgery Ventures",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5336",
+        "npiregistry.cms.hhs.gov (NPI 1588746333)",
+        "npiregistry.cms.hhs.gov (NPI 1194778050) – Tallahassee Orthopedic Clinic III PL"
+      ],
+      "status": "Not contacted"
+    },
+    {
+      "tier": "C",
+      "facility": "TOC Spine and Joint Center (HCA / Tallahassee Orthopedic Clinic JV)",
+      "type": "Orthopedic/spine ASC – HCA majority (licensed 12/12/2024)",
+      "specialties": "Joint replacement, spine, orthopedics",
+      "address": "2629 Welaunee Blvd, Tallahassee, FL 32308",
+      "phone": "(850) 877-4688 (AHCA; same line as Tallahassee Outpatient Surgery Center)",
+      "website": "tocspineandjoint.com (from AHCA – not checked)",
+      "contact": "Denice Elizabeth Knight – Administrator (AHCA); David McKnight – VP/CFO (NPI official, HCA)",
+      "email": "Not public – corporate (HCA)",
+      "notes": "Chain already logged (HCA Healthcare Surgery Ventures). AHCA: Surgicare of Tallahassee Inc 51%, Tallahassee Orthopedic Surgery Center LLC 47%; managed by Surgicare of Tallahassee since 12/12/2024. Licence 1541 valid to 1/15/2027. Pitch with the row above.",
+      "chain": "HCA Healthcare Surgery Ventures",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=520938",
+        "npiregistry.cms.hhs.gov (NPI 1922846872)"
+      ],
+      "status": "Not contacted"
+    },
+    {
+      "tier": "C",
+      "facility": "Center for Cardiac & Vascular Intervention, LLC",
+      "type": "Cardiovascular ASC entity – new, unlicensed so far – STATUS UNCERTAIN",
+      "specialties": "Cardiac and peripheral vascular intervention (from name only)",
+      "address": "1801 Miccosukee Commons Dr, Ste 100, Tallahassee, FL 32308",
+      "phone": "(850) 509-7567 (NPI)",
+      "website": "Not found",
+      "contact": "Daniel Stannard – Senior Administrator (NPI official)",
+      "email": "Not public",
+      "notes": "NPI registered 8/26/2026 as an ambulatory surgical centre; no AHCA licence yet and no news found. Daniel Stannard is also the AHCA administrator of Red Hills Surgical Center, a Tallahassee Memorial–physician JV, so this is probably a new TMH-linked cardiovascular ASC (tier C / leave out if TMH owns it). If physician-majority, it would become the area's best tier-A lead. Watch for its AHCA licence and owner list.",
+      "chain": "Possibly Tallahassee Memorial HealthCare (unconfirmed)",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1417864174)",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=290493 (Red Hills Surgical Center – same administrator)"
+      ],
+      "status": "Not contacted"
+    }
+  ]
+}

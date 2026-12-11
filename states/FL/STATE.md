@@ -15,13 +15,22 @@ Owned by the **FL state chat**. Only that chat edits this folder (helpers write 
 | Sarasota/Bradenton | `sarasota-bradenton` | Done | 32 (A 12 · B 12 · C 8), 2026-12-11. Sarasota, Manatee. All 26 licensed ASCs via AHCA ownership; NPI; 2024 Medicare office billing. No independent IR office lab confirmed. |
 | Space Coast | `space-coast` | Done | 34 (A 13 · B 14 · C 7), 2026-12-11. Brevard + Indian River edge (rows labelled). All 28 licensed ASCs reviewed via AHCA ownership; NPI; 2024 Medicare billing for office procedures. |
 | Gainesville/Ocala | `gainesville-ocala` | Done | 36 (A 15 · B 13 · C 8), 2026-12-11. Alachua, Marion + Sumter (The Villages) and Citrus (Alachua thin). All 35 licensed ASCs via AHCA ownership; NPI; 2024 Medicare office billing. Tier A strong for ~8, rest small vein offices. |
-| Tallahassee | `tallahassee` | Searching | Leon and surrounding. |
+| Tallahassee | `tallahassee` | Done | 13 (A 3 · B 4 · C 6), 2026-12-11. Leon (Gadsden, Wakulla, Jefferson checked: no ASCs or relevant providers). All 11 licensed ASCs via AHCA ownership. Thin: TMH and HCA employ most vascular/cardiology physicians. |
 | Pensacola | `pensacola` | Searching | Escambia, Santa Rosa, Okaloosa. |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search FL <folder>`.
 
 Six more areas approved 2026-12-11: Fort Myers/Naples, Sarasota/Bradenton, Space Coast searching; then Gainesville/Ocala, Tallahassee, Pensacola.
+
+### Tallahassee: top leads
+1. Vascular Surgery Associates, P.A. / The Vein Institute (2631 and 2623 Centennial Blvd; (850) 877-8539, (850) 531-8346): only independent vascular group; 2024 office dialysis-access angioplasty and angiography (Dr. Robert Brumberg, Dr. Lawrence Kaelin). Brumberg is Vein Institute medical director. Confirm independence.
+2. Tallahassee Vein & Face Clinic (Dr. Charles Kent): weak fit, STATUS UNCERTAIN (NPI 2008, no 2024 vein billing).
+3. Radiology Associates of Tallahassee / Tallahassee Diagnostic Imaging (John Detelich, CEO): independent radiology; no office IR billing found.
+Tier B (physician-owned): Tallahassee Endoscopy Center (8 GI doctors 12% each), Seven Hills SC (5 ophthalmologists 20% each), Advanced SC of Tallahassee (licensed 12/2024), Southeastern Outpatient SC (plastics).
+Watch: "Center for Cardiac & Vascular Intervention LLC" (1801 Miccosukee Commons Dr, NPI 1417864174), registered as an ASC 8/26/2026, no AHCA licence yet; administrator also runs TMH JV Red Hills Surgical Center. Listed tier C, STATUS UNCERTAIN; would be the best tier A if physician-majority.
+
+Doubtful: Capital City SC (Covenant 51%) has USPI's Collin LeMaistre as NPI official; Red Hills ownership split from AHCA + 2011 news; ThorVasc PA possibly inactive; conflicting phones at Tallahassee Endoscopy (three), Advanced SC (three), Seven Hills (two).
 
 ### Gainesville/Ocala: top leads
 1. Cardiac and Vascular Consultants (Drs. Upadya, Yelamanchi; The Villages) + CVC ASC (Oxford, licensed 1/2025, 50/50 owned): heaviest office PAD billing in the area (37225 ×104 in 2024).
@@ -227,3 +236,8 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - Chains seen again: **AmSurg** (5 sites), **USPI/NSCH** (Marion SC, Lake Endoscopy, Villages Endoscopy; Covenant 51% of Villages Endoscopy), **Surgery Partners** (NovaMed Gainesville, Advanced SC at Brownwood), **Prospira** (NSCOA The Villages), **USA Clinics Group** (Lady Lake), **Metro Vein Centers** (MVC FL, Lady Lake: verify; first FL site), **SurgCenter Development** 32% + USPI 8% of Advanced Surgical Care of Ocala (physician majority, tier B).
 - Not repeated: St. Luke's Surgical at The Villages (St. Luke's group, Tampa Bay list); Vascular Vein Centers' Villages office (Orlando list).
 - Left out: HCA-employed vascular surgeons (Ocala Vascular Surgery, 1720 SE 16th Ave group), HCA North Florida ASC/endoscopy, UF Health; Leesburg (Lake County) practices.
+
+**From Tallahassee (2026-12-11):**
+- Possible new groups (unconfirmed): **Tallahassee Memorial HealthCare**: new "Center for Cardiac & Vascular Intervention LLC" ASC entity (no licence yet). **Tallahassee Orthopedic Clinic (TOC) parent**: TOC's practice entity now registers sites in Tampa, Orlando, Gainesville and Panama City under CEO Ravi Chari; statewide ortho group, parent unidentified.
+- Chains seen again: **USPI** (Southeastern Surgery Center, 51% USPSolaris Surgery Center II LLC), **Covenant Surgical Partners** (Capital City SC 51%; NPI official is USPI's LeMaistre: Covenant–USPI link?), **Ascend Plastic Surgery Partners** (Tallahassee Plastic Surgery Center 100%), **HCA Healthcare Surgery Ventures** (Tallahassee Outpatient SC, TOC Spine & Joint Center: Surgicare of Tallahassee 51%, TOC surgeons 47%; kept tier C like Palm Beach's HCA ASCs). Not found: USA Clinics, Azura, CVR, UVVC.
+- Left out: Red Hills Surgical Center (TMH JV), Mahan Oaks SC (Caduceus Properties; tmh.org site), TMH/Southern Medical Group and HCA Capital Cardiology employees.
