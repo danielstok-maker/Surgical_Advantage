@@ -3,6 +3,9 @@
 Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
+- Merged FL Miami-Dade & Broward: 27 prospects (A 9, B 10, C 8), list only. Phones and addresses came from search snippets (AHCA, NPI and CMS were unreachable), so verify before use. Hospital-owned ASCs were left out rather than listed as tier C.
+- USA Clinics Group and Azura now appear in 3 areas across NY and FL: the strongest corporate pitches so far.
+- Open (for the user): allow the state and federal registries (NYS DOH profiles.health.ny.gov / health.ny.gov, floridahealthfinder.gov, npiregistry.cms.hhs.gov, data.cms.gov) in the cloud environment so helpers can verify against primary sources. Both state chats hit this.
 - **Tiering of management-company-partnered ASCs** (question from NY Queens): an ASC that physicians own but a management company (e.g. Frontier Healthcare) partners with stays **tier B**: the physician owners usually decide on purchasing. Put the management company in `chain` and log it in `chains.md`, since one pitch to it can cover several centers. Tier C stays for ASCs that a chain, hospital or management company **owns**. Added to `playbook/targets.md`.
 - Merged NY Queens: 20 prospects (A 6, B 9, C 5), list only. Thin on independent OBLs; most vascular/IR in Queens is hospital-based.
 - USA Clinics Group, Metro Vein, VIP Medical Group (Vein Treatment Clinic) and Azura now appear in 2 areas (Brooklyn, Queens): candidates for one corporate pitch each.
