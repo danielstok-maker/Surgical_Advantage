@@ -8,6 +8,7 @@
 - **State licensure:** NY profiles.health.ny.gov; NJ DOH ASC list (healthapps.nj.gov / nj.gov); PA DOH monthly "Surveys Posted" lists (apps.health.pa.gov/surveyspostedDAAC/DAAC-SurveysPosted_YYYYMM.aspx; an ASC listed as surveyed holds a current licence) and www.pa.gov; CT eLicense / portal.ct.gov rosters; PA DOH licensed-ASC list on PASDA (DepHealth map service, layer "DOH Ambulatory Surgery Centers", public; gives each ASC's website, which often shows the owner); FL AHCA FloridaHealthFinder (ownership %).
 - **Not used (terms of use forbid commercial or automated use):** IAC, QuadA and AAAHC directories. Joint Commission refuses automated requests. A practice's own claim of accreditation on its website may be quoted with that site as the source.
 - The practice's own website. Directory sites (Zocdoc, WebMD, CareListings) are fine for cross-checks.
+- **Website for every facility (since 2026-12-11):** record the official site in `website` (location page for chain/hospital sites). Confirm it's the right practice (name, address or phone match). If none exists, write "None found"; never guess a URL or use a directory page.
 
 All the sites above are allowed in the `Surgical_Advantage` cloud environment (also NJ healthapps.nj.gov, PA www.health.pa.gov, CT www.elicense.ct.gov / portal.ct.gov). Some (e.g. health.ny.gov, sais.health.pa.gov) refuse automated requests themselves; use search there.
 

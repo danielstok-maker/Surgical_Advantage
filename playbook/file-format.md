@@ -42,5 +42,6 @@ That writes `<area>_gpo_prospects.xlsx` and `<area>_gpo_outreach.md` next to it,
 - `tier`: `A`, `B` or `C` (see `playbook/targets.md`). The tool sorts by tier and numbers the rows.
 - `chain`: the parent company for tier C (and any A/B that belongs to a group); empty otherwise.
 - `status`: starts as `Not contacted`. Later values: `Verified`, `Sent`, `Replied`, `Meeting`, `Member`, `Not interested`, `Closed`.
-- Required: `tier`, `facility`, `type`, `address`, `phone`, `contact`, `email`, `sources`. The tool stops and lists anything missing. (`email` is the public address or "Not public – …"; still never guessed.)
+- Required: `tier`, `facility`, `type`, `address`, `phone`, `website`, `contact`, `email`, `sources`.
+- `website`: the facility's own official site; for a chain or hospital site, the page for that location if there is one, else the parent's site. Write "None found" if there is none. Never a directory listing (Zocdoc, Healthgrades, Yelp) or a guessed address. The tool stops and lists anything missing. (`email` is the public address or "Not public – …"; still never guessed.)
 - **Email drafts are paused (2026-12-11).** Leave out `email_subject`, `email_to` and `email_body`. Without them the tool writes only the Prospects tab and a facility list. When drafts are turned back on, add them to the same JSON and re-run.
