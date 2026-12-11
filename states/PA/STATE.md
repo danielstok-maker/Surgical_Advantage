@@ -9,14 +9,14 @@ Owned by the **PA state chat**. Only that chat edits this folder (helpers write 
 | Philadelphia & suburbs | `philadelphia` | Done | 33 (A 13, B 12, C 8), verified 2026-12-11 (CMS POS, DOH surveys, 2024 Medicare billing, NPI). Philadelphia + Bucks, Montgomery, Delaware, Chester. 2026-12-11 |
 | Pittsburgh | `pittsburgh` | Done | 27 (A 9, B 13, C 5), verified 2026-12-11 (DOH surveys, CMS billing/POS, NPI). Allegheny + Butler, Washington, Westmoreland, Beaver. Independent vascular is thin: most A are small vein offices. 2026-12-11 |
 | Lehigh Valley | `lehigh-valley` | Done | 26 (A 9, B 11, C 6). Lehigh + Northampton, plus a few Monroe/Carbon sites (area thin). Tier A weak: LVHN/Jefferson and St. Luke's dominate vascular care. 2026-12-11 |
-| Harrisburg/Lancaster/York | `harrisburg-lancaster-york` | Searching | Approved 2026-12-11 |
+| Harrisburg/Lancaster/York | `harrisburg-lancaster-york` | Done | 30 (A 7, B 15, C 8), ASCs checked against PA DOH licensed-ASC list (PASDA, Sep 2025). Dauphin, Cumberland, Lancaster, York. Small independent pool: UPMC, Penn State Health, WellSpan and LGH employ most vascular/IR. 2026-12-11 |
 | Scranton/Wilkes-Barre | `scranton-wilkes-barre` | Searching | Approved 2026-12-11 |
-| Erie | `erie` | Not started | Approved 2026-12-11 |
+| Erie | `erie` | Searching | Approved 2026-12-11 |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search PA <folder>`.
 
-Original three areas done (2026-12-11); verification passes running. Next: Harrisburg/Lancaster/York, then Scranton/Wilkes-Barre, then Erie (approved 2026-12-11).
+Original three areas done (2026-12-11); verification passes running. Harrisburg/Lancaster/York done; Scranton/Wilkes-Barre and Erie searching; Lehigh Valley re-verification and a PA-wide PASDA licensure check still to do.
 
 ## Where to look
 PA DOH ambulatory surgical facility list, NPI registry, CMS ASC list.
@@ -58,6 +58,16 @@ Doubtful: Happel Laser & Vein (STATUS UNCERTAIN: physician reportedly died 2020,
 5. Coventry Cardiology / Dr. Mascarenhas (Easton): independent interventional cardiology, peripheral work unconfirmed.
 
 Doubtful: Northwood Surgery Center (building for sale, not on CMS list), Valley Ambulatory Surgical Center (building sold 2025), Springhouse Surgical (NPI stale since 2008), Bethlehem Endoscopy (one listing closed, on 2025 CMS list), ASA Surgical Center (NPI from 2026-12-03, likely not open yet); Center for Specialized Surgery may be a St. Luke's JV; Surgery Center of Allentown and College Heights Endoscopy share a president. Left out: Peripheral Vascular Surgeons PC (now LVHN), Precision Vein Care Bethlehem (under Philadelphia). ppadoctors.com is outside the allowed network.
+
+### Harrisburg/Lancaster/York: top leads
+1. Cardiovascular Experts of PA / Advanced Limb Salvage Center (Camp Hill; Dr. Rajesh Dave): physician-owned cardiovascular ASC (CCN 39C0001378, DOH surveyed Nov 2026) billing atherectomy in 2024. Check Dr. Dave isn't Penn State Health-employed.
+2. Cardiovascular Specialists of York (Hanover; Dr. David Gilbert, owner): office atherectomy plus high-volume vein ablation. Use (717) 814-5052 (old number now UPMC).
+3. Advanced Vein & Laser Center (York and Lancaster; Drs. Heird and Winand): busy office ablation; Lancaster office shows "Closed" on MapQuest, verify.
+4. QITA, Quantum Imaging & Therapeutic Associates (Lewisberry): independent IR/radiology group (~60–80 radiologists), office dialysis-access work; its ASC entity has no current Medicare certification.
+5. Vascular Health Specialists (York; Dr. Nancy Harthun): solo vascular surgeon, office ablations; only a Maryland phone listed.
+
+PA DOH licence check (2026-12-11): the DOH licensed ASC list is on the PASDA mirror (DepHealth map service, layer "DOH Ambulatory Surgery Centers 202509"; public state data, no use limits found) and gives each ASC's website. Changes: Carlisle Endoscopy Center moved to C (US Digestive Health/SCA); Hanover Surgicenter is UPMC (STATUS UNCERTAIN, Medicare ended 2025-07-10); QITA's ASC probably not running (UPMC Community Surgery Center in that building); Capital Surgery and Laser Center (website vistauraeye.com) may belong to a PE eye platform, verify; Pennsylvania Eye Surgery Center confirmed Memorial Eye Institute (Vision Innovation Partners). Owning groups found: Premier Eye Care, Susquehanna Pain Center, Keystone Urology Specialists (check for PE/MSO partner), GI Associates of Central PA, Hillside Pain.
+Doubtful: Apple Hill Surgical Center put in C (WellSpan stake, split not public; B if physicians hold majority); North Pointe Surgery Center ownership unknown (kept B); Medicare terminated and left out: Grandview Surgery & Laser (2024), Hillside Endoscopy (2024), Hanover Surgicenter (2025); UPMC Leader Surgery Center lost its Medicare number 2023 but still DOH-surveyed; a BBB listing puts USA Vein Clinics at 896 Plaza Blvd, Lancaster (same building as Advanced Vein & Laser), possibly stale. centerforvein.com, usaveinclinics.com and metroveincenters.com are blocked here.
 
 ## Handoff to main
 _Items for the main chat: new chains (name + parent company + areas), questions, decisions needed. The main chat clears them after `/sync-main`._
@@ -101,3 +111,13 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - **Foundation Surgery Affiliates**: Huntingdon Valley ASC is registered (NPI, AAAHC) as "Foundation Surgery Affiliates of Huntingdon Valley, LP", which conflicts with Becker's naming SCA Health as parent. Verify which owns it.
 - Possible small group: Advanced Surgical Ambulatory Partners (Havertown) and Fort Washington Surgery Center share a CEO.
 - Azura PA sites now: 2 Philadelphia ASCs only (Langhorne and Elkins Park terminated).
+
+**Harrisburg/Lancaster/York (done 2026-12-11)**
+- Logged chains here (tier C): **Center for Vein Restoration** Mechanicsburg (bought Calcagno & Rossi 2021), York and Hanover (former Premier Vein Specialists), first central-PA CVR sites; **SCA Health / US Digestive Health** MidAtlantic GI centers, Lancaster and Ephrata; **Constitution Surgery Alliance** JV at LOG Surgery Center, Lancaster (first PA site); health systems UPMC Central PA, Penn State Health, Penn Medicine LGH, and **WellSpan** (new to the board).
+- New chains:
+  - **Physicians Vein Clinics** (HQ Sioux Falls, SD): took over Vein Center of Lancaster end of 2024; also Lebanon and Reading. Busiest vein office in the area (487 VenaSeal services 2024). Tier C.
+  - **Vision Innovation Partners** (Centre Partners, PE): owns Eyes of York; very likely also Pennsylvania Eye Surgery Center, Harrisburg (Memorial Eye Institute; same CFO on NPI), verify.
+  - **Maryland Vascular Specialists** (Cockeysville, MD): independent group, ~15 sites, 3 in PA (Hanover, York); listed tier A here, ownership to verify.
+  - For the record: Orthopedic Institute of PA (Slate Hill ASC) and OSS Health are physician groups (tier B).
+- For NJ: **Relievus Surgery Center of Lancaster** (DOH surveyed Nov 2026) belongs to the Relievus group listed under NJ; left out here, add as a note on the NJ row.
+- No McGuckin, Azura or Metro Vein site found here.
