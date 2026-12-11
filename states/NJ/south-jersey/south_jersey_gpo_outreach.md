@@ -22,24 +22,24 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 | 6 | A | Vein Expert of SJ (Cardiothoracic Surgical Specialists of Cherry Hill, PA) | Cardiothoracic / vascular surgery office with vein practice | 1245 Brace Rd, Cherry Hill, NJ 08034 | (856) 429-7779 | Dr. Amrit P. Nayar, MD – President, Cardiothoracic Surgeon (NPI authorized official) |
 | 7 | A | North American Vein & Artery, LLC | Vein / vascular practice (registered as vascular surgery) – STATUS UNCERTAIN | 404 Creek Crossing Blvd, Hainesport, NJ 08036 | (267) 699-3075 (NPI) | Renee Bogdol – Revenue Cycle Director (NPI authorized official); physician lead not public |
 | 8 | A | Vinayak Sabnis, MD, PA | Private vascular / general surgery practice | 301 Stone Harbor Blvd, Unit A, Cape May Court House, NJ 08210 | (609) 465-2221 (fax (609) 465-4939) | Dr. Vinayak Sabnis, MD – President, Vascular/General Surgeon |
-| 9 | B | Millennium Surgical Center, LLC | Multi-specialty ASC (3 ORs, Medicare-certified) | 2090 Springdale Rd, Suite A, Cherry Hill, NJ 08003 | (856) 751-4555 | Jonathan Bailey – Authorized Official (NPI); Administrator (not public) |
-| 10 | B | Surgery Center of Cherry Hill (Wills Eye Surgery Center in Cherry Hill) | Ophthalmic ASC (4 ORs per CMS; AAAHC, Medicare-certified) | 408 Route 70 E, Cherry Hill, NJ 08034 | (856) 354-1600 | Administrator (not public); surgeons include Dr. Harry Grossman (ophthalmology) |
-| 11 | B | Premier Surgical Center, LLC | ASC (1 OR, Medicare-certified) | One Greentree Centre, 10000 Lincoln Dr E, Suite 301, Marlton, NJ 08053 | (856) 797-8333 | Todd Lipschultz – President (NPI authorized official) |
-| 12 | B | Surgical Center of Burlington County + The Eye Surgicenter of New Jersey (Burlington County Eye Physicians / The Eye Professionals) | Ophthalmic ASCs – 2 sites (Medicare-certified; Willingboro is QuadA-accredited) | 225 Sunset Rd, Willingboro, NJ 08046 (3 ORs); 2nd ASC 1205 N High St, Millville, NJ 08332 (1 OR) | Willingboro (609) 880-9000; Millville (856) 825-3937 | Dr. Gregory H. Scimeca, MD – Medical Director (NPI authorized official, both centers); Steven Rodis – President (older Millville NPI records) |
-| 13 | B | South Jersey Endoscopy Center (DiMarino-Kroop-Prieto GI Associates) | GI / endoscopy ASC (Medicare-certified) | 26 E Red Bank Ave, Woodbury, NJ 08096 (older listing: 17 W Red Bank Ave, Suite 302) | (856) 848-4464 | Mitchell Conn – ASC Administrator (NPI) |
-| 14 | B | Salem ASC, LLC | Multi-specialty ASC (3 ORs, Medicare-certified) | 336 Salem Woodstown Rd, Salem, NJ 08079 | (856) 878-3440 (CMS); alt. (856) 434-7573 (NPI) | William Colgan – Owner/Managing Partner (NPI); Georgianne Maxwell, CPC – Administrator (NJ DOH letter, 2025) |
-| 15 | B | Jersey Shore Ambulatory Surgery Center (Shore Ambulatory Surgical Center, LLC) | Multi-specialty ASC (4 ORs, Medicare-certified) | 405 Bethel Rd, Somers Point, NJ 08244 | (609) 601-7601 | Martha McKinley – Business Manager (NPI authorized official) |
-| 16 | B | Surgicenter of Vineland, LLC | Ophthalmic ASC (1 OR, Medicare-certified, AAAHC) | 251 S Lincoln Ave, Vineland, NJ 08361 | (856) 691-8188 | Lauren Magnifico – VP ASC Operations (NPI authorized official) |
-| 17 | B | Premier Orthopaedic Associates Surgical Center, LLC | Orthopedic ASC (1 OR, Medicare-certified) | 352 S Delsea Dr, Suite 2, Vineland, NJ 08360 | (856) 690-1750 (CMS); alt. (856) 690-1616 (NPI) | Thomas Dwyer – CEO (NPI authorized official) |
-| 18 | B | Alliance Surgery Center | ASC (2 ORs, Medicare-certified) | 412 Creek Crossing Blvd, Hainesport, NJ 08036 | (856) 764-7660 | Dr. Chike Obianwu – Owner (NPI authorized official) |
-| 19 | B | Burlington ASC, LLC | ASC (1 OR + 1 procedure room, Medicare-certified) | 404 Creek Crossing Blvd, Suite 404B, Hainesport, NJ 08036 | (609) 521-2776 (CMS); alt. (609) 845-3988 (NPI) | Dr. Abhijeet Rastogi – Owner (NPI authorized official); NASPAC managing member |
-| 20 | B | Relievus Surgery Center of Cherry Hill, LLC | Pain / spine ASC (2 ORs, Medicare-certified) | 1400 Route 70 E (Marlton Pike E), 2nd Fl, Cherry Hill, NJ 08034 | (855) 527-7246 (NPI) | Dr. Ira Kornbluth – President (NPI authorized official) |
-| 21 | C | South Jersey Vascular Surgery Center (SJV Management, LLC) | Interventional radiology / vascular ASC (2 ORs, Medicare-certified) | 200 Century Pkwy, Suite E, Mount Laurel, NJ 08054 | (856) 482-2800 | Jeffrey Turek – Business Manager (NPI authorized official); IR Dr. Brian A. Bianco |
-| 22 | C | Azura Surgery Center Cherry Hill (American Access Care of New Jersey, LLC) | Dialysis-access ASC (1 OR, Medicare-certified) – national network | 2080 Marlton Pike E, Cherry Hill, NJ 08003 | (856) 616-8600 | Gregg Miller – Authorized Official (NPI); Azura corporate supply chain |
-| 23 | C | Center for Vein Restoration – Northfield | Vein clinic chain | 1015 New Rd, Suite D, Northfield, NJ 08225 | (855) 830-8346 (NPI); alt. (240) 965-3915 (clinic page) | Dr. David H. Feng, MD – physician at Northfield; CVR corporate supply chain |
-| 24 | C | Metro Vein Centers – Mount Laurel | Vein clinic chain | 1000 Atrium Way, Suite 103, Mount Laurel, NJ 08054 | (856) 523-2161 (Healthline); alt. (856) 356-0409 (Yellow Pages) | Corporate procurement (not public) |
-| 25 | C | USA Vein Clinics – Marlton | Vein clinic chain (OBL) | 901 Route 73 N, Suite C, Marlton, NJ 08053 | Use website scheduling / corporate line (local number not confirmed) | Corporate supply chain (USA Clinics Group) |
-| 26 | C | The Heart House (Cardiovascular Associates of the Delaware Valley, PA) | Cardiology group with peripheral interventions – CVAUSA partner | 210 W Atlantic Ave, Haddon Heights, NJ 08035; Elmer office 525 State St, Suite 3, Elmer, NJ 08318 | (856) 546-3003; alt. (856) 547-0539 (NPI); Elmer (856) 358-2363 | Kim Dawson – Director of Business Office (NPI); interventional cardiologists include Dr. Adam Levine, Dr. Douglas Rheam |
+| 9 | A | The Heart House (Cardiovascular Associates of the Delaware Valley, PA) | Cardiology group with peripheral interventions (CVAUSA partner practice) | 210 W Atlantic Ave, Haddon Heights, NJ 08035; Elmer office 525 State St, Suite 3, Elmer, NJ 08318 | (856) 546-3003; alt. (856) 547-0539 (NPI); Elmer (856) 358-2363 | Kim Dawson – Director of Business Office (NPI); interventional cardiologists include Dr. Adam Levine, Dr. Douglas Rheam |
+| 10 | B | Millennium Surgical Center, LLC | Multi-specialty ASC (3 ORs, Medicare-certified) | 2090 Springdale Rd, Suite A, Cherry Hill, NJ 08003 | (856) 751-4555 | Jonathan Bailey – Authorized Official (NPI); Administrator (not public) |
+| 11 | B | Surgery Center of Cherry Hill (Wills Eye Surgery Center in Cherry Hill) | Ophthalmic ASC (4 ORs per CMS; AAAHC, Medicare-certified) | 408 Route 70 E, Cherry Hill, NJ 08034 | (856) 354-1600 | Administrator (not public); surgeons include Dr. Harry Grossman (ophthalmology) |
+| 12 | B | Premier Surgical Center, LLC | ASC (1 OR, Medicare-certified) | One Greentree Centre, 10000 Lincoln Dr E, Suite 301, Marlton, NJ 08053 | (856) 797-8333 | Todd Lipschultz – President (NPI authorized official) |
+| 13 | B | Surgical Center of Burlington County + The Eye Surgicenter of New Jersey (Burlington County Eye Physicians / The Eye Professionals) | Ophthalmic ASCs – 2 sites (Medicare-certified; Willingboro is QuadA-accredited) | 225 Sunset Rd, Willingboro, NJ 08046 (3 ORs); 2nd ASC 1205 N High St, Millville, NJ 08332 (1 OR) | Willingboro (609) 880-9000; Millville (856) 825-3937 | Dr. Gregory H. Scimeca, MD – Medical Director (NPI authorized official, both centers); Steven Rodis – President (older Millville NPI records) |
+| 14 | B | South Jersey Endoscopy Center (DiMarino-Kroop-Prieto GI Associates) | GI / endoscopy ASC (Medicare-certified) | 26 E Red Bank Ave, Woodbury, NJ 08096 (older listing: 17 W Red Bank Ave, Suite 302) | (856) 848-4464 | Mitchell Conn – ASC Administrator (NPI) |
+| 15 | B | Salem ASC, LLC | Multi-specialty ASC (3 ORs, Medicare-certified) | 336 Salem Woodstown Rd, Salem, NJ 08079 | (856) 878-3440 (CMS); alt. (856) 434-7573 (NPI) | William Colgan – Owner/Managing Partner (NPI); Georgianne Maxwell, CPC – Administrator (NJ DOH letter, 2025) |
+| 16 | B | Jersey Shore Ambulatory Surgery Center (Shore Ambulatory Surgical Center, LLC) | Multi-specialty ASC (4 ORs, Medicare-certified) | 405 Bethel Rd, Somers Point, NJ 08244 | (609) 601-7601 | Martha McKinley – Business Manager (NPI authorized official) |
+| 17 | B | Surgicenter of Vineland, LLC | Ophthalmic ASC (1 OR, Medicare-certified, AAAHC) | 251 S Lincoln Ave, Vineland, NJ 08361 | (856) 691-8188 | Lauren Magnifico – VP ASC Operations (NPI authorized official) |
+| 18 | B | Premier Orthopaedic Associates Surgical Center, LLC | Orthopedic ASC (1 OR, Medicare-certified) | 352 S Delsea Dr, Suite 2, Vineland, NJ 08360 | (856) 690-1750 (CMS); alt. (856) 690-1616 (NPI) | Thomas Dwyer – CEO (NPI authorized official) |
+| 19 | B | Alliance Surgery Center | ASC (2 ORs, Medicare-certified) | 412 Creek Crossing Blvd, Hainesport, NJ 08036 | (856) 764-7660 | Dr. Chike Obianwu – Owner (NPI authorized official) |
+| 20 | B | Burlington ASC, LLC | ASC (1 OR + 1 procedure room, Medicare-certified) | 404 Creek Crossing Blvd, Suite 404B, Hainesport, NJ 08036 | (609) 521-2776 (CMS); alt. (609) 845-3988 (NPI) | Dr. Abhijeet Rastogi – Owner (NPI authorized official); NASPAC managing member |
+| 21 | B | Relievus Surgery Center of Cherry Hill, LLC | Pain / spine ASC (2 ORs, Medicare-certified) | 1400 Route 70 E (Marlton Pike E), 2nd Fl, Cherry Hill, NJ 08034 | (855) 527-7246 (NPI) | Dr. Ira Kornbluth – President (NPI authorized official) |
+| 22 | C | South Jersey Vascular Surgery Center (SJV Management, LLC) | Interventional radiology / vascular ASC (2 ORs, Medicare-certified) | 200 Century Pkwy, Suite E, Mount Laurel, NJ 08054 | (856) 482-2800 | Jeffrey Turek – Business Manager (NPI authorized official); IR Dr. Brian A. Bianco |
+| 23 | C | Azura Surgery Center Cherry Hill (American Access Care of New Jersey, LLC) | Dialysis-access ASC (1 OR, Medicare-certified) – national network | 2080 Marlton Pike E, Cherry Hill, NJ 08003 | (856) 616-8600 | Gregg Miller – Authorized Official (NPI); Azura corporate supply chain |
+| 24 | C | Center for Vein Restoration – Northfield | Vein clinic chain | 1015 New Rd, Suite D, Northfield, NJ 08225 | (855) 830-8346 (NPI); alt. (240) 965-3915 (clinic page) | Dr. David H. Feng, MD – physician at Northfield; CVR corporate supply chain |
+| 25 | C | Metro Vein Centers – Mount Laurel | Vein clinic chain | 1000 Atrium Way, Suite 103, Mount Laurel, NJ 08054 | (856) 523-2161 (Healthline); alt. (856) 356-0409 (Yellow Pages) | Corporate procurement (not public) |
+| 26 | C | USA Vein Clinics – Marlton | Vein clinic chain (OBL) | 901 Route 73 N, Suite C, Marlton, NJ 08053 | Use website scheduling / corporate line (local number not confirmed) | Corporate supply chain (USA Clinics Group) |
 | 27 | C | Virtua Health JV ASCs – South Jersey (Centennial, Vantage, Advanced Surgical Institute, Surgical Center of South Jersey, Fellowship, Endo Center at Voorhees, Virtua Washington Twp, Burlington County Endoscopy, South Jersey Eye Physicians) | Hospital joint-venture ASCs | Centennial SC: 502 Centennial Blvd, Suite 1, Voorhees 08043; Vantage SC: 350 Young Ave, Moorestown 08057; Advanced Surgical Institute: 556 Egg Harbor Rd, Sewell 08080; Surgical Center of South Jersey: 130 Gaither Dr, Suite 160, Mount Laurel 08054; Fellowship Surgical Center: 715 Fellowship Rd, Suite A, Mount Laurel 08054; Endo Center at Voorhees: 93 Cooper Rd, Suite 100, Voorhees 08043; ASC at Virtua Washington Township: 239 Hurffville-Cross Keys Rd, Suite 180, Sewell 08080; Burlington County Endoscopy Center: 140 Mount Holly Bypass, Suite 5, Lumberton 08048; Surgical Center at South Jersey Eye Physicians: 509 S Lenola Rd, Suite 11B, Moorestown 08057; probably also Mt Laurel Endoscopy Center: 15000 Midlantic Dr, Suite 110, Mount Laurel 08054 (verify) | Centennial (856) 874-0790; Vantage (609) 654-5795; ASI (856) 256-7620; SCSJ (856) 722-7000; Fellowship (856) 316-4600; Endo Center (856) 770-1920; Wash. Twp (856) 341-8262; Burlington Endo (609) 267-1555; SJ Eye (856) 231-5904; Mt Laurel Endo (856) 996-4001 | Virtua Health supply chain / JV team (not public) |
 | 28 | C | AtlantiCare JV ASCs (AtlantiCare Surgery Center, Center for Orthopedic Surgery, Surgery Center–Cape May) | Hospital joint-venture ASCs | 2500 English Creek Ave, Bldg 700, Suite 702, Egg Harbor Twp 08234 (7 ORs); 2500 English Creek Ave, Suite 1201, Egg Harbor Twp 08234 (ortho, 6 ORs); 106 Court House–S Dennisville Rd, Bldg 100, Cape May Court House 08210 (3 ORs) | (609) 407-2276 (main and Cape May); ortho (609) 383-6493 | AtlantiCare supply chain (not public) |
 | 29 | C | Jefferson Health ASCs (Jefferson Surgery Center–Cherry Hill; Select Surgical Center at Kennedy) | Hospital-owned / JV ASCs | 2211 Chapel Ave W, Suite 200, Cherry Hill 08002 (8 ORs); 405 Hurffville-Cross Keys Rd, Suite 210, Sewell 08080 (3 ORs) | Cherry Hill (856) 295-9041; Sewell (856) 582-2072 | Michael Rivlin – Board Chair (NPI, Cherry Hill); Jefferson supply chain |
@@ -160,7 +160,22 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 9. Millennium Surgical Center, LLC
+### 9. The Heart House (Cardiovascular Associates of the Delaware Valley, PA)
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 210 W Atlantic Ave, Haddon Heights, NJ 08035; Elmer office 525 State St, Suite 3, Elmer, NJ 08318
+- **Phone:** (856) 546-3003; alt. (856) 547-0539 (NPI); Elmer (856) 358-2363
+- **Website:** Not confirmed
+- **Contact:** Kim Dawson – Director of Business Office (NPI); interventional cardiologists include Dr. Adam Levine, Dr. Douglas Rheam
+- **Email:** Not public – call the office
+- **Specialties:** Peripheral arterial intervention, peripheral angioplasty, cardiac catheterization
+- **Chain:** Cardiovascular Associates of America (CVAUSA)
+- **Notes:** Re-tiered C→A (2026-12-11, ownership rule in playbook/targets.md): joined Cardiovascular Associates of America (CVAUSA), a physician management services organization (MSO) run by Webster Equity Partners, as a 'partner practice'. Under the MSO model the clinical practice normally stays physician-owned; the deal terms are not public – verify ownership and whether purchasing runs through CVAUSA. Confirm it runs an office peripheral lab. Pitch the practice and CVAUSA corporate together. Formerly Cardiovascular Associates of the Delaware Valley.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1366495632); employer.practicematch.com (The Heart House, a CVAUSA Partner); doctor.webmd.com (The Heart House Haddon Heights); mapquest.com (The Heart House, Elmer); citybiz.co (CVAUSA announces The Heart House of NJ joins its network); beckersasc.com / healthcaredive.com (CVAUSA is a Webster Equity-backed MSO); patch.com (Heart House, formerly Cardiovascular Associates of the Delaware Valley)
+
+---
+
+### 10. Millennium Surgical Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 2090 Springdale Rd, Suite A, Cherry Hill, NJ 08003
@@ -174,7 +189,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 10. Surgery Center of Cherry Hill (Wills Eye Surgery Center in Cherry Hill)
+### 11. Surgery Center of Cherry Hill (Wills Eye Surgery Center in Cherry Hill)
 
 - **Tier:** B – Independent ASC
 - **Address:** 408 Route 70 E, Cherry Hill, NJ 08034
@@ -189,7 +204,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 11. Premier Surgical Center, LLC
+### 12. Premier Surgical Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** One Greentree Centre, 10000 Lincoln Dr E, Suite 301, Marlton, NJ 08053
@@ -203,7 +218,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 12. Surgical Center of Burlington County + The Eye Surgicenter of New Jersey (Burlington County Eye Physicians / The Eye Professionals)
+### 13. Surgical Center of Burlington County + The Eye Surgicenter of New Jersey (Burlington County Eye Physicians / The Eye Professionals)
 
 - **Tier:** B – Independent ASC
 - **Address:** 225 Sunset Rd, Willingboro, NJ 08046 (3 ORs); 2nd ASC 1205 N High St, Millville, NJ 08332 (1 OR)
@@ -217,7 +232,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 13. South Jersey Endoscopy Center (DiMarino-Kroop-Prieto GI Associates)
+### 14. South Jersey Endoscopy Center (DiMarino-Kroop-Prieto GI Associates)
 
 - **Tier:** B – Independent ASC
 - **Address:** 26 E Red Bank Ave, Woodbury, NJ 08096 (older listing: 17 W Red Bank Ave, Suite 302)
@@ -231,7 +246,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 14. Salem ASC, LLC
+### 15. Salem ASC, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 336 Salem Woodstown Rd, Salem, NJ 08079
@@ -245,7 +260,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 15. Jersey Shore Ambulatory Surgery Center (Shore Ambulatory Surgical Center, LLC)
+### 16. Jersey Shore Ambulatory Surgery Center (Shore Ambulatory Surgical Center, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 405 Bethel Rd, Somers Point, NJ 08244
@@ -259,7 +274,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 16. Surgicenter of Vineland, LLC
+### 17. Surgicenter of Vineland, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 251 S Lincoln Ave, Vineland, NJ 08361
@@ -273,7 +288,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 17. Premier Orthopaedic Associates Surgical Center, LLC
+### 18. Premier Orthopaedic Associates Surgical Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 352 S Delsea Dr, Suite 2, Vineland, NJ 08360
@@ -287,7 +302,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 18. Alliance Surgery Center
+### 19. Alliance Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 412 Creek Crossing Blvd, Hainesport, NJ 08036
@@ -301,7 +316,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 19. Burlington ASC, LLC
+### 20. Burlington ASC, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 404 Creek Crossing Blvd, Suite 404B, Hainesport, NJ 08036
@@ -316,7 +331,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 20. Relievus Surgery Center of Cherry Hill, LLC
+### 21. Relievus Surgery Center of Cherry Hill, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 1400 Route 70 E (Marlton Pike E), 2nd Fl, Cherry Hill, NJ 08034
@@ -331,7 +346,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 21. South Jersey Vascular Surgery Center (SJV Management, LLC)
+### 22. South Jersey Vascular Surgery Center (SJV Management, LLC)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 200 Century Pkwy, Suite E, Mount Laurel, NJ 08054
@@ -346,7 +361,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 22. Azura Surgery Center Cherry Hill (American Access Care of New Jersey, LLC)
+### 23. Azura Surgery Center Cherry Hill (American Access Care of New Jersey, LLC)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2080 Marlton Pike E, Cherry Hill, NJ 08003
@@ -361,7 +376,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 23. Center for Vein Restoration – Northfield
+### 24. Center for Vein Restoration – Northfield
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1015 New Rd, Suite D, Northfield, NJ 08225
@@ -376,7 +391,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 24. Metro Vein Centers – Mount Laurel
+### 25. Metro Vein Centers – Mount Laurel
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1000 Atrium Way, Suite 103, Mount Laurel, NJ 08054
@@ -391,7 +406,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 25. USA Vein Clinics – Marlton
+### 26. USA Vein Clinics – Marlton
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 901 Route 73 N, Suite C, Marlton, NJ 08053
@@ -403,21 +418,6 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 - **Chain:** USA Clinics Group
 - **Notes:** Chain already logged (USA Clinics Group). Only South Jersey site found.
 - **Sources:** usaveinclinics.com/location/new-jersey (search snippet)
-
----
-
-### 26. The Heart House (Cardiovascular Associates of the Delaware Valley, PA)
-
-- **Tier:** C – Chain / corporate (pitch corporate)
-- **Address:** 210 W Atlantic Ave, Haddon Heights, NJ 08035; Elmer office 525 State St, Suite 3, Elmer, NJ 08318
-- **Phone:** (856) 546-3003; alt. (856) 547-0539 (NPI); Elmer (856) 358-2363
-- **Website:** Not confirmed
-- **Contact:** Kim Dawson – Director of Business Office (NPI); interventional cardiologists include Dr. Adam Levine, Dr. Douglas Rheam
-- **Email:** Not public – call the office
-- **Specialties:** Peripheral arterial intervention, peripheral angioplasty, cardiac catheterization
-- **Chain:** Cardiovascular Associates of America (CVAUSA)
-- **Notes:** New chain: partner of Cardiovascular Associates of America (CVAUSA), a private-equity-backed cardiology platform. If it runs an office peripheral lab it is A-tier work, but buying is likely through CVAUSA – pitch CVAUSA corporate.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1366495632); employer.practicematch.com (The Heart House, a CVAUSA Partner); doctor.webmd.com (The Heart House Haddon Heights); mapquest.com (The Heart House, Elmer)
 
 ---
 
