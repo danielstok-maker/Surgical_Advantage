@@ -6,10 +6,10 @@ Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync
 |---|---|---|---|---|
 | NY | 7 / 12 | 176 | Hudson Valley, Albany / Capital Region | Rochester, Buffalo, Syracuse |
 | NJ | 3 / 3 | 123 | — | — |
-| PA | 5 / 6 | 135 | Erie | — |
+| PA | 6 / 6 | 143 | — | — |
 | CT | 7 / 7 | 95 | — | — |
 | FL | 5 / 5 | 171 | — | — |
-| **Total** | **27 / 33** | **700** | | |
+| **Total** | **28 / 33** | **708** | | |
 
 Nothing has been sent in any area.
 
@@ -34,6 +34,7 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 | PA | Lehigh Valley | 26 (A 9, B 11, C 6), list only | [lehigh_valley_gpo_prospects.xlsx](../states/PA/lehigh-valley/lehigh_valley_gpo_prospects.xlsx) | [lehigh_valley_gpo_outreach.md](../states/PA/lehigh-valley/lehigh_valley_gpo_outreach.md) |
 | PA | Harrisburg/Lancaster/York | 30 (A 7, B 15, C 8), list only | [harrisburg_lancaster_york_gpo_prospects.xlsx](../states/PA/harrisburg-lancaster-york/harrisburg_lancaster_york_gpo_prospects.xlsx) | [harrisburg_lancaster_york_gpo_outreach.md](../states/PA/harrisburg-lancaster-york/harrisburg_lancaster_york_gpo_outreach.md) |
 | PA | Scranton/Wilkes-Barre | 19 (A 5, B 8, C 6), list only | [scranton_wilkes_barre_gpo_prospects.xlsx](../states/PA/scranton-wilkes-barre/scranton_wilkes_barre_gpo_prospects.xlsx) | [scranton_wilkes_barre_gpo_outreach.md](../states/PA/scranton-wilkes-barre/scranton_wilkes_barre_gpo_outreach.md) |
+| PA | Erie | 8 (A 1, B 1, C 6), list only | [erie_gpo_prospects.xlsx](../states/PA/erie/erie_gpo_prospects.xlsx) | [erie_gpo_outreach.md](../states/PA/erie/erie_gpo_outreach.md) |
 | CT | Fairfield County | 32 (A 7, B 7, C 18), list only | [fairfield_gpo_prospects.xlsx](../states/CT/fairfield/fairfield_gpo_prospects.xlsx) | [fairfield_gpo_outreach.md](../states/CT/fairfield/fairfield_gpo_outreach.md) |
 | CT | New Haven County | 25 (A 6, B 9, C 10), list only | [new_haven_gpo_prospects.xlsx](../states/CT/new-haven/new_haven_gpo_prospects.xlsx) | [new_haven_gpo_outreach.md](../states/CT/new-haven/new_haven_gpo_outreach.md) |
 | CT | Hartford County | 22 (A 2, B 6, C 14), list only | [hartford_gpo_prospects.xlsx](../states/CT/hartford/hartford_gpo_prospects.xlsx) | [hartford_gpo_outreach.md](../states/CT/hartford/hartford_gpo_outreach.md) |
