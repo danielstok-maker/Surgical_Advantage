@@ -2,7 +2,7 @@
   "state": "CT",
   "area": "New Haven County",
   "searched_on": "2026-12-11",
-  "notes": "Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. New Haven County is thin on independent OBLs: most vascular/IR work is in Yale New Haven Health, Hartford HealthCare (HHC/MidState) or Trinity (Saint Mary's) hospital programs, which are excluded. HHC is unusually present in the ASC market here (JV or affiliated centers in Hamden, Wallingford, Milford and Cheshire) – all tier C. Listed under Fairfield County, not here (coordinator dedup note 2026-12-11): The Vascular Experts / Southern Connecticut Vascular Center (one group, admin office Shelton; all sites incl. Southbury 1449 Old Waterbury Rd Ste 101–102) and Vein Institute of Connecticut (HQ Newtown; all sites incl. Milford, 51 Roses Mill Rd). CVR's other CT sites are outside this county. Yale's Temple Surgical Center (60 Temple St) is now a hospital division – excluded as HOPD. Several sites (CT DPH, hartfordhealthcare.org, the chain websites) could not be fetched; their data came from NPI registry, CMS ASC dataset and search snippets. Cross-check (coordinator's new sources): CT OHS 2022 inventory Table 6 (DPH licensed outpatient surgical facilities) was downloaded from portal.ct.gov and lists 12 New Haven County OSFs – all already on this list; no new ASCs found. The QuadA, AAAHC, IAC and Medicare Care Compare facility searches are interactive search apps (JS/recaptcha/token-based) that could not be queried from this session, and jointcommission.org returned 403; accreditation claims therefore remain from practice/directory pages. Care Compare's ASC data is the same CMS dataset already used (data.cms.gov 4jcv-atw7). Yale Health Center Outpatient Services (55 Lock St, Yale University student health OSF) left out – university facility, not a fit. Verification pass 2026-12-11: AAAHC CT directory cross-checked; 10 facilities confirmed AAAHC-accredited. Facilities without that note were not found in AAAHC (they may hold Joint Commission/QuadA/Medicare accreditation instead).",
+  "notes": "Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. New Haven County is thin on independent OBLs: most vascular/IR work is in Yale New Haven Health, Hartford HealthCare (HHC/MidState) or Trinity (Saint Mary's) hospital programs, which are excluded. HHC is unusually present in the ASC market here (JV or affiliated centers in Hamden, Wallingford, Milford and Cheshire) – all tier C. Listed under Fairfield County, not here (coordinator dedup note 2026-12-11): The Vascular Experts / Southern Connecticut Vascular Center (one group, admin office Shelton; all sites incl. Southbury 1449 Old Waterbury Rd Ste 101–102) and Vein Institute of Connecticut (HQ Newtown; all sites incl. Milford, 51 Roses Mill Rd). CVR's other CT sites are outside this county. Yale's Temple Surgical Center (60 Temple St) is now a hospital division – excluded as HOPD. Several sites (CT DPH, hartfordhealthcare.org, the chain websites) could not be fetched; their data came from NPI registry, CMS ASC dataset and search snippets. Cross-check (coordinator's new sources): CT OHS 2022 inventory Table 6 (DPH licensed outpatient surgical facilities) was downloaded from portal.ct.gov and lists 12 New Haven County OSFs – all already on this list; no new ASCs found. The QuadA, AAAHC, IAC and Medicare Care Compare facility searches are interactive search apps (JS/recaptcha/token-based) that could not be queried from this session, and jointcommission.org returned 403; accreditation claims therefore remain from practice/directory pages. Care Compare's ASC data is the same CMS dataset already used (data.cms.gov 4jcv-atw7). Yale Health Center Outpatient Services (55 Lock St, Yale University student health OSF) left out – university facility, not a fit. Verification pass 2026-12-11: AAAHC CT directory cross-checked; 10 facilities confirmed AAAHC-accredited. Facilities without that note were not found in AAAHC (they may hold Joint Commission/QuadA/Medicare accreditation instead). QuadA directory (browser search, 2026-12-11) also checked; matches noted per facility.",
   "facilities": [
     {
       "tier": "A",
@@ -14,7 +14,7 @@
       "website": "milfordvascular.com (not confirmed – site not reached)",
       "contact": "Dr. David Esposito, MD – co-founder, vascular surgeon; Dr. Paul S. Davis, MD – co-founder, interventional radiologist (founded 2006). Ashley Fitzgerald – Office Manager (NPI authorized official).",
       "email": "Not public – call (203) 882-8346",
-      "notes": "Strongest New Haven County A lead: physician-owned OBL with a vascular surgeon and an IR. QUAD A accreditation claimed in one directory blurb only (verify). One old listing at 849 Boston Post Rd is marked closed. Both physicians also hold YNHHS/Bridgeport Hospital privileges – confirm the practice itself is not hospital-owned.",
+      "notes": "Strongest New Haven County A lead: physician-owned OBL with a vascular surgeon and an IR. QUAD A accreditation claimed in one directory blurb only (verify). One old listing at 849 Boston Post Rd is marked closed. Both physicians also hold YNHHS/Bridgeport Hospital privileges – confirm the practice itself is not hospital-owned. Not found in the QuadA directory search (2026-12-11); its QuadA claim is still unverified.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
@@ -93,7 +93,7 @@
       "website": "Not found",
       "contact": "Robin Mason – Billing Manager (NPI authorized official). Surgeons listed in directories: Dr. Patrick Thompson, Dr. Brian Coyle, Dr. Antoine Ferneini, Dr. James Gallagher (some now on Hartford HealthCare pages).",
       "email": "Not public – call (203) 288-2886",
-      "notes": "Established 1990; MapQuest describes an angio suite for outpatient procedures. Hartford HealthCare pages list several of its surgeons at the same phone number, so the group may now be HHC Medical Group – VERIFY; if HHC-employed, move to tier C. A former Wallingford office (863 N Main St Ext Ste 101) is listed as closed. Coordinator notes a Branford office as well as North Haven – address not found in NPI/search; verify. Listed only here (not in Fairfield).",
+      "notes": "Established 1990; MapQuest describes an angio suite for outpatient procedures. Hartford HealthCare pages list several of its surgeons at the same phone number, so the group may now be HHC Medical Group – VERIFY; if HHC-employed, move to tier C. A former Wallingford office (863 N Main St Ext Ste 101) is listed as closed. Coordinator notes a Branford office as well as North Haven – address not found in NPI/search; verify. Listed only here (not in Fairfield). Appears in QuadA facility directory as CT Vascular Center, PC, 280 State Street, North Haven. The directory also lists non-medical entries, so treat this as likely QuadA-accredited and verify.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
@@ -101,7 +101,8 @@
         "doctor.webmd.com/practice/connecticut-vascular-center-760e55c9-4703-e211-a42b-001f29e3eb44",
         "providers.sharecare.com/find-a-doctor/group-profile/ct-connecticut/north-haven/connecticut-vascular-center-x5lv4j",
         "startpage.mapquest.com/us/connecticut/connecticut-vascular-center-429245946",
-        "hhcmg.hartfordhealthcare.org/specialties/specialty-care/vascular-endovascular-surgery (search snippet)"
+        "hhcmg.hartfordhealthcare.org/specialties/specialty-care/vascular-endovascular-surgery (search snippet)",
+        "quada.org/facility-directory/ (searched \"CT\", 2026-12-11)"
       ]
     },
     {
@@ -235,7 +236,7 @@
       "website": "Not found",
       "contact": "Lori Woodworth – CEO (NPI authorized official)",
       "email": "Not public – call (203) 453-0416",
-      "notes": "Separate from the Yale Shoreline Surgery Center at 111 Goose Ln. Specialty mix and ownership not public – verify. DPH-licensed OSF: 3 ORs (2022). AAAHC-accredited (listed as Guilford Surgery Center, LLC; checked 2026-12-11).",
+      "notes": "Separate from the Yale Shoreline Surgery Center at 111 Goose Ln. Specialty mix and ownership not public – verify. DPH-licensed OSF: 3 ORs (2022). AAAHC-accredited (listed as Guilford Surgery Center, LLC; checked 2026-12-11). Appears in QuadA facility directory as Guilford Surgery Center / The Guilford Surgery Center, LLC. The directory also lists non-medical entries, so treat this as likely QuadA-accredited and verify.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
@@ -243,7 +244,8 @@
         "data.cms.gov ASC Quality Measures – Facility (CCN 07C0001062)",
         "doctor.webmd.com/practice/guilford-surgery-center-llc-bc175380-5699-4a58-9023-1b860c8ddf8f",
         "portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022)",
-        "aaahc.org/find-accredited-organizations/?state=CT"
+        "aaahc.org/find-accredited-organizations/?state=CT",
+        "quada.org/facility-directory/ (searched \"CT\", 2026-12-11)"
       ]
     },
     {
@@ -299,12 +301,13 @@
       "website": "Not confirmed",
       "contact": "Dr. Derek Steinbacher – Director (NPI authorized official)",
       "email": "Not public – call office",
-      "notes": "NPI registered as an ambulatory surgical center (2022). Weak fit (small plastic-surgery suite, not Medicare ASC list) – low priority; included because it is an independent surgical facility. DPH-licensed outpatient surgical facility (5 Durham Rd, Suite 1-8) – a licensed ASC, not just an office suite.",
+      "notes": "NPI registered as an ambulatory surgical center (2022). Weak fit (small plastic-surgery suite, not Medicare ASC list) – low priority; included because it is an independent surgical facility. DPH-licensed outpatient surgical facility (5 Durham Rd, Suite 1-8) – a licensed ASC, not just an office suite. Appears in QuadA facility directory as West River Surgery, LLC, 5 Durham Road, Guilford. The directory also lists non-medical entries, so treat this as likely QuadA-accredited and verify.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1518692433)",
-        "portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022)"
+        "portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022)",
+        "quada.org/facility-directory/ (searched \"CT\", 2026-12-11)"
       ]
     },
     {
