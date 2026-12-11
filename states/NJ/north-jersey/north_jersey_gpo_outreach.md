@@ -1,4 +1,4 @@
-# North Jersey (Bergen, Essex, Hudson, Passaic, Morris, Union), NJ GPO outreach: 35 prospects
+# North Jersey (Bergen, Essex, Hudson, Passaic, Morris, Union), NJ GPO outreach: 34 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -8,7 +8,7 @@ Priority tiers: **A** = independent vascular/IR/OBL (best fit) · **B** = indepe
 
 Searched on 2026-12-11.
 
-NPI numbers, addresses and phones were checked in the NPI registry API (npiregistry.cms.hhs.gov); Medicare certification and 2025 case counts come from the CMS ASC Quality dataset (data.cms.gov provider-data 4jcv-atw7). Most practice websites could not be reached from this session, so details from web-search snippets only are marked 'verify'. Ownership is the big issue in this area: most of the busy GI/multi-specialty ASCs are run by AmSurg (often co-branded with RWJBarnabas), USPI with Hackensack Meridian, PE GI Solutions/SCA Health with Holy Name, Englewood or RWJBarnabas, or are Atlantic Health JVs. These are grouped into tier C rows. Left out: hospital outpatient departments and plainly hospital-owned centers (Saint Barnabas Outpatient Centers / West Orange ASC LLC, Hudson Crossing Surgery Center (RWJBarnabas), Holy Name Surgery Center at Teaneck, HRH Hackensack/Saddle Brook Surgery Centers (Hudson Regional), Summit Medical Group ASC (Summit Health)), and NJ Endovascular & Amputation Prevention in West Orange as its own row (part of American Endovascular, already listed once under NY Brooklyn; noted inside the Vascular Access Centers row). Vascular & Interventional Specialists PC (IR OBL; Fort Lee office, but NPI main address is Old Bridge, Middlesex) was left for Central Jersey. Cross-checked after the network update: the NJ DOH ASC accreditation list (nj.gov asc_info.pdf) and IAC's vein-center recognition list were used and cited. The IAC and QUAD A locators work only through a site search tool that this session was not allowed to call, and healthapps.nj.gov's facility search returned 404, so facility-by-facility checks in those directories are still to do.
+NPI numbers, addresses and phones were checked in the NPI registry API (npiregistry.cms.hhs.gov); Medicare certification and 2025 case counts come from the CMS ASC Quality dataset (data.cms.gov provider-data 4jcv-atw7). Most practice websites could not be reached from this session, so details from web-search snippets only are marked 'verify'. Ownership is the big issue in this area: most of the busy GI/multi-specialty ASCs are run by AmSurg (often co-branded with RWJBarnabas), USPI with Hackensack Meridian, PE GI Solutions/SCA Health with Holy Name, Englewood or RWJBarnabas, or are Atlantic Health JVs. These are grouped into tier C rows. Left out: hospital outpatient departments and plainly hospital-owned centers (Saint Barnabas Outpatient Centers / West Orange ASC LLC, Hudson Crossing Surgery Center (RWJBarnabas), Holy Name Surgery Center at Teaneck, HRH Hackensack/Saddle Brook Surgery Centers (Hudson Regional), Summit Medical Group ASC (Summit Health)), and NJ Endovascular & Amputation Prevention in West Orange as its own row (part of American Endovascular, already listed once under NY Brooklyn; noted inside the Vascular Access Centers row). Vascular & Interventional Specialists PC (IR OBL; Fort Lee office, but NPI main address is Old Bridge, Middlesex) was left for Central Jersey. Cross-checked after the network update: the NJ DOH ASC accreditation list (nj.gov asc_info.pdf) and IAC's vein-center recognition list were used and cited. The IAC and QUAD A locators work only through a site search tool that this session was not allowed to call, and healthapps.nj.gov's facility search returned 404, so facility-by-facility checks in those directories are still to do. Vascular Access Centers (West Orange, 347 Mount Pleasant Ave; South Orange, 349 Valley St): covered by PA Philadelphia listing. The West Orange suite is also used by NJ Endovascular & Amputation Prevention (American Endovascular, listed under NY Brooklyn; NPI 1912412446; West Orange Endovascular Center LLC ASC NPI 1255084786): check who runs it.
 
 ## Prospect list
 
@@ -48,7 +48,6 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 | 32 | C | USPI / Hackensack Meridian Health JV endoscopy centers (Endoscopy Center of Bergen County, Hackensack Endoscopy Center) | GI / endoscopy ASCs – hospital + USPI joint venture | Endoscopy Center of Bergen County (Paramus Endoscopy LLC), 80 Eisenhower Dr, Paramus, NJ 07652; Hackensack Endoscopy Center, 170 Prospect Ave, Suite 10, Hackensack, NJ 07601. Probably also: Metropolitan Surgery Center, 433 Hackensack Ave, Hackensack 07601; Suburban Endoscopy Center, 799 Bloomfield Ave, Suite 101, Verona 07044 (same authorized official as Hackensack Endoscopy – verify) | Paramus (201) 336-1100; Hackensack (201) 489-0030; Metropolitan (201) 527-6800; Suburban (973) 571-1600 (NPI) | Corporate supply chain (USPI / Hackensack Meridian). NPI authorized officials: Kristen O'Connor (Paramus); Jonathan Bailey (Hackensack, Metropolitan, Suburban) |
 | 33 | C | PE GI Solutions (SCA Health) partner endoscopy centers – North Bergen, Englewood Cliffs, Mountainside | GI / endoscopy ASCs – management company with hospital JV partners | Ambulatory Center for Endoscopy (ACE), 7600 River Rd, 4th Fl, North Bergen 07047; Hudson Bergen Endo-Surgical Center (with Holy Name Medical Center), 9226 Kennedy Blvd, Unit A, North Bergen 07047; Northern New Jersey Center for Advanced Endoscopy (Gastroenterology Group of Northern NJ + Englewood Health), 270 Sylvan Ave, Suite 100, Englewood Cliffs 07632; Garden State Endoscopy & Surgery Center (with RWJBarnabas), 200 Sheffield St, Suite 101, Mountainside 07092 | ACE (201) 705-1080; Hudson Bergen (201) 295-0900; Englewood Cliffs (201) 408-5505; Garden State (908) 241-8900 (NPI) | Corporate (PE GI Solutions / SCA Health). Administrators named in NPI: Carmen Ragusa (ACE / Hudson Bergen); Elaina Haase (Englewood Cliffs) |
 | 34 | C | Atlantic Health System JV surgery centers (Atlantic Surgery Centers) | Multi-specialty ASCs – hospital joint ventures | Atlantic Surgery Center at Paramus, 3025 Paramus Park, Paramus 07652; Atlantic North Surgical Center, 111 Wanaque Ave, Pompton Lakes 07442; Atlantic Surgery Center at Union (Union Surgery Center LLC), 1000 Galloping Hill Rd, Union 07083; Summit Atlantic Surgery Center, 140 Park Ave, Florham Park 07932 | Paramus (201) 267-6889; Pompton Lakes (973) 970-8655; Union (908) 258-7666; Florham Park (908) 273-4300 (NPI) | Atlantic Health System supply chain. Union administrator (NPI): Linda Baratta |
-| 35 | C | Vascular Access Centers – West Orange and South Orange | Vascular / dialysis-access OBL chain (Philadelphia-based) | 347 Mount Pleasant Ave, Suite 100, West Orange, NJ 07052; 349 Valley St, South Orange, NJ 07079 | (215) 382-3680 (NPI – corporate line) | Corporate. NPI authorized officials: Seth Sharpe – CEO (West Orange); Dr. James McGuckin (South Orange) |
 
 ## Facility details
 
@@ -535,20 +534,5 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 - **Chain:** Atlantic Health System
 - **Notes:** NEW group for chains.md (NJ hospital system). Summit Atlantic is an Atlantic Health / Summit Health JV (name-based – verify). Hospital-affiliated: lowest priority.
 - **Sources:** npiregistry.cms.hhs.gov (NPIs 1346997426, 1356767289, 1356643944, 1255728499); data.cms.gov ASC quality file (CCN 31C0001275; 31C0001313)
-
----
-
-### 35. Vascular Access Centers – West Orange and South Orange
-
-- **Tier:** C – Chain / corporate (pitch corporate)
-- **Address:** 347 Mount Pleasant Ave, Suite 100, West Orange, NJ 07052; 349 Valley St, South Orange, NJ 07079
-- **Phone:** (215) 382-3680 (NPI – corporate line)
-- **Website:** Not confirmed
-- **Contact:** Corporate. NPI authorized officials: Seth Sharpe – CEO (West Orange); Dr. James McGuckin (South Orange)
-- **Email:** Not public – corporate
-- **Specialties:** Dialysis access, PAD and limb-salvage interventions
-- **Chain:** Vascular Access Centers
-- **Notes:** NEW chain for chains.md (Central Jersey also logged Eatontown and Trenton sites). The West Orange suite is now also used by NJ Endovascular & Amputation Prevention (American Endovascular; NPI 1912412446, and West Orange Endovascular Center LLC ASC NPI 1255084786, CEO David DelVecchio), which is already listed once under NY Brooklyn – don't pitch the suite twice; verify who operates it now.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1336279108; NPI 1326436569; NPI 1912412446; NPI 1255084786); americanendovascular.com/locations/west-orange/ (via search snippet); doctor.webmd.com/practice/vascular-access-centers-0b595e56-2427-47e1-8442-50032182a118
 
 ---

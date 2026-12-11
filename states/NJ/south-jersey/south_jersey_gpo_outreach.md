@@ -1,4 +1,4 @@
-# South Jersey, NJ GPO outreach: 31 prospects
+# South Jersey, NJ GPO outreach: 30 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -8,7 +8,7 @@ Priority tiers: **A** = independent vascular/IR/OBL (best fit) · **B** = indepe
 
 Searched on 2026-12-11.
 
-Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Salem and Cumberland (Vineland, Millville, Salem). Ocean County sites (Barnegat, Little Egg Harbor, Manahawkin) were left to Central Jersey. Sources: NPI registry and CMS Provider of Services Q3 2026 (43 active ASCs in 080–083 ZIPs). Practice websites and virtua.org could not be reached from this environment, so ownership comes from search snippets and NPI records; verify by phone. Most South Jersey ASCs are Virtua, AtlantiCare, Jefferson or Inspira joint ventures (tier C). Redefine Healthcare (Central Jersey tier A) also has South Jersey offices (Cherry Hill, Egg Harbor Twp, Vineland, Voorhees); not listed again.
+Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Salem and Cumberland (Vineland, Millville, Salem). Ocean County sites (Barnegat, Little Egg Harbor, Manahawkin) were left to Central Jersey. Sources: NPI registry and CMS Provider of Services Q3 2026 (43 active ASCs in 080–083 ZIPs). Practice websites and virtua.org could not be reached from this environment, so ownership comes from search snippets and NPI records; verify by phone. Most South Jersey ASCs are Virtua, AtlantiCare, Jefferson or Inspira joint ventures (tier C). Redefine Healthcare (Central Jersey tier A) also has South Jersey offices (Cherry Hill, Egg Harbor Twp, Vineland, Voorhees); not listed again. Vascular Access Centers (Mays Landing, 4622 Black Horse Pike, Suite 102; 'Vascular Access Center of Atlantic County'): covered by PA Philadelphia listing.
 
 ## Prospect list
 
@@ -36,15 +36,14 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 | 20 | B | Relievus Surgery Center of Cherry Hill, LLC | Pain / spine ASC (2 ORs, Medicare-certified) | 1400 Route 70 E (Marlton Pike E), 2nd Fl, Cherry Hill, NJ 08034 | (855) 527-7246 (NPI) | Dr. Ira Kornbluth – President (NPI authorized official) |
 | 21 | C | South Jersey Vascular Surgery Center (SJV Management, LLC) | Interventional radiology / vascular ASC (2 ORs, Medicare-certified) | 200 Century Pkwy, Suite E, Mount Laurel, NJ 08054 | (856) 482-2800 | Jeffrey Turek – Business Manager (NPI authorized official); IR Dr. Brian A. Bianco |
 | 22 | C | Azura Surgery Center Cherry Hill (American Access Care of New Jersey, LLC) | Dialysis-access ASC (1 OR, Medicare-certified) – national network | 2080 Marlton Pike E, Cherry Hill, NJ 08003 | (856) 616-8600 | Gregg Miller – Authorized Official (NPI); Azura corporate supply chain |
-| 23 | C | Vascular Access Center of Atlantic County / Philadelphia Vascular Institute | Dialysis-access / IR office (Philadelphia-based network) | 4622 Black Horse Pike, Suite 102, Mays Landing, NJ 08330 | (215) 382-3680 (corporate) | Seth Sharpe – CEO; Dr. James McGuckin – founder/CEO (NPI) |
-| 24 | C | Center for Vein Restoration – Northfield | Vein clinic chain | 1015 New Rd, Suite D, Northfield, NJ 08225 | (855) 830-8346 (NPI); alt. (240) 965-3915 (clinic page) | Dr. David H. Feng, MD – physician at Northfield; CVR corporate supply chain |
-| 25 | C | Metro Vein Centers – Mount Laurel | Vein clinic chain | 1000 Atrium Way, Suite 103, Mount Laurel, NJ 08054 | (856) 523-2161 (Healthline); alt. (856) 356-0409 (Yellow Pages) | Corporate procurement (not public) |
-| 26 | C | USA Vein Clinics – Marlton | Vein clinic chain (OBL) | 901 Route 73 N, Suite C, Marlton, NJ 08053 | Use website scheduling / corporate line (local number not confirmed) | Corporate supply chain (USA Clinics Group) |
-| 27 | C | The Heart House (Cardiovascular Associates of the Delaware Valley, PA) | Cardiology group with peripheral interventions – CVAUSA partner | 210 W Atlantic Ave, Haddon Heights, NJ 08035; Elmer office 525 State St, Suite 3, Elmer, NJ 08318 | (856) 546-3003; alt. (856) 547-0539 (NPI); Elmer (856) 358-2363 | Kim Dawson – Director of Business Office (NPI); interventional cardiologists include Dr. Adam Levine, Dr. Douglas Rheam |
-| 28 | C | Virtua Health JV ASCs – South Jersey (Centennial, Vantage, Advanced Surgical Institute, Surgical Center of South Jersey, Fellowship, Endo Center at Voorhees, Virtua Washington Twp, Burlington County Endoscopy, South Jersey Eye Physicians) | Hospital joint-venture ASCs | Centennial SC: 502 Centennial Blvd, Suite 1, Voorhees 08043; Vantage SC: 350 Young Ave, Moorestown 08057; Advanced Surgical Institute: 556 Egg Harbor Rd, Sewell 08080; Surgical Center of South Jersey: 130 Gaither Dr, Suite 160, Mount Laurel 08054; Fellowship Surgical Center: 715 Fellowship Rd, Suite A, Mount Laurel 08054; Endo Center at Voorhees: 93 Cooper Rd, Suite 100, Voorhees 08043; ASC at Virtua Washington Township: 239 Hurffville-Cross Keys Rd, Suite 180, Sewell 08080; Burlington County Endoscopy Center: 140 Mount Holly Bypass, Suite 5, Lumberton 08048; Surgical Center at South Jersey Eye Physicians: 509 S Lenola Rd, Suite 11B, Moorestown 08057; probably also Mt Laurel Endoscopy Center: 15000 Midlantic Dr, Suite 110, Mount Laurel 08054 (verify) | Centennial (856) 874-0790; Vantage (609) 654-5795; ASI (856) 256-7620; SCSJ (856) 722-7000; Fellowship (856) 316-4600; Endo Center (856) 770-1920; Wash. Twp (856) 341-8262; Burlington Endo (609) 267-1555; SJ Eye (856) 231-5904; Mt Laurel Endo (856) 996-4001 | Virtua Health supply chain / JV team (not public) |
-| 29 | C | AtlantiCare JV ASCs (AtlantiCare Surgery Center, Center for Orthopedic Surgery, Surgery Center–Cape May) | Hospital joint-venture ASCs | 2500 English Creek Ave, Bldg 700, Suite 702, Egg Harbor Twp 08234 (7 ORs); 2500 English Creek Ave, Suite 1201, Egg Harbor Twp 08234 (ortho, 6 ORs); 106 Court House–S Dennisville Rd, Bldg 100, Cape May Court House 08210 (3 ORs) | (609) 407-2276 (main and Cape May); ortho (609) 383-6493 | AtlantiCare supply chain (not public) |
-| 30 | C | Jefferson Health ASCs (Jefferson Surgery Center–Cherry Hill; Select Surgical Center at Kennedy) | Hospital-owned / JV ASCs | 2211 Chapel Ave W, Suite 200, Cherry Hill 08002 (8 ORs); 405 Hurffville-Cross Keys Rd, Suite 210, Sewell 08080 (3 ORs) | Cherry Hill (856) 295-9041; Sewell (856) 582-2072 | Michael Rivlin – Board Chair (NPI, Cherry Hill); Jefferson supply chain |
-| 31 | C | Ambulatory Care Center, PA (Inspira Surgery Center East Vineland) | Multi-specialty ASC (3 ORs, Medicare-certified) | 1133 E Chestnut Ave, Vineland, NJ 08360 | (856) 507-0800 | Administrator (not public) |
+| 23 | C | Center for Vein Restoration – Northfield | Vein clinic chain | 1015 New Rd, Suite D, Northfield, NJ 08225 | (855) 830-8346 (NPI); alt. (240) 965-3915 (clinic page) | Dr. David H. Feng, MD – physician at Northfield; CVR corporate supply chain |
+| 24 | C | Metro Vein Centers – Mount Laurel | Vein clinic chain | 1000 Atrium Way, Suite 103, Mount Laurel, NJ 08054 | (856) 523-2161 (Healthline); alt. (856) 356-0409 (Yellow Pages) | Corporate procurement (not public) |
+| 25 | C | USA Vein Clinics – Marlton | Vein clinic chain (OBL) | 901 Route 73 N, Suite C, Marlton, NJ 08053 | Use website scheduling / corporate line (local number not confirmed) | Corporate supply chain (USA Clinics Group) |
+| 26 | C | The Heart House (Cardiovascular Associates of the Delaware Valley, PA) | Cardiology group with peripheral interventions – CVAUSA partner | 210 W Atlantic Ave, Haddon Heights, NJ 08035; Elmer office 525 State St, Suite 3, Elmer, NJ 08318 | (856) 546-3003; alt. (856) 547-0539 (NPI); Elmer (856) 358-2363 | Kim Dawson – Director of Business Office (NPI); interventional cardiologists include Dr. Adam Levine, Dr. Douglas Rheam |
+| 27 | C | Virtua Health JV ASCs – South Jersey (Centennial, Vantage, Advanced Surgical Institute, Surgical Center of South Jersey, Fellowship, Endo Center at Voorhees, Virtua Washington Twp, Burlington County Endoscopy, South Jersey Eye Physicians) | Hospital joint-venture ASCs | Centennial SC: 502 Centennial Blvd, Suite 1, Voorhees 08043; Vantage SC: 350 Young Ave, Moorestown 08057; Advanced Surgical Institute: 556 Egg Harbor Rd, Sewell 08080; Surgical Center of South Jersey: 130 Gaither Dr, Suite 160, Mount Laurel 08054; Fellowship Surgical Center: 715 Fellowship Rd, Suite A, Mount Laurel 08054; Endo Center at Voorhees: 93 Cooper Rd, Suite 100, Voorhees 08043; ASC at Virtua Washington Township: 239 Hurffville-Cross Keys Rd, Suite 180, Sewell 08080; Burlington County Endoscopy Center: 140 Mount Holly Bypass, Suite 5, Lumberton 08048; Surgical Center at South Jersey Eye Physicians: 509 S Lenola Rd, Suite 11B, Moorestown 08057; probably also Mt Laurel Endoscopy Center: 15000 Midlantic Dr, Suite 110, Mount Laurel 08054 (verify) | Centennial (856) 874-0790; Vantage (609) 654-5795; ASI (856) 256-7620; SCSJ (856) 722-7000; Fellowship (856) 316-4600; Endo Center (856) 770-1920; Wash. Twp (856) 341-8262; Burlington Endo (609) 267-1555; SJ Eye (856) 231-5904; Mt Laurel Endo (856) 996-4001 | Virtua Health supply chain / JV team (not public) |
+| 28 | C | AtlantiCare JV ASCs (AtlantiCare Surgery Center, Center for Orthopedic Surgery, Surgery Center–Cape May) | Hospital joint-venture ASCs | 2500 English Creek Ave, Bldg 700, Suite 702, Egg Harbor Twp 08234 (7 ORs); 2500 English Creek Ave, Suite 1201, Egg Harbor Twp 08234 (ortho, 6 ORs); 106 Court House–S Dennisville Rd, Bldg 100, Cape May Court House 08210 (3 ORs) | (609) 407-2276 (main and Cape May); ortho (609) 383-6493 | AtlantiCare supply chain (not public) |
+| 29 | C | Jefferson Health ASCs (Jefferson Surgery Center–Cherry Hill; Select Surgical Center at Kennedy) | Hospital-owned / JV ASCs | 2211 Chapel Ave W, Suite 200, Cherry Hill 08002 (8 ORs); 405 Hurffville-Cross Keys Rd, Suite 210, Sewell 08080 (3 ORs) | Cherry Hill (856) 295-9041; Sewell (856) 582-2072 | Michael Rivlin – Board Chair (NPI, Cherry Hill); Jefferson supply chain |
+| 30 | C | Ambulatory Care Center, PA (Inspira Surgery Center East Vineland) | Multi-specialty ASC (3 ORs, Medicare-certified) | 1133 E Chestnut Ave, Vineland, NJ 08360 | (856) 507-0800 | Administrator (not public) |
 
 ## Facility details
 
@@ -362,22 +361,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 23. Vascular Access Center of Atlantic County / Philadelphia Vascular Institute
-
-- **Tier:** C – Chain / corporate (pitch corporate)
-- **Address:** 4622 Black Horse Pike, Suite 102, Mays Landing, NJ 08330
-- **Phone:** (215) 382-3680 (corporate)
-- **Website:** vascularaccesscenters.com
-- **Contact:** Seth Sharpe – CEO; Dr. James McGuckin – founder/CEO (NPI)
-- **Email:** Not public – use website contact form or call the office
-- **Specialties:** Dialysis access, IR
-- **Chain:** Vascular Access Centers
-- **Notes:** Chain already logged (Vascular Access Centers, Philadelphia HQ).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1467610147; NPI 1548597164; NPI 1265670632); newswire.com (Vascular Access Centers expansion)
-
----
-
-### 24. Center for Vein Restoration – Northfield
+### 23. Center for Vein Restoration – Northfield
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1015 New Rd, Suite D, Northfield, NJ 08225
@@ -392,7 +376,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 25. Metro Vein Centers – Mount Laurel
+### 24. Metro Vein Centers – Mount Laurel
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1000 Atrium Way, Suite 103, Mount Laurel, NJ 08054
@@ -407,7 +391,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 26. USA Vein Clinics – Marlton
+### 25. USA Vein Clinics – Marlton
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 901 Route 73 N, Suite C, Marlton, NJ 08053
@@ -422,7 +406,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 27. The Heart House (Cardiovascular Associates of the Delaware Valley, PA)
+### 26. The Heart House (Cardiovascular Associates of the Delaware Valley, PA)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 210 W Atlantic Ave, Haddon Heights, NJ 08035; Elmer office 525 State St, Suite 3, Elmer, NJ 08318
@@ -437,7 +421,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 28. Virtua Health JV ASCs – South Jersey (Centennial, Vantage, Advanced Surgical Institute, Surgical Center of South Jersey, Fellowship, Endo Center at Voorhees, Virtua Washington Twp, Burlington County Endoscopy, South Jersey Eye Physicians)
+### 27. Virtua Health JV ASCs – South Jersey (Centennial, Vantage, Advanced Surgical Institute, Surgical Center of South Jersey, Fellowship, Endo Center at Voorhees, Virtua Washington Twp, Burlington County Endoscopy, South Jersey Eye Physicians)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Centennial SC: 502 Centennial Blvd, Suite 1, Voorhees 08043; Vantage SC: 350 Young Ave, Moorestown 08057; Advanced Surgical Institute: 556 Egg Harbor Rd, Sewell 08080; Surgical Center of South Jersey: 130 Gaither Dr, Suite 160, Mount Laurel 08054; Fellowship Surgical Center: 715 Fellowship Rd, Suite A, Mount Laurel 08054; Endo Center at Voorhees: 93 Cooper Rd, Suite 100, Voorhees 08043; ASC at Virtua Washington Township: 239 Hurffville-Cross Keys Rd, Suite 180, Sewell 08080; Burlington County Endoscopy Center: 140 Mount Holly Bypass, Suite 5, Lumberton 08048; Surgical Center at South Jersey Eye Physicians: 509 S Lenola Rd, Suite 11B, Moorestown 08057; probably also Mt Laurel Endoscopy Center: 15000 Midlantic Dr, Suite 110, Mount Laurel 08054 (verify)
@@ -452,7 +436,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 29. AtlantiCare JV ASCs (AtlantiCare Surgery Center, Center for Orthopedic Surgery, Surgery Center–Cape May)
+### 28. AtlantiCare JV ASCs (AtlantiCare Surgery Center, Center for Orthopedic Surgery, Surgery Center–Cape May)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2500 English Creek Ave, Bldg 700, Suite 702, Egg Harbor Twp 08234 (7 ORs); 2500 English Creek Ave, Suite 1201, Egg Harbor Twp 08234 (ortho, 6 ORs); 106 Court House–S Dennisville Rd, Bldg 100, Cape May Court House 08210 (3 ORs)
@@ -467,7 +451,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 30. Jefferson Health ASCs (Jefferson Surgery Center–Cherry Hill; Select Surgical Center at Kennedy)
+### 29. Jefferson Health ASCs (Jefferson Surgery Center–Cherry Hill; Select Surgical Center at Kennedy)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2211 Chapel Ave W, Suite 200, Cherry Hill 08002 (8 ORs); 405 Hurffville-Cross Keys Rd, Suite 210, Sewell 08080 (3 ORs)
@@ -482,7 +466,7 @@ Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Sale
 
 ---
 
-### 31. Ambulatory Care Center, PA (Inspira Surgery Center East Vineland)
+### 30. Ambulatory Care Center, PA (Inspira Surgery Center East Vineland)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1133 E Chestnut Ave, Vineland, NJ 08360

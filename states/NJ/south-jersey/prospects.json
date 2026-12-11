@@ -2,7 +2,7 @@
   "state": "NJ",
   "area": "South Jersey",
   "searched_on": "2026-12-11",
-  "notes": "Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Salem and Cumberland (Vineland, Millville, Salem). Ocean County sites (Barnegat, Little Egg Harbor, Manahawkin) were left to Central Jersey. Sources: NPI registry and CMS Provider of Services Q3 2026 (43 active ASCs in 080–083 ZIPs). Practice websites and virtua.org could not be reached from this environment, so ownership comes from search snippets and NPI records; verify by phone. Most South Jersey ASCs are Virtua, AtlantiCare, Jefferson or Inspira joint ventures (tier C). Redefine Healthcare (Central Jersey tier A) also has South Jersey offices (Cherry Hill, Egg Harbor Twp, Vineland, Voorhees); not listed again.",
+  "notes": "Covers Camden, Burlington, Gloucester, Atlantic and Cape May counties, plus Salem and Cumberland (Vineland, Millville, Salem). Ocean County sites (Barnegat, Little Egg Harbor, Manahawkin) were left to Central Jersey. Sources: NPI registry and CMS Provider of Services Q3 2026 (43 active ASCs in 080–083 ZIPs). Practice websites and virtua.org could not be reached from this environment, so ownership comes from search snippets and NPI records; verify by phone. Most South Jersey ASCs are Virtua, AtlantiCare, Jefferson or Inspira joint ventures (tier C). Redefine Healthcare (Central Jersey tier A) also has South Jersey offices (Cherry Hill, Egg Harbor Twp, Vineland, Voorhees); not listed again. Vascular Access Centers (Mays Landing, 4622 Black Horse Pike, Suite 102; 'Vascular Access Center of Atlantic County'): covered by PA Philadelphia listing.",
   "facilities": [
     {
       "tier": "A",
@@ -429,24 +429,6 @@
         "npiregistry.cms.hhs.gov (NPI 1215245238 and 1346215985)",
         "data.cms.gov Provider of Services file (iQIES) Q3 2026 (CCN 31C0001274, active)",
         "azuravascularcare.com/center/azura-surgery-center-cherry-hill"
-      ]
-    },
-    {
-      "tier": "C",
-      "facility": "Vascular Access Center of Atlantic County / Philadelphia Vascular Institute",
-      "type": "Dialysis-access / IR office (Philadelphia-based network)",
-      "specialties": "Dialysis access, IR",
-      "address": "4622 Black Horse Pike, Suite 102, Mays Landing, NJ 08330",
-      "phone": "(215) 382-3680 (corporate)",
-      "website": "vascularaccesscenters.com",
-      "contact": "Seth Sharpe – CEO; Dr. James McGuckin – founder/CEO (NPI)",
-      "email": "Not public – use website contact form or call the office",
-      "notes": "Chain already logged (Vascular Access Centers, Philadelphia HQ).",
-      "chain": "Vascular Access Centers",
-      "status": "Not contacted",
-      "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1467610147; NPI 1548597164; NPI 1265670632)",
-        "newswire.com (Vascular Access Centers expansion)"
       ]
     },
     {

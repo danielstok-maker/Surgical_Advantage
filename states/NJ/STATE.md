@@ -6,9 +6,9 @@ Owned by the **NJ state chat**. Only that chat edits this folder (helpers write 
 
 | Area | Folder | Status | Notes |
 |---|---|---|---|
-| North Jersey (Bergen, Essex, Hudson, Passaic, Morris, Union) | `north-jersey` | Done | 35 prospects (A 13, B 12, C 10), list only. NPI + CMS ASC file checked; NJ DOH ASC list and IAC list cited. Top A: Cardiovascular Care Group / Vein Institute of NJ (Westfield + 5 sites), Advanced Medical Group / Omni Medical (North Bergen, in-office lab), Valley Interventional Associates (Oakland, OBL), Advanced Vascular Associates (Morristown), Chuback Vein Center (Paramus). |
+| North Jersey (Bergen, Essex, Hudson, Passaic, Morris, Union) | `north-jersey` | Done | 34 prospects (A 13, B 12, C 9), list only. NPI + CMS ASC file checked; NJ DOH ASC list and IAC list cited. Top A: Cardiovascular Care Group / Vein Institute of NJ (Westfield + 5 sites), Advanced Medical Group / Omni Medical (North Bergen, in-office lab), Valley Interventional Associates (Oakland, OBL), Advanced Vascular Associates (Morristown), Chuback Vein Center (Paramus). |
 | Central Jersey (Middlesex, Monmouth, Somerset, Mercer, Ocean) | `central-jersey` | Done | 32 prospects (A 10, B 13, C 9), list only. NPI + CMS POS checked. Top A: Vein Treatment Access Care (N. Brunswick), Jersey Shore Surgery & Vein (Toms River), Vascular & Vein Center of NJ (Eatontown), Cardiac & Vascular Interventions of NJ (New Brunswick), Redefine Vascular (Edison/Princeton). |
-| South Jersey (Camden, Burlington, Gloucester, Atlantic, Cape May) | `south-jersey` | Done | 31 prospects (A 8, B 12, C 11), list only. NPI + CMS POS checked. Top A: Pulse Vascular (Vineland IR lab, ~12 SJ offices + Kearny/Long Branch/Freehold), Vein & Vascular Institute (Voorhees), Shore Vascular & Vein (Somers Point), Atlantic Medical Imaging Vascular Institute (Galloway), Advanced Cardiology & Vein (Mullica Hill). Tier A thin: most vascular surgeons are with Cooper/Virtua/Inspira/Jefferson/Penn. |
+| South Jersey (Camden, Burlington, Gloucester, Atlantic, Cape May) | `south-jersey` | Done | 30 prospects (A 8, B 12, C 10), list only. NPI + CMS POS checked. Top A: Pulse Vascular (Vineland IR lab, ~12 SJ offices + Kearny/Long Branch/Freehold), Vein & Vascular Institute (Voorhees), Shore Vascular & Vein (Somers Point), Atlantic Medical Imaging Vascular Institute (Galloway), Advanced Cardiology & Vein (Mullica Hill). Tier A thin: most vascular surgeons are with Cooper/Virtua/Inspira/Jefferson/Penn. |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search NJ <folder>`.
@@ -33,7 +33,7 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 
 **Central Jersey (done 2026-12-11)**: Handled by main on 2026-12-11 (chains logged).
 - Logged chains, NJ sites found: USA Clinics Group (Monroe, Toms River, Tinton Falls); CVR (Hamilton, Freehold, Howell, East Brunswick); Metro Vein (Marlboro, Princeton); VIP Medical Group / Vein Treatment Clinic (Princeton, Iselin); Azura (likely: Piscataway Endovascular Center, via NPI official only); USPI (Central Jersey SC Eatontown, Toms River SC, Shrewsbury SC, Northern Monmouth Regional Manalapan; ~7 more likely, verify).
-- **New: Vascular Access Centers** (HQ Philadelphia; CEO Dr. James McGuckin): dialysis access, NJ sites Eatontown, Trenton, West Orange. Tier C.
+- Vascular Access Centers (HQ Philadelphia; Dr. James McGuckin): NJ sites Eatontown, Trenton, West Orange, South Orange, Mays Landing. Per main-chat decision it is listed once as tier A under PA Philadelphia; NJ sites are area notes, not rows (rows removed 2026-12-11).
 - **New: RWJBarnabas Health ASCs** (Advanced Endoscopy & Surgical Center Eatontown, NJ Surgery Center Mercerville, Central Jersey ASC Hillsborough, Toms River West ASC, RWJ Endosurgical East Brunswick; ~8 GI centers likely). Hospital-owned/JV, tier C.
 - **New: Virtua Health JV ASCs** (CAMIS Eatontown, Surgicare of Central Jersey; Virtua says 40+ ASC partners). Tier C.
 - **New: Hunterdon Health + Atlantic Health JV** (Bridgewater Ambulatory Surgery Center). Tier C.
@@ -45,7 +45,6 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - **USPI + Hackensack Meridian JV**: Endoscopy Center of Bergen County, Hackensack Endoscopy; Metropolitan Surgery Center and Suburban Endoscopy likely (verify).
 - **New: PE GI Solutions (now SCA Health)**: Ambulatory Center for Endoscopy (North Bergen), Hudson Bergen Endo-Surgical (with Holy Name), Englewood Cliffs (with Englewood Health), Mountainside (with RWJBarnabas). Tier C.
 - **New: Atlantic Health System JV ASCs**: Paramus, Pompton Lakes, Union, Florham Park (also Bridgewater with Hunterdon, in Central). Tier C.
-- Vascular Access Centers: also West Orange and South Orange.
 - American Endovascular (logged under Brooklyn) has an NJ site: NJ Endovascular & Amputation Prevention, West Orange (shares a suite with Vascular Access Centers; check who runs it). Not listed separately.
 - Also seen: Allied Digestive Health (Gastroenterology Group of Northern NJ is a division), Hudson Regional Health, Summit Health. Hospital-owned centers left out.
 
@@ -53,6 +52,6 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - **New: Cardiovascular Associates of America (CVAUSA)**, PE-backed cardiology platform; NJ partner The Heart House (Cardiovascular Associates of the Delaware Valley; Haddon Heights, Elmer), peripheral interventions. Tier C.
 - **New hospital JV owners**: AtlantiCare (3 ASCs), Jefferson Health (2 ASCs, ex-Kennedy), Inspira (1, Vineland, verify). Tier C.
 - Virtua JV ASCs, SJ: Centennial, Vantage, Advanced Surgical Institute, Surgical Center of South Jersey, Fellowship, Endo Center at Voorhees, Virtua Washington Twp, Burlington County Endoscopy, South Jersey Eye Physicians center, likely Mt Laurel Endoscopy. South Jersey Vascular Surgery Center (Mount Laurel) is likely a **Virtua + Azura JV** (Fresenius Vascular Care registered at the same suite).
-- Logged chains, SJ sites: Azura (Cherry Hill ASC), Vascular Access Centers (Mays Landing), CVR (Northfield), Metro Vein (Mount Laurel), USA Vein Clinics (Marlton).
+- Logged chains, SJ sites: Azura (Cherry Hill ASC), CVR (Northfield), Metro Vein (Mount Laurel), USA Vein Clinics (Marlton).
 - Physician groups kept tier B with `chain`: North American Spine & Pain Consultants (Burlington ASC; shares space with North American Vein & Artery), Relievus (Cherry Hill ASC), Wills Eye (Cherry Hill ASC, ownership to verify).
 - Pulse Vascular (tier A, Vineland HQ) also has North/Central sites (Kearny, Long Branch, Freehold): listed once, under South Jersey. Its (631) main line hints at outside investors: verify.
