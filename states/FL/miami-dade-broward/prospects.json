@@ -519,7 +519,7 @@
       "website": "Not confirmed",
       "contact": "Liliana Cabal – Administrator (AHCA)",
       "email": "Not public – corporate",
-      "notes": "Verified 2026-12-11: AHCA lists USPI Holding Company, Inc at 100% above National Surgery Center Holdings, Inc. (74%), which manages it since 12/2020; physicians hold small stakes. Lic. 1163 LICENSED to 12/8/2028, AAAHC. NSCH check 2026-12-11: on every AHCA licence that names National Surgery Center Holdings (NSCH), the owner of record at the top is USPI Holding Company, Inc. (100%), with NSCH as intermediate owner and manager; filed under USPI by the owner-of-record rule. NSCH: parent to confirm.",
+      "notes": "Verified 2026-12-11: AHCA lists USPI Holding Company, Inc at 100% above National Surgery Center Holdings, Inc. (74%), which manages it since 12/2020; physicians hold small stakes. Lic. 1163 LICENSED to 12/8/2028, AAAHC. NSCH check 2026-12-11: on every AHCA licence that names National Surgery Center Holdings (NSCH), the owner of record at the top is USPI Holding Company, Inc. (100%), with NSCH as intermediate owner and manager; filed under USPI. NSCH (USPI entity, per AHCA licence).",
       "chain": "USPI (USPI Holding Company owner of record; National Surgery Center Holdings 74% and manager)",
       "sources": [
         "fhf-new-uat.azurewebsites.net/Facility-Provider/Profile/?LID=143380 (AHCA FloridaHealthFinder profile)",
