@@ -8,8 +8,8 @@ Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync
 | NJ | 3 / 3 | 123 | — | — |
 | PA | 6 / 6 | 131 | — | — |
 | CT | 7 / 7 | 95 | — | — |
-| FL | 9 / 11 | 328 | Tallahassee, Pensacola | — |
-| **Total** | **35 / 39** | **897** | | |
+| FL | 10 / 11 | 341 | Pensacola | — |
+| **Total** | **36 / 39** | **910** | | |
 
 Nothing has been sent in any area.
 
@@ -54,3 +54,4 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 | FL | Sarasota/Bradenton | 32 (A 12, B 12, C 8), list only | [sarasota_bradenton_gpo_prospects.xlsx](../states/FL/sarasota-bradenton/sarasota_bradenton_gpo_prospects.xlsx) | [sarasota_bradenton_gpo_outreach.md](../states/FL/sarasota-bradenton/sarasota_bradenton_gpo_outreach.md) |
 | FL | Space Coast | 34 (A 13, B 14, C 7), list only | [space_coast_gpo_prospects.xlsx](../states/FL/space-coast/space_coast_gpo_prospects.xlsx) | [space_coast_gpo_outreach.md](../states/FL/space-coast/space_coast_gpo_outreach.md) |
 | FL | Gainesville/Ocala | 36 (A 15, B 13, C 8), list only | [gainesville_ocala_gpo_prospects.xlsx](../states/FL/gainesville-ocala/gainesville_ocala_gpo_prospects.xlsx) | [gainesville_ocala_gpo_outreach.md](../states/FL/gainesville-ocala/gainesville_ocala_gpo_outreach.md) |
+| FL | Tallahassee | 13 (A 3, B 4, C 6), list only | [tallahassee_gpo_prospects.xlsx](../states/FL/tallahassee/tallahassee_gpo_prospects.xlsx) | [tallahassee_gpo_outreach.md](../states/FL/tallahassee/tallahassee_gpo_outreach.md) |
