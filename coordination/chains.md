@@ -43,7 +43,7 @@ Tier rules (see `playbook/targets.md` and `decisions.md`): a facility a chain, h
 | **Maryland Vascular Specialists** | PA: Harrisburg/Lancaster/York | ~15 sites, 3 in PA (HQ in Maryland, outside our states) | — | Physician group, kept tier A; listed once in PA. |
 | **Cardiovascular Experts of PA / Advanced Limb Salvage Center** | PA: Harrisburg/Lancaster/York (Camp Hill) | — | — | Own certified CV ASC billing atherectomy. |
 | **Precision Vein Care** | PA: Philadelphia (Lansdale) | Bethlehem | | |
-| **OrthoNY**, **Community Care Physicians** (incl. Vascular Health Partners, Latham), **EyesNY** | NY: Albany | — | Independent multi-site physician groups: one pitch each. OrthoNY has 4 ASC sites (B). |
+| **OrthoNY**, **Community Care Physicians** (incl. Vascular Health Partners, Latham), **EyesNY** | NY: Albany | OrthoNY: 4 ASC sites (tier B) | — | Independent multi-site physician groups (mixed specialties): one pitch each. |
 
 ## 3. MSOs and PE platforms that partner with physician practices (practice keeps A/B; pitch the platform too)
 
