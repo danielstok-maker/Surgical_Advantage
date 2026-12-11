@@ -4,6 +4,8 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
 
+- **NY accreditation clean-up merged.** All NY lists now cite CMS POS for accreditors and 2024 Medicare billing (place of service "office") to confirm office labs. 7 rows dropped as inactive or with no office procedures (Rye Eye Surgery, Northeast Surgery, Victory Endoscopy, DLD Endoscopy, BG Medical, LI Vein Care & Surgery, Heart and Health Medical). Bronx NY Cardiac & Vascular became a note on the LI Dr. Gujja row (same owner); the Vein Specialist Centers Staten Island row became a note (listed once under NJ North). NY now 176 across 7 areas; the 5 upstate rows are added.
+
 - **11 more areas approved by the user.** FL: Fort Myers/Naples (`fort-myers-naples`), Sarasota/Bradenton (`sarasota-bradenton`), Space Coast (`space-coast`), Gainesville/Ocala (`gainesville-ocala`), Tallahassee (`tallahassee`), Pensacola (`pensacola`). NY upstate: Hudson Valley (`hudson-valley`), Albany/Capital Region (`albany`), Rochester (`rochester`), Buffalo (`buffalo`), Syracuse (`syracuse`). State chats add the rows and run them in continuous mode. News articles that mention AAAHC accreditation may stay as sources (FL Coral Gables, Weston); only the directories themselves are off-limits.
 
 - **CT complete: 7/7 areas, 95 prospects (17 A, 25 B, 53 C).** Litchfield (2 C, both Hartford HealthCare-controlled Torrington ASCs) and Tolland/Windham (1 A, a weak fit; 1 B, status uncertain; no licensed ASCs in its 28 towns). AAAHC/QuadA/IAC citations were removed from 48 rows; no facility depended only on them. The CSA Avon address came only from QuadA and was withdrawn.
