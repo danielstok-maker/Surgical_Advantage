@@ -1,0 +1,45 @@
+# Area file format
+
+A helper writes one file, `states/<ST>/<area>/prospects.json`, then runs:
+
+```bash
+python3 tools/build_area_files.py states/<ST>/<area>/prospects.json
+```
+
+That writes `<area>_gpo_prospects.xlsx` and `<area>_gpo_outreach.md` next to it, in the same layout as Brooklyn. Edit the JSON and re-run to change anything; don't hand-edit the generated files.
+
+## prospects.json
+
+```json
+{
+  "state": "NY",
+  "area": "Queens",
+  "searched_on": "2026-12-11",
+  "notes": "Optional: anything the state chat should know about this area.",
+  "facilities": [
+    {
+      "tier": "A",
+      "facility": "Example Vein & Vascular",
+      "type": "Vascular surgery office (OBL)",
+      "specialties": "PAD angioplasty, vein ablation",
+      "address": "123 Main St, Queens, NY 11101",
+      "phone": "(718) 555-0100 (alt. (718) 555-0199)",
+      "website": "examplevein.com",
+      "contact": "Dr. Jane Doe, MD – Founder, Vascular Surgeon",
+      "email": "Not public – use website contact form",
+      "notes": "Three NY sites – one agreement could cover all.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": ["examplevein.com/about", "npiregistry.cms.hhs.gov (NPI 1234567890)"],
+      "email_subject": "Lowering PAD supply costs at Example Vein & Vascular",
+      "email_to": "Dr. Jane Doe",
+      "email_body": "Dear Dr. Doe,\n\n...\n\nBest regards,\n[Your Name]\n[Title], [GPO Name]\n[Phone] | [Email]\n[Website]"
+    }
+  ]
+}
+```
+
+- `tier`: `A`, `B` or `C` (see `playbook/targets.md`). The tool sorts by tier and numbers the rows.
+- `chain`: the parent company for tier C (and any A/B that belongs to a group); empty otherwise.
+- `status`: starts as `Not contacted`. Later values: `Verified`, `Sent`, `Replied`, `Meeting`, `Member`, `Not interested`, `Closed`.
+- Required: `tier`, `facility`, `type`, `address`, `phone`, `contact`, `email`, `sources`, `email_subject`, `email_body`. The tool stops and lists anything missing.

@@ -1,0 +1,21 @@
+# Who we target
+
+The same targets as the Brooklyn search (December 2026), for every area unless a state's `STATE.md` says otherwise.
+
+## Per area
+- About **25 facilities**. Fewer is fine in a thin area; say so rather than padding with weak fits.
+- One custom, unsent GPO invitation email per facility.
+
+## Tiers
+| Tier | Who | Why | Pitch |
+|---|---|---|---|
+| **A** | Independent vascular, interventional radiology (IR) and office-based labs (OBLs): PAD/limb salvage, vein, fibroid embolization, cardiology practices with a peripheral cath lab | Best fit. They buy their own devices and every dollar saved is margin. | The physician owner or practice administrator. Device categories: balloons, stents, atherectomy, wires/sheaths, embolics, contrast, packs. |
+| **B** | Independent ambulatory surgery centers (ASCs): multi-specialty, GI/endoscopy, ophthalmic, ortho | Good fit if not owned by a large chain or hospital. | The administrator. Categories that match their specialty mix. |
+| **C** | Chains and corporate groups (national vein/vascular chains, dialysis-access networks, hospital-owned or management-company ASCs) | Probably have corporate contracts. Lowest priority. | Corporate supply chain/procurement, as a benchmark or secondary contract. Log the chain in `coordination/chains.md`. |
+
+Aim for roughly 8+ A, 10+ B, and the rest C, in that order of effort.
+
+## Leave out
+- Hospitals and hospital outpatient departments (unless a separately run ASC).
+- Facilities confirmed closed. If status is unclear, include with "STATUS UNCERTAIN".
+- Practices already in another area's list. A multi-site practice goes in the area of its main office, with the other sites noted.
