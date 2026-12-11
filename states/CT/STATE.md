@@ -7,13 +7,13 @@ Owned by the **CT state chat**. Only that chat edits this folder (helpers write 
 | Area | Folder | Status | Notes |
 |---|---|---|---|
 | Fairfield County | `fairfield` | Done | 32: 7 A, 7 B, 18 C (2026-12-11). Prospect list only. |
-| New Haven County | `new-haven` | Searching |  |
+| New Haven County | `new-haven` | Done | 25: 6 A, 9 B, 10 C (2026-12-11). Prospect list only. |
 | Hartford County | `hartford` | Searching |  |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search CT <folder>`.
 
-Next suggested: finish New Haven and Hartford (both under way).
+Next suggested: finish Hartford (under way).
 
 ## Where to look
 - NPI registry API (npiregistry.cms.hhs.gov) and data.cms.gov (CMS ASC list): reachable.
@@ -36,6 +36,15 @@ Next suggested: finish New Haven and Hartford (both under way).
 5. **Center for Varicose Veins** (Wilton, Fairfield). Dr. Vinay Madan, IR; vein only.
 
 Doubtful: Modern Vascular PLLC (Ridgefield) may be the multi-state Modern Vascular brand (→ C); Connecticut Vascular Surgical Associates may be health-system affiliated; ownership to confirm at Fairfield Surgery Center, Endoscopy Center of Fairfield (new licence Apr 2026), Norwalk Surgery Center, New Vision Cataract Center. Left out: Center for Ambulatory Surgery (Westport, licence surrendered), Greenwich Endoscopy (hospital dept.), aesthetic/fertility/dental centers.
+
+## New Haven County: top leads (2026-12-11)
+1. **Milford Vascular Institute** (20 Commerce Park, Milford; (203) 882-8346): Dr. David Esposito (vascular) and Dr. Paul Davis (IR), owners; office-based lab. QuadA claim unverified. Strongest lead.
+2. **Midstate Radiology Associates / Vein Centers of CT** (Meriden; vein sites in Wallingford, Madison, New Britain): Dr. Gary Dee. One agreement could cover all sites.
+3. **HeartCare Associates of CT** (Hamden): cardiology with vein center and vascular lab; Dr. Marian Vulpe.
+4. **Connecticut Vascular Center PC** (North Haven): outpatient angio suite; shares a phone with Hartford HealthCare pages, so it may be HHC-employed (→ C). Verify.
+5. **Cardiac & Vascular Care PLLC** (Hamden): Dr. Ricardo Cordido, NPI June 2026; confirm open.
+
+Doubtful: Modern Vein Care of CT (Southbury) has almost no public footprint and may be a multi-state brand; Naugatuck Valley Surgical Center is STATUS UNCERTAIN (likely absorbed by Saint Mary's); Endoscopy Center of CT is listed by HHC as a partner practice, so verify ownership; ReFocus Waterbury (40% ReFocus) kept tier B. Left out: Yale Temple Surgical Center (hospital division).
 
 ## Handoff to main
 _Items for the main chat: new chains (name + parent company + areas), questions, decisions needed. The main chat clears them after `/sync-main`._
@@ -61,3 +70,15 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - **Vein Clinics of America:** bought by USA Vein Clinics (2022); its old CT registrations now point to USA Clinics. Suggest noting under USA Clinics Group.
 
 **Question:** a physician vascular group run by an MSO (Vascular Care Connecticut / Mangrove): tier A or C? Kept A for now.
+
+**New Haven County (2026-12-11), logged chains with sites here (tier C):** Metro Vein Centers (Hamden, Waterbury); VIP Medical Group / Vein Treatment Clinic (Hamden); USA Clinics Group (North Haven, Southbury); CVR (Waterbury). No Azura site.
+
+**More for the new chains above:**
+- **Hartford HealthCare:** North East Alliance Surgery Center, Hamden (with SCA); Wallingford Endoscopy Center (MidState JV); Connecticut Orthopaedic Surgery Center, Milford (JV with CT Orthopaedics; CSA partner); Cheshire Surgery Center. Now **2 areas**.
+- **SCA Health:** North East Alliance, Hamden. Now **2 areas**.
+- **Yale New Haven Health:** Shoreline Surgery Center and Shoreline Endoscopy Center, Guilford. Now **2 areas**.
+- **ReFocus Eye Health:** 40% of ReFocus Eye Surgery Center Waterbury (kept tier B). Now **2 areas**.
+- **Constitution Surgery Alliance (CSA):** Milford ortho ASC. Now **2 areas**.
+- **New: Trinity Health Of New England (Saint Mary's):** Naugatuck Valley Surgical Center, Waterbury (status uncertain).
+
+**Question:** ReFocus holds 40% of the Waterbury eye ASC. Minority stake by an MSO: tier B (Frontier rule) or C? Kept B.
