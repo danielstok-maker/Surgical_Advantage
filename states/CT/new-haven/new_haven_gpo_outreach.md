@@ -26,9 +26,9 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 | 10 | B | Naugatuck Valley Endoscopy Center (dba Waterbury Surgery Center) | GI / endoscopy ASC (Medicare-certified) | 1312 West Main St, Waterbury, CT 06708 | (203) 756-6422 | Diane Youd – Administrator (NPI authorized official) |
 | 11 | B | North Haven Surgery Center, LLC | Multi-specialty ASC (2 ORs, Medicare-certified) | 52 Washington Ave, Suite 1, North Haven, CT 06473 | (203) 234-7727 | Jonathan Bailey – Officer/Authorized Official (NPI) |
 | 12 | B | Guilford Surgery Center, LLC | Multi-specialty ASC (3 ORs, Medicare-certified) | 246 Goose Ln, Suite 203, Guilford, CT 06437 | (203) 453-0416 | Lori Woodworth – CEO (NPI authorized official) |
-| 13 | B | Connecticut Eye Surgery Center South, LLC | Ophthalmic ASC (3 ORs, Medicare-certified) | 60 Wellington Rd, Milford, CT 06461 | (203) 878-2010 | Dr. Jeffrey Snodgrass – President (NPI authorized official). Dr. James R. Pinke listed at the site. |
-| 14 | B | ReFocus Eye Surgery Center – Waterbury | Ophthalmic ASC (3 ORs, Medicare-certified) – MSO-partnered | 87 Grandview Ave, Waterbury, CT 06708 | (203) 574-2020 | Dr. Dean J. Yimoyines, MD – Medical Director (NPI authorized official) |
-| 15 | B | West River Surgery, LLC | Office-based surgical suite (plastic surgery) – small | 5 Durham Rd (rear entrance), Guilford, CT 06437 | (203) 453-6635 (alt. (203) 453-7794) – both NPI | Dr. Derek Steinbacher – Director (NPI authorized official) |
+| 13 | B | ReFocus Eye Surgery Center – Waterbury | Ophthalmic ASC (3 ORs, Medicare-certified) – MSO-partnered | 87 Grandview Ave, Waterbury, CT 06708 | (203) 574-2020 | Dr. Dean J. Yimoyines, MD – Medical Director (NPI authorized official) |
+| 14 | B | West River Surgery, LLC | Office-based surgical suite (plastic surgery) – small | 5 Durham Rd (rear entrance), Guilford, CT 06437 | (203) 453-6635 (alt. (203) 453-7794) – both NPI | Dr. Derek Steinbacher – Director (NPI authorized official) |
+| 15 | C | Connecticut Eye Surgery Center South, LLC | Ophthalmic ASC (3 ORs, Medicare-certified) | 60 Wellington Rd, Milford, CT 06461 | (203) 878-2010 | Dr. Jeffrey Snodgrass – President (NPI authorized official). Dr. James R. Pinke listed at the site. |
 | 16 | C | Metro Vein Centers – Hamden & Waterbury | Vein clinic chain (IAC-accredited) | 1952 Whitney Ave, Suite 302, Hamden, CT 06517; 1389 West Main St, Unit 120, Tower Two, Waterbury, CT 06708 | Hamden (203) 693-9380; Waterbury (475) 255-3890 | Corporate procurement (not public). CT entity 'MVC CT' NPI lists Matt Kirk, Chief Revenue Officer. |
 | 17 | C | Vein Treatment Clinic – Hamden | Vein clinic chain | 2080 Whitney Ave, Suite 250, Hamden, CT 06518 | Not found – use veintreatmentclinic.com | Dr. Martin Tyson, DO – Hamden physician; corporate procurement (VIP Medical Group) |
 | 18 | C | USA Vein Clinics – North Haven & Southbury | National OBL chain – vein | 358 Universal Dr N, North Haven, CT 06473; 775 Main St S, Unit 220/230, Southbury, CT 06488 | North Haven (475) 273-8784 (toll-free (888) 768-3467); Southbury (203) 405-7148 – directory listings, verify | Corporate supply chain (USA Clinics Group) |
@@ -47,7 +47,7 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 20 Commerce Park, Milford, CT 06460
 - **Phone:** (203) 882-8346
-- **Website:** milfordvascular.com (not confirmed – site not reached)
+- **Website:** milfordvascular.com
 - **Contact:** Dr. David Esposito, MD – co-founder, vascular surgeon; Dr. Paul S. Davis, MD – co-founder, interventional radiologist (founded 2006). Ashley Fitzgerald – Office Manager (NPI authorized official).
 - **Email:** Not public – call (203) 882-8346
 - **Specialties:** Vein ablation and varicose veins, peripheral artery disease / arterial insufficiency, minimally invasive procedures in the office-based lab
@@ -61,7 +61,7 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 435 Lewis Ave, Meriden, CT 06451 (HQ); vein centers at 863 N Main St Ext, Suite 102, Wallingford, CT 06492 and 1291 Boston Post Rd, Madison, CT 06443 (also 23 Cedar St, New Britain – Hartford County)
 - **Phone:** (203) 949-2700 (Midstate Radiology); Vein Centers LLC line (844) 868-1001 (NPI)
-- **Website:** Not confirmed
+- **Website:** midstateradiology.com/locations/
 - **Contact:** Dr. Gary J. Dee, MD – Owner (NPI authorized official for Midstate Radiology Associates, Meriden Imaging Center and Vein Centers, LLC). Dr. Wanda Kirejczyk, MD – radiologist, Madison vein center (RealSelf).
 - **Email:** Not public – call (203) 949-2700
 - **Specialties:** Vascular & interventional radiology, varicose vein / venous reflux treatment (since 2004), imaging
@@ -75,7 +75,7 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 2200 Whitney Ave, Suite 180, Hamden, CT 06518 (other offices reported in East Haven, North Haven, West Haven, Wallingford – verify)
 - **Phone:** (203) 407-2500 (NPI); vein center (203) 868-0953 (directory – verify)
-- **Website:** Not confirmed
+- **Website:** heartcareassoc.com
 - **Contact:** Dr. Marian Vulpe, MD – Partner (NPI authorized official). Vein physicians listed: Dr. Vasant Khachane, MD; Dr. Ricardo Cordido, MD (may have left – see Cardiac & Vascular Care).
 - **Email:** Not public – call (203) 407-2500
 - **Specialties:** Cardiology, PAD evaluation, in-office vein treatment, venous ulcer / wound care, vascular ultrasound
@@ -89,7 +89,7 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 2880 Old Dixwell Ave, Suite 202, Hamden, CT 06518
 - **Phone:** (203) 773-9000 (NPI)
-- **Website:** Not found
+- **Website:** cardiacvascularcare.com
 - **Contact:** Dr. Ricardo Cordido, MD – Owner (NPI authorized official)
 - **Email:** Not public – call (203) 773-9000
 - **Specialties:** Cardiovascular disease; vein care likely (owner certified in non-surgical leg-vein treatment since 2007)
@@ -103,7 +103,7 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 280 State St, Suite 1, North Haven, CT 06473
 - **Phone:** (203) 288-2886
-- **Website:** Not found
+- **Website:** ctvascularcenter.com
 - **Contact:** Robin Mason – Billing Manager (NPI authorized official). Surgeons listed in directories: Dr. Patrick Thompson, Dr. Brian Coyle, Dr. Antoine Ferneini, Dr. James Gallagher (some now on Hartford HealthCare pages).
 - **Email:** Not public – call (203) 288-2886
 - **Specialties:** Vascular and general surgery, PAD, varicose veins / venous insufficiency, aortic and carotid disease; outpatient angio suite
@@ -117,11 +117,11 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 800 Main St S, Suite 110, Southbury, CT 06488
 - **Phone:** (203) 723-3505 (NPI)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Ka Cheung – Managing Director (NPI authorized official)
 - **Email:** Not public – call (203) 723-3505
 - **Specialties:** Vein treatment (per name and NPI vascular-surgery classification)
-- **Notes:** NPI created 2025-08. A related NPI 'Modern Vein Providers, PLLC' (IR, Dr. Jiyong Ahn) is at 903 Hartford Tpke, Waterford (New London County). May be part of a multi-state 'Modern Vein Care' brand – verify ownership; if a chain, move to C. Suite shared with an aesthetics business in one listing. Thin public footprint – verify it is operating.
+- **Notes:** NPI created 2025-08. A related NPI 'Modern Vein Providers, PLLC' (IR, Dr. Jiyong Ahn) is at 903 Hartford Tpke, Waterford (New London County). May be part of a multi-state 'Modern Vein Care' brand – verify ownership; if a chain, move to C. Suite shared with an aesthetics business in one listing. Thin public footprint – verify it is operating. A Southbury town news item and the Chamber of Commerce list a grand opening of Modern Vein Care of CT at 800 Main St S, tied to Dr. Prashanth Atluri; Chamber phone (860) 306-7932. That points to a new local practice rather than USA Clinics (still phone-check).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1073491569; related 1346010527); npiscan.com/npi/1073491569
 
 ---
@@ -131,7 +131,7 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Tier:** B – Independent ASC
 - **Address:** 84 N Main St, Building 2, Branford, CT 06405
 - **Phone:** (203) 483-2024
-- **Website:** Not confirmed
+- **Website:** ct-ortho.com/find-a-location/hamden-2408-whitney-avenue/
 - **Contact:** Susan Bader – CEO (NPI authorized official, practice and ASC)
 - **Email:** Not public – call (203) 483-2024
 - **Specialties:** Orthopedics, sports medicine, hand, spine
@@ -145,7 +145,7 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Tier:** B – Independent ASC
 - **Address:** 2200 Whitney Ave, Suite 380, Hamden, CT 06518; 1591 Boston Post Rd, Guilford, CT 06437
 - **Phone:** (203) 281-3636
-- **Website:** endocenterct.com (not reached)
+- **Website:** endocenterct.com
 - **Contact:** Dr. Dean Chang, MD – Medical Director (NPI). Michael Koff – Executive Director (anesthesia entity NPI).
 - **Email:** Not public – call (203) 281-3636
 - **Specialties:** Colonoscopy, upper endoscopy
@@ -159,7 +159,7 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Tier:** B – Independent ASC
 - **Address:** 687 Main St, Branford, CT 06405 (alt. listings 229 Montowese St / 1224 Main St – verify)
 - **Phone:** (203) 481-0315
-- **Website:** Not found
+- **Website:** ddaofct.com
 - **Contact:** Dr. Christopher Illick – Partner (NPI authorized official). Physicians listed: Dr. Kenneth Barshop, Dr. Michael Dorfman.
 - **Email:** Not public – call (203) 481-0315
 - **Specialties:** Colonoscopy, endoscopy
@@ -173,12 +173,13 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Tier:** B – Independent ASC
 - **Address:** 1312 West Main St, Waterbury, CT 06708
 - **Phone:** (203) 756-6422
-- **Website:** Not found
+- **Website:** waterburyasc.com
 - **Contact:** Diane Youd – Administrator (NPI authorized official)
 - **Email:** Not public – call (203) 756-6422
 - **Specialties:** Colonoscopy, upper endoscopy, polypectomy
-- **Notes:** Linked to Naugatuck Valley Gastroenterology Consultants (Drs. Leventhal, Schore, Rockoff); some physicians also listed at 166 Waterbury Rd, Prospect. Physician-owned per available info – verify. DPH licenses it as Waterbury Surgery Center, LLC, 1312 W Main St Ste 101: 3 ORs, 2 procedure rooms (2022) – more than endoscopy only; ask about specialty mix.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1043283906); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001040); newchoicehealth.com/f/1043283906/naugatuck-valley-endoscopy-group; portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022)
+- **Chain:** UConn Health
+- **Notes:** Linked to Naugatuck Valley Gastroenterology Consultants (Drs. Leventhal, Schore, Rockoff); some physicians also listed at 166 Waterbury Rd, Prospect. Physician-owned per available info – verify. DPH licenses it as Waterbury Surgery Center, LLC, 1312 W Main St Ste 101: 3 ORs, 2 procedure rooms (2022) – more than endoscopy only; ask about specialty mix. Center's own website (About page, 2026-12) says it is physician-owned and 'also owned by UConn Health'. UConn Health's share is not public: kept tier B, but if UConn holds a majority → C.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1043283906); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001040); newchoicehealth.com/f/1043283906/naugatuck-valley-endoscopy-group; portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022); waterburyasc.com/about/
 
 ---
 
@@ -187,7 +188,7 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Tier:** B – Independent ASC
 - **Address:** 52 Washington Ave, Suite 1, North Haven, CT 06473
 - **Phone:** (203) 234-7727
-- **Website:** Not found
+- **Website:** northhavensurgeryctr.com
 - **Contact:** Jonathan Bailey – Officer/Authorized Official (NPI)
 - **Email:** Not public – call (203) 234-7727
 - **Specialties:** Pain management, ENT, OB/GYN, plastic, hand surgery
@@ -201,7 +202,7 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Tier:** B – Independent ASC
 - **Address:** 246 Goose Ln, Suite 203, Guilford, CT 06437
 - **Phone:** (203) 453-0416
-- **Website:** Not found
+- **Website:** guilfordsc.com
 - **Contact:** Lori Woodworth – CEO (NPI authorized official)
 - **Email:** Not public – call (203) 453-0416
 - **Specialties:** Not confirmed (WebMD: 18 physicians in 11 specialties)
@@ -210,21 +211,7 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 
 ---
 
-### 13. Connecticut Eye Surgery Center South, LLC
-
-- **Tier:** B – Independent ASC
-- **Address:** 60 Wellington Rd, Milford, CT 06461
-- **Phone:** (203) 878-2010
-- **Website:** Not found
-- **Contact:** Dr. Jeffrey Snodgrass – President (NPI authorized official). Dr. James R. Pinke listed at the site.
-- **Email:** Not public – call (203) 878-2010
-- **Specialties:** Cataract and ophthalmic surgery
-- **Notes:** 2006 state filing: 100% owned by 13 physicians. Check for any later sale (CT ophthalmology has PE-backed buyers, e.g. ReFocus). DPH-licensed OSF: 2 ORs, 1 procedure room (2022).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1689693970); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001031); portal.ct.gov/-/media/ohs/ohca/condeterminations/0630687dtrpdf.pdf; portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022)
-
----
-
-### 14. ReFocus Eye Surgery Center – Waterbury
+### 13. ReFocus Eye Surgery Center – Waterbury
 
 - **Tier:** B – Independent ASC
 - **Address:** 87 Grandview Ave, Waterbury, CT 06708
@@ -239,17 +226,32 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 
 ---
 
-### 15. West River Surgery, LLC
+### 14. West River Surgery, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 5 Durham Rd (rear entrance), Guilford, CT 06437
 - **Phone:** (203) 453-6635 (alt. (203) 453-7794) – both NPI
-- **Website:** Not confirmed
+- **Website:** westriversurgery.org
 - **Contact:** Dr. Derek Steinbacher – Director (NPI authorized official)
 - **Email:** Not public – call office
 - **Specialties:** Plastic and craniofacial surgery
 - **Notes:** NPI registered as an ambulatory surgical center (2022). Weak fit (small plastic-surgery suite, not Medicare ASC list) – low priority; included because it is an independent surgical facility. DPH-licensed outpatient surgical facility (5 Durham Rd, Suite 1-8) – a licensed ASC, not just an office suite.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1518692433); portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022)
+
+---
+
+### 15. Connecticut Eye Surgery Center South, LLC
+
+- **Tier:** C – Chain / corporate (pitch corporate)
+- **Address:** 60 Wellington Rd, Milford, CT 06461
+- **Phone:** (203) 878-2010
+- **Website:** connecticuteyesurgerycenter.com/location/connecticut-eye-surgerycentersouth/
+- **Contact:** Dr. Jeffrey Snodgrass – President (NPI authorized official). Dr. James R. Pinke listed at the site.
+- **Email:** Not public – call (203) 878-2010
+- **Specialties:** Cataract and ophthalmic surgery
+- **Chain:** AmSurg
+- **Notes:** 2006 state filing: 100% owned by 13 physicians. Check for any later sale (CT ophthalmology has PE-backed buyers, e.g. ReFocus). DPH-licensed OSF: 2 ORs, 1 procedure room (2022). CHANGED B→C (website backfill 2026-12-11): amsurg.com lists it as an AMSURG location, so the 2006 all-physician ownership has changed. Its own site is on the AmSurg template.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1689693970); data.cms.gov ASC Quality Measures – Facility (CCN 07C0001031); portal.ct.gov/-/media/ohs/ohca/condeterminations/0630687dtrpdf.pdf; portal.ct.gov/ohs – 2022 Facilities & Services Inventory, Table 6 Licensed Outpatient Surgical Facilities (DPH e-licensure data, Dec 2022); amsurg.com/location/connecticut-eye-surgery-center-south/
 
 ---
 
@@ -288,7 +290,7 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 358 Universal Dr N, North Haven, CT 06473; 775 Main St S, Unit 220/230, Southbury, CT 06488
 - **Phone:** North Haven (475) 273-8784 (toll-free (888) 768-3467); Southbury (203) 405-7148 – directory listings, verify
-- **Website:** usaveinclinics.com
+- **Website:** usaveinclinics.com/company/locations/connecticut/office/north-haven/
 - **Contact:** Corporate supply chain (USA Clinics Group)
 - **Email:** Not public – use website scheduling
 - **Specialties:** Non-surgical vein treatment
@@ -318,7 +320,7 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2080 Whitney Ave, Suite 100, Hamden, CT 06518
 - **Phone:** (833) 271-4254 (NPI; alt. (833) 271-4252, (203) 987-3303)
-- **Website:** Not confirmed
+- **Website:** neasurgery.com
 - **Contact:** Daniel Coraluzzi – Chief Administrative Officer (NPI authorized official)
 - **Email:** Not public – call
 - **Specialties:** Orthopedics, spine, total joints, podiatry, pain, ophthalmology, plastics, GI
@@ -333,7 +335,7 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 863 N Main St Ext, Suite 300, Wallingford, CT 06492
 - **Phone:** (714) 766-5882 (NPI – out-of-state number, likely billing/management; get local line from HHC)
-- **Website:** Not confirmed
+- **Website:** hartfordhealthcare.org/services/digestive-health-institute/locations/location-detail?id=a1P5b00000a2tRdEAI
 - **Contact:** Dr. Jeffrey Nestler – Medical Director (NPI authorized official)
 - **Email:** Not public
 - **Specialties:** Colonoscopy, endoscopy
@@ -363,7 +365,7 @@ Email drafts paused (2026-12-11) – list only. 25 facilities: 6 A, 9 B, 10 C. N
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 765 West Johnson Ave, Cheshire, CT 06410
 - **Phone:** (860) 378-8228 (NPI)
-- **Website:** Not confirmed
+- **Website:** hartfordhealthcare.org/locations-partners/ambulatory-centers
 - **Contact:** Kenneth Rosenquest – COO (NPI authorized official)
 - **Email:** Not public
 - **Specialties:** Gastroenterology, orthopedics, pain management

@@ -44,6 +44,7 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 115 Elm St, Suite 106, Enfield, CT 06082
 - **Phone:** (860) 741-5619
+- **Website:** None found
 - **Contact:** Dr. Vasilios D. Karabinis, MD – Owner (NPI authorized official), vascular/general surgeon
 - **Email:** Not public – call office
 - **Specialties:** Vascular and general surgery (NPI taxonomy vascular surgery)
@@ -57,11 +58,12 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 40 Dale Rd, Suite 103, Avon, CT 06001; second office 540 Hopmeadow St, Simsbury, CT 06070
 - **Phone:** (860) 272-4646 (NPI, both offices); Simsbury alt. (860) 651-3355 (Dr. Buffo NPI)
+- **Website:** None found
 - **Contact:** Dr. Ofer Sagiv, MD – Owner / President (NPI authorized official), cardiologist; Dr. Gerard C. Buffo, MD, FACR – radiologist (VIR taxonomy) at Simsbury office
 - **Email:** Not public – call office
 - **Specialties:** Cardiology; Dr. Gerard Buffo (vascular & interventional radiology taxonomy) practises at the Simsbury office
-- **Notes:** LOW CONFIDENCE tier A: listed only because it is an independent cardiology group that also has a vascular/IR physician. No source shows peripheral or vein procedures in the office – ask. Same building as Metro Vein Centers Avon (Ste 201) but no link found. NPI for Avon Cardiology updated Oct 2026 (active); Avon Medical Wellness record from 2016. Other independent cardiology groups found in NPI (Hartford County Cardiology – Glastonbury, Hartford Heart PC – East Hartford, Connecticut Heart Physicians – Windsor, Cardiology Consultations – West Hartford, Bristol Cardiovascular Associates) showed no office cath lab and were not listed.
-- **Sources:** npiregistry.cms.hhs.gov (Avon Cardiology LLC NPI 1821995978; Avon Medical Wellness Center LLC NPI 1134509615; Dr. Buffo NPI 1427016849); pricemedic.com/provider/gerard-c-buffo-mdf-utci (links Buffo to Avon Medical Wellness Center); vitals.com (Dr. Ofer Sagiv, cardiovascular disease, Avon)
+- **Notes:** LOW CONFIDENCE tier A: listed only because it is an independent cardiology group that also has a vascular/IR physician. No source shows peripheral or vein procedures in the office – ask. Same building as Metro Vein Centers Avon (Ste 201) but no link found. NPI for Avon Cardiology updated Oct 2026 (active); Avon Medical Wellness record from 2016. Other independent cardiology groups found in NPI (Hartford County Cardiology – Glastonbury, Hartford Heart PC – East Hartford, Connecticut Heart Physicians – Windsor, Cardiology Consultations – West Hartford, Bristol Cardiovascular Associates) showed no office cath lab and were not listed. Verify (2026-12): Dr. Ofer Sagiv is now listed at Trinity Health Of New England Hoffman Heart & Vascular Institute, Canton (trinityhealthofne.org), and a Tebra profile ties Avon Medical Wellness Center LLC to the US Virgin Islands. May be hospital-employed now (→ C).
+- **Sources:** npiregistry.cms.hhs.gov (Avon Cardiology LLC NPI 1821995978; Avon Medical Wellness Center LLC NPI 1134509615; Dr. Buffo NPI 1427016849); pricemedic.com/provider/gerard-c-buffo-mdf-utci (links Buffo to Avon Medical Wellness Center); vitals.com (Dr. Ofer Sagiv, cardiovascular disease, Avon); trinityhealthofne.org (Dr. Ofer Sagiv, Hoffman Heart & Vascular Institute – Canton)
 
 ---
 
@@ -70,6 +72,7 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** B – Independent ASC
 - **Address:** 129 Woodland St, Hartford, CT 06105
 - **Phone:** (860) 714-3939
+- **Website:** trinityhealthofne.org/location/lighthouse-surgery-center-1
 - **Contact:** Dr. Michael Joyce – President/CEO (NPI authorized official), Lighthouse Surgery Holdings
 - **Email:** Not public – call center
 - **Specialties:** Orthopedics, spine, pain management (6 ORs, 1 procedure room per OHS Table 6)
@@ -84,6 +87,7 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** B – Independent ASC
 - **Address:** 55 South Rd, Suite 100, Farmington, CT 06032
 - **Phone:** (860) 247-5555
+- **Website:** ctsurgerycenter.com
 - **Contact:** Anna Gengel – Chief Administrative Officer (NPI authorized official)
 - **Email:** Not public – call center
 - **Specialties:** Multi-specialty (3 ORs, 3 procedure rooms per OHS Table 6)
@@ -97,6 +101,7 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** B – Independent ASC
 - **Address:** 150 Enterprise Dr, Rocky Hill, CT 06067
 - **Phone:** (860) 529-0295
+- **Website:** csasurgery.com/partnered-centers/orthopedic-associates-surgery-center/
 - **Contact:** Kenneth Rosenquest – COO (NPI authorized official; same official on several CSA/HHC centers)
 - **Email:** Not public – call center
 - **Specialties:** Orthopedics incl. total joints (5 ORs, 1 procedure room per OHS Table 6)
@@ -111,11 +116,12 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** B – Independent ASC
 - **Address:** 178 Hartford Rd, Manchester, CT 06040
 - **Phone:** (860) 649-9973
+- **Website:** sightmd.com/sightmd-ct/locations/profile/manchester
 - **Contact:** Andrew Castaldi – Chief Compliance Officer (NPI authorized official)
 - **Email:** Not public – call center
 - **Specialties:** Cataract / refractive eye surgery
 - **Chain:** SightMD (affiliation likely – verify)
-- **Notes:** SightMD (NY-based ophthalmology group) practices at the same address (Dr. Richard Fichman, Dr. Steve Tu listed) – likely SightMD-affiliated; a CT OHS filing covers a transfer of ownership of the LLC (buyer not shown in snippet). If SightMD/its investors own the ASC, move to tier C. DPH licence 000163, active to 06/30/2027.
+- **Notes:** SightMD (NY-based ophthalmology group) practices at the same address (Dr. Richard Fichman, Dr. Steve Tu listed) – likely SightMD-affiliated; a CT OHS filing covers a transfer of ownership of the LLC (buyer not shown in snippet). If SightMD/its investors own the ASC, move to tier C. DPH licence 000163, active to 06/30/2027. SightMD's site says SightMD Connecticut was formed by merging Fichman Eye Center with Laser & Vision Surgery Center, which confirms the SightMD link.
 - **Sources:** elicense.ct.gov roster – Ambulatory Surgical Center (licence 000163); portal.ct.gov OHS 2022 inventory Table 6; npiregistry.cms.hhs.gov (NPI 1528274719); dphconwebportal.ct.gov/Report/CONAttachment_Download?aid=3385 (transfer-of-ownership filing; search snippet); sightmd.com/locations/manchester (search snippet)
 
 ---
@@ -140,6 +146,7 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** B – Independent ASC
 - **Address:** 440 New Britain Ave, Suite 1, Plainville, CT 06062
 - **Phone:** (860) 793-8500
+- **Website:** hartfordhealthcare.org/services/swallowing-reflux-stomach-and-esophageal-disorders/locations/locations-detail?id=a1P5b00000a2tRvEAI
 - **Contact:** Meaghan Watson – Administrator (NPI authorized official, 2020)
 - **Email:** Not public – call center
 - **Specialties:** Endoscopy (3 procedure rooms per OHS Table 6)
@@ -154,7 +161,7 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 505 Willard Ave, Building 1, Newington, CT 06111 (Access Center; moved from Hartford ~2017). Vein care seen in Glastonbury (289 Western Blvd), Wethersfield (1210/1260 Silas Deane Hwy) and New Britain (1 Lake St) – verify
 - **Phone:** (860) 665-7070 (Access Center, per Starling news page – verify); Starling main (860) 258-3470
-- **Website:** starlingphysicians.com/accesscenter (not reached from this session)
+- **Website:** starlingphysicians.com
 - **Contact:** Administrator (not public). Jeffrey Lebenger – CEO (NPI authorized official on Starling records, 2024); Dr. Jarrod Post named CEO in a Hartford Business Journal headline (verify who is current). Vein Center: Dr. Robert Napoletano (introduced the center, 2016) and Dr. Mathur (office-based vein procedures) – verify
 - **Email:** Not public – call (860) 258-3470
 - **Specialties:** Dialysis access: fistula/graft creation and maintenance, fistulagram, angioplasty, thrombectomy (per Starling news pages); office-based varicose vein procedures (Vein Center, launched 2016)
@@ -169,6 +176,7 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 31 Seymour St, Suite 300, Hartford, CT 06102
 - **Phone:** (605) 953-5008 (NPI – looks like an out-of-state billing line; get the local number)
+- **Website:** hartfordhospital.org/locations/hartford-healthcare-surgery-centers/hartford-surgery-center
 - **Contact:** Cheryl Parent – Administrator (NPI authorized official; also on Glastonbury Surgery Center)
 - **Email:** Not public – call center
 - **Specialties:** Orthopedics and multi-specialty (4 ORs, 1 procedure room); Joint Commission advanced certification reported
@@ -183,6 +191,7 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 195 Eastern Blvd, Suite 200, Glastonbury, CT 06033
 - **Phone:** (860) 633-0003
+- **Website:** hartfordhospital.org/locations/hartford-healthcare-surgery-centers/glastonbury-surgery-center
 - **Contact:** Cheryl Parent – Administrator (NPI authorized official)
 - **Email:** Not public – call center
 - **Specialties:** Neurosurgery, orthopedics, pain management, podiatry (3 ORs)
@@ -212,6 +221,7 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 10 Jolley Dr, Suite 101, Bloomfield, CT 06002 (DPH licence address; NPI still lists 4 Northwestern Dr)
 - **Phone:** (860) 242-0079 (NPI)
+- **Website:** hartfordhealthcare.org/services/digestive-health-institute/locations/location-detail?id=a1P5b00000a2tRnEAI
 - **Contact:** Dr. Joseph Cappa – Medical Director (NPI authorized official)
 - **Email:** Not public – call center
 - **Specialties:** Endoscopy (3 procedure rooms per OHS Table 6)
@@ -226,6 +236,7 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 300 Western Blvd, Suite B, Glastonbury, CT 06033 (some listings say Suite A)
 - **Phone:** (714) 843-5997 (NPI – out-of-state line, likely billing; get the local number)
+- **Website:** hartfordhealthcare.org/services/digestive-health-institute/locations/location-detail?id=a1P5b00000a2tS5EAI
 - **Contact:** Dr. Jeffrey Nestler – Medical Director (NPI authorized official; also President of Connecticut GI PLLC)
 - **Email:** Not public – call center
 - **Specialties:** Endoscopy
@@ -240,6 +251,7 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 580 Cottage Grove Rd, Suite 211, Bloomfield, CT 06002
 - **Phone:** (914) 556-6266 (NPI – same SCA regional line as Summer Street ASC, Stamford; get the local number)
+- **Website:** bloomfieldasc.com
 - **Contact:** Carissa Beaulieu – Administrator (NPI authorized official)
 - **Email:** Not public – call center
 - **Specialties:** Eye and foot surgery growth planned; 2 ORs, 1 procedure room
@@ -254,6 +266,7 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 4 Northwestern Dr, Suite 400, Bloomfield, CT 06002
 - **Phone:** (608) 243-2020 (NPI – corporate line; get the local number)
+- **Website:** bloomfieldeye.com
 - **Contact:** Jeffrey Snodgrass – President (NPI authorized official; AmSurg officer also on Wilton Surgery Center and Diagnostic Endoscopy, Fairfield list)
 - **Email:** Not public – call center
 - **Specialties:** Cataract and other eye surgery (1 OR, 1 procedure room)
@@ -268,6 +281,7 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 360 Bloomfield Ave, Suite 204, Windsor, CT 06095
 - **Phone:** (561) 330-3381 (NPI – billing manager line; get the local number)
+- **Website:** trinityhealthofne.org/location/saint-francis-gi-endoscopy-llc-windsor
 - **Contact:** Ellen Kelting – Billing Manager (NPI authorized official); Administrator (not public)
 - **Email:** Not public – call center
 - **Specialties:** Endoscopy (3 procedure rooms)
@@ -282,6 +296,7 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 148 Hazard Ave, Suite 200, Enfield, CT 06082
 - **Phone:** (860) 714-7025
+- **Website:** trinityhealthofne.org/location/enfield-surgery-center-1
 - **Contact:** Deborah Bitsoli – President (NPI authorized official; also President of Trinity Health Of New England Provider Network)
 - **Email:** Not public – call center
 - **Specialties:** Multi-specialty (replaced Johnson Surgery Center at the same campus)
@@ -296,7 +311,7 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 399 Farmington Ave, Farmington, CT 06032 (IR physicians' NPI address; Farmington Imaging Center LLC is Ste 130 – verify clinic suite). Group billing address 80 Seymour St, Hartford
 - **Phone:** (860) 289-3375 (group line, NPI)
-- **Website:** jeffersonradiology.com (not reached from this session)
+- **Website:** jeffersonradiology.com/locations/farmington/
 - **Contact:** IR physicians named: Dr. Grant Yanagi (UFE), Dr. Dennis Martin (venous interventions). Blake Graves – Sr VP Revenue Cycle (NPI authorized official). Procurement via Radiology Partners.
 - **Email:** Not public – call group line
 - **Specialties:** Uterine fibroid and ovarian vein embolization (done in the Farmington outpatient clinic under moderate sedation), venous interventions, arterial work

@@ -7,7 +7,7 @@ Owned by the **CT state chat**. Only that chat edits this folder (helpers write 
 | Area | Folder | Status | Notes |
 |---|---|---|---|
 | Fairfield County | `fairfield` | Done | 32: 7 A, 7 B, 18 C (2026-12-11). Prospect list only. |
-| New Haven County | `new-haven` | Done | 25: 6 A, 9 B, 10 C (2026-12-11). Prospect list only. |
+| New Haven County | `new-haven` | Done | 25: 6 A, 8 B, 11 C (2026-12-11; CT Eye Surgery Center South B→C in websites backfill). Prospect list only. |
 | Hartford County | `hartford` | Done | 22: 2 A, 6 B, 14 C (2026-12-11). Prospect list only. Thin for tier A. |
 | Middlesex County | `middlesex` | Done | 5: 0 A, 1 B, 4 C (2026-12-11). No independent vascular/IR/cardiology lab based here. |
 | New London County | `new-london` | Done | 7: 1 A, 1 B, 5 C (2026-12-11). Thin: every licensed ASC is chain/hospital/PE owned. |
@@ -17,7 +17,7 @@ Owned by the **CT state chat**. Only that chat edits this folder (helpers write 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search CT <folder>`.
 
-First three CT areas done (79 facilities: 15 A, 22 B, 42 C). All 7 CT areas done (2026-12-11): 95 facilities, 17 A, 25 B, 53 C. No further CT areas planned.
+First three CT areas done (79 facilities: 15 A, 22 B, 42 C). All 7 CT areas done (2026-12-11): 95 facilities, 17 A, 24 B, 54 C (after the websites backfill). No further CT areas planned.
 
 ## Where to look
 - NPI registry API (npiregistry.cms.hhs.gov) and data.cms.gov (CMS ASC list): reachable.
@@ -158,3 +158,8 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - **GI Alliance / Connecticut GI:** office GI practices in Torrington, Vernon and Willimantic (no ASC except as listed).
 
 **Directory clean-up (2026-12-11):** AAAHC, QuadA and IAC citations removed from all 7 CT areas' prospects.json (48 facility rows edited across Fairfield, New Haven, Hartford, New London and Middlesex; Litchfield and Tolland/Windham helpers applied the rule themselves). Accreditation facts that came only from those directories were deleted; facilities where a note was cut carry "[accreditation detail removed]". No facility depended on them alone: every row is still backed by CMS, CT eLicense/OHS, NPI or other public sources. Accreditation claims from a practice's own website (e.g. Metro Vein's IAC vein-center badge) and a third-party blurb for Milford Vascular were kept and marked as such. All files rebuilt.
+
+**Websites backfill (2026-12-11):** every row in all 7 CT areas now has a `website`; all 7 areas rebuild cleanly. 53 empty rows filled (Fairfield 32, Hartford 15, Litchfield 2, Middlesex 4), plus 25 values that broke the rules were replaced: New Haven 18 ("Not confirmed"/"Not found"), New London 5 (notes in the field, one WebMD mention), Hartford 2 ("not reached" notes). 11 rows are "None found". Chain and hospital rows use the location page where there is one.
+- **Changed tier:** New Haven, Connecticut Eye Surgery Center South (Milford), **B → C**, chain AmSurg: amsurg.com lists it as an AMSURG location.
+- **Flagged, tier unchanged:** Waterbury Surgery Center (New Haven, B): its own site says "also owned by UConn Health". The share is not public, so `chain` is set to UConn Health; → C if UConn holds a majority. Orthopaedic & Neurosurgery Center of Greenwich (Fairfield, C): the LLC was dissolved in 2018 (CT registry via OpenCorporates), and the ASC there is Greenwich Hospital's Helmsley center, so I suggest dropping the row. Avon Cardiology (Hartford, A): Dr. Sagiv is now listed at Trinity Health's Hoffman Heart & Vascular Institute (Canton), so he may be hospital-employed (→ C). K&H Medical CT, Cromwell (Middlesex): no Cromwell office on USA Vein Clinics' CT pages, so it may be closed.
+- **Chain notes:** OCLI's site lists New Vision Cataract Center (Norwalk) as an OCLI surgery center; `chain` is set to Spectrum Vision Partners / OCLI (chains.md said "maybe"). Norwalk Surgery Center's own site calls it a Norwalk Hospital (now Northwell) and physician JV. SightMD's site confirms Laser & Vision Surgery Center (Manchester) merged into SightMD Connecticut. Modern Vein Care of CT (Southbury) looks like a new local practice (Dr. Prashanth Atluri; Chamber phone (860) 306-7932), not USA Clinics, though it still needs a phone check.

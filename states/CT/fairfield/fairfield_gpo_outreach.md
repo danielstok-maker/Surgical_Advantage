@@ -54,6 +54,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 495 Hawley Ln, Ste 2A, Stratford, CT 06614 (Fairfield County office; verify). Admin/mailing: 6 Research Dr, Ste 105, Shelton, CT 06484
 - **Phone:** (844) 482-7285 (NPI central line); admin (203) 210-6340 (NPI mailing)
+- **Website:** thevascularexperts.com/locations/
 - **Contact:** Dr. Marsel Huribal – Partner (NPI authorized official)
 - **Email:** Not public – call central line
 - **Specialties:** Vein ablation, PAD, DVT, dialysis access (per directory listings)
@@ -67,6 +68,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 91 East Ave, Suite 1, Norwalk, CT 06851
 - **Phone:** (203) 855-9806
+- **Website:** None found
 - **Contact:** Dr. Chung K. Shin, MD – Managing officer, Vascular Surgeon
 - **Email:** Not public – call office
 - **Specialties:** Vascular surgery – vein and arterial
@@ -80,11 +82,12 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 330 Boston Post Rd, Suite 240, Darien, CT 06820; also 999 Summer St, Ste 100, Stamford and 871 Ethan Allen Hwy, Ste 101, Ridgefield (verify)
 - **Phone:** (203) 548-7858
+- **Website:** thevascularcaregroup.com/about-us/locations/darien-connecticut/
 - **Contact:** Dr. Paul J. Gagne, MD – Founder / lead physician; also Chief of Clinical Operations & Research, Mangrove Management Partners
 - **Email:** Not public – call office
 - **Specialties:** Office-based vascular procedures, vein, DVT (clinical trials site)
 - **Chain:** The Vascular Care Group / Mangrove Management Partners (vascular MSO; CT, MA, ME)
-- **Notes:** Opened 2021 as an in-office vascular facility. Part of The Vascular Care Group (calls itself the largest independent group of vascular specialists in the US), managed by Mangrove Management Partners (Wells Fargo-led Series B). Kept tier A as physician group with a management partner – state chat may prefer C; worth one pitch to Mangrove covering all TVCG sites. Dr. Benjamin Chandler (NPI 1538051636, 871 Ethan Allen Hwy Ste 102, Ridgefield, (203) 309-6283) appears to practice at the Ridgefield site – verify.
+- **Notes:** Opened 2021 as an in-office vascular facility. Part of The Vascular Care Group (calls itself the largest independent group of vascular specialists in the US), managed by Mangrove Management Partners (Wells Fargo-led Series B). Kept tier A as physician group with a management partner – state chat may prefer C; worth one pitch to Mangrove covering all TVCG sites. Dr. Benjamin Chandler (NPI 1538051636, 871 Ethan Allen Hwy Ste 102, Ridgefield, (203) 309-6283) appears to practice at the Ridgefield site – verify. Website is The Vascular Care Group's Darien page (same address and phone).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1649943424); businesswire.com/news/home/20210920005107/en; businesswire.com/news/home/20240125875620/en; businesswire.com/news/home/20251110730503/en; pressreader.com Greenwich Time 2021-10-10; doctor.webmd.com (Vascular Care Connecticut, Ridgefield)
 
 ---
@@ -94,6 +97,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 33 Church Hill Rd, Newtown, CT 06470 (main office)
 - **Phone:** (203) 426-1818 (NPI); alt. (203) 426-5554 (directories)
+- **Website:** veininstitute.com/newtown/
 - **Contact:** Dr. Alireza (Alex) Afshar, MD – Founder, President & Owner
 - **Email:** Not public – call office
 - **Specialties:** Vein ablation, sclerotherapy, varicose veins
@@ -107,6 +111,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 35 Danbury Rd, Suite 9, Wilton, CT 06897; 2nd site 309 Stillson Rd, Fl 2, Fairfield, CT 06825
 - **Phone:** (203) 529-5521 (NPI); alt. (203) 762-6365 (NPI mailing)
+- **Website:** centerforvaricoseveins.com
 - **Contact:** Dr. Vinay Madan, MD, DABVLM – Founder & Medical Director, Vascular & Interventional Radiologist
 - **Email:** Not public – call office
 - **Specialties:** Varicose/spider veins, venous insufficiency (ablation, sclerotherapy)
@@ -120,6 +125,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 100 Beard Sawmill Rd, Suite 250, Shelton, CT 06484; 2nd office 501 Kings Hwy E, Ste 112, Fairfield, CT 06825
 - **Phone:** (203) 922-7870 (Shelton); (203) 382-1900 (Fairfield)
+- **Website:** ctvascular.com
 - **Contact:** Dr. Seth B. Blattman, MD – President, Vascular Surgeon
 - **Email:** Not public – call office
 - **Specialties:** PAD, atherosclerosis, vascular surgery
@@ -133,6 +139,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 159 Danbury Rd, Unit 105, Ridgefield, CT 06877
 - **Phone:** (203) 291-5335 (NPI)
+- **Website:** None found
 - **Contact:** Brittny Howell – Medical Director (NPI authorized official; role/credential unconfirmed)
 - **Email:** Not public – call office
 - **Specialties:** Vascular surgery (NPI taxonomy)
@@ -146,6 +153,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** B – Independent ASC
 - **Address:** 200 First Stamford Pl, Stamford, CT 06902
 - **Phone:** (203) 252-5400
+- **Website:** stamfordasc.com
 - **Contact:** Edward Staunton – Executive Director (NPI); Dr. James Cunningham – Medical Director (older press)
 - **Email:** Not public – call center
 - **Specialties:** Orthopaedics, spine, neurosurgery
@@ -159,6 +167,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** B – Independent ASC
 - **Address:** 305 Black Rock Tpke, Fairfield, CT 06825
 - **Phone:** (203) 337-2660 (alt. (203) 337-2600 Orthopaedic Specialty Group)
+- **Website:** osgpc.com/fairfield-surgery-center/
 - **Contact:** Kenneth Rosenquest – COO (NPI authorized official)
 - **Email:** Not public – call center
 - **Specialties:** Sports medicine, joint, hand, foot & ankle
@@ -173,6 +182,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** B – Independent ASC
 - **Address:** 425 Post Rd, Fairfield, CT 06824
 - **Phone:** (203) 292-0000 (alt. (203) 292-9000 Gastroenterology Associates of Fairfield)
+- **Website:** theendoscopycenteroffairfield.com
 - **Contact:** Daniel Zavaglio – Chief Administrative Officer (NPI, updated Feb 2026)
 - **Email:** Not public – call center
 - **Specialties:** Colonoscopy, upper endoscopy
@@ -186,6 +196,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** B – Independent ASC
 - **Address:** 600 W Putnam Ave, Lower Level, Greenwich, CT 06830
 - **Phone:** (203) 900-7911
+- **Website:** coastaleyesurgeons.com/connecticut/greenwich/
 - **Contact:** Dr. Omar Shakir, MD, MBA – Owner & Founder (NPI President)
 - **Email:** Not public – call center
 - **Specialties:** Cataract and ophthalmic surgery
@@ -199,6 +210,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** B – Independent ASC
 - **Address:** 2600 Post Rd, Southport, CT 06890
 - **Phone:** (203) 980-0368 (NPI); alt. (203) 763-1446 (Sasco Healthcare / Sasco Hill listing)
+- **Website:** sascohillsurgerycenter.com
 - **Contact:** Keith Gipson – Manager (NPI authorized official)
 - **Email:** Not public – call center
 - **Specialties:** Ophthalmic surgery (verify mix)
@@ -212,10 +224,11 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** B – Independent ASC
 - **Address:** 40 Old Ridgebury Rd, Suite 201, Danbury, CT 06810
 - **Phone:** (203) 205-2840 (NPI); one listing gives an (845) number
+- **Website:** None found
 - **Contact:** Danilo D'Aprile – Administrator (NPI, 2019)
 - **Email:** Not public – call center
 - **Specialties:** Orthopaedics, spine, pain, hand, urology
-- **Notes:** MapQuest marks it closed, but CT DPH license is active and CMS still lists it – likely open; confirm by phone. Possibly tied to Somers Orthopaedic (NY group at same address). Verify before any outreach. CT DPH license 000362, ACTIVE to 12/31/2026; 2 ORs + 2 procedure rooms.
+- **Notes:** MapQuest marks it closed, but CT DPH license is active and CMS still lists it – likely open; confirm by phone. Possibly tied to Somers Orthopaedic (NY group at same address). Verify before any outreach. CT DPH license 000362, ACTIVE to 12/31/2026; 2 ORs + 2 procedure rooms. Directories cite ossurgerycenter.com, but no official page was found, so the website is left as None found.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1174708390); data.cms.gov ASC Quality Measures; carelistings.com (Orthopaedic & Specialty Surgery Center, Danbury); elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
@@ -225,6 +238,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** B – Independent ASC
 - **Address:** 2001 W Main St, Suite 155, Stamford, CT 06902
 - **Phone:** (516) 616-5500 (NPI); patient line (800) 633-8446
+- **Website:** bariatric.stopobesityforlife.com/the-practice/ambulatory-surgery-center/
 - **Contact:** Administrator (not public); Stephanie Lee – Credentialing Manager (NPI authorized official)
 - **Email:** Not public – call center
 - **Specialties:** Bariatric (sleeve, band), general surgery
@@ -239,6 +253,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1152 Kings Highway Cutoff, Ste 102/104, Fairfield, CT 06824
 - **Phone:** (203) 330-0248
+- **Website:** centers.azuravascularcare.com/ct/fairfield/azura-surgery-center-connecticut
 - **Contact:** Azura Vascular Care corporate supply chain; Gregg Miller – NPI authorized official
 - **Email:** Not public – corporate
 - **Chain:** Azura Vascular Care
@@ -252,6 +267,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1 Sasco Hill Rd, Ste 2, Fairfield, CT 06824; USA Vascular Center of CT / USA Vein Clinics of CT NPI at 2284 Summer St, Stamford, CT 06905 (status uncertain)
 - **Phone:** (203) 659-8484 (Fairfield)
+- **Website:** usaveinclinics.com/company/locations/connecticut/office/fairfield/
 - **Contact:** Corporate supply chain (USA Clinics Group, Northbrook IL)
 - **Email:** Not public – corporate
 - **Chain:** USA Clinics Group
@@ -265,6 +281,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2001 W Main St, Ste 225, Stamford, CT 06902; 55 Walls Dr, Ste 405, Fairfield, CT 06824
 - **Phone:** (203) 409-1866 (Stamford, directory); NPI (866) 607-2308
+- **Website:** metroveincenters.com/locations/connecticut/stamford
 - **Contact:** Corporate procurement; Matt Kirk – Chief Revenue Officer (NPI authorized official, MVC CT)
 - **Email:** Not public – corporate
 - **Chain:** Metro Vein Centers
@@ -278,6 +295,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1290 Summer St, Ste 2100, Stamford, CT 06905; 40 Cross St, Ste 320, Norwalk, CT 06851
 - **Phone:** (855) 830-8346 (NPI); CVR central (240) 249-8250
+- **Website:** centerforvein.com/our-clinics/locations/stamford-connecticut
 - **Contact:** Corporate supply chain (CVR, HQ Maryland)
 - **Email:** Not public – corporate
 - **Chain:** Center for Vein Restoration (CVR)
@@ -291,6 +309,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1266 E Main St, Suite 465 (Soundview Plaza), Stamford, CT 06902
 - **Phone:** Not confirmed – use website scheduling
+- **Website:** veintreatmentclinic.com/locations/connecticut/stamford/
 - **Contact:** Corporate procurement (VIP Medical Group)
 - **Email:** Not public – corporate
 - **Chain:** VIP Medical Group
@@ -304,6 +323,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1281 E Main St, Stamford, CT 06902 (CT DPH licensed address; NPI lists 1290 Summer St)
 - **Phone:** (914) 556-6266 (NPI)
+- **Website:** specialtyascct.com
 - **Contact:** Karen Vulcano – Chief Administrative Officer (NPI)
 - **Email:** Not public – corporate
 - **Specialties:** Ortho, podiatry, ENT, GI, general, pain, plastics, urology
@@ -318,6 +338,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 901 Ethan Allen Hwy, Suite 105, Ridgefield, CT 06877
 - **Phone:** (203) 743-2400
+- **Website:** surgicalcenterridgefield.com
 - **Contact:** Karen Vulcano – Chief Administrative Officer (NPI)
 - **Email:** Not public – corporate
 - **Chain:** SCA Health (Surgical Care Affiliates / Optum); Danbury Hospital (Nuvance) affiliate
@@ -331,6 +352,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 226 White St, Danbury, CT 06810
 - **Phone:** (203) 791-9557
+- **Website:** wcosc.org
 - **Contact:** Richard Searles – Member/Manager (NPI, 2014)
 - **Email:** Not public – corporate
 - **Chain:** SCA Health (Surgical Care Affiliates / Optum)
@@ -344,6 +366,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 4920 Main St, Bridgeport, CT 06606
 - **Phone:** (203) 371-2986
+- **Website:** hartfordhealthcare.org/services/digestive-health-institute/locations/location-detail?id=a1P5b00000a2tRIEAY
 - **Contact:** Charles Wallace – Administrator (NPI, 2015)
 - **Email:** Not public – corporate
 - **Chain:** SCA Health (majority via SCA-Main Street, LLC); Hartford HealthCare seeking board control (2025–26 CON)
@@ -357,6 +380,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 112 Quarry Rd, Suite 120, Trumbull, CT 06611
 - **Phone:** (203) 374-1515
+- **Website:** hartfordhealthcare.org/services/digestive-health-institute/locations/location-detail?id=a1P5b00000a2tRlEAI
 - **Contact:** Faith Kycia – Chief Administrative Officer (NPI)
 - **Email:** Not public – corporate
 - **Chain:** Hartford HealthCare (70.59%); earlier SCA management
@@ -370,6 +394,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 60 Danbury Rd, Wilton, CT 06897
 - **Phone:** (475) 257-6500
+- **Website:** csasurgery.com/partnered-centers/southwest-connecticut-surgery-center/
 - **Contact:** Kenneth Rosenquest – COO (NPI)
 - **Email:** Not public – corporate
 - **Chain:** Hartford HealthCare JV; Constitution Surgery Alliance (CSA) partnered center
@@ -383,6 +408,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 195 Danbury Rd, Wilton, CT 06897
 - **Phone:** (203) 563-9470
+- **Website:** wiltonsurgerycenter.com
 - **Contact:** Jeffrey Snodgrass – President (NPI)
 - **Email:** Not public – corporate
 - **Chain:** AmSurg (Stamford Health held a stake per 2008 CON)
@@ -396,6 +422,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 778 Long Ridge Rd, Suite 2, Stamford, CT 06902
 - **Phone:** (203) 322-2400 (NPI); alt. (203) 428-4643
+- **Website:** diagnosticendoscopy.com
 - **Contact:** Jeffrey Snodgrass – President (NPI, updated Nov 2026)
 - **Email:** Not public – corporate
 - **Chain:** Likely AmSurg – verify
@@ -409,10 +436,11 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 40 Cross St, Suite 120, Norwalk, CT 06851
 - **Phone:** (203) 546-3377 (NPI, 2011)
+- **Website:** norwalksurgerycenter.com
 - **Contact:** Administrator (not public); Paul Protomastro – Board Member (NPI, 2011)
 - **Email:** Not public – call center
 - **Chain:** SCA (historic owner) / Norwalk Hospital – verify
-- **Notes:** 2005 CON: wholly owned SCA subsidiary, with Norwalk Hospital proposing to acquire it as an off-site OPD. Current owner not confirmed – verify; reclassify if independent. CT DPH license 000335, active to 06/30/2027.
+- **Notes:** 2005 CON: wholly owned SCA subsidiary, with Norwalk Hospital proposing to acquire it as an off-site OPD. Current owner not confirmed – verify; reclassify if independent. CT DPH license 000335, active to 06/30/2027. Center's own site (2026-12) describes it as a joint venture of Norwalk Hospital (now Northwell Health) and physicians.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1164732426); portal.ct.gov OHCA CON 05-30439; data.cms.gov ASC Quality Measures; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
@@ -422,11 +450,12 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 55 Holly Hill Ln, Greenwich, CT 06830
 - **Phone:** (203) 863-3770
+- **Website:** greenwichhospital.org/services/surgery
 - **Contact:** Eugene Colucci – CFO (NPI, 2017)
 - **Email:** Not public – corporate
 - **Chain:** Greenwich Hospital (Yale New Haven Health) joint venture
-- **Notes:** Hospital JV with Orthopaedic & Neurosurgery Specialists.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1326356320); westfaironline.com/?p=38046; carelistings.com (Orthopaedic & Neurosurgery Center of Greenwich)
+- **Notes:** Hospital JV with Orthopaedic & Neurosurgery Specialists. STATUS UNCERTAIN (website backfill 2026-12-11): CT business registry (via OpenCorporates) shows the LLC dissolved 2018-05-31, and it is not on the DPH licence roster. The ASC at 55 Holly Hill Ln is Greenwich Hospital's Helmsley Ambulatory Surgical Center (hospital dept.). Probably drop this row.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1326356320); westfaironline.com/?p=38046; carelistings.com (Orthopaedic & Neurosurgery Center of Greenwich); opencorporates.com/companies/us_ct/1015778
 
 ---
 
@@ -435,6 +464,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 888 White Plains Rd, Suite 210, Trumbull, CT 06611
 - **Phone:** (203) 268-1193
+- **Website:** ynhhs.org/locations/trumbull-888-white-plains-road-suite-210.aspx
 - **Contact:** Dr. Edwin Levine – Medical Director (NPI)
 - **Email:** Not public – health-system supply chain
 - **Chain:** Yale New Haven Health (Northeast Medical Group)
@@ -448,10 +478,11 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 605 West Ave, Norwalk, CT 06850
 - **Phone:** (203) 853-1110
+- **Website:** ocli.net/surgery-center/new-vision-cataract-center-ambulatory-surgical-center-fairfield-county-norwalk/
 - **Contact:** Dr. Leslie Doctor, MD – Medical Director (directory); Sarah Malaniak – NPI authorized official
 - **Email:** Not public – call center
-- **Chain:** Spectrum Vision Partners (PE-backed) – verify
-- **Notes:** Vision Monday reports NVCC of Norwalk joining PE-backed Spectrum Vision Partners; extent of ownership unconfirmed – move to B if physician-controlled. NEW chain. CT DPH license 000267, active; 2 ORs.
+- **Chain:** Spectrum Vision Partners / OCLI
+- **Notes:** Vision Monday reports NVCC of Norwalk joining PE-backed Spectrum Vision Partners; extent of ownership unconfirmed – move to B if physician-controlled. NEW chain. CT DPH license 000267, active; 2 ORs. OCLI's website lists New Vision Cataract Center as an OCLI surgery center (OCLI = Spectrum Vision Partners platform per chains.md), which supports the Spectrum link.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1386794980); visionmonday.com – PE-backed Spectrum Vision Partners forms new eyecare partnerships in Connecticut; data.cms.gov ASC Quality Measures; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
@@ -461,10 +492,11 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2046 W Main St, Stamford, CT 06902
 - **Phone:** (203) 635-2097
+- **Website:** stamford.refocuseyedoctors.com
 - **Contact:** Jeffrey Rinkov – CEO (NPI)
 - **Email:** Not public – corporate
 - **Chain:** ReFocus Eye Health (PE-backed ophthalmology MSO, HQ Stamford)
-- **Notes:** NEW chain. HQ in Stamford, so a corporate pitch could happen locally.
+- **Notes:** NEW chain. HQ in Stamford, so a corporate pitch could happen locally. Website is ReFocus's Stamford / Greenwich Ophthalmology Associates site (2046 W Main St).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1316783608); invisionmag.com – ReFocus Eye Health affiliation with Greenwich Ophthalmology Associates; cbinsights.com/company/refocus-eye-health
 
 ---

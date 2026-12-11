@@ -57,7 +57,7 @@ Email drafts paused (2026-12-11), so this is a list only. 7 facilities: 1 A, 1 B
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 140 Cross Rd, Waterford, CT 06385
 - **Phone:** (860) 701-0140
-- **Website:** csasurgery.com (verify)
+- **Website:** hartfordhealthcare.org/locations-partners/ambulatory-centers
 - **Contact:** Dwayne Kertanis – SVP (NPI authorized official); Administrator (not public)
 - **Email:** Not public – use CSA website contact form / call
 - **Specialties:** Ophthalmology origins (formerly Constitution Eye Surgery Center East); now multi-specialty incl. orthopedics
@@ -72,7 +72,7 @@ Email drafts paused (2026-12-11), so this is a list only. 7 facilities: 1 A, 1 B
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 45 Salem Tpke, Norwich, CT 06360
 - **Phone:** (860) 859-9948
-- **Website:** rivervalleyasc.com (per WebMD listing; verify)
+- **Website:** rivervalleyasc.com
 - **Contact:** Jennifer Gale – Administrator (NPI authorized official, record updated 2021; verify current)
 - **Email:** Not public – call
 - **Specialties:** GI, general surgery, ophthalmology, orthopedics, ENT, pain management, plastics
@@ -87,7 +87,7 @@ Email drafts paused (2026-12-11), so this is a list only. 7 facilities: 1 A, 1 B
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 79 Wawecus St, Suite 107, Norwich, CT 06360
 - **Phone:** (860) 886-7800
-- **Website:** None found
+- **Website:** amsurg.com/location/eastern-connecticut-endoscopy-center-2/
 - **Contact:** Jeffrey Snodgrass – President (NPI authorized official; AmSurg corporate, Nashville mailing address)
 - **Email:** Not public – call
 - **Specialties:** Endoscopy / colonoscopy
@@ -102,7 +102,7 @@ Email drafts paused (2026-12-11), so this is a list only. 7 facilities: 1 A, 1 B
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 5 Dayton Rd, Waterford, CT 06385 (CT DPH licence address, effective 07/22/2025). CMS and NPI still give the old site, 234A Bank St, 4th Fl, New London, CT 06320
 - **Phone:** (860) 447-0402 (NPI, old site); alt. (860) 442-0261 (Medicare directory) – verify after the move
-- **Website:** gialliance.com (CTGI Dayton Rd page)
+- **Website:** gialliance.com/connecticut-gi-dayton-rd/
 - **Contact:** Dr. John Frese – Medical Director (NPI authorized official, record from 2009 – verify); Administrator (not public)
 - **Email:** Not public – use GI Alliance website contact form / call
 - **Specialties:** Endoscopy / colonoscopy
@@ -117,7 +117,7 @@ Email drafts paused (2026-12-11), so this is a list only. 7 facilities: 1 A, 1 B
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 903 Hartford Tpke, Unit 30, Waterford, CT 06385
 - **Phone:** (860) 772-1998 (NPI for Waterford Vascular Associates, P.C.); alt. (860) 574-3423 (NPI for Modern Vein Providers, PLLC, same building) – use USA Vein Clinics central scheduling
-- **Website:** usaveinclinics.com (CT locations page)
+- **Website:** usaveinclinics.com/company/locations/connecticut/office/waterford
 - **Contact:** Corporate supply chain / procurement (USA Clinics Group). Physician listed at this address: Dr. Jiyong Ahn, MD (IR)
 - **Email:** Not public – use website scheduling / corporate
 - **Specialties:** Varicose / spider vein treatment
