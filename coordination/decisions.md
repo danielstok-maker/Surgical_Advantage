@@ -4,6 +4,8 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
 
+- **Open work runs in order, one job at a time, with no pause between jobs.** User: "just one at a time and go from one to the next". Order: (1) FL Charlotte review, then FL Panama City, in one fresh FL chat; (2) websites backfill: NY, then CT, then PA, one fresh state chat each; (3) CRM review list (duplicates, chain-tier conflicts, unmapped chains). The main chat merges each job, archives its chat and starts the next. The CRM chat moves only on the user's feedback.
+
 - **Invoice capture joins the CRM, as a secondary step.** User confirmed: the CRM may take uploaded invoices (Claude reads them, a person reviews, lines and dated prices are saved against the account), but only after the core CRM is finished (pipeline board, dashboard, map, admin). Catalog matching and savings reports stay later. Prices and invoices live only in the app's data store, never in git, and are internal only. Supersedes "invoices stay in Base44 for now".
 
 - **Slow mode, stay on the cloud.** User wants usage kept down and is fine with slow progress: one chat at a time, at most one helper, main chat starts each job; unused chats archived (reopen later). NY, NJ, CT, PA state chats archived with nothing unpushed; FL archived once its Charlotte draft is pushed. Open work listed in STATUS.md.
