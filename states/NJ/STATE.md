@@ -6,14 +6,14 @@ Owned by the **NJ state chat**. Only that chat edits this folder (helpers write 
 
 | Area | Folder | Status | Notes |
 |---|---|---|---|
-| North Jersey (Bergen, Essex, Hudson, Passaic, Morris, Union) | `north-jersey` | Done | 34 prospects (A 13, B 12, C 9), list only. NPI + CMS ASC file checked; NJ DOH ASC list cited (IAC citations removed 2026-12-11). Top A: Cardiovascular Care Group / Vein Institute of NJ (Westfield + 5 sites), Advanced Medical Group / Omni Medical (North Bergen, in-office lab), Valley Interventional Associates (Oakland, OBL), Advanced Vascular Associates (Morristown), Chuback Vein Center (Paramus). |
-| Central Jersey (Middlesex, Monmouth, Somerset, Mercer, Ocean) | `central-jersey` | Done | 32 prospects (A 10, B 13, C 9), list only. NPI + CMS POS checked. Top A: Vein Treatment Access Care (N. Brunswick), Jersey Shore Surgery & Vein (Toms River), Vascular & Vein Center of NJ (Eatontown), Cardiac & Vascular Interventions of NJ (New Brunswick), Redefine Vascular (Edison/Princeton). |
+| North Jersey (Bergen, Essex, Hudson, Passaic, Morris, Union) | `north-jersey` | Done | 35 prospects (A 14, B 12, C 9), list only. NPI + CMS ASC file checked; NJ DOH ASC list cited (IAC citations removed 2026-12-11). Top A: Cardiovascular Care Group / Vein Institute of NJ (Westfield + 5 sites), Advanced Medical Group / Omni Medical (North Bergen, in-office lab), Valley Interventional Associates (Oakland, OBL), Advanced Vascular Associates (Morristown), Chuback Vein Center (Paramus). |
+| Central Jersey (Middlesex, Monmouth, Somerset, Mercer, Ocean) | `central-jersey` | Done | 58 prospects (A 12, B 34, C 12), list only, after a directory cross-check (AAAHC, Care Compare/CMS, NJ DOH ASC list, NPI). NPI + CMS POS checked. Top A: Vein Treatment Access Care (N. Brunswick), Jersey Shore Surgery & Vein (Toms River), Vascular & Vein Center of NJ (Eatontown), Cardiac & Vascular Interventions of NJ (New Brunswick), Redefine Vascular (Edison/Princeton). |
 | South Jersey (Camden, Burlington, Gloucester, Atlantic, Cape May) | `south-jersey` | Done | 30 prospects (A 9, B 12, C 9), list only. NPI + CMS POS checked. Top A: Pulse Vascular (Vineland IR lab, ~12 SJ offices + Kearny/Long Branch/Freehold), Vein & Vascular Institute (Voorhees), Shore Vascular & Vein (Somers Point), Atlantic Medical Imaging Vascular Institute (Galloway), Advanced Cardiology & Vein (Mullica Hill). Tier A thin: most vascular surgeons are with Cooper/Virtua/Inspira/Jefferson/Penn. |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search NJ <folder>`.
 
-All three areas done (2026-12-11). Running: a directory cross-check pass on Central Jersey (done before QuadA/AAAHC/Care Compare were allowed; IAC is no longer used).
+All three areas done, and the Central Jersey directory cross-check is done too (2026-12-11). Next step: phone verification of ownership flags (state chat can't call; for the user/team).
 
 ## Where to look
 NJ DOH licensed facility search (nj.gov/health), NPI registry, CMS ASC list. NJ has many ASCs: expect plenty of tier B.
@@ -61,3 +61,15 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 **Heart House re-tier (2026-12-11)**
 - The Heart House (Haddon Heights, Elmer; South Jersey) moved C→A under the ownership rule: it is a CVAUSA "partner practice", and CVAUSA is a physician MSO backed by Webster Equity Partners, so the practice is presumably still physician-owned. Deal terms aren't public, so ownership is marked "verify". `chain` stays CVAUSA; worth one corporate pitch to CVAUSA as well.
 - IAC dropped (rule 0): its citations were removed from North Jersey (CCG, Chuback, Vein Treatment Clinic rows). Each of those still has other sources, so no rows were dropped. Chuback's accreditation is now "verify". South Jersey never cited IAC.
+
+**Vein Specialist Centers (added 2026-12-11, main chat's cross-state item)**
+- Added once as tier A under North Jersey: it calls itself a physician-owned vein group. NJ offices are Livingston, Wayne, Paramus and Princeton (also possibly Iselin and Manalapan); NY offices are Great Neck, Syosset, Manhattan and Staten Island. The HQ isn't confirmed: the website is blocked here and there is no group NPI. Placed in North Jersey because most of its NJ offices are there.
+- **Ownership flag:** VIP Medical Group (Vein Treatment Clinic) registers the same Wayne suite in NPI, and the two groups' Princeton offices are next door to each other. It may be a VIP sister brand, in which case it is tier C and belongs with the VIP chain row. Verify before pitching. NY chats shouldn't list it.
+
+**Central Jersey directory cross-check (2026-12-11)**
+- 32 → 58 rows: added 2 A (Associates in Vascular Care – Limb Salvage Center, Middletown/Freehold; American Heart Center, Neptune), 22 B (Medicare-certified ASCs in all five counties; most need an ownership check), and 3 C. Vascular Access Centers row removed (now a note). Seashore Surgical Institute moved B → C (Virtua JV, verify).
+- **New chains:** Prism Vision Group (PE eye-care management company; Freehold Surgical Center / Millennium Eye Care), tier C. SCA Health in Central Jersey: Raritan Valley Surgery Center, listed C; it could be B if physicians hold the majority. AtlantiCare: Little Egg Harbor ASC.
+- USPI row grew: Coastal Endoscopy (Barnegat), Same Day SC of Central NJ, ASC of Somerville, Lakewood SC, Surgical Specialists at Princeton. RWJBarnabas row grew: Endoscopy Center of Red Bank plus 7 more confirmed through one NPI official, who also signs for Meadows SC (Rutherford). A management company, possibly AmSurg, may sit behind these; verify. Virtua row grew: Endoscopy Center of Monmouth County, Surgicare of Central Jersey.
+- **Question for main: QuadA.** The helper dropped QuadA under rule 0: quada.org/terms-of-use bars "any commercial purpose" and "any robot, spider or other automated device". It deleted the data it had pulled and dropped two tier A leads found only there: Vein Center for Women / Asklepios Surgical Associates (Holmdel, East Brunswick) and Advanced Heart & Vascular of Central Jersey (Colts Neck). Should QuadA be dropped for every state, like IAC? No NJ file cites quada.org; North Jersey only mentions a QuadA accreditation that the NJ DOH list gives.
+- Joint Commission's site showed a maintenance page, so TJC status comes from the NJ DOH list.
+- Possible tier A leads not added (NPI only): Broadway Vascular (Tinton Falls), Rejuveinate (Somerset), Unnati Vascular (South Plainfield).
