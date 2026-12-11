@@ -287,13 +287,14 @@
       "website": "hamiltonendonj.com",
       "contact": "Dr. Zafar Zamir – Medical Director",
       "email": "Not public – call the office or use the website contact form",
-      "notes": "Physician-led GI center. Note the neighbouring New Jersey Surgery Center (1225 Whitehorse-Mercerville) is RWJBarnabas – different facility. Website from the center's page on rwjbh.org ('our locations'), which also lists it – check whether RWJBarnabas holds a stake (would make it tier C).",
-      "chain": "",
+      "notes": "Physician-led GI center. Note the neighbouring New Jersey Surgery Center (1225 Whitehorse-Mercerville) is RWJBarnabas – different facility. Website from the center's page on rwjbh.org ('our locations'), which also lists it – check whether RWJBarnabas holds a stake (would make it tier C). Ownership pass 2026-12-11: not settled. RWJBarnabas has a location page and a 2023 blog post (Newsweek Best ASCs) calling the center part of its 'growing family of providers and facilities' – a partner/affiliate, but no source gives a stake or calls it a JV (the RWJBH–PE GI JV in the news is Garden State Endoscopy, West Orange, not this one). Kept tier B with RWJBarnabas in chain; verify the stake – if RWJBarnabas holds 50% or more → C.",
+      "chain": "RWJBarnabas Health",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1194770974)",
         "data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001160, active)",
-        "medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001160, 2025 data)"
+        "medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001160, 2025 data)",
+        "rwjbh.org/blog/2023/february/hamilton-endoscopy-surgical-center-named-to-2023 (search snippet)"
       ]
     },
     {
@@ -338,7 +339,7 @@
       ]
     },
     {
-      "tier": "B",
+      "tier": "C",
       "facility": "Campus Eye Group Ambulatory Surgical Center",
       "type": "Ophthalmic ASC (Medicare-certified, 3 ORs)",
       "specialties": "Cataract and eye surgery",
@@ -347,13 +348,16 @@
       "website": "virtua.org/locations/campus-eye-group-surgery-center",
       "contact": "Frank Schatz – CEO (NPI authorized official)",
       "email": "Not public – call the office or use the website contact form",
-      "notes": "Owned by the Campus Eye Group ophthalmology practice (NPI 1447232913). Website: Virtua lists this ASC on its locations page (Virtua lists its JV ASC partners there, so a Virtua stake is possible → tier C); the Campus Eye practice also appears under the Total Eye Care Centers brand (totaleyecarecenters.com/location/hamilton-square). Verify ownership.",
-      "chain": "",
+      "notes": "Owned by the Campus Eye Group ophthalmology practice (NPI 1447232913). Website: Virtua lists this ASC on its locations page (Virtua lists its JV ASC partners there, so a Virtua stake is possible → tier C); the Campus Eye practice also appears under the Total Eye Care Centers brand (totaleyecarecenters.com/location/hamilton-square). Verify ownership. Ownership pass 2026-12-11: moved B → C. Jan 2022: The Beekman Group (private equity) partnered with Campus Eye Group via Campus Eye Holdings (with Total Eye Care, Levittown PA), and Campus Eye Holdings partnered with Virtua Health to manage the surgery center (Business Wire, Becker's). Virtua lists Campus Eye Group ASC among its joint-venture/affiliated ASCs (2022 ASC overview; Newsweek 2025 list). PE platform + hospital JV → tier C. Beekman Group / Campus Eye Holdings is not yet in chains.md (reported to main). Deal terms not public – verify.",
+      "chain": "Virtua Health",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1164404638)",
         "data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001026, active)",
-        "medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001026, 2025 data)"
+        "medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001026, 2025 data)",
+        "businesswire.com/news/home/20220106005775 (The Beekman Group Partners with Campus Eye to Accelerate Growth)",
+        "beckersasc.com (2 ophthalmology practices snag private-equity backing)",
+        "virtua.org/news/newsweek-recognizes-18-virtua-health-ambulatory-surgery-centers"
       ]
     },
     {
@@ -367,7 +371,7 @@
       "contact": "Michael Pecoraro – President (NPI authorized official)",
       "email": "Not public – call the office or use the website contact form",
       "notes": "Moved to tier C in the directory pass: a Virtua ASC overview names Seashore Surgical Institute (Brick) among Virtua's joint-venture centers (search snippet only – verify). [accreditation detail removed].",
-      "chain": "Virtua Health (verify)",
+      "chain": "Virtua Health",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1184752305)",
@@ -377,7 +381,7 @@
       ]
     },
     {
-      "tier": "B",
+      "tier": "C",
       "facility": "Endo Surgi Center of Old Bridge",
       "type": "GI / endoscopy ASC (Medicare-certified, 1 OR)",
       "specialties": "Endoscopy, colonoscopy",
@@ -386,14 +390,15 @@
       "website": "virtua.org/locations/endo-surgi-center-of-old-bridge",
       "contact": "Dr. Samiappan Muthusamy – Medical Director",
       "email": "Not public – call the office or use the website contact form",
-      "notes": "Physician-owned GI center. Check whether linked to Allied Digestive Health (PE-backed GI group with an Old Bridge office). Website: Virtua lists this ASC on its locations page (as with Seashore, which was moved to C) – likely a Virtua JV; verify, would be tier C.",
-      "chain": "",
+      "notes": "Physician-owned GI center. Check whether linked to Allied Digestive Health (PE-backed GI group with an Old Bridge office). Website: Virtua lists this ASC on its locations page (as with Seashore, which was moved to C) – likely a Virtua JV; verify, would be tier C. Ownership pass 2026-12-11: moved B → C, same basis as Seashore: Virtua has a location page for it (virtua.org/locations/endo-surgi-center-of-old-bridge), and Virtua lists its 42 joint-venture ASCs that way. It was not on Virtua's Newsweek/U.S. News JV lists found, and no deal news turned up – Virtua stake (and size) verify; back to B if Virtua holds no equity.",
+      "chain": "Virtua Health",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1801987805)",
         "data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001091, active)",
         "nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – TJC, deemed",
-        "medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001091, 2025 data)"
+        "medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001091, 2025 data)",
+        "virtua.org/locations/endo-surgi-center-of-old-bridge (search snippet; site blocked here)"
       ]
     },
     {
@@ -542,7 +547,7 @@
       "contact": "Corporate supply chain; NPI official Raymond Figueroa – CEO (same official as on American Access Care / Access Care Physicians NPIs)",
       "email": "Not public – call the office or use the website contact form",
       "notes": "Azura link inferred from the NPI authorized official only – verify. Vascular Access Center of Central New Jersey LLC (NPI 1457757726, CEO Seth Sharpe) is registered at the same address. No Piscataway center appears on azuravascularcare.com, so the Azura link is still unconfirmed.",
-      "chain": "Azura Vascular Care (verify)",
+      "chain": "Azura Vascular Care",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1922752450)",
@@ -561,7 +566,7 @@
       "contact": "USPI corporate supply chain",
       "email": "Not public – call the office or use the website contact form",
       "notes": "Chain already logged. USPI confirmed for Central Jersey, Toms River, Shrewsbury and Northern Monmouth (USPI-hosted documents/job posts); the 'likely' sites share the same NPI authorized official (Jonathan Bailey) – verify. Some are HMH or RWJBarnabas JVs. Directory pass: same NPI official (Jonathan Bailey) also on Coastal Endo LLC, Barnegat (NPI 1063996734, CCN 31C0001261), Same Day SC of Central NJ, 225 May St, Edison (NPI 1952874182), Ambulatory Surgical Center of Somerville, 1 US Hwy 206 (NPI 1669895512; Becker's reported USPI bought 55% of Somerset Ambulatory Surgery Center), Lakewood Surgery Center (NPI 1780673327, TJC) and Surgical Specialists at Princeton, 136 Main St (NPI 1730410697; also on Virtua's locations pages – likely USPI/Virtua JV).",
-      "chain": "USPI",
+      "chain": "USPI (Tenet)",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1255361259)",
@@ -613,8 +618,8 @@
       "website": "virtua.org/locations/camis",
       "contact": "Health-system supply chain (Virtua; Hunterdon Health/Atlantic Health)",
       "email": "Not public – call the office or use the website contact form",
-      "notes": "CAMIS is a Virtua joint-venture ASC (Virtua partners with 40+ ASCs; Surgicare of Central Jersey is another). Bridgewater ASC is a Hunterdon Health + Atlantic Health JV (Mid Jersey Health Corp). Directory pass: Endoscopy Center of Monmouth County (NPI 1447320213, CCN 31C0001033) has a Virtua location page; Surgicare of Central Jersey (NPI 1972526242, CCN 31C0001005, [accreditation detail removed]) is on Virtua's Newsweek list. Bridgewater ASC page: hunterdonhealth.org/locations/bridgewater-ambulatory-surgery-center.",
-      "chain": "Virtua Health; Hunterdon Health / Atlantic Health",
+      "notes": "CAMIS is a Virtua joint-venture ASC (Virtua partners with 40+ ASCs; Surgicare of Central Jersey is another). Bridgewater ASC is a Hunterdon Health + Atlantic Health JV (Mid Jersey Health Corp). Directory pass: Endoscopy Center of Monmouth County (NPI 1447320213, CCN 31C0001033) has a Virtua location page; Surgicare of Central Jersey (NPI 1972526242, CCN 31C0001005, [accreditation detail removed]) is on Virtua's Newsweek list. Bridgewater ASC page: hunterdonhealth.org/locations/bridgewater-ambulatory-surgery-center. chain: Bridgewater ASC is Hunterdon Health + Atlantic Health; Hunterdon sits in the combined NJ smaller-systems row of chains.md.",
+      "chain": "Virtua Health; Atlantic Health System; AtlantiCare, Inspira, Hunterdon, Holy Name, Englewood Health, Hudson Regional",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1861782591)",
@@ -774,12 +779,14 @@
       "website": "None found",
       "contact": "Dr. Michael Rudman – Medical Director (NPI official)",
       "email": "Not public – call the office",
-      "notes": "Somerset County. Ownership not confirmed – verify. A 2018 trade-press item ties it to Surgical Care Affiliates (SCA Health) – verify; if SCA holds a stake it is tier C.",
+      "notes": "Somerset County. Ownership not confirmed – verify. A 2018 trade-press item ties it to Surgical Care Affiliates (SCA Health) – verify; if SCA holds a stake it is tier C. Ownership pass 2026-12-11: not settled. Only source for SCA is a CB Insights profile (center 'affiliated with Surgical Care Affiliates', launched a peripheral vascular program in late 2016); no SCA or Optum page, deal news or recent listing confirms it. CMS recertification survey 2023-02-16 shows it active (Suite 102, 1 OR). Kept tier B, chain blank; verify – if SCA holds the majority → C (SCA Health). Note the peripheral vascular program: ask about it (possible device fit).",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1093750903)",
-        "medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001200, 2025 data)"
+        "medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001200, 2025 data)",
+        "cbinsights.com/company/franklin-surgical-center (SCA affiliation, 2016-era)",
+        "qcor.cms.gov ASC 2567 reports (recertification survey 2023-02-16)"
       ]
     },
     {
@@ -1104,7 +1111,7 @@
       "contact": "SCA Health corporate supply chain; NPI contact Marcy Sasso – Administrator",
       "email": "Not public – call the office",
       "notes": "Surgical Care Affiliates (now SCA Health, part of Optum) partnered with the center in 2016 (physician-led; if physicians still hold the majority it could be tier B – verify current status). AAAHC deemed. SCA Health is the PE GI Solutions parent seen in North Jersey. Website taken from a price-transparency listing (turquoise.health); SCA Health has no location page found – verify.",
-      "chain": "SCA Health (Surgical Care Affiliates)",
+      "chain": "SCA Health (Optum / UnitedHealth)",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1477695336)",
@@ -1144,8 +1151,8 @@
       "website": "atlanticare.org",
       "contact": "AtlantiCare (Geisinger) health-system supply chain",
       "email": "Not public – call the office",
-      "notes": "Hospital-system ASC; [accreditation detail removed]. AtlantiCare's main footprint is South Jersey (Atlantic County). Website is the parent's site; no location page for this center was found.",
-      "chain": "AtlantiCare",
+      "notes": "Hospital-system ASC; [accreditation detail removed]. AtlantiCare's main footprint is South Jersey (Atlantic County). Website is the parent's site; no location page for this center was found. chain: AtlantiCare (in the combined NJ smaller-systems row of chains.md).",
+      "chain": "AtlantiCare, Inspira, Hunterdon, Holy Name, Englewood Health, Hudson Regional",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1952478885)",

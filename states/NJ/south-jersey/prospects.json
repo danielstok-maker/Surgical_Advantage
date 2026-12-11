@@ -136,13 +136,14 @@
       "website": "None found",
       "contact": "Renee Bogdol – Revenue Cycle Director (NPI authorized official); physician lead not public",
       "email": "Not public – call the office",
-      "notes": "Shares address and staff with North American Spine & Pain Consultants (NASPAC, Dr. Abhijeet Rastogi), which owns Burlington ASC LLC in the same building (see tier B). No website or physician list found – confirm it is operating. NASPAC also has NJ offices in Sewell and Lawrenceville. Penn Medicine lists a North American Spine and Pain Hainesport practice page (pennmedicine.org/practices/north-american-spine-and-pain-hainesport) – check whether NASPAC has a Penn affiliation.",
-      "chain": "North American Spine & Pain Consultants (NASPAC) – physician group",
+      "notes": "Shares address and staff with North American Spine & Pain Consultants (NASPAC, Dr. Abhijeet Rastogi), which owns Burlington ASC LLC in the same building (see tier B). No website or physician list found – confirm it is operating. NASPAC also has NJ offices in Sewell and Lawrenceville. Ownership pass 2026-12-11: Penn Medicine's directory lists NASPAC Hainesport as an 'independent practice' whose providers are not employed by Penn Medicine (same for its Blackwood and Paoli pages) – a referral-directory listing, not ownership. Physician-owned; tier unchanged.",
+      "chain": "North American Spine & Pain / Relievus / Wills Eye",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1487514147; NASPAC1 LLC NPI 1528483245)",
         "npiscan.com (NPI 1487514147)",
-        "pennmedicine.org/practices/north-american-spine-and-pain-hainesport"
+        "pennmedicine.org/practices/north-american-spine-and-pain-hainesport",
+        "pennmedicine.org/practices/north-american-spine-and-pain-hainesport (independent practice; search snippet)"
       ]
     },
     {
@@ -193,8 +194,8 @@
       "website": "willseye.org",
       "contact": "Administrator (not public); surgeons include Dr. Harry Grossman (ophthalmology)",
       "email": "Not public – use website contact form or call the office",
-      "notes": "Wills Eye-branded surgery center; Wills Eye surgery centers are physician-owned, but check whether a management company or hospital holds a stake. No NPI found under either name.",
-      "chain": "Wills Eye (affiliation – verify ownership)",
+      "notes": "Wills Eye-branded surgery center; Wills Eye surgery centers are physician-owned, but check whether a management company or hospital holds a stake. No NPI found under either name. chain: Wills Eye affiliation; ownership verify.",
+      "chain": "North American Spine & Pain / Relievus / Wills Eye",
       "status": "Not contacted",
       "sources": [
         "data.cms.gov Provider of Services file (iQIES) Q3 2026 (CCN 31C0001070, active)",
@@ -366,12 +367,13 @@
       "website": "None found",
       "contact": "Dr. Abhijeet Rastogi – Owner (NPI authorized official); NASPAC managing member",
       "email": "Not public – call the office",
-      "notes": "ASC of North American Spine & Pain Consultants (NASPAC); same building as North American Vein & Artery (tier A). One NASPAC conversation could cover both. Penn Medicine lists a NASPAC Hainesport practice page – check for a Penn affiliation.",
-      "chain": "North American Spine & Pain Consultants (NASPAC) – physician group",
+      "notes": "ASC of North American Spine & Pain Consultants (NASPAC); same building as North American Vein & Artery (tier A). One NASPAC conversation could cover both. Ownership pass 2026-12-11: Penn Medicine's directory lists NASPAC Hainesport as an 'independent practice' whose providers are not employed by Penn Medicine (same for its Blackwood and Paoli pages) – a referral-directory listing, not ownership. Physician-owned; tier unchanged.",
+      "chain": "North American Spine & Pain / Relievus / Wills Eye",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1962283556; NASPAC1 NPI 1235525742)",
-        "data.cms.gov Provider of Services file (iQIES) Q3 2026 (CCN 31C0001382, active)"
+        "data.cms.gov Provider of Services file (iQIES) Q3 2026 (CCN 31C0001382, active)",
+        "pennmedicine.org/practices/north-american-spine-and-pain-hainesport (independent practice; search snippet)"
       ]
     },
     {
@@ -385,7 +387,7 @@
       "contact": "Dr. Ira Kornbluth – President (NPI authorized official)",
       "email": "Not public – use website contact form or call the office",
       "notes": "Relievus is a multi-site South Jersey/Philadelphia pain practice (physician-led). Check whether it has outside investors.",
-      "chain": "Relievus (pain management group)",
+      "chain": "North American Spine & Pain / Relievus / Wills Eye",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1689499733)",
@@ -402,8 +404,8 @@
       "website": "virtua.org/locations/south-jersey-vascular-surgery-center",
       "contact": "Jeffrey Turek – Business Manager (NPI authorized official); IR Dr. Brian A. Bianco",
       "email": "Not public – use website contact form or call the office",
-      "notes": "Virtua lists it as a Virtua location; Fresenius Vascular Care Mount Laurel LLC (NPI 1831099894 – Azura's former name) and SJVI LLC are registered at the same suite. Likely Virtua/Azura joint venture – chain already logged. Was South Jersey Vascular Institute (Dr. Paul Svigals, now Cooper).",
-      "chain": "Virtua Health JV; likely Azura Vascular Care (verify)",
+      "notes": "Virtua lists it as a Virtua location; Fresenius Vascular Care Mount Laurel LLC (NPI 1831099894 – Azura's former name) and SJVI LLC are registered at the same suite. Likely Virtua/Azura joint venture – chain already logged. Was South Jersey Vascular Institute (Dr. Paul Svigals, now Cooper). chain: Virtua JV confirmed by Virtua listing; Azura role likely, verify.",
+      "chain": "Virtua Health; Azura Vascular Care",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1861913220; NPI 1831099894; NPI 1386885226)",
@@ -539,8 +541,8 @@
       "website": "atlanticare.org",
       "contact": "AtlantiCare supply chain (not public)",
       "email": "Not public – use website contact form or call the office",
-      "notes": "AtlantiCare also has an ASC in Little Egg Harbor (Ocean County – Central Jersey area).",
-      "chain": "AtlantiCare Health System",
+      "notes": "AtlantiCare also has an ASC in Little Egg Harbor (Ocean County – Central Jersey area). chain: AtlantiCare (in the combined NJ smaller-systems row of chains.md).",
+      "chain": "AtlantiCare, Inspira, Hunterdon, Holy Name, Englewood Health, Hudson Regional",
       "status": "Not contacted",
       "sources": [
         "data.cms.gov Provider of Services file (iQIES) Q3 2026 (CCNs 31C0001088, 31C0001341, 31C0001103)"
@@ -574,8 +576,8 @@
       "website": "inspirahealthnetwork.org/locations/surgical-vascular-center-vineland",
       "contact": "Administrator (not public)",
       "email": "Not public – call the office",
-      "notes": "Directories also list it as Inspira Surgery Center East Vineland – likely Inspira-affiliated (verify). CMS 2024 survey cited infection control. Inspira's own locations page lists the center (Inspira Health Surgical and Vascular Center, formerly Oak and Main Surgical Center per Inspira news), which supports the Inspira tie.",
-      "chain": "Inspira Health (verify)",
+      "notes": "Directories also list it as Inspira Surgery Center East Vineland – likely Inspira-affiliated (verify). CMS 2024 survey cited infection control. Inspira's own locations page lists the center (Inspira Health Surgical and Vascular Center, formerly Oak and Main Surgical Center per Inspira news), which supports the Inspira tie. chain: Inspira (in the combined NJ smaller-systems row of chains.md).",
+      "chain": "AtlantiCare, Inspira, Hunterdon, Holy Name, Englewood Health, Hudson Regional",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1528024114)",

@@ -33,34 +33,34 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 | 17 | B | Hamilton Endoscopy and Surgery Center | GI / endoscopy ASC (Medicare-certified, 1 OR + 2 procedure rooms) | 1235 Whitehorse-Mercerville Rd, Hamilton, NJ 08619 | (609) 581-6610 | Dr. Zafar Zamir – Medical Director |
 | 18 | B | The Surgery Center at Hamilton (Hamilton Surgery Center LLC) | Multi-specialty ASC (Medicare-certified, 4 ORs) | 1445 Whitehorse-Mercerville Rd, Hamilton, NJ 08619 | (609) 689-4820 | Chris S. Wetzel – Administrator/CEO |
 | 19 | B | Mercer County Surgery Center | Multi-specialty ASC (Medicare-certified, 2 ORs) | 2A Princess Rd, Suite 100, Lawrenceville, NJ 08648 | (609) 895-0290 | Dr. Fredric Kleinbart – Medical Director |
-| 20 | B | Campus Eye Group Ambulatory Surgical Center | Ophthalmic ASC (Medicare-certified, 3 ORs) | 1700 Whitehorse-Hamilton Square Rd, Hamilton Square, NJ 08690 | (609) 587-2020 | Frank Schatz – CEO (NPI authorized official) |
-| 21 | B | Endo Surgi Center of Old Bridge | GI / endoscopy ASC (Medicare-certified, 1 OR) | 42 Throckmorton Ln, Old Bridge, NJ 08857 | (732) 679-8808 | Dr. Samiappan Muthusamy – Medical Director |
-| 22 | B | Metropolitan Surgical Institute | Orthopedic/multi-specialty ASC (Medicare-certified, 3 ORs) | 540 Bordentown Ave, South Amboy, NJ 08879 | (732) 525-2227 | Kathryne Anderson – Administrator |
-| 23 | B | Surgical Institute, LLC | Multi-specialty ASC (Medicare-certified, 4 ORs) | 3613 Route 33, Neptune, NJ 07753 | (732) 918-0061 | Charles Conzentino – Managing Partner |
-| 24 | B | Princeton Endoscopy Center | GI / endoscopy ASC (Medicare-certified, 2 ORs) | 731 Alexander Rd, Suite 104, Princeton, NJ 08540 | (609) 452-1111 | Gina Molloy – Administrator |
-| 25 | B | The Center for Outpatient Surgery (The Woods O.R., Inc.) | Multi-specialty ASC (Medicare-certified, 2 ORs) | 1 Executive Dr, Suite 10, Tinton Falls, NJ 07701 | (732) 741-0970 (NPI; alt. (732) 212-1991) | Administrator (not public); NPI contact Kristina Cruz – Credentialing Manager |
-| 26 | B | Menlo Park Surgery Center | Multi-specialty ASC (Medicare-certified) | 10 Parsonage Rd, Suite 204, Edison, NJ 08837 | (732) 243-9500 | Dr. Matthew Garfinkel – Medical Director (NPI official) |
-| 27 | B | Edison Surgery Center | Multi-specialty ASC (Medicare-certified) | 10 Parsonage Rd, Suite 206, Edison, NJ 08837 | (732) 243-9798 | Eric Freeman – Director/Member (NPI official) |
-| 28 | B | Middlesex Surgery Center | Multi-specialty ASC (Medicare-certified) | 1921 Oak Tree Rd, Edison, NJ 08820 | (732) 494-8800 | Lawrence Chiu – Manager (NPI official) |
-| 29 | B | East Brunswick Surgery Center | Multi-specialty ASC (Medicare-certified) | 561 Cranbury Rd, East Brunswick, NJ 08816 | (732) 390-4300 (alt. (732) 651-1300 – Jersey Ambulatory Surgical Center at same address) | Christine Reilly – Administrator (NPI, 2008 – verify) |
-| 30 | B | Franklin Surgical Center | Multi-specialty ASC (Medicare-certified) | 175 Morristown Rd, Basking Ridge, NJ 07920 | (908) 652-1290 | Dr. Michael Rudman – Medical Director (NPI official) |
-| 31 | B | Hamilton Surgical Services, PA | Surgical practice ASC (Medicare-certified) | 994 White Horse Ave, Hamilton, NJ 08610 | (609) 585-3073 | Dr. Z. Hadaya – Owner (NPI official) |
-| 32 | B | Reliant Surgical Center | Orthopedic / pain ASC (Medicare-certified, 1 OR) | 300B Princeton-Hightstown Rd, Suite 101, East Windsor, NJ 08520 | (609) 426-9696 | Dr. Jamie R. Wisser – Medical Director (NPI official) |
-| 33 | B | Princeton Surgiplex | Multi-specialty ASC (Medicare-certified, 1 OR) | 932 State Rd, Suite H, Princeton, NJ 08540 | (609) 921-3440 (NPI; alt. (609) 454-5047) | Cheryl Baldino – Administrator (NPI official) |
-| 34 | B | The Surgicenter (Surgicenter, LLC) | Multi-specialty ASC (Medicare-certified) | 500 Lakehurst Rd, Toms River, NJ 08755 | (732) 914-2233 | Dr. Wayne Foster – Owner (NPI official); Kelly Weber – Administrator (NJ DOH 2022 order) |
-| 35 | B | Jasper Ambulatory Surgical Center | Single-practice ASC (Medicare-certified) | 74 Brick Blvd, Bldg 3, Suite 121, Brick, NJ 08723 | (732) 262-0700 | Gabriele Jasper – Managing Member (NPI official) |
-| 36 | B | Northeast Surgi-Care / Shore Surgical Pavilion | Multi-specialty ASCs (two Medicare-certified centers, same building) | 475 Route 70, Suites 202–203, Lakewood, NJ 08701 | Northeast Surgi-Care (732) 714-0070; Shore Surgical Pavilion (732) 730-3939 | Dr. Dimitrios Lambrou – Co-Owner (Northeast Surgicare NPI); Dr. Douglas Manganelli – Medical Director (Shore Surgical Pavilion NPI) |
-| 37 | B | AAA Surgery Center (Manchester Surgery Center) | Multi-specialty ASC (Medicare-certified) | 1100 Route 70 W, Whiting, NJ 08759 | (732) 716-8116 | Dr. Dharam Mann – Medical Director (NPI official) |
-| 38 | B | Physicians' Surgicenter | Multi-specialty ASC (Medicare-certified, 3 ORs) | 1 Plaza Dr, Units 2–4, Toms River, NJ 08757 | (732) 818-0059 | Administrator (not public); NPI contact Alex Sturzebecher – Corporate Compliance Officer |
-| 39 | B | Toms River Ambulatory Surgical Center (Bey Lea ASC) | Multi-specialty ASC (Medicare-certified, 1 OR) | 54 Bey Lea Rd, Bldg 2, Toms River, NJ 08753 | (732) 281-1020 | Deborah Bannon – Business Administrator (NPI official) |
-| 40 | B | Coastal Surgery Center | Single-OR ASC (Medicare-certified) | 3700 Route 33, Suite LL-01, Neptune, NJ 07753 | (732) 280-7855 | Lisa Hanson – Director of Finance (NPI official) |
-| 41 | B | Physicians of Monmouth (Ophthalmic Physicians of Monmouth) | Ophthalmic ASC (Medicare-certified) | 733 N Beers St, Suite L4, Holmdel, NJ 07733 | (732) 739-0707 | Mark Engel – President (NPI official) |
-| 42 | B | Ocean County Eye Associates | Ophthalmic ASC (Medicare-certified) | 18 Mule Rd, Toms River, NJ 08755 | (732) 818-1200 | Dr. Jeffrey Martin – Vice President (NPI official) |
-| 43 | B | Retina Consultants Surgery Center | Ophthalmic (retina) ASC (Medicare-certified) | 39 Sycamore Ave, Little Silver, NJ 07739 | (732) 530-7730 | Dr. Martin Uram – Owner (NPI official) |
-| 44 | B | Performance Surgical Associates (Trinity Surgical and Pain Management Center) | Pain / surgical ASC (Medicare-certified) | 1081 US Hwy 22, Suite 201, Bridgewater, NJ 08807 | (908) 756-2424 | Ashley Finer – Administrator (NPI official) |
-| 45 | B | Joint Replacement & Spine Surgical Institute / Ambulatory Surgical Center of Somerset | Orthopedic ASC (Medicare-certified) | 1081 US Hwy 22, Suite 200, Bridgewater, NJ 08807 | (908) 809-1000 | Joan McKibben – Administrator (NPI official) |
-| 46 | B | University Center for Ambulatory Surgery / Surgicare of Freehold | Multi-specialty ASCs (two Medicare-certified centers, same CEO) | University Center: 2 Worlds Fair Dr, 3rd Fl, Somerset, NJ 08873; Surgicare of Freehold: 901 W Main St, Freehold, NJ 07728 | University Center (732) 748-1117; Surgicare of Freehold (786) 251-5741 (NPI – out-of-state number, verify) | Dr. John H. Hajjar, MD – President/CEO (NPI official for both); Susan Gurwitz – Administrator, University Center (NJ DOH notice) |
-| 47 | C | Seashore Surgical Institute | Multi-specialty ASC (Medicare-certified, 3 ORs) | 495 Jack Martin Blvd, Brick, NJ 08724 | (732) 836-9800 | Michael Pecoraro – President (NPI authorized official) |
+| 20 | B | Metropolitan Surgical Institute | Orthopedic/multi-specialty ASC (Medicare-certified, 3 ORs) | 540 Bordentown Ave, South Amboy, NJ 08879 | (732) 525-2227 | Kathryne Anderson – Administrator |
+| 21 | B | Surgical Institute, LLC | Multi-specialty ASC (Medicare-certified, 4 ORs) | 3613 Route 33, Neptune, NJ 07753 | (732) 918-0061 | Charles Conzentino – Managing Partner |
+| 22 | B | Princeton Endoscopy Center | GI / endoscopy ASC (Medicare-certified, 2 ORs) | 731 Alexander Rd, Suite 104, Princeton, NJ 08540 | (609) 452-1111 | Gina Molloy – Administrator |
+| 23 | B | The Center for Outpatient Surgery (The Woods O.R., Inc.) | Multi-specialty ASC (Medicare-certified, 2 ORs) | 1 Executive Dr, Suite 10, Tinton Falls, NJ 07701 | (732) 741-0970 (NPI; alt. (732) 212-1991) | Administrator (not public); NPI contact Kristina Cruz – Credentialing Manager |
+| 24 | B | Menlo Park Surgery Center | Multi-specialty ASC (Medicare-certified) | 10 Parsonage Rd, Suite 204, Edison, NJ 08837 | (732) 243-9500 | Dr. Matthew Garfinkel – Medical Director (NPI official) |
+| 25 | B | Edison Surgery Center | Multi-specialty ASC (Medicare-certified) | 10 Parsonage Rd, Suite 206, Edison, NJ 08837 | (732) 243-9798 | Eric Freeman – Director/Member (NPI official) |
+| 26 | B | Middlesex Surgery Center | Multi-specialty ASC (Medicare-certified) | 1921 Oak Tree Rd, Edison, NJ 08820 | (732) 494-8800 | Lawrence Chiu – Manager (NPI official) |
+| 27 | B | East Brunswick Surgery Center | Multi-specialty ASC (Medicare-certified) | 561 Cranbury Rd, East Brunswick, NJ 08816 | (732) 390-4300 (alt. (732) 651-1300 – Jersey Ambulatory Surgical Center at same address) | Christine Reilly – Administrator (NPI, 2008 – verify) |
+| 28 | B | Franklin Surgical Center | Multi-specialty ASC (Medicare-certified) | 175 Morristown Rd, Basking Ridge, NJ 07920 | (908) 652-1290 | Dr. Michael Rudman – Medical Director (NPI official) |
+| 29 | B | Hamilton Surgical Services, PA | Surgical practice ASC (Medicare-certified) | 994 White Horse Ave, Hamilton, NJ 08610 | (609) 585-3073 | Dr. Z. Hadaya – Owner (NPI official) |
+| 30 | B | Reliant Surgical Center | Orthopedic / pain ASC (Medicare-certified, 1 OR) | 300B Princeton-Hightstown Rd, Suite 101, East Windsor, NJ 08520 | (609) 426-9696 | Dr. Jamie R. Wisser – Medical Director (NPI official) |
+| 31 | B | Princeton Surgiplex | Multi-specialty ASC (Medicare-certified, 1 OR) | 932 State Rd, Suite H, Princeton, NJ 08540 | (609) 921-3440 (NPI; alt. (609) 454-5047) | Cheryl Baldino – Administrator (NPI official) |
+| 32 | B | The Surgicenter (Surgicenter, LLC) | Multi-specialty ASC (Medicare-certified) | 500 Lakehurst Rd, Toms River, NJ 08755 | (732) 914-2233 | Dr. Wayne Foster – Owner (NPI official); Kelly Weber – Administrator (NJ DOH 2022 order) |
+| 33 | B | Jasper Ambulatory Surgical Center | Single-practice ASC (Medicare-certified) | 74 Brick Blvd, Bldg 3, Suite 121, Brick, NJ 08723 | (732) 262-0700 | Gabriele Jasper – Managing Member (NPI official) |
+| 34 | B | Northeast Surgi-Care / Shore Surgical Pavilion | Multi-specialty ASCs (two Medicare-certified centers, same building) | 475 Route 70, Suites 202–203, Lakewood, NJ 08701 | Northeast Surgi-Care (732) 714-0070; Shore Surgical Pavilion (732) 730-3939 | Dr. Dimitrios Lambrou – Co-Owner (Northeast Surgicare NPI); Dr. Douglas Manganelli – Medical Director (Shore Surgical Pavilion NPI) |
+| 35 | B | AAA Surgery Center (Manchester Surgery Center) | Multi-specialty ASC (Medicare-certified) | 1100 Route 70 W, Whiting, NJ 08759 | (732) 716-8116 | Dr. Dharam Mann – Medical Director (NPI official) |
+| 36 | B | Physicians' Surgicenter | Multi-specialty ASC (Medicare-certified, 3 ORs) | 1 Plaza Dr, Units 2–4, Toms River, NJ 08757 | (732) 818-0059 | Administrator (not public); NPI contact Alex Sturzebecher – Corporate Compliance Officer |
+| 37 | B | Toms River Ambulatory Surgical Center (Bey Lea ASC) | Multi-specialty ASC (Medicare-certified, 1 OR) | 54 Bey Lea Rd, Bldg 2, Toms River, NJ 08753 | (732) 281-1020 | Deborah Bannon – Business Administrator (NPI official) |
+| 38 | B | Coastal Surgery Center | Single-OR ASC (Medicare-certified) | 3700 Route 33, Suite LL-01, Neptune, NJ 07753 | (732) 280-7855 | Lisa Hanson – Director of Finance (NPI official) |
+| 39 | B | Physicians of Monmouth (Ophthalmic Physicians of Monmouth) | Ophthalmic ASC (Medicare-certified) | 733 N Beers St, Suite L4, Holmdel, NJ 07733 | (732) 739-0707 | Mark Engel – President (NPI official) |
+| 40 | B | Ocean County Eye Associates | Ophthalmic ASC (Medicare-certified) | 18 Mule Rd, Toms River, NJ 08755 | (732) 818-1200 | Dr. Jeffrey Martin – Vice President (NPI official) |
+| 41 | B | Retina Consultants Surgery Center | Ophthalmic (retina) ASC (Medicare-certified) | 39 Sycamore Ave, Little Silver, NJ 07739 | (732) 530-7730 | Dr. Martin Uram – Owner (NPI official) |
+| 42 | B | Performance Surgical Associates (Trinity Surgical and Pain Management Center) | Pain / surgical ASC (Medicare-certified) | 1081 US Hwy 22, Suite 201, Bridgewater, NJ 08807 | (908) 756-2424 | Ashley Finer – Administrator (NPI official) |
+| 43 | B | Joint Replacement & Spine Surgical Institute / Ambulatory Surgical Center of Somerset | Orthopedic ASC (Medicare-certified) | 1081 US Hwy 22, Suite 200, Bridgewater, NJ 08807 | (908) 809-1000 | Joan McKibben – Administrator (NPI official) |
+| 44 | B | University Center for Ambulatory Surgery / Surgicare of Freehold | Multi-specialty ASCs (two Medicare-certified centers, same CEO) | University Center: 2 Worlds Fair Dr, 3rd Fl, Somerset, NJ 08873; Surgicare of Freehold: 901 W Main St, Freehold, NJ 07728 | University Center (732) 748-1117; Surgicare of Freehold (786) 251-5741 (NPI – out-of-state number, verify) | Dr. John H. Hajjar, MD – President/CEO (NPI official for both); Susan Gurwitz – Administrator, University Center (NJ DOH notice) |
+| 45 | C | Campus Eye Group Ambulatory Surgical Center | Ophthalmic ASC (Medicare-certified, 3 ORs) | 1700 Whitehorse-Hamilton Square Rd, Hamilton Square, NJ 08690 | (609) 587-2020 | Frank Schatz – CEO (NPI authorized official) |
+| 46 | C | Seashore Surgical Institute | Multi-specialty ASC (Medicare-certified, 3 ORs) | 495 Jack Martin Blvd, Brick, NJ 08724 | (732) 836-9800 | Michael Pecoraro – President (NPI authorized official) |
+| 47 | C | Endo Surgi Center of Old Bridge | GI / endoscopy ASC (Medicare-certified, 1 OR) | 42 Throckmorton Ln, Old Bridge, NJ 08857 | (732) 679-8808 | Dr. Samiappan Muthusamy – Medical Director |
 | 48 | C | USA Vein Clinics / USA Vascular Centers – Toms River, Monroe, Tinton Falls, Trenton (USA Clinics Group) | National vein/vascular OBL chain | 1600 Perrineville Rd, Monroe, NJ 08831; Toms River site (address verify); Tinton Falls site near Shrewsbury Ave & Sycamore Ave (verify) | Monroe (732) 333-6953 (NPI); otherwise corporate scheduling line | Corporate supply chain (USA Clinics Group, Northbrook IL) – not public |
 | 49 | C | Center for Vein Restoration – Hamilton (also Freehold, Howell, East Brunswick) | Vein clinic chain | 3840 Quakerbridge Rd, Suite 220, Hamilton, NJ 08619; Freehold: 303 W Main St; Howell and East Brunswick sites (verify addresses) | (855) 830-8346 (NPI); CVR central (240) 249-8250 | Corporate supply chain (CVR, HQ Maryland) |
 | 50 | C | Metro Vein Centers – Marlboro and Princeton | Vein clinic chain | Marlboro and Princeton, NJ (street addresses not confirmed – verify) | Use website scheduling | Corporate procurement; Princeton physician Dr. Deepika Garg, MD |
@@ -308,8 +308,9 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Contact:** Dr. Zafar Zamir – Medical Director
 - **Email:** Not public – call the office or use the website contact form
 - **Specialties:** Endoscopy, colonoscopy
-- **Notes:** Physician-led GI center. Note the neighbouring New Jersey Surgery Center (1225 Whitehorse-Mercerville) is RWJBarnabas – different facility. Website from the center's page on rwjbh.org ('our locations'), which also lists it – check whether RWJBarnabas holds a stake (would make it tier C).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1194770974); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001160, active); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001160, 2025 data)
+- **Chain:** RWJBarnabas Health
+- **Notes:** Physician-led GI center. Note the neighbouring New Jersey Surgery Center (1225 Whitehorse-Mercerville) is RWJBarnabas – different facility. Website from the center's page on rwjbh.org ('our locations'), which also lists it – check whether RWJBarnabas holds a stake (would make it tier C). Ownership pass 2026-12-11: not settled. RWJBarnabas has a location page and a 2023 blog post (Newsweek Best ASCs) calling the center part of its 'growing family of providers and facilities' – a partner/affiliate, but no source gives a stake or calls it a JV (the RWJBH–PE GI JV in the news is Garden State Endoscopy, West Orange, not this one). Kept tier B with RWJBarnabas in chain; verify the stake – if RWJBarnabas holds 50% or more → C.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1194770974); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001160, active); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001160, 2025 data); rwjbh.org/blog/2023/february/hamilton-endoscopy-surgical-center-named-to-2023 (search snippet)
 
 ---
 
@@ -341,35 +342,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 20. Campus Eye Group Ambulatory Surgical Center
-
-- **Tier:** B – Independent ASC
-- **Address:** 1700 Whitehorse-Hamilton Square Rd, Hamilton Square, NJ 08690
-- **Phone:** (609) 587-2020
-- **Website:** virtua.org/locations/campus-eye-group-surgery-center
-- **Contact:** Frank Schatz – CEO (NPI authorized official)
-- **Email:** Not public – call the office or use the website contact form
-- **Specialties:** Cataract and eye surgery
-- **Notes:** Owned by the Campus Eye Group ophthalmology practice (NPI 1447232913). Website: Virtua lists this ASC on its locations page (Virtua lists its JV ASC partners there, so a Virtua stake is possible → tier C); the Campus Eye practice also appears under the Total Eye Care Centers brand (totaleyecarecenters.com/location/hamilton-square). Verify ownership.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1164404638); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001026, active); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001026, 2025 data)
-
----
-
-### 21. Endo Surgi Center of Old Bridge
-
-- **Tier:** B – Independent ASC
-- **Address:** 42 Throckmorton Ln, Old Bridge, NJ 08857
-- **Phone:** (732) 679-8808
-- **Website:** virtua.org/locations/endo-surgi-center-of-old-bridge
-- **Contact:** Dr. Samiappan Muthusamy – Medical Director
-- **Email:** Not public – call the office or use the website contact form
-- **Specialties:** Endoscopy, colonoscopy
-- **Notes:** Physician-owned GI center. Check whether linked to Allied Digestive Health (PE-backed GI group with an Old Bridge office). Website: Virtua lists this ASC on its locations page (as with Seashore, which was moved to C) – likely a Virtua JV; verify, would be tier C.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1801987805); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001091, active); nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – TJC, deemed; medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001091, 2025 data)
-
----
-
-### 22. Metropolitan Surgical Institute
+### 20. Metropolitan Surgical Institute
 
 - **Tier:** B – Independent ASC
 - **Address:** 540 Bordentown Ave, South Amboy, NJ 08879
@@ -383,7 +356,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 23. Surgical Institute, LLC
+### 21. Surgical Institute, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 3613 Route 33, Neptune, NJ 07753
@@ -397,7 +370,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 24. Princeton Endoscopy Center
+### 22. Princeton Endoscopy Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 731 Alexander Rd, Suite 104, Princeton, NJ 08540
@@ -411,7 +384,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 25. The Center for Outpatient Surgery (The Woods O.R., Inc.)
+### 23. The Center for Outpatient Surgery (The Woods O.R., Inc.)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1 Executive Dr, Suite 10, Tinton Falls, NJ 07701
@@ -425,7 +398,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 26. Menlo Park Surgery Center
+### 24. Menlo Park Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 10 Parsonage Rd, Suite 204, Edison, NJ 08837
@@ -439,7 +412,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 27. Edison Surgery Center
+### 25. Edison Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 10 Parsonage Rd, Suite 206, Edison, NJ 08837
@@ -453,7 +426,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 28. Middlesex Surgery Center
+### 26. Middlesex Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 1921 Oak Tree Rd, Edison, NJ 08820
@@ -467,7 +440,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 29. East Brunswick Surgery Center
+### 27. East Brunswick Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 561 Cranbury Rd, East Brunswick, NJ 08816
@@ -481,7 +454,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 30. Franklin Surgical Center
+### 28. Franklin Surgical Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 175 Morristown Rd, Basking Ridge, NJ 07920
@@ -490,12 +463,12 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Contact:** Dr. Michael Rudman – Medical Director (NPI official)
 - **Email:** Not public – call the office
 - **Specialties:** Specialty mix not confirmed
-- **Notes:** Somerset County. Ownership not confirmed – verify. A 2018 trade-press item ties it to Surgical Care Affiliates (SCA Health) – verify; if SCA holds a stake it is tier C.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1093750903); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001200, 2025 data)
+- **Notes:** Somerset County. Ownership not confirmed – verify. A 2018 trade-press item ties it to Surgical Care Affiliates (SCA Health) – verify; if SCA holds a stake it is tier C. Ownership pass 2026-12-11: not settled. Only source for SCA is a CB Insights profile (center 'affiliated with Surgical Care Affiliates', launched a peripheral vascular program in late 2016); no SCA or Optum page, deal news or recent listing confirms it. CMS recertification survey 2023-02-16 shows it active (Suite 102, 1 OR). Kept tier B, chain blank; verify – if SCA holds the majority → C (SCA Health). Note the peripheral vascular program: ask about it (possible device fit).
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1093750903); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001200, 2025 data); cbinsights.com/company/franklin-surgical-center (SCA affiliation, 2016-era); qcor.cms.gov ASC 2567 reports (recertification survey 2023-02-16)
 
 ---
 
-### 31. Hamilton Surgical Services, PA
+### 29. Hamilton Surgical Services, PA
 
 - **Tier:** B – Independent ASC
 - **Address:** 994 White Horse Ave, Hamilton, NJ 08610
@@ -509,7 +482,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 32. Reliant Surgical Center
+### 30. Reliant Surgical Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 300B Princeton-Hightstown Rd, Suite 101, East Windsor, NJ 08520
@@ -523,7 +496,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 33. Princeton Surgiplex
+### 31. Princeton Surgiplex
 
 - **Tier:** B – Independent ASC
 - **Address:** 932 State Rd, Suite H, Princeton, NJ 08540
@@ -537,7 +510,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 34. The Surgicenter (Surgicenter, LLC)
+### 32. The Surgicenter (Surgicenter, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 500 Lakehurst Rd, Toms River, NJ 08755
@@ -551,7 +524,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 35. Jasper Ambulatory Surgical Center
+### 33. Jasper Ambulatory Surgical Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 74 Brick Blvd, Bldg 3, Suite 121, Brick, NJ 08723
@@ -565,7 +538,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 36. Northeast Surgi-Care / Shore Surgical Pavilion
+### 34. Northeast Surgi-Care / Shore Surgical Pavilion
 
 - **Tier:** B – Independent ASC
 - **Address:** 475 Route 70, Suites 202–203, Lakewood, NJ 08701
@@ -579,7 +552,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 37. AAA Surgery Center (Manchester Surgery Center)
+### 35. AAA Surgery Center (Manchester Surgery Center)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1100 Route 70 W, Whiting, NJ 08759
@@ -593,7 +566,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 38. Physicians' Surgicenter
+### 36. Physicians' Surgicenter
 
 - **Tier:** B – Independent ASC
 - **Address:** 1 Plaza Dr, Units 2–4, Toms River, NJ 08757
@@ -607,7 +580,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 39. Toms River Ambulatory Surgical Center (Bey Lea ASC)
+### 37. Toms River Ambulatory Surgical Center (Bey Lea ASC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 54 Bey Lea Rd, Bldg 2, Toms River, NJ 08753
@@ -621,7 +594,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 40. Coastal Surgery Center
+### 38. Coastal Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 3700 Route 33, Suite LL-01, Neptune, NJ 07753
@@ -635,7 +608,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 41. Physicians of Monmouth (Ophthalmic Physicians of Monmouth)
+### 39. Physicians of Monmouth (Ophthalmic Physicians of Monmouth)
 
 - **Tier:** B – Independent ASC
 - **Address:** 733 N Beers St, Suite L4, Holmdel, NJ 07733
@@ -649,7 +622,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 42. Ocean County Eye Associates
+### 40. Ocean County Eye Associates
 
 - **Tier:** B – Independent ASC
 - **Address:** 18 Mule Rd, Toms River, NJ 08755
@@ -663,7 +636,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 43. Retina Consultants Surgery Center
+### 41. Retina Consultants Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 39 Sycamore Ave, Little Silver, NJ 07739
@@ -677,7 +650,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 44. Performance Surgical Associates (Trinity Surgical and Pain Management Center)
+### 42. Performance Surgical Associates (Trinity Surgical and Pain Management Center)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1081 US Hwy 22, Suite 201, Bridgewater, NJ 08807
@@ -691,7 +664,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 45. Joint Replacement & Spine Surgical Institute / Ambulatory Surgical Center of Somerset
+### 43. Joint Replacement & Spine Surgical Institute / Ambulatory Surgical Center of Somerset
 
 - **Tier:** B – Independent ASC
 - **Address:** 1081 US Hwy 22, Suite 200, Bridgewater, NJ 08807
@@ -705,7 +678,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 46. University Center for Ambulatory Surgery / Surgicare of Freehold
+### 44. University Center for Ambulatory Surgery / Surgicare of Freehold
 
 - **Tier:** B – Independent ASC
 - **Address:** University Center: 2 Worlds Fair Dr, 3rd Fl, Somerset, NJ 08873; Surgicare of Freehold: 901 W Main St, Freehold, NJ 07728
@@ -719,7 +692,22 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 47. Seashore Surgical Institute
+### 45. Campus Eye Group Ambulatory Surgical Center
+
+- **Tier:** C – Chain / corporate (pitch corporate)
+- **Address:** 1700 Whitehorse-Hamilton Square Rd, Hamilton Square, NJ 08690
+- **Phone:** (609) 587-2020
+- **Website:** virtua.org/locations/campus-eye-group-surgery-center
+- **Contact:** Frank Schatz – CEO (NPI authorized official)
+- **Email:** Not public – call the office or use the website contact form
+- **Specialties:** Cataract and eye surgery
+- **Chain:** Virtua Health
+- **Notes:** Owned by the Campus Eye Group ophthalmology practice (NPI 1447232913). Website: Virtua lists this ASC on its locations page (Virtua lists its JV ASC partners there, so a Virtua stake is possible → tier C); the Campus Eye practice also appears under the Total Eye Care Centers brand (totaleyecarecenters.com/location/hamilton-square). Verify ownership. Ownership pass 2026-12-11: moved B → C. Jan 2022: The Beekman Group (private equity) partnered with Campus Eye Group via Campus Eye Holdings (with Total Eye Care, Levittown PA), and Campus Eye Holdings partnered with Virtua Health to manage the surgery center (Business Wire, Becker's). Virtua lists Campus Eye Group ASC among its joint-venture/affiliated ASCs (2022 ASC overview; Newsweek 2025 list). PE platform + hospital JV → tier C. Beekman Group / Campus Eye Holdings is not yet in chains.md (reported to main). Deal terms not public – verify.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1164404638); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001026, active); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001026, 2025 data); businesswire.com/news/home/20220106005775 (The Beekman Group Partners with Campus Eye to Accelerate Growth); beckersasc.com (2 ophthalmology practices snag private-equity backing); virtua.org/news/newsweek-recognizes-18-virtua-health-ambulatory-surgery-centers
+
+---
+
+### 46. Seashore Surgical Institute
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 495 Jack Martin Blvd, Brick, NJ 08724
@@ -728,9 +716,24 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Contact:** Michael Pecoraro – President (NPI authorized official)
 - **Email:** Not public – call the office or use the website contact form
 - **Specialties:** Endoscopy, ophthalmology
-- **Chain:** Virtua Health (verify)
+- **Chain:** Virtua Health
 - **Notes:** Moved to tier C in the directory pass: a Virtua ASC overview names Seashore Surgical Institute (Brick) among Virtua's joint-venture centers (search snippet only – verify). [accreditation detail removed].
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1184752305); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001166, active); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001166, 2025 data); media.virtua.org ASC overview bifold (Feb 2022) – via search snippet
+
+---
+
+### 47. Endo Surgi Center of Old Bridge
+
+- **Tier:** C – Chain / corporate (pitch corporate)
+- **Address:** 42 Throckmorton Ln, Old Bridge, NJ 08857
+- **Phone:** (732) 679-8808
+- **Website:** virtua.org/locations/endo-surgi-center-of-old-bridge
+- **Contact:** Dr. Samiappan Muthusamy – Medical Director
+- **Email:** Not public – call the office or use the website contact form
+- **Specialties:** Endoscopy, colonoscopy
+- **Chain:** Virtua Health
+- **Notes:** Physician-owned GI center. Check whether linked to Allied Digestive Health (PE-backed GI group with an Old Bridge office). Website: Virtua lists this ASC on its locations page (as with Seashore, which was moved to C) – likely a Virtua JV; verify, would be tier C. Ownership pass 2026-12-11: moved B → C, same basis as Seashore: Virtua has a location page for it (virtua.org/locations/endo-surgi-center-of-old-bridge), and Virtua lists its 42 joint-venture ASCs that way. It was not on Virtua's Newsweek/U.S. News JV lists found, and no deal news turned up – Virtua stake (and size) verify; back to B if Virtua holds no equity.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1801987805); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001091, active); nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – TJC, deemed; medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001091, 2025 data); virtua.org/locations/endo-surgi-center-of-old-bridge (search snippet; site blocked here)
 
 ---
 
@@ -803,7 +806,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Contact:** Corporate supply chain; NPI official Raymond Figueroa – CEO (same official as on American Access Care / Access Care Physicians NPIs)
 - **Email:** Not public – call the office or use the website contact form
 - **Specialties:** Dialysis access, endovascular
-- **Chain:** Azura Vascular Care (verify)
+- **Chain:** Azura Vascular Care
 - **Notes:** Azura link inferred from the NPI authorized official only – verify. Vascular Access Center of Central New Jersey LLC (NPI 1457757726, CEO Seth Sharpe) is registered at the same address. No Piscataway center appears on azuravascularcare.com, so the Azura link is still unconfirmed.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1922752450); npiregistry.cms.hhs.gov (NPI 1457757726); npiregistry.cms.hhs.gov (NPI 1124047378)
 
@@ -818,7 +821,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Contact:** USPI corporate supply chain
 - **Email:** Not public – call the office or use the website contact form
 - **Specialties:** Multi-specialty, orthopedics
-- **Chain:** USPI
+- **Chain:** USPI (Tenet)
 - **Notes:** Chain already logged. USPI confirmed for Central Jersey, Toms River, Shrewsbury and Northern Monmouth (USPI-hosted documents/job posts); the 'likely' sites share the same NPI authorized official (Jonathan Bailey) – verify. Some are HMH or RWJBarnabas JVs. Directory pass: same NPI official (Jonathan Bailey) also on Coastal Endo LLC, Barnegat (NPI 1063996734, CCN 31C0001261), Same Day SC of Central NJ, 225 May St, Edison (NPI 1952874182), Ambulatory Surgical Center of Somerville, 1 US Hwy 206 (NPI 1669895512; Becker's reported USPI bought 55% of Somerset Ambulatory Surgery Center), Lakewood Surgery Center (NPI 1780673327, TJC) and Surgical Specialists at Princeton, 136 Main St (NPI 1730410697; also on Virtua's locations pages – likely USPI/Virtua JV).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1255361259); npiregistry.cms.hhs.gov (NPI 1023070026); npiregistry.cms.hhs.gov (NPI 1609907211); npiregistry.cms.hhs.gov (NPI 1962435990); careers.uspi.com (Northern Monmouth Regional); edge.sitecorecloud.io USPI-hosted documents (Toms River, Shrewsbury, Central Jersey); npiregistry.cms.hhs.gov (NPI 1063996734); npiregistry.cms.hhs.gov (NPI 1952874182); npiregistry.cms.hhs.gov (NPI 1669895512); npiregistry.cms.hhs.gov (NPI 1780673327); npiregistry.cms.hhs.gov (NPI 1730410697); beckersasc.com (USPI acquires majority interest in Somerset Ambulatory Surgery Center); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001261, 31C0001147, 31C0001216, 31C0001193, 31C0001269, 2025 data)
 
@@ -848,8 +851,8 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Contact:** Health-system supply chain (Virtua; Hunterdon Health/Atlantic Health)
 - **Email:** Not public – call the office or use the website contact form
 - **Specialties:** Multi-specialty
-- **Chain:** Virtua Health; Hunterdon Health / Atlantic Health
-- **Notes:** CAMIS is a Virtua joint-venture ASC (Virtua partners with 40+ ASCs; Surgicare of Central Jersey is another). Bridgewater ASC is a Hunterdon Health + Atlantic Health JV (Mid Jersey Health Corp). Directory pass: Endoscopy Center of Monmouth County (NPI 1447320213, CCN 31C0001033) has a Virtua location page; Surgicare of Central Jersey (NPI 1972526242, CCN 31C0001005, [accreditation detail removed]) is on Virtua's Newsweek list. Bridgewater ASC page: hunterdonhealth.org/locations/bridgewater-ambulatory-surgery-center.
+- **Chain:** Virtua Health; Atlantic Health System; AtlantiCare, Inspira, Hunterdon, Holy Name, Englewood Health, Hudson Regional
+- **Notes:** CAMIS is a Virtua joint-venture ASC (Virtua partners with 40+ ASCs; Surgicare of Central Jersey is another). Bridgewater ASC is a Hunterdon Health + Atlantic Health JV (Mid Jersey Health Corp). Directory pass: Endoscopy Center of Monmouth County (NPI 1447320213, CCN 31C0001033) has a Virtua location page; Surgicare of Central Jersey (NPI 1972526242, CCN 31C0001005, [accreditation detail removed]) is on Virtua's Newsweek list. Bridgewater ASC page: hunterdonhealth.org/locations/bridgewater-ambulatory-surgery-center. chain: Bridgewater ASC is Hunterdon Health + Atlantic Health; Hunterdon sits in the combined NJ smaller-systems row of chains.md.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1861782591); npiregistry.cms.hhs.gov (NPI 1548791593); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001284, active); virtua.org/locations/camis; hunterdonhealth.org/locations/bridgewater-ambulatory-surgery-center; npiregistry.cms.hhs.gov (NPI 1447320213); npiregistry.cms.hhs.gov (NPI 1972526242); virtua.org/locations/endoscopy-center-monmouth-county (via search); virtua.org news – Newsweek best ASCs list (via search); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001033, 31C0001005, 2025 data)
 
 ---
@@ -863,7 +866,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Contact:** SCA Health corporate supply chain; NPI contact Marcy Sasso – Administrator
 - **Email:** Not public – call the office
 - **Specialties:** Multi-specialty
-- **Chain:** SCA Health (Surgical Care Affiliates)
+- **Chain:** SCA Health (Optum / UnitedHealth)
 - **Notes:** Surgical Care Affiliates (now SCA Health, part of Optum) partnered with the center in 2016 (physician-led; if physicians still hold the majority it could be tier B – verify current status). AAAHC deemed. SCA Health is the PE GI Solutions parent seen in North Jersey. Website taken from a price-transparency listing (turquoise.health); SCA Health has no location page found – verify.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1477695336); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001243, 2025 data); nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – AAAHC, deemed; globenewswire.com (Surgical Care Affiliates partners with Raritan Valley Surgery Center, 2016); beckersasc.com (SCA partners with Raritan Valley Surgery Center)
 
@@ -893,8 +896,8 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Contact:** AtlantiCare (Geisinger) health-system supply chain
 - **Email:** Not public – call the office
 - **Specialties:** Multi-specialty
-- **Chain:** AtlantiCare
-- **Notes:** Hospital-system ASC; [accreditation detail removed]. AtlantiCare's main footprint is South Jersey (Atlantic County). Website is the parent's site; no location page for this center was found.
+- **Chain:** AtlantiCare, Inspira, Hunterdon, Holy Name, Englewood Health, Hudson Regional
+- **Notes:** Hospital-system ASC; [accreditation detail removed]. AtlantiCare's main footprint is South Jersey (Atlantic County). Website is the parent's site; no location page for this center was found. chain: AtlantiCare (in the combined NJ smaller-systems row of chains.md).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1952478885); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001223, 2025 data)
 
 ---
