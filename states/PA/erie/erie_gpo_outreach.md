@@ -30,7 +30,7 @@ Erie County (Erie, Millcreek, Harborcreek, Corry) plus Crawford (Meadville) and 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 145 W 23rd St, Suite 303, Erie, PA 16502
 - **Phone:** (814) 456-6663 (NPI)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Carl G. Lauer, MD – President (NPI authorized official), Vascular Surgeon
 - **Email:** Not public – call the office
 - **Specialties:** Vascular and endovascular surgery (per NPI/directories); in-office procedures not confirmed
@@ -44,12 +44,12 @@ Erie County (Erie, Millcreek, Harborcreek, Corry) plus Crawford (Meadville) and 
 - **Tier:** B – Independent ASC
 - **Address:** 2350 Village Common Dr, Erie, PA 16506 (Zimm office: 300 State St, Suite 200, Erie, PA 16507)
 - **Phone:** (814) 453-4575 (NPI/DOH; shared with Zimm office) (alt. (814) 651-0800 BBB listing – verify)
-- **Website:** Not confirmed – the PA DOH layer gives premierexton.com, which looks like a data error (that is the USPI Exton center); Zimm practice site not checked
+- **Website:** None found
 - **Contact:** Dr. E. Matthew (Edward) Zimm, DO – President/Medical Director (NPI authorized official), Ophthalmologist
 - **Email:** Not public – call the office
 - **Specialties:** Cataract and ophthalmic surgery (2024 Medicare: 364 cataract cases, CPT 66984)
 - **Chain:** Sunvera Group (ophthalmology MSO partner; physicians keep ownership – verify share)
-- **Notes:** Erie's first ophthalmic-only ASC (CMS certified 2021-12-28). Physician-owned, with a management partner: in Jan 2023 Sunvera Group (ophthalmology MSO, Bingham Farms MI) formed a partnership with Zimm Cataract & Laser Center and Premier Surgical Center. Stays tier B under the ownership rule; report Sunvera Group for chains.md. Anesthesia by North American Partners in Anesthesia (NAPA). Licensed: on the PA DOH ASC layer and surveyed Jun 2024–Sep 2026. Categories: IOLs, viscoelastics, phaco packs, drapes.
+- **Notes:** Erie's first ophthalmic-only ASC (CMS certified 2021-12-28). Physician-owned, with a management partner: in Jan 2023 Sunvera Group (ophthalmology MSO, Bingham Farms MI) formed a partnership with Zimm Cataract & Laser Center and Premier Surgical Center. Stays tier B under the ownership rule; report Sunvera Group for chains.md. Anesthesia by North American Partners in Anesthesia (NAPA). Licensed: on the PA DOH ASC layer and surveyed Jun 2024–Sep 2026. Categories: IOLs, viscoelastics, phaco packs, drapes. Website: no official Zimm/Premier site found; the PA DOH layer's premierexton.com belongs to a different ASC (Premier at Exton).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1215522727 – Premier 2020, LLC); data.cms.gov Provider of Services file, Q3 2026 (ASC records) (CCN 39C0001373, certified 2021-12-28, no termination); PA DOH Ambulatory Surgery Centers 202509 layer (PASDA mirror, imagery.pasda.psu.edu, DepHealth map service); PA DOH "Surveys Posted" monthly lists (apps.health.pa.gov/surveyspostedDAAC; checked 2026-12-11); data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1215522727); businesswire.com/news/home/20230112005098/en (Sunvera partnership – snippet); dbusiness.com (Sunvera Group expands to Pennsylvania – snippet); biospace.com (NAPA partnership with Premier Surgical Center, Erie); beckersasc.com/ophthalmology/pennsylvania-ophthalmologist-building-outpatient-surgery-center.html
 
 ---
@@ -59,7 +59,7 @@ Erie County (Erie, Millcreek, Harborcreek, Corry) plus Crawford (Meadville) and 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 5473 Village Common Dr, Suite 100, Erie, PA 16506
 - **Phone:** (814) 836-0770
-- **Website:** vscerie.com (from PA DOH layer; not reachable from this session)
+- **Website:** https://www.vscerie.com
 - **Contact:** Administrator (not public; position advertised in job postings). NPI authorized official: Jennifer Baldock, Officer (Nashville-area 615 number = corporate)
 - **Email:** Not public – call the center
 - **Specialties:** GI/endoscopy, ophthalmology, orthopedics, pain (CMS flags); 2024 Medicare: 280 cataract cases, ~320 endoscopies
@@ -74,7 +74,7 @@ Erie County (Erie, Millcreek, Harborcreek, Corry) plus Crawford (Meadville) and 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2 Farm Colony Dr, Warren, PA 16365
 - **Phone:** (814) 726-2303
-- **Website:** communityeyecarespecialists.net (from PA DOH layer)
+- **Website:** https://www.communityeyecarespecialists.net
 - **Contact:** Corporate procurement (EyeSouth Partners). NPI authorized official: Candice Davis, Chief Revenue Cycle Officer (916 area code)
 - **Email:** Not public – call the center
 - **Specialties:** Cataract and laser eye surgery (2024 Medicare: 243 cataract cases)
@@ -89,7 +89,7 @@ Erie County (Erie, Millcreek, Harborcreek, Corry) plus Crawford (Meadville) and 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 5202 Peach St, Erie (Millcreek Twp), PA 16509
 - **Phone:** (814) 315-4520
-- **Website:** lecomasc.com; lecomhealth.com/location/ambulatory-surgery-center/
+- **Website:** https://lecomasc.com
 - **Contact:** Heather Lyon – Business Office Manager (NPI authorized official); LECOM Health corporate supply chain
 - **Email:** Not public – call the center
 - **Specialties:** Multi-specialty outpatient surgery; cath lab (LECOM: among the first PA multi-specialty ASCs with one). LECOM Orthopedic & Vascular Surgery (Dr. Carleen Cho, vascular surgeon) is the system's vascular group
@@ -119,7 +119,7 @@ Erie County (Erie, Millcreek, Harborcreek, Corry) plus Crawford (Meadville) and 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Saint Vincent Surgery Center: 312 W 25th St, Erie, PA 16502; Saint Vincent Endoscopy Center: 2501 W 12th St, Suite 8, Erie, PA 16505
 - **Phone:** Surgery Center (814) 452-7010 (NPI; alt. (814) 452-7000); Endoscopy Center (814) 833-0071
-- **Website:** erie.ahn.org/locations/saint-vincent-surgery-center; ahn.org
+- **Website:** https://erie.ahn.org/locations/saint-vincent-surgery-center
 - **Contact:** AHN corporate supply chain (Highmark Health). Administrators not public
 - **Email:** Not public – call the centers
 - **Specialties:** General outpatient surgery; GI endoscopy
@@ -134,7 +134,7 @@ Erie County (Erie, Millcreek, Harborcreek, Corry) plus Crawford (Meadville) and 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2057 W 8th St, Suite 1 (Beverly Square Plaza), Erie, PA 16505
 - **Phone:** (814) 520-0411 (NPI; alt. (814) 322-9336 on chain page)
-- **Website:** usaveinclinics.com (Erie page)
+- **Website:** https://www.usaveinclinics.com/?p=753
 - **Contact:** Corporate supply chain (USA Clinics Group). Erie physician: Dr. Alexander Batchev, MD (Family Medicine)
 - **Email:** Not public – use chain scheduling / call
 - **Specialties:** Office vein treatment: EVLT, ClariVein, Varithena, VenaSeal, sclerotherapy (2024 Medicare, Dr. Batchev: 36465 x24, 36466 x39, 36470 x19, 36482 x16, venous duplex ~170)

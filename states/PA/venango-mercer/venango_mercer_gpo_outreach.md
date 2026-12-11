@@ -14,7 +14,7 @@ Venango County (Seneca, Franklin, Oil City) and Mercer County (Hermitage, Sharon
 
 | # | Tier | Facility | Type | Address | Phone | Key contact |
 |---|---|---|---|---|---|---|
-| 1 | A | Varis Vein Institute – Hermitage office | Vein practice (office-based vein treatment, vascular lab) | Hermitage, PA 16148 – street address not found (verify). Main office: 8952 E Market St, Warren (Howland), OH 44484 | (330) 856-5334 (main office, Warren OH, per NPI); Hermitage number not found | Dr. Mehrdad Zarrinmakan, MD – Owner (NPI authorized official), cardiothoracic/vascular surgeon |
+| 1 | A | Varis Vein Institute – Hermitage office | Vein practice (office-based vein treatment, vascular lab) | 701 N Hermitage Rd, Suite 3, Hermitage, PA 16148 (per varisvein.com). Main office: 8952 E Market St, Warren (Howland), OH 44484 | Hermitage (724) 979-4664 (varisvein.com); main office (330) 856-5334 (Warren OH, per NPI) | Dr. Mehrdad Zarrinmakan, MD – Owner (NPI authorized official), cardiothoracic/vascular surgeon |
 | 2 | B | Hermitage Endoscopy Center, Inc. | GI/endoscopy ASC (Medicare-certified, DOH-licensed) | 949 N Hermitage Rd, Hermitage, PA 16148 | (724) 979-8515 (DOH/CMS) (alt. (330) 399-7215, Ohio business office per NPI) | Dr. Adel Youssef – President (NPI authorized official). Administrator (not public) |
 | 3 | B | LindenPointe Surgical Center, LLC | Oral & maxillofacial surgery ASC (DOH-licensed, new 2026) | 3041 Innovation Way, Hermitage, PA 16148 | (724) 981-8884 | Dr. John W. Clemenza, DMD, MD, FACS – Member/Owner (NPI authorized official) |
 | 4 | C | The Surgery & Laser Center (Seneca PA ASC LLC) | Multi-specialty ASC (Medicare-certified, DOH-licensed, 4 ORs) | 3744 State Route 257, Seneca, PA 16346 | (814) 677-6700 | Billie A. Payne – President (NPI authorized official; former AmSurg SVP of Operations). Administrator (not public) |
@@ -24,14 +24,14 @@ Venango County (Seneca, Franklin, Oil City) and Mercer County (Hermitage, Sharon
 ### 1. Varis Vein Institute – Hermitage office
 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
-- **Address:** Hermitage, PA 16148 – street address not found (verify). Main office: 8952 E Market St, Warren (Howland), OH 44484
-- **Phone:** (330) 856-5334 (main office, Warren OH, per NPI); Hermitage number not found
-- **Website:** varisvein.com (not reachable from this session; verify)
+- **Address:** 701 N Hermitage Rd, Suite 3, Hermitage, PA 16148 (per varisvein.com). Main office: 8952 E Market St, Warren (Howland), OH 44484
+- **Phone:** Hermitage (724) 979-4664 (varisvein.com); main office (330) 856-5334 (Warren OH, per NPI)
+- **Website:** https://www.varisvein.com/
 - **Contact:** Dr. Mehrdad Zarrinmakan, MD – Owner (NPI authorized official), cardiothoracic/vascular surgeon
 - **Email:** Not public – call the main office
 - **Specialties:** Varicose/spider veins, venous insufficiency, venous ulcers; vein ablation, sclerotherapy; claims an accredited vascular lab
-- **Notes:** Physician-owned vein group based in Ohio (Boardman, Howland/Warren) with a Hermitage PA site; added a Boardman center in 2025 (Business Journal, from search snippet). The ONLY independent vascular/vein practice found in the two counties. No 2024 Medicare vein-ablation lines appear under a Mercer County address: procedures are probably billed from the Ohio offices, so the Hermitage site may be a consult/ultrasound office (verify). Main office is outside our states, so it is listed once here (like Maryland Vascular Specialists). Not the same as the Sharon Regional Vein Center (hospital) or the USA Vein Clinics Erie site that a BBB listing confuses with 'Varis'.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1245513910 Varis Vein Institute; NPI 1043208309 Dr. Zarrinmakan); businessjournaldaily.com/varis-vein-institute-expands-valley-footprint (search snippet only: locations Boardman, Howland, Hermitage); mapquest.com/us/ohio/varis-vein-379900171 (search snippet only: Canfield, Warren, Hermitage PA); data.cms.gov Medicare Physician & Other Practitioners 2024 (no vein/PAD lines in Mercer or Venango towns)
+- **Notes:** Physician-owned vein group based in Ohio (Boardman, Howland/Warren) with a Hermitage PA site; added a Boardman center in 2025 (Business Journal, from search snippet). The ONLY independent vascular/vein practice found in the two counties. No 2024 Medicare vein-ablation lines appear under a Mercer County address: procedures are probably billed from the Ohio offices, so the Hermitage site may be a consult/ultrasound office (verify). Main office is outside our states, so it is listed once here (like Maryland Vascular Specialists). Not the same as the Sharon Regional Vein Center (hospital) or the USA Vein Clinics Erie site that a BBB listing confuses with 'Varis'. Hermitage street address and phone added 2026-12-11 from varisvein.com (homepage lists Boardman OH, Howland OH and Hermitage PA).
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1245513910 Varis Vein Institute; NPI 1043208309 Dr. Zarrinmakan); businessjournaldaily.com/varis-vein-institute-expands-valley-footprint (search snippet only: locations Boardman, Howland, Hermitage); mapquest.com/us/ohio/varis-vein-379900171 (search snippet only: Canfield, Warren, Hermitage PA); data.cms.gov Medicare Physician & Other Practitioners 2024 (no vein/PAD lines in Mercer or Venango towns); varisvein.com (official site; homepage locations, via search results)
 
 ---
 
@@ -40,7 +40,7 @@ Venango County (Seneca, Franklin, Oil City) and Mercer County (Hermitage, Sharon
 - **Tier:** B – Independent ASC
 - **Address:** 949 N Hermitage Rd, Hermitage, PA 16148
 - **Phone:** (724) 979-8515 (DOH/CMS) (alt. (330) 399-7215, Ohio business office per NPI)
-- **Website:** northeastohiogastro.com (per DOH listing)
+- **Website:** https://northeastohiogastro.com
 - **Contact:** Dr. Adel Youssef – President (NPI authorized official). Administrator (not public)
 - **Email:** Not public – call the center
 - **Specialties:** Colonoscopy, upper endoscopy
@@ -54,7 +54,7 @@ Venango County (Seneca, Franklin, Oil City) and Mercer County (Hermitage, Sharon
 - **Tier:** B – Independent ASC
 - **Address:** 3041 Innovation Way, Hermitage, PA 16148
 - **Phone:** (724) 981-8884
-- **Website:** keystoneoms.com (practice, Keystone Oral & Maxillofacial Surgery)
+- **Website:** https://keystoneoms.com
 - **Contact:** Dr. John W. Clemenza, DMD, MD, FACS – Member/Owner (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Oral and maxillofacial surgery (office-based anesthesia, implants, jaw surgery)

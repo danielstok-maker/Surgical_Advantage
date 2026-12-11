@@ -55,6 +55,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** Atlas ASC: 1060 Andrew Dr, West Chester, PA 19380; practice: 1450 E Boot Rd, Ste 700A, West Chester, PA 19380
 - **Phone:** (610) 430-8272 (NPI, both entities); alt. (610) 527-1185 (Main Line Health listing for the practice)
+- **Website:** None found
 - **Contact:** Dr. Sean V. Ryan, MD – President/Managing Partner (NPI authorized official), Vascular Surgeon
 - **Email:** Not public – call the office
 - **Specialties:** Vascular and endovascular surgery: PAD, carotid, aneurysm, vein
@@ -68,6 +69,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 4220 Market St, Fl 2, Philadelphia, PA 19104; KoP site: 700 S Henderson Rd, Ste 225/304A, King of Prussia, PA 19406
 - **Phone:** (215) 240-6007 (Philadelphia, NPI); (484) 808-5220 (KoP, NPI); (215) 382-3680 (Main Line Vascular Institute / admin, NPI); marketing line (800) 296-9294 (verify)
+- **Website:** None found
 - **Contact:** Dr. James F. McGuckin Jr., MD – CEO/Owner (NPI authorized official), Interventional Radiologist; founder of Vascular Access Centers
 - **Email:** Not public – call the office
 - **Specialties:** PAD angioplasty/stenting/atherectomy, dialysis access, vein; non-invasive vascular lab (KoP)
@@ -82,6 +84,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 5600 Chestnut St, Philadelphia, PA 19139
 - **Phone:** (267) 252-6408 (NPI); alt. (215) 747-4511 (Primary Health LLC, same owner)
+- **Website:** None found
 - **Contact:** Dr. Haytham Albizem – President/Owner (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Vein and vascular procedures; interventional cardiology (Primary Health LLC at the same address)
@@ -95,6 +98,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 235 N Broad St, Suite 100, Philadelphia, PA 19107
 - **Phone:** (267) 642-6853 (CMS, Metro Vascular Care ASC); (215) 568-6822 (NPI, nephrology entities); K&H NY line (212) 734-6621
+- **Website:** None found
 - **Contact:** Dr. Eliezer Halpert – Medical Director, K&H Medical Phil PLLC d/b/a Metro Vascular Care (NPI); Jennifer Maximenko – Facility Administrator (nephrology NPIs)
 - **Email:** Not public – call the office
 - **Specialties:** AV fistula/graft maintenance, angioplasty, catheters; vascular and interventional radiology
@@ -123,6 +127,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 507 Prudential Rd, Horsham, PA 19044 (main practice: 118 Welsh Rd, Unit B, Horsham, PA 19044)
 - **Phone:** (215) 517-1000 (NPI); ASC line (215) 714-7116 (CMS)
+- **Website:** https://amscardiology.com/ams-surgery-center/
 - **Contact:** Dr. Eric Nichols – President (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Interventional cardiology; cardiac rehab at the same address
@@ -136,6 +141,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 2924 Swede Rd, East Norriton, PA 19401
 - **Phone:** (484) 370-8140 (NPI and Superpages)
+- **Website:** None found
 - **Contact:** Dr. Joseph L. Grisafi, MD – Sole Member (NPI authorized official), Vascular Surgeon
 - **Email:** Not public – call the office
 - **Specialties:** PAD, carotid, aneurysm, dialysis access, vein
@@ -149,10 +155,11 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 2600 Philmont Ave, Suite 205, Huntingdon Valley, PA 19006
 - **Phone:** (267) 728-7440 (NPI)
+- **Website:** None found
 - **Contact:** Dr. Steven Allen, DO – Owner/Director (NPI), Interventional Radiologist (30+ yrs; past president, Philadelphia Angiography & IR Society)
 - **Email:** Not public – call the office
 - **Specialties:** Endovenous ablation, sclerotherapy, venous ulcer care
-- **Notes:** Independent, owner-run. AVLS named Dr. Allen Featured Member in 2020. Mostly vein work, so a smaller device spend. The NPI was last updated in 2015. Verification 2026-12-11: NPI still dated 2015, and no individual NPI or Medicare 2024 billing could be found for Dr. Steven Allen in PA. Activity unconfirmed (possibly retired or moved): call first.
+- **Notes:** Independent, owner-run. AVLS named Dr. Allen Featured Member in 2020. Mostly vein work, so a smaller device spend. The NPI was last updated in 2015. Verification 2026-12-11: NPI still dated 2015, and no individual NPI or Medicare 2024 billing could be found for Dr. Steven Allen in PA. Activity unconfirmed (possibly retired or moved): call first. Website: veintherapypa.com ('Center for Advanced Vein Treatment', Bensalem/Feasterville) may be this practice; not confirmed – verify.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1497157630); myavls.org/featured-member-of-the-month-aug-2020-steve-allen.html; data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (checked 2026-12-11) (no 2024 records found)
 
 ---
@@ -162,6 +169,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 370 Middletown Blvd, Suite 508, Langhorne, PA 19047
 - **Phone:** (215) 741-4034 (NPI)
+- **Website:** None found
 - **Contact:** Dr. Albert Beatty – Owner (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Varicose vein treatment, laser
@@ -175,6 +183,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 301 Oxford Valley Rd, Suite 701, Yardley, PA 19067 (older Bucks County Center for Vein Medicine NPI: 1205 Langhorne-Newtown Rd, Ste 106, Langhorne, PA 19047)
 - **Phone:** (215) 757-5131 (NPI); alt. (215) 757-5870 (Holy Cross Health listing); older Langhorne line (215) 750-7442
+- **Website:** None found
 - **Contact:** Dr. Christopher Kowalski, MD, FACS – Owner (NPI authorized official), Surgeon
 - **Email:** Not public – call the office
 - **Specialties:** Endovenous ablation, venous insufficiency, minimally invasive surgery
@@ -188,6 +197,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1000 Walnut St, Suite 116, Lansdale, PA 19446 (second office reported at 5325 Northgate Dr, Bethlehem, PA 18017 – verify)
 - **Phone:** (267) 627-1500 (NPI; also the Bethlehem listing)
+- **Website:** None found
 - **Contact:** Dr. James L. Guzzo, MD – Owner (NPI authorized official), Vascular Surgeon
 - **Email:** Not public – call the office
 - **Specialties:** Vein ablation, venous disease, lymphedema; vascular surgery
@@ -201,7 +211,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 2 Bala Plaza, Suite PL33, Bala Cynwyd, PA 19004 (Medicare billing address: 127 Maple Ave, Bala Cynwyd)
 - **Phone:** (786) 303-7860 (NPI – Florida number); (347) 543-9068 (Dr. Wolf's individual NPI)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Joel Wolf – CEO, Interventional Radiologist (NPI)
 - **Email:** Not public – call the office
 - **Specialties:** Office atherectomy/stenting, venous and arterial duplex
@@ -215,7 +225,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** Chesterbrook, PA 19087 – reported at 945 Chesterbrook Blvd, Suite 101 (review site; verify)
 - **Phone:** Not found – verify
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Not public. A review site names Dr. Douglas Tsai, interventional radiologist (his NPI lists Cooper University Health Care, Camden NJ) – verify
 - **Email:** Not public – no phone or web form found
 - **Specialties:** Interventional radiology (services not public)
@@ -229,6 +239,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** B – Independent ASC
 - **Address:** 9122 Blue Grass Rd, Philadelphia, PA 19114
 - **Phone:** (215) 673-9231 (NPI); alt. (215) 331-4441 (CareListings)
+- **Website:** None found
 - **Contact:** Edward Quinn – Administrator (NPI); Dr. Dennis Slochower – Medical Director (older NPI record)
 - **Email:** Not public – call the office
 - **Specialties:** Cataract, ophthalmic surgery
@@ -242,7 +253,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** B – Independent ASC
 - **Address:** 601 Franklin Mills Cir, Philadelphia, PA 19154
 - **Phone:** (215) 821-3131 (NPI); alt. (215) 941-6724 (directory)
-- **Website:** pasurgerylaser.com (DOH-listed)
+- **Website:** https://pasurgerylaser.com
 - **Contact:** Heather Rauch – Executive Director (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** LASIK, refractive, cataract
@@ -256,6 +267,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** B – Independent ASC
 - **Address:** 1339 Woodbourne Rd, Suite B101, Levittown, PA 19057
 - **Phone:** (215) 547-3441 (NPI)
+- **Website:** None found
 - **Contact:** Dr. Robert C. Goldstein, MD – Owner (NPI authorized official); Dr. Elliott B. Frank also listed
 - **Email:** Not public – call the office
 - **Specialties:** Colonoscopy, upper endoscopy
@@ -269,7 +281,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** B – Independent ASC
 - **Address:** 4979 Old Street Rd, Trevose, PA 19053
 - **Phone:** (267) 684-6047 (NPI); alt. (215) 355-7027 (Street Road Surgery Center, same address)
-- **Website:** dvpainandspine.com (DOH-listed)
+- **Website:** https://dvpainandspine.com
 - **Contact:** Dr. Steven Rosen, MD – Managing Partner (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Multi-specialty / orthopedic (per incerto.ai listing)
@@ -284,7 +296,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** B – Independent ASC
 - **Address:** 467 Pennsylvania Ave, Suite 108, Fort Washington, PA 19034
 - **Phone:** (215) 628-4300 (NPI)
-- **Website:** centerpain.com (DOH-listed)
+- **Website:** https://centerpain.com
 - **Contact:** Amanda Lynn Ricca – Administrator (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Interventional pain and spine
@@ -298,7 +310,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** B – Independent ASC
 - **Address:** 1200 Constitution Ave, Suite 100, Philadelphia, PA 19112
 - **Phone:** (215) 755-2340 (NPI)
-- **Website:** rothmanortho.com (DOH-listed)
+- **Website:** https://rothmanortho.com
 - **Contact:** Dr. William C. Meyers, MD – Medical Director (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Core/sports surgery, orthopedics, general surgery
@@ -313,7 +325,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** B – Independent ASC
 - **Address:** 460 Creamery Way, Suite 100, Exton, PA 19341
 - **Phone:** (610) 594-8900 (NPI and DOH list); CMS lists (215) 594-8900 – typo
-- **Website:** surgerycc.com (DOH-listed)
+- **Website:** https://surgerycc.com
 - **Contact:** Administrator (not public). The NPI lists only a provider-enrollment contact (Debbie Brewer)
 - **Email:** Not public – call the office
 - **Specialties:** Orthopedics, multi-specialty
@@ -327,7 +339,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** B – Independent ASC
 - **Address:** 915 Old Fern Hill Rd, Bldg B, Suite 100, West Chester, PA 19380
 - **Phone:** (484) 723-0100 (NPI)
-- **Website:** thscasc.com (DOH-listed)
+- **Website:** https://www.thscasc.com
 - **Contact:** Joyce Baldassarre – Business Office Manager (NPI, 2008; verify)
 - **Email:** Not public – call the office
 - **Specialties:** Multi-specialty
@@ -342,7 +354,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** B – Independent ASC
 - **Address:** 317 W Germantown Pike, Suite 102, East Norriton, PA 19403
 - **Phone:** (267) 392-2402 (CMS and DOH list); alt. (215) 499-4659 (NPI)
-- **Website:** eastnorritonsc.com (DOH-listed)
+- **Website:** https://eastnorritonsc.com
 - **Contact:** Jennifer Berndlmaier – Business Manager (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Specialty mix not confirmed
@@ -356,7 +368,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** B – Independent ASC
 - **Address:** 9500 Roosevelt Blvd, Philadelphia, PA 19115
 - **Phone:** (215) 969-5650 (NPI)
-- **Website:** gabaycosmeticsurgery.com (DOH-listed)
+- **Website:** https://gabaycosmeticsurgery.com
 - **Contact:** Margaret Ehrhardt – Administrator (NPI, 2009; verify)
 - **Email:** Not public – call the office
 - **Specialties:** Cosmetic surgery, ENT (Dr. Raphael Gabay listed)
@@ -370,7 +382,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** B – Independent ASC
 - **Address:** 2701 Blair Mill Rd, Suite 35, Willow Grove, PA 19090
 - **Phone:** (215) 443-8505 (NPI and CMS)
-- **Website:** abingtonsurgery.org (DOH-listed)
+- **Website:** https://abingtonsurgery.org
 - **Contact:** Stan Grissinger – Executive Director (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Multi-specialty (specialty mix not confirmed from allowed sources) [AAAHC detail removed]
@@ -384,7 +396,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** B – Independent ASC
 - **Address:** 700 E Township Line Rd, Floor 2, Havertown, PA 19083
 - **Phone:** (484) 434-7500 (NPI and CMS)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Amanda Ricca – CEO (NPI authorized official; also administrator of Fort Washington Surgery Center)
 - **Email:** Not public – call the office
 - **Specialties:** Not public [AAAHC detail removed]
@@ -413,6 +425,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 8352 Bustleton Ave, Philadelphia, PA 19152; Broad Street Professional Medical Services LLC, 2033 S Broad St, Ste A, Philadelphia, PA 19148
 - **Phone:** (215) 809-1445 (NPI)
+- **Website:** https://www.usaveinclinics.com/company/locations/philadelphia/office/philadelphia/
 - **Contact:** Corporate supply chain (USA Clinics Group); NPI lists Flora Katsnelson as owner of the local entity
 - **Email:** Not public – call the office
 - **Specialties:** Vein, PAD, fibroid (chain services)
@@ -442,6 +455,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 676 E Swedesford Rd, Suite 100, Wayne, PA 19087
 - **Phone:** (281) 505-5231 (NPI); admin (484) 477-3948; ASC line (833) 955-6660 (CMS)
+- **Website:** None found
 - **Contact:** Brian Buchy – Chief Administrative Officer (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Cardiac and vascular procedures (cath, PCI, ablation as allowed)
@@ -456,6 +470,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 510 N Broad St, Suite 201, Philadelphia, PA 19130
 - **Phone:** (267) 908-9520 (NPI)
+- **Website:** None found
 - **Contact:** Jennifer Baldock – Officer/Authorized Official (NPI; Tennessee number, same official as other Surgery Partners centers)
 - **Email:** Not public – call the office
 - **Specialties:** Heart and vascular / endovascular procedures
@@ -470,7 +485,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1230 American Blvd, Ste 101, West Chester, PA 19380; 100 Wilmington-West Chester Pike, Ste 100, Chadds Ford, PA 19317
 - **Phone:** (484) 473-6050 (West Chester, DOH list; NPI (913) 387-0510); (610) 672-4900 (Chadds Ford, NPI and DOH)
-- **Website:** wc-surgerycenter.com; restoreorthoasc.com (DOH-listed)
+- **Website:** https://wc-surgerycenter.com
 - **Contact:** Corporate; NPI authorized official Jennifer Baldock (same as ReVaMP)
 - **Email:** Not public – call the office
 - **Specialties:** Multi-specialty / orthopedics
@@ -485,7 +500,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 491 John Young Way, Ste 100, Exton, PA 19341
 - **Phone:** (484) 872-8404 (DOH list); alt. (484) 872-8408 (NPI); CMS lists (610) 960-0149
-- **Website:** premierexton.com (DOH-listed)
+- **Website:** https://premierexton.com
 - **Contact:** USPI corporate supply chain; NPI authorized official Jonathan Bailey (both)
 - **Email:** Not public – call the office
 - **Specialties:** Endoscopy, pain (Grant); orthopedics (Premier at Exton)
@@ -500,6 +515,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1800 Byberry Rd, Bldg 10, Huntingdon Valley, PA 19006; GI-ASC: 1311 Bristol Pike, Suite 130, Bensalem, PA 19020; Main Line Endoscopy Center Malvern (formerly 'West'), 700 Steel Ln, Suite 100, Malvern 19355; Main Line Endoscopy Center Broomall (formerly 'South'), 1991 Sproul Rd, Suite 240, Broomall 19008; Main Line Endoscopy Center East, 2 Bala Plaza, Suite IL-30, Bala Cynwyd 19004; USDH (DOH-listed): Colonoscopy Center Sellersville, 817 Lawn Ave, Sellersville 18960; Colonoscopy Center Lansdale, 815 Sumneytown Pike, Suite 110, Lansdale 19446; Central Chester County Endoscopy, 150 E Pennsylvania Ave, Suite 320, Downingtown 19335; Pottstown Ambulatory Center, 20 Sunnybrook Rd, Suite 2, Pottstown 19464
 - **Phone:** (215) 914-4600 (Huntingdon Valley); (215) 632-3500 (GI-ASC); (610) 644-7274 (Malvern); (610) 572-4740 (Broomall, DOH; CMS (610) 229-9373); (610) 229-9373 (East, DOH); Sellersville (215) 453-3050; Lansdale (215) 257-5071; Downingtown (610) 269-5440; Pottstown (484) 374-2600
+- **Website:** https://usdigestivehealth.com
 - **Contact:** SCA Health corporate supply chain; Ashley Verbitsky – CEO, Huntingdon Valley (NPI)
 - **Email:** Not public – call the office
 - **Specialties:** Ortho/total joints, multi-specialty (Huntingdon Valley); GI endoscopy (others)
