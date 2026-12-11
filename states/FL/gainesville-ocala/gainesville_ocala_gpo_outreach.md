@@ -72,11 +72,11 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** Practice: 1050 Old Camp Rd, Suite 270, The Villages, FL 32162; ASC: 11674 Milton Ln, Oxford, FL 34484; diagnostic centre 510 Hwy 466, Suite 105, Lady Lake, FL 32159; other offices Summerfield, Wildwood, Leesburg, Tavares (directory listings – verify)
 - **Phone:** (352) 633-1966 (ASC per AHCA and practice); alt. (352) 552-4648 (NPI org); ASC NPI line (352) 633-5016
-- **Website:** verify
+- **Website:** cvcfl.com
 - **Contact:** Shrikanth Upadya, MD – President/CEO (50% ASC owner); Vishnu Yelamanchi, MD (50% ASC owner); Ashley Hawkins – ASC administrator (AHCA)
 - **Email:** Not public – call the office
 - **Specialties:** Peripheral atherectomy/stenting (fem-pop and tibial), radial caths, vascular diagnostics; heavy office-based PAD volume
-- **Notes:** Strongest office-PAD billing found in the area: 2024 Medicare in office – Upadya 37225×104, 37228×54, 37227/37229, 36482; Yelamanchi 37225×31, 37227×28, 37229×22. CVC ASC licensed 1/30/2025, 50/50 physician-owned. Directory sources say they perform atherectomy and stenting.
+- **Notes:** Strongest office-PAD billing found in the area: 2024 Medicare in office – Upadya 37225×104, 37228×54, 37227/37229, 36482; Yelamanchi 37225×31, 37227×28, 37229×22. CVC ASC licensed 1/30/2025, 50/50 physician-owned. Directory sources say they perform atherectomy and stenting. Site confirmed (1050 Old Camp Rd Ste 270; lists CVC-ASC Oxford Surgery Center, 11674 Milton Ln).
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=516671; npiregistry.cms.hhs.gov (NPI 1093006108 – Cardiac and Vascular Consultants MD PA); npiregistry.cms.hhs.gov (NPI 1023849940 – CVC-ASC LLC); npiregistry.cms.hhs.gov (NPI 1801135173 – Lake Cardiovascular Diagnostic Center); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1750492195: Upadya); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1992788467: Yelamanchi); doctor.webmd.com (Cardiac and Vascular Consultants listing); issuu.com/akersmedia (Healthy Living feature – verify)
 
 ---
@@ -86,11 +86,11 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 308 W Highland Blvd, Inverness, FL 34452 (HQ); The Villages office 910 Old Camp Rd, Bldg/Suite 210, The Villages, FL 32162; also 131 S Citrus Ave, Inverness; 2797 W Gulf to Lake Hwy, Lecanto; 212 S Pine Ave, Inverness
 - **Phone:** (352) 726-8353 (Inverness); (352) 751-3356 (The Villages)
-- **Website:** verify
+- **Website:** citruscardiology.org
 - **Contact:** Nishant Nerella, MD – President (NPI); physicians incl. Bernard Topi, MD, Hari Kannam, MD, Stephen Stark, MD, Srinivas Attanti, MD, Abel Rivero, MD, Brian Saluck, DO, Javier Gonzalez, MD
 - **Email:** Not public – call the office
 - **Specialties:** Peripheral angioplasty in office (37225), vein ablation, cardiac caths
-- **Notes:** HQ in Citrus County (optional county, included because it runs the Villages office and holds 56% of Lakewood ASC management). 2024 Medicare in office: Topi 37225×26, Kannam 37225×12, Attanti 37225/37227/37229 (Villages), Abadier 36478×28; Nerella 36475 in facility. One agreement could cover Inverness, Lecanto and The Villages.
+- **Notes:** HQ in Citrus County (optional county, included because it runs the Villages office and holds 56% of Lakewood ASC management). 2024 Medicare in office: Topi 37225×26, Kannam 37225×12, Attanti 37225/37227/37229 (Villages), Abadier 36478×28; Nerella 36475 in facility. One agreement could cover Inverness, Lecanto and The Villages. FLAG: job postings describe the group as a Cardiovascular Associates of America (CVAUSA) partner practice - verify ownership.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1669405379); npiregistry.cms.hhs.gov (NPI 1225940612); npiregistry.cms.hhs.gov (NPI 1851241913); quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=401703; data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1811175391: Topi); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1902889413: Attanti); doctor.webmd.com (Citrus Cardiology Consultants – 910 Old Camp Rd Ste 210); adventhealth.com/find-doctor (Attanti)
 
 ---
@@ -100,12 +100,12 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 5571 E State Road 44, Suite 501 (ASC) / Suite 502 (CCL), Wildwood, FL 34785
 - **Phone:** ASC (352) 643-9080; CCL (352) 643-9070
-- **Website:** verify
+- **Website:** lakewoodasc.com
 - **Contact:** Ed Tolentino – Administrator (AHCA); Jose Rivera – Administrator (NPI)
 - **Email:** Not public – call the office
 - **Specialties:** Outpatient cardiac/peripheral cath lab; ASC billed vein ablation (36475) in 2024
-- **Chain:** Citrus Cardiology Consultants (manager); possible AdventHealth JV – verify
-- **Notes:** AHCA: owner of record BASCOPCO (100%, identity not confirmed – verify); management entities Citrus Cardiology Consultants PLLC (56%), North American Health Services Inc (15%), Heart of the Villages PLC (7%), Nitza Alvarez (7%); officers include Drs. Couturier, Kannam, Nerella, Attanti, Rivero, Saluck, Gonzalez, Abadier, Pasupuleti, Miryala. A review listing describes a 12-physician cardiology JV with AdventHealth (unconfirmed). If AdventHealth turns out to own it, move to tier C. Pitch with Citrus Cardiology.
+- **Chain:** Citrus Cardiology Consultants
+- **Notes:** AHCA: owner of record BASCOPCO (100%, identity not confirmed – verify); management entities Citrus Cardiology Consultants PLLC (56%), North American Health Services Inc (15%), Heart of the Villages PLC (7%), Nitza Alvarez (7%); officers include Drs. Couturier, Kannam, Nerella, Attanti, Rivero, Saluck, Gonzalez, Abadier, Pasupuleti, Miryala. A review listing describes a 12-physician cardiology JV with AdventHealth (unconfirmed). If AdventHealth turns out to own it, move to tier C. Pitch with Citrus Cardiology. Citrus Cardiology Consultants is the manager; possible AdventHealth JV: verify. Website per AHCA profile (management company listed as BASCOPCO).
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=401703; npiregistry.cms.hhs.gov (NPI 1821565706 – Lakewood ASC); npiregistry.cms.hhs.gov (NPI 1922575802 – Lakewood CCL); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1821565706: 36475 in ASC); reviews.birdeye.com (Lakewood CCL); carelistings.com (Lakewood ASC LLC)
 
 ---
@@ -115,12 +115,12 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** Practice: 2111 SW 20th Pl, Ocala, FL 34471; cath centre 2105 SW 20th Pl, Ocala; West Ocala 6555 SW Hwy 200; ASC: 6547 SW State Road 200, Ocala, FL 34476; Villages office 121 LaGrande Blvd, Lady Lake (directory – verify)
 - **Phone:** Practice (352) 622-4251; ASC (352) 355-3300
-- **Website:** verify
+- **Website:** cvicfl.com
 - **Contact:** Randy G. Wardlow – ASC administrator (AHCA); physician board: Siva Gummadi, MD, Jigar Patel, MD, Kalpesh Solanki, MD, Paul Urban, MD, Premranjan Singh, MD
 - **Email:** Not public – call the office
 - **Specialties:** Office peripheral interventions (37225/37229), vein ablation, cardiac caths
-- **Chain:** Possible tie to Lake Nona Surgery Center / CVAUSA via Dr. Gummadi – verify
-- **Notes:** ASC licensed 11/2021, 100% owned by The Cardiovascular Institute of Central Florida, LLC. 2024 Medicare in office: Singh 37225×36, 37229×15, 36475×25; Gummadi 37225×35, 37229×13. CROSS-REFERENCE: Dr. Siva Gummadi is listed by AHCA as 100% owner of Lake Nona Surgery Center (states/FL/orlando/, tier A, CVAUSA – verify); no CVAUSA link found for the Ocala group. Coordinate the two pitches.
+- **Chain:** Cardiovascular Associates of America (CVAUSA)
+- **Notes:** ASC licensed 11/2021, 100% owned by The Cardiovascular Institute of Central Florida, LLC. 2024 Medicare in office: Singh 37225×36, 37229×15, 36475×25; Gummadi 37225×35, 37229×13. CROSS-REFERENCE: Dr. Siva Gummadi is listed by AHCA as 100% owner of Lake Nona Surgery Center (states/FL/orlando/, tier A, CVAUSA – verify); no CVAUSA link found for the Ocala group. Coordinate the two pitches. Possible tie to Lake Nona Surgery Center / CVAUSA via Dr. Gummadi: verify. FLAG: job boards and CVAUSA material call CVICFL 'a CVAUSA Partner' (eighth practice to join CVAUSA), contradicting 'no CVAUSA link'; ASC site per AHCA is surgeryccfl.com. Chain set to CVAUSA 2026-12-11 (websites pass): CVAUSA material calls CVICFL a partner practice; tier A kept (ASC still 100% practice-owned per AHCA).
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=445481; npiregistry.cms.hhs.gov (NPI 1679666598); npiregistry.cms.hhs.gov (NPI 1457166571); npiregistry.cms.hhs.gov (NPI 1942884457 – CVI Ambulatory Surgery Center); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1114113719: Singh); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1063448488: Gummadi); doctor.webmd.com (Cardiovascular Institute of Central Florida)
 
 ---
@@ -130,11 +130,11 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1805 SE Lake Weir Ave, Ocala, FL 34471 (Ocala Cardiovascular Institute LLC, Marion Heart Associates); 1609 SW 17th St, Ocala, FL 34471 (2024 billing address); 4730 SW 49th Rd, Ocala, FL 34474 (Institute of Cardiovascular Excellence)
 - **Phone:** (352) 362-4223 (alt. (352) 867-9600 Marion Heart Associates; (352) 854-0681 ICE)
-- **Website:** verify
+- **Website:** None found
 - **Contact:** Asad Qamar, MD – Sole member/owner
 - **Email:** Not public – call the office
 - **Specialties:** PAD/limb salvage, venous disease (May-Thurner, venous ulcers), vein ablation
-- **Notes:** 2024 Medicare in office: 37227×21 (fem-pop atherectomy+stent), 36475×60. Several overlapping entities; Justin Ferns, MD (Florida CardioCare, Summerfield) and Manoranjan Singh, MD appear on related NPIs. Check standing before outreach (e.g. HHS-OIG exclusion list, recent news); nothing confirmed this session.
+- **Notes:** 2024 Medicare in office: 37227×21 (fem-pop atherectomy+stent), 36475×60. Several overlapping entities; Justin Ferns, MD (Florida CardioCare, Summerfield) and Manoranjan Singh, MD appear on related NPIs. Check standing before outreach (e.g. HHS-OIG exclusion list, recent news); nothing confirmed this session. FLAG: OpenSanctions lists Institute of Cardiovascular Excellence PLLC as debarred (SAM/HHS-OIG exclusion records) - verify on SAM.gov/OIG before any outreach; website none found.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1487335055); npiregistry.cms.hhs.gov (NPI 1598924235); npiregistry.cms.hhs.gov (NPI 1295975803); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1033145487: Qamar); medifind.com (Asad Qamar); stedi.com NPI listing
 
 ---
@@ -144,11 +144,11 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1920 SW 20th Pl, Building 100 / Suite 100, Ocala, FL 34471
 - **Phone:** (352) 237-1212
-- **Website:** verify
+- **Website:** surgicalspecialistsocala.com
 - **Contact:** Ravi Chandra, MD – Owner, vascular surgeon (vascular surgery, general surgery, VIR); Teresa Barup – Business manager (NPI)
 - **Email:** Not public – call the office
 - **Specialties:** Peripheral angioplasty/atherectomy-stent, thrombectomy, vein ablation
-- **Notes:** 2024 Medicare in office: 37225×15, 37227×16, 36475×69. Directory lists Dr. Chandra as private-practice owner; HCA profile shows hospital privileges only (not employed – verify). Vein Solutions LLC (Steven Tieche) uses the same address. A FACS job posting describes a thriving Ocala private vascular practice (possibly this one – verify).
+- **Notes:** 2024 Medicare in office: 37225×15, 37227×16, 36475×69. Directory lists Dr. Chandra as private-practice owner; HCA profile shows hospital privileges only (not employed – verify). Vein Solutions LLC (Steven Tieche) uses the same address. A FACS job posting describes a thriving Ocala private vascular practice (possibly this one – verify). Vein practice site: veincenternorthflorida.com (1920 SW 20th Pl, #201).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1215144191); npiregistry.cms.hhs.gov (NPI 1528020146 – Chandra); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1528020146: Chandra); hcafloridahealthcare.com/physicians/profile/Dr-Ravi-Chandra-MD; mapquest.com (The Vein Center of North Florida)
 
 ---
@@ -158,11 +158,11 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 6600 SW Hwy 200, Suite 300, Ocala, FL 34476
 - **Phone:** (352) 237-4116
-- **Website:** verify
+- **Website:** floridahearts.com
 - **Contact:** Ravindra Kolaventy, MD – Owner; Ashwin Kolaventy, MD – Owner, Florida Hearts LLC; Kami Kolaventy – Office manager
 - **Email:** Not public – call the office
 - **Specialties:** Tibial intervention in office (37229), cardiac care
-- **Notes:** 2024 Medicare in office: 37229×17. Smaller volume; family practice group. Related: Essential Medical Services LLC (Chiefland).
+- **Notes:** 2024 Medicare in office: 37229×17. Smaller volume; family practice group. Related: Essential Medical Services LLC (Chiefland). Site confirmed (Dr. Kolaventy, 6600 SW Hwy 200 Ste 300; also Chiefland office).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1225124068); npiregistry.cms.hhs.gov (NPI 1013044726); npiregistry.cms.hhs.gov (NPI 1952907800); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1861419194: Kolaventy)
 
 ---
@@ -172,11 +172,11 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 6520 NW 9th Blvd, Gainesville, FL 32605
 - **Phone:** (352) 745-7202 (AHCA); alt. (352) 224-7800 (NPI)
-- **Website:** verify
+- **Website:** nfsurgery.com
 - **Contact:** Donald Jeffery Sapp, PhD – Administrator / management (AHCA); Harold Locay, MD – Nephrologist, 57% owner
 - **Email:** Not public – call the office
 - **Specialties:** Dialysis access fistulagrams/angioplasty (36902), AV access maintenance
-- **Notes:** AHCA: Harold Locay 57%, DocFarms Investments 43% (identity not confirmed); licensed 4/2015. 2024 Medicare: ASC 36902×118; Dr. Locay 36902×119 facility + ×100 office. Mr. Sapp also runs Bladder Institute of Florida / UNOVA ASC in Lady Lake (not an AHCA-licensed ASC). Check for links to Azura or other access networks (none found).
+- **Notes:** AHCA: Harold Locay 57%, DocFarms Investments 43% (identity not confirmed); licensed 4/2015. 2024 Medicare: ASC 36902×118; Dr. Locay 36902×119 facility + ×100 office. Mr. Sapp also runs Bladder Institute of Florida / UNOVA ASC in Lady Lake (not an AHCA-licensed ASC). Check for links to Azura or other access networks (none found). Website per AHCA profile (management company Innovative Surgical Solutions, LLC).
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5566; npiregistry.cms.hhs.gov (NPI 1891184826); npiregistry.cms.hhs.gov (NPI 1154366060); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1891184826: 36902 in ASC); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1205834207: Locay)
 
 ---
@@ -186,11 +186,11 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1149 Main St, The Villages, FL 32159; also 8575 NE 138th Ln, Suite 203, Lady Lake (The Villages), FL 32159
 - **Phone:** (352) 674-2080
-- **Website:** verify
+- **Website:** None found
 - **Contact:** Georg Couturier, MD – Owner
 - **Email:** Not public – call the office
 - **Specialties:** Vein ablation (36478/36482), cardiology
-- **Notes:** 2024 Medicare in office: Couturier 36478×120, 36482×89; PA Bryan Carter 36478×36. Holds 7% of Lakewood ASC management; Sushruth Edla, MD (interventional) at the Lady Lake office.
+- **Notes:** 2024 Medicare in office: Couturier 36478×120, 36482×89; PA Bryan Carter 36478×36. Holds 7% of Lakewood ASC management; Sushruth Edla, MD (interventional) at the Lady Lake office. Website: none found in search (directory listings only; phone 352-674-2080).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1659671774); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1710952486: Couturier); quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=401703
 
 ---
@@ -200,11 +200,11 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1501 N US Hwy 441, Suite 1106, Lady Lake, FL 32159 (NPI); 2024 billing address 1400 N US Hwy 441, Suite 531, The Villages
 - **Phone:** (352) 504-3500
-- **Website:** verify
+- **Website:** tc-heart.com
 - **Contact:** Nitza Alvarez-Torres, MD – Owner
 - **Email:** Not public – call the office
 - **Specialties:** Vein ablation (36475), cardiology
-- **Notes:** 2024 Medicare in office: 36475×32. Lakewood ASC partner (7%).
+- **Notes:** 2024 Medicare in office: 36475×32. Lakewood ASC partner (7%). Site lists The Villages office at 1400 N US Hwy 441, Suite 537 and a Leesburg office (26218 US Hwy 27).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1063967149); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1659491983: Alvarez Torres); quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=401703
 
 ---
@@ -214,11 +214,11 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1050 Old Camp Rd, Suite 202, The Villages, FL 32162
 - **Phone:** (352) 259-5960
-- **Website:** verify
+- **Website:** None found
 - **Contact:** Tri Tran, PA – Managing member/owner
 - **Email:** Not public – call the office
 - **Specialties:** Vein ablation (36478), sclerotherapy
-- **Notes:** 2024 Medicare in office: 36478×35 (billed by PA Tran). Supervising physician not identified – verify.
+- **Notes:** 2024 Medicare in office: 36478×35 (billed by PA Tran). Supervising physician not identified – verify. FLAG: a local magazine says the practice has joined Solanki Cardiology and Associates - verify; website none found (directory listings only).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1417122037); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1780658500: Tran)
 
 ---
@@ -228,11 +228,11 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1040 SW 2nd Ave, Ocala, FL 34471
 - **Phone:** (352) 732-3005
-- **Website:** verify
+- **Website:** www.marionphysicianassociates.com/provider/ram-vasudevan-md
 - **Contact:** Ram Vasudevan, MD – President
 - **Email:** Not public – call the office
 - **Specialties:** Vein ablation (36475), cardiology
-- **Notes:** 2024 Medicare in office: 36475×25. Small; lower priority. Clinical PET of Ocala (Ganesh Arora) shares the address.
+- **Notes:** 2024 Medicare in office: 36475×25. Small; lower priority. Clinical PET of Ocala (Ganesh Arora) shares the address. Provider page on Marion Physician Associates site (offices 1040 SW 2nd Ave and 10230 SW 86th Cir); no standalone Marion Heart Center site.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1356335574); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1821081688: Vasudevan)
 
 ---
@@ -242,11 +242,11 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1805 SE Lake Weir Ave, Suite 3, Ocala, FL 34471
 - **Phone:** (352) 306-6390
-- **Website:** verify
+- **Website:** None found
 - **Contact:** Julie Ramos, MD – Owner
 - **Email:** Not public – call the office
 - **Specialties:** Vein ablation (36475), cardiology
-- **Notes:** 2024 Medicare in office: 36475×30. Same building as Dr. Qamar's practices; confirm she is independent of them.
+- **Notes:** 2024 Medicare in office: 36475×30. Same building as Dr. Qamar's practices; confirm she is independent of them. Website: none found in search (directory/NPI listings only).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1144955253); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1275567000: Ramos)
 
 ---
@@ -256,11 +256,11 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 3310 SW 34th St, Ocala, FL 34474
 - **Phone:** (352) 873-0707 (alt. (352) 861-9811)
-- **Website:** verify
+- **Website:** None found
 - **Contact:** Joseph Alonso, MD – President
 - **Email:** Not public – call the office
 - **Specialties:** Vein ablation (36482), cardiology
-- **Notes:** 2024 Medicare in office: Lan Luo, MD 36482×37. Small; lower priority.
+- **Notes:** 2024 Medicare in office: Lan Luo, MD 36482×37. Small; lower priority. Website: none found in search (directory listings only; some list Dr. Alonso under Central Florida Heart Center at the same address).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1649442906); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1295938975: Luo); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1174553739: Alonso)
 
 ---
@@ -270,11 +270,11 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** B – Independent ASC
 - **Address:** 3330 SW 33rd Rd, Ocala, FL 34474; second ASC 3102 County Road 507, Wildwood, FL 34785 (licensed 4/2024)
 - **Phone:** (352) 873-9311 (Wildwood (352) 622-8673)
-- **Website:** verify
+- **Website:** www.ocalaeye.com/surgery-center.htm
 - **Contact:** Ann Therese Hotaling – Administrator (AHCA)
 - **Email:** Not public – call the office
 - **Specialties:** Cataract, glaucoma, retina
-- **Notes:** Physician-owned: 7 physicians at 13% each (Hina Ahmed, Hussain Elhalis, Jodie Armstrong, Michael Morris, Mohammed Elmallah, Peter Polack, Vishwanath Srinagesh) plus Sarah Kim 4%. One agreement covers both sites.
+- **Notes:** Physician-owned: 7 physicians at 13% each (Hina Ahmed, Hussain Elhalis, Jodie Armstrong, Michael Morris, Mohammed Elmallah, Peter Polack, Vishwanath Srinagesh) plus Sarah Kim 4%. One agreement covers both sites. Website per AHCA; Wildwood ASC lists ocalaeyesurgerycenteratwildwood.com.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5560; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=503907; npiregistry.cms.hhs.gov (NPI 1932190170); npiregistry.cms.hhs.gov (NPI 1649043399)
 
 ---
@@ -284,11 +284,11 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** B – Independent ASC
 - **Address:** 3133 SW 32nd Ave, Ocala, FL 34474
 - **Phone:** (352) 237-8400
-- **Website:** verify
+- **Website:** centralfloridaeye.com
 - **Contact:** Thomas Croley, MD – Administrator / Medical director, 100% owner
 - **Email:** Not public – call the office
 - **Specialties:** Cataract/ophthalmic surgery
-- **Notes:** Licensed since 2004.
+- **Notes:** Licensed since 2004. Website per AHCA profile.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5624; npiregistry.cms.hhs.gov (NPI 1841290103)
 
 ---
@@ -298,12 +298,12 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** B – Independent ASC
 - **Address:** 2521 NW 41st St, Gainesville, FL 32606
 - **Phone:** (352) 377-7733
-- **Website:** verify
+- **Website:** eyesurgicenter.com
 - **Contact:** Dana Golden Cowart – Administrator (AHCA); Thomas Hunter Newsom, MD – officer; Roderick Gonzalez – Administrator (NPI)
 - **Email:** Not public – call the office
 - **Specialties:** Cataract/ophthalmic surgery (2 ORs)
-- **Chain:** Newsom Eye (Medical Practice Management Services LLC, Tampa) – verify
-- **Notes:** AHCA: Gainesville Surgery Center Holdings LLC 100%; managed by Medical Practice Management Services LLC (Tampa, 13904 N Dale Mabry Hwy). Founded 1983 by Dr. William Newsom; practice now Newsom Eye (formerly Eye Associates of Gainesville). Newsom Eye looks physician-owned (multi-site, Tampa-based management) – verify no PE partner.
+- **Chain:** Newsom Eye
+- **Notes:** AHCA: Gainesville Surgery Center Holdings LLC 100%; managed by Medical Practice Management Services LLC (Tampa, 13904 N Dale Mabry Hwy). Founded 1983 by Dr. William Newsom; practice now Newsom Eye (formerly Eye Associates of Gainesville). Newsom Eye looks physician-owned (multi-site, Tampa-based management) – verify no PE partner. Newsom Eye link (Medical Practice Management Services LLC, Tampa): verify. Website per AHCA profile (AHCA now lists the management company as Top Paymaster LLC).
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5599; npiregistry.cms.hhs.gov (NPI 1336184027); prweb.com (T. Hunter Newsom joins Eye Associates of Gainesville); vitals.com (Eye Surgicenter)
 
 ---
@@ -313,11 +313,11 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** B – Independent ASC
 - **Address:** 3256 S Pine Ave, Ocala, FL 34471
 - **Phone:** (352) 401-1919
-- **Website:** verify
+- **Website:** www.7hillgastro.com/endoscopyandsurgicalcenter
 - **Contact:** Vishnu P. Reddy, MD – Medical director, 100% owner; Candy Paquette – Administrator (AHCA)
 - **Email:** Not public – call the office
 - **Specialties:** Endoscopy, colonoscopy
-- **Notes:** Related NPIs at the address: Embassy Surgical Center LLC (Vijitha Reddy), Millennium Surgical Institute LLC.
+- **Notes:** Related NPIs at the address: Embassy Surgical Center LLC (Vijitha Reddy), Millennium Surgical Institute LLC. Website per AHCA profile.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=218526; npiregistry.cms.hhs.gov (NPI 1295710317); npiregistry.cms.hhs.gov (NPI 1295119675)
 
 ---
@@ -327,11 +327,11 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** B – Independent ASC
 - **Address:** 1950 SW 18th Ct, Suite 102, Ocala, FL 34471
 - **Phone:** (352) 789-6575 (alt. (352) 861-8555)
-- **Website:** verify
+- **Website:** None found
 - **Contact:** Thimmiah Kumar, MD – CEO, 30% owner; Migdalia Sanes – Administrator (AHCA)
 - **Email:** Not public – call the office
 - **Specialties:** Endoscopy, general surgery
-- **Notes:** Physician-owned: Kumar 30%, Latif Hamed 25%, Seaborn Hunt 23%, Bheema Singu 20%.
+- **Notes:** Physician-owned: Kumar 30%, Latif Hamed 25%, Seaborn Hunt 23%, Bheema Singu 20%. Website: none found (AHCA lists none; directory listings only).
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=264584; npiregistry.cms.hhs.gov (NPI 1417190935)
 
 ---
@@ -341,11 +341,11 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** B – Independent ASC
 - **Address:** 3320 SW 34th Cir, Ocala, FL 34474
 - **Phone:** (352) 629-8154
-- **Website:** verify
+- **Website:** ocalaplasticsurgery.com
 - **Contact:** James Rogers, MD – Administrator, 50% owner; Navinderdeep S. Nijher, MD – 50% owner
 - **Email:** Not public – call the office
 - **Specialties:** Plastic and reconstructive surgery
-- **Notes:** Linked practice: Aesthetic Center for Cosmetic & Reconstructive Surgery.
+- **Notes:** Linked practice: Aesthetic Center for Cosmetic & Reconstructive Surgery. Website per AHCA profile.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5468; npiregistry.cms.hhs.gov (NPI 1932106119); npiregistry.cms.hhs.gov (NPI 1104877729)
 
 ---
@@ -355,11 +355,11 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** B – Independent ASC
 - **Address:** 3201 SW 34th St, Ocala, FL 34474
 - **Phone:** (352) 237-1385
-- **Website:** verify
+- **Website:** surgeryatosc.com
 - **Contact:** Noemi Madera – Administrator (AHCA); Ira Klimberg, MD – President (NPI, Specialty Surgery of Ocala); Perinchery Narayan, MD – Medical director (NPI)
 - **Email:** Not public – call the office
 - **Specialties:** Urology, general surgery
-- **Notes:** AHCA owner of record Multispecialty Surgery Center LLC (100%, members not listed – verify). Licence re-issued 11/2019.
+- **Notes:** AHCA owner of record Multispecialty Surgery Center LLC (100%, members not listed – verify). Licence re-issued 11/2019. Website per AHCA profile.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5308; npiregistry.cms.hhs.gov (NPI 1669720439); npiregistry.cms.hhs.gov (NPI 1538119185)
 
 ---
@@ -369,12 +369,12 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** B – Independent ASC
 - **Address:** 1609 SW 17th St, Suite 300, Ocala, FL 34471
 - **Phone:** (352) 342-9100 (alt. (352) 615-8035)
-- **Website:** verify
+- **Website:** ascocala.com
 - **Contact:** Emily Sleeper – Administrator (AHCA)
 - **Email:** Not public – call the office
 - **Specialties:** Pain, orthopaedics, general surgery (verify mix)
-- **Chain:** SurgCenter Development (32%); USPI minority (8%)
-- **Notes:** Licensed 8/2024. AHCA: Surgical Center Development 5 LLC 32% (SurgCenter Development – developer/manager), physicians Brent Compton, Jose Jiron, Vijay Gutti Babu 10% each, Chayapathy Jollu 9%, Stephen Reynolds 8%, USP Orlando, Inc. 8% (USPI minority). Physician-majority, so tier B.
+- **Chain:** SurgCenter Development
+- **Notes:** Licensed 8/2024. AHCA: Surgical Center Development 5 LLC 32% (SurgCenter Development – developer/manager), physicians Brent Compton, Jose Jiron, Vijay Gutti Babu 10% each, Chayapathy Jollu 9%, Stephen Reynolds 8%, USP Orlando, Inc. 8% (USPI minority). Physician-majority, so tier B. SurgCenter Development 32%; USPI minority 8%. Website per AHCA profile.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=534801; npiregistry.cms.hhs.gov (NPI 1952151490)
 
 ---
@@ -384,12 +384,12 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** B – Independent ASC
 - **Address:** 2301 SE 3rd Ave, Bldg 200, Ocala, FL 34471
 - **Phone:** (352) 351-0029
-- **Website:** verify
+- **Website:** gracesurgerycenter.com
 - **Contact:** Paul Jo, MD – President, 100% owner (AHCA)
 - **Email:** Not public – call the office
 - **Specialties:** Urology
-- **Chain:** Advanced Urology Institute – verify
-- **Notes:** Linked to Advanced Urology Institute (multi-site FL urology group); check for any MSO/PE partner.
+- **Chain:** Advanced Urology Institute
+- **Notes:** Linked to Advanced Urology Institute (multi-site FL urology group); check for any MSO/PE partner. Advanced Urology Institute link: verify. Website per AHCA profile.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=402830; npiregistry.cms.hhs.gov (NPI 1396214938); npiregistry.cms.hhs.gov (NPI 1306878145)
 
 ---
@@ -399,12 +399,12 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** B – Independent ASC
 - **Address:** 12117 County Road 103, Oxford, FL 34484
 - **Phone:** (352) 626-8989
-- **Website:** verify
+- **Website:** ascoxford.com
 - **Contact:** Harvey Taub, MD – Administrator / Director (Advanced Urology Institute market president)
 - **Email:** Not public – call the office
 - **Specialties:** Urology (AUI physicians)
-- **Chain:** Advanced Urology Institute – verify
-- **Notes:** Eight physicians at 12% each (Andrew Sher, Dinesh Rao, Ed King, Harvey Taub, John Lynam, Mark Dersch, Richard Roach, Saumil Karavadia). Next door to Advanced Urology Institute (12109 CR 103).
+- **Chain:** Advanced Urology Institute
+- **Notes:** Eight physicians at 12% each (Andrew Sher, Dinesh Rao, Ed King, Harvey Taub, John Lynam, Mark Dersch, Richard Roach, Saumil Karavadia). Next door to Advanced Urology Institute (12109 CR 103). Advanced Urology Institute link: verify. Website per AHCA profile.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=422236; npiregistry.cms.hhs.gov (NPI 1033760723); npiregistry.cms.hhs.gov (NPI 1023447935)
 
 ---
@@ -414,11 +414,11 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** B – Independent ASC
 - **Address:** 13838 N US Hwy 441, Lady Lake (The Villages), FL 32159
 - **Phone:** (352) 753-0526 (alt. (352) 753-1612)
-- **Website:** verify
+- **Website:** agsaflorida.com
 - **Contact:** Lily Tran, MD – Administrator, 65% owner
 - **Email:** Not public – call the office
 - **Specialties:** Endoscopy
-- **Notes:** Ismail A. Ismail 20%, Garth Otto George 15%.
+- **Notes:** Ismail A. Ismail 20%, Garth Otto George 15%. Website per AHCA profile (practice site shared with Lake Surgery & Endoscopy Center, Leesburg).
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5439; npiregistry.cms.hhs.gov (NPI 1639105455)
 
 ---
@@ -428,11 +428,11 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** B – Independent ASC
 - **Address:** 9580 N US Hwy 301, Wildwood, FL 34785
 - **Phone:** (973) 204-4631 (AHCA); alt. (352) 633-0703 (NPI)
-- **Website:** verify
+- **Website:** nuwaworld.com
 - **Contact:** Uzoma Nwaubani, MD – Owner, 100%
 - **Email:** Not public – call the office
 - **Specialties:** Pelvic floor/urogynecologic surgery
-- **Notes:** Licensed 9/2020; NPI entity Bellefull LLC.
+- **Notes:** Licensed 9/2020; NPI entity Bellefull LLC. Website per AHCA profile.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=412176; npiregistry.cms.hhs.gov (NPI 1982227104)
 
 ---
@@ -442,11 +442,11 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** B – Independent ASC
 - **Address:** 3075 W Gulf to Lake Hwy, Lecanto, FL 34461
 - **Phone:** (352) 527-0102
-- **Website:** verify
+- **Website:** lecantosurgery.com
 - **Contact:** Shannon Bryant – Administrator (AHCA); Layne Lowrey – Administrator (NPI)
 - **Email:** Not public – call the office
 - **Specialties:** Urology
-- **Notes:** Citrus County (optional). Physician-owned: Michael Desautel, Paresh Desai, Rajinikanth Ayyathurai, Udaya Kumar 22% each; Manuel Seneriz 8%.
+- **Notes:** Citrus County (optional). Physician-owned: Michael Desautel, Paresh Desai, Rajinikanth Ayyathurai, Udaya Kumar 22% each; Manuel Seneriz 8%. Website per AHCA profile.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5376; npiregistry.cms.hhs.gov (NPI 1821068289)
 
 ---
@@ -456,12 +456,12 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Endoscopy Center of Ocala, 1160 SE 18th Pl, Ocala 34471; Orthopaedic Surgery Center, 4600 Newberry Rd, Gainesville 32607; Orthopaedic SC of Ocala, 1600 SE 17th St, Ocala 34471; Citrus Endoscopy & SC, 6412 W Gulf to Lake Hwy, Crystal River 34429; Suncoast Endoscopy, 3621 E Forest Dr, Inverness 34453
 - **Phone:** (352) 732-8905; (352) 367-2310; (352) 512-9210; (352) 563-0223; (352) 637-2787; corporate (615) 240-3820
-- **Website:** verify
+- **Website:** endoscopycenterofocala.com
 - **Contact:** Corporate supply chain (AmSurg, 1A Burton Hills Blvd, Nashville); site administrators Melissa Gilbert, Vickie Sullivan, Laura Smith, Samantha Ramos, Allison Greenman (AHCA)
 - **Email:** Not public – call the office
 - **Specialties:** Endoscopy, orthopaedics
-- **Chain:** AmSurg (Ascension) – chain already logged
-- **Notes:** AmSurg 51% in each, physician groups 49%. Chain already logged.
+- **Chain:** AmSurg
+- **Notes:** AmSurg 51% in each, physician groups 49%. Chain already logged. AmSurg with Ascension. Websites per AHCA: oscbrokenbones.com (Ortho SC Gainesville), ocalaorthosurgery.com, citrusendoscopycenter.com, suncoastendoscopycenter.com.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5477; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5428; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=369236; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5524; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5429
 
 ---
@@ -471,12 +471,12 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Marion Surgery Center, 2207 SW 1st Ave, Ocala 34471; Lake Endoscopy Center, 17355 SE 109th Ter Rd, Summerfield 34491; Villages Endoscopy Center, 10900 SE 174th Pl, Summerfield 34491
 - **Phone:** (352) 732-4020; (352) 245-0846; (352) 245-7427
-- **Website:** verify
+- **Website:** marionsurg.com
 - **Contact:** Corporate supply chain (USPI); administrators Nicole Miller, Stephen Yokum, Jennifer Taylor (AHCA)
 - **Email:** Not public – call the office
 - **Specialties:** Multispecialty, endoscopy
-- **Chain:** USPI (Tenet) incl. NSCH – chain already logged; Covenant Surgical Partners (Villages Endoscopy) – already logged
-- **Notes:** Marion SC: NSCH 60% (USPI Holding manager). Lake Endoscopy: NSCH 55% + Endoscopy Center of Ocala Inc 45%. Villages Endoscopy: Covenant Surgical Partners 51%, Drs. Nehme Gabriel 30% and Soundarapandian Baskar 18%, managed by USP Domestic Holdings. Chain already logged.
+- **Chain:** USPI (Tenet)
+- **Notes:** Marion SC: NSCH 60% (USPI Holding manager). Lake Endoscopy: NSCH 55% + Endoscopy Center of Ocala Inc 45%. Villages Endoscopy: Covenant Surgical Partners 51%, Drs. Nehme Gabriel 30% and Soundarapandian Baskar 18%, managed by USP Domestic Holdings. Chain already logged. Villages Endoscopy is Covenant Surgical Partners 51% (USPI-managed); the others via NSCH. Websites per AHCA: lakeendoscopycenter.com; villagesendoscopy.com.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=347945; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=207053; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=165569
 
 ---
@@ -486,12 +486,12 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Laser & Outpatient SC, 6925 NW 11th Pl, Gainesville 32605; Advanced SC at Brownwood, 2955 Brownwood Blvd, Suite 208, The Villages 32163
 - **Phone:** (352) 331-1590; (352) 775-1734
-- **Website:** verify
+- **Website:** laserandoutpatientsurgerycenter.com
 - **Contact:** Corporate supply chain (Surgery Partners); administrators Kristin A. Herfurth, Alden Joseph Morange III (AHCA)
 - **Email:** Not public – call the office
 - **Specialties:** Ophthalmic (Gainesville); multispecialty incl. orthopaedics, pain, dialysis access (Brownwood)
-- **Chain:** Surgery Partners (NovaMed) – chain already logged
-- **Notes:** Laser & Outpatient: NovaMed Acquisition Co 54%, managed by NovaMed LLC. Brownwood (licensed 6/2024): managed by Surgery Center Holdings, Inc.; VH Villages Holdings 35%, Timothy Van de Leur 23%, Orthopedic Care Partners Mgmt 16%; NPI entity "Center for Advanced Healthcare at Brownwood" shares an authorized official with NovaMed. Nephrologist Timothy Rogers billed 36902×505 at this address in 2024 – a large dialysis-access volume, worth a secondary pitch. Chain already logged.
+- **Chain:** Surgery Partners
+- **Notes:** Laser & Outpatient: NovaMed Acquisition Co 54%, managed by NovaMed LLC. Brownwood (licensed 6/2024): managed by Surgery Center Holdings, Inc.; VH Villages Holdings 35%, Timothy Van de Leur 23%, Orthopedic Care Partners Mgmt 16%; NPI entity "Center for Advanced Healthcare at Brownwood" shares an authorized official with NovaMed. Nephrologist Timothy Rogers billed 36902×505 at this address in 2024 – a large dialysis-access volume, worth a secondary pitch. Chain already logged. Via NovaMed. Websites per AHCA; Brownwood ASC is ascbrownwood.com (AHCA manager NueHealth Management Services II, LLC).
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=182096; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=519037; npiregistry.cms.hhs.gov (NPI 1831116698); npiregistry.cms.hhs.gov (NPI 1689439838); data.cms.gov 2024 Medicare Physician & Other Practitioners by provider & service (NPI 1073511952: Rogers 36902)
 
 ---
@@ -501,12 +501,12 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 8564 County Road 466, Suite 101, Lady Lake (The Villages), FL 32162
 - **Phone:** (352) 561-4950
-- **Website:** verify
+- **Website:** santafesurgerycenter.com
 - **Contact:** David W. Shoemaker – Administrator (AHCA); corporate procurement at Center for Sight Management LLC (University Park, FL)
 - **Email:** Not public – call the office
 - **Specialties:** Cataract/ophthalmic
-- **Chain:** US Eye (Center for Sight; Pamlico Capital) – new
-- **Notes:** AHCA: US Eye, LLC 86%, Sridhar Pinamenini 10%, Johnny Wu 2%; managed by Center for Sight Management LLC. US Eye is backed by Pamlico Capital. NEW chain for chains.md.
+- **Chain:** US Eye LLC
+- **Notes:** AHCA: US Eye, LLC 86%, Sridhar Pinamenini 10%, Johnny Wu 2%; managed by Center for Sight Management LLC. US Eye is backed by Pamlico Capital. NEW chain for chains.md. US Eye via Center for Sight. Website per AHCA profile.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=268635; pamlicocapital.com (US Eye growth investment); beckersasc.com (US Eye)
 
 ---
@@ -516,12 +516,12 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 13945 N US Hwy 441, The Villages, FL 32159
 - **Phone:** (352) 561-2900
-- **Website:** verify
+- **Website:** www.treatingpain.com/nscoa-lady-lake
 - **Contact:** Windy Bowen-Horn – Administrator (AHCA); corporate Delray Beach (561) 241-9300
 - **Email:** Not public – call the office
 - **Specialties:** Interventional pain
-- **Chain:** Prospira PainCare – chain already logged
-- **Notes:** Owner Florida Pain & Rehabilitation Associates Inc 100%, managed by Prospira PainCare. Chain already logged.
+- **Chain:** Prospira PainCare
+- **Notes:** Owner Florida Pain & Rehabilitation Associates Inc 100%, managed by Prospira PainCare. Chain already logged. Location page per AHCA profile.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=333439; npiregistry.cms.hhs.gov (NPI 1063853174)
 
 ---
@@ -531,12 +531,12 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 17560 SE 109th Ter Rd, Summerfield, FL 34491 (mailing 17560 US Hwy 441, Mount Dora)
 - **Phone:** (352) 735-2020
-- **Website:** verify
+- **Website:** www.midfloridaeye.com/surgery-center.htm
 - **Contact:** Stephanie McKee – Administrator (AHCA); George Neal – President (NPI)
 - **Email:** Not public – call the office
 - **Specialties:** Multispecialty
-- **Chain:** Unknown corporate holding (Opening Day Borrower 111, LLC) – verify
-- **Notes:** AHCA owner and manager: Opening Day Borrower 111, LLC (100%), a financing-vehicle name that suggests a corporate or PE owner; parent not identified – verify before pitching. Licence active.
+- **Chain:** Opening Day Borrower 111, LLC
+- **Notes:** AHCA owner and manager: Opening Day Borrower 111, LLC (100%), a financing-vehicle name that suggests a corporate or PE owner; parent not identified – verify before pitching. Licence active. Opening Day Borrower 111, LLC: parent unknown, verify. FLAG: AHCA now lists web address midfloridaeye.com and management company EyeCare Services Partners Management, LLC - appears to be Mid Florida Eye Center's ASC under an EyeSouth-type platform; verify owner.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=221178; npiregistry.cms.hhs.gov (NPI 1629262274)
 
 ---
@@ -546,12 +546,12 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 13940 N US Hwy 441, Suite 500/500A, Lady Lake, FL 32159
 - **Phone:** (352) 218-8638
-- **Website:** verify
+- **Website:** www.usaveinclinics.com/company/locations/florida/the-villages
 - **Contact:** Corporate procurement (USA Clinics Group); Yan Katsnelson – Owner (NPI)
 - **Email:** Not public – call the office
 - **Specialties:** Vein ablation, PAD
-- **Chain:** USA Clinics Group – chain already logged
-- **Notes:** Chain already logged.
+- **Chain:** USA Clinics Group
+- **Notes:** Chain already logged. Company pages confirm the Lady Lake clinic at 13940 N US Hwy 441, Ste 501.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1922706050); npiregistry.cms.hhs.gov (NPI 1417623810)
 
 ---
@@ -561,12 +561,12 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 8550 NE 138th Ln, Suite 2000D, Lady Lake, FL 32159
 - **Phone:** (866) 607-2308 (NPI – verify)
-- **Website:** verify
+- **Website:** metroveincenters.com
 - **Contact:** Corporate procurement; Matt Kirk – Authorized official (NPI; a Matt Kirk is listed as Metro Vein Centers CRO)
 - **Email:** Not public – call the office
 - **Specialties:** Vein treatment
-- **Chain:** Metro Vein Centers – chain already logged (link to verify)
-- **Notes:** NPI enumerated 2023 as "MVC FL"; the Metro Vein link rests on the authorized official's name. Verify. Chain already logged.
+- **Chain:** Metro Vein Centers
+- **Notes:** NPI enumerated 2023 as "MVC FL"; the Metro Vein link rests on the authorized official's name. Verify. Chain already logged. Metro Vein Centers link: verify. FLAG: Metro Vein's own site lists clinics only in NY, NJ, CT, MI, PA, AZ, IL, GA, TX - no Florida location found; the Metro Vein link is doubtful.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1154002772); torre.ai (Matt Kirk profile – Metro Vein Centers)
 
 ---
