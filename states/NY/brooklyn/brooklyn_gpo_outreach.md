@@ -18,7 +18,7 @@ Contact details come from public directories (NPI registry, NYS DOH, practice we
 | 6 | A | Premier Vascular NY – Brooklyn office | Vascular / endovascular surgery practice (OBL) – multi-site | 2035 Ralph Ave, Suite C, Brooklyn, NY (verify – address from search snippet only) | (718) 701-8181 (main line, Queens & Brooklyn) | Dr. Nirav Patel, DO, FACOS – Vascular & Endovascular Surgeon (practice lead) |
 | 7 | A | Chinatown Cardiology – Brooklyn (Borough Park) office | Cardiology practice with office-based peripheral cath lab (OBL) | 5816 Fort Hamilton Pkwy, Brooklyn, NY 11219 (directory listing – verify suite) | (718) 686-8838 | Practice administrator (not public). Physicians listed include Dr. Frank Tung, Dr. Doris Chan (interventional cardiology) |
 | 8 | A | Vascular Institute of New York | Vascular office (OBL) – STATUS UNCERTAIN | 960 50th St, Brooklyn, NY 11219 | Not confirmed – one listing marks it CLOSED | Not found |
-| 9 | B | Brooklyn Surgery Center | Multi-specialty ASC (9 ORs, Medicare-certified, AAAHC) | 6010 Bay Pkwy, Brooklyn, NY 11204 | (718) 259-4272 (alt. (718) 475-1700) | Administrator – Phil Marino was listed in 2019 (verify current) |
+| 9 | B | Brooklyn Surgery Center | Multi-specialty ASC (9 ORs, Medicare-certified; [accreditation detail removed]) | 6010 Bay Pkwy, Brooklyn, NY 11204 | (718) 259-4272 (alt. (718) 475-1700) | Administrator – Phil Marino was listed in 2019 (verify current) |
 | 10 | B | Bridge Street ASC (CHC Surgical Center, LLC) | Multi-specialty ASC | 79 Bridge St, Brooklyn, NY 11201 | (917) 450-4527 (NPI); alt. (718) 422-7600 (CHC Surgical Center listing) | Administrator (not public) |
 | 11 | B | GoldStep Ambulatory Surgery Center, LLC | Multi-specialty ASC (Medicare-certified) | 3007 Farragut Rd, 5th Fl, Brooklyn, NY 11210 | (718) 253-1582 (NPI); alt. (347) 915-1177 | Administrator (not public) |
 | 12 | B | SurgiCare of Brooklyn (NY Center for Specialty Surgery) | Multi-specialty ASC | 313 43rd St, Brooklyn, NY 11232 | Not found – check surgicarebrooklyn.com | Administrator (not public) |
@@ -30,7 +30,7 @@ Contact details come from public directories (NPI registry, NYS DOH, practice we
 | 18 | B | All City Family Healthcare Center – AFHC Ambulatory Surgery Center | Multi-specialty ASC (4 ORs, Medicare-certified, Joint Commission) | 3632 Nostrand Ave, Brooklyn, NY 11229 | (718) 332-4409 | Nasser F. Hassan – President (NPI authorized official) |
 | 19 | B | Millennium Ambulatory Surgery Center, LLC | Multi-specialty ASC | 1408 Ocean Ave, Brooklyn, NY 11230 | (718) 725-8900 (NYS DOH); alt. (347) 386-2870 | Administrator (not public) |
 | 20 | B | Endoscopic Ambulatory Specialty Center of Bay Ridge | GI / endoscopy ASC (1 OR, Medicare-certified) | 7601 Fourth Ave, Brooklyn, NY 11209 | (718) 745-8879 (NYS DOH); alt. (718) 745-0623 | Dr. Harry G. DeMeo, MD – Director (NYS DOH listing) |
-| 21 | C | USA Vascular Centers / USA Vein Clinics / USA Fibroid Centers – Brooklyn sites (USA Clinics Group) | National OBL chain – vascular, vein, fibroid | 924 Flatbush Ave, Brooklyn, NY 11226; 441 Knickerbocker Ave Ste B, Brooklyn, NY 11237 (AAAHC); USA Fibroid Centers – 86th St, Bensonhurst | Use website scheduling / corporate line | Corporate supply-chain / procurement (USA Clinics Group) |
+| 21 | C | USA Vascular Centers / USA Vein Clinics / USA Fibroid Centers – Brooklyn sites (USA Clinics Group) | National OBL chain – vascular, vein, fibroid | 924 Flatbush Ave, Brooklyn, NY 11226; 441 Knickerbocker Ave Ste B, Brooklyn, NY 11237 ([accreditation detail removed]); USA Fibroid Centers – 86th St, Bensonhurst | Use website scheduling / corporate line | Corporate supply-chain / procurement (USA Clinics Group) |
 | 22 | C | Metro Vein Centers – Brooklyn (Williamsburg & Downtown) | Vein clinic chain (IAC-accredited) | 150 Meserole St, 2nd Fl, Brooklyn, NY 11206 (Williamsburg); + Downtown Brooklyn location | (347) 252-9032 (Williamsburg) | Corporate procurement; Brooklyn physician listed: Dr. Shubha Varma |
 | 23 | C | Vein Treatment Clinic – Brooklyn (Brooklyn Heights) | Vein clinic chain | 188 Montague St, 10th Fl, Brooklyn, NY 11201 | (646) 631-3516 | Dr. Sareh Rajaee, MD, MPH – physician at the Brooklyn clinic; corporate procurement |
 | 24 | C | Center for Vein Restoration – Brooklyn | Vein clinic chain (largest US vein network) | 32 Court St, Suite 2200, Brooklyn, NY 11201 | (240) 249-8250 (CVR central line) | Corporate supply chain (CVR, HQ Maryland); Brooklyn physician: Dr. Shubha Varma |
@@ -655,7 +655,7 @@ Best regards,
 ### 21. USA Vascular Centers / USA Vein Clinics / USA Fibroid Centers – Brooklyn sites (USA Clinics Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
-- **Address:** 924 Flatbush Ave, Brooklyn, NY 11226; 441 Knickerbocker Ave Ste B, Brooklyn, NY 11237 (AAAHC); USA Fibroid Centers – 86th St, Bensonhurst
+- **Address:** 924 Flatbush Ave, Brooklyn, NY 11226; 441 Knickerbocker Ave Ste B, Brooklyn, NY 11237 ([accreditation detail removed]); USA Fibroid Centers – 86th St, Bensonhurst
 - **Phone:** Use website scheduling / corporate line
 - **Website:** usavascularcenters.com; usaveinclinics.com; usafibroidcenters.com
 - **Contact:** Corporate supply-chain / procurement (USA Clinics Group)

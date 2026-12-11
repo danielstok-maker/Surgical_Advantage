@@ -2,48 +2,48 @@
   "state": "NY",
   "area": "Westchester County",
   "searched_on": "2026-12-11",
-  "notes": "Email drafts paused – list only. Westchester is heavily consolidated: most vascular surgery, IR and interventional cardiology is employed by hospital systems (WMCHealth/Westchester Heart & Vascular, Columbia/NYP, Montefiore incl. White Plains Hospital, Northwell/Phelps/Northern Westchester, St. John's Riverside, St. Joseph's), so independent tier-A leads are thin: 5 solid, 3 weak registry-only. ASC list from the CMS Provider of Services file (iQIES Q3 2026) and CMS ASC quality data: 7 active Medicare ASCs in Westchester (+2 terminated: White Plains ASC 226 Westchester Ave; Hudson Valley Center for Digestive Health, Cortlandt Manor). Office suites from the QuadA and AAAHC directories (AAAHC searched for 26 Westchester towns; it confirmed Surgical Specialty Center, Eye Surgery Center of Westchester, Rye ASC, Gastroenterology of Westchester and Yorktown's Northern Westchester Facility Project as AAAHC-accredited); practices from NPI taxonomy sweeps (Vascular Surgery, V&IR, Interventional Cardiology, Cardiovascular Disease, Ambulatory Surgical) over ZIPs 105xx-108xx. Corrections to the brief: WESTMED belongs to Summit Health/VillageMD (not Optum); Scarsdale Medical Group belongs to White Plains Hospital/Montefiore (not Summit Health). Left off (hospital-employed): Vascular Surgeons of Westchester PLLC and Cardiology Consultants of Westchester PC (19 Bradhurst Ave, Hawthorne; absorbed into WMCHealth's Westchester Heart & Vascular), Westchester Heart Specialists LLP (New Rochelle; part of Montefiore since 2012), Westchester Cardiology Associates (now NYP Medical Group/WPH), Westchester Surgical Specialists PLLC Yonkers (ColumbiaDoctors), Dr. Rajiv Chander (St. Joseph's Medical Practice), Sleepy Hollow vascular surgeons at 755 N Broadway (Phelps/Northwell), Dr. Richard Karanfilian (Montefiore New Rochelle). Left off (other area lists): Premier Vascular NY – Yonkers office of Dr. Nirav Patel, 125 Corporate Blvd Ste 307 (Brooklyn list); K & H Medical PLLC QuadA suite at 88 Ashford Ave, Dobbs Ferry (USA Clinics physician entity – added to the USA Clinics row); New York Pain Consultants (AAAHC suite at 550 Mamaroneck Ave, Ste 503, Harrison; multi-site pain group with Manhattan/LI offices and a corporate RCM office – HQ is not Westchester, possibly PE-backed); Sono Bello Westchester (AAAHC, cosmetic chain); Swift Vein and Vascular / South Westchester Vein & Vascular (Bronx list) – no Westchester office found in NPI or search. Left off (stale/closed/out of area): Dahlia Plummer, MD PC and Lockwood Endoscopy & Office Based Surgery PC (New Rochelle; NPIs 2008-2009, physicians appear to have moved); Cortlandt Medical Endoscopy OBS PC (NPI 2008); Putnam GI and Westchester Putnam Gastroenterology (Carmel – Putnam County); plastic-surgery office suites (Central Avenue OBS, Westchester Plastic Surgery, 10 Chester Ave, 12 Greenridge Ave, etc.); Boro Medical (Yonkers; allergy/derm despite vascular taxonomy); Rye Brook Cardiology & Vascular Medicine (NPI 2015; physician now uses a WMC line). Blocked from this session: practice websites (ccwpc.com, jaincv.com, perfectleg.com, metroveincenters.com, optum.com), health.ny.gov, montefioreeinstein.org, beckershospitalreview.com. The IAC locator works but its page says the list may not be used for marketing – not used for prospecting. Pain-only practices removed 2026-12-11 (outside device categories, per main chat): Interventional Pain Management Services, Spine and Pain Medical.",
+  "notes": "Email drafts paused – list only. Westchester is heavily consolidated: most vascular surgery, IR and interventional cardiology is employed by hospital systems (WMCHealth/Westchester Heart & Vascular, Columbia/NYP, Montefiore incl. White Plains Hospital, Northwell/Phelps/Northern Westchester, St. John's Riverside, St. Joseph's), so independent tier-A leads are thin: 5 solid, 3 weak registry-only. ASC list from the CMS Provider of Services file (iQIES Q3 2026) and CMS ASC quality data: 7 active Medicare ASCs in Westchester (+2 terminated: White Plains ASC 226 Westchester Ave; Hudson Valley Center for Digestive Health, Cortlandt Manor). ASC accreditors are taken from CMS POS (AAAHC per CMS POS for Gastroenterology of Westchester, Surgical Specialty Center, Rye ASC and the ASC of Westchester; The Joint Commission for NY Endoscopy Center). Office-lab claims now rest on 2024 Medicare billing by NPI (data.cms.gov). Practices from NPI taxonomy sweeps (Vascular Surgery, V&IR, Interventional Cardiology, Cardiovascular Disease, Ambulatory Surgical) over ZIPs 105xx-108xx. Corrections to the brief: WESTMED belongs to Summit Health/VillageMD (not Optum); Scarsdale Medical Group belongs to White Plains Hospital/Montefiore (not Summit Health). Left off (hospital-employed): Vascular Surgeons of Westchester PLLC and Cardiology Consultants of Westchester PC (19 Bradhurst Ave, Hawthorne; absorbed into WMCHealth's Westchester Heart & Vascular), Westchester Heart Specialists LLP (New Rochelle; part of Montefiore since 2012), Westchester Cardiology Associates (now NYP Medical Group/WPH), Westchester Surgical Specialists PLLC Yonkers (ColumbiaDoctors), Dr. Rajiv Chander (St. Joseph's Medical Practice), Sleepy Hollow vascular surgeons at 755 N Broadway (Phelps/Northwell), Dr. Richard Karanfilian (Montefiore New Rochelle). Left off (other area lists): Premier Vascular NY – Yonkers office of Dr. Nirav Patel, 125 Corporate Blvd Ste 307 (Brooklyn list); New York Pain Consultants (550 Mamaroneck Ave, Ste 503, Harrison; multi-site pain group with Manhattan/LI offices and a corporate RCM office – HQ is not Westchester, possibly PE-backed); Sono Bello Westchester (cosmetic chain); Swift Vein and Vascular / South Westchester Vein & Vascular (Bronx list) – its NPI lists a Scarsdale office (441 Central Park Ave); listed once, in the Bronx. Left off (stale/closed/out of area): Dahlia Plummer, MD PC and Lockwood Endoscopy & Office Based Surgery PC (New Rochelle; NPIs 2008-2009, physicians appear to have moved); Cortlandt Medical Endoscopy OBS PC (NPI 2008); Putnam GI and Westchester Putnam Gastroenterology (Carmel – Putnam County); plastic-surgery office suites (Central Avenue OBS, Westchester Plastic Surgery, 10 Chester Ave, 12 Greenridge Ave, etc.); Boro Medical (Yonkers; allergy/derm despite vascular taxonomy); Rye Brook Cardiology & Vascular Medicine (NPI 2015; physician now uses a WMC line). Blocked from this session: practice websites (ccwpc.com, jaincv.com, perfectleg.com, metroveincenters.com, optum.com), health.ny.gov, montefioreeinstein.org, beckershospitalreview.com. Pain-only practices removed 2026-12-11 (outside device categories, per main chat): Interventional Pain Management Services, Spine and Pain Medical. Clean-up 2026-12-11 under rule 0: citations of accreditation directories whose terms forbid commercial/automated use were removed; facts that came only from them are removed or marked '[accreditation detail removed]'. Dropped 2026-12-11 under rule 0: Rye Eye Surgery, LLC (167 Purchase St, Rye) – found only through an accreditation directory; its NPI dates from 2010 and no ophthalmologist has billed Medicare from 167 Purchase St since 2020, so no allowed source shows it active; Northeast Surgery, P.C. (666 Lexington Ave, Mount Kisco) – found only through an accreditation directory; NPI from 2009 and Dr. John Farella has no Medicare billing 2020-2024. Westchester Vascular PLLC is no longer status-uncertain (2024 billing at 88 Ashford Ave); the earlier USA Clinics/Dobbs Ferry link rested only on a directory record and was removed.",
   "facilities": [
     {
       "tier": "A",
       "facility": "Sachin Kumar Amruthlal Jain Cardiovascular, P.C. (Jain CV; also Jain Medical PC)",
-      "type": "Interventional/endovascular cardiology office with QuadA-accredited procedure suite (likely OBL)",
+      "type": "Interventional/endovascular cardiology office with in-office peripheral/vein procedures (OBL – supported by 2024 Medicare data)",
       "specialties": "Interventional cardiology, PAD, varicose veins, arterial insufficiency (RPVI-credentialed per directories)",
       "address": "944 N Broadway, Suite 202, Yonkers, NY 10701 (Jain Medical PC: Suite 106, same building)",
-      "phone": "(917) 942-8825 (NPI/QuadA); alt. (718) 920-5413 on Montefiore Einstein directory – verify",
+      "phone": "(917) 942-8825 (NPI); alt. (718) 920-5413 on Montefiore Einstein directory – verify",
       "website": "jaincv.com (could not be opened from this session)",
       "contact": "Dr. Sachin Kumar Amruthlal Jain, MD – President, interventional cardiologist (NPI authorized official)",
       "email": "Not public – call (917) 942-8825",
-      "notes": "Best Westchester OBL lead: QuadA lists the practice as an 'Outpatient Procedural' facility, and directories describe him as an endovascular specialist (PAD, veins). Confirm in-office peripheral work. He also appears on the Montefiore Einstein faculty directory – check the PC is not hospital-owned. Org NPI 1073003190; Jain Medical PC 1619530268; physician 1134384951.",
+      "notes": "Best Westchester OBL lead: 2024 Medicare billing for Dr. Jain (NPI 1134384951, 944 N Broadway Ste 106) shows office-setting ultrasound-guided vein ablation/sclerotherapy (CPT 36465, 168 services), office extremity/aortic angiography interpretation (75716, 75625) and intravascular ultrasound (37252/37253), plus a large office vascular-ultrasound volume – consistent with an in-office peripheral lab. Coronary caths are billed in a facility. He also appears on the Montefiore Einstein faculty directory – check the PC is not hospital-owned. Org NPI 1073003190; Jain Medical PC 1619530268; physician 1134384951.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1073003190, 1619530268, 1134384951)",
-        "quada.org/en/facility-directory (hubspot-cache.json)",
         "zocdoc.com/practice/sachin-kumar-amruthlal-jain-cardiovascular-pc-58253",
         "medifind.com/doctors/sachin-k-jain/11127664",
-        "montefioreeinstein.org/profiles/1134384951"
+        "montefioreeinstein.org/profiles/1134384951",
+        "data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1134384951"
       ]
     },
     {
       "tier": "A",
       "facility": "MAJ Surgery, P.C. / Heshmat Majlessi, MD, PC (Rye Vein Laser Center)",
-      "type": "Vascular surgery office with QuadA-accredited procedure suite (vein OBL)",
+      "type": "Vascular surgery office with in-office vein procedures (vein OBL – supported by 2024 Medicare data)",
       "specialties": "Vein ablation/laser, vascular surgery",
       "address": "233 Purchase St, 2nd Fl, Rye, NY 10580",
-      "phone": "(914) 967-0400 (NPI/QuadA); alt. (914) 523-8614 (Majlessi PC NPI)",
+      "phone": "(914) 967-0400 (NPI); alt. (914) 523-8614 (Majlessi PC NPI)",
       "website": "perfectleg.com (could not be opened from this session)",
       "contact": "Dr. Heshmat Majlessi, MD – Owner/Director, vascular surgeon; Nancy O'Leary – Office Manager (MAJ Surgery NPI official)",
       "email": "Not public – call (914) 967-0400",
-      "notes": "QuadA lists both 'MAJ Surgery, P.C.' (Outpatient Procedural) and 'Heshmat Majlessi, M.D.' at this address; MAJ Surgery's NPI is an Ambulatory Surgical taxonomy. Dr. Majlessi has 45-50+ years in practice – confirm he is still active. He is also linked to Flushing Vascular Center (Queens list #3, status uncertain) – a separate entity; mention the Queens list if pitching. NPIs: MAJ Surgery 1265651871, Majlessi PC 1780209247, physician 1811063159.",
+      "notes": "2024 Medicare billing for Dr. Majlessi (NPI 1811063159, 233 Purchase St) shows office-setting endovenous laser ablation (CPT 36478) and venous duplex – he is still practising and treating veins in the office; an anesthesiologist also bills from 233 Purchase St. MAJ Surgery's NPI is an Ambulatory Surgical taxonomy. He is also linked to Flushing Vascular Center (Queens list #3, status uncertain) – a separate entity; mention the Queens list if pitching. NPIs: MAJ Surgery 1265651871, Majlessi PC 1780209247, physician 1811063159.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1265651871, 1780209247, 1811063159)",
-        "quada.org/en/facility-directory (hubspot-cache.json)",
         "doctor.webmd.com/practice/rye-vein-laser-center-9c859dc7-4703-e211-a42b-001f29e3eb44",
         "care.healthline.com/find-care/provider/dr-heshmat-majlessi-1811063159",
-        "states/NY/queens/prospects.json (Flushing Vascular Center)"
+        "states/NY/queens/prospects.json (Flushing Vascular Center)",
+        "data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1811063159"
       ]
     },
     {
@@ -70,20 +70,20 @@
     {
       "tier": "A",
       "facility": "Special Procedures Physicians, LLP",
-      "type": "Interventional radiology office with QuadA-accredited procedure suite",
-      "specialties": "Vascular & interventional radiology",
+      "type": "Interventional radiology office – in-office dialysis-access and venous-access procedures (OBL – supported by 2024 Medicare data)",
+      "specialties": "Vascular & interventional radiology; dialysis-access angioplasty/thrombectomy, tunneled catheters",
       "address": "105 S Bedford Rd, Suite 310, Mount Kisco, NY 10549",
-      "phone": "(914) 864-2303 (QuadA / physician NPI); alt. (347) 701-5868 (org NPI)",
+      "phone": "(914) 864-2303 (physician NPI); alt. (347) 701-5868 (org NPI)",
       "website": "Not confirmed",
       "contact": "Dr. Raisa Katz, MD – Medical Director, interventional radiologist (NPI authorized official)",
       "email": "Not public – call (914) 864-2303",
-      "notes": "Only independent IR suite found in Westchester (QuadA 'Outpatient Procedural'). NPI mailing address is a PO box in Ridgefield, CT and one copy shows a CT ZIP – verify the Mount Kisco suite is active and whether the main office is in CT (if so, list it in the CT HQ area instead). Org NPI 1003136755 (2010); physician 1649271495.",
+      "notes": "Only independent IR office found in Westchester. 2024 Medicare billing for Dr. Katz (NPI 1649271495, 105 S Bedford Rd Ste 310) shows office-setting dialysis-circuit angiography/angioplasty (CPT 36901/36902/36907, ~820 services), declot (36905) and tunneled-catheter work – an active dialysis-access OBL (balloons, sheaths, catheters, contrast). Org NPI mailing address is a PO box in Ridgefield, CT – verify whether the main office is in CT (if so, list it in the CT HQ area instead) and that no dialysis-access chain owns it. Org NPI 1003136755 (2010); physician 1649271495.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1003136755, 1649271495)",
-        "quada.org/en/facility-directory (hubspot-cache.json)",
-        "npiprofile.com/npi/1003136755"
+        "npiprofile.com/npi/1003136755",
+        "data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1649271495"
       ]
     },
     {
@@ -144,20 +144,20 @@
     {
       "tier": "A",
       "facility": "Westchester Vascular, PLLC (Dr. Sundaram Ravikumar)",
-      "type": "Vascular surgery office",
+      "type": "Vascular surgery office with in-office vein procedures (supported by 2024 Medicare data)",
       "specialties": "Vascular surgery",
       "address": "88 Ashford Ave, Dobbs Ferry, NY 10522",
       "phone": "(914) 591-8400 (NPI)",
       "website": "Not confirmed",
       "contact": "Dr. Sundaram Ravikumar, MD – Owner, vascular surgeon (NPI authorized official)",
       "email": "Not public – call (914) 591-8400",
-      "notes": "STATUS UNCERTAIN: NPI not updated since 2010. A directory search also lists 'Westchester Vascular PLLC' in Dobbs Ferry. The same address holds a QuadA 'Outpatient Procedural' suite registered to K & H Medical PLLC, which the LI/Bronx lists identify as a USA Clinics Group physician entity – the space may now be a USA Clinics site (see the USA Clinics row). Verify before outreach. Org NPI 1629300926; physician 1750441069.",
+      "notes": "Active: 2024 Medicare billing for Dr. Ravikumar (NPI 1750441069) at 88 Ashford Ave shows office-setting vein ablation (CPT 36478, 36465) and vascular duplex. NPI records not updated since 2010, so confirm phone and ownership. A directory search also lists 'Westchester Vascular PLLC' in Dobbs Ferry. Org NPI 1629300926; physician 1750441069.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1629300926, 1750441069)",
-        "quada.org/en/facility-directory (hubspot-cache.json) – K & H Medical PLLC at 88 Ashford Ave",
-        "mapquest.com/us/new-york/westchester-vascular-373525073"
+        "mapquest.com/us/new-york/westchester-vascular-373525073",
+        "data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1750441069"
       ]
     },
     {
@@ -170,13 +170,12 @@
       "website": "gastroenterologyofwestchesterllc.com",
       "contact": "Dr. Jose Lantin – CEO (NPI authorized official)",
       "email": "Not public – call (914) 375-2751",
-      "notes": "Physician-owned single-specialty GI ASC; listed open in NYS DOH ambulatory surgical list (per search). One MapQuest listing marks it closed – probably stale (CMS Q3 2026 shows it active). Pitch endoscopy supplies, scopes reprocessing, packs. Org NPI 1407305063.",
+      "notes": "Physician-owned single-specialty GI ASC; listed open in NYS DOH ambulatory surgical list (per search). One MapQuest listing marks it closed – probably stale (CMS Q3 2026 shows it active). Pitch endoscopy supplies, scopes reprocessing, packs. Org NPI 1407305063. Accredited by AAAHC per CMS POS.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1407305063)",
-        "data.cms.gov Provider of Services File – iQIES Q3 2026 (ASC records) – CCN 33C0001167",
-        "aaahc.org/find-accredited-organizations (AAAHC-accredited)",
+        "data.cms.gov Provider of Services File – iQIES Q3 2026 (ASC records) – CCN 33C0001167 – accreditor AAAHC per CMS POS (acrdtn_type_cd 3)",
         "data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7)",
         "health.usnews.com/best-ascs/area/ny/gastroenterology-of-westchester-A2553024"
       ]
@@ -191,13 +190,12 @@
       "website": "Not confirmed",
       "contact": "Dr. Samuel Beran – Managing Member (NPI authorized official)",
       "email": "Not public – call (914) 260-8450",
-      "notes": "Owned by its surgeons (8 physician owners; ~34-surgeon staff per Becker's). Northwell bought a 20% stake with rights to go to 51% within five years, and lists it as an ASC partner. Physician majority + hospital minority = tier B (same as Port Jefferson SC on the LI list); if Northwell has reached 51%, move to tier C. Org NPI 1164723011.",
+      "notes": "Owned by its surgeons (8 physician owners; ~34-surgeon staff per Becker's). Northwell bought a 20% stake with rights to go to 51% within five years, and lists it as an ASC partner. Physician majority + hospital minority = tier B (same as Port Jefferson SC on the LI list); if Northwell has reached 51%, move to tier C. Org NPI 1164723011. Accredited by AAAHC per CMS POS.",
       "chain": "Northwell Health (20% minority stake; option to 51% – verify)",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1164723011)",
-        "data.cms.gov Provider of Services File – iQIES Q3 2026 (ASC records) – CCN 33C0001122",
-        "aaahc.org/find-accredited-organizations (AAAHC-accredited)",
+        "data.cms.gov Provider of Services File – iQIES Q3 2026 (ASC records) – CCN 33C0001122 – accreditor AAAHC per CMS POS (acrdtn_type_cd 3)",
         "data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7)",
         "beckersasc.com/asc-transactions-and-valuation-issues/northwell-health-acquires-20-stake-in-surgical-specialty-center-of-westchester-5-points/",
         "patch.com/new-york/harrison/northwell-signs-joint-venture-surgical-specialty-center-westchester"
@@ -219,7 +217,6 @@
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1598258865)",
         "data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7) – CCN 33C0001180",
-        "aaahc.org/find-accredited-organizations (AAAHC-accredited)",
         "opengovny.com/health-facility/10241 (search snippet)",
         "thebluebook.com (Navac Builders project page)",
         "doctor.webmd.com/practice/yorktown-center-for-specialty-surgery-de1bc5d1-7bb0-4d95-8c4e-a3e16a795ce1"
@@ -235,13 +232,12 @@
       "website": "Not confirmed",
       "contact": "Dr. Jay Lippman, MD – Director (Wadsworth listing); administrator not public",
       "email": "Not public – call (914) 626-9600",
-      "notes": "Single-specialty eye ASC. A Wadsworth lab listing names 'Westchester Health Associates PLLC dba Eye Surgery Ctr of Westchester' – check whether a larger group (Westchester Health, or SightMD, which absorbed Eye Specialists of Westchester) owns it. Pitch IOLs, viscoelastics, ophthalmic packs. Org NPI 1669427068.",
+      "notes": "Single-specialty eye ASC. A Wadsworth lab listing names 'Westchester Health Associates PLLC dba Eye Surgery Ctr of Westchester' – check whether a larger group (Westchester Health, or SightMD, which absorbed Eye Specialists of Westchester) owns it. Pitch IOLs, viscoelastics, ophthalmic packs. Org NPI 1669427068. CMS POS shows no deeming accreditor (state-surveyed).",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1669427068)",
         "data.cms.gov Provider of Services File – iQIES Q3 2026 (ASC records) – CCN 33C0001050",
-        "aaahc.org/find-accredited-organizations (AAAHC-accredited)",
         "data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7)",
         "wadsworth.org/node/525568 (search snippet)",
         "opengovny.com/health-facility/6151 (search snippet)"
@@ -249,74 +245,38 @@
     },
     {
       "tier": "B",
-      "facility": "Rye Eye Surgery, LLC (Rye Eye Associates)",
-      "type": "Ophthalmic office-based surgery suite (QuadA 'Outpatient Surgical')",
-      "specialties": "Ophthalmology",
-      "address": "167 Purchase St, Rye, NY 10580",
-      "phone": "(914) 921-6966 (NPI/QuadA)",
-      "website": "ryeeye.com",
-      "contact": "Alka Jain – Manager (NPI authorized official)",
-      "email": "Not public – call (914) 921-6966",
-      "notes": "Accredited office surgery suite of an independent eye practice. Org NPI 1902107204 (Ambulatory Surgical taxonomy; last updated 2010 – confirm current).",
-      "chain": "",
-      "status": "Not contacted",
-      "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1902107204)",
-        "quada.org/en/facility-directory (hubspot-cache.json)"
-      ]
-    },
-    {
-      "tier": "B",
-      "facility": "Northeast Surgery, P.C.",
-      "type": "General surgery office-based surgery suite (QuadA 'Outpatient Surgical')",
-      "specialties": "General surgery",
-      "address": "666 Lexington Ave, Suite 104, Mount Kisco, NY 10549",
-      "phone": "(914) 241-7111 (QuadA); alt. (914) 588-2665 (NPI)",
-      "website": "Not confirmed",
-      "contact": "Dr. John Farella – Owner (NPI authorized official)",
-      "email": "Not public – call (914) 241-7111",
-      "notes": "Small accredited office surgery suite. NPI not updated since 2009 – confirm active and still independent (666 Lexington Ave also houses Westchester Health and WMCHealth offices). Org NPI 1003086729.",
-      "chain": "",
-      "status": "Not contacted",
-      "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1003086729)",
-        "quada.org/en/facility-directory (hubspot-cache.json)"
-      ]
-    },
-    {
-      "tier": "B",
       "facility": "Greater New York Urology / Yonkers Urology, P.C.",
-      "type": "Urology office procedure suite (QuadA 'Outpatient Procedural')",
+      "type": "Urology practice with in-office procedures (cystoscopy, prostate biopsy, office BPH treatment per 2024 Medicare data)",
       "specialties": "Urology procedures",
       "address": "944 N Broadway, Yonkers, NY 10701",
-      "phone": "(914) 968-0000 (QuadA)",
-      "website": "Not confirmed (QuadA record shows nweyes.com – likely a data error)",
-      "contact": "Administrator (not public)",
+      "phone": "(914) 968-0000 (NPI)",
+      "website": "Not confirmed",
+      "contact": "Administrator (not public); Jeannine Raciti – Billing Manager (NPI authorized official)",
       "email": "Not public – call (914) 968-0000",
-      "notes": "Two QuadA records at this address (Greater New York Urology; Yonkers Urology P.C.). NPI not checked – verify ownership and whether it belongs to a larger urology group. Same building as Jain CV (#1).",
+      "notes": "Greater New York Urology LLP (NPI 1255363867, updated 2020) and Yonkers Urology P.C. (NPI 1124148952, Suite G-6, (914) 378-1000, owner Dr. Nayel Sayegh; NPI 2007) are both registered at 944 N Broadway. 2024 Medicare billing for urologists at 944 N Broadway (Dr. Ficazzola, NPI 1053336263; Dr. Fakhoury, NPI 1306208046, Ste 103) shows office cystoscopy, urethral dilation, prostate biopsy and office radiofrequency prostate treatment (CPT 53854) – their link to the LLP is not confirmed. Office procedure suite [accreditation detail removed]. Verify ownership and whether it belongs to a larger urology group. Same building as Jain CV.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
-        "quada.org/en/facility-directory (hubspot-cache.json)"
+        "npiregistry.cms.hhs.gov (NPI 1255363867 Greater New York Urology LLP; NPI 1124148952 Yonkers Urology P.C.)",
+        "data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPIs 1053336263, 1306208046 (944 N Broadway)"
       ]
     },
     {
       "tier": "C",
       "facility": "Montefiore / White Plains Hospital ASCs (New York Endoscopy Center JV; WPH Outpatient Surgery Center, Harrison; Scarsdale Medical Group Endoscopy & Surgery Center)",
-      "type": "Hospital-owned / hospital JV ASCs and office surgery suite",
+      "type": "Hospital-owned / hospital JV ASCs and office practice",
       "specialties": "GI endoscopy; multi-specialty (4 ORs at Harrison)",
       "address": "New York Endoscopy Center: 2 Westchester Park Dr, White Plains 10604 (NPI: 2 Gannett Dr, Ste 104); WPH outpatient surgery center: 226 Westchester Ave, (West) Harrison 10604; Scarsdale Medical Group Endoscopy & Surgery Center: 600 Mamaroneck Ave, Harrison 10528",
       "phone": "NY Endoscopy Center (914) 683-1619 (CMS); Scarsdale Medical Group (914) 723-8100",
       "website": "wphospital.org",
       "contact": "White Plains Hospital / Montefiore supply chain (not public)",
       "email": "Not public – corporate",
-      "notes": "White Plains Hospital is part of Montefiore Health System. NY Endoscopy Center became a WPH joint venture in 2018 (Dr. Jack Rosemarin quoted; NPI partner Dr. Alfred Roston) – equity split not public; if physicians hold a clear majority it could be tier B. WPH opened its first outpatient surgery center at 226 Westchester Ave (the old White Plains ASC site; CMS shows that ASC terminated). Scarsdale Medical Group is listed on wphospital.org (NYS record: White Plains Medical Services PC dba Scarsdale Medical Group) – so it is WPH-owned, not Summit Health. NPI 1306089180 (NYEC).",
+      "notes": "White Plains Hospital is part of Montefiore Health System. NY Endoscopy Center became a WPH joint venture in 2018 (Dr. Jack Rosemarin quoted; NPI partner Dr. Alfred Roston) – equity split not public; if physicians hold a clear majority it could be tier B. WPH opened its first outpatient surgery center at 226 Westchester Ave (the old White Plains ASC site; CMS shows that ASC terminated). Scarsdale Medical Group is listed on wphospital.org (NYS record: White Plains Medical Services PC dba Scarsdale Medical Group) – so it is WPH-owned, not Summit Health. NYEC is accredited by The Joint Commission per CMS POS. NPI 1306089180 (NYEC). The Scarsdale Medical Group site at 600 Mamaroneck Ave: [accreditation detail removed] – confirm whether it has a procedure suite.",
       "chain": "Montefiore Health System (White Plains Hospital)",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1306089180)",
         "data.cms.gov Provider of Services File – iQIES Q3 2026 (ASC records) – CCN 33C0001111 (NYEC); 33C0001068/33C0001156 (former White Plains ASC, terminated)",
-        "quada.org/en/facility-directory (hubspot-cache.json) – Scarsdale Medical Group Endoscopy and Surgery Center",
         "healthmatters.wphospital.org/news/white-plains-hospital-and-new-york-endoscopy-center-create-joint-venture",
         "wphospital.org/locations/scarsdale-medical-group-600-mamaroneck",
         "theexaminernews.com/?p=75719 (WPH outpatient surgery center, 226 Westchester Ave)"
@@ -324,23 +284,21 @@
     },
     {
       "tier": "C",
-      "facility": "Summit Health (VillageMD) / WESTMED – The Rye Ambulatory Surgery Center and WESTMED office procedure suites",
-      "type": "Corporate medical group ASC and accredited office suites",
+      "facility": "Summit Health (VillageMD) / WESTMED – The Rye Ambulatory Surgery Center and WESTMED offices",
+      "type": "Corporate medical group ASC and office practices",
       "specialties": "Multi-specialty (4 ORs at Rye)",
-      "address": "Rye ASC: 1 Theall Rd, Rye 10580; WESTMED QuadA suites: 210 Westchester Ave, White Plains 10604; 3030 Westchester Ave, Purchase 10577; 73 Market St, Yonkers 10710",
-      "phone": "Rye ASC (914) 848-8980 (CMS/NPI); WESTMED (914) 681-5297 / (914) 607-5869 (QuadA)",
+      "address": "Rye ASC: 1 Theall Rd, Rye 10580; WESTMED offices incl. 3030 Westchester Ave, Purchase 10577",
+      "phone": "Rye ASC (914) 848-8980 (CMS/NPI)",
       "website": "westmedgroup.com",
       "contact": "Summit Health corporate supply chain (not public); Rye ASC: Patricia Calayag – CMO (NPI official)",
       "email": "Not public – corporate",
-      "notes": "Rye ASC was built and owned by WESTMED physicians (85 physician investors, 2010). Summit Health acquired WESTMED in January 2022, and Summit Health is now part of VillageMD; westmedgroup.com says 'Westmed Medical Group is now Summit Health'. Corporate group, so tier C. WESTMED vascular surgeons (Drs. Fishman, Jen, Piccorelli) and IR (Dr. Kanner) practise at 3030 Westchester Ave, Purchase – covered by this row. Org NPI 1578892600.",
+      "notes": "Rye ASC was built and owned by WESTMED physicians (85 physician investors, 2010). Summit Health acquired WESTMED in January 2022, and Summit Health is now part of VillageMD; westmedgroup.com says 'Westmed Medical Group is now Summit Health'. Corporate group, so tier C. WESTMED vascular surgeons (Drs. Fishman, Jen, Piccorelli) and IR (Dr. Kanner) practise at 3030 Westchester Ave, Purchase – covered by this row. Rye ASC is accredited by AAAHC per CMS POS. WESTMED office procedure suites: [accreditation detail removed]. Org NPI 1578892600.",
       "chain": "Summit Health (VillageMD)",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1578892600, 1871614206)",
         "data.cms.gov Provider of Services File – iQIES Q3 2026 (ASC records) – CCN 33C0001110",
-        "aaahc.org/find-accredited-organizations (AAAHC-accredited)",
         "data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7)",
-        "quada.org/en/facility-directory (hubspot-cache.json)",
         "beckersasc.com (New York ASC set to open in Rye)",
         "summithealth.com/news/summit-health-adds-westmed-medical-group-and-new-jersey-urology-expanding-access-its-unique",
         "westmedgroup.com (search snippet)"
@@ -348,22 +306,21 @@
     },
     {
       "tier": "C",
-      "facility": "Optum (CareMount / Mount Kisco Medical Group) – The Ambulatory Surgery Center of Westchester and Optum office surgery suites",
-      "type": "Corporate medical group ASC and accredited office suites",
+      "facility": "Optum (CareMount / Mount Kisco Medical Group) – The Ambulatory Surgery Center of Westchester",
+      "type": "Corporate medical group ASC",
       "specialties": "Multi-specialty: ortho, ophthalmology, ENT, plastics, gyn, podiatry (5 ORs)",
-      "address": "ASC: 34 S Bedford Rd, Mount Kisco 10549 (operator Mt Kisco Surgery Centers LLC); Optum QuadA suites: 90, 100 and 110 S Bedford Rd, Mount Kisco 10549",
+      "address": "ASC: 34 S Bedford Rd, Mount Kisco 10549 (operator Mt Kisco Surgery Centers LLC); Optum Mount Kisco campus (S Bedford Rd)",
       "phone": "ASC (914) 244-6789 (CMS/NPI); Optum Mount Kisco (914) 241-1050",
       "website": "caremountmedical.com / optum.com",
       "contact": "Optum supply chain (not public); ASC: Donna Moccio – Administrator (NPI official)",
       "email": "Not public – corporate",
-      "notes": "The ASC sits on the CareMount (now Optum) Mount Kisco campus and a directory lists CareMount as its clinical affiliate; Optum's site lists 'Optum Surgery – Mount Kisco'. Ownership by Optum is likely but not confirmed – verify; if physician-owned, move to tier B. 2026 reports say Optum is selling some NY CareMount/Optum practices to Northwell and Westchester Medical Center – check whether this campus is included. ASC NPI 1831274208.",
+      "notes": "The ASC sits on the CareMount (now Optum) Mount Kisco campus and a directory lists CareMount as its clinical affiliate; Optum's site lists 'Optum Surgery – Mount Kisco'. Ownership by Optum is likely but not confirmed – verify; if physician-owned, move to tier B. 2026 reports say Optum is selling some NY CareMount/Optum practices to Northwell and Westchester Medical Center – check whether this campus is included. The ASC is accredited by AAAHC per CMS POS. Optum office surgery suites on the campus: [accreditation detail removed]. ASC NPI 1831274208.",
       "chain": "Optum (UnitedHealth Group) – verify",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1831274208, 1104863836, 1982643003)",
         "data.cms.gov Provider of Services File – iQIES Q3 2026 (ASC records) – CCN 33C0001062",
         "data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7)",
-        "quada.org/en/facility-directory (hubspot-cache.json)",
         "opengovny.com/health-facility/6329 (search snippet)",
         "healthcarefinancenews.com/news/optum-plans-sales-new-york-specialty-practices"
       ]
@@ -373,17 +330,15 @@
       "facility": "USA Vein Clinics – Yonkers (USA Clinics Group)",
       "type": "National vein/vascular OBL chain site",
       "specialties": "Vein ablation (EVLT, ClariVein, Varithena), sclerotherapy",
-      "address": "2369B Central Park Ave, Suites A/B, Yonkers, NY 10710; probable second site: 88 Ashford Ave, Dobbs Ferry, NY 10522 (K & H Medical PLLC QuadA suite)",
+      "address": "2369B Central Park Ave, Yonkers, NY 10710",
       "phone": "Central line (not confirmed locally)",
       "website": "usaveinclinics.com",
       "contact": "USA Clinics Group corporate supply chain (not public)",
       "email": "Not public – corporate",
-      "notes": "Chain already logged. The Yonkers suite is AAAHC-accredited under 'Pelham Parkway Professional Medical Services of New York, LLC' (a USA Clinics physician entity). The QuadA 'Outpatient Procedural' suite at 88 Ashford Ave, Dobbs Ferry is registered to K & H Medical PLLC (Dr. Eliezer Halpert), which the LI and Bronx lists identify as a USA Clinics physician entity – so Dobbs Ferry is probably a USA Clinics site too (verify).",
+      "notes": "Chain already logged. Yonkers site per usaveinclinics.com (search snippet). Local physician entity and suite details: [accreditation detail removed]. K & H Medical PLLC (Dr. Eliezer Halpert), which the LI and Bronx lists identify as a USA Clinics physician entity, is registered in Bethpage (NPI 1518458751), not Westchester.",
       "chain": "USA Clinics Group",
       "status": "Not contacted",
       "sources": [
-        "aaahc.org/find-accredited-organizations (AAAHC-accredited) – Pelham Parkway Professional Medical Services of NY, 2369B Central Park Ave Ste A",
-        "quada.org/en/facility-directory (hubspot-cache.json) – K & H Medical PLLC, 88 Ashford Ave",
         "states/NY/long-island/prospects.json and states/NY/bronx/prospects.json (K & H Medical = USA Clinics entity)",
         "usaveinclinics.com/locations/new-york/yonkers (search snippet)",
         "veintreatments.usaveinclinics.com/nyc-yonkers"
