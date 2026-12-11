@@ -4,6 +4,8 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
 
+- **NY Albany / Capital Region merged: 15 prospects (2 A, 10 B, 3 C).** Albany Med, St. Peter's/Trinity and Ellis employ nearly all vascular/IR. Best lead: Vascular Health Partners of Community Care Physicians (Latham), the one independent office lab in 2024 billing. NY Nephrology & Dialysis Access Surgery dropped (hospital-setting only).
+
 - **NY Rochester (13: 0 A, 6 B, 7 C) and Hudson Valley (16: 3 A, 10 B, 3 C) merged.** Rochester has no tier A: 2024 office billing shows no independent office labs outside URMC/RRH. Hudson Valley's best lead is Epic Heart and Vascular Care (6 sites, busy office lab). The Vascular Experts' Cornwall NY site stays a note under CT Fairfield (multi-site rule).
 - **FL Fort Myers/Naples merged: 55 prospects (13 A, 21 B, 21 C).** Above the usual 25 because all 51 licensed Lee/Collier ASCs were reviewed and the independents kept; accepted, since none is padding. Best leads: Surgical Specialists of SW Florida, Vascular Group of Naples, Vascular Center of Naples, Gulfcoast Surgeons, Dr. Magnant. Charlotte County was not covered (4 office-endovascular leads noted in FL STATE.md); a small follow-up is the user's call.
 

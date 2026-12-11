@@ -46,7 +46,7 @@ _Anything specific to New York: towns to include or skip, local chains, what's w
 ## Handoff to main
 _Items for the main chat: new chains (name + parent company + areas), questions, decisions needed. The main chat clears them after `/sync-main`._
 
-> Handled by main on 2026-12-11: everything below, through Rochester and Hudson Valley (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
+> Handled by main on 2026-12-11: everything below, through Albany (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
 
 **From Queens (2026-12-11)**: Handled by main on 2026-12-11 (chains updated; Frontier centers stay tier B, see decisions.md).
 - Brooklyn chains that also have Queens sites (please add "NY: Queens" to Areas seen):

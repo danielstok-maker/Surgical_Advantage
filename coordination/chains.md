@@ -1,6 +1,6 @@
 # Chains and corporate groups
 
-Kept by the **main chat**. One row per parent company. A chain seen in several areas is worth one corporate pitch instead of one per site. Helpers read this before searching; state chats report new chains in their "Handoff to main" section. Last rebuilt 2026-12-11, after 33 areas.
+Kept by the **main chat**. One row per parent company. A chain seen in several areas is worth one corporate pitch instead of one per site. Helpers read this before searching; state chats report new chains in their "Handoff to main" section. Last rebuilt 2026-12-11, after 34 areas.
 
 Tier rules (see `playbook/targets.md` and `decisions.md`): a facility a chain, hospital, PE platform or management company **owns** is tier C. A facility physicians still own, even with a management partner, MSO or minority investor, keeps its tier (A or B) with the partner in `chain`. An independent multi-site physician group is tier A, **listed once in its HQ area**; other sites are notes.
 
@@ -43,6 +43,7 @@ Tier rules (see `playbook/targets.md` and `decisions.md`): a facility a chain, h
 | **Maryland Vascular Specialists** | PA: Harrisburg/Lancaster/York | ~15 sites, 3 in PA (HQ in Maryland, outside our states) | — | Physician group, kept tier A; listed once in PA. |
 | **Cardiovascular Experts of PA / Advanced Limb Salvage Center** | PA: Harrisburg/Lancaster/York (Camp Hill) | — | — | Own certified CV ASC billing atherectomy. |
 | **Precision Vein Care** | PA: Philadelphia (Lansdale) | Bethlehem | | |
+| **OrthoNY**, **Community Care Physicians** (incl. Vascular Health Partners, Latham), **EyesNY** | NY: Albany | — | Independent multi-site physician groups: one pitch each. OrthoNY has 4 ASC sites (B). |
 
 ## 3. MSOs and PE platforms that partner with physician practices (practice keeps A/B; pitch the platform too)
 
@@ -61,7 +62,7 @@ Tier rules (see `playbook/targets.md` and `decisions.md`): a facility a chain, h
 | **Borland Groover Clinic (BGC Holdings)** | Independent GI group co-owning 45–49% of five USPI-managed Jacksonville endoscopy centers | FL: Jacksonville | One pitch could cover all five. |
 | **EyeSouth Partners** | Boynton Beach ASC; Heathrow SC; Community Surgery & Laser Center (Warren, PA) | FL: Palm Beach, Orlando · PA: Erie | 2 states. |
 | **Axia Women's Health** | FPM Urogynecology Center, Allentown | PA: Lehigh Valley | PE women's health. |
-| **Allied Digestive Health** (Assured Healthcare Partners) | Gastroenterology Group of Northern NJ; possible Monmouth/Ocean endoscopy ties | NJ: Central, North | PE GI group; not listed as rows. |
+| **Allied Digestive Health** (Assured Healthcare Partners) | Gastroenterology Group of Northern NJ; possible Monmouth/Ocean endoscopy ties | NJ: Central, North · NY: Albany | PE GI group; not listed as rows. |
 | **Triborough GI PLLC** | Physician GI group (Brooklyn, SI, Bronx) behind Staten Island Endoscopy Center (B) and likely Triborough ASC (Bronx, B) | NY: Staten Island, Bronx | One pitch could cover both centers. |
 | **Summit Health** (VillageMD), incl. **WESTMED** (acquired Jan 2022) | Gotham Gastroenterology: Manhattan Endoscopy Center, Liberty Endoscopy (B, verify); WESTMED: Rye ASC + QuadA suites (White Plains, Purchase, Yonkers) | NY: Manhattan, Westchester · NJ: North | WESTMED is Summit Health, **not Optum**. Scarsdale Medical Group is **not** Summit (it's White Plains Hospital / Montefiore). VillageMD also owns Starling (CT). |
 | **New York Bariatric Group** | Bariatric & Specialty Surgery Center of Stamford (B) | CT: Fairfield | Physician group, Roslyn Heights NY. |
@@ -116,7 +117,8 @@ _Possible shared management, unconfirmed: Amanda Ricca is CEO of Pain Center of 
 |---|---|---|
 | **Hartford HealthCare** | CT: Fairfield, New Haven, Hartford, New London (Constitution Surgery Center East, 51%, CSA manages), Middlesex (bought Middlesex Cardiology Associates 2026), Litchfield (Litchfield Hills Surgery Center 51%; Endoscopy Center of NW CT, Torrington) | **10+ ASCs statewide: one corporate pitch / benchmark contact.** Trumbull 70.59%, Wilton JV, Hamden (with SCA), Wallingford, Milford, Cheshire, Hartford SC, Glastonbury SC, Rocky Hill SC; Hartford Hospital JVs at CT GI Endoscopy (Bloomfield) and Glastonbury Endoscopy. Employs most Hartford-area vascular/IR doctors. Owns Rockville General (Vernon) since 2026-01-01. |
 | **Yale New Haven Health** | CT: Fairfield, New Haven | Greenwich JV, Trumbull endoscopy, Shoreline (Guilford). Day Kimball (Putnam) still YNHH; letter of intent to join UConn Health, pending. |
-| **Trinity Health** (Of New England; Mid-Atlantic) | CT: New Haven, Hartford · PA: Philadelphia | Naugatuck Valley SC (status uncertain); Saint Francis GI Endoscopy (Windsor), Enfield SC, minority in Lighthouse; St. Mary, Nazareth. |
+| **Trinity Health** (Of New England; Mid-Atlantic) | CT: New Haven, Hartford · PA: Philadelphia · NY: Albany (St. Peter's Health Partners) | Naugatuck Valley SC (status uncertain); Saint Francis GI Endoscopy (Windsor), Enfield SC, minority in Lighthouse; St. Mary, Nazareth. |
+| **Albany Med Health System**, **Ellis Medicine** | NY: Albany | Malta JV ASC, Niskayuna SC. Albany Med Vascular Surgery absorbed the former The Vascular Group PLLC. With St. Peter's/Trinity, employs nearly all Capital Region vascular/IR. |
 | **Middlesex Health** (independent; Mayo Clinic Care Network) | CT: Middlesex | Middlesex Center for Advanced Orthopedic Surgery (50/50 with surgeons → C). |
 | **UConn Health**, **ECHN / Prospect Medical** | CT: Hartford | ECHN lists Evergreen Endoscopy Center (South Windsor); ownership unconfirmed. Rockville General moved to Hartford HealthCare on 2026-01-01. |
 | **BronxCare** | NY: Bronx | Mid-Bronx Endoscopy JV with PE GI Solutions. |
