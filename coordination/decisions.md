@@ -3,6 +3,9 @@
 Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
+- **Continuous mode (user's ask).** Every state chat works through all its areas without stopping: finish an area, commit and push, tell the main chat, start the next. The main chat merges each area as it lands. State chats run on one branch each: `claude/state-<st>` (lowercase).
+- **New cloud environment `Surgical_Advantage`** (personal) for this repo. On top of package registries it allows the NPI registry (npiregistry.cms.hhs.gov), CMS data (data.cms.gov), NYS DOH profiles (profiles.health.ny.gov) and Florida's facility lookup (floridahealthfinder.gov and its redirect hosts). health.ny.gov refuses automated requests itself. NJ, PA and CT state registry sites are not allowed yet; those states use NPI/CMS plus search.
+- The first NY and FL chats (Queens, Miami-Dade & Broward) ran on the Default environment and are retired. New state chats for all five states run on `Surgical_Advantage`.
 - Merged FL Miami-Dade & Broward: 27 prospects (A 9, B 10, C 8), list only. Phones and addresses came from search snippets (AHCA, NPI and CMS were unreachable), so verify before use. Hospital-owned ASCs were left out rather than listed as tier C.
 - USA Clinics Group and Azura now appear in 3 areas across NY and FL: the strongest corporate pitches so far.
 - Open (for the user): allow the state and federal registries (NYS DOH profiles.health.ny.gov / health.ny.gov, floridahealthfinder.gov, npiregistry.cms.hhs.gov, data.cms.gov) in the cloud environment so helpers can verify against primary sources. Both state chats hit this.

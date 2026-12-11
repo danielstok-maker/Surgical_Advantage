@@ -4,11 +4,11 @@ Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync
 
 | State | Areas done / total | Prospects | In progress | Next |
 |---|---|---|---|---|
-| NY | 2 / 7 | 45 | — | Manhattan, then Long Island |
-| NJ | 0 / 3 | 0 | — | North Jersey |
-| PA | 0 / 3 | 0 | — | Philadelphia & suburbs |
-| CT | 0 / 3 | 0 | — | Fairfield County |
-| FL | 1 / 5 | 27 | — | Palm Beach |
+| NY | 2 / 7 | 45 | Running (continuous) | Manhattan, Long Island, Bronx, Westchester, Staten Island |
+| NJ | 0 / 3 | 0 | Running (continuous) | North, Central, South |
+| PA | 0 / 3 | 0 | Running (continuous) | Philadelphia, Pittsburgh, Lehigh Valley |
+| CT | 0 / 3 | 0 | Running (continuous) | Fairfield, New Haven, Hartford |
+| FL | 1 / 5 | 27 | Running (continuous) | Palm Beach, Tampa Bay, Orlando, Jacksonville |
 | **Total** | **3 / 21** | **72** | | |
 
 Nothing has been sent in any area.
