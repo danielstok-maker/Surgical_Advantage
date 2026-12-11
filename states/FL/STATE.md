@@ -14,7 +14,7 @@ Owned by the **FL state chat**. Only that chat edits this folder (helpers write 
 | Fort Myers/Naples | `fort-myers-naples` | Done | 55 (A 13 · B 21 · C 21), 2026-12-11. Lee, Collier. All 51 licensed ASCs via AHCA ownership (independents listed rather than dropped); NPI; 2024 Medicare office billing sweep. Charlotte County not covered (leads noted below). |
 | Sarasota/Bradenton | `sarasota-bradenton` | Done | 32 (A 12 · B 12 · C 8), 2026-12-11. Sarasota, Manatee. All 26 licensed ASCs via AHCA ownership; NPI; 2024 Medicare office billing. No independent IR office lab confirmed. |
 | Space Coast | `space-coast` | Done | 34 (A 13 · B 14 · C 7), 2026-12-11. Brevard + Indian River edge (rows labelled). All 28 licensed ASCs reviewed via AHCA ownership; NPI; 2024 Medicare billing for office procedures. |
-| Gainesville/Ocala | `gainesville-ocala` | Searching | Alachua, Marion. |
+| Gainesville/Ocala | `gainesville-ocala` | Done | 36 (A 15 · B 13 · C 8), 2026-12-11. Alachua, Marion + Sumter (The Villages) and Citrus (Alachua thin). All 35 licensed ASCs via AHCA ownership; NPI; 2024 Medicare office billing. Tier A strong for ~8, rest small vein offices. |
 | Tallahassee | `tallahassee` | Searching | Leon and surrounding. |
 | Pensacola | `pensacola` | Searching | Escambia, Santa Rosa, Okaloosa. |
 
@@ -22,6 +22,16 @@ Status values: Not started · Searching · Done · Verifying (calls under way) �
 To add an area: add a row here, then `/area-search FL <folder>`.
 
 Six more areas approved 2026-12-11: Fort Myers/Naples, Sarasota/Bradenton, Space Coast searching; then Gainesville/Ocala, Tallahassee, Pensacola.
+
+### Gainesville/Ocala: top leads
+1. Cardiac and Vascular Consultants (Drs. Upadya, Yelamanchi; The Villages) + CVC ASC (Oxford, licensed 1/2025, 50/50 owned): heaviest office PAD billing in the area (37225 ×104 in 2024).
+2. TCAVI (Gainesville): own cardiovascular ASC, 100% Interventional Cardiologists of Gainesville PA; leg-artery stenting/atherectomy. Dr. Arthur Lee, Director of Peripheral Vascular Services.
+3. Cardiovascular Institute of Central Florida (Ocala) + Surgery Center of Central Florida: physician-owned; Drs. Singh and Gummadi (Gummadi also 100% owner of Lake Nona SC in the Orlando list; no CVA link found here).
+4. Citrus Cardiology Consultants (Inverness, The Villages): office PAD; manages Lakewood ASC/CCL, Wildwood (56%; own row).
+5. Ocala Cardiovascular Institute (Dr. Asad Qamar): office leg-artery and vein work. Check standing before outreach (nothing confirmed).
+Also: Surgical Specialists of Ocala (Dr. Ravi Chandra, office lab); Surgery Center of North Florida (dialysis-access ASC, Dr. Locay 57%).
+
+Doubtful: Lakewood ASC/CCL owner of record "BASCOPCO" unidentified, possibly an AdventHealth JV (tier C if hospital-owned); Surgery Center of North Florida's 43% partner "DocFarms Investments" unidentified; The Surgery Center of The Villages owned 100% by "Opening Day Borrower 111, LLC" (parent unknown); Metro Vein link for "MVC FL" Lady Lake rests on the NPI official's name only. Secondary: nephrologist Dr. Timothy Rogers billed 505 dialysis-access procedures at Advanced SC at Brownwood (Surgery Partners). Alachua is thin.
 
 ### Fort Myers/Naples: top leads
 1. Surgical Specialists of Southwest Florida (6821 Palisades Park Ct / 13731 Metropolis Ave, Fort Myers; (239) 936-8555): Dr. Ajay Kalra, managing partner; five vascular surgeons; office fem-pop/tibial interventions and dialysis access (2024 Medicare). One surgeon in HCA's directory: confirm not HCA-employed.
@@ -211,3 +221,9 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
   - Possible: **Center for Vascular Medicine** (Maryland group) with a Fort Myers PLLC.
 - Chains seen again: **USPI** (Seaside via NSCH, Bonita Springs SC), **SCA Health** (Colonial, Physicians Day, Trails Edge, Gladiolus; "Nationwide" holding entities), **AmSurg + Gastro Health** (Gulf Coast Endoscopy South), **Eye Health America** (St. John's, Surgicare), **US Eye** (92% Center for Sight Naples: now 2 FL areas), **Blue Cloud** (Fort Myers Children's SC), **Regent** (Center for Specialized Surgery, 39% Lee Health), **USA Clinics Group** (Fort Myers), **Surgery Partners/Symbion** (Cape Coral SC, inferred), **SurgCenter Development + USPI 8%** (Advanced Surgical Care of Fort Myers, physicians ~53%, tier B). Not found: CVR, Azura, UVVC, Metro Vein, VIP.
 - Hospital-owned left out: Lee Health and NCH ASCs (incl. Florida Heart Associates' ASC), HSS at NCH, Bascom Palmer Naples; HCA Riverwalk SC, Performance Health SC, Surgery Center of Naples; Lee Physician Group, NCH Heart Institute, Physicians Regional (Collier HMA).
+
+**From Gainesville/Ocala (2026-12-11):**
+- New chains to log: **Newsom Eye** (Eye Surgicenter Gainesville; managed by Medical Practice Management Services LLC, Tampa; PE status to check; tier B). **Advanced Urology Institute** (Grace SC, Advanced SC of Oxford; tier B; check for a management partner). Possible: **Opening Day Borrower 111, LLC** (100% of The Surgery Center of The Villages; parent unknown). **US Eye / Center for Sight** is backed by **Pamlico Capital** (86% of Santa Fe SC, Lady Lake; US Eye now 3 FL areas).
+- Chains seen again: **AmSurg** (5 sites), **USPI/NSCH** (Marion SC, Lake Endoscopy, Villages Endoscopy; Covenant 51% of Villages Endoscopy), **Surgery Partners** (NovaMed Gainesville, Advanced SC at Brownwood), **Prospira** (NSCOA The Villages), **USA Clinics Group** (Lady Lake), **Metro Vein Centers** (MVC FL, Lady Lake: verify; first FL site), **SurgCenter Development** 32% + USPI 8% of Advanced Surgical Care of Ocala (physician majority, tier B).
+- Not repeated: St. Luke's Surgical at The Villages (St. Luke's group, Tampa Bay list); Vascular Vein Centers' Villages office (Orlando list).
+- Left out: HCA-employed vascular surgeons (Ocala Vascular Surgery, 1720 SE 16th Ave group), HCA North Florida ASC/endoscopy, UF Health; Leesburg (Lake County) practices.
