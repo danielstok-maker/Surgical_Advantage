@@ -15,6 +15,8 @@ The same targets as the Brooklyn search (December 2026), for every area unless a
 
 Aim for roughly 8+ A, 10+ B, and the rest C, in that order of effort.
 
+ASCs that physicians own but a management company partners with (e.g. Frontier Healthcare) are **tier B**. Put the management company in `chain` and report it for `coordination/chains.md`. Tier C is for ASCs a chain, hospital or management company **owns**.
+
 ## Leave out
 - Hospitals and hospital outpatient departments (unless a separately run ASC).
 - Facilities confirmed closed. If status is unclear, include with "STATUS UNCERTAIN".

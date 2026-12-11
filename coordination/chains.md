@@ -4,9 +4,13 @@ Kept by the **main chat**. One row per parent company. A chain that shows up in 
 
 | Parent company | Brands | Areas seen | Corporate contact | Notes |
 |---|---|---|---|---|
-| USA Clinics Group | USA Vascular Centers, USA Vein Clinics, USA Fibroid Centers | NY: Brooklyn | Corporate supply chain (not public) | National OBL chain; 3+ Brooklyn sites |
-| Metro Vein Centers | Metro Vein Centers | NY: Brooklyn | Corporate procurement (not public) | IAC-accredited vein chain |
-| Vein Treatment Clinic | Vein Treatment Clinic | NY: Brooklyn | Corporate procurement (not public) | |
-| Center for Vein Restoration (CVR) | Center for Vein Restoration | NY: Brooklyn | Central line (240) 249-8250; HQ Maryland | Largest US vein network; strong in FL and mid-Atlantic |
-| Azura Vascular Care | American Access Care | NY: Brooklyn | Corporate supply chain (not public) | Dialysis access; national network |
-| American Endovascular (independent group) | American Endovascular & Amputation Prevention, American Fibroid Centers | NY: Brooklyn | Dr. Elsie Koh (CMO) | Tier A, multi-site NY group, not a national chain; one agreement could cover all sites |
+| USA Clinics Group | USA Vascular Centers, USA Vein Clinics, USA Fibroid Centers | NY: Brooklyn, Queens | Corporate supply chain (not public) | National OBL chain; 3+ Brooklyn sites, 5 Queens sites (Astoria, Forest Hills, Elmhurst/Jackson Heights, Jamaica, Ridgewood). **2+ areas: corporate pitch.** |
+| Metro Vein Centers | Metro Vein Centers | NY: Brooklyn, Queens | Corporate procurement (not public) | IAC-accredited vein chain; Queens: Forest Hills, Astoria (verify). **2+ areas: corporate pitch.** |
+| VIP Medical Group | Vein Treatment Clinic | NY: Brooklyn, Queens | Corporate procurement (not public) | Parent named on the Astoria site. Queens: Astoria (23-25 31st St). **2+ areas: corporate pitch.** |
+| Center for Vein Restoration (CVR) | Center for Vein Restoration | NY: Brooklyn (no Queens site) | Central line (240) 249-8250; HQ Maryland | Largest US vein network; strong in FL and mid-Atlantic |
+| Azura Vascular Care | American Access Care | NY: Brooklyn, Queens | Corporate supply chain (not public) | Dialysis access; national network. Queens Village (206-06 Hillside Ave; a second address conflicts). **2+ areas: corporate pitch.** |
+| American Endovascular (independent group) | American Endovascular & Amputation Prevention, American Fibroid Centers | NY: Brooklyn (also LIC, Queens office; one listing says closed) | Dr. Elsie Koh (CMO) | Tier A, multi-site NY group, not a national chain; one agreement could cover all sites. Listed once, under Brooklyn. |
+| Frontier Healthcare | ASC management partner of physician-owned GI ASCs: Flushing Endoscopy Center, Queens Endoscopy ASC (Fresh Meadows), Queens Boulevard Endoscopy Center (Rego Park) | NY: Queens | Not public | NY ASC management company. Its centers stay tier B (physician-owned; see decisions 2026-12-11); Frontier itself is worth one pitch covering all its centers. |
+| Mount Sinai Health System / New York Eye and Ear Infirmary | North Queens Surgical Center (Bayside) | NY: Queens | Health-system supply chain | Hospital-owned ASC, tier C. |
+
+**Brooklyn independents with offices in other areas** (not chains; each is listed once, in its main-office area): Astra Vein (Astoria), Premier Vascular NY (Jackson Heights), Chinatown Cardiology (Flushing). Gramercy Surgery Center (Manhattan HQ, Flushing site) is left for the Manhattan search.

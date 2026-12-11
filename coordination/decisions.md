@@ -3,6 +3,9 @@
 Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
+- **Tiering of management-company-partnered ASCs** (question from NY Queens): an ASC that physicians own but a management company (e.g. Frontier Healthcare) partners with stays **tier B**: the physician owners usually decide on purchasing. Put the management company in `chain` and log it in `chains.md`, since one pitch to it can cover several centers. Tier C stays for ASCs that a chain, hospital or management company **owns**. Added to `playbook/targets.md`.
+- Merged NY Queens: 20 prospects (A 6, B 9, C 5), list only. Thin on independent OBLs; most vascular/IR in Queens is hospital-based.
+- USA Clinics Group, Metro Vein, VIP Medical Group (Vein Treatment Clinic) and Azura now appear in 2 areas (Brooklyn, Queens): candidates for one corporate pitch each.
 - **Email drafts paused.** Areas produce prospect lists only (spreadsheet Prospects tab + facility list). `email_subject`/`email_body` are now optional in `prospects.json`; drafts can be added later and the files rebuilt. Brooklyn keeps its existing drafts.
 - Every finished area's spreadsheet lives on `main` and is listed in the "Spreadsheets on `main`" table in `STATUS.md`; `/sync-main` checks this on each merge.
 - Started next: NY Queens (NY state chat) and FL Miami-Dade & Broward (FL state chat), in parallel.
