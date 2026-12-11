@@ -4,6 +4,8 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
 
+- **PA complete: 7 areas, 141 prospects (37 A, 61 B, 43 C).** Venango/Mercer: 4 (1 A, 2 B, 1 C), very thin, not padded; only 3 licensed ASCs and no office vein/PAD/dialysis-access billing. Tier A: Varis Vein Institute, Hermitage (Ohio-based physician-owned group; address unconfirmed).
+
 - **Websites for every facility.** User asked for a website for all locations. `website` is now required in prospects.json (official site; location page for chain/hospital sites; "None found" if none; never a directory page or a guess). 831 of 955 rows already had one; NY, CT and PA chats backfill the rest (CT Fairfield 32, Hartford 15, Litchfield 2, Middlesex 4; NY Bronx 14, Buffalo 18, Rochester 7, Syracuse 14, Brooklyn's xlsx; PA Philadelphia 16, Lehigh Valley 2).
 
 - **CRM starts now, built here first.** The CRM chat builds a working prototype in `dashboard/` to settle the information and workflow; once the user is happy, it may move to Base44. Keep plain entities with stable IDs and a per-entity JSON/CSV export.
