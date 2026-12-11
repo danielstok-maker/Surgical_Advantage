@@ -4,6 +4,9 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
 
+- **NY Rochester (13: 0 A, 6 B, 7 C) and Hudson Valley (16: 3 A, 10 B, 3 C) merged.** Rochester has no tier A: 2024 office billing shows no independent office labs outside URMC/RRH. Hudson Valley's best lead is Epic Heart and Vascular Care (6 sites, busy office lab). The Vascular Experts' Cornwall NY site stays a note under CT Fairfield (multi-site rule).
+- **FL Fort Myers/Naples merged: 55 prospects (13 A, 21 B, 21 C).** Above the usual 25 because all 51 licensed Lee/Collier ASCs were reviewed and the independents kept; accepted, since none is padding. Best leads: Surgical Specialists of SW Florida, Vascular Group of Naples, Vascular Center of Naples, Gulfcoast Surgeons, Dr. Magnant. Charlotte County was not covered (4 office-endovascular leads noted in FL STATE.md); a small follow-up is the user's call.
+
 - **PA complete: 6/6 areas, 131 prospects (36 A, 54 B, 41 C).** Final pass checked every ASC against the PA DOH licensed list, CMS POS and DOH surveys. Lehigh Valley fell from 26 to 15: 8 tier A rows dropped (2024 Medicare billing shows retired, absorbed or non-interventional practices) and 3 closed ASCs. Pittsburgh 26: McCandless and North Shore Endoscopy now AHN; Associates Surgery Centers is Spectrum/OCLI (C); Pittsburgh North Surgical Center is Lifeline Vascular (C). Optional extras, not started: 7 licensed Pittsburgh ASCs not yet rows (listed in PA STATE.md), and Venango/Mercer.
 
 - **FL Sarasota/Bradenton merged: 32 prospects (12 A, 12 B, 8 C)**; all 26 licensed ASCs checked against AHCA ownership. Best leads: Cardiovascular Solutions Institute, Sarasota Vascular Specialists, Coastal Cardiovascular Consultants, Florida Vein Center, Florida Lakes Vein Center. Open checks: Gulf Comprehensive SC (Covenant or USPI), The Eye Associates SC (possibly Eye Health America).
