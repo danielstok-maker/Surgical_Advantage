@@ -8,7 +8,7 @@ Priority tiers: **A** = independent vascular/IR/OBL (best fit) · **B** = indepe
 
 Searched on 2026-12-11.
 
-Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura, USA Clinics, Metro Vein, CVR, VIP). Most Medicare ASCs are SCA-, Hartford HealthCare-, AmSurg- or hospital-affiliated. Practice websites and CT DPH were not reachable; ownership from CT OHCA CON filings, Becker's and NPI. Left out: Center for Ambulatory Surgery (Westport; license surrendered, reopening unclear), Greenwich Endoscopy Center (Greenwich Hospital department), cosmetic/plastic-surgery suites, fertility and dental-sedation centers. Cross-checked against the CT DPH licensed outpatient surgical facility roster (elicense.ct.gov download, Dec 2026) and OHS Table 6: every licensed Fairfield County ASC is listed here except Darien Medical Arts (aesthetic), Split Rock Surgical Associates (Wilton, single-surgeon facial plastics), Illume Fertility and Dental Sedation Center of CT (weak fits). IAC facility locator, AAAHC, QuadA, Joint Commission and Care Compare search tools are JavaScript/API-driven and weren't queried directly; IAC milestone lists were checked through web search. Verification pass 2026-12-11: AAAHC CT directory cross-checked; 14 facilities confirmed AAAHC-accredited. Facilities without that note were not found in AAAHC (they may hold Joint Commission/QuadA/Medicare accreditation instead). QuadA directory (browser search, 2026-12-11) also checked; matches noted per facility.
+Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura, USA Clinics, Metro Vein, CVR, VIP). Most Medicare ASCs are SCA-, Hartford HealthCare-, AmSurg- or hospital-affiliated. Practice websites and CT DPH were not reachable; ownership from CT OHCA CON filings, Becker's and NPI. Left out: Center for Ambulatory Surgery (Westport; license surrendered, reopening unclear), Greenwich Endoscopy Center (Greenwich Hospital department), cosmetic/plastic-surgery suites, fertility and dental-sedation centers. Cross-checked against the CT DPH licensed outpatient surgical facility roster (elicense.ct.gov download, Dec 2026) and OHS Table 6: every licensed Fairfield County ASC is listed here except Darien Medical Arts (aesthetic), Split Rock Surgical Associates (Wilton, single-surgeon facial plastics), Illume Fertility and Dental Sedation Center of CT (weak fits). Directory clean-up 2026-12-11: AAAHC, QuadA and IAC citations removed (their terms forbid commercial/automated use); facts now rest on CMS, CT eLicense/OHS, NPI and other public sources.
 
 ## Prospect list
 
@@ -21,7 +21,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 | 5 | A | Center for Varicose Veins (Vinay Madan, MD, LLC) | IR-led vein practice (office-based) – 2 sites | 35 Danbury Rd, Suite 9, Wilton, CT 06897; 2nd site 309 Stillson Rd, Fl 2, Fairfield, CT 06825 | (203) 529-5521 (NPI); alt. (203) 762-6365 (NPI mailing) | Dr. Vinay Madan, MD, DABVLM – Founder & Medical Director, Vascular & Interventional Radiologist |
 | 6 | A | Connecticut Vascular Surgical Associates, PC | Vascular surgery practice (PAD focus; OBL status to verify) | 100 Beard Sawmill Rd, Suite 250, Shelton, CT 06484; 2nd office 501 Kings Hwy E, Ste 112, Fairfield, CT 06825 | (203) 922-7870 (Shelton); (203) 382-1900 (Fairfield) | Dr. Seth B. Blattman, MD – President, Vascular Surgeon |
 | 7 | A | Modern Vascular, PLLC | Vascular practice – STATUS UNCERTAIN (identity/affiliation unconfirmed) | 159 Danbury Rd, Unit 105, Ridgefield, CT 06877 | (203) 291-5335 (NPI) | Brittny Howell – Medical Director (NPI authorized official; role/credential unconfirmed) |
-| 8 | B | Stamford ASC, LLC | Multi-specialty ASC – orthopaedic/neurosurgery (Medicare-certified, AAAHC) | 200 First Stamford Pl, Stamford, CT 06902 | (203) 252-5400 | Edward Staunton – Executive Director (NPI); Dr. James Cunningham – Medical Director (older press) |
+| 8 | B | Stamford ASC, LLC | Multi-specialty ASC – orthopaedic/neurosurgery (Medicare-certified) | 200 First Stamford Pl, Stamford, CT 06902 | (203) 252-5400 | Edward Staunton – Executive Director (NPI); Dr. James Cunningham – Medical Director (older press) |
 | 9 | B | Fairfield Surgery Center, LLC | Orthopaedic ASC (2 ORs, Medicare-certified) | 305 Black Rock Tpke, Fairfield, CT 06825 | (203) 337-2660 (alt. (203) 337-2600 Orthopaedic Specialty Group) | Kenneth Rosenquest – COO (NPI authorized official) |
 | 10 | B | The Endoscopy Center of Fairfield (Endoscopy Center of Fairfield, LLC) | GI / endoscopy ASC (3 rooms, Medicare-certified, Joint Commission) | 425 Post Rd, Fairfield, CT 06824 | (203) 292-0000 (alt. (203) 292-9000 Gastroenterology Associates of Fairfield) | Daniel Zavaglio – Chief Administrative Officer (NPI, updated Feb 2026) |
 | 11 | B | Coastal Eye Surgery Center, PLLC | Ophthalmic ASC | 600 W Putnam Ave, Lower Level, Greenwich, CT 06830 | (203) 900-7911 | Dr. Omar Shakir, MD, MBA – Owner & Founder (NPI President) |
@@ -38,7 +38,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 | 22 | C | Western Connecticut Orthopedic Surgical Center, LLC | Orthopaedic / spine / pain ASC (Medicare-certified) | 226 White St, Danbury, CT 06810 | (203) 791-9557 | Richard Searles – Member/Manager (NPI, 2014) |
 | 23 | C | The Surgical Center of Connecticut | Multi-specialty ASC (Medicare-certified) | 4920 Main St, Bridgeport, CT 06606 | (203) 371-2986 | Charles Wallace – Administrator (NPI, 2015) |
 | 24 | C | Surgery Center of Fairfield County | Multi-specialty ASC (Medicare-certified) | 112 Quarry Rd, Suite 120, Trumbull, CT 06611 | (203) 374-1515 | Faith Kycia – Chief Administrative Officer (NPI) |
-| 25 | C | Southwest Connecticut Surgery Center | Orthopaedic / spine / pain ASC (4 ORs, AAAHC, Medicare-certified) | 60 Danbury Rd, Wilton, CT 06897 | (475) 257-6500 | Kenneth Rosenquest – COO (NPI) |
+| 25 | C | Southwest Connecticut Surgery Center | Orthopaedic / spine / pain ASC (4 ORs, Medicare-certified) | 60 Danbury Rd, Wilton, CT 06897 | (475) 257-6500 | Kenneth Rosenquest – COO (NPI) |
 | 26 | C | Wilton Surgery Center | Multi-specialty ASC (Medicare-certified) | 195 Danbury Rd, Wilton, CT 06897 | (203) 563-9470 | Jeffrey Snodgrass – President (NPI) |
 | 27 | C | Diagnostic Endoscopy Center (Diagnostic Endoscopy, LLC) | GI / endoscopy ASC (4 rooms, Medicare-certified) | 778 Long Ridge Rd, Suite 2, Stamford, CT 06902 | (203) 322-2400 (NPI); alt. (203) 428-4643 | Jeffrey Snodgrass – President (NPI, updated Nov 2026) |
 | 28 | C | Norwalk Surgery Center, LLC | Multi-specialty ASC (Medicare-certified) | 40 Cross St, Suite 120, Norwalk, CT 06851 | (203) 546-3377 (NPI, 2011) | Administrator (not public); Paul Protomastro – Board Member (NPI, 2011) |
@@ -84,8 +84,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Email:** Not public – call office
 - **Specialties:** Office-based vascular procedures, vein, DVT (clinical trials site)
 - **Chain:** The Vascular Care Group / Mangrove Management Partners (vascular MSO; CT, MA, ME)
-- **Notes:** Opened 2021 as an in-office vascular facility. Part of The Vascular Care Group (calls itself the largest independent group of vascular specialists in the US), managed by Mangrove Management Partners (Wells Fargo-led Series B). Kept tier A as physician group with a management partner – state chat may prefer C; worth one pitch to Mangrove covering all TVCG sites. Dr. Benjamin Chandler (NPI 1538051636, 871 Ethan Allen Hwy Ste 102, Ridgefield, (203) 309-6283) appears to practice at the Ridgefield site – verify. Appears in QuadA facility directory as Vascular Care Connecticut, 330 Boston Post Road, Darien. The directory also lists non-medical entries, so treat this as likely QuadA-accredited and verify.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1649943424); businesswire.com/news/home/20210920005107/en; businesswire.com/news/home/20240125875620/en; businesswire.com/news/home/20251110730503/en; pressreader.com Greenwich Time 2021-10-10; doctor.webmd.com (Vascular Care Connecticut, Ridgefield); quada.org/facility-directory/ (searched "CT", 2026-12-11)
+- **Notes:** Opened 2021 as an in-office vascular facility. Part of The Vascular Care Group (calls itself the largest independent group of vascular specialists in the US), managed by Mangrove Management Partners (Wells Fargo-led Series B). Kept tier A as physician group with a management partner – state chat may prefer C; worth one pitch to Mangrove covering all TVCG sites. Dr. Benjamin Chandler (NPI 1538051636, 871 Ethan Allen Hwy Ste 102, Ridgefield, (203) 309-6283) appears to practice at the Ridgefield site – verify.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1649943424); businesswire.com/news/home/20210920005107/en; businesswire.com/news/home/20240125875620/en; businesswire.com/news/home/20251110730503/en; pressreader.com Greenwich Time 2021-10-10; doctor.webmd.com (Vascular Care Connecticut, Ridgefield)
 
 ---
 
@@ -124,7 +124,7 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Email:** Not public – call office
 - **Specialties:** PAD, atherosclerosis, vascular surgery
 - **Notes:** Independence to verify: Dr. Blattman also appears in Yale New Haven Health and St. Vincent's (Hartford HealthCare) physician directories. NPI record last updated 2019. IAC-accredited vascular testing lab (Fairfield) since 1994 – 30-year milestone.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1801805403); ynhhs.org/physicians/seth-b-blattman; vitals.com/doctors/seth-blattman-np2krk; intersocietal.org/vascular-milestone
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1801805403); ynhhs.org/physicians/seth-b-blattman; vitals.com/doctors/seth-blattman-np2krk
 
 ---
 
@@ -149,8 +149,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Contact:** Edward Staunton – Executive Director (NPI); Dr. James Cunningham – Medical Director (older press)
 - **Email:** Not public – call center
 - **Specialties:** Orthopaedics, spine, neurosurgery
-- **Notes:** Founded by 14 surgeons of Orthopaedic & Neurosurgery Specialists (ONS). No hospital or chain owner found. Becker's reported physician-owners handing control to an orthopedic group – confirm current owner. CT DPH license 000351, active to 12/31/2027. AAAHC-accredited (listed as Stamford ASC, LLC; checked 2026-12-11).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1396120168); data.cms.gov ASC Quality Measures (Medicare-certified); beckersasc.com – Stamford ASC opens in Connecticut; dailyvoice.com – local physicians open advanced surgery center in Stamford; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024); aaahc.org/find-accredited-organizations/?state=CT
+- **Notes:** Founded by 14 surgeons of Orthopaedic & Neurosurgery Specialists (ONS). No hospital or chain owner found. Becker's reported physician-owners handing control to an orthopedic group – confirm current owner. CT DPH license 000351, active to 12/31/2027.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1396120168); data.cms.gov ASC Quality Measures (Medicare-certified); beckersasc.com – Stamford ASC opens in Connecticut; dailyvoice.com – local physicians open advanced surgery center in Stamford; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
 
@@ -202,8 +202,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Contact:** Keith Gipson – Manager (NPI authorized official)
 - **Email:** Not public – call center
 - **Specialties:** Ophthalmic surgery (verify mix)
-- **Notes:** Same Medicare ID (07C0001020) appears under Southport Surgery Center and Sasco Hill Surgery Center; Robbins Eye Center PC (NPI 1871678664) at the same address. CMS surveys 2021–2024. Ownership not confirmed – check for a PE ophthalmology platform. CT DPH license 000378 (Sasco Hill Surgery Center), effective 11/17/2022; 2 ORs. AAAHC-accredited (listed as Southport Surgery Center, LLC; checked 2026-12-11).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1134857501); npiregistry.cms.hhs.gov (NPI 1407505324); qcor.cms.gov ASC 2567 reports; zocdoc.com/practice/sasco-hill-surgery-center-132770; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024); aaahc.org/find-accredited-organizations/?state=CT
+- **Notes:** Same Medicare ID (07C0001020) appears under Southport Surgery Center and Sasco Hill Surgery Center; Robbins Eye Center PC (NPI 1871678664) at the same address. CMS surveys 2021–2024. Ownership not confirmed – check for a PE ophthalmology platform. CT DPH license 000378 (Sasco Hill Surgery Center), effective 11/17/2022; 2 ORs.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1134857501); npiregistry.cms.hhs.gov (NPI 1407505324); qcor.cms.gov ASC 2567 reports; zocdoc.com/practice/sasco-hill-surgery-center-132770; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
 
@@ -215,8 +215,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Contact:** Danilo D'Aprile – Administrator (NPI, 2019)
 - **Email:** Not public – call center
 - **Specialties:** Orthopaedics, spine, pain, hand, urology
-- **Notes:** MapQuest marks it closed, but CT DPH license is active and CMS still lists it – likely open; confirm by phone. Possibly tied to Somers Orthopaedic (NY group at same address). Verify before any outreach. CT DPH license 000362, ACTIVE to 12/31/2026; 2 ORs + 2 procedure rooms. AAAHC-accredited (listed as Orthopaedic Specialty Surgery Center, LLC (Danbury); checked 2026-12-11).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1174708390); data.cms.gov ASC Quality Measures; carelistings.com (Orthopaedic & Specialty Surgery Center, Danbury); elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024); aaahc.org/find-accredited-organizations/?state=CT
+- **Notes:** MapQuest marks it closed, but CT DPH license is active and CMS still lists it – likely open; confirm by phone. Possibly tied to Somers Orthopaedic (NY group at same address). Verify before any outreach. CT DPH license 000362, ACTIVE to 12/31/2026; 2 ORs + 2 procedure rooms.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1174708390); data.cms.gov ASC Quality Measures; carelistings.com (Orthopaedic & Specialty Surgery Center, Danbury); elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
 
@@ -229,8 +229,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Email:** Not public – call center
 - **Specialties:** Bariatric (sleeve, band), general surgery
 - **Chain:** New York Bariatric Group (physician group, Roslyn Heights NY)
-- **Notes:** Owned by New York Bariatric Group, a multi-site physician practice (Long Island HQ) – physician-owned, so tier B; one pitch to NYBG could also cover its NY sites (check NY area lists). CT DPH license 000379, effective 08/31/2023. Narrow specialty mix (staplers, trocars, packs). AAAHC-accredited (listed as Premier Bariatric Group, LLC (dba Bariatric and Specialty Surgery Center of Stamford); checked 2026-12-11).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1588309629); elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024); bariatric.stopobesityforlife.com/the-practice/ambulatory-surgery-center; aaahc.org/find-accredited-organizations/?state=CT
+- **Notes:** Owned by New York Bariatric Group, a multi-site physician practice (Long Island HQ) – physician-owned, so tier B; one pitch to NYBG could also cover its NY sites (check NY area lists). CT DPH license 000379, effective 08/31/2023. Narrow specialty mix (staplers, trocars, packs).
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1588309629); elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024); bariatric.stopobesityforlife.com/the-practice/ambulatory-surgery-center
 
 ---
 
@@ -308,8 +308,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Email:** Not public – corporate
 - **Specialties:** Ortho, podiatry, ENT, GI, general, pain, plastics, urology
 - **Chain:** SCA Health (Surgical Care Affiliates / Optum)
-- **Notes:** Majority stake sold to SCA (via Merritt Healthcare). SCA is a NEW chain for chains.md. CT DPH license 000354, active; licensed address 1281 E Main St, Stamford. AAAHC-accredited (listed as Summer Street ASC, LLC (1281 E Main St Ste 3, Stamford); checked 2026-12-11).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1316317134); data.cms.gov ASC Quality Measures; beckersasc.com – Independent Connecticut ASCs sell majority stakes to SCA; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024); aaahc.org/find-accredited-organizations/?state=CT
+- **Notes:** Majority stake sold to SCA (via Merritt Healthcare). SCA is a NEW chain for chains.md. CT DPH license 000354, active; licensed address 1281 E Main St, Stamford.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1316317134); data.cms.gov ASC Quality Measures; beckersasc.com – Independent Connecticut ASCs sell majority stakes to SCA; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
 
@@ -321,8 +321,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Contact:** Karen Vulcano – Chief Administrative Officer (NPI)
 - **Email:** Not public – corporate
 - **Chain:** SCA Health (Surgical Care Affiliates / Optum); Danbury Hospital (Nuvance) affiliate
-- **Notes:** SCA Danbury Surgical Center, LLC held 51% (2008 CON); originally a Danbury Health System affiliate. CT DPH license 000380, effective 05/24/2024. AAAHC-accredited (listed as Danbury Surgical Center, LP (Ridgefield); checked 2026-12-11).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1558327338); portal.ct.gov OHCA CON decision 07-31072; turquoise.health (SCA Health affiliation); elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024); aaahc.org/find-accredited-organizations/?state=CT
+- **Notes:** SCA Danbury Surgical Center, LLC held 51% (2008 CON); originally a Danbury Health System affiliate. CT DPH license 000380, effective 05/24/2024.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1558327338); portal.ct.gov OHCA CON decision 07-31072; turquoise.health (SCA Health affiliation); elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
 
@@ -334,8 +334,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Contact:** Richard Searles – Member/Manager (NPI, 2014)
 - **Email:** Not public – corporate
 - **Chain:** SCA Health (Surgical Care Affiliates / Optum)
-- **Notes:** SCA-Western Connecticut took a 60% controlling interest (2017 CON); 14 physician partners. CT DPH license 000342, active; 4 ORs. AAAHC-accredited (listed as Western Connecticut Orthopedic Surgical Center, LLC; checked 2026-12-11). Appears in QuadA facility directory as Western Connecticut Orthopedic Surgical Center (35 Tamarack Ave, Danbury). The directory also lists non-medical entries, so treat this as likely QuadA-accredited and verify.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1720227945); portal.ct.gov OHCA CON 17-32176; hartfordbusiness.com – Optum's SCA invests in Western CT Orthopedic Surgery Center; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024); aaahc.org/find-accredited-organizations/?state=CT; quada.org/facility-directory/ (searched "CT", 2026-12-11)
+- **Notes:** SCA-Western Connecticut took a 60% controlling interest (2017 CON); 14 physician partners. CT DPH license 000342, active; 4 ORs.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1720227945); portal.ct.gov OHCA CON 17-32176; hartfordbusiness.com – Optum's SCA invests in Western CT Orthopedic Surgery Center; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
 
@@ -347,8 +347,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Contact:** Charles Wallace – Administrator (NPI, 2015)
 - **Email:** Not public – corporate
 - **Chain:** SCA Health (majority via SCA-Main Street, LLC); Hartford HealthCare seeking board control (2025–26 CON)
-- **Notes:** Hospital-system involvement pending; either way not independent. CT DPH license 000340, active; 2 ORs. AAAHC-accredited (listed as Surgical Center of Connecticut, LLC (Bridgeport); checked 2026-12-11).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1023113701); portal.ct.gov OHCA determination 16-32128; cthosp.org daily news clip 2026-03-02; beckersasc.com – SCA partners with Surgical Center of Connecticut; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024); aaahc.org/find-accredited-organizations/?state=CT
+- **Notes:** Hospital-system involvement pending; either way not independent. CT DPH license 000340, active; 2 ORs.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1023113701); portal.ct.gov OHCA determination 16-32128; cthosp.org daily news clip 2026-03-02; beckersasc.com – SCA partners with Surgical Center of Connecticut; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
 
@@ -360,8 +360,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Contact:** Faith Kycia – Chief Administrative Officer (NPI)
 - **Email:** Not public – corporate
 - **Chain:** Hartford HealthCare (70.59%); earlier SCA management
-- **Notes:** Hospital-system majority owned – no facility fees allowed under OHS settlement. CT DPH license 000337, active to 12/31/2026; 4 ORs. AAAHC-accredited (listed as Surgery Center of Fairfield County, LLC; checked 2026-12-11).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1487610390); beckersasc.com – Connecticut health system acquires 2 ASCs, can't charge facility fees; portal.ct.gov OHCA CON 17-32176; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024); aaahc.org/find-accredited-organizations/?state=CT
+- **Notes:** Hospital-system majority owned – no facility fees allowed under OHS settlement. CT DPH license 000337, active to 12/31/2026; 4 ORs.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1487610390); beckersasc.com – Connecticut health system acquires 2 ASCs, can't charge facility fees; portal.ct.gov OHCA CON 17-32176; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
 
@@ -373,8 +373,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Contact:** Kenneth Rosenquest – COO (NPI)
 - **Email:** Not public – corporate
 - **Chain:** Hartford HealthCare JV; Constitution Surgery Alliance (CSA) partnered center
-- **Notes:** JV of Hartford HealthCare, OrthoConnecticut, Connecticut Orthopaedics and independent physicians. CSA is a NEW chain for chains.md. CT DPH license 000373, licensee SCSC Holdings and HHC Surgery Center Holdings. AAAHC-accredited (listed as Southwest Connecticut Surgery Center, LLC; checked 2026-12-11).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1467057372); csasurgery.com/partnered-centers/southwest-connecticut-surgery-center (via search); data.cms.gov ASC Quality Measures; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024); aaahc.org/find-accredited-organizations/?state=CT
+- **Notes:** JV of Hartford HealthCare, OrthoConnecticut, Connecticut Orthopaedics and independent physicians. CSA is a NEW chain for chains.md. CT DPH license 000373, licensee SCSC Holdings and HHC Surgery Center Holdings.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1467057372); csasurgery.com/partnered-centers/southwest-connecticut-surgery-center (via search); data.cms.gov ASC Quality Measures; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
 
@@ -386,8 +386,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Contact:** Jeffrey Snodgrass – President (NPI)
 - **Email:** Not public – corporate
 - **Chain:** AmSurg (Stamford Health held a stake per 2008 CON)
-- **Notes:** Chain already logged. 2025 CHA notice lists it among AmSurg centers affected by the AmSurg/Ascension ownership change. CT DPH license 000289, active. AAAHC-accredited (listed as Wilton Surgery Center, LLC; checked 2026-12-11).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1972532539); cthosp.org daily news clip 2025-08-13; portal.ct.gov OHCA CON 07-30994; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024); aaahc.org/find-accredited-organizations/?state=CT
+- **Notes:** Chain already logged. 2025 CHA notice lists it among AmSurg centers affected by the AmSurg/Ascension ownership change. CT DPH license 000289, active.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1972532539); cthosp.org daily news clip 2025-08-13; portal.ct.gov OHCA CON 07-30994; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
 
@@ -399,8 +399,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Contact:** Jeffrey Snodgrass – President (NPI, updated Nov 2026)
 - **Email:** Not public – corporate
 - **Chain:** Likely AmSurg – verify
-- **Notes:** Same NPI authorized official as AmSurg's Wilton Surgery Center, so probably AmSurg-affiliated (chain already logged) – verify; move to B if independent. Connecticut GI Stamford shares the building. CT DPH license 000301, active; 3 procedure rooms. AAAHC-accredited (listed as Diagnostic Endoscopy, LLC; checked 2026-12-11).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1689669418); data.cms.gov ASC Quality Measures; doctor.webmd.com (Diagnostic Endoscopy Center LLC); elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024); aaahc.org/find-accredited-organizations/?state=CT
+- **Notes:** Same NPI authorized official as AmSurg's Wilton Surgery Center, so probably AmSurg-affiliated (chain already logged) – verify; move to B if independent. Connecticut GI Stamford shares the building. CT DPH license 000301, active; 3 procedure rooms.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1689669418); data.cms.gov ASC Quality Measures; doctor.webmd.com (Diagnostic Endoscopy Center LLC); elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
 
@@ -412,8 +412,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Contact:** Administrator (not public); Paul Protomastro – Board Member (NPI, 2011)
 - **Email:** Not public – call center
 - **Chain:** SCA (historic owner) / Norwalk Hospital – verify
-- **Notes:** 2005 CON: wholly owned SCA subsidiary, with Norwalk Hospital proposing to acquire it as an off-site OPD. Current owner not confirmed – verify; reclassify if independent. CT DPH license 000335, active to 06/30/2027. AAAHC-accredited (listed as Norwalk Surgery Center, LLC; checked 2026-12-11).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1164732426); portal.ct.gov OHCA CON 05-30439; data.cms.gov ASC Quality Measures; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024); aaahc.org/find-accredited-organizations/?state=CT
+- **Notes:** 2005 CON: wholly owned SCA subsidiary, with Norwalk Hospital proposing to acquire it as an off-site OPD. Current owner not confirmed – verify; reclassify if independent. CT DPH license 000335, active to 06/30/2027.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1164732426); portal.ct.gov OHCA CON 05-30439; data.cms.gov ASC Quality Measures; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
 
@@ -451,8 +451,8 @@ Thin on independent vascular/IR: the main OBL-type sites belong to chains (Azura
 - **Contact:** Dr. Leslie Doctor, MD – Medical Director (directory); Sarah Malaniak – NPI authorized official
 - **Email:** Not public – call center
 - **Chain:** Spectrum Vision Partners (PE-backed) – verify
-- **Notes:** Vision Monday reports NVCC of Norwalk joining PE-backed Spectrum Vision Partners; extent of ownership unconfirmed – move to B if physician-controlled. NEW chain. CT DPH license 000267, active; 2 ORs. AAAHC-accredited (listed as New Vision Cataract Center, LLC; checked 2026-12-11). Appears in QuadA facility directory as "Fairfield County Surgical Center", 605 West Avenue, Norwalk (same address; possibly a former or other name). The directory also lists non-medical entries, so treat this as likely QuadA-accredited and verify.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1386794980); visionmonday.com – PE-backed Spectrum Vision Partners forms new eyecare partnerships in Connecticut; data.cms.gov ASC Quality Measures; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024); aaahc.org/find-accredited-organizations/?state=CT; quada.org/facility-directory/ (searched "CT", 2026-12-11)
+- **Notes:** Vision Monday reports NVCC of Norwalk joining PE-backed Spectrum Vision Partners; extent of ownership unconfirmed – move to B if physician-controlled. NEW chain. CT DPH license 000267, active; 2 ORs.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1386794980); visionmonday.com – PE-backed Spectrum Vision Partners forms new eyecare partnerships in Connecticut; data.cms.gov ASC Quality Measures; elicense.ct.gov – DPH Outpatient Surgical Facility license roster (download Dec 2026); portal.ct.gov OHS Table 6 – Licensed Outpatient Surgical Facilities (DPH data Dec 2024)
 
 ---
 

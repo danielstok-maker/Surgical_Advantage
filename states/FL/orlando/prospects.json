@@ -2,7 +2,7 @@
   "state": "FL",
   "area": "Orlando",
   "searched_on": "2026-12-11",
-  "notes": "Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included via NPI). ASC universe and ownership come from AHCA FloridaHealthFinder licence profiles (50 licensed ASCs in the three counties); practices from the NPI registry. Practice websites could not be reached from this environment, so practice details come from search snippets: verify phones before use. Hospital-owned ASCs left out (17): Orlando Health/Solara (HealthNet) – Jewett Orthopedic Institute SC, Lakeview SC, Orange Avenue SC, Physicians Surgical Care Center, Summerport SC, Winter Garden SC, Rinehart SC, Orlando Surgery Center; Orlando Health/USP – Orlando Ophthalmology SC, University Surgical Center; AdventHealth JVs – Innovation Tower, Maitland, Lake Mary (SCA), Mills Park (USPI); likely HCA 'Surgicare' – Same Day Surgicenter of Orlando and Kissimmee Surgery Center (Surgicare of Orlando/Kissimmee, Inc 51%; verify HCA). Practices left out because now hospital-employed: Florida Heart Group (acquired by Florida Hospital/AdventHealth), Florida Vascular Consultants (Maitland; its number is now the Orlando Health Vein Clinic line), Cardiology Associates of Orlando / Orlando Health cardiology groups. Not listed, low confidence: West Orange Vascular Center LLC (Winter Garden; nephrologist Dr. Banji Awosika, likely dialysis access – verify), Vein Help of Orlando / Vein Associates PA (Lake Mary, NPI records from 2008, may be inactive), Florida Vein Care Specialists (Winter Park / Dr. Phillips; possibly VeinGogh brand), Lifeline Vascular Center Orlando (Altamonte) and Lifeline Vascular Center of South Orlando (NPI from 2012, parent unclear – likely closed), Fresenius Vascular Care Four Corners ASC (NPI at 1405 S Orange Ave, now Orange Avenue Surgery Center – Azura lineage, likely closed). No Orlando-area sites found for Center for Vein Restoration, United Vein & Vascular Centers, Azura/American Access Care, Solara outside its Orlando Health JVs, EyeCare Partners or Panoramic/FKP. Many independent cardiology practices exist (Kissimmee/Clermont/East Orlando) with no confirmed office lab; they can be added later if more tier A is wanted. Duplicate check: no overlap with Miami-Dade & Broward, Tampa Bay or Palm Beach lists. CVAUSA (Cardiovascular Associates of America) also appears in Palm Beach (SurgiCath, tier A), so it is now in 2 FL areas. QuadA directory (searched by 16 area cities on 2026-12-11) lists mostly plastic/cosmetic office-surgery suites and no vascular/IR OBLs in the area. AAAHC and Care Compare were not searched, because the AHCA licence list already covers every licensed ASC.",
+  "notes": "Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included via NPI). ASC universe and ownership come from AHCA FloridaHealthFinder licence profiles (50 licensed ASCs in the three counties); practices from the NPI registry. Practice websites could not be reached from this environment, so practice details come from search snippets: verify phones before use. Hospital-owned ASCs left out (17): Orlando Health/Solara (HealthNet) – Jewett Orthopedic Institute SC, Lakeview SC, Orange Avenue SC, Physicians Surgical Care Center, Summerport SC, Winter Garden SC, Rinehart SC, Orlando Surgery Center; Orlando Health/USP – Orlando Ophthalmology SC, University Surgical Center; AdventHealth JVs – Innovation Tower, Maitland, Lake Mary (SCA), Mills Park (USPI); likely HCA 'Surgicare' – Same Day Surgicenter of Orlando and Kissimmee Surgery Center (Surgicare of Orlando/Kissimmee, Inc 51%; verify HCA). Practices left out because now hospital-employed: Florida Heart Group (acquired by Florida Hospital/AdventHealth), Florida Vascular Consultants (Maitland; its number is now the Orlando Health Vein Clinic line), Cardiology Associates of Orlando / Orlando Health cardiology groups. Not listed, low confidence: West Orange Vascular Center LLC (Winter Garden; nephrologist Dr. Banji Awosika, likely dialysis access – verify), Vein Help of Orlando / Vein Associates PA (Lake Mary, NPI records from 2008, may be inactive), Florida Vein Care Specialists (Winter Park / Dr. Phillips; possibly VeinGogh brand), Lifeline Vascular Center Orlando (Altamonte) and Lifeline Vascular Center of South Orlando (NPI from 2012, parent unclear – likely closed), Fresenius Vascular Care Four Corners ASC (NPI at 1405 S Orange Ave, now Orange Avenue Surgery Center – Azura lineage, likely closed). No Orlando-area sites found for Center for Vein Restoration, United Vein & Vascular Centers, Azura/American Access Care, Solara outside its Orlando Health JVs, EyeCare Partners or Panoramic/FKP. Many independent cardiology practices exist (Kissimmee/Clermont/East Orlando) with no confirmed office lab; they can be added later if more tier A is wanted. Duplicate check: no overlap with Miami-Dade & Broward, Tampa Bay or Palm Beach lists. CVAUSA (Cardiovascular Associates of America) also appears in Palm Beach (SurgiCath, tier A), so it is now in 2 FL areas. Care Compare was not searched, because the AHCA licence list already covers every licensed ASC. QuadA/AAAHC directory results removed 2026-12-11 (site terms forbid commercial use); no facility depended on them.",
   "facilities": [
     {
       "tier": "A",
@@ -69,7 +69,7 @@
     {
       "tier": "A",
       "facility": "Lake Nona Surgery Center (cardiovascular ASC) / The Cardiovascular Center of Florida",
-      "type": "Cardiovascular-focused ASC (2 ORs, AAAHC, opened 2026) tied to a 30-physician cardiology group",
+      "type": "Cardiovascular-focused ASC (2 ORs, AAAHC per AHCA licence, opened 2026) tied to a 30-physician cardiology group",
       "specialties": "Cardiology / interventional and peripheral vascular (board includes interventional cardiologists, e.g. Dr. Mark Steiner – PVD)",
       "address": "ASC: 6424 Alexandra Louise Dr, Suite 400, Orlando (Lake Nona), FL 32827. Practice main office: 1723 Lucerne Terrace, Suite 100, Orlando, FL 32806; also Lake Mary, Lake Nona and Curry Ford Rd offices",
       "phone": "ASC (386) 690-8424 (AHCA); alt. (407) 610-6648 (NPI). Practice: not confirmed – check directory listing",
@@ -283,7 +283,7 @@
     {
       "tier": "B",
       "facility": "Advanced Joint and Spine Institute Orlando",
-      "type": "Orthopedic / spine ASC (5 ORs, AAAHC)",
+      "type": "Orthopedic / spine ASC (5 ORs, AAAHC per AHCA licence)",
       "specialties": "Joint replacement, spine",
       "address": "7974 Lake Underhill Rd, Orlando, FL 32822",
       "phone": "(321) 710-9899 (AHCA)",
@@ -300,7 +300,7 @@
     {
       "tier": "B",
       "facility": "Surgical Institute of Central Florida",
-      "type": "Multi-specialty ASC (3 ORs, AAAHC)",
+      "type": "Multi-specialty ASC (3 ORs, AAAHC per AHCA licence)",
       "specialties": "Not confirmed – check website",
       "address": "12363 W Colonial Dr, Suite 100, Winter Garden, FL 34787",
       "phone": "(407) 347-4044 (AHCA)",
@@ -317,7 +317,7 @@
     {
       "tier": "B",
       "facility": "Advanced Surgery Center of Orlando",
-      "type": "Multi-specialty ASC (2 ORs, AAAHC)",
+      "type": "Multi-specialty ASC (2 ORs, AAAHC per AHCA licence)",
       "specialties": "Not confirmed – check website",
       "address": "6900 Turkey Lake Rd, Suite 2-5, Orlando, FL 32819",
       "phone": "(407) 354-5401 (AHCA)",
@@ -334,7 +334,7 @@
     {
       "tier": "B",
       "facility": "Orlando Avenue Surgery Center",
-      "type": "ASC (2 ORs, AAAHC)",
+      "type": "ASC (2 ORs, AAAHC per AHCA licence)",
       "specialties": "Not confirmed – check website",
       "address": "1500 S Orlando Ave, Suite 100, Winter Park, FL 32789",
       "phone": "(407) 917-2601 (AHCA)",
@@ -386,7 +386,7 @@
     {
       "tier": "B",
       "facility": "Lake Mary Surgical Center (Filutowski Eye Institute)",
-      "type": "Ophthalmic ASC (2 ORs, AAAHC)",
+      "type": "Ophthalmic ASC (2 ORs, AAAHC per AHCA licence)",
       "specialties": "Ophthalmology / refractive",
       "address": "1070 Greenwood Blvd, Lake Mary, FL 32746",
       "phone": "(407) 333-5111 (AHCA)",
@@ -420,7 +420,7 @@
     {
       "tier": "B",
       "facility": "Global Microsurgical Center",
-      "type": "ASC (2 ORs, AAAHC)",
+      "type": "ASC (2 ORs, AAAHC per AHCA licence)",
       "specialties": "Not confirmed – check website",
       "address": "2712 Rew Cir, Ocoee, FL 34761",
       "phone": "(407) 347-8958 (AHCA)",
@@ -437,7 +437,7 @@
     {
       "tier": "B",
       "facility": "Doctors Surgery Center",
-      "type": "ASC (2 ORs, AAAHC)",
+      "type": "ASC (2 ORs, AAAHC per AHCA licence)",
       "specialties": "Not confirmed – check website",
       "address": "921 N Main St, Kissimmee, FL 34744",
       "phone": "(407) 933-7800 (AHCA)",
