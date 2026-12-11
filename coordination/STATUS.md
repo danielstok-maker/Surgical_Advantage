@@ -6,10 +6,10 @@ Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync
 |---|---|---|---|---|
 | NY | 7 / 7 | 183 | — | — |
 | NJ | 3 / 3 | 96 | — | — |
-| PA | 3 / 3 | 86 | — | — |
+| PA | 3 / 6 | 86 | Harrisburg/Lancaster/York, Scranton/Wilkes-Barre | Erie |
 | CT | 3 / 3 | 79 | — | — |
 | FL | 5 / 5 | 171 | — | — |
-| **Total** | **21 / 21** | **615** | | |
+| **Total** | **21 / 24** | **615** | | |
 
 Nothing has been sent in any area.
 
@@ -29,8 +29,8 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 | NJ | North Jersey | 34 (A 13, B 12, C 9), list only | [north_jersey_gpo_prospects.xlsx](../states/NJ/north-jersey/north_jersey_gpo_prospects.xlsx) | [north_jersey_gpo_outreach.md](../states/NJ/north-jersey/north_jersey_gpo_outreach.md) |
 | NJ | Central Jersey | 32 (A 10, B 13, C 9), list only | [central_jersey_gpo_prospects.xlsx](../states/NJ/central-jersey/central_jersey_gpo_prospects.xlsx) | [central_jersey_gpo_outreach.md](../states/NJ/central-jersey/central_jersey_gpo_outreach.md) |
 | NJ | South Jersey | 30 (A 9, B 12, C 9), list only | [south_jersey_gpo_prospects.xlsx](../states/NJ/south-jersey/south_jersey_gpo_prospects.xlsx) | [south_jersey_gpo_outreach.md](../states/NJ/south-jersey/south_jersey_gpo_outreach.md) |
-| PA | Philadelphia & suburbs | 31 (A 12, B 11, C 8), list only | [philadelphia_gpo_prospects.xlsx](../states/PA/philadelphia/philadelphia_gpo_prospects.xlsx) | [philadelphia_gpo_outreach.md](../states/PA/philadelphia/philadelphia_gpo_outreach.md) |
-| PA | Pittsburgh | 29 (A 11, B 13, C 5), list only | [pittsburgh_gpo_prospects.xlsx](../states/PA/pittsburgh/pittsburgh_gpo_prospects.xlsx) | [pittsburgh_gpo_outreach.md](../states/PA/pittsburgh/pittsburgh_gpo_outreach.md) |
+| PA | Philadelphia & suburbs | 33 (A 13, B 12, C 8), list only | [philadelphia_gpo_prospects.xlsx](../states/PA/philadelphia/philadelphia_gpo_prospects.xlsx) | [philadelphia_gpo_outreach.md](../states/PA/philadelphia/philadelphia_gpo_outreach.md) |
+| PA | Pittsburgh | 27 (A 9, B 13, C 5), list only | [pittsburgh_gpo_prospects.xlsx](../states/PA/pittsburgh/pittsburgh_gpo_prospects.xlsx) | [pittsburgh_gpo_outreach.md](../states/PA/pittsburgh/pittsburgh_gpo_outreach.md) |
 | PA | Lehigh Valley | 26 (A 9, B 11, C 6), list only | [lehigh_valley_gpo_prospects.xlsx](../states/PA/lehigh-valley/lehigh_valley_gpo_prospects.xlsx) | [lehigh_valley_gpo_outreach.md](../states/PA/lehigh-valley/lehigh_valley_gpo_outreach.md) |
 | CT | Fairfield County | 32 (A 7, B 7, C 18), list only | [fairfield_gpo_prospects.xlsx](../states/CT/fairfield/fairfield_gpo_prospects.xlsx) | [fairfield_gpo_outreach.md](../states/CT/fairfield/fairfield_gpo_outreach.md) |
 | CT | New Haven County | 25 (A 6, B 9, C 10), list only | [new_haven_gpo_prospects.xlsx](../states/CT/new-haven/new_haven_gpo_prospects.xlsx) | [new_haven_gpo_outreach.md](../states/CT/new-haven/new_haven_gpo_outreach.md) |
