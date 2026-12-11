@@ -2,19 +2,19 @@
   "state": "NY",
   "area": "Long Island (Nassau & Suffolk)",
   "searched_on": "2026-12-11",
-  "notes": "Email drafts paused – list only. ASC list built from the CMS ASC Quality Measures dataset (30 Medicare-certified ASCs in Nassau/Suffolk) with NPI registry checks; vascular practices from NPI taxonomy searches (Vascular Surgery, Vascular & Interventional Radiology). Many LI ASCs are hospital JVs (Northwell, Catholic Health/Regent) or Optum – listed as tier C. Hospital-employed vascular groups (Northwell, NYU Langone, Stony Brook, Mount Sinai South Nassau, Mather's 'Vascular Associates of Long Island' in East Setauket) excluded. Left off: Empire State Interventional & Endovascular / Empire Vascular (Dr. Rami Sartawi, 377 Pearsall Ave, Cedarhurst; directories list Manhattan offices at 635 Madison Ave / 1041 3rd Ave – left for the Manhattan search); Pear Vascular Care (Bellmore NPI, 212 phone – likely Manhattan-based). Not listed pending checks: Atlantic SC LLC (West Islip) and Hauppauge SC LLC (likely Northwell JVs), Lynbrook SC LLC / South Shore Ambulatory Surgery Center (444 Merrick Rd, Lynbrook; possibly the same JV pattern), OSSM Surgical Institute (Syosset), Long Island Vascular Center (Dr. John B. Chang, 1050 Northern Blvd, Roslyn; NPI not updated since 2010). profiles.health.ny.gov and the chain websites could not be read from this session; NYS details came from opengovny/wadsworth snippets. QuadA directory (full LI list checked) added Heart and Health Medical and confirmed accredited office suites for Suffolk Vascular Associates (3 sites), Vascular Surgery Associates of Suffolk County, LI Heart & Vascular Specialists and LI Vein Care & Surgery. Left off from QuadA: Premier Cardiology Consultants (2001 Marcus Ave, Lake Success; QuadA outpatient procedural; its physicians appear on nyulangone.org – likely NYU Langone-affiliated, verify), Integravascular (14 Franklin Pl, Woodmere – Dr. Rami Sartawi's group, see Manhattan note), hospital-group sites (NYU Langone Vascular Surgery Associates-Mineola, Mather Medical Group Vascular Surgery, North Shore-LIJ Vascular Associates of LI). The IAC locator could not be queried from this session; Medicare Care Compare data came from the same CMS ASC dataset. Pain-only practices removed 2026-12-11 (outside device categories, per main chat): Ainsworth Surgical Center.",
+  "notes": "Email drafts paused – list only. ASC list built from the CMS ASC Quality Measures dataset (30 Medicare-certified ASCs in Nassau/Suffolk) with NPI registry checks; vascular practices from NPI taxonomy searches (Vascular Surgery, Vascular & Interventional Radiology). Many LI ASCs are hospital JVs (Northwell, Catholic Health/Regent) or Optum – listed as tier C. Hospital-employed vascular groups (Northwell, NYU Langone, Stony Brook, Mount Sinai South Nassau, Mather's 'Vascular Associates of Long Island' in East Setauket) excluded. Left off: Empire State Interventional & Endovascular / Empire Vascular (Dr. Rami Sartawi, 377 Pearsall Ave, Cedarhurst; directories list Manhattan offices at 635 Madison Ave / 1041 3rd Ave – left for the Manhattan search); Pear Vascular Care (Bellmore NPI, 212 phone – likely Manhattan-based). Not listed pending checks: Atlantic SC LLC (West Islip) and Hauppauge SC LLC (likely Northwell JVs), Lynbrook SC LLC / South Shore Ambulatory Surgery Center (444 Merrick Rd, Lynbrook; possibly the same JV pattern), OSSM Surgical Institute (Syosset), Long Island Vascular Center (Dr. John B. Chang, 1050 Northern Blvd, Roslyn; NPI not updated since 2010). profiles.health.ny.gov and the chain websites could not be read from this session; NYS details came from opengovny/wadsworth snippets. Office-lab claims for Suffolk Vascular Associates, Vascular Surgery Associates of Suffolk County and LI Heart & Vascular Specialists rest on 2024 Medicare billing by NPI (data.cms.gov: in-office atherectomy/angioplasty); Heart and Health Medical is marked 'office lab unconfirmed'. ASC accreditors, where given, are per CMS POS. Left off: Premier Cardiology Consultants (2001 Marcus Ave, Lake Success; its physicians appear on nyulangone.org – likely NYU Langone-affiliated, verify), Integravascular (14 Franklin Pl, Woodmere – Dr. Rami Sartawi's group, see Manhattan note), hospital-group sites (NYU Langone Vascular Surgery Associates-Mineola, Mather Medical Group Vascular Surgery, North Shore-LIJ Vascular Associates of LI). Medicare Care Compare data came from the same CMS ASC dataset. Pain-only practices removed 2026-12-11 (outside device categories, per main chat): Ainsworth Surgical Center. Clean-up 2026-12-11 under rule 0: citations of accreditation directories whose terms forbid commercial/automated use were removed; facts that came only from them (extra Suffolk Vascular sites, accredited-suite claims, directory phone lines) are removed or marked '[accreditation detail removed]'. Dropped 2026-12-11 under rule 0: Long Island Vein Care & Surgery, PLLC (1325 Franklin Ave, Garden City; Dr. Edwin Rosenwasser) – found only through an accreditation directory; NPI data from 2015 (physician 2009), no website, and no Medicare billing by Dr. Rosenwasser 2020-2024, so no allowed source shows it active. Heart and Health Medical, PLLC (Dr. David Kavesteen; Massapequa / North Babylon) dropped 2026-12-11: 2024 Medicare billing shows diagnostics only, no office peripheral procedures, so it doesn't fit tier A.",
   "facilities": [
     {
       "tier": "A",
       "facility": "Suffolk Vascular Associates / Vascular Interventional Services, PLLC (Suffolk Vascular & Vein Center)",
-      "type": "Vascular surgery practice with office-based endovascular suite (OBL) – multi-site",
-      "specialties": "Arterial and venous disease, PAD, DVT, varicose veins; QuadA-accredited outpatient procedural sites (3)",
-      "address": "1110B Hallock Ave, Port Jefferson Station, NY 11776 (QuadA-listed sites also at 1324 Motor Pkwy, Hauppauge 11749 and 1149 Old Country Rd, Riverhead 11901)",
-      "phone": "(631) 476-9100 (NPI/QuadA); Hauppauge (631) 979-0222; Riverhead (631) 591-9003 (QuadA)",
+      "type": "Vascular surgery practice with office-based endovascular suite (OBL – supported by 2024 Medicare data)",
+      "specialties": "Arterial and venous disease, PAD (office atherectomy), dialysis-access angioplasty, DVT, varicose veins (RFA)",
+      "address": "1110B Hallock Ave, Port Jefferson Station, NY 11776",
+      "phone": "(631) 476-9100 (NPI)",
       "website": "Not confirmed",
       "contact": "Dr. Robert M. Pollina, MD – Owner/President, Vascular Surgeon (NPI authorized official)",
       "email": "Not public – call (631) 476-9100",
-      "notes": "Three QuadA-accredited 'Outpatient Procedural' sites (Port Jefferson Station, Hauppauge, Riverhead) – one agreement could cover all. Strongest Suffolk OBL lead: separate 'Vascular Interventional Services' entity suggests an interventional suite. Two NPIs: practice 1720059926, interventional entity 1144553025; physician NPI 1013988088. Suite is 1110 vs 1110B in different sources. Fax conflicts (631-476-4919 vs 631-479-4919). Also on staff at St. Charles Hospital (Catholic Health) – practice itself appears independent.",
+      "notes": "Strongest Suffolk OBL lead: 2024 Medicare billing for Dr. Pollina (NPI 1013988088, 1110 Hallock Ave) shows office-setting lower-extremity atherectomy (CPT 37225), aortic catheterization and extremity angiography (36200, 75716), dialysis-circuit angioplasty (36902, 36907), radiofrequency vein ablation (36475) and sclerotherapy – a full office peripheral lab. Separate 'Vascular Interventional Services' entity holds the suite. Other Suffolk sites reported earlier (Hauppauge, Riverhead) are not confirmed by allowed sources – [accreditation detail removed]; ask. Two NPIs: practice 1720059926, interventional entity 1144553025; physician NPI 1013988088. Suite is 1110 vs 1110B in different sources. Fax conflicts (631-476-4919 vs 631-479-4919). Also on staff at St. Charles Hospital (Catholic Health) – practice itself appears independent.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
@@ -22,20 +22,20 @@
         "doctor.webmd.com/practice/suffolk-vascular-associates-3a37c2c7-4703-e211-a42b-001f29e3eb44",
         "care.healthline.com/find-care/provider/dr-robert-pollina-1013988088",
         "dandb.com (Suffolk Vascular Assoc, 1110 Hallock Ave)",
-        "quada.org/facility-directory (hubspot-cache.json) – 3 Suffolk Vascular Associates sites"
+        "data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1013988088"
       ]
     },
     {
       "tier": "A",
       "facility": "Long Island Heart and Vascular Specialists / Empire City Heart and Vascular Specialists, PC",
-      "type": "Cardiology practice offering peripheral vascular intervention (IAC-accredited per listing)",
+      "type": "Cardiology practice with office-based peripheral vascular intervention (OBL – supported by 2024 Medicare data)",
       "specialties": "General and interventional cardiology, peripheral vascular intervention, PAD, endovascular care",
       "address": "1600 Stewart Ave, Suite 105, Westbury, NY 11590",
       "phone": "(516) 833-5505 (NPI; alt. (516) 833-5566; older NPI line (347) 350-7225)",
       "website": "Not confirmed",
       "contact": "Dr. Karthik Gujja, MD – Owner/Medical Director, Cardiologist (NPI authorized official)",
       "email": "Not public – call office",
-      "notes": "Listed in the QuadA accredited-facility directory. Cortico listing names 'Peripheral Vascular Intervention' among services; confirm whether PVI is done in an office lab or in hospital. Listings also mention Mineola, Richmond Hill and Ridgewood (Queens) offices – not on the Queens list; NPI main office is Westbury. Two entity NPIs: 1144828542 (Empire City), 1710472782 (LI Heart & Vascular); physician NPI 1780843086.",
+      "notes": "2024 Medicare billing for Dr. Gujja (NPI 1780843086, 1600 Stewart Ave Ste 105) shows office-setting lower-extremity atherectomy and stenting (CPT 37225, 37227, 37229, 37231, 37233), angioplasty (37232), IVUS (37252/37253) and vein ablation (36482, 36465) – an active office peripheral lab; coronary work is billed in a facility. Listings also mention Mineola, Richmond Hill and Ridgewood (Queens) offices – not on the Queens list; NPI main office is Westbury. Two entity NPIs: 1144828542 (Empire City), 1710472782 (LI Heart & Vascular); physician NPI 1780843086. Office lab [accreditation detail removed]. Dr. Gujja also owns NY Cardiac and Vascular Medical, PLLC, 813 Southern Blvd, Bronx, (718) 675-5520 (NPI) – a site of this practice, not listed separately in the Bronx.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
@@ -43,28 +43,7 @@
         "cortico.health/clinics/westbury-ny/empire-city-heart-and-vascular-specialists-69776",
         "southnassau.org/sn/find-a-doctor/1341 (Dr. Jeffrey Le – primary location LI Heart & Vascular)",
         "doctor.webmd.com/practice/long-island-heart-and-vascular-specialists-ab7e4fa0-37fa-482c-9f0f-95bcc97a85b7",
-        "mapquest.com (Long Island Heart & Vascular – IAC accredited)",
-        "quada.org/facility-directory (hubspot-cache.json) – Long Island Heart and Vascular Specialist PC, 1600 Stewart Ave"
-      ]
-    },
-    {
-      "tier": "A",
-      "facility": "Heart and Health Medical, PLLC",
-      "type": "Cardiology practice with QuadA-accredited office surgical suite – multi-site",
-      "specialties": "General cardiology, atherosclerosis/PAD and blood-clot care; office procedures (scope to confirm)",
-      "address": "6175 Sunrise Hwy, Massapequa, NY 11758 (QuadA 'Outpatient Surgical' site); also 1350 Deer Park Ave, North Babylon 11703; listings add Plainview, Coram, Levittown",
-      "phone": "(516) 804-2100 (Massapequa, QuadA/WebMD; NPI (516) 643-4654); North Babylon (631) 482-1355",
-      "website": "Not confirmed",
-      "contact": "Dr. David Kavesteen, MD, FACC – Managing Partner (NPI authorized official)",
-      "email": "Not public – call (516) 804-2100",
-      "notes": "Found via QuadA directory. Massapequa site is accredited as 'Outpatient Surgical'; North Babylon also listed. Not yet confirmed that peripheral angiography/intervention is done in-office – ask. Entity NPIs 1154098036 (Massapequa) and 1477725208 (North Babylon).",
-      "chain": "",
-      "status": "Not contacted",
-      "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1154098036, 1477725208)",
-        "quada.org/facility-directory (hubspot-cache.json) – Heart and Health PLLC (Massapequa), Heart and Health Medical (North Babylon)",
-        "doctor.webmd.com/practice/heart-and-health-medical-pllc-a1aefe08-5718-4e36-9541-0c902738bf58",
-        "zocdoc.com/practice/heart-and-health-medical-16218"
+        "data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1780843086"
       ]
     },
     {
@@ -168,21 +147,21 @@
     {
       "tier": "A",
       "facility": "Vascular Surgery Associates of Suffolk County, PLLC",
-      "type": "Vascular surgery / vein practice (QuadA-accredited outpatient procedural suite)",
+      "type": "Vascular surgery / vein practice with office-based endovascular suite (OBL – supported by 2024 Medicare data)",
       "specialties": "Venous insufficiency, varicose veins, May-Thurner, stenting, angioplasty",
       "address": "33 Medford Ave, Suite A, Patchogue, NY 11772",
       "phone": "(631) 569-5410 (NPI)",
       "website": "Not confirmed",
       "contact": "Dr. Ravi Pulipati – vascular physician (Medifind/NPI address). Danielle Cowan – Manager (NPI authorized official)",
       "email": "Not public – call (631) 569-5410",
-      "notes": "QuadA directory lists this office as an accredited 'Outpatient Procedural' facility – in-office procedures likely. NPI updated 2025-12 – active. Stenting/angioplasty expertise listed, but office vs hospital setting not confirmed.",
+      "notes": "2024 Medicare billing for Dr. Pulipati (NPI 1487810305, 33 Medford Ave) shows office-setting iliac angioplasty (CPT 37220/37222), lower-extremity atherectomy and stenting (37225, 37227, 37229), IVUS and laser/chemical vein ablation (36478, 36465) – an active office peripheral lab. NPI updated 2025-12 – active. Office suite [accreditation detail removed].",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1477893113; Dr. Pulipati NPI 1487810305)",
         "providers.sharecare.com (Vascular Surgery Associates, Patchogue)",
         "medifind.com/doctors/ravi-pulipati/11093272",
-        "quada.org/facility-directory (hubspot-cache.json) – 33 Medford Ave, Patchogue"
+        "data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1487810305"
       ]
     },
     {
@@ -201,24 +180,6 @@
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1588802292)",
         "npichecker.com/npi/1588802292/long-island-vascular-and-endovascular-surgery-pc"
-      ]
-    },
-    {
-      "tier": "A",
-      "facility": "Long Island Vein Care & Surgery, PLLC",
-      "type": "Vein / surgery office (QuadA 'Outpatient Surgical' listing)",
-      "specialties": "Vein care, surgery",
-      "address": "1325 Franklin Ave, Suite 103B, Garden City, NY 11530",
-      "phone": "(516) 536-1818 (NPI)",
-      "website": "Not confirmed",
-      "contact": "Dr. Edwin Rosenwasser – President (NPI authorized official)",
-      "email": "Not public – call (516) 536-1818",
-      "notes": "QuadA directory lists it as an 'Outpatient Surgical' facility (accreditation dates not shown), which suggests it is active, but NPI data is from 2015 and there is no website – call to confirm before outreach.",
-      "chain": "",
-      "status": "Not contacted",
-      "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1699155655; physician NPI 1225170723)",
-        "quada.org/facility-directory (hubspot-cache.json) – 1325 Franklin Ave, Garden City"
       ]
     },
     {
@@ -285,7 +246,7 @@
     {
       "tier": "B",
       "facility": "Progressive Surgery Center, LLC",
-      "type": "Multi-specialty ASC (AAAHC per listing; Medicare-certified)",
+      "type": "Multi-specialty ASC (Medicare-certified; accredited by AAAHC per CMS POS)",
       "specialties": "Orthopedic/hand, general surgery, urology (listings vary)",
       "address": "340 Broadhollow Rd, Farmingdale, NY 11735",
       "phone": "(631) 694-0000 (NPI)",
@@ -299,7 +260,8 @@
         "npiregistry.cms.hhs.gov (NPI 1477645711)",
         "data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7) – CMS ID 33C0001074",
         "opengovny.com/health-facility/6557",
-        "doctor.webmd.com/practice/progressive-surgery-center-c4b814af-9f9e-4bc6-b414-b9c234d37df0"
+        "doctor.webmd.com/practice/progressive-surgery-center-c4b814af-9f9e-4bc6-b414-b9c234d37df0",
+        "data.cms.gov Provider of Services File – iQIES Q3 2026 (ASC records) – CCN 33C0001074 – accreditor AAAHC per CMS POS (acrdtn_type_cd 3)"
       ]
     },
     {
@@ -577,20 +539,19 @@
       "facility": "USA Vein Clinics / USA Vascular Centers – Long Island sites (USA Clinics Group)",
       "type": "National OBL chain – vein, vascular",
       "specialties": "Vein ablation, PAD, fibroid (brand-dependent)",
-      "address": "4025 Hempstead Tpke, Bethpage 11714; 260 W Sunrise Hwy, Ste 102, Valley Stream 11581; 2350 Nesconset Hwy, Stony Brook 11790 ('coming soon' on one page – verify); possibly 1229 Broadway, Ste 103, Hewlett 11557 (NPI entity owned by Yan Katsnelson – verify brand); K & H Medical PLLC, 120 Hicksville Rd, Bethpage 11714 (Dr. Eliezer Halpert, listed as Director of Interventional Services at USA Vein Clinics & Vascular Centers; QuadA-listed)",
+      "address": "4025 Hempstead Tpke, Bethpage 11714; 260 W Sunrise Hwy, Ste 102, Valley Stream 11581; 2350 Nesconset Hwy, Stony Brook 11790 ('coming soon' on one page – verify); possibly 1229 Broadway, Ste 103, Hewlett 11557 (NPI entity owned by Yan Katsnelson – verify brand); K & H Medical PLLC, 120 Hicksville Rd, Bethpage 11714 (Dr. Eliezer Halpert, listed as Director of Interventional Services at USA Vein Clinics & Vascular Centers)",
       "phone": "Valley Stream entity NPI (718) 310-1100; Stony Brook entity NPI (631) 364-0617",
       "website": "usaveinclinics.com",
       "contact": "Corporate supply chain (not public); Yan Katsnelson – owner on Valley Stream and Hewlett NPIs",
       "email": "Not public – corporate",
-      "notes": "Chain already logged. Local entity NPIs: Valley Stream Professional Medical Services LLC (1356739668), New York Healthcare Medical Services LLC (1639904824, Stony Brook), Williamsburg Medical of New York LLC (1740100858, Hewlett). K & H Medical PLLC (NPI 1518458751, Vascular & Interventional Radiology; phone 516-717-1817, QuadA line 888-885-8346) appears to be a USA Clinics physician entity – same owner also holds 'Primary Vascular Care Michigan PLLC'.",
+      "notes": "Chain already logged. Local entity NPIs: Valley Stream Professional Medical Services LLC (1356739668), New York Healthcare Medical Services LLC (1639904824, Stony Brook), Williamsburg Medical of New York LLC (1740100858, Hewlett). K & H Medical PLLC (NPI 1518458751, Vascular & Interventional Radiology; phone 516-717-1817) appears to be a USA Clinics physician entity – same owner also holds 'Primary Vascular Care Michigan PLLC'.",
       "chain": "USA Clinics Group",
       "status": "Not contacted",
       "sources": [
         "usaveinclinics.com/company/locations/new-york/long-island (search snippet; site not reachable from this session)",
         "npiregistry.cms.hhs.gov (NPI 1356739668, 1639904824, 1740100858)",
         "npiregistry.cms.hhs.gov (NPI 1518458751, 1255255352)",
-        "care.healthline.com/find-care/provider/dr-eliezer-halpert-1881848687",
-        "quada.org/facility-directory (hubspot-cache.json) – K & H Medical PLLC"
+        "care.healthline.com/find-care/provider/dr-eliezer-halpert-1881848687"
       ]
     },
     {
@@ -642,15 +603,14 @@
       "website": "azuravascularcare.com",
       "contact": "Azura corporate supply chain; Dr. Peter Patetsios (vascular surgeon, Great Neck); Dr. Toufic Safa (AAA Vascular Care PLLC AO)",
       "email": "Not public – corporate",
-      "notes": "Chain already logged. The Great Neck suite is also listed as 'AAA Vascular Care PLLC' / 'AAA Long Island Vascular Care' – same Azura partner site, not an independent.",
+      "notes": "Chain already logged. The Great Neck suite is also registered as 'AAA Vascular Care PLLC' (NPI 1679732531, 900 Northern Blvd Ste 140) – same Azura partner site, not an independent.",
       "chain": "Azura Vascular Care",
       "status": "Not contacted",
       "sources": [
         "centers.azuravascularcare.com/ny/great-neck/american-access-care-great-neck (snippet)",
         "azuravascularcare.com/center/american-access-care-suffolk-county (snippet)",
         "npiregistry.cms.hhs.gov (NPI 1679732531, 1427500891)",
-        "doctor.webmd.com/practice/american-access-care-a7cbf8c7-4703-e211-a42b-001f29e3eb44",
-        "quada.org/facility-directory (hubspot-cache.json) – AAA Vascular Care, 900 Northern Blvd, Great Neck"
+        "doctor.webmd.com/practice/american-access-care-a7cbf8c7-4703-e211-a42b-001f29e3eb44"
       ]
     }
   ]

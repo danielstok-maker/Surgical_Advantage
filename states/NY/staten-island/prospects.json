@@ -2,26 +2,26 @@
   "state": "NY",
   "area": "Staten Island",
   "searched_on": "2026-12-11",
-  "notes": "Small area: 20 facilities (A 5, B 10, C 5); not padded. CMS lists only 3 Medicare-certified ASCs on Staten Island (Empire CSS 33C0001230, Richmond Pain Management ASC 33C0001165, Staten Island Endoscopy Center 33C0001228). Richmond Pain Management ASC (Richmond ASC LLC, 1360 Hylan Blvd, Dr. Kenneth Chapman; NPI 1730540600) and Dr. Chapman's related office-surgery entities were removed under the coordinator's 2026-12-11 rule leaving out pain-only practices; the rest are QuadA/AAAHC office-based suites. Tier-A independents are few: most SI vascular surgeons and interventional cardiologists are employed by Northwell (SIUH, 475/501 Seaview Ave), Richmond University Medical Center (RUMC, 355 Bard Ave / 1161 Victory Blvd / 2066 Richmond Ave), Mount Sinai Doctors SI (1441 South Ave, 11 Ralph Pl) or NYU Langone (65 Cromwell Ave, 5091 Amboy Rd). Those were left out as hospital/system physician practices. Not listed because they are already on another NY list: Zarcone Vein & Aesthetics / John Zarcone MD PC / Island Cardiovascular Surgery PC (3556 Richmond Ave, 10312, (718) 227-8346; NPIs 1376789073, 1982262440), listed under Long Island; Laser & Varicose Vein Treatment Center (Dr. Inam Haq; SI office 500 Seaview Ave Ste 240, 10305, (718) 667-1777, NPI 1558450312), listed under Brooklyn. Triborough GI (GI group in Brooklyn, SI and Bronx) is behind Staten Island Endoscopy Center; its Bronx office suite was noted, not listed, in the Bronx list. Left out: Northwell Health Physician Partners vascular and cardiology (501 Seaview Ste 302; 2384 Victory Blvd, Dr. Christopher Varughese); RUMC Ambulatory Center & GI/Endoscopy Suites and Vascular Institute; Mount Sinai Doctors Staten Island Gastroenterology (1441 South Ave, QuadA); NYU Langone Surgery Associates (65 Cromwell Ave); AdvantageCare Physicians (Optum) Clove Rd; office-based plastic, OB/GYN, urology, pain and oral-surgery suites from QuadA (e.g., George P. Smith MD Plastic Surgery / Richmond Surgical Center Corp, 2066 Richmond Ave; Staten Island Special Surgery PC / MJA Medical, 1112 South Ave; Landmark Surgical; Keith S. Berman MD; Staten Island Urological Associates; Pain Management of Richmond County, 3225 Victory Blvd; Trinity Pain Management, 3930 Richmond Ave). No Center for Vein Restoration site found on SI. Practice websites (empirecss.com, statenislandgsc.com, richmondasc.com, azuravascularcare.com) are blocked in this environment, so leadership details come from NPI, CMS, AAAHC, QuadA and search results. Vein Specialist Centers (physician-owned NJ/NY vein group, Dr. Simon Smith) has a Staten Island site at 2627 Hylan Blvd, Suite A4 (address from a directory listing only – verify); the group is listed once, under NJ North Jersey (HQ rule), so it is not repeated here.",
+  "notes": "Small area: 17 facilities (A 4, B 8, C 5); not padded. CMS lists only 3 Medicare-certified ASCs on Staten Island (Empire CSS 33C0001230, Richmond Pain Management ASC 33C0001165, Staten Island Endoscopy Center 33C0001228). Richmond Pain Management ASC (Richmond ASC LLC, 1360 Hylan Blvd, Dr. Kenneth Chapman; NPI 1730540600) and Dr. Chapman's related office-surgery entities were removed under the coordinator's 2026-12-11 rule leaving out pain-only practices; the rest of the tier-B rows are office-based suites, confirmed through NPI and 2024 Medicare billing data (data.cms.gov). Accreditors for the two Medicare ASCs come from CMS POS (Empire CSS: AAAHC per CMS POS; Staten Island Endoscopy Center: AAAASF per CMS POS). Tier-A independents are few: most SI vascular surgeons and interventional cardiologists are employed by Northwell (SIUH, 475/501 Seaview Ave), Richmond University Medical Center (RUMC, 355 Bard Ave / 1161 Victory Blvd / 2066 Richmond Ave), Mount Sinai Doctors SI (1441 South Ave, 11 Ralph Pl) or NYU Langone (65 Cromwell Ave, 5091 Amboy Rd). Those were left out as hospital/system physician practices. Not listed because they are already on another NY list: Zarcone Vein & Aesthetics / John Zarcone MD PC / Island Cardiovascular Surgery PC (3556 Richmond Ave, 10312, (718) 227-8346; NPIs 1376789073, 1982262440), listed under Long Island; Laser & Varicose Vein Treatment Center (Dr. Inam Haq; SI office 500 Seaview Ave Ste 240, 10305, (718) 667-1777, NPI 1558450312), listed under Brooklyn. Triborough GI (GI group in Brooklyn, SI and Bronx) is behind Staten Island Endoscopy Center; its Bronx office suite was noted, not listed, in the Bronx list. Left out: Northwell Health Physician Partners vascular and cardiology (501 Seaview Ste 302; 2384 Victory Blvd, Dr. Christopher Varughese); RUMC Ambulatory Center & GI/Endoscopy Suites and Vascular Institute; Mount Sinai Doctors Staten Island Gastroenterology (1441 South Ave); NYU Langone Surgery Associates (65 Cromwell Ave); AdvantageCare Physicians (Optum) Clove Rd; office-based plastic, OB/GYN, urology, pain and oral-surgery suites (e.g., George P. Smith MD Plastic Surgery / Richmond Surgical Center Corp, 2066 Richmond Ave; Staten Island Special Surgery PC / MJA Medical, 1112 South Ave; Landmark Surgical; Keith S. Berman MD; Staten Island Urological Associates; Pain Management of Richmond County, 3225 Victory Blvd; Trinity Pain Management, 3930 Richmond Ave). No Center for Vein Restoration site found on SI. Practice websites (empirecss.com, statenislandgsc.com, richmondasc.com, azuravascularcare.com) are blocked in this environment, so leadership details come from NPI, CMS and search results. Vein Specialist Centers (physician-owned NJ/NY vein group, Dr. Simon Smith) has a Staten Island site at 2627 Hylan Blvd, Suite A4 (address from a directory listing only – verify); the group is listed once, under NJ North Jersey (HQ rule), so it is not repeated here. Clean-up 2026-12-11 under rule 0: citations of accreditation directories whose terms forbid commercial/automated use were removed; facts that came only from them are removed or marked '[accreditation detail removed]'. Dropped 2026-12-11 under rule 0: Victory Endoscopy Unit PLLC (2281 Victory Blvd; Purow & Shaps) – found only through an accreditation directory; entity NPI from 2008, Dr. Shaps has no Medicare billing 2020-2024 and Dr. Purow's last office endoscopy billing was 2020 (none in 2024), so no allowed source shows the suite active; DLD Endoscopy PLLC / DLDC Endoscopy Center / PRS Endoscopy (Dr. Divyang Parikh, Dr. Kiranpreet Parmar) – the 800 Manor Rd suite came only from a directory; NPIs from 2009/2011, Dr. Parikh has no office endoscopy billing after 2020 and none in 2024, and Dr. Parmar now bills from Brooklyn. NY Cardiac & Vascular's office lab is now supported by 2024 Medicare billing (in-office atherectomy/stenting); BG Medical is marked 'office lab unconfirmed'. BG Medical and Diagnostic PC (2071 Clove Rd) dropped 2026-12-11: 2024 Medicare billing shows office visits only, no office peripheral procedures.",
   "facilities": [
     {
       "tier": "A",
-      "facility": "NY Cardiac & Vascular PLLC (QuadA name: Cardiovascular and Vein Center of NY)",
-      "type": "Cardiology / vascular practice with QuadA-accredited office procedure suite (OBL)",
-      "specialties": "Interventional cardiology, peripheral vascular and vein procedures (QuadA 'Outpatient Procedural')",
+      "facility": "NY Cardiac & Vascular PLLC",
+      "type": "Cardiology / vascular practice with in-office peripheral interventions (OBL – supported by 2024 Medicare data)",
+      "specialties": "Interventional cardiology, peripheral atherectomy/stenting, vascular and vein ultrasound",
       "address": "1112 South Ave, Suite B, Staten Island, NY 10314",
       "phone": "(718) 761-8800",
       "website": "Not found",
       "contact": "Dr. Mohammad Zgheib, MD – Interventional Cardiologist, NPI authorized official; Dr. Michael Manolios, MD – Interventional Cardiologist (same address)",
-      "email": "Not public – call the office. The QuadA record shows nycardiocare@gmail.com in its website field; not confirmed as the practice's published address, so verify before use.",
-      "notes": "Best SI tier-A lead: the only independent cardio/vascular office on SI that has a QuadA-accredited procedure suite. A related entity 'Ny Cardio Care PLLC' is listed at Suite A ((718) 938-7574, directory only). Staten Island Special Surgery PC / MJA Medical (plastic surgery, QuadA Outpatient Surgical, (718) 982-0800) is a separate practice in the same building. Confirm which peripheral procedures are done in the office.",
+      "email": "Not public – call the office",
+      "notes": "Best SI tier-A lead: 2024 Medicare billing for Dr. Zgheib (NPI 1245442490, 1112 South Ave Ste A) shows office-setting lower-extremity atherectomy and atherectomy+stent (CPT 37229, 37227), intravascular ultrasound (37252/37253) and aortic angiography interpretation (75625) – an active office peripheral lab (atherectomy, stents, wires/sheaths, contrast). Coronary caths are billed in a facility. Practice NPI also lists a location at 1497 Richmond Rd ((718) 761-8800). A related entity 'Ny Cardio Care PLLC' is listed at Suite A ((718) 938-7574, directory only). Office suite [accreditation detail removed].",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1396141503, NY Cardiac & Vascular PLLC; NPI 1245442490 Zgheib; NPI 1700913076 Manolios)",
-        "quada.org facility directory (Cardiovascular and Vein Center of NY, 1112 South Ave)",
         "cortico.health/clinics/new-york-ny/ny-cardiac-vascular-67927/",
-        "npiscan.com/npi/1396141503"
+        "npiscan.com/npi/1396141503",
+        "data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1245442490"
       ]
     },
     {
@@ -46,24 +46,6 @@
     },
     {
       "tier": "A",
-      "facility": "BG Medical and Diagnostic PC",
-      "type": "Cardiology / diagnostic practice – STATUS of office procedures unconfirmed",
-      "specialties": "Cardiovascular disease, interventional cardiology, diagnostic imaging (NPI taxonomies)",
-      "address": "2071 Clove Rd, Staten Island, NY 10304",
-      "phone": "(718) 442-5550",
-      "website": "Not found",
-      "contact": "Dr. Billy Geris – President (NPI authorized official)",
-      "email": "Not public – call the office",
-      "notes": "Weak A: interventional-cardiology taxonomy, but no public proof of office peripheral work. 2071 Clove Rd also hosts QuadA 'Outpatient Procedural' records for PARS Medical ((718) 431-2959) and Staten Island Medical Group PLLC (NPI 1326302803, ASC taxonomy, 212 phone), plus Richmond Imaging. They may be linked: verify before pitching.",
-      "chain": "",
-      "status": "Not contacted",
-      "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1285775908, updated 2025-09-11; NPI 1326302803 Staten Island Medical Group PLLC)",
-        "quada.org facility directory (PARS Medical; Staten Island Medical Group, 2071 Clove Rd)"
-      ]
-    },
-    {
-      "tier": "A",
       "facility": "Staten Island Vein Treatment & Practice PLLC",
       "type": "Vein practice – STATUS UNCERTAIN",
       "specialties": "Vascular surgery / vein (NPI taxonomy)",
@@ -83,10 +65,10 @@
     {
       "tier": "B",
       "facility": "Empire Center for Special Surgery (Empire CSS, LLC)",
-      "type": "Multi-specialty ASC (Medicare-certified 2025, AAAHC deemed status)",
+      "type": "Multi-specialty ASC (Medicare-certified 2025; accredited by AAAHC per CMS POS)",
       "specialties": "Orthopaedics, spine, sports medicine, pain, general/laparoscopic surgery, gynecology, urology, lithotripsy, ENT, podiatry, pediatrics",
       "address": "4855 Hylan Blvd, Staten Island, NY 10312",
-      "phone": "(718) 804-5422 (NPI/AAAHC); alt. (718) 682-8180 (CMS)",
+      "phone": "(718) 804-5422 (NPI); alt. (718) 682-8180 (CMS)",
       "website": "empirecss.com",
       "contact": "Dr. Jason D. Kofinas – Board Chair (NPI authorized official); Afsana Islam – listed contact on SI Chamber page (role not stated)",
       "email": "Not public – use website contact form / call",
@@ -94,9 +76,8 @@
       "chain": "",
       "status": "Not contacted",
       "sources": [
-        "data.cms.gov Provider of Services file (CCN 33C0001230, Empire CSS, LLC)",
+        "data.cms.gov Provider of Services file (CCN 33C0001230, Empire CSS, LLC) – accreditor AAAHC per CMS POS (acrdtn_type_cd 3)",
         "npiregistry.cms.hhs.gov (NPI 1861270076)",
-        "aaahc.org/find-accredited-organizations (Staten Island)",
         "beckersasc.com/leadership/filling-the-gap-how-staten-islands-first-multispecialty-asc-is-expanding-access-to-outpatient-care/",
         "web.sichamber.com/Hospitals/Empire-Center-for-Special-Surgery--5041"
       ]
@@ -104,7 +85,7 @@
     {
       "tier": "B",
       "facility": "Staten Island Endoscopy Center (Staten Island GSC LLC)",
-      "type": "GI / endoscopy ASC (Medicare-certified 2025, QuadA)",
+      "type": "GI / endoscopy ASC (Medicare-certified 2025; accreditor AAAASF per CMS POS)",
       "specialties": "Colonoscopy, upper endoscopy",
       "address": "2043 Richmond Ave, 1st Fl, Staten Island, NY 10314",
       "phone": "(718) 975-7574 (CMS/NPI); Triborough GI office at same address (718) 987-1700",
@@ -115,83 +96,46 @@
       "chain": "Triborough GI PLLC (physician group)",
       "status": "Not contacted",
       "sources": [
-        "data.cms.gov Provider of Services file (CCN 33C0001228)",
+        "data.cms.gov Provider of Services file (CCN 33C0001228) – accreditor AAAASF per CMS POS (acrdtn_type_cd 4)",
         "npiregistry.cms.hhs.gov (NPI 1033815915)",
-        "quada.org facility directory (STATEN ISLAND GSC LLC – Medicare Surgical (ASC); Triborough GI, 2043 Richmond Ave)",
         "medicaredforall.com (Triborough GI PLLC, 2043 Richmond Ave)"
       ]
     },
     {
       "tier": "B",
       "facility": "Sampat Gastrohealth – SAV Endoscopy PC / Tristar Endoscopy",
-      "type": "Office-based endoscopy suite (QuadA Outpatient Procedural)",
+      "type": "Office-based endoscopy suite (office endoscopy confirmed by 2024 Medicare data)",
       "specialties": "GI endoscopy",
       "address": "4277 Richmond Ave, Staten Island, NY 10312",
       "phone": "(718) 227-1282",
       "website": "sampatgastrohealth.com",
       "contact": "Dr. Anu Sampat, MD – Gastroenterologist, Owner (NPI authorized official)",
       "email": "Not public – use website / call",
-      "notes": "QuadA lists 'Tristar Endoscopy, LLC' at this address with the Sampat website; NPI entity is SAV Endoscopy PC. Practice reports 2 SI offices. Dr. Sampat is affiliated with SIUH; verify the suite is independently owned.",
+      "notes": "Tristar Endoscopy, LLC (NPI 1710554308, owner Dr. Anu Sampat) and SAV Endoscopy PC (NPI 1912316209) are both registered at 4277 Richmond Ave. 2024 Medicare billing for Dr. Sampat (NPI 1437116076) shows office-setting EGD with biopsy, colonoscopy with biopsy and polypectomy (CPT 43239, 45380, 45385). Her individual NPI lists 305 Seguine Ave, 10309 ((718) 876-9600) – likely the second SI office. Dr. Sampat is affiliated with SIUH; verify the suite is independently owned. Suite [accreditation detail removed].",
       "chain": "",
       "status": "Not contacted",
       "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1912316209, updated 2025-05-13)",
-        "quada.org facility directory (Tristar Endoscopy, LLC)",
+        "npiregistry.cms.hhs.gov (NPI 1912316209 SAV Endoscopy PC, updated 2025-05-13; NPI 1710554308 Tristar Endoscopy LLC; NPI 1437116076 Dr. Sampat)",
+        "data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1437116076",
         "zocdoc.com/doctor/sampat-gastrohealth-787337"
       ]
     },
     {
       "tier": "B",
-      "facility": "Victory Endoscopy Unit PLLC (Purow & Shaps)",
-      "type": "Office-based endoscopy suite (QuadA Outpatient Procedural)",
-      "specialties": "GI endoscopy",
-      "address": "2281 Victory Blvd, Staten Island, NY 10314",
-      "phone": "(718) 761-4948 (alt. practice (718) 761-9386)",
-      "website": "Not found",
-      "contact": "Dr. Jeffrey Shaps, MD – Director (NPI authorized official); Dr. Elias Purow – President, Purow MD Shaps MD PC",
-      "email": "Not public – call",
-      "notes": "NPI records date from 2008 and 2015. Confirm it is still active.",
-      "chain": "",
-      "status": "Not contacted",
-      "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1992957682; NPI 1043597289 Purow MD Shaps MD PC, 2285 Victory Blvd)",
-        "quada.org facility directory (Victory Endoscopy Unit PLLC)"
-      ]
-    },
-    {
-      "tier": "B",
       "facility": "Empire Ambulatory Endoscopy Center (Empire Ambulatory Endoscopy, P.C.)",
-      "type": "Office-based endoscopy suite (QuadA Outpatient Procedural)",
+      "type": "Office-based endoscopy suite (office endoscopy confirmed by 2024 Medicare data)",
       "specialties": "GI endoscopy",
       "address": "5091 Amboy Rd, Staten Island, NY 10312",
       "phone": "(718) 948-0221",
       "website": "Not found",
       "contact": "Dr. Sherif Farag – Owner (NPI authorized official)",
       "email": "Not public – call",
-      "notes": "Same building as NYU Langone Cardiovascular Associates – Staten Island (tier C). NPI from 2011; verify it is active and independent.",
+      "notes": "Active: 2024 Medicare billing for Dr. Sherif Farag (NPI 1861467250, updated 2025-02, 5091 Amboy Rd) shows office-setting EGD with biopsy and colonoscopy with biopsy (CPT 43239, 45380; ~450 services). Same building as NYU Langone Cardiovascular Associates – Staten Island (tier C). Entity NPI from 2011; verify it is independent. Suite [accreditation detail removed].",
       "chain": "",
       "status": "Not contacted",
       "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1245518315)",
-        "quada.org facility directory (Empire Ambulatory Endoscopy, P.C.)"
-      ]
-    },
-    {
-      "tier": "B",
-      "facility": "DLD Endoscopy PLLC / DLDC Endoscopy Center (with PRS Endoscopy)",
-      "type": "Office-based endoscopy suite (QuadA Outpatient Surgical/Procedural)",
-      "specialties": "GI endoscopy",
-      "address": "800 Manor Rd, #7, Staten Island, NY 10314 (QuadA); NPI address 5 Little Clove Rd, 10301; PRS Endoscopy also at 305 Seguine Ave, 10309",
-      "phone": "(718) 876-9600; PRS Endoscopy (718) 605-5000 / (718) 317-8317",
-      "website": "Not found",
-      "contact": "Dr. Divyang Parikh – Medical Director/President, DLD Endoscopy (NPI); Dr. Kiranpreet Parmar – Director, PRS Endoscopy Associates LLC (NPI)",
-      "email": "Not public – call",
-      "notes": "QuadA lists DLD Endoscopy, DLDC Endoscopy Center and PRS Endoscopy at 800 Manor Rd with the same phone, so they are likely one group. NPIs are old (2009/2011). Verify current status and ownership.",
-      "chain": "",
-      "status": "Not contacted",
-      "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1245479450 DLD Endoscopy; NPI 1487953600 PRS Endoscopy Associates)",
-        "quada.org facility directory (DLD Endoscopy PLLC; DLDC Endoscopy Center; PRS Endoscopy PLLC)"
+        "npiregistry.cms.hhs.gov (NPI 1245518315 Empire Ambulatory Endoscopy Center; NPI 1861467250 Dr. Farag)",
+        "data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1861467250"
       ]
     },
     {
@@ -214,55 +158,53 @@
     {
       "tier": "B",
       "facility": "Victory Blvd Medical Procedures PC (Mostafavi Eye)",
-      "type": "Office-based ophthalmic surgery suite (QuadA Outpatient Surgical)",
+      "type": "Ophthalmology practice – office procedure entity (NPI \"Surgery\" taxonomy); office surgery suite unconfirmed",
       "specialties": "Ophthalmic surgery",
       "address": "3860 Victory Blvd, Staten Island, NY 10314",
       "phone": "(718) 370-2222",
       "website": "mostafavieye.com",
       "contact": "Dr. Ramin Mostafavi – Owner (NPI authorized official)",
       "email": "Not public – use website / call",
-      "notes": "Only eye-surgery suite found on SI (no Medicare ophthalmic ASC). Categories: IOLs, viscoelastics, packs.",
+      "notes": "Only eye-surgery entity found on SI (no Medicare ophthalmic ASC). 2024 Medicare billing for Dr. Mostafavi (NPI 1619974433) shows cataract surgery billed in a facility setting and in-office lasers/minor procedures (YAG capsulotomy, laser iridotomy, punctal plugs) – an office cataract suite is not confirmed. His individual NPI lists 445 Clawson St (same (718) 370-2222 line). Low-priority B unless the office suite is confirmed. Categories: IOLs, viscoelastics, packs. Suite [accreditation detail removed].",
       "chain": "",
       "status": "Not contacted",
       "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1568062776)",
-        "quada.org facility directory (Victory Blvd Medical Procedures P.C.)"
+        "npiregistry.cms.hhs.gov (NPI 1568062776; NPI 1619974433 Dr. Mostafavi)",
+        "data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1619974433"
       ]
     },
     {
       "tier": "B",
       "facility": "Aesthetic Pavilion Ambulatory Surgery Center LLC",
-      "type": "Office-based plastic surgery ASC (QuadA Outpatient Surgical)",
+      "type": "Office-based plastic surgery facility (NPI: Ambulatory Surgical taxonomy; not Medicare-certified) – [accreditation detail removed]",
       "specialties": "Plastic and reconstructive surgery",
       "address": "2777 Hylan Blvd, Staten Island, NY 10306",
-      "phone": "(718) 987-9165 (NPI); alt. (718) 987-0300 (QuadA)",
+      "phone": "(718) 987-9165 (entity NPI); alt. (718) 987-0300 (Dr. DeCorato's NPI)",
       "website": "drdecorato.com",
       "contact": "Dr. John DeCorato – President (NPI authorized official)",
       "email": "Not public – use website / call",
-      "notes": "Plastic surgery is a lower-value fit (packs, sutures, implants). NPI updated 2025-09-11.",
+      "notes": "Plastic surgery is a lower-value fit (packs, sutures, implants). Entity NPI updated 2025-09-11 and Dr. DeCorato's NPI (1649243270) updated 2026-07-13 at the same address – active. No Medicare billing (cosmetic practice).",
       "chain": "",
       "status": "Not contacted",
       "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1619172970)",
-        "quada.org facility directory (Aesthetic Pavilion LLC)"
+        "npiregistry.cms.hhs.gov (NPI 1619172970; NPI 1649243270 Dr. DeCorato)"
       ]
     },
     {
       "tier": "B",
       "facility": "Allure Plastic Surgery & ENT, PC (Advanced Surgical Arts Facility)",
-      "type": "Office-based surgery suite (AAAHC OBS)",
+      "type": "Office-based surgery suite (Advanced Surgical Arts Facility – NPI Ambulatory Surgical taxonomy) – [accreditation detail removed]",
       "specialties": "Cosmetic, facial plastic, ENT, hair restoration",
       "address": "1424 Richmond Ave, Staten Island, NY 10314",
       "phone": "(718) 477-2020",
       "website": "newyorkplasticsurgeryallure.com",
       "contact": "Dr. Elliot Heller – President, Advanced Surgical Arts Facility (NPI, 2007); Maria Monteiro – Manager (Allure NPI)",
       "email": "Not public – use website / call",
-      "notes": "AAAHC-accredited office surgery suite. Low-priority fit.",
+      "notes": "Office surgery suite: [accreditation detail removed]. Low-priority fit. NPI records date from 2007 (facility) and 2018 (practice) – verify the suite is active.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
-        "aaahc.org/find-accredited-organizations (Allure Plastic Surgery and ENT, PC)",
-        "npiregistry.cms.hhs.gov (NPI 1619122652; NPI 1417160268)"
+        "npiregistry.cms.hhs.gov (NPI 1619122652 Allure Plastic Surgery ENT PC; NPI 1417160268 Advanced Surgical Arts Facility)"
       ]
     },
     {
@@ -306,7 +248,7 @@
     {
       "tier": "C",
       "facility": "Metro Vein Centers – Staten Island",
-      "type": "Vein clinic chain (IAC-accredited vascular testing)",
+      "type": "Vein clinic chain ([accreditation detail removed])",
       "specialties": "Vein ablation, sclerotherapy",
       "address": "1200 South Ave, Suite 302, Staten Island, NY 10314",
       "phone": "Use website scheduling / corporate line",
@@ -342,19 +284,18 @@
     {
       "tier": "C",
       "facility": "NYU Langone Cardiovascular Associates – Staten Island (Trinity Cardiovascular Services PLLC)",
-      "type": "Health-system cardiology practice with QuadA office procedure suite",
-      "specialties": "Cardiology; office procedures (QuadA Outpatient Procedural)",
+      "type": "Health-system cardiology practice (Trinity Cardiovascular Services PLLC – NPI Ambulatory Surgical taxonomy)",
+      "specialties": "Cardiology; office procedures ([accreditation detail removed])",
       "address": "5091 Amboy Rd, Staten Island, NY 10312",
       "phone": "(718) 984-2100",
       "website": "nyulangone.org/doctors/1760457113/ayman-farid",
       "contact": "Dr. Ayman Farid, MD – Medical Director (owner/AO of Trinity Cardiovascular Services PLLC per NPI); NYU Langone supply chain",
       "email": "Not public",
-      "notes": "Trinity Cardiovascular's NPI carries an ASC taxonomy, but the practice now runs under the NYU Langone name (QuadA, Wadsworth/NYS DOH). NYU Langone Health is **not yet in chains.md**: new health-system row.",
+      "notes": "Trinity Cardiovascular's NPI carries an ASC taxonomy, but the practice now runs under the NYU Langone name (nyulangone.org doctor profile – verify; Wadsworth/NYS DOH). NYU Langone Health is **not yet in chains.md**: new health-system row.",
       "chain": "NYU Langone Health",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1598036402)",
-        "quada.org facility directory (NYU Langone Cardiovascular Associates - Staten Island)",
         "wadsworth.org (NYS DOH lab listing naming Dr. Farid director)",
         "healthgrades.com/physician/dr-ayman-farid-yjj4y"
       ]
