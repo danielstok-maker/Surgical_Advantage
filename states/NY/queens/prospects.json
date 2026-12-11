@@ -1,0 +1,405 @@
+{
+  "state": "NY",
+  "area": "Queens",
+  "searched_on": "2026-12-11",
+  "notes": "Email drafts paused (2026-12-11) – list only. Queens is thin on independent OBLs: most vascular/IR capacity is hospital-based (NYP Queens, Mount Sinai Queens, Jamaica, Flushing, Queens Hospital) and excluded. Brooklyn-pitched groups with Queens sites were left out (see state chat report): American Endovascular / Queens Endovascular (30-30 Northern Blvd Ste 501, LIC), Astra Vein (30-71 Steinway St, Astoria), Premier Vascular (37-12 92nd St, Jackson Heights), Chinatown Cardiology (42-35 Main St Ste 3M, Flushing). Gramercy Surgery Center's Queens extension (59-25 Kissena Blvd) left for Manhattan (main site 380 2nd Ave). Several state sites (profiles.health.ny.gov, opengovny.com) could not be fetched directly; their data came from search snippets.",
+  "facilities": [
+    {
+      "tier": "A",
+      "facility": "Medex Diagnostic and Treatment Center",
+      "type": "Article 28 diagnostic & treatment center with vascular/vein service (office angiography)",
+      "specialties": "Lower-extremity angiograms and interventions, PAD diagnosis/treatment, endovenous laser (EVLT) and RF ablation, sclerotherapy, CVI care; multi-specialty",
+      "address": "111-29 Queens Blvd, Forest Hills, NY 11375",
+      "phone": "(718) 275-8900 (alt. Vitals listing (718) 804-5198 – verify)",
+      "website": "medexdtc.com",
+      "contact": "Dr. Mohammed Islam – vein/vascular specialist (per clinic site). Stanislav Grinberg, Ph.D. – Director on NYS DOH Wadsworth record (role unconfirmed). Owner not public.",
+      "email": "Not public – call (718) 275-8900 or use website contact form",
+      "notes": "Strongest Queens A lead: site advertises lower-extremity angiograms/interventions and in-office ablation. NYS DTC open since 2000. Ownership not public – verify who signs supply contracts. Clinic marketing claims not independently verified.",
+      "sources": [
+        "medexdtc.com/specialties/vascular-surgery",
+        "medexdtc.com/?p=5002 (Angiogram – lower extremity angiograms and interventions)",
+        "medexdtc.com/?p=7537 (PAD)",
+        "medexdtc.com/?p=7485 (varicose veins)",
+        "wadsworth.org/node/501713",
+        "zocdoc.com/practice/medex-diagnostic-and-treatment-center-3929",
+        "vitals.com/doctors/MedexDiagnostic_AndTreatmentCenter.html"
+      ],
+      "chain": "",
+      "status": "Not contacted"
+    },
+    {
+      "tier": "A",
+      "facility": "Heart Vein NYC (Back Kim MD PC)",
+      "type": "Cardiology & vein practice (office-based vein procedures) – 2 sites",
+      "specialties": "Varicose veins, DVT, venous insufficiency, general cardiology",
+      "address": "136-68 Roosevelt Ave, Suite 2C, Flushing, NY 11354 (second office 727 Avenue of the Americas, Manhattan)",
+      "phone": "(718) 997-9000 (Flushing, per Healthline – verify); Manhattan (212) 226-8000",
+      "website": "Not confirmed (WebMD/Vitals listings)",
+      "contact": "Dr. Back K. Kim, MD – Cardiologist, Chief Medical Officer (per Superpages listing)",
+      "email": "Not public – call office",
+      "notes": "Flushing listed as primary office; Manhattan site at 727 6th Ave – Manhattan search should not re-list. Korean/Spanish speaking. One listing also mentions a Kew Gardens address (unconfirmed). Confirm whether arterial/PAD work is done in-office.",
+      "sources": [
+        "doctor.webmd.com/practice/heart-vein-nyc-9b3040b1-21bc-4d92-b826-cdc3cb4bd377",
+        "vitals.com/practice/heart-vein-nyc-9b3040b1-21bc-4d92-b826-cdc3cb4bd377",
+        "care.healthline.com/find-care/provider/dr-back-kim-1699833327",
+        "mapquest.com/us/new-york/heart-vein-nyc-355005602",
+        "providers.sharecare.com/doctor/dr-back-k-kim"
+      ],
+      "chain": "",
+      "status": "Not contacted"
+    },
+    {
+      "tier": "A",
+      "facility": "Flushing Vascular Center",
+      "type": "Vascular surgery office (vein / non-invasive vascular lab) – STATUS UNCERTAIN",
+      "specialties": "Varicose & spider vein treatment (laser, RF ablation), arterial and venous diagnostic testing",
+      "address": "132-49 41st Rd, Suite 1B, Flushing, NY 11355",
+      "phone": "Not found – no reliable public number (verify)",
+      "website": "Not found",
+      "contact": "Dr. Heshmat Majlessi, MD – Vascular Surgeon; Dr. Rahman Ilkhanizadeh, MD, FACS – Vascular Surgeon (both list this address on Zocdoc)",
+      "email": "Not public – phone not found; reach physicians via Zocdoc listings",
+      "notes": "STATUS UNCERTAIN – MapQuest marks it CLOSED. Physicians also list offices in Rye (Majlessi) and Brooklyn (Ilkhanizadeh). Chinese-community press (Epoch Times) covered its 2019 opening in Flushing.",
+      "sources": [
+        "zocdoc.com/doctor/heshmat-majlessi-md-344007",
+        "zocdoc.com/doctor/rahman-ilkhanizadeh-md-facs-158338",
+        "mtec-sc.org/life-sciences/flushing-vascular-center",
+        "startpage.mapquest.com/us/new-york/flushing-vascular-center-431167680",
+        "epochtimes.com/b5/22/6/28/n13769376.htm"
+      ],
+      "chain": "",
+      "status": "Not contacted"
+    },
+    {
+      "tier": "A",
+      "facility": "New York Heart and Vascular Care, PC",
+      "type": "Cardiology practice (interventional cardiologist; carotid/peripheral artery screening & treatment)",
+      "specialties": "Cardiac catheterization/PCI (hospital-based), carotid & peripheral artery disease screening and treatment",
+      "address": "102-34 Atlantic Ave, Ozone Park, NY 11416",
+      "phone": "(347) 480-5287 (NPI)",
+      "website": "Not confirmed (Zocdoc practice page)",
+      "contact": "Dr. Ahmed Aslam, MD, FACC – Cardiologist (interventional)",
+      "email": "Not public – call office",
+      "notes": "Verify whether peripheral interventions are done in an office lab or only at hospital. NPI 1669070058.",
+      "sources": [
+        "zocdoc.com/practice/new-york-heart-and-vascular-care-pc-64703",
+        "zocdoc.com/doctor/ahmed-aslam-md-344008",
+        "npiviewer.com/provider/1669070058",
+        "mapquest.com/us/new-york/new-york-heart-vascular-care-pc-428459283"
+      ],
+      "chain": "",
+      "status": "Not contacted"
+    },
+    {
+      "tier": "A",
+      "facility": "Lucio Flores, MD (vascular surgery office)",
+      "type": "Private vascular surgery office",
+      "specialties": "Vascular surgery, varicose veins, DVT, aneurysm, gangrene/limb care",
+      "address": "40-45 78th St, Elmhurst, NY 11373 (also 9413 Flatlands Ave Ste 203E, Brooklyn – per Sharecare)",
+      "phone": "(718) 209-1400",
+      "website": "Not found",
+      "contact": "Dr. Lucio Flores, MD – Vascular Surgeon (board certified per Sharecare)",
+      "email": "Not public – call office",
+      "notes": "Not in the Brooklyn list. Sources disagree on which office is main (Vitals: Elmhurst only; Sharecare: Brooklyn + Elmhurst, Brookdale affiliation). Confirm in-office procedure volume – may be mainly consult-based.",
+      "sources": [
+        "vitals.com/practice/luciofloresmd-03d058c7-4703-e211-a42b-001f29e3eb44",
+        "providers.sharecare.com/doctor/dr-lucio-flores",
+        "care.healthline.com/find-care/provider/dr-lucio-flores-1043253792",
+        "npiregistry (NPI 1043253792)"
+      ],
+      "chain": "",
+      "status": "Not contacted"
+    },
+    {
+      "tier": "A",
+      "facility": "Ankur Shah, MD (interventional cardiology office)",
+      "type": "Interventional cardiology practice – peripheral work unconfirmed",
+      "specialties": "Interventional cardiology",
+      "address": "100-12 101st Ave, Ozone Park, NY 11416 (directory listing – verify)",
+      "phone": "Not confirmed – check listing",
+      "website": "Not found",
+      "contact": "Dr. Ankur Shah, MD – Interventional Cardiologist",
+      "email": "Not public – call office",
+      "notes": "Weak lead: directory lists 2 more practice locations. Verify whether practice has an office cath/peripheral lab before outreach.",
+      "sources": [
+        "everydayhealth.care/providers/561859/ankur-raju-shah-md"
+      ],
+      "chain": "",
+      "status": "Not contacted"
+    },
+    {
+      "tier": "B",
+      "facility": "New York Surgery Center Queens, LLC",
+      "type": "Multi-specialty ASC (5 ORs, Medicare-certified; NYS DTC)",
+      "specialties": "Orthopedic, OB/GYN, ophthalmologic, foot surgery and others",
+      "address": "46-04 31st Ave, Long Island City (Astoria), NY 11103",
+      "phone": "(718) 545-5050 (NYS Wadsworth record)",
+      "website": "Not confirmed",
+      "contact": "Administrator (not public)",
+      "email": "Not public – call facility",
+      "notes": "Open since 2002. Directories split the neighborhood between Long Island City and Astoria; same address.",
+      "sources": [
+        "carelistings.com/surgical-centers/long-island-city-ny/new-york-surgery-center-queens-llc/5ace88a293efd2372f988313",
+        "opengovny.com/health-facility/4146",
+        "wadsworth.org/node/557207"
+      ],
+      "chain": "",
+      "status": "Not contacted"
+    },
+    {
+      "tier": "B",
+      "facility": "The Endoscopy Center of Queens",
+      "type": "GI / endoscopy ASC (3 ORs, Medicare-certified, AAAHC)",
+      "specialties": "Colonoscopy, upper endoscopy",
+      "address": "23-25 31st St, 2nd Fl, Astoria, NY 11105",
+      "phone": "(718) 932-1234 (CareListings); alt. (347) 417-9097 (NPI)",
+      "website": "Not confirmed",
+      "contact": "Administrator (not public). Affiliated practice: Metropolitan Gastroenterology (same building)",
+      "email": "Not public – call facility",
+      "notes": "Opened 2016. Same building as Vein Treatment Clinic Astoria (chain).",
+      "sources": [
+        "carelistings.com/surgical-centers/astoria-ny/the-endoscopy-center-of-queens/5ace88a393efd2372f988403",
+        "opengovny.com/health-facility/9897",
+        "npiregistry (NPI 1457725392)",
+        "beckersasc.com – Metropolitan Gastroenterology receives accreditation"
+      ],
+      "chain": "",
+      "status": "Not contacted"
+    },
+    {
+      "tier": "B",
+      "facility": "Physicians Choice Surgicenter",
+      "type": "Multi-specialty ASC (2 ORs, Medicare-certified)",
+      "specialties": "GI, general surgery, GYN, neuro, ophthalmology, ortho/hand, pain, podiatry",
+      "address": "82-12 151st Ave, Howard Beach, NY 11414",
+      "phone": "(718) 322-9800 (NPI)",
+      "website": "Not confirmed",
+      "contact": "Dr. Mayer J. Saad – Medical Director (NPI record); administrator not public",
+      "email": "Not public – call facility",
+      "notes": "Some listings give city as Jamaica. CMS focused infection-control survey Oct 2021.",
+      "sources": [
+        "carelistings.com/surgical-centers/howard-beach-ny/physicians-choice-surgicenter/5ace88a293efd2372f98833c",
+        "npiregistry (NPI 1730301284)",
+        "opengovny.com/health-facility/7889",
+        "qcor.cms.gov ASC 2567 reports"
+      ],
+      "chain": "",
+      "status": "Not contacted"
+    },
+    {
+      "tier": "B",
+      "facility": "APEX Eye Surgery Center (Mason ESC LLC; listed as Mason Eye Surgery Center)",
+      "type": "Ophthalmic ASC (2 ORs, Medicare-certified; NYS DTC)",
+      "specialties": "Ophthalmologic surgery (cataract etc.)",
+      "address": "105-12 101st Ave, Ozone Park (Jamaica), NY 11416",
+      "phone": "(718) 847-3700 (NYS record); alts (718) 847-3600, (718) 505-0100, (718) 847-2600 – verify",
+      "website": "Not confirmed",
+      "contact": "Dr. Benjamin F. Mason, MD – Director (NYS record)",
+      "email": "Not public – call facility",
+      "notes": "Phone numbers conflict across four sources. Other directory names at this address: EMU Health, Advanced Endoscopy Center – verify current operator.",
+      "sources": [
+        "carelistings.com/surgical-centers/jamaica-ny/mason-eye-surgery-center/5ace88a293efd2372f9883d1",
+        "opengovny.com/health-facility/9792",
+        "wadsworth.org/node/559787",
+        "apps.wcb.ny.gov MasonEyeSurgeryCenter.pdf",
+        "npiregistry (NPI 1912355157)"
+      ],
+      "chain": "",
+      "status": "Not contacted"
+    },
+    {
+      "tier": "B",
+      "facility": "Hillside Diagnostic and Treatment Center, LLC",
+      "type": "ASC (Medicare-certified; NYS DTC)",
+      "specialties": "Not confirmed – verify case mix",
+      "address": "188-11 Hillside Ave, Hollis (Jamaica), NY 11423",
+      "phone": "(718) 264-6700 (NPI)",
+      "website": "Not found",
+      "contact": "Administrator (not public)",
+      "email": "Not public – call facility",
+      "notes": "Thin public info; procedures and current status not confirmed.",
+      "sources": [
+        "carelistings.com/surgical-centers/hollis-ny/hillside-diagnostic-and-treatment-center-llc/5ace88a293efd2372f988347",
+        "npiregistry (NPI 1548343817)",
+        "doctor.webmd.com/practice/hillside-diagnostictreatment-center-4df162fa-4620-46e4-81dc-3b3357a7b353"
+      ],
+      "chain": "",
+      "status": "Not contacted"
+    },
+    {
+      "tier": "B",
+      "facility": "Queens Surgical Center, LLC",
+      "type": "Multi-specialty ASC (3 ORs, Medicare-certified) – STATUS UNCERTAIN",
+      "specialties": "Ophthalmology, urology, gastroenterology (directory)",
+      "address": "36-36 Main St, Suite 1S, Flushing, NY 11354",
+      "phone": "(347) 592-1120 (NPI); alts (718) 425-4850, (917) 733-1836 – verify",
+      "website": "Not found",
+      "contact": "Administrator (not public)",
+      "email": "Not public – call facility",
+      "notes": "STATUS UNCERTAIN – MapQuest marks it CLOSED; NYS record shows ambulatory surgery opened Oct 2020 with no closure date.",
+      "sources": [
+        "carelistings.com/surgical-centers/flushing-ny/queens-surgical-center-llc/619b16a54ddd7966636c0f01",
+        "opengovny.com/health-facility/13957",
+        "npifinder.com/1083220123/queens-surgical-center-llc",
+        "startpage.mapquest.com/us/new-york/queens-surgical-center-522147252"
+      ],
+      "chain": "",
+      "status": "Not contacted"
+    },
+    {
+      "tier": "B",
+      "facility": "Flushing Endoscopy Center, LLC",
+      "type": "GI / endoscopy ASC (Medicare-certified; NYS DTC)",
+      "specialties": "Colonoscopy, upper endoscopy",
+      "address": "136-02 Roosevelt Ave, Flushing, NY 11354",
+      "phone": "Not confirmed – NYS records conflict (one 718 number, one Manhattan (212) 382-3838 under 'SoHo Ambulatory Surgery Center')",
+      "website": "Not found",
+      "contact": "Administrator (not public)",
+      "email": "Not public – call facility",
+      "chain": "Frontier Healthcare (ASC management partner)",
+      "notes": "Physician-owned, opened with Frontier Healthcare (NY ASC management co.). NPI/Wadsworth show alt name SoHo Ambulatory Surgery Center – verify ownership change. PHHPC contingent approval early 2023. If purchasing runs through Frontier, treat as C.",
+      "sources": [
+        "carelistings.com/surgical-centers/flushing-ny/flushing-endoscopy-center-llc/5ace88a293efd2372f9883cf",
+        "beckersasc.com – Frontier Healthcare opens Flushing Endoscopy",
+        "wadsworth.org/node/510009",
+        "health.ny.gov PHHPC 2023-02-09 agenda",
+        "npiregistry (NPI 1861743601)"
+      ],
+      "status": "Not contacted"
+    },
+    {
+      "tier": "B",
+      "facility": "Queens Endoscopy ASC, LLC",
+      "type": "GI / endoscopy ASC (5 ORs, Medicare-certified)",
+      "specialties": "Colonoscopy, upper endoscopy",
+      "address": "Utopia Center, 176-60 Union Tpke, Fresh Meadows (Flushing), NY 11366",
+      "phone": "(718) 425-3300 (NPI); alt. (347) 238-2400 (CareListings)",
+      "website": "Not found",
+      "contact": "Founders: Dr. Neil Brodsky, MD and Dr. Donald Palmadessa, MD (2013 press); administrator not public",
+      "email": "Not public – call facility",
+      "chain": "Frontier Healthcare (ASC management partner)",
+      "notes": "Opened April 2013 with Frontier Healthcare. Same building as American Access Care (one listing) and HSS Queens office.",
+      "sources": [
+        "carelistings.com/surgical-centers/flushing-ny/queens-endoscopy-asc-llc/5ace88a293efd2372f9883d7",
+        "npiregistry (NPI 1780935528)",
+        "prnewswire.com – Leading Queens Gastroenterologists Open Endoscopy Center in Fresh Meadows",
+        "beckersasc.com – Frontier Healthcare & Drs. Neil Brodsky, Donald Palmadessa open endoscopy center"
+      ],
+      "status": "Not contacted"
+    },
+    {
+      "tier": "B",
+      "facility": "Queens Boulevard Endoscopy Center (QBEC)",
+      "type": "GI / endoscopy ASC (5 rooms, AAAHC)",
+      "specialties": "Colonoscopy, upper endoscopy",
+      "address": "95-25 Queens Blvd, Rego Park, NY 11374",
+      "phone": "(718) 406-8000 (directory – verify)",
+      "website": "Not found",
+      "contact": "Founders: Dr. Azeem Khan, MD and Dr. Thomas Izquierdo, MD (2013 press); administrator not public",
+      "email": "Not public – call facility",
+      "chain": "Frontier Healthcare (ASC management partner)",
+      "notes": "Opened March 2013 with Frontier Healthcare. One directory says not accepting Medicare/Medicaid – verify.",
+      "sources": [
+        "prnewswire.com – Queens gastroenterologists open endoscopy center in Rego Park",
+        "beckersasc.com – Queens Boulevard Endoscopy Center earns AAAHC accreditation",
+        "doctor.webmd.com/practice/queens-boulevard-endoscopy-center-32458567-6296-4633-8f59-481568402c59"
+      ],
+      "status": "Not contacted"
+    },
+    {
+      "tier": "C",
+      "facility": "USA Vein Clinics / USA Vascular Centers / USA Fibroid Centers – Queens sites (USA Clinics Group)",
+      "type": "National OBL chain – vein, vascular, fibroid",
+      "specialties": "Vein ablation, PAD, UFE",
+      "address": "30-33 Steinway St, Astoria; 116-02 Queens Blvd, Forest Hills 11375; 40-04 Forley St, Elmhurst (Jackson Heights) 11373; 162-03 Jamaica Ave Ste 200, Jamaica 11432; 59-20 Myrtle Ave, Ridgewood 11385",
+      "phone": "Forest Hills booking (347) 535-5608; USA Fibroid Queens (718) 814-7915",
+      "website": "usaveinclinics.com; usavascularcenters.com; usafibroidcenters.com",
+      "contact": "Corporate supply chain / procurement (USA Clinics Group, not public)",
+      "email": "Not public – corporate",
+      "chain": "USA Clinics Group",
+      "notes": "Chain already logged. 5 Queens sites (vascular at Forest Hills & Jamaica; fibroid at Forest Hills, Jackson Heights, Jamaica).",
+      "sources": [
+        "usaveinclinics.com/company/locations/new-york/queens",
+        "usafibroidcenters.com/locations/queens",
+        "z1biz.com USA Vascular Centers listing"
+      ],
+      "status": "Not contacted"
+    },
+    {
+      "tier": "C",
+      "facility": "Metro Vein Centers – Queens (Forest Hills & Astoria)",
+      "type": "Vein clinic chain (IAC-accredited vascular testing)",
+      "specialties": "EVLA, RFA, VenaSeal, Varithena, sclerotherapy, microphlebectomy",
+      "address": "68-60 Austin St, Suite 400, Forest Hills, NY 11375; 27-47 Crescent St, Suite 107, Astoria, NY 11102 (from a Zocdoc physician listing – verify)",
+      "phone": "(929) 493-5928 (Forest Hills, Healthline – verify)",
+      "website": "metroveincenters.com",
+      "contact": "Corporate procurement; Queens physicians: Dr. Philip LoPresti, DO; Dr. Denisse Inoa, MD",
+      "email": "Not public – corporate",
+      "chain": "Metro Vein Centers",
+      "notes": "Chain already logged.",
+      "sources": [
+        "metroveincenters.com/locations/new-york/queens-forest-hills",
+        "metroveincenters.com/locations/new-york/queens-astoria",
+        "care.healthline.com/find-care/provider/dr-philip-lopresti-1417047648",
+        "zocdoc.com/doctor/omar-tamimi-md-1032034"
+      ],
+      "status": "Not contacted"
+    },
+    {
+      "tier": "C",
+      "facility": "Vein Treatment Clinic – Astoria (VIP Medical Group)",
+      "type": "Vein clinic chain",
+      "specialties": "CVI, varicose & spider veins",
+      "address": "23-25 31st St, Suite 410, Astoria, NY 11105",
+      "phone": "(917) 768-7275",
+      "website": "veintreatmentclinic.com/clinic/astoria-ny",
+      "contact": "Dr. Shaun Cole – lead physician (QNS); corporate procurement",
+      "email": "Not public – corporate",
+      "chain": "Vein Treatment Clinic (VIP Medical Group)",
+      "notes": "Chain already logged. Opened Nov 2025. Parent brand named as VIP Medical Group in press – may be worth adding to chains.md.",
+      "sources": [
+        "veintreatmentclinic.com/clinic/astoria-ny",
+        "qns.com/2025/12/vein-treatment-clinic-cvi-varicose-veins/"
+      ],
+      "status": "Not contacted"
+    },
+    {
+      "tier": "C",
+      "facility": "American Access Care Queens (Azura Vascular Care)",
+      "type": "Dialysis-access / vascular center – national network",
+      "specialties": "Fistula/graft/catheter maintenance, PAD",
+      "address": "206-06 Hillside Ave, Queens Village, NY 11427 (Azura); alt. 176-60 Union Tpke Ste 130, Flushing 11366 (older directory)",
+      "phone": "(718) 820-9729",
+      "website": "centers.azuravascularcare.com/ny/queens/american-access-care-queens",
+      "contact": "Azura corporate supply chain; physicians listed: Dr. Saqib Chaudhry, Dr. Kamran Karimi, Dr. Shurin (interventional nephrology)",
+      "email": "Not public – corporate",
+      "chain": "Azura Vascular Care",
+      "notes": "Chain already logged. Address conflict – Azura page likely current (possible relocation).",
+      "sources": [
+        "azuravascularcare.com/center/saqib-chaudhry-md-flushing",
+        "centers.azuravascularcare.com/ny/queens/american-access-care-queens",
+        "dandb.com American Access Care Queens"
+      ],
+      "status": "Not contacted"
+    },
+    {
+      "tier": "C",
+      "facility": "North Queens Surgical Center (NYEEQASC, LLC)",
+      "type": "Hospital-affiliated multi-specialty/ophthalmic ASC (4 ORs, Medicare-certified, AAAHC)",
+      "specialties": "Ophthalmology and other surgery",
+      "address": "45-64 Francis Lewis Blvd, Suite 200, Bayside, NY 11361",
+      "phone": "(929) 258-7720",
+      "website": "Not confirmed",
+      "contact": "Supply chain via New York Eye and Ear Infirmary of Mount Sinai (not public)",
+      "email": "Not public – call facility",
+      "chain": "Mount Sinai Health System (New York Eye and Ear Infirmary)",
+      "notes": "NEW group for chains.md: opened by NYEE of Mount Sinai (2014 report); likely on Mount Sinai contracts. Benchmark pitch only.",
+      "sources": [
+        "carelistings.com/surgical-centers/bayside-ny/north-queens-surgical-center/5ace88a293efd2372f9883d4",
+        "npiregistry (NPI 1851717383)",
+        "qns.com/2014/11/mount-sinai-medical-center-opening-in-new-bayside-office-and-retail-building/",
+        "beckersasc.com – AAAHC accredits North Queens Surgical Center"
+      ],
+      "status": "Not contacted"
+    }
+  ]
+}
