@@ -1,6 +1,6 @@
 # Chains and corporate groups
 
-Kept by the **main chat**. One row per parent company. A chain seen in several areas is worth one corporate pitch instead of one per site. Helpers read this before searching; state chats report new chains in their "Handoff to main" section. Last rebuilt 2026-12-11, after 29 areas.
+Kept by the **main chat**. One row per parent company. A chain seen in several areas is worth one corporate pitch instead of one per site. Helpers read this before searching; state chats report new chains in their "Handoff to main" section. Last rebuilt 2026-12-11, after 30 areas.
 
 Tier rules (see `playbook/targets.md` and `decisions.md`): a facility a chain, hospital, PE platform or management company **owns** is tier C. A facility physicians still own, even with a management partner, MSO or minority investor, keeps its tier (A or B) with the partner in `chain`. An independent multi-site physician group is tier A, **listed once in its HQ area**; other sites are notes.
 
@@ -13,7 +13,7 @@ Tier rules (see `playbook/targets.md` and `decisions.md`): a facility a chain, h
 | **Center for Vein Restoration (CVR)** | Center for Vein Restoration | **12 areas, 4 states.** NY: Brooklyn, Bronx (1749 Grand Concourse, Pelham Bay), Westchester (Scarsdale) · NJ: Central (4), North (6), South · PA: Philadelphia (4), Harrisburg/Lancaster/York (Mechanicsburg, York, Hanover) · CT: Fairfield, New Haven, Hartford (3) | Central line (240) 249-8250; HQ Maryland | None found in Queens, Manhattan, Long Island, Pittsburgh, Lehigh Valley or FL so far. |
 | **Metro Vein Centers** | Metro Vein Centers | **14 areas, 3 states.** NY: all 7 (Staten Island: 1200 South Ave) · NJ: all 3 · CT: all 3 | Corporate procurement (not public) | IAC-accredited. None in PA or FL. |
 | **VIP Medical Group** | Vein Treatment Clinic; likely NJ Vein & Cosmetic Surgery Center | **13 areas, 3 states.** NY: all 7 (flagships 290 Madison, 156 William; Staten Island: 4236 Hylan Blvd) · NJ: Central, North (6) · CT: all 3 | Corporate procurement (not public) | None in PA or FL. |
-| **United Vein & Vascular Centers** (Amulet Capital Partners) | United Vein & Vascular Centers | FL: Tampa Bay (~9, HQ), Palm Beach (4), Space Coast · NY: Queens (Rego Park, NPI 1265121693; first NY site); 7 other states | Central line (800) 991-6117; HQ Tampa | **3 FL areas: corporate pitch.** |
+| **United Vein & Vascular Centers** (Amulet Capital Partners) | United Vein & Vascular Centers | FL: Tampa Bay (~9, HQ), Palm Beach (4), Space Coast, Sarasota/Bradenton · NY: Queens (Rego Park, NPI 1265121693; first NY site); 7 other states | Central line (800) 991-6117; HQ Tampa | **4 FL areas: corporate pitch.** |
 | **Radiology Partners** | Miami Vascular Specialists; Coastal Vein & Vascular Institute / Mori Bean & Brooks (Jacksonville); Jefferson Radiology IR clinic, Farmington | FL: Miami-Dade & Broward, Jacksonville · CT: Hartford | Corporate | National radiology group. **2 states.** One report says Hartford HealthCare holds 49% of the CT site via Connecticut Imaging Partners. |
 | **Panoramic Health / Florida Kidney Physicians** | FKP Tampa ASC (Brandon), dialysis access | FL: Tampa Bay | Corporate | Opened 2024. |
 | **RMS Lifeline / Lifeline Vascular Access** | Manages Advanced Access Medical Care (1733 Eastchester Rd); Bronx Endovascular Center LLC at the same suite (NPI Apr 2026) | NY: Bronx | Not public | Dialysis access; parent unconfirmed (possibly DaVita). Azura's Bethlehem PA site also runs as "Lifeline": check whether they're linked. |
@@ -56,7 +56,7 @@ Tier rules (see `playbook/targets.md` and `decisions.md`): a facility a chain, h
 | **Vision Innovation Partners** (PE) | Eyes of York; likely PA Eye Surgery Center, Harrisburg; Northeastern Eye Institute ASC (Scranton) | PA: Harrisburg/Lancaster/York, Scranton/Wilkes-Barre | |
 | **Spectrum Vision Partners** | Valley Eye Surgical Center, Bethlehem (verify); maybe New Vision Cataract Center, Norwalk | PA: Lehigh Valley · CT: Fairfield | PE eye-ASC group. **2 states.** |
 | **EyeCare Partners** | Largo ASC, St. Pete Eye SC | FL: Tampa Bay | Also seen: Medivision. |
-| **Eye Health America** | 70% of Eye Surgery Center of North Florida (Jacksonville); Tampa Bay site | FL: Tampa Bay, Jacksonville | Majority owner → tier C. |
+| **Eye Health America** | 70% of Eye Surgery Center of North Florida (Jacksonville); Tampa Bay site; possibly The Eye Associates SC (Sarasota/Bradenton, verify) | FL: Tampa Bay, Jacksonville, Sarasota/Bradenton (possible) | Majority owner → tier C. |
 | **Ascend Plastic Surgery Partners** | 100% of Ponte Vedra ASC | FL: Jacksonville | Tier C. |
 | **Borland Groover Clinic (BGC Holdings)** | Independent GI group co-owning 45–49% of five USPI-managed Jacksonville endoscopy centers | FL: Jacksonville | One pitch could cover all five. |
 | **EyeSouth Partners** | Boynton Beach ASC; Heathrow SC; Community Surgery & Laser Center (Warren, PA) | FL: Palm Beach, Orlando · PA: Erie | 2 states. |
@@ -72,6 +72,9 @@ Tier rules (see `playbook/targets.md` and `decisions.md`): a facility a chain, h
 | **Sunvera Group** (Michigan eye-care management) | Partner of Premier Surgical Center (Erie, tier B) | PA: Erie | Management partner only; practice keeps tier B. |
 
 | **Star Medical LLC** (management), **Privia Health** (possible link, unconfirmed) | Space Coast practices | FL: Space Coast | Management/network partners only; practices keep their tier. |
+
+| **US Eye LLC** (PE eye-care platform) | Sarasota/Bradenton eye practices | FL: Sarasota/Bradenton | Platform partner; practices keep A/B unless it owns the ASC. |
+| **Benchmark Surgical Services LLC** (unidentified) | 80% of an eye ASC | FL: Sarasota/Bradenton | Majority owner → that ASC is tier C; identify the parent. |
 
 ## 4. ASC operators and management companies
 
@@ -92,7 +95,7 @@ Tier rules (see `playbook/targets.md` and `decisions.md`): a facility a chain, h
 | **Prism Vision Group** | PE eye-care management: Freehold Surgical Center | NJ: Central | |
 | **Merritt Healthcare** (Ridgefield CT) | Peakpoint centers with Mount Sinai (Midtown West, Flatiron, Central Nassau) | NY: Manhattan, Long Island | |
 | **Regent Surgical Health** (+ Catholic Health on LI) | East Hills SC, PrecisionCare SC; BioSpine Orlando | NY: Long Island · FL: Orlando | **2 states.** |
-| **Covenant Physician Partners / Covenant Surgical Partners** | Kips Bay Endoscopy (B, verify); CFAGI Surgery Center, Maitland (Gastro Health 51%) | NY: Manhattan · FL: Orlando | **2 states.** |
+| **Covenant Physician Partners / Covenant Surgical Partners** | Kips Bay Endoscopy (B, verify); CFAGI Surgery Center, Maitland (Gastro Health 51%) | NY: Manhattan · FL: Orlando, Sarasota/Bradenton | **2 states.** Gulf Comprehensive SC (Sarasota/Bradenton): AHCA licence names Covenant, but the NPI official is USPI: verify which operates it. |
 | **Blue Cloud Pediatric Surgery Centers** | Orlando Children's SC (also Jacksonville, dental, left out) | FL: Orlando | |
 | Management/development partners of physician-owned (tier B) centers | **Frontier Healthcare** (Queens GI ASCs; West Side GI, Manhattan) · **SurgCenter Development** (Westchase SC, Tampa; 51% Orange Park Endoscopy, Jacksonville; Miami Surgical Suites turned out USPI-owned) · **Compass Surgical Partners** (Legacy SC, Skyway SC, Tampa) · **Pinnacle III** (Port Jefferson SC, LI) · **SightMD** (Long Island ASC, Brentwood; Laser and Vision Surgery Center, Manchester CT, verify) · **SCFASC Holdco** (Palm Beach Gardens Regional SC) | NY: Queens, Manhattan, Long Island · CT: Hartford · FL: Miami-Dade & Broward, Tampa Bay, Palm Beach | Centers stay tier B. Frontier and SurgCenter Development are each in 2 areas. |
 | **Advanced Vascular Resources** | Jacksonville vascular office (NPI 2014, status uncertain) | FL: Jacksonville | Parent not identified. |

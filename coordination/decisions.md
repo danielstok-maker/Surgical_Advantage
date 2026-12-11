@@ -4,6 +4,8 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
 
+- **FL Sarasota/Bradenton merged: 32 prospects (12 A, 12 B, 8 C)**; all 26 licensed ASCs checked against AHCA ownership. Best leads: Cardiovascular Solutions Institute, Sarasota Vascular Specialists, Coastal Cardiovascular Consultants, Florida Vein Center, Florida Lakes Vein Center. Open checks: Gulf Comprehensive SC (Covenant or USPI), The Eye Associates SC (possibly Eye Health America).
+
 - **The existing Base44 app is not a baseline.** The user started it but isn't happy with what was built. Every section (CRM, catalog, invoices) treats it and the mockups as ideas to learn from, may rebuild, and doesn't assume Base44 stays. "Stays in Base44 for now" only means nothing replaces it until that section starts.
 
 - **FL Space Coast merged: 34 prospects (13 A, 14 B, 7 C)**, Brevard plus the Indian River edge; all 28 licensed ASCs checked against AHCA ownership. **Ophthalmology Center of Brevard stays tier B:** Health First holds 29%, a minority stake, so the ownership rule keeps it physician-owned. Best leads: Interventional & Vascular Center (IR office lab), Space Coast Heart & Vascular SC, Cardio Solz ASC, Heart Care CFL, Advanced Vascular Solutions.
