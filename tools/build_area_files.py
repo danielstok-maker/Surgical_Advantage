@@ -11,7 +11,9 @@ import sys
 from pathlib import Path
 
 REQUIRED = ["tier", "facility", "type", "address", "phone", "contact",
-            "email", "sources", "email_subject", "email_body"]
+            "email", "sources"]
+# Email drafts are optional (paused since 2026-12-11). If any facility has
+# email_subject + email_body, the drafts tab and section are written.
 TIER_LABEL = {
     "A": "A – Independent vascular / IR / OBL (best fit)",
     "B": "B – Independent ASC",
@@ -30,6 +32,8 @@ def load(path):
             problems.append(f"  #{i} {f.get('facility', '?')}: missing {', '.join(missing)}")
         if f.get("tier") not in TIER_LABEL:
             problems.append(f"  #{i} {f.get('facility', '?')}: tier must be A, B or C")
+        if bool(f.get("email_subject")) != bool(f.get("email_body")):
+            problems.append(f"  #{i} {f.get('facility', '?')}: give both email_subject and email_body, or neither")
     if problems:
         sys.exit("prospects.json has problems:\n" + "\n".join(problems))
     facs.sort(key=lambda f: f["tier"])  # stable: keeps order within a tier
@@ -39,6 +43,10 @@ def load(path):
 def sources_text(f):
     s = f["sources"]
     return "; ".join(s) if isinstance(s, list) else str(s)
+
+
+def has_drafts(facs):
+    return any(f.get("email_body") for f in facs)
 
 
 def write_xlsx(out, facs):
@@ -58,16 +66,20 @@ def write_xlsx(out, facs):
         ws.append([i, f["tier"], f["facility"], f["type"], f.get("specialties", ""),
                    f["address"], f["phone"], f.get("website", ""), f["contact"],
                    f["email"], notes, f.get("status", "Not contacted"), sources_text(f)])
-    em = wb.create_sheet("Email drafts")
-    em.append(["#", "Facility", "To (contact)", "Subject", "Email body (DRAFT – not sent)"])
-    for i, f in enumerate(facs, 1):
-        em.append([i, f["facility"], f.get("email_to") or f["contact"],
-                   f["email_subject"], f["email_body"]])
+    sheets = [ws]
+    if has_drafts(facs):
+        em = wb.create_sheet("Email drafts")
+        em.append(["#", "Facility", "To (contact)", "Subject", "Email body (DRAFT – not sent)"])
+        for i, f in enumerate(facs, 1):
+            if f.get("email_body"):
+                em.append([i, f["facility"], f.get("email_to") or f["contact"],
+                           f["email_subject"], f["email_body"]])
+        sheets.append(em)
 
     head_fill = PatternFill("solid", fgColor="1F3A5F")
     widths = {"Prospects": [4, 8, 34, 26, 30, 34, 22, 26, 32, 24, 36, 14, 40],
               "Email drafts": [4, 34, 28, 40, 90]}
-    for sheet in (ws, em):
+    for sheet in sheets:
         for cell in sheet[1]:
             cell.font = Font(bold=True, color="FFFFFF")
             cell.fill = head_fill
@@ -86,10 +98,14 @@ def md_cell(v):
 
 def write_md(out, data, facs):
     area, state = data.get("area", "?"), data.get("state", "?")
-    L = [f"# {area}, {state} GPO outreach: {len(facs)} prospects and email drafts", "",
-         f"**Status: DRAFTS ONLY. Nothing has been sent.** Fill in the placeholders before sending: {PLACEHOLDERS}.", "",
+    drafts = has_drafts(facs)
+    title = f"{len(facs)} prospects and email drafts" if drafts else f"{len(facs)} prospects"
+    status = (f"**Status: DRAFTS ONLY. Nothing has been sent.** Fill in the placeholders before sending: {PLACEHOLDERS}."
+              if drafts else "**Status: prospect list only. No emails drafted or sent.**")
+    L = [f"# {area}, {state} GPO outreach: {title}", "",
+         status, "",
          "Priority tiers: **A** = independent vascular/IR/OBL (best fit) · **B** = independent ASC · **C** = chain/corporate (pitch corporate procurement).", "",
-         "**Verify each contact by phone before sending.** No emails were guessed.", ""]
+         "**Verify each contact by phone before reaching out.** No email addresses were guessed.", ""]
     if data.get("searched_on"):
         L += [f"Searched on {data['searched_on']}.", ""]
     if data.get("notes"):
@@ -100,7 +116,7 @@ def write_md(out, data, facs):
     for i, f in enumerate(facs, 1):
         L.append("| " + " | ".join(md_cell(x) for x in
                  [i, f["tier"], f["facility"], f["type"], f["address"], f["phone"], f["contact"]]) + " |")
-    L += ["", "## Email drafts", ""]
+    L += ["", "## Email drafts" if drafts else "## Facility details", ""]
     for i, f in enumerate(facs, 1):
         L += [f"### {i}. {f['facility']}", "",
               f"- **Tier:** {TIER_LABEL[f['tier']]}",
@@ -110,12 +126,14 @@ def write_md(out, data, facs):
                            ("specialties", "Specialties"), ("chain", "Chain"), ("notes", "Notes")]:
             if f.get(key):
                 L.append(f"- **{label}:** {f[key]}")
-        L += [f"- **Sources:** {sources_text(f)}", "",
-              f"**Subject:** {f['email_subject']}", ""]
-        # Two trailing spaces keep signature lines apart in markdown.
-        body = [ln + "  " if ln.startswith(("Best regards", "[")) else ln
-                for ln in f["email_body"].split("\n")]
-        L += body + ["", "---", ""]
+        L += [f"- **Sources:** {sources_text(f)}", ""]
+        if f.get("email_body"):
+            L += [f"**Subject:** {f['email_subject']}", ""]
+            # Two trailing spaces keep signature lines apart in markdown.
+            L += [ln + "  " if ln.startswith(("Best regards", "[")) else ln
+                  for ln in f["email_body"].split("\n")]
+            L += [""]
+        L += ["---", ""]
     out.write_text("\n".join(L))
 
 

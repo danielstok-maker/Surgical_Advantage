@@ -38,8 +38,10 @@ tools/build_area_files.py     turns an area's prospects.json into .xlsx + .md
 
 Area folder names are lowercase with hyphens (`long-island`, `miami-dade-broward`). Each finished area has:
 - `prospects.json`: the source data (see `playbook/file-format.md`)
-- `<area>_gpo_prospects.xlsx`: Prospects tab + Email drafts tab
-- `<area>_gpo_outreach.md`: the same list and emails, easy to read on a phone
+- `<area>_gpo_prospects.xlsx`: Prospects tab (+ Email drafts tab when drafts are on)
+- `<area>_gpo_outreach.md`: the same list (and emails, if drafted), easy to read on a phone
+
+**Email drafts are paused (since 2026-12-11).** New areas are prospect lists only. Drafts can be added to an area's `prospects.json` later and the files rebuilt.
 
 Brooklyn (`states/NY/brooklyn/`) was made before this format and has no `prospects.json`; leave it as is.
 

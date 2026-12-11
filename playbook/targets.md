@@ -4,7 +4,7 @@ The same targets as the Brooklyn search (December 2026), for every area unless a
 
 ## Per area
 - About **25 facilities**. Fewer is fine in a thin area; say so rather than padding with weak fits.
-- One custom, unsent GPO invitation email per facility.
+- ~~One custom, unsent GPO invitation email per facility.~~ **Paused since 2026-12-11:** prospect lists only, no email drafts, until the main chat turns drafts back on.
 
 ## Tiers
 | Tier | Who | Why | Pitch |

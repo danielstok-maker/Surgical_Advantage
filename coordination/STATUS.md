@@ -15,7 +15,7 @@ Nothing has been sent in any area.
 
 ## Spreadsheets on `main`
 
-Every finished area's spreadsheet is merged into `main` and listed here (`/sync-main` keeps this list current). Each has a Prospects tab and an Email drafts tab.
+Every finished area's spreadsheet is merged into `main` and listed here (`/sync-main` keeps this list current). Each has a Prospects tab; Brooklyn also has an Email drafts tab (drafts are paused for new areas).
 
 | State | Area | Prospects | Spreadsheet | Readable copy |
 |---|---|---|---|---|
