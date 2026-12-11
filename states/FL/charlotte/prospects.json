@@ -1,0 +1,372 @@
+{
+  "state": "FL",
+  "area": "Charlotte County",
+  "searched_on": "2026-12-11",
+  "notes": "Covers Charlotte County (Port Charlotte, Punta Gorda, Englewood incl. the Sarasota-County side of Englewood not already listed under Sarasota/Bradenton). Small market: 18 facilities (A 12 · B 1 · C 5), not padded; most tier A rows are low-priority cardiology offices without an office lab. AHCA FloridaHealthFinder county search (Charlotte) returns 6 licensed ASCs; all 6 licence profiles read for owners, %, manager and administrator. CMS POS (iQIES Q3 2026) confirms the same ASCs certified; Harborside Surgery Center (610 E Olympia Ave, Punta Gorda) was terminated from Medicare in 2014 and is not AHCA-licensed, so left out. Practices from the NPI registry (vascular, IR, cardiology, cardiac surgery) plus a sweep of 2024 Medicare billing by provider and service (data.cms.gov) for office vein ablation, PAD intervention, angiography, dialysis-access and embolization codes in Charlotte ZIPs (33946–33983) and Englewood (34223/34224). Independence checked with the CMS Revalidation Clinic Group Practice Reassignment file (Dec 2026): each tier-A physician bills only through his or her own PA unless noted. Practice websites could not be reached from this session; directory details are marked verify. Left out as hospital-owned or hospital-employed: Gulf Pointe Surgery Center (Surgery Center of Port Charlotte Ltd, 60% Surgicare of Port Charlotte LLC; NPI official David McKnight, the HCA officer seen on Sarasota HCA ASCs), HCA Florida Fawcett, AdventHealth Port Charlotte / ShorePoint Health Punta Gorda (and the Port Charlotte HMA physician group), Dr. Mamoon Jarrah (vascular surgeon, 2525 Harbor Blvd: no group reassignment on file and only facility-setting work, so probably hospital-employed; verify). Gulf Comprehensive Surgery Center, Englewood is already listed under Sarasota/Bradenton and is not repeated. Leads too weak to list: Gulfview Medical Institute PLLC (Dr. Joseph Ravid, family practice, 51 foam sclerotherapy services in office in 2024, 21942 Edgewater Dr / 315 E Olympia Ave, (941) 505-2100); Foot Ankle and Vein Clinic (podiatry, 17835 Murdock Cir, (941) 624-6300); 'Fort Myers Vein Specialists' at 530 Tamiami Trl (directory listing only, no physician named); All Vein Clinic Inc (NPI not updated since 2010, probably closed); 20/20 RAD2 P.A. (IR, NPI 2007, no recent activity); IR Solutionz LLC (new 2026 IR/pain NPI, 3109 Tamiami Trl, (941) 629-3000, nothing public yet); Cardiology Associates of Charlotte County (2300 Loveland Blvd; no 2024 Medicare billing by its owner, one cardiologist reassigns to CHS/HMA entities: status uncertain); small solo cardiology offices (Paul M. Popper MD PA, Aneley Hundae Port Charlotte Cardiology, O Sambandam MD PA, Pulse PA) with no peripheral work. Reviewed by FL state chat 2026-12-11: websites checked by search (no practice sites found; ASC sites per AHCA), chain names normalised, no duplicates with Fort Myers/Naples or Sarasota/Bradenton (the Fort Myers note on Kartis, De/Lakhani, Joyce, Gruneiro was a lead list only).",
+  "facilities": [
+    {
+      "tier": "A",
+      "facility": "Thomas Kartis Jr., M.D., P.A.",
+      "type": "Independent vascular / cardiothoracic surgery office with office-based endovascular lab (OBL)",
+      "specialties": "PAD angioplasty/atherectomy/stenting (fem-pop and tibial), iliac/venous stenting, IVUS, vascular access; thoracic surgery",
+      "address": "2327 Aaron St, Port Charlotte, FL 33952",
+      "phone": "(941) 235-4400 (fax (941) 235-4402)",
+      "website": "None found",
+      "contact": "Dr. Thomas Kartis Jr., MD – Owner, cardiothoracic and vascular surgeon",
+      "email": "Not public – call the office",
+      "notes": "Strongest OBL evidence in the county: 2024 Medicare shows office-setting (POS O) 37227 (22), 37229 (13), 37232 (15), 37238 iliac/venous stent (14), 37253 IVUS (35), 36005/36011 venography, plus more PAD work in facility. Solo practice: Medicare reassignment goes only to his own PA (PAC 8224093943), so not hospital-employed even though AdventHealth and HCA directories list him as affiliated. Directories differ on specialty (vascular vs thoracic); one lists a second office at 2595 Harbor Blvd Ste 102 (verify).",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1265451652)",
+        "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1265451652: 37227/37229/37232/37238/37253 in office)",
+        "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Thomas Kartis Jr Md Pa)",
+        "zocdoc.com/doctor/thomas-kartis-md-132101 (search snippet)",
+        "care.healthline.com/find-care/provider/dr-thomas-kartis-1265451652 (search snippet)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Apogee Medical Associates, P.A.",
+      "type": "Independent cardiology practice with office peripheral lab and vein ablation",
+      "specialties": "Peripheral angiography and PAD intervention (fem-pop, tibial), vein ablation, nuclear cardiology, echo, device clinic",
+      "address": "3028 Caring Way, Unit 4, Port Charlotte, FL 33952 (one listing gives 2484 Caring Way – verify)",
+      "phone": "(941) 212-2748",
+      "website": "None found",
+      "contact": "Dr. Chitradeep De, MD – Owner (NPI authorized official), cardiologist; Dr. Mayur Lakhani, MD – interventional cardiologist; Dr. Carlos Velez, MD – cardiologist",
+      "email": "Not public – call the office",
+      "notes": "2024 Medicare, office setting: Dr. De 37225 (29), 37229 (22), 75710 (17), 75716 (11); Dr. Lakhani 36475 vein ablation (32). Five Medicare-enrolled clinicians. Dr. Lakhani also reassigns to Carolina Cape Fear Medical Group, PA (NC) and Dr. Velez to Heart Care Associates PA – part-time links, not hospital employment.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1790232999)",
+        "npiregistry.cms.hhs.gov (NPI 1033354873)",
+        "npiregistry.cms.hhs.gov (NPI 1356596696)",
+        "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPIs 1033354873 and 1356596696: 37225/37229/75710/75716/36475 in office)",
+        "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Apogee Medical Associates Pa, PAC 9931480993)",
+        "medicaredforall.com/groups-9931480993-apogee-medical-associates-pa.html (search snippet)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Joyce Vein & Aesthetic Institute (Douglas H. Joyce, D.O., P.A.)",
+      "type": "Independent vein practice (office-based)",
+      "specialties": "Endovenous laser ablation, venous ultrasound, venous ulcers, spider veins; aesthetic skin services",
+      "address": "25092 Olympia Ave, Suite 500, Punta Gorda, FL 33950",
+      "phone": "(941) 575-0123",
+      "website": "None found",
+      "contact": "Dr. Douglas H. Joyce, DO – Owner, vascular surgeon",
+      "email": "Not public – call the office",
+      "notes": "Highest-volume vein office in the county: 2024 Medicare, office setting, 36478 laser ablation first vein (861) and 36479 additional veins (129), plus 283/253 venous duplex studies. Solo practice (reassigns only to Douglas H Joyce Do Pa, PAC 5890872022). Device fit: ablation fibres/kits, sheaths, ultrasound supplies.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1255310579)",
+        "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1255310579: 36478/36479 in office)",
+        "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Douglas H Joyce Do Pa)",
+        "doctor.webmd.com/practice/joyce-vein-and-aesthetic-institute-65fde226-6d9d-e211-b0df-001f29e3eb44 (search snippet)",
+        "superpages.com/punta-gorda-fl/bpp/douglas-joyce-md-4648061 (search snippet)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Laura A. Gruneiro, M.D., P.A.",
+      "type": "Independent vascular surgery office (vein procedures in office)",
+      "specialties": "Radiofrequency vein ablation, ambulatory phlebectomy, venous duplex",
+      "address": "18316 Murdock Cir, Suite 107, Port Charlotte, FL 33948",
+      "phone": "(941) 627-6700",
+      "website": "None found",
+      "contact": "Dr. Laura A. Gruneiro, MD – Owner, vascular surgeon",
+      "email": "Not public – call the office",
+      "notes": "2024 Medicare, office setting: 36475 RF ablation (106), 37766 phlebectomy (48), 93970/93971 venous duplex (138/151). Solo practice (reassigns only to her PA, PAC 1658400577). Practice trade name not found; suite number from NPI.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1295704252)",
+        "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1295704252: 36475/37766 in office)",
+        "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Laura A Gruneiro Md Pa)",
+        "everydayhealth.care/providers/944405/dr-laura-ann-gruneiro-md (search snippet)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Peace River Cardiovascular Center + Peace River Surgery Center",
+      "type": "Independent cardiology group that owns a Medicare-certified ASC",
+      "specialties": "Interventional and nuclear cardiology, heart failure; ASC case mix not public (likely cardiac/vascular procedures – verify)",
+      "address": "Practice: 4161 Tamiami Trl, Suite 701, Port Charlotte, FL 33952; ASC: 4130 Tamiami Trl, Suite 301, Port Charlotte, FL 33952",
+      "phone": "(941) 629-5356 (practice; NPI also gives it for the ASC); ASC per AHCA (941) 421-0580",
+      "website": "peaceriversurgerycenter.com",
+      "contact": "Dr. David A. Hotchkiss, MD – 33% owner and officer of the ASC; Dr. Nicolai Mejevoi, MD – 33% owner, ASC medical director (NPI official); Dr. Melody L. Strattan, MD – 33% owner; Chris Arakas – ASC Administrator (AHCA); Adrienne Bandler – Practice Manager (NPI)",
+      "email": "Not public – call the office",
+      "notes": "AHCA licence (LID 476988, licensed 2022-10) shows the three Peace River Cardiovascular cardiologists own 99% of the ASC and no management company; Medicare-certified 2024-06-28 (CMS POS). The only physician-owned cardiology ASC in the county – good fit for cath/peripheral supplies if it does vascular cases. No office peripheral codes in 2024 Medicare for these physicians (ASC professional work would show as facility setting and was below the reporting threshold). The cardiologists also reassign to American Imaging of Southwest Florida (imaging). Practice itself has no website found (directories only); site above is the ASC's per AHCA.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=476988",
+        "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001741)",
+        "npiregistry.cms.hhs.gov (NPI 1467101907)",
+        "npiregistry.cms.hhs.gov (NPI 1326553793)",
+        "npiregistry.cms.hhs.gov (NPI 1386738425)",
+        "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Peace River Cardiovascular Center, PAC 1052673910)",
+        "doctor.webmd.com/practice/peace-river-cardiovascular-center-1a3b2340-1013-440a-87c8-5330b551cb94 (search snippet)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "National Cardiac and Vascular Consultant LLC (Dr. Jihad Mustapha)",
+      "type": "Endovascular / limb-salvage cardiology practice (new FL entity) – verify setting",
+      "specialties": "Critical limb ischemia, PAD intervention, amputation prevention",
+      "address": "3937 S Access Rd, Unit B, Englewood, FL 34224 (NPI); one directory gives 1107 W Marion Ave, Punta Gorda, FL 33950 (Center for Health of Charlotte's address) – verify",
+      "phone": "(941) 559-8995",
+      "website": "None found",
+      "contact": "Dr. Jihad A. Mustapha, MD – Founder (NPI authorized official), interventional cardiologist",
+      "email": "Not public – call the office",
+      "notes": "Dr. Mustapha is a nationally known CLI/OBL interventionalist (co-founder and CEO of Advanced Cardiac & Vascular Centers for Amputation Prevention, Grand Rapids MI, per speaker bios). FL LLC enumerated 2025-10; his NPI moved to Englewood in 2026. He reassigns Medicare billing to 9 groups across FL (incl. Center for Health of Charlotte PA in Punta Gorda, Endovascular Associates of Florida, Marion Heart Associates, Space Coast Cardiology Consultants, Keys Cardiology), so he may work as a travelling endovascular consultant rather than run his own lab here. No 2024 Charlotte billing yet. Check whether ACV Centers backs the FL entity. Possible link to Advanced Cardiac & Vascular Centers for Amputation Prevention (Grand Rapids, MI): verify; STATUS UNCERTAIN as a local lab.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1013885029)",
+        "npiregistry.cms.hhs.gov (NPI 1316938723)",
+        "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: NPI 1316938723, 9 group reassignments)",
+        "newbizbot.ai/npi/provider/1013885029 (search snippet)",
+        "hmpglobalevents.com/faculty/amptheCLTImeeting/485 (search snippet)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Center for Health of Charlotte, P.A.",
+      "type": "Independent cardiology practice (vascular testing; endovascular consultant on its roster)",
+      "specialties": "Cardiology, arterial and carotid duplex, nuclear stress testing, device clinic",
+      "address": "1107 W Marion Ave, Suite 116, Punta Gorda, FL 33950 (alt. 713 E Marion Ave per one directory)",
+      "phone": "(941) 637-7000",
+      "website": "None found",
+      "contact": "Dr. David E. Ruggieri, MD – CEO (NPI authorized official), cardiologist",
+      "email": "Not public – call the office",
+      "notes": "8 Medicare-enrolled clinicians, including Dr. Jihad Mustapha (see National Cardiac and Vascular Consultant row) – suggests peripheral work is planned or done here. 2024 Medicare shows office duplex (93880, 93925) and stress testing but no office interventions yet. Lower priority than the OBLs above; pitch together with Dr. Mustapha's practice.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1124276167)",
+        "npiregistry.cms.hhs.gov (NPI 1891702965)",
+        "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1891702965)",
+        "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Center For Health Of Charlotte Pa, PAC 2668530247)",
+        "zocdoc.com/doctor/david-ruggieri-md-103971 (search snippet)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "James P. Bartek, M.D., P.L.",
+      "type": "Independent vascular surgery office (vascular lab)",
+      "specialties": "Carotid, arterial and venous duplex; open and endovascular surgery done in hospital",
+      "address": "2525 Harbor Blvd, Port Charlotte, FL 33952 (suite not confirmed – verify)",
+      "phone": "Not confirmed – verify via directory or NPI record",
+      "website": "None found",
+      "contact": "Dr. James P. Bartek, MD – Owner, vascular surgeon",
+      "email": "Not public – call the office",
+      "notes": "Solo PA (reassigns only to James P Bartek Md Pl, PAC 5294751087). 2024 Medicare: office vascular lab (93880 150, 93978 76, 93925 70) but no office interventions, so a lower-priority A. Listed in the AdventHealth Port Charlotte physician directory (affiliation; not employed per CMS reassignment).",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1669453270)",
+        "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1669453270)",
+        "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: James P Bartek Md Pl)",
+        "adventhealth.com/locations/hospitals/port-charlotte/doctors/james-bartek-md-1669453270 (search snippet)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Cardiology & Vascular Care Center, LLC",
+      "type": "Independent cardiology practice (vascular testing; interventional cardiologist)",
+      "specialties": "Nuclear cardiology, echo, carotid/arterial/venous duplex; cath and PCI in hospital",
+      "address": "3115 Harbor Blvd, Port Charlotte, FL 33952",
+      "phone": "(941) 258-3635",
+      "website": "None found",
+      "contact": "Dr. Hiren Patel, MD – President/Manager (NPI authorized official), cardiologist; Dr. Harsh Patel, MD – interventional cardiologist",
+      "email": "Not public – call the office",
+      "notes": "Busiest independent cardiology office in the 2024 Medicare data (Dr. Hiren Patel: 592 stress tests, 592 nuclear studies, 296 carotid duplex, 145 arterial duplex in office). Dr. Harsh Patel does caths/PCI and 75716 angiography in facility. No office peripheral lab seen – lower-priority A; a candidate for an office lab.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1326201070)",
+        "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPIs 1114951225 and 1831333566)",
+        "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Cardiology & Vascular Care Center Llc, PAC 8820153455)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Harbor Cardiology & Vascular Center, P.A.",
+      "type": "Independent cardiology practice",
+      "specialties": "Cardiology, echo, nuclear, carotid duplex; PCI in hospital",
+      "address": "2400 Harbor Blvd, Suite 12, Port Charlotte, FL 33952 (HCA profile and Medicare billing address); NPI gives 1620 Tamiami Trl, Suite 300, Port Charlotte, FL 33948 – verify",
+      "phone": "(941) 625-6187",
+      "website": "None found",
+      "contact": "Dr. Bala Nandigam, MD – President (NPI authorized official), cardiologist",
+      "email": "Not public – call the office",
+      "notes": "4 Medicare-enrolled clinicians. No office peripheral work in 2024 Medicare (PCI 92928 in facility). Lower-priority A. A second NPI, Coastal Cardiology & Vascular Center (1033494547), has the same owner and suite. HCA Fawcett and ShorePoint affiliations (not employment per CMS reassignment).",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1922189018)",
+        "npiregistry.cms.hhs.gov (NPI 1033494547)",
+        "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1306879119)",
+        "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Harbor Cardiology & Vascular Center, Pa, PAC 3274433453)",
+        "hcafloridahealthcare.com/physicians/profile/Dr-Bala-Nandigam-MD (affiliation listing)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Charlotte Heart & Vascular Center, P.A. (Dr. Mario Lopez)",
+      "type": "Cardiology practice – independence to verify",
+      "specialties": "Cardiology, echo, carotid duplex, nuclear, device clinic",
+      "address": "1620 Tamiami Trl, Suite 308, Port Charlotte, FL 33948",
+      "phone": "(941) 246-2482",
+      "website": "None found",
+      "contact": "Dr. Mario Lopez, MD – Owner/Physician (NPI authorized official)",
+      "email": "Not public – call the office",
+      "notes": "Practice NPI enumerated 2022-12. Dr. Lopez still also reassigns to Millennium Physician Group (which runs the similarly named Charlotte Heart and Vascular Institute – see tier C row) and Elite Imaging. Confirm he has left Millennium before pitching; if not, this belongs with Millennium. High office diagnostic volume in 2024 (597 ECGs, 596 echoes, 300 carotid duplex) but no peripheral interventions.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1477266971)",
+        "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1710990882)",
+        "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Charlotte Heart & Vascular Center Pa, PAC 5799157715; Millennium Physician Group Llc)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Cardiology Center of Englewood, P.A.",
+      "type": "Independent cardiology practice",
+      "specialties": "Cardiology, echo, carotid duplex, nuclear, device and anticoagulation clinics",
+      "address": "601 Medical Dr, Englewood, FL 34223 (Sarasota County side of Englewood)",
+      "phone": "(941) 475-5621",
+      "website": "None found",
+      "contact": "Dr. Sailendra Upendram, MD – cardiologist; Dr. Eric Pressman, MD – cardiologist (president not current on NPI – Administrator not public)",
+      "email": "Not public – call the office",
+      "notes": "6 Medicare-enrolled clinicians. Not in the Sarasota/Bradenton list. The NPI's authorized official, Dr. Kenneth Pfahler, opened his own Elite Cardiology Care LLC (2961 Placida Rd Ste 5, Englewood 34224, (941) 280-0499) in 2025 – a possible second small lead. Dr. Pressman also reassigns to Lee Health and AdventHealth (Florida Hospital Physician Group). No office peripheral work in 2024 Medicare. Lower-priority A. Dr. Shui Seto (interventional cardiologist) also listed by directories.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1437287158)",
+        "npiregistry.cms.hhs.gov (NPI 1255125274)",
+        "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPIs 1205043536, 1891725735, 1295870087)",
+        "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Cardiology Center Of Englewood Pa, PAC 9537122437)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "Promenades Surgery Center, LLC",
+      "type": "Independent single-owner ASC (dermatologic / plastic surgery – verify)",
+      "specialties": "Dermatologic and other surgery ('other' surgery only per CMS POS; 2 ORs)",
+      "address": "3222 Tamiami Trl, Port Charlotte, FL 33952",
+      "phone": "(941) 627-5155",
+      "website": "promenadessurgerycenter.com",
+      "contact": "Dr. Issa Baroudi, MD – 100% owner and Medical Director; Lina N. Baroudi – Administrator (AHCA)",
+      "email": "Not public – call the center",
+      "notes": "AHCA licence LID 5458 (licensed since 2001), 100% owned by Dr. Baroudi, no management company. Medicare-certified since 2002. A dermatologist (Dr. Bernice Baroudi, DO) practises at the same address, so likely a skin/Mohs/cosmetic ASC – modest supply spend. The only independent tier-B ASC in the county.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5458",
+        "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001376)",
+        "npiregistry.cms.hhs.gov (NPI 1336181742)",
+        "npiregistry.cms.hhs.gov (NPI 1053806000)"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "Charlotte Surgery Center",
+      "type": "Chain-owned ASC (endoscopy and ophthalmology)",
+      "specialties": "GI endoscopy, ophthalmology (1 OR, 2 procedure rooms per CMS POS)",
+      "address": "23970 Suncoast Blvd, Port Charlotte, FL 33980",
+      "phone": "(941) 625-3636",
+      "website": "portcharlottesurgerycenter.com",
+      "contact": "Bruno Lopez – Administrator (AHCA); Collin LeMaistre – NPI authorized official (USPI)",
+      "email": "Not public – corporate procurement via USPI",
+      "notes": "AHCA LID 5467: owner Charlotte Endoscopic Surgery Center LLC; USPI Holding Company 100% at top, National Surgery Center Holdings 50%, physician partners (Drs. Eric Nash 10%, James Amontree 8%, Bahram Ahmadi, Daniel Solano, Ronald DeMasi, Theodore Yaremo 7% each); NSCH manager since 2016. Chain already logged. NSCH: parent to confirm (USPI per owner of record).",
+      "chain": "USPI (Tenet)",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5467",
+        "npiregistry.cms.hhs.gov (NPI 1730175159)",
+        "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001371)"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "Murdock Ambulatory Surgery Center",
+      "type": "Chain-owned multi-specialty ASC",
+      "specialties": "General surgery, endoscopy, port placement (5 ORs per CMS POS)",
+      "address": "1400 Education Way, Port Charlotte, FL 33948",
+      "phone": "(941) 625-9800",
+      "website": "murdocksurgerycenter.com",
+      "contact": "Susanna Walsh – Administrator (AHCA); Collin LeMaistre – NPI authorized official (USPI)",
+      "email": "Not public – corporate procurement via USPI",
+      "notes": "AHCA LID 187494: USPI Holding Company 100% at top, NSCH 51%, physician partners incl. Drs. Matthew Bagan and Stephen Helgemo (5% each); NSCH manager since 2014. Billed 36561 port placements in 2024. Chain already logged. NSCH: parent to confirm (USPI per owner of record).",
+      "chain": "USPI (Tenet)",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=187494",
+        "npiregistry.cms.hhs.gov (NPI 1124125604)",
+        "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001474)",
+        "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1124125604)"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "St. Lucy's Eye Surgery Center (Eye Health America)",
+      "type": "Chain-owned ophthalmic ASC",
+      "specialties": "Cataract and ophthalmic surgery (2 ORs)",
+      "address": "21275 Olean Blvd, Port Charlotte, FL 33952",
+      "phone": "(941) 625-1325",
+      "website": "stlucyssurgery.com",
+      "contact": "Barbara Vivas – Administrator (AHCA); Kevin Becker – CFO (NPI authorized official)",
+      "email": "Not public – corporate procurement via Eye Health America",
+      "notes": "AHCA LID 5632 (re-licensed 2025-02 after change of ownership): Eye Health America Holdings LLC 100%. Linked to Community Eye Center (same address). Chain already logged.",
+      "chain": "Eye Health America",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5632",
+        "npiregistry.cms.hhs.gov (NPI 1326047101)",
+        "data.cms.gov (Provider of Services File – iQIES, Q3 2026: CCN 10C0001085)"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "Charlotte Heart and Vascular Institute (Millennium Physician Group)",
+      "type": "Corporate multi-specialty group's cardiology practice",
+      "specialties": "Interventional and general cardiology, echo, nuclear; caths/PCI in hospital",
+      "address": "3340 Tamiami Trl, Port Charlotte, FL 33952; also 25097 Olympia Ave, Punta Gorda, FL 33950",
+      "phone": "(941) 764-5858 (fax (941) 764-1657); Millennium central (844) 225-5674",
+      "website": "millenniumphysician.com/location/charlotte-heart-and-vascular-institute-port-charlotte-3340-tamiami-trail",
+      "contact": "Corporate procurement (not public); cardiologists incl. Drs. Ricardo Martinez, Terence Connelly, Ganesh Athappan, Maria Benincasa, Frederick Yturralde",
+      "email": "Not public – via Millennium Physician Group",
+      "notes": "Largest cardiology group in the county; its cardiologists reassign to Millennium Physician Group LLC (1,459 clinicians). No office peripheral lab seen in 2024 Medicare. Chain already logged (Fort Myers/Naples: Millennium Physician Group / Mosaic).",
+      "chain": "Millennium Physician Group / Mosaic Health",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1558441550)",
+        "data.cms.gov (Revalidation Clinic Group Practice Reassignment, Dec 2026: Millennium Physician Group Llc, PAC 9830244433)",
+        "millenniumphysician.com/location/charlotte-heart-and-vascular-institute-port-charlotte-3340-tamiami-trail (search snippet)"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "AQUA Vein Center at Water's Edge Dermatology – Port Charlotte",
+      "type": "Dermatology chain's vein clinic",
+      "specialties": "Spider and varicose veins, leg ulcers, DVT evaluation",
+      "address": "4255 Kings Hwy, Port Charlotte, FL 33980 (one listing gives 2484 Caring Way – verify)",
+      "phone": "(941) 235-2111; scheduling (877) 900-3223",
+      "website": "wederm.com/location/port-charlotte",
+      "contact": "Corporate procurement (not public)",
+      "email": "Not public – via Water's Edge Dermatology",
+      "notes": "No vein billing under this site reached the 2024 Medicare reporting threshold. Chain already logged (Water's Edge Dermatology, Palm Beach).",
+      "chain": "Water's Edge Dermatology",
+      "status": "Not contacted",
+      "sources": [
+        "wederm.com/location/port-charlotte (search snippet)",
+        "wederm.com/service-type/aqua-vein-center (search snippet)",
+        "doctor.webmd.com/practice/waters-edge-dermatology-a786fff8-043f-e611-9821-001f29e3eb44 (search snippet)"
+      ]
+    }
+  ]
+}

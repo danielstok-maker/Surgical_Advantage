@@ -4,6 +4,15 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
 
+- **FL Charlotte County and Panama City / Bay County merged; FL now 388 (A 137 · B 132 · C 119).** Charlotte 18 (A 12 · B 1 · C 5), Panama City 9 (A 4 · B 1 · C 4); 3 Bay rows moved out of Pensacola (now 20). New chain rows: Millennium Physician Group / Mosaic Health (tier C owner, 2 FL areas) and North Florida Surgeons, PA (ownership unknown; Vascular Associates stays A). Open doubts kept in FL STATE.md: Advanced Vascular Institute (status uncertain), Dr. Mustapha's Englewood entity, Surgical Center for Excellence (72% held by two unidentified companies). Older FL areas still use non-exact chain strings; left for the CRM clean-up list.
+
+- **Open work runs in order, one job at a time, with no pause between jobs.** User: "just one at a time and go from one to the next". Order: (1) FL Charlotte review, then FL Panama City, in one fresh FL chat; (2) websites backfill: NY, then CT, then PA, one fresh state chat each; (3) CRM review list (duplicates, chain-tier conflicts, unmapped chains). The main chat merges each job, archives its chat and starts the next. The CRM chat moves only on the user's feedback.
+
+- **Invoice capture joins the CRM, as a secondary step.** User confirmed: the CRM may take uploaded invoices (Claude reads them, a person reviews, lines and dated prices are saved against the account), but only after the core CRM is finished (pipeline board, dashboard, map, admin). Catalog matching and savings reports stay later. Prices and invoices live only in the app's data store, never in git, and are internal only. Supersedes "invoices stay in Base44 for now".
+
+- **Slow mode, stay on the cloud.** User wants usage kept down and is fine with slow progress: one chat at a time, at most one helper, main chat starts each job; unused chats archived (reopen later). NY, NJ, CT, PA state chats archived with nothing unpushed; FL archived once its Charlotte draft is pushed. Open work listed in STATUS.md.
+- **Canonical chain names.** `chain` must match the bold parent name in chains.md; qualifiers go in notes (CRM found 276 spellings for ~125 parents).
+
 - **PA complete: 7 areas, 141 prospects (37 A, 61 B, 43 C).** Venango/Mercer: 4 (1 A, 2 B, 1 C), very thin, not padded; only 3 licensed ASCs and no office vein/PAD/dialysis-access billing. Tier A: Varis Vein Institute, Hermitage (Ohio-based physician-owned group; address unconfirmed).
 
 - **Websites for every facility.** User asked for a website for all locations. `website` is now required in prospects.json (official site; location page for chain/hospital sites; "None found" if none; never a directory page or a guess). 831 of 955 rows already had one; NY, CT and PA chats backfill the rest (CT Fairfield 32, Hartford 15, Litchfield 2, Middlesex 4; NY Bronx 14, Buffalo 18, Rochester 7, Syracuse 14, Brooklyn's xlsx; PA Philadelphia 16, Lehigh Valley 2).
