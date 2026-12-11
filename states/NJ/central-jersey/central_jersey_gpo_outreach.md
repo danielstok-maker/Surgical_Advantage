@@ -8,7 +8,7 @@ Priority tiers: **A** = independent vascular/IR/OBL (best fit) · **B** = indepe
 
 Searched on 2026-12-11.
 
-Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Provider of Services data confirmed; NJ DOH site and most practice websites could not be reached, so many independents have no website listed. Central Jersey has few true office-based labs; several tier A entries are vein/IR practices whose lab capability needs a phone check. Many ASCs that look independent are USPI, RWJBarnabas or Virtua joint ventures (tier C). Vascular Access Centers (Eatontown, Trenton): covered by PA Philadelphia listing. Directory pass (2026-12-11): AAAHC (by town), Medicare Care Compare ASC data (data.cms.gov) and the NJ DOH ASC accreditation list were used. Joint Commission's site was down for maintenance, so TJC status comes from the NJ DOH list. IAC and QuadA were not used as sources: IAC's locator bars marketing use, and QuadA's terms of use bar commercial use and automated access. Many more Medicare ASCs exist here than first listed; the stronger independents were added as tier B, and one-room plastic/dental/urology centers were left out (see the state chat report).
+Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Provider of Services data confirmed; NJ DOH site and most practice websites could not be reached, so many independents have no website listed. Central Jersey has few true office-based labs; several tier A entries are vein/IR practices whose lab capability needs a phone check. Many ASCs that look independent are USPI, RWJBarnabas or Virtua joint ventures (tier C). Vascular Access Centers (Eatontown, Trenton): covered by PA Philadelphia listing. Directory pass (2026-12-11): Medicare Care Compare ASC data (data.cms.gov) and the NJ DOH ASC accreditation list were used. Joint Commission's site was down for maintenance, so TJC status comes from the NJ DOH list. IAC, QuadA and AAAHC are not used as sources (their terms bar marketing, commercial or automated use; rule 0). AAAHC citations were removed on 2026-12-11; every affected row still has NPI and CMS/Care Compare or NJ DOH sources, so no row was dropped. The USA Vascular Trenton site, found only through AAAHC, was removed. Many more Medicare ASCs exist here than first listed; the stronger independents were added as tier B, and one-room plastic/dental/urology centers were left out (see the state chat report).
 
 ## Prospect list
 
@@ -61,7 +61,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 | 45 | B | Joint Replacement & Spine Surgical Institute / Ambulatory Surgical Center of Somerset | Orthopedic ASC (Medicare-certified) | 1081 US Hwy 22, Suite 200, Bridgewater, NJ 08807 | (908) 809-1000 | Joan McKibben – Administrator (NPI official) |
 | 46 | B | University Center for Ambulatory Surgery / Surgicare of Freehold | Multi-specialty ASCs (two Medicare-certified centers, same CEO) | University Center: 2 Worlds Fair Dr, 3rd Fl, Somerset, NJ 08873; Surgicare of Freehold: 901 W Main St, Freehold, NJ 07728 | University Center (732) 748-1117; Surgicare of Freehold (786) 251-5741 (NPI – out-of-state number, verify) | Dr. John H. Hajjar, MD – President/CEO (NPI official for both); Susan Gurwitz – Administrator, University Center (NJ DOH notice) |
 | 47 | C | Seashore Surgical Institute | Multi-specialty ASC (Medicare-certified, 3 ORs) | 495 Jack Martin Blvd, Brick, NJ 08724 | (732) 836-9800 | Michael Pecoraro – President (NPI authorized official) |
-| 48 | C | USA Vein Clinics / USA Vascular Centers – Toms River, Monroe, Tinton Falls, Trenton (USA Clinics Group) | National vein/vascular OBL chain | 1600 Perrineville Rd, Monroe, NJ 08831; Toms River site (address verify); Tinton Falls site near Shrewsbury Ave & Sycamore Ave (verify); Trenton site (AAAHC lists USA Vascular Center of New Jersey LLC, Trenton, as accredited office-based surgery – address not confirmed) | Monroe (732) 333-6953 (NPI); otherwise corporate scheduling line | Corporate supply chain (USA Clinics Group, Northbrook IL) – not public |
+| 48 | C | USA Vein Clinics / USA Vascular Centers – Toms River, Monroe, Tinton Falls, Trenton (USA Clinics Group) | National vein/vascular OBL chain | 1600 Perrineville Rd, Monroe, NJ 08831; Toms River site (address verify); Tinton Falls site near Shrewsbury Ave & Sycamore Ave (verify) | Monroe (732) 333-6953 (NPI); otherwise corporate scheduling line | Corporate supply chain (USA Clinics Group, Northbrook IL) – not public |
 | 49 | C | Center for Vein Restoration – Hamilton (also Freehold, Howell, East Brunswick) | Vein clinic chain | 3840 Quakerbridge Rd, Suite 220, Hamilton, NJ 08619; Freehold: 303 W Main St; Howell and East Brunswick sites (verify addresses) | (855) 830-8346 (NPI); CVR central (240) 249-8250 | Corporate supply chain (CVR, HQ Maryland) |
 | 50 | C | Metro Vein Centers – Marlboro and Princeton | Vein clinic chain | Marlboro and Princeton, NJ (street addresses not confirmed – verify) | Use website scheduling | Corporate procurement; Princeton physician Dr. Deepika Garg, MD |
 | 51 | C | Vein Treatment Clinic – Princeton and Iselin (VIP Medical Group) | Vein clinic chain | 8 Forrestal Rd, Suite 203, Princeton, NJ 08540; 517 US Route 1, Suite 1100, Iselin, NJ 08830 (from Zocdoc – verify) | Use website scheduling | Corporate procurement; physician listed Dr. Sahil Patel, DO |
@@ -210,7 +210,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Contact:** Dr. Peter B. Park, MD – Medical Director, Interventional Radiologist
 - **Email:** Not public – call the office or use the website contact form
 - **Specialties:** PAD, uterine fibroid embolization, IR procedures
-- **Notes:** STATUS UNCERTAIN – one MapQuest listing marks the office closed and Vitals lists 425 Jack Martin Blvd, Brick. Dr. Park leads UFE at Monmouth Medical Center. Call before pitching. Directory pass: not in AAAHC or the NJ DOH/Medicare ASC lists (office practice); both NPIs (1134937097, 1245514249) were updated Dec 2024 and still give 300 Perrine Rd, Old Bridge, which points to an active practice – still call to confirm.
+- **Notes:** STATUS UNCERTAIN – one MapQuest listing marks the office closed and Vitals lists 425 Jack Martin Blvd, Brick. Dr. Park leads UFE at Monmouth Medical Center. Call before pitching. Directory pass: not in the NJ DOH/Medicare ASC lists (office practice); both NPIs (1134937097, 1245514249) were updated Dec 2024 and still give 300 Perrine Rd, Old Bridge, which points to an active practice – still call to confirm.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1134937097); npiregistry.cms.hhs.gov (NPI 1245514249); doximity.com/pub/peter-park-md-04e2c340; mapquest.com (Vascular & Interventional Specialists PC); rwjbh.org/documents/MMC/ufe.pdf
 
 ---
@@ -295,7 +295,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office or use the website contact form
 - **Specialties:** Specialty not confirmed
 - **Notes:** Owner-listed independent center.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1841421492); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001310, active); nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – AAAHC; aaahc.org/find-accredited-organizations
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1841421492); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001310, active); nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – AAAHC
 
 ---
 
@@ -309,7 +309,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office or use the website contact form
 - **Specialties:** Endoscopy, colonoscopy
 - **Notes:** Physician-led GI center. Note the neighbouring New Jersey Surgery Center (1225 Whitehorse-Mercerville) is RWJBarnabas – different facility.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1194770974); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001160, active); aaahc.org/find-accredited-organizations; medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001160, 2025 data)
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1194770974); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001160, active); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001160, 2025 data)
 
 ---
 
@@ -337,7 +337,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office or use the website contact form
 - **Specialties:** Endoscopy, orthopedics
 - **Notes:** Physician-led per NPI.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1336112200); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001139, active); nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – AAAHC; aaahc.org/find-accredited-organizations; medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001139, 2025 data)
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1336112200); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001139, active); nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – AAAHC; medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001139, 2025 data)
 
 ---
 
@@ -351,7 +351,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office or use the website contact form
 - **Specialties:** Cataract and eye surgery
 - **Notes:** Owned by the Campus Eye Group ophthalmology practice (NPI 1447232913).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1164404638); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001026, active); aaahc.org/find-accredited-organizations; medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001026, 2025 data)
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1164404638); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001026, active); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001026, 2025 data)
 
 ---
 
@@ -393,7 +393,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office or use the website contact form
 - **Specialties:** Orthopedics and related specialties
 - **Notes:** Same official is president of Garden State Surgical Institute LLC (5 Progress St, Edison; NPI 1316800311) – possibly a small multi-site group; one agreement may cover both. Garden State Surgical Institute is Medicare-certified as Ambulatory Surgical Center of New Jersey LLC, 5 Progress St, Suite 2, Edison (NPI 1689627283, CCN 31C0001188, AAAHC; official Alexander Russoniello – President; (908) 755-9671).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1942231204); npiregistry.cms.hhs.gov (NPI 1316800311); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001202, active); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001202, 2025 data); nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – Garden State Surgical Institute, AAAHC, deemed; aaahc.org/find-accredited-organizations (Ambulatory Surgical Center of New Jersey, Edison)
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1942231204); npiregistry.cms.hhs.gov (NPI 1316800311); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001202, active); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001202, 2025 data); nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – Garden State Surgical Institute, AAAHC, deemed
 
 ---
 
@@ -407,7 +407,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office or use the website contact form
 - **Specialties:** Endoscopy, colonoscopy
 - **Notes:** Ownership not confirmed – verify whether hospital or management-company affiliated.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1578525283); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001189, active); nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – AAHHS/HFAP; aaahc.org/find-accredited-organizations; medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001189, 2025 data)
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1578525283); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001189, active); nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – AAHHS/HFAP; medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001189, 2025 data)
 
 ---
 
@@ -435,7 +435,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office
 - **Specialties:** Specialty mix not confirmed
 - **Notes:** Same building as Edison Surgery Center (Suite 206) and Redefine Vascular (Suite 208). Ownership not confirmed – verify.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1063750867); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001308, 2025 data); aaahc.org/find-accredited-organizations; nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – AAAHC
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1063750867); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001308, 2025 data); nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – AAAHC
 
 ---
 
@@ -449,7 +449,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office
 - **Specialties:** Specialty mix not confirmed
 - **Notes:** Physician member listed as official. Next door to Menlo Park Surgery Center. Ownership not confirmed – verify.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1124484019); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001109, 2025 data); aaahc.org/find-accredited-organizations
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1124484019); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001109, 2025 data)
 
 ---
 
@@ -463,7 +463,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office
 - **Specialties:** Specialty mix not confirmed
 - **Notes:** Next door to Oak Tree Surgery Center (1931 Oak Tree Rd, RWJBarnabas group – tier C). NPI last updated 2013; ownership not confirmed – verify.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1538199799); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001196, 2025 data); aaahc.org/find-accredited-organizations
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1538199799); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001196, 2025 data)
 
 ---
 
@@ -477,7 +477,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office
 - **Specialties:** Specialty mix not confirmed
 - **Notes:** NJ DOH also lists Jersey Ambulatory Surgical Center LLC (TJC; NPI 1518108968) at the same address – may be a second center or an older name. NPIs date from 2008–2009; verify.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1093731101); npiregistry.cms.hhs.gov (NPI 1518108968); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001017, 2025 data); aaahc.org/find-accredited-organizations; nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – Jersey Ambulatory Surgical Center, TJC
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1093731101); npiregistry.cms.hhs.gov (NPI 1518108968); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001017, 2025 data); nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – Jersey Ambulatory Surgical Center, TJC
 
 ---
 
@@ -491,7 +491,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office
 - **Specialties:** Specialty mix not confirmed
 - **Notes:** Somerset County. Ownership not confirmed – verify.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1093750903); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001200, 2025 data); aaahc.org/find-accredited-organizations
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1093750903); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001200, 2025 data)
 
 ---
 
@@ -505,7 +505,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office
 - **Specialties:** General surgery (likely)
 - **Notes:** Physician-owned practice ASC. NPI last updated 2010 – verify.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1083736698); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001085, 2025 data); aaahc.org/find-accredited-organizations
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1083736698); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001085, 2025 data)
 
 ---
 
@@ -547,7 +547,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office
 - **Specialties:** Specialty mix not confirmed
 - **Notes:** Physician-owned. NJ DOH curtailed and then (June 2022) restored its surgical services – check current standing.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1245367309); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001227, 2025 data); aaahc.org/find-accredited-organizations; nj.gov/health/healthfacilities/surveys-insp (Order lifting curtailment, The Surgicenter, 6/15/2022)
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1245367309); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001227, 2025 data); nj.gov/health/healthfacilities/surveys-insp (Order lifting curtailment, The Surgicenter, 6/15/2022)
 
 ---
 
@@ -561,7 +561,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office
 - **Specialties:** Specialty mix not confirmed
 - **Notes:** Owner-run. NPI last updated 2009 – verify.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1194950915); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001258, 2025 data); aaahc.org/find-accredited-organizations
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1194950915); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001258, 2025 data)
 
 ---
 
@@ -575,7 +575,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office
 - **Specialties:** Specialty mix not confirmed
 - **Notes:** Two certified centers run by the same physician group; one agreement could cover both. Northeast Surgi-Care is AAAHC accredited.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1053566513); npiregistry.cms.hhs.gov (NPI 1194553248); npiregistry.cms.hhs.gov (NPI 1154622579); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001209 and 31C0001290, 2025 data); aaahc.org/find-accredited-organizations; nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – Northeast Surgi-Care
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1053566513); npiregistry.cms.hhs.gov (NPI 1194553248); npiregistry.cms.hhs.gov (NPI 1154622579); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001209 and 31C0001290, 2025 data); nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – Northeast Surgi-Care
 
 ---
 
@@ -588,8 +588,8 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Contact:** Dr. Dharam Mann – Medical Director (NPI official)
 - **Email:** Not public – call the office
 - **Specialties:** Specialty mix not confirmed
-- **Notes:** AAAHC Medicare-deemed. Ownership not confirmed – verify.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1437442985); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001286, 2025 data); aaahc.org/find-accredited-organizations; carelistings.com (Manchester Surgery Center)
+- **Notes:** [accreditation detail removed]. Ownership not confirmed – verify.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1437442985); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001286, 2025 data); carelistings.com (Manchester Surgery Center)
 
 ---
 
@@ -631,7 +631,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office
 - **Specialties:** Specialty mix not confirmed
 - **Notes:** Not to be confused with Coastal Endoscopy Center, Barnegat (USPI). Ownership not confirmed – verify.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1316219470); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001298, 2025 data); aaahc.org/find-accredited-organizations; carelistings.com (Coastal Surgery Center)
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1316219470); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001298, 2025 data); carelistings.com (Coastal Surgery Center)
 
 ---
 
@@ -658,8 +658,8 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Contact:** Dr. Jeffrey Martin – Vice President (NPI official)
 - **Email:** Not public – call the office
 - **Specialties:** Ophthalmology / cataract
-- **Notes:** Practice-owned eye ASC; AAAHC Medicare-deemed. Check for an eye-care PE platform before pitching.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1093760019); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001078, 2025 data); aaahc.org/find-accredited-organizations
+- **Notes:** Practice-owned eye ASC; [accreditation detail removed]. Check for an eye-care PE platform before pitching.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1093760019); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001078, 2025 data)
 
 ---
 
@@ -672,8 +672,8 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Contact:** Dr. Martin Uram – Owner (NPI official)
 - **Email:** Not public – call the office
 - **Specialties:** Retina surgery
-- **Notes:** Owner-run retina ASC; AAAHC. NPI last updated 2010 – verify.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1427078930); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001079, 2025 data); aaahc.org/find-accredited-organizations
+- **Notes:** Owner-run retina ASC; [accreditation detail removed]. NPI last updated 2010 – verify.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1427078930); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001079, 2025 data)
 
 ---
 
@@ -687,7 +687,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office
 - **Specialties:** Pain management, surgery
 - **Notes:** AAAHC. Shares a building with Joint Replacement & Spine Surgical Institute (Suite 200). Ownership not confirmed – verify.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1548900830); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001358, 2025 data); aaahc.org/find-accredited-organizations; nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – Performance Surgical Associates, AAAHC
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1548900830); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001358, 2025 data); nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – Performance Surgical Associates, AAAHC
 
 ---
 
@@ -701,7 +701,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office
 - **Specialties:** Joint replacement, spine, orthopedics
 - **Notes:** Founded by Somerset Orthopedic Associates physicians (Becker's). AAAHC (deemed per NJ DOH). Strong ortho implant buyer.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1679284814); npiregistry.cms.hhs.gov (NPI 1336382076); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001358 / 31C0001271, 2025 data); aaahc.org/find-accredited-organizations; nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – AAAHC, deemed; beckersasc.com (AAAHC-accredited center to know: Ambulatory Surgical Center of Somerset)
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1679284814); npiregistry.cms.hhs.gov (NPI 1336382076); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001358 / 31C0001271, 2025 data); nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – AAAHC, deemed; beckersasc.com (AAAHC-accredited center to know: Ambulatory Surgical Center of Somerset)
 
 ---
 
@@ -729,23 +729,23 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office or use the website contact form
 - **Specialties:** Endoscopy, ophthalmology
 - **Chain:** Virtua Health (verify)
-- **Notes:** Moved to tier C in the directory pass: a Virtua ASC overview names Seashore Surgical Institute (Brick) among Virtua's joint-venture centers (search snippet only – verify). AAAHC accredited.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1184752305); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001166, active); aaahc.org/find-accredited-organizations; medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001166, 2025 data); media.virtua.org ASC overview bifold (Feb 2022) – via search snippet
+- **Notes:** Moved to tier C in the directory pass: a Virtua ASC overview names Seashore Surgical Institute (Brick) among Virtua's joint-venture centers (search snippet only – verify). [accreditation detail removed].
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1184752305); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001166, active); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001166, 2025 data); media.virtua.org ASC overview bifold (Feb 2022) – via search snippet
 
 ---
 
 ### 48. USA Vein Clinics / USA Vascular Centers – Toms River, Monroe, Tinton Falls, Trenton (USA Clinics Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
-- **Address:** 1600 Perrineville Rd, Monroe, NJ 08831; Toms River site (address verify); Tinton Falls site near Shrewsbury Ave & Sycamore Ave (verify); Trenton site (AAAHC lists USA Vascular Center of New Jersey LLC, Trenton, as accredited office-based surgery – address not confirmed)
+- **Address:** 1600 Perrineville Rd, Monroe, NJ 08831; Toms River site (address verify); Tinton Falls site near Shrewsbury Ave & Sycamore Ave (verify)
 - **Phone:** Monroe (732) 333-6953 (NPI); otherwise corporate scheduling line
 - **Website:** usaveinclinics.com
 - **Contact:** Corporate supply chain (USA Clinics Group, Northbrook IL) – not public
 - **Email:** Not public – call the office or use the website contact form
 - **Specialties:** Vein, vascular, fibroid
 - **Chain:** USA Clinics Group
-- **Notes:** Chain already logged. Trenton site added from the AAAHC directory.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1770940280); npiregistry.cms.hhs.gov (NPI 1194180315); usaveinclinics.com (Tinton Falls page); aaahc.org/find-accredited-organizations (USA Vascular Center of New Jersey LLC – Trenton, OBS)
+- **Notes:** Chain already logged.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1770940280); npiregistry.cms.hhs.gov (NPI 1194180315); usaveinclinics.com (Tinton Falls page)
 
 ---
 
@@ -819,8 +819,8 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office or use the website contact form
 - **Specialties:** Multi-specialty, orthopedics
 - **Chain:** USPI
-- **Notes:** Chain already logged. USPI confirmed for Central Jersey, Toms River, Shrewsbury and Northern Monmouth (USPI-hosted documents/job posts); the 'likely' sites share the same NPI authorized official (Jonathan Bailey) – verify. Some are HMH or RWJBarnabas JVs. Directory pass: same NPI official (Jonathan Bailey) also on Coastal Endo LLC, Barnegat (NPI 1063996734, CCN 31C0001261), Same Day SC of Central NJ, 225 May St, Edison (NPI 1952874182, AAAHC), Ambulatory Surgical Center of Somerville, 1 US Hwy 206 (NPI 1669895512, AAAHC; Becker's reported USPI bought 55% of Somerset Ambulatory Surgery Center), Lakewood Surgery Center (NPI 1780673327, TJC) and Surgical Specialists at Princeton, 136 Main St (NPI 1730410697; also on Virtua's locations pages – likely USPI/Virtua JV).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1255361259); npiregistry.cms.hhs.gov (NPI 1023070026); npiregistry.cms.hhs.gov (NPI 1609907211); npiregistry.cms.hhs.gov (NPI 1962435990); careers.uspi.com (Northern Monmouth Regional); edge.sitecorecloud.io USPI-hosted documents (Toms River, Shrewsbury, Central Jersey); npiregistry.cms.hhs.gov (NPI 1063996734); npiregistry.cms.hhs.gov (NPI 1952874182); npiregistry.cms.hhs.gov (NPI 1669895512); npiregistry.cms.hhs.gov (NPI 1780673327); npiregistry.cms.hhs.gov (NPI 1730410697); aaahc.org/find-accredited-organizations; beckersasc.com (USPI acquires majority interest in Somerset Ambulatory Surgery Center); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001261, 31C0001147, 31C0001216, 31C0001193, 31C0001269, 2025 data)
+- **Notes:** Chain already logged. USPI confirmed for Central Jersey, Toms River, Shrewsbury and Northern Monmouth (USPI-hosted documents/job posts); the 'likely' sites share the same NPI authorized official (Jonathan Bailey) – verify. Some are HMH or RWJBarnabas JVs. Directory pass: same NPI official (Jonathan Bailey) also on Coastal Endo LLC, Barnegat (NPI 1063996734, CCN 31C0001261), Same Day SC of Central NJ, 225 May St, Edison (NPI 1952874182), Ambulatory Surgical Center of Somerville, 1 US Hwy 206 (NPI 1669895512; Becker's reported USPI bought 55% of Somerset Ambulatory Surgery Center), Lakewood Surgery Center (NPI 1780673327, TJC) and Surgical Specialists at Princeton, 136 Main St (NPI 1730410697; also on Virtua's locations pages – likely USPI/Virtua JV).
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1255361259); npiregistry.cms.hhs.gov (NPI 1023070026); npiregistry.cms.hhs.gov (NPI 1609907211); npiregistry.cms.hhs.gov (NPI 1962435990); careers.uspi.com (Northern Monmouth Regional); edge.sitecorecloud.io USPI-hosted documents (Toms River, Shrewsbury, Central Jersey); npiregistry.cms.hhs.gov (NPI 1063996734); npiregistry.cms.hhs.gov (NPI 1952874182); npiregistry.cms.hhs.gov (NPI 1669895512); npiregistry.cms.hhs.gov (NPI 1780673327); npiregistry.cms.hhs.gov (NPI 1730410697); beckersasc.com (USPI acquires majority interest in Somerset Ambulatory Surgery Center); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001261, 31C0001147, 31C0001216, 31C0001193, 31C0001269, 2025 data)
 
 ---
 
@@ -834,8 +834,8 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office or use the website contact form
 - **Specialties:** GI/endoscopy, multi-specialty
 - **Chain:** RWJBarnabas Health
-- **Notes:** RWJBH lists Advanced Endoscopy, New Jersey Surgery Center and Central Jersey Ambulatory Surgical Center as its locations; 'likely' sites share the same NPI authorized official (Jeffrey Snodgrass) – verify. Partner management company not identified. Several GI centers may also involve Allied Digestive Health. Directory pass: NPI official Jeffrey Snodgrass confirmed on Endoscopy Center of Red Bank (NPI 1710948302), Ocean Surgical Pavilion, Oakhurst (1144291261), Endoscopy Center of Toms River (1922237213), Endoscopy Center of Ocean County (1962568543), Ocean Endosurgery Center (1972541415), May Street Surgi Center (1932164852) and Oak Tree Surgery Center (1205929080); all Medicare-certified, most AAAHC. Snodgrass also signs for Meadows Surgery Center, Rutherford (North Jersey), so a management company (possibly AmSurg) may sit behind these – verify.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1114965803); npiregistry.cms.hhs.gov (NPI 1497749436); npiregistry.cms.hhs.gov (NPI 1043297872); npiregistry.cms.hhs.gov (NPI 1952131179); npiregistry.cms.hhs.gov (NPI 1205875283); rwjbh.org/our-locations/outpatient-rehab-center/advanced-endoscopy-surgical-center; rwjbh.org/our-locations/outpatient-rehab-center/new-jersey-surgery-center/; npiregistry.cms.hhs.gov (NPIs 1710948302, 1144291261, 1922237213, 1962568543, 1972541415, 1932164852, 1205929080); aaahc.org/find-accredited-organizations
+- **Notes:** RWJBH lists Advanced Endoscopy, New Jersey Surgery Center and Central Jersey Ambulatory Surgical Center as its locations; 'likely' sites share the same NPI authorized official (Jeffrey Snodgrass) – verify. Partner management company not identified. Several GI centers may also involve Allied Digestive Health. Directory pass: NPI official Jeffrey Snodgrass confirmed on Endoscopy Center of Red Bank (NPI 1710948302), Ocean Surgical Pavilion, Oakhurst (1144291261), Endoscopy Center of Toms River (1922237213), Endoscopy Center of Ocean County (1962568543), Ocean Endosurgery Center (1972541415), May Street Surgi Center (1932164852) and Oak Tree Surgery Center (1205929080); all Medicare-certified. Snodgrass also signs for Meadows Surgery Center, Rutherford (North Jersey), so a management company (possibly AmSurg) may sit behind these – verify.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1114965803); npiregistry.cms.hhs.gov (NPI 1497749436); npiregistry.cms.hhs.gov (NPI 1043297872); npiregistry.cms.hhs.gov (NPI 1952131179); npiregistry.cms.hhs.gov (NPI 1205875283); rwjbh.org/our-locations/outpatient-rehab-center/advanced-endoscopy-surgical-center; rwjbh.org/our-locations/outpatient-rehab-center/new-jersey-surgery-center/; npiregistry.cms.hhs.gov (NPIs 1710948302, 1144291261, 1922237213, 1962568543, 1972541415, 1932164852, 1205929080)
 
 ---
 
@@ -849,8 +849,8 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office or use the website contact form
 - **Specialties:** Multi-specialty
 - **Chain:** Virtua Health; Hunterdon Health / Atlantic Health
-- **Notes:** CAMIS is a Virtua joint-venture ASC (Virtua partners with 40+ ASCs; Surgicare of Central Jersey is another). Bridgewater ASC is a Hunterdon Health + Atlantic Health JV (Mid Jersey Health Corp). Directory pass: Endoscopy Center of Monmouth County (NPI 1447320213, CCN 31C0001033) has a Virtua location page; Surgicare of Central Jersey (NPI 1972526242, CCN 31C0001005, AAAHC, deemed) is on Virtua's Newsweek list.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1861782591); npiregistry.cms.hhs.gov (NPI 1548791593); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001284, active); virtua.org/locations/camis; hunterdonhealth.org/locations/bridgewater-ambulatory-surgery-center; npiregistry.cms.hhs.gov (NPI 1447320213); npiregistry.cms.hhs.gov (NPI 1972526242); virtua.org/locations/endoscopy-center-monmouth-county (via search); virtua.org news – Newsweek best ASCs list (via search); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001033, 31C0001005, 2025 data); aaahc.org/find-accredited-organizations
+- **Notes:** CAMIS is a Virtua joint-venture ASC (Virtua partners with 40+ ASCs; Surgicare of Central Jersey is another). Bridgewater ASC is a Hunterdon Health + Atlantic Health JV (Mid Jersey Health Corp). Directory pass: Endoscopy Center of Monmouth County (NPI 1447320213, CCN 31C0001033) has a Virtua location page; Surgicare of Central Jersey (NPI 1972526242, CCN 31C0001005, [accreditation detail removed]) is on Virtua's Newsweek list.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1861782591); npiregistry.cms.hhs.gov (NPI 1548791593); data.cms.gov Provider of Services file Q3 2026 (CCN 31C0001284, active); virtua.org/locations/camis; hunterdonhealth.org/locations/bridgewater-ambulatory-surgery-center; npiregistry.cms.hhs.gov (NPI 1447320213); npiregistry.cms.hhs.gov (NPI 1972526242); virtua.org/locations/endoscopy-center-monmouth-county (via search); virtua.org news – Newsweek best ASCs list (via search); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001033, 31C0001005, 2025 data)
 
 ---
 
@@ -865,7 +865,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Specialties:** Multi-specialty
 - **Chain:** SCA Health (Surgical Care Affiliates)
 - **Notes:** Surgical Care Affiliates (now SCA Health, part of Optum) partnered with the center in 2016 (physician-led; if physicians still hold the majority it could be tier B – verify current status). AAAHC deemed. SCA Health is the PE GI Solutions parent seen in North Jersey.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1477695336); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001243, 2025 data); aaahc.org/find-accredited-organizations; nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – AAAHC, deemed; globenewswire.com (Surgical Care Affiliates partners with Raritan Valley Surgery Center, 2016); beckersasc.com (SCA partners with Raritan Valley Surgery Center)
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1477695336); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001243, 2025 data); nj.gov/health/webdata/healthfacilities/documents/ac/asc_info.pdf (NJ DOH ASC accreditation list) – AAAHC, deemed; globenewswire.com (Surgical Care Affiliates partners with Raritan Valley Surgery Center, 2016); beckersasc.com (SCA partners with Raritan Valley Surgery Center)
 
 ---
 
@@ -894,7 +894,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Email:** Not public – call the office
 - **Specialties:** Multi-specialty
 - **Chain:** AtlantiCare
-- **Notes:** Hospital-system ASC; AAAHC. AtlantiCare's main footprint is South Jersey (Atlantic County).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1952478885); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001223, 2025 data); aaahc.org/find-accredited-organizations
+- **Notes:** Hospital-system ASC; [accreditation detail removed]. AtlantiCare's main footprint is South Jersey (Atlantic County).
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1952478885); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001223, 2025 data)
 
 ---
