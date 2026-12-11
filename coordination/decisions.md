@@ -4,6 +4,8 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
 
+- **NY websites backfill merged.** 53 rows filled (Bronx 14, Buffalo 18, Rochester 7, Syracuse 14): 39 URLs, 14 "None found". All 11 NY areas with prospects.json build. Status set to Closed: Eye Surgery Center of NY (Fromer, Bronx; stopped 2025-09-19) and Sterling Surgical Center (Buffalo; Catholic Health closure announced May 2026, pending DOH approval). Addresses corrected for 3 Rochester/Syracuse rows. Brooklyn left as is (no prospects.json).
+
 - **FL Charlotte County and Panama City / Bay County merged; FL now 388 (A 137 · B 132 · C 119).** Charlotte 18 (A 12 · B 1 · C 5), Panama City 9 (A 4 · B 1 · C 4); 3 Bay rows moved out of Pensacola (now 20). New chain rows: Millennium Physician Group / Mosaic Health (tier C owner, 2 FL areas) and North Florida Surgeons, PA (ownership unknown; Vascular Associates stays A). Open doubts kept in FL STATE.md: Advanced Vascular Institute (status uncertain), Dr. Mustapha's Englewood entity, Surgical Center for Excellence (72% held by two unidentified companies). Older FL areas still use non-exact chain strings; left for the CRM clean-up list.
 
 - **Open work runs in order, one job at a time, with no pause between jobs.** User: "just one at a time and go from one to the next". Order: (1) FL Charlotte review, then FL Panama City, in one fresh FL chat; (2) websites backfill: NY, then CT, then PA, one fresh state chat each; (3) CRM review list (duplicates, chain-tier conflicts, unmapped chains). The main chat merges each job, archives its chat and starts the next. The CRM chat moves only on the user's feedback.

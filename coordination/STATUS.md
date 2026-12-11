@@ -64,6 +64,6 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 
 ## Open work (slow mode: one at a time, started by the main chat, in this order)
 
-1. **CRM step 4, pipeline board** (CRM chat, `claude/crm`): waiting to start now that FL is merged.
-2. **Websites backfill** (required field since 2026-12-11), one fresh state chat each: NY Bronx 14, Buffalo 18, Rochester 7, Syracuse 14, Brooklyn xlsx; then CT Fairfield 32, Hartford 15, Litchfield 2, Middlesex 4; then PA Philadelphia 16, Lehigh Valley 2, Varis Vein check (Venango/Mercer). Until done, `build_area_files.py` refuses those areas.
+1. **CRM step 5, dashboard** (CRM chat, `claude/crm`): step 4 (pipeline board) is built; waiting for the user's feedback.
+2. **Websites backfill** (required field since 2026-12-11), one fresh state chat each: NY done 2026-12-11; now CT Fairfield 32, Hartford 15, Litchfield 2, Middlesex 4; then PA Philadelphia 16, Lehigh Valley 2, Varis Vein check (Venango/Mercer). Until done, `build_area_files.py` refuses those areas.
 3. **CRM clean-up list**: `facility_id` field (CRM's SI-xxxxx IDs) in prospects.json; review 83 possible duplicates, 24 chain-tier conflicts, 61 unmapped chain names; older FL areas use non-exact chain strings (e.g. "USPI (Tenet) – NSCH").
