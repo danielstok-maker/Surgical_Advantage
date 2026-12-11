@@ -69,26 +69,6 @@
     },
     {
       "tier": "A",
-      "facility": "Renal Focus ASC (Renal Focus ASC, LLC – Plainview)",
-      "type": "Dialysis-access ASC (Medicare-certified ASC; NYS DTC opened 2022)",
-      "specialties": "Dialysis vascular access procedures (fistulagrams, angioplasty, catheter work) – inferred from name/director; verify",
-      "address": "671 Old Country Rd, Plainview, NY 11803",
-      "phone": "(516) 898-7299 (NPI and NYS records)",
-      "website": "Not confirmed",
-      "contact": "Gregg Miller – Authorized Official (NPI). Yevgeny Savransky, MD – Director (NYS Wadsworth record)",
-      "email": "Not public – call (516) 898-7299",
-      "notes": "Medicare-certified ASC (CMS ID 33C0001208). Buys balloons, sheaths, wires, stents, contrast – strong device fit. CHECK AFFILIATION: an interventional nephrologist 'Gene Savransky, MD' is listed by Azura Vascular Care; if the same person, this may be Azura-linked and would drop to tier C.",
-      "chain": "",
-      "status": "Not contacted",
-      "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1003575218)",
-        "data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7) – CMS ID 33C0001208",
-        "opengovny.com/health-facility/15290",
-        "wadsworth.org/node/516445"
-      ]
-    },
-    {
-      "tier": "A",
       "facility": "Medford Dialysis Access, P.C.",
       "type": "Dialysis-access / interventional office (NPI taxonomy: Vascular & Interventional Radiology)",
       "specialties": "Hemodialysis access maintenance – fistulagram, angioplasty, catheter placement (inferred; verify)",
@@ -509,6 +489,27 @@
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1598905317; Island Digestive Health Center NPI 1891049441)",
         "data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7) – CMS IDs 33C0001106, 33C0001142"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "Renal Focus ASC (Renal Focus ASC, LLC – Plainview)",
+      "type": "Dialysis-access ASC (Medicare-certified ASC; NYS DTC opened 2022)",
+      "specialties": "Dialysis vascular access procedures (fistulagrams, angioplasty, catheter work) – inferred from name/director; verify",
+      "address": "671 Old Country Rd, Plainview, NY 11803",
+      "phone": "(516) 898-7299 (NPI and NYS records)",
+      "website": "Not confirmed",
+      "contact": "Gregg Miller – Authorized Official (NPI). Yevgeny Savransky, MD – Director (NYS Wadsworth record)",
+      "email": "Not public – call (516) 898-7299",
+      "notes": "Medicare-certified dialysis-access ASC (CMS ID 33C0001208). AZURA-OWNED (confirmed 2026-12-11, NPI registry): NPI 1003575218 lists authorized official Gregg Miller and mailing phone (610) 644-8900, the same official and Malvern, PA HQ line (40 Valley Stream Pkwy) used by Azura's American Access Care entities; Renal Focus ASC LLC NPI 1952069023 is the Brooklyn American Access Care site (960 40th St). Director Dr. Eugene (Gene) Savransky, NPI 1447264304. Pitch through Azura corporate, not locally.",
+      "chain": "Azura Vascular Care (American Access Care) – chain already logged",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1003575218)",
+        "data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7) – CMS ID 33C0001208",
+        "opengovny.com/health-facility/15290",
+        "wadsworth.org/node/516445",
+        "NPI registry API: Renal Focus ASC LLC NPIs 1003575218 and 1952069023; Azura/American Access Care entity NPIs (e.g. 1154873594) share the official and 610-644-8900 line"
       ]
     },
     {
