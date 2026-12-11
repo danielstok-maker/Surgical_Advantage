@@ -2,7 +2,7 @@
   "state": "PA",
   "area": "Pittsburgh",
   "searched_on": "2026-12-11",
-  "notes": "Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmoreland and Beaver counties. UPMC and AHN (which absorbed Heritage Valley in July 2026) dominate; independent vascular OBLs are few, and most tier-A vein practices are small, solo, and known mainly from NPI records. Verify each by phone. Prospect list only; email drafts are paused. Other independent ASCs seen in NPI/CMS data but not listed (fewer vascular-relevant or lower priority): 20/20 Surgery Center (Greensburg, ophthalmic), Spartan Health Surgicenter (Monongahela), Radiance (Bridgeville), Western PA Surgery Center (Wexford & Aliquippa), Premier Plastic Surgery Center of Pittsburgh (Wexford), Aestique ASC (Greensburg), Laurel Surgical Center (Greensburg), Mt Pleasant Surgery Center, Southwestern PA Eye Surgery Center (Washington), Tri-County Outpatient Surgical Facility (Natrona Heights). Zitelli & Brodland, Leo McCafferty and Dermatology & Cosmetic Surgery Center are dermatology/plastics office ASCs. Cross-checked on 2026-12-11 against the AAAHC public directory (aaahc.org). The IAC and QuadA locators load results through a site-internal search call that was blocked in this session, so they were not checked. Joint Commission (403) and PA DOH (pa.gov blocked) were not reachable. Medicare Care Compare data was checked through its data.cms.gov dataset. Also seen: Sono Bello Pittsburgh (Aesthetic Physicians, PC), 51 Dutilh Rd Ste 300, Cranberry – a national body-contouring chain, not a fit. McGuckin's Vascular Access Centers site(s) in this area are a note on its single tier A row under Philadelphia (main-chat decision 2026-12-11), not a row here.",
+  "notes": "Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmoreland and Beaver counties. UPMC and AHN (which absorbed Heritage Valley in July 2026) dominate; independent vascular OBLs are few, and most tier-A vein practices are small, solo, and known mainly from NPI records. Verify each by phone. Prospect list only; email drafts are paused. Other independent ASCs seen in NPI/CMS data but not listed (fewer vascular-relevant or lower priority): 20/20 Surgery Center (Greensburg, ophthalmic), Spartan Health Surgicenter (Monongahela), Radiance (Bridgeville), Western PA Surgery Center (Wexford & Aliquippa), Premier Plastic Surgery Center of Pittsburgh (Wexford), Aestique ASC (Greensburg), Mt Pleasant Surgery Center (not found in PA DOH survey lists 2024–2026 – verify open), Southwestern PA Eye Surgery Center (Washington), Tri-County Outpatient Surgical Facility (Natrona Heights). Zitelli & Brodland, Leo McCafferty and Dermatology & Cosmetic Surgery Center are dermatology/plastics office ASCs. Also seen: Sono Bello Pittsburgh (Aesthetic Physicians, PC), 51 Dutilh Rd Ste 300, Cranberry – a national body-contouring chain, not a fit. McGuckin's Vascular Access Centers site(s) in this area are a note on its single tier A row under Philadelphia (main-chat decision 2026-12-11), not a row here. VERIFICATION PASS 2026-12-11: (1) PA DOH: the facility locator on apps.health.pa.gov could not be found (root 403, guessed paths 404; pa.gov and the PASDA map layer are blocked; sais.health.pa.gov not used). Instead used the DOH Division of Acute & Ambulatory Care \"Surveys Posted\" monthly lists on apps.health.pa.gov (Jan 2024–Nov 2026): every listed ASC except Digestive Health (now UPMC) and Mt Pleasant appears as a surveyed, licensed ASF. Being surveyed shows a current licence but is not a formal licence lookup. (2) QuadA: the directory loads, but QuadA's Terms of Use bar commercial use and automated access, so no QuadA results are used here (downloaded data deleted). (3) IAC: not used (terms forbid marketing use). (4) AAAHC: its site terms allow personal, non-commercial use only, so AAAHC-only details (accreditation labels, some websites/phones/specialty lists) were removed from rows; main chat to decide whether to restore. (5) Medicare Care Compare (medicare.gov) renders blank in the headless browser – not checked; CMS public data on data.cms.gov used instead, incl. 2024 Medicare Physician & Other Practitioners by Provider and Service (vein ablation, peripheral intervention and dialysis-access codes; rows under 11 patients are suppressed). CHANGES: Dropped Happel Laser & Vein Center (McMurray) – very likely closed: Dr. John Happel reported deceased 24 Sep 2020 (Crunchbase) and his individual NPI no longer appears in the NPI registry; the corporate NPI has not been updated since Aug 2020. Merged Vein Wellness Clinic PLLC (Aliquippa) into the TMA row (its official is a TMA nephrologist; no sign it operates on its own). Moved Digestive Health and Endoscopy Center into the UPMC row (UPMC-owned). Added The Surgery Center at Cranberry (SCAC LLC, tier B). Also licensed but system-owned (not listed as rows): Laurel Surgical Center, Greensburg – now \"Independence Health System Laurel Surgical\" (same address as Latrobe Area Hospital); Independence Health System Norwin Medical Commons (formerly Excela Health Norwin). Ambulatory Surgery Center of Jefferson Pain & Rehab (4735 Clairton Blvd) is a pain-procedure center – not a fit. McGuckin's Vascular Access Centers also has a Pittsburgh (Oakland) site: \"Pittsbrugh [sic] Vascular Institute LLC\", 128 N Craig St, Suite 100, Pittsburgh 15213 (NPI 1710218128, CEO James McGuckin); a nephrologist billed 141 office-based and 85 ASC dialysis-access angioplasties at that address in 2024 – for the Philadelphia row's note, not a row here.",
   "facilities": [
     {
       "tier": "A",
@@ -14,7 +14,7 @@
       "website": "greaterpittsburghvascular.com",
       "contact": "Dr. Gennady Geskin, MD – President, Jefferson Cardiology Association; Owner, Greater Pittsburgh Surgery LLC (NPI authorized official)",
       "email": "Not public – use website contact form / call main line",
-      "notes": "Best lead in the area: physician-owned, buys its own peripheral devices. Related entities (all Geskin): Greater Pittsburgh Surgery LLC – Medicare-certified ASC (NPI 1083144653, CCN 39C0001369); US Cardio Washington LLC – ASC, 1000 Park Place Dr Ste 201, Washington, PA 15301 (NPI 1447862834); US Cardio Greensburg LLC (NPI 1306298823, registered at 1675 Route 51); Geskin Medical LLC (NPI 1447812607). Press coverage says 7 regional sites incl. Washington and North Huntingdon (27 N Thompson Ln) and Monroeville – one agreement could cover all. Site list beyond NPI records from search snippets only – verify.",
+      "notes": "Best lead in the area: physician-owned, buys its own peripheral devices. Related entities (all Geskin): Greater Pittsburgh Surgery LLC – Medicare-certified ASC (NPI 1083144653, CCN 39C0001369); US Cardio Washington LLC – ASC, 1000 Park Place Dr Ste 201, Washington, PA 15301 (NPI 1447862834); US Cardio Greensburg LLC (NPI 1306298823, registered at 1675 Route 51); Geskin Medical LLC (NPI 1447812607). Press coverage says 7 regional sites incl. Washington and North Huntingdon (27 N Thompson Ln) and Monroeville – one agreement could cover all. Site list beyond NPI records from search snippets only – verify. PA DOH survey lists show both Greater Pittsburgh Surgery LLC (Allegheny, surveyed 2024–Oct 2026) and \"Greater Pittsburgh Surgery Washington\" (Washington Co., surveyed Oct 2024–Oct 2026) as licensed ASFs. 2024 Medicare data: Dr. Geskin and Dr. Charles Brown bill vein ablation (36475) and Varithena (36465) in the office, and the ASC bills fem-pop/tibial angioplasty and stenting (37225, 37229) and dialysis-access angioplasty (36902) – confirms active peripheral work.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
@@ -25,20 +25,22 @@
         "data.cms.gov ASC Quality Measures – Facility (CCN 39C0001369)",
         "guidetogoodhealth.com (Greater Pittsburgh Vascular's Cath Lab)",
         "beckersasc.com/cardiology/pittsburgh-cardiovascular-practice-opens-two-new-centers",
-        "community.triblive.com (GPVA Jefferson Hills / Monroeville listings)"
+        "community.triblive.com (GPVA Jefferson Hills / Monroeville listings)",
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; Greater Pittsburgh Surgery LLC; Greater Pittsburgh Surgery Washington; checked 2026-12-11)",
+        "data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPIs 1053319434, 1336239664, 1083144653)"
       ]
     },
     {
       "tier": "A",
       "facility": "TMA Vascular Access Center (Teredesai McCann & Associates, PC)",
-      "type": "Dialysis-access center – Medicare-certified, AAAHC-accredited ASC run by an independent nephrology group",
+      "type": "Dialysis-access center – Medicare-certified ASC run by an independent nephrology group",
       "specialties": "AV fistula/graft angioplasty and stenting, catheter placement, dialysis-access maintenance",
       "address": "1597 Washington Pike, Suite A14, Bridgeville, PA 15017",
       "phone": "(412) 276-9030 (NPI); alt. (412) 489-6919 (TMA office listing – verify)",
-      "website": "tmaaccess.com (per AAAHC listing)",
+      "website": "Not confirmed",
       "contact": "Dr. Pradip Teredesai, MD – President (NPI authorized official)",
       "email": "Not public – call the office",
-      "notes": "Physician-owned dialysis-access ASC: heavy user of balloons, stents, sheaths, contrast. Not part of Azura/American Access Care as far as public records show (verify). Group also lists offices in Beaver, Allegheny, Washington and Greene counties. One listing mentions a TMA vascular access site in Collier Twp – same facility? verify. AAAHC lists it as an accredited ASC with Nephrology and Vascular specialties.",
+      "notes": "Physician-owned dialysis-access ASC: heavy user of balloons, stents, sheaths, contrast. Not part of Azura/American Access Care as far as public records show (verify). Group also lists offices in Beaver, Allegheny, Washington and Greene counties. One listing mentions a TMA vascular access site in Collier Twp – same facility? verify. Licensed ASF per PA DOH survey lists (surveyed Nov 2024–Oct 2026). 2024 Medicare data: the ASC billed 149 dialysis-access angioplasties (36902); TMA nephrologists Drs. Sysak, Patel and Bahta also bill 36902 in an ASC setting. Dr. Elias Bahta (TMA mailing address, Suite A-22) is the official of Vein Wellness Clinic, PLLC (Aliquippa, NPI 1326558255, last updated 2018, no web presence) – that row was merged here; ask TMA whether it still operates. [AAAHC detail removed 2026-12-11: AAAHC site terms allow personal, non-commercial use only.]",
       "chain": "",
       "status": "Not contacted",
       "sources": [
@@ -46,7 +48,10 @@
         "data.cms.gov ASC Quality Measures – Facility (CCN 39C0001354)",
         "doctor.webmd.com (Pittsburgh TMA Vascular Access)",
         "cortico.health (Teredesai McCann & Associates PC)",
-        "aaahc.org/find-accredited-organizations (PA search, checked 2026-12-11)"
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; TMA Vascular Access Center; checked 2026-12-11)",
+        "data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPIs 1881250652, 1346313624, 1144406018, 1386715126)",
+        "npiregistry.cms.hhs.gov (NPI 1386715126 – Elias Bahta, mailing 1597 Washington Pike Ste A-22)",
+        "npiregistry.cms.hhs.gov (NPI 1326558255 – Vein Wellness Clinic PLLC)"
       ]
     },
     {
@@ -79,31 +84,34 @@
       "website": "Not confirmed",
       "contact": "Dr. Terrance R. Krysinski, MD – Owner, Founding Physician",
       "email": "Not public – call the office",
-      "notes": "Second site 6507 Robinson Centre Dr, Pittsburgh, PA 15205 – one listing marks it PERMANENTLY CLOSED; verify. NPI record last updated 2013.",
+      "notes": "Confirmed active and high-volume: 2024 Medicare data shows Dr. Krysinski billed 301 endovenous laser ablations (36478) in the office at the Warrendale address – one of the busiest independent vein offices in the area. Robinson site (6507 Robinson Centre Dr, Pittsburgh, PA 15205): still conflicting – one MapQuest/Foursquare listing says PERMANENTLY CLOSED, WebMD/Vitals still list it; the 2024 Medicare data shows only Warrendale. Treat Warrendale as the main site; ask about Robinson. NPI records not updated since 2007/2013.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1972754521)",
         "doctor.webmd.com (Vein Institute of Pittsburgh)",
         "businessdirectory.triblive.com (Vein Institute of Pittsburgh, 2021 ads)",
-        "mapquest.com (Terrance R Krysinski MD Cosmetic Laser Centers)"
+        "mapquest.com (Terrance R Krysinski MD Cosmetic Laser Centers)",
+        "data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1316147481 – Terrance Krysinski)",
+        "vitals.com (Vein Institute of Pittsburgh)"
       ]
     },
     {
       "tier": "A",
       "facility": "Vista Veins, PLLC",
       "type": "Independent vein practice (phlebology)",
-      "specialties": "Vein treatment (phlebology) – details not public",
+      "specialties": "Phlebology (per NPI) – procedures not public",
       "address": "10475 Perry Hwy, Suite 205, Wexford, PA 15090",
       "phone": "(412) 440-5000 (NPI)",
       "website": "Not found",
       "contact": "Dr. Kathleen Latouf, DO, MPM – Owner (NPI authorized official)",
       "email": "Not public – call the office",
-      "notes": "Known only from the NPI record (active, updated Oct 2026). No website or directory listing found – verify that it is operating and what procedures it does.",
+      "notes": "Exists on paper: org NPI active (updated 20 Oct 2026). Dr. Latouf's own NPI (1184897894, updated Oct 2026) lists Emergency Medicine and Phlebology, with practice locations in Wexford, Erie (2409 State St), Butler (150 Hindman Rd) and Monaca (3578 Brodhead Rd) – may be a part-time or multi-site phlebology practice. No website, directory listing or Medicare billing volume found – verify it operates and what it does before outreach.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1669306148)"
+        "npiregistry.cms.hhs.gov (NPI 1669306148)",
+        "npiregistry.cms.hhs.gov (NPI 1184897894 – Kathleen Latouf)"
       ]
     },
     {
@@ -137,33 +145,37 @@
       "website": "Not found",
       "contact": "Dr. Justin Wallace, MD – Vascular Surgeon (Wallace Vascular); Dr. Ahmed Fadl – Physician Owner (Integrated VIR Associates)",
       "email": "Not public – call the office",
-      "notes": "Same suite as Vascular Access Center of Pittsburgh (Vascular Access Centers, Philadelphia – tier C below) and Pittsburgh North Surgical Center (GPS Cranberry LLC ASC – tier B below). Relationship between these entities is unclear – could be one vascular OBL/ASC complex under a corporate operator; verify before pitching. One directory also shows Dr. Wallace at a UPMC vein center office.",
+      "notes": "51 Dutilh Rd Suite 100 holds four entities: Wallace Vascular LLC (Dr. Justin Wallace, NPI updated 2022), Integrated Vascular & IR Associates of Pittsburgh (Dr. Ahmed Fadl, physician owner; Fadl's own NPI is at 565 Coal Valley Rd, Clairton – the AHN Jefferson Hospital address – and Manassas, VA), Pittsburgh North Surgical Center (GPS Cranberry LLC, licensed ASF, Deerfield IL mailing address – tier B row) and a McGuckin Vascular Access Centers site (noted under Philadelphia). Who owns what is still not public: it may be one vascular ASC/OBL complex with the ASC run by an outside operator. Dr. Wallace also has a Butler office (127 Oneida Valley Rd Ste 202, per MediFind). No 2024 Medicare procedure rows above the suppression threshold for these NPIs. Verify by phone before pitching.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1629796941)",
         "npiregistry.cms.hhs.gov (NPI 1407613409)",
         "npichecker.com (Wallace Vascular LLC)",
-        "medifind.com (Justin Wallace)"
+        "medifind.com (Justin Wallace)",
+        "npiregistry.cms.hhs.gov (NPI 1033372594 – Justin Wallace)",
+        "npiregistry.cms.hhs.gov (NPI 1144510603 – Ahmed Fadl)",
+        "doximity.com/pub/justin-wallace-md"
       ]
     },
     {
       "tier": "A",
       "facility": "Vein Specialists of Pittsburgh (Interventional Solutions, Inc.)",
-      "type": "IR-led vein practice",
+      "type": "IR-led vein practice – STATUS UNCERTAIN",
       "specialties": "Vascular & interventional radiology; vein treatment",
       "address": "333 Allegheny Ave, Suite 200, Oakmont, PA 15139",
       "phone": "(412) 780-4034 (NPI); alt. (412) 794-4020 (MediFind)",
       "website": "Not found",
       "contact": "Dr. Valerie Drnovsek, MD – Owner (NPI authorized official), Interventional Radiologist",
       "email": "Not public – call the office",
-      "notes": "\"Vein Specialists of Pittsburgh\" is the NPI other-name. MediFind ties Dr. Drnovsek to Allegheny Medical Practice Network (AHN) – she may now be AHN-employed; verify the practice is still independent and operating.",
+      "notes": "STATUS UNCERTAIN: Dr. Drnovsek's individual NPI (1932129525, updated Feb 2026) now has a Las Vegas, NV primary address (University Medical Center of Southern Nevada), with Oakmont, Philadelphia and Fredericksburg, VA as additional practice locations – suggests she works mainly elsewhere (possibly locum). No AHN employment found (earlier MediFind AHN link not confirmed). Org NPI last updated 2016. Call to confirm the Oakmont office still operates; drop if not.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1205296209)",
         "stedi.com NPI registry (Interventional Solutions Inc.)",
-        "medifind.com (Valerie Drnovsek)"
+        "medifind.com (Valerie Drnovsek)",
+        "npiregistry.cms.hhs.gov (NPI 1932129525 – Valerie Drnovsek)"
       ]
     },
     {
@@ -176,50 +188,13 @@
       "website": "Not found",
       "contact": "Tamara Hall – Practice Manager (NPI authorized official)",
       "email": "Not public – call the office",
-      "notes": "Fits tier A only if it does peripheral procedures in the office – not confirmed; verify. NPI record updated 2020.",
+      "notes": "Fits tier A only if it does peripheral procedures in the office. Not confirmed: no peripheral intervention, ablation or dialysis-access billing appears for this address in 2024 Medicare data (small volumes are suppressed, so this does not rule it out). Ask on first call; move to \"not a fit\" if cardiology only. NPI record updated 2020.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1578508867)",
-        "npichecker.com (Pittsburgh Cardiac & Vascular Associates PC)"
-      ]
-    },
-    {
-      "tier": "A",
-      "facility": "Vein Wellness Clinic, PLLC (Aliquippa Vein Clinic)",
-      "type": "Vein clinic (office-based)",
-      "specialties": "Vein treatment – details not public",
-      "address": "2020 Main St, Aliquippa, PA 15001",
-      "phone": "(412) 420-9513 (NPI); alt. (724) 203-0579 (directory) – verify",
-      "website": "Not found",
-      "contact": "Dr. Elias Belay Bahta – Authorized Official (NPI)",
-      "email": "Not public – call the office",
-      "notes": "Beaver County. Known only from NPI-based directories (registered 2017; specialty listed as internal medicine/nephrology). No website found – STATUS UNCERTAIN; verify it is operating.",
-      "chain": "",
-      "status": "Not contacted",
-      "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1326558255)",
-        "npichecker.com (Vein Wellness Clinic PLLC)",
-        "npino.org (Aliquippa Vein Clinic PLLC)"
-      ]
-    },
-    {
-      "tier": "A",
-      "facility": "Happel Laser & Vein Center (John L. Happel, MD, Inc.)",
-      "type": "Vascular surgeon's vein practice (office-based) – STATUS UNCERTAIN",
-      "specialties": "Varicose vein treatment; IAC-accredited vein center (per Patch)",
-      "address": "3035 Washington Rd, McMurray, PA 15317",
-      "phone": "(724) 969-0600 (NPI)",
-      "website": "Not found",
-      "contact": "Dr. John L. Happel, MD – President (NPI) – see notes",
-      "email": "Not public – call the office",
-      "notes": "STATUS UNCERTAIN: one profile (Crunchbase) says Dr. Happel died in 2020, while the NPI record is still active. Had a second office in Wheeling, WV. Call to confirm before any outreach; drop if closed.",
-      "chain": "",
-      "status": "Not contacted",
-      "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1407870892)",
-        "patch.com/pennsylvania/peters (varicose vein consultation article)",
-        "crunchbase.com/person/john-happel"
+        "npichecker.com (Pittsburgh Cardiac & Vascular Associates PC)",
+        "data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (no rows for this address – checked 2026-12-11)"
       ]
     },
     {
@@ -232,30 +207,14 @@
       "website": "Not confirmed",
       "contact": "Jonathan Bailey – Authorized Official (NPI; role/ownership unconfirmed)",
       "email": "Not public – call the office",
-      "notes": "Ownership not found publicly – verify it is not hospital/chain-owned.",
+      "notes": "Licensed and operating per PA DOH survey lists (last surveyed Jul 2026). Ownership still not found publicly – verify it is not hospital/chain-owned. One directory gives (412) 936-7917 (likely a typo of 963).",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1821036138)",
         "data.cms.gov ASC Quality Measures – Facility (CCN 39C0001226)",
-        "carelistings.com (Gamma Surgery Center)"
-      ]
-    },
-    {
-      "tier": "B",
-      "facility": "Digestive Health and Endoscopy Center, Inc.",
-      "type": "GI / endoscopy ASC",
-      "specialties": "Gastroenterology, endoscopy",
-      "address": "1000 Integrity Dr, Suite 110, Pittsburgh, PA 15235",
-      "phone": "(412) 621-7777",
-      "website": "Not confirmed",
-      "contact": "Administrator (not public); Theresa Fascetti – Billing Manager (NPI authorized official)",
-      "email": "Not public – call the office",
-      "notes": "Not in the CMS ASC quality file – Medicare certification unconfirmed; verify.",
-      "chain": "",
-      "status": "Not contacted",
-      "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1720069750)"
+        "carelistings.com (Gamma Surgery Center)",
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; licensed ASF: Gamma Surgery Center (Jun 2024–Jul 2026); checked 2026-12-11)"
       ]
     },
     {
@@ -275,45 +234,46 @@
         "npiregistry.cms.hhs.gov (NPI 1336324045)",
         "npiregistry.cms.hhs.gov (NPI 1356334759)",
         "data.cms.gov ASC Quality Measures – Facility (CCN 39C0001265)",
-        "data.cms.gov ASC Quality Measures – Facility (CCN 39C0001132)"
+        "data.cms.gov ASC Quality Measures – Facility (CCN 39C0001132)",
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; licensed ASF: McCandless Endoscopy (Jul 2024–Dec 2025), North Shore Endoscopy (Jan 2024–Jan 2025); checked 2026-12-11)"
       ]
     },
     {
       "tier": "B",
       "facility": "Three Rivers Endoscopy Center, Inc.",
-      "type": "GI / endoscopy ASC (Medicare-certified, AAAHC)",
+      "type": "GI / endoscopy ASC (Medicare-certified)",
       "specialties": "Gastroenterology, endoscopy",
       "address": "725 Cherrington Pkwy, Suite 101, Moon Township, PA 15108",
       "phone": "(412) 262-1000",
-      "website": "gihealth.com (per AAAHC)",
+      "website": "Not confirmed",
       "contact": "Dr. Lester Stine, MD – President and Medical Director (NPI)",
       "email": "Not public – call the office",
-      "notes": "",
+      "notes": "[AAAHC detail removed 2026-12-11: AAAHC site terms allow personal, non-commercial use only.]",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1386602332)",
         "data.cms.gov ASC Quality Measures – Facility (CCN 39C0001061)",
-        "aaahc.org/find-accredited-organizations (PA search, checked 2026-12-11)"
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; licensed ASF: Three Rivers Endoscopy Center (Dec 2024–Feb 2026); checked 2026-12-11)"
       ]
     },
     {
       "tier": "B",
       "facility": "South Hills Endoscopy Center (South Hills Diagnostic & Treatment Center, LP)",
-      "type": "GI / endoscopy ASC (Medicare-certified, AAAHC)",
+      "type": "GI / endoscopy ASC (Medicare-certified)",
       "specialties": "Gastroenterology, endoscopy",
       "address": "2589 Boyce Plaza Rd, Pittsburgh, PA 15241",
       "phone": "(412) 838-0400",
       "website": "Not confirmed",
       "contact": "Beth Garofalo – Administrator (NPI authorized official)",
       "email": "Not public – call the office",
-      "notes": "",
+      "notes": "[AAAHC detail removed 2026-12-11: AAAHC site terms allow personal, non-commercial use only.]",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1033214903)",
         "data.cms.gov ASC Quality Measures – Facility (CCN 39C0001193)",
-        "aaahc.org/find-accredited-organizations (PA search, checked 2026-12-11)"
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; licensed ASF: South Hills Endoscopy Center (Jul 2024–Nov 2026); checked 2026-12-11)"
       ]
     },
     {
@@ -331,20 +291,21 @@
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1952408783)",
-        "data.cms.gov ASC Quality Measures – Facility (CCN 39C0001049)"
+        "data.cms.gov ASC Quality Measures – Facility (CCN 39C0001049)",
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; licensed ASF: Shadyside Surgi-Center (Apr 2024–Oct 2026); checked 2026-12-11)"
       ]
     },
     {
       "tier": "B",
       "facility": "Associates Surgery Centers, LLC (Associates in Ophthalmology)",
-      "type": "Ophthalmic ASC (Medicare-certified, AAAHC)",
+      "type": "Ophthalmic ASC (Medicare-certified)",
       "specialties": "Cataract and eye surgery",
       "address": "9970 Mountain View Dr, Suite 100, West Mifflin, PA 15122",
       "phone": "(412) 655-3046",
-      "website": "aiovision.com (per AAAHC)",
+      "website": "Not confirmed",
       "contact": "Dr. Lisa Cibik, MD – Medical Director (NPI); Michael Lutz – COO, Associates in Ophthalmology (NPI)",
       "email": "Not public – call the office",
-      "notes": "Physician-owned ophthalmology group ASC (same building as Associates in Ophthalmology, NPI 1639175045).",
+      "notes": "Physician-owned ophthalmology group ASC (same building as Associates in Ophthalmology, NPI 1639175045). [AAAHC detail removed 2026-12-11: AAAHC site terms allow personal, non-commercial use only.]",
       "chain": "",
       "status": "Not contacted",
       "sources": [
@@ -352,7 +313,7 @@
         "npiregistry.cms.hhs.gov (NPI 1639175045)",
         "data.cms.gov ASC Quality Measures – Facility (CCN 39C0001236)",
         "carelistings.com (Associates Surgery Centers LLC)",
-        "aaahc.org/find-accredited-organizations (PA search, checked 2026-12-11)"
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; licensed ASF: Associates Surgery Centers (Dec 2024–Sep 2026); checked 2026-12-11)"
       ]
     },
     {
@@ -365,13 +326,14 @@
       "website": "Not confirmed",
       "contact": "Trevor Castaneda – Officer / Authorized Official (NPI)",
       "email": "Not public – call the office",
-      "notes": "Ownership/management not found – verify it is independent.",
+      "notes": "Licensed and operating per PA DOH survey lists. Owner still not public (a Pittsburgh eye practice site appears to reference it – may be ophthalmic-led; verify). Tier B unless a chain owns it.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1912933680)",
         "data.cms.gov ASC Quality Measures – Facility (CCN 39C0001017)",
-        "doctor.webmd.com (Southwestern Ambulatory Surgery Center)"
+        "doctor.webmd.com (Southwestern Ambulatory Surgery Center)",
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; licensed ASF: Southwestern Ambulatory Surgery Center (May 2024–Sep 2026); checked 2026-12-11)"
       ]
     },
     {
@@ -384,51 +346,53 @@
       "website": "Not confirmed",
       "contact": "Dr. Brian Jewell – Medical Director (NPI)",
       "email": "Not public – call the office",
-      "notes": "Ownership not confirmed – verify.",
+      "notes": "Newer ASC: NPI enumerated Aug 2024; directory says opened 2025, ~11,000 sq ft, 2 ORs. Licensed per PA DOH survey lists (surveyed May 2025 and Apr 2026). Owner still not public (likely an orthopedic group – verify; move to tier C if a system owns it).",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1518797604)",
-        "data.cms.gov ASC Quality Measures – Facility (CCN 39C0001395)"
+        "data.cms.gov ASC Quality Measures – Facility (CCN 39C0001395)",
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; licensed ASF: Pittsburgh Orthopaedic Surgical Suites (May 2025–Apr 2026); checked 2026-12-11)",
+        "mapquest.com (Pittsburgh Orthopaedic Surgical Suites, LLC)"
       ]
     },
     {
       "tier": "B",
       "facility": "Tri-State Surgery Center, LLC",
-      "type": "Multi-specialty ASC (Medicare-certified, AAAHC)",
-      "specialties": "GI/endoscopy, general surgery, ENT, ophthalmology, orthopedics, pain, lithotripsy (AAAHC)",
-      "address": "80 Landings Dr, Suite 101, Washington, PA 15301 (NPI and current AAAHC listing agree)",
+      "type": "Multi-specialty ASC (Medicare-certified)",
+      "specialties": "Multi-specialty (mix not confirmed – verify)",
+      "address": "80 Landings Dr, Suite 101, Washington, PA 15301 (NPI; older listings show 95 Leonard Ave and 2545 Gribbel Rd – the Landings Dr site is the post-relocation address)",
       "phone": "(724) 225-8800",
       "website": "Not confirmed",
       "contact": "Administrator (not public); Kristen Spahn – Finance Manager (NPI)",
       "email": "Not public – call the office",
-      "notes": "Described as physician-owned and affiliated with Washington Hospital (Washington Health System, now part of WVU Medicine – verify). If the hospital holds a large stake, move to tier C.",
+      "notes": "Licensed ASF per PA DOH survey lists (Washington Co., surveyed May 2024–Nov 2026). Becker's describes it as physician-owned and affiliated with Washington Hospital (now WVU Medicine Washington); the hospital's stake is not public. Keep tier B while physicians own it; move to tier C only if the hospital/WVU holds the majority. [AAAHC detail removed 2026-12-11: AAAHC site terms allow personal, non-commercial use only.]",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1427094945)",
         "data.cms.gov ASC Quality Measures – Facility (CCN 39C0001159)",
         "beckersasc.com (Tri-State Surgery Center relocation)",
-        "aaahc.org/find-accredited-organizations (PA search, checked 2026-12-11)"
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; Tri-State Surgery Center; checked 2026-12-11)"
       ]
     },
     {
       "tier": "B",
       "facility": "Delmont Surgery Center, LLC",
-      "type": "ASC (Medicare-certified, AAAHC)",
-      "specialties": "Plastic & reconstructive, cosmetic (AAAHC specialty list)",
+      "type": "ASC (Medicare-certified)",
+      "specialties": "Specialty mix not confirmed (verify)",
       "address": "463 Brush Run Rd, Greensburg, PA 15601",
-      "phone": "(724) 830-9305 (NPI); alt. (724) 691-0354 (AAAHC)",
+      "phone": "(724) 830-9305 (NPI)",
       "website": "delmontsc.com",
       "contact": "Lauren Stewart – Nurse Administrator (NPI)",
       "email": "Not public – call the office",
-      "notes": "Westmoreland County. Ownership not confirmed. AAAHC lists plastics/cosmetic only, so it is a weak fit for device categories.",
+      "notes": "Westmoreland County. Licensed ASF per PA DOH survey lists (surveyed Mar 2024–May 2026). Ownership not confirmed. [AAAHC detail removed 2026-12-11: AAAHC site terms allow personal, non-commercial use only.]",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1497087399)",
         "data.cms.gov ASC Quality Measures – Facility (CCN 39C0001279)",
-        "aaahc.org/find-accredited-organizations (PA search, checked 2026-12-11)"
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; Delmont Surgery Center; checked 2026-12-11)"
       ]
     },
     {
@@ -441,13 +405,14 @@
       "website": "Not found",
       "contact": "Jason Lohmeyer – Chief Financial Officer (NPI authorized official)",
       "email": "Not public – call the office",
-      "notes": "NPI mailing address is 1 Parkway North Blvd, Deerfield, IL – suggests an out-of-state management company/owner (not identified); move to tier C if corporate-owned. Same suite as Wallace Vascular, Integrated VIR Associates (tier A) and Vascular Access Center of Pittsburgh (tier C). Possibly a vascular-focused ASC – verify.",
+      "notes": "Licensed ASF: PA DOH survey lists show it surveyed (Butler Co.) from Apr 2024 to Aug 2026, so it is operating. Operator still not identified: NPI mailing address 1 Parkway North Blvd, Deerfield, IL and CFO Jason Lohmeyer as official point to an out-of-state management company; web searches did not name it. Move to tier C only if that company owns (not just manages) it. Same suite as Wallace Vascular / Integrated VIR Associates (tier A) and a McGuckin Vascular Access Centers site. Possibly vascular-focused – verify.",
       "chain": "Unknown operator (Deerfield, IL mailing address) – verify",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1043955305)",
         "data.cms.gov ASC Quality Measures – Facility (CCN 39C0001377)",
-        "incerto.ai (GPS Cranberry LLC)"
+        "incerto.ai (GPS Cranberry LLC)",
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; Pittsburgh North Surgical Center; checked 2026-12-11)"
       ]
     },
     {
@@ -493,11 +458,11 @@
       "type": "Health-system-owned ASCs – 8 sites",
       "specialties": "Multi-specialty, endoscopy, orthopedics",
       "address": "Bethel Park Surgery Center, 990 Higbee Dr, Bethel Park 15102; AHN Monroeville Surgery Center, 4121 Monroeville Blvd, Monroeville 15146; Wexford Surgery Center (Allegheny Clinic), 12311 Perry Hwy, Wexford 15090; AHN Endoscopy Center Westmoreland, 118 Nature Park Rd Ste 200, Greensburg 15601; AHN Surgery Center at Waterfront (Waterfront Surgery Center LLC), 495 E Waterfront Dr Ste 110, Homestead 15120; Surgery Center at Edgeworth Commons, 301 Ohio River Blvd Ste 100, Sewickley 15143; Beaver Valley Ambulatory Surgery Center, 79 Wagner Rd Ste 101, Monaca 15061; AHN North Fayette Surgery Center (Allegheny Clinic), 200 Quinn Dr, Suite 140, Pittsburgh, PA 15275",
-      "phone": "Bethel Park (412) 854-7910; Monroeville (412) 544-0914; Allegheny Clinic (412) 980-1620; Waterfront (412) 325-2174; Edgeworth (412) 741-1170; Beaver Valley (724) 624-9901; North Fayette (724) 986-8619 (AAAHC)",
+      "phone": "Bethel Park (412) 854-7910; Monroeville (412) 544-0914; Allegheny Clinic (412) 980-1620; Waterfront (412) 325-2174; Edgeworth (412) 741-1170; Beaver Valley (724) 624-9901",
       "website": "ahn.org; waterfrontsurgerycenter.com; surgerycenteredgeworthcommons.com",
       "contact": "AHN / Highmark Health system supply chain",
       "email": "Not public – corporate",
-      "notes": "NEW CHAIN for chains.md. Heritage Valley Health System joined AHN on July 1, 2026, so Edgeworth Commons and Beaver Valley ASC (Heritage Valley sites) are now AHN – verify their ownership share. Waterfront link to AHN from AHN location page (same address) – verify. AAAHC lists Bethel Park, Monroeville, Wexford, Westmoreland Endoscopy, North Fayette, Waterfront and Edgeworth Commons as accredited.",
+      "notes": "NEW CHAIN for chains.md. Heritage Valley Health System joined AHN on July 1, 2026, so Edgeworth Commons and Beaver Valley ASC (Heritage Valley sites) are now AHN – verify their ownership share. Waterfront link to AHN from AHN location page (same address) – verify. PA DOH survey lists show all of these as licensed ASFs (2024–2026), plus a \"Heritage Valley Surgery Center\" (Beaver Co., surveyed Jun–Aug 2026 – address not captured; verify, likely now AHN). North Fayette phone removed (came from AAAHC only). [AAAHC detail removed 2026-12-11: AAAHC site terms allow personal, non-commercial use only.]",
       "chain": "Allegheny Health Network (Highmark Health)",
       "status": "Not contacted",
       "sources": [
@@ -513,39 +478,42 @@
         "heritagevalley.org/locations (Edgeworth Commons, Beaver Valley ASC)",
         "cbsnews.com/pittsburgh/news/heritage-valley-allegheny-health-network",
         "npiregistry.cms.hhs.gov (NPI 1699401802)",
-        "aaahc.org/find-accredited-organizations (PA search, checked 2026-12-11)"
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; AHN North Fayette, AHN Endoscopy Westmoreland, AHN Monroeville, Bethel Park, Wexford, Waterfront, Edgeworth Commons, Beaver Valley ASC, Heritage Valley Surgery Center; checked 2026-12-11)"
       ]
     },
     {
       "tier": "C",
-      "facility": "UPMC East Side Surgery Center",
-      "type": "Health-system-owned ASC (Medicare-certified)",
+      "facility": "UPMC ASCs – East Side Surgery Center, Digestive Health & Endoscopy Center and other licensed UPMC ASFs",
+      "type": "Health-system-owned ASCs (East Side Medicare-certified)",
       "specialties": "Multi-specialty",
-      "address": "5800 Centre Ave, Pittsburgh, PA 15206",
-      "phone": "(412) 924-0054 (NPI); alt. (412) 661-5500 (Centre Avenue Group LLC, same address)",
+      "address": "UPMC East Side Surgery Center, 5800 Centre Ave, Pittsburgh, PA 15206; UPMC Digestive Health and Endoscopy Center, 1000 Integrity Dr, Suite 110, Pittsburgh, PA 15235; also licensed ASFs per PA DOH (addresses not captured – verify): UPMC South Surgery Center, UPMC West Mifflin Surgery Center (Clairton Blvd, West Mifflin), UPMC St. Margaret Harmar Outpatient Center, UPMC Children's Hospital of Pittsburgh North, UPMC Center for Reproductive Endocrinology",
+      "phone": "East Side (412) 924-0054 (NPI), alt. (412) 661-5500 (Centre Avenue Group LLC); Digestive Health & Endoscopy (412) 342-0036 (UPMC page) / (412) 621-7777 (NPI)",
       "website": "upmc.com",
       "contact": "UPMC system supply chain; Ronald Deems – CFO (NPI authorized official)",
       "email": "Not public – corporate",
-      "notes": "NEW CHAIN for chains.md (UPMC). UPMC also runs many hospital-based outpatient surgery sites in the area (left out as HOPDs). Centre Avenue Group LLC (NPI 1659408300, CEO Christopher Kolic) shares the CMS CCN – likely the operating entity; verify.",
+      "notes": "Chain: UPMC (NEW CHAIN for chains.md). Digestive Health and Endoscopy Center, Inc. (NPI 1720069750), formerly listed here as an independent tier B, is a UPMC center: UPMC lists it under Gastroenterology Associates–UPMC (UPMC Presbyterian Shadyside), and PA DOH lists it as \"UPMC Digestive Health and Endoscopy Center\" – merged into this row. Centre Avenue Group LLC (NPI 1659408300) shares the East Side CCN – likely the operating entity. UPMC hospital outpatient departments left out.",
       "chain": "UPMC",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1376376681)",
         "npiregistry.cms.hhs.gov (NPI 1659408300)",
-        "data.cms.gov ASC Quality Measures – Facility (CCN 39C0001248)"
+        "data.cms.gov ASC Quality Measures – Facility (CCN 39C0001248)",
+        "npiregistry.cms.hhs.gov (NPI 1720069750)",
+        "upmc.com/locations/community/digestive-health-endoscopy-center",
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; UPMC East Side, UPMC Digestive Health and Endoscopy, UPMC South, UPMC West Mifflin, UPMC St Margaret Harmar, UPMC Children's North, UPMC CRE; checked 2026-12-11)"
       ]
     },
     {
       "tier": "C",
       "facility": "The Surgery Center at Benbrook (Butler Ambulatory Surgery Center)",
-      "type": "Hospital–physician joint-venture ASC (6 ORs, Medicare-certified, AAAHC)",
+      "type": "Hospital–physician joint-venture ASC (6 ORs, Medicare-certified)",
       "specialties": "ENT, GI, ophthalmology, orthopedics, pain, plastics, podiatry, urology",
       "address": "102 Technology Dr, Suite 130, Butler, PA 16001",
       "phone": "(724) 431-0740",
-      "website": "butlersurgerycenter.com (per AAAHC); independence.health",
+      "website": "independence.health; butlerhealthsystem.org/locations/the-surgery-center-at-benbrook",
       "contact": "Administrator (not public); Alex Byers – Executive Director (NPI, 2008 – may be dated)",
       "email": "Not public – call",
-      "notes": "NEW CHAIN for chains.md: Independence Health System (Butler Memorial) + local physicians JV. One MapQuest listing marks the old name CLOSED while others show it operating – AAAHC still lists it as accredited (Dec 2026), so it is probably open; verify. Could be tier B if physicians hold the majority.",
+      "notes": "Chain: Independence Health System (NEW CHAIN for chains.md). Independence Health describes it as a partnership of Butler-area physicians and Independence Health System. Operating: PA DOH survey lists show it surveyed as a licensed ASF through Mar 2026 (the MapQuest \"closed\" flag is for the old name). Kept tier C because the system is a named owner; move to tier B if physicians hold the majority (not public).",
       "chain": "Independence Health System",
       "status": "Not contacted",
       "sources": [
@@ -553,26 +521,46 @@
         "data.cms.gov ASC Quality Measures – Facility (CCN 39C0001210)",
         "independence.health (The Surgery Center at Benbrook)",
         "beckersasc.com (AAAHC-accredited center to know: The Surgery Center at Benbrook)",
-        "aaahc.org/find-accredited-organizations (PA search, checked 2026-12-11)"
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; Surgery Center at Benbrook; checked 2026-12-11)",
+        "butlerhealthsystem.org/locations/the-surgery-center-at-benbrook"
       ]
     },
     {
       "tier": "B",
       "facility": "Four Seasons Endoscopy Center, Inc.",
-      "type": "GI / endoscopy ASC (Medicare-certified, AAAHC)",
+      "type": "GI / endoscopy ASC (Medicare-certified)",
       "specialties": "Gastroenterology, endoscopy",
       "address": "100 Knowlson Ave, Beaver Falls, PA 15010",
       "phone": "(724) 891-2100 (NPI)",
-      "website": "vgafourseasons.com (per AAAHC)",
+      "website": "Not confirmed",
       "contact": "Dr. Sean Connelly, DO – Medical Director (NPI)",
       "email": "Not public – call the office",
-      "notes": "Beaver County. The website name suggests it belongs to a local GI group (Valley Gastroenterology Associates?) – verify owner. NPI record updated 2016.",
+      "notes": "Beaver County. Owning GI group not confirmed – verify. NPI record updated 2016. [AAAHC detail removed 2026-12-11: AAAHC site terms allow personal, non-commercial use only.]",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1932153459)",
         "data.cms.gov ASC Quality Measures – Facility (CCN 39C0001103)",
-        "aaahc.org/find-accredited-organizations (PA search, checked 2026-12-11)"
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; licensed ASF: Four Seasons Endoscopy Center (Apr 2024–Apr 2026); checked 2026-12-11)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "The Surgery Center at Cranberry (SCAC, LLC)",
+      "type": "ASC – physician-owned (NPI lists an owner/physician as official)",
+      "specialties": "Not confirmed – the owner, Dr. William Christie, appears to be an ophthalmologist (verify); likely eye-focused",
+      "address": "105 Brandt Dr, Suite 101, Cranberry Township, PA 16066",
+      "phone": "(724) 772-1766 (NPI)",
+      "website": "Not confirmed",
+      "contact": "Dr. William Christie – Owner/Physician (NPI authorized official)",
+      "email": "Not public – call the office",
+      "notes": "Butler County. Licensed ASF per PA DOH survey lists (surveyed Oct 2024–Nov 2026). Not in the CMS ASC quality file checked earlier – Medicare certification unconfirmed. If it is eye-only it is a weak device fit (like Associates Surgery Centers).",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1902876212 – SCAC LLC, other name Surgery Center at Cranberry)",
+        "PA DOH DAAC \"Surveys Posted\" monthly lists (apps.health.pa.gov/surveyspostedDAAC; licensed ASF: Surgery Center at Cranberry (Oct 2024–Nov 2026); checked 2026-12-11)",
+        "doctor.webmd.com (Surgery Center at Cranberry)"
       ]
     }
   ]
