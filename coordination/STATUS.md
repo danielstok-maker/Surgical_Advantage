@@ -59,3 +59,10 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 | FL | Gainesville/Ocala | 36 (A 15, B 13, C 8), list only | [gainesville_ocala_gpo_prospects.xlsx](../states/FL/gainesville-ocala/gainesville_ocala_gpo_prospects.xlsx) | [gainesville_ocala_gpo_outreach.md](../states/FL/gainesville-ocala/gainesville_ocala_gpo_outreach.md) |
 | FL | Tallahassee | 13 (A 3, B 4, C 6), list only | [tallahassee_gpo_prospects.xlsx](../states/FL/tallahassee/tallahassee_gpo_prospects.xlsx) | [tallahassee_gpo_outreach.md](../states/FL/tallahassee/tallahassee_gpo_outreach.md) |
 | FL | Pensacola | 23 (A 9, B 8, C 6), list only | [pensacola_gpo_prospects.xlsx](../states/FL/pensacola/pensacola_gpo_prospects.xlsx) | [pensacola_gpo_outreach.md](../states/FL/pensacola/pensacola_gpo_outreach.md) |
+
+## Open work (slow mode: one at a time, started by the main chat)
+
+1. **Websites backfill** (required field since 2026-12-11): NY Bronx 14, Buffalo 18, Rochester 7, Syracuse 14, Brooklyn xlsx; CT Fairfield 32, Hartford 15, Litchfield 2, Middlesex 4; PA Philadelphia 16, Lehigh Valley 2, Varis Vein check (Venango/Mercer). Until done, `build_area_files.py` refuses those areas.
+2. **FL Charlotte County**: unreviewed draft (18 rows) on `claude/state-fl`, no websites yet. Review, fill websites, merge.
+3. **FL Panama City / Bay County**: not started; 3 Bay rows still sit in Pensacola.
+4. **CRM chat** (`claude/crm`): building; suggests a `facility_id` field (CRM's SI-xxxxx IDs) in prospects.json and a review of 83 possible duplicates, 24 chain-tier conflicts and 61 unmapped chain names.

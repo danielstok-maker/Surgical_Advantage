@@ -14,8 +14,8 @@ Surgical Advantage recruits outpatient surgical and vascular providers (office-b
 Rules for who touches what:
 - A state chat edits only its own `states/<ST>/` folder. It reports to the main chat through `states/<ST>/STATE.md` (the "Handoff to main" section), not by editing `coordination/`.
 - Only the main chat edits `coordination/`, `playbook/`, `CLAUDE.md` and `.claude/`, and only it creates a new state folder.
-- **Continuous mode (since 2026-12-11):** a state chat keeps going through all its areas without waiting for the user: finish an area, commit, push its `claude/state-<st>` branch, tell the main chat, start the next.
-- Helpers are optional. Launch one per area, and only when that area is next. Run up to 3 at once in a state chat; more burns tokens for little gain.
+- **Slow mode (since 2026-12-11, replaces continuous mode):** to keep usage down, only one chat works at a time, with at most one helper, and the main chat starts each job. Finished chats are archived; reopen one (or start a fresh one from `main`) when it has work. Open work waits in `coordination/STATUS.md` under "Open work".
+- Helpers are optional: one at a time, only when an area is next.
 
 Copy-paste openers for each chat are in `coordination/chat-starters.md`.
 
