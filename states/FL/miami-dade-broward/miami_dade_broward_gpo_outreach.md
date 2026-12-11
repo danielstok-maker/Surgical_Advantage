@@ -52,7 +52,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Contact:** Practice administrator (not public). Physicians named in public sources: Dr. Robert E. Beasley, MD (IR, Medical Director of Research); Dr. Warren Swee, MD, MPH and Dr. Timothy Yates (Broward); Dr. Hilario Martinez and Dr. Peter N. Swischuk listed under Palm Vascular Centers of Broward LLC
 - **Email:** Not public – use palmvascular.com contact form / call office
 - **Specialties:** PAD angioplasty, stenting, atherectomy; limb salvage; vein ablation (Miami Beach site also listed as Miami Beach Vein Institute)
-- **Chain:** Palm Vascular Centers (independent regional group)
+- **Chain:** Palm Vascular Centers
 - **Notes:** Verified 2026-12-11: NPI entities Palm Vascular Center of Coral Gables (AO Eric Rogers), of South Miami (AO Vinod Chainani, Ste 704B) and of Broward (3109 Stirling Rd). Palm Beach County sites: 2580 Metrocentre Blvd, WPB and 4800 Linton Blvd E-301, Delray. Began as a single PAD facility in Miami Beach in 2010; now several OBLs in Miami-Dade and Broward plus Palm Beach County sites (Delray etc. – those belong to the future Palm Beach area; don't pitch twice). Independent physician group, not a national chain – one agreement could cover all sites. Separate LLCs per site (Palm Vascular Center of Coral Gables, of South Miami, of Broward). Phones conflict – verify.
 - **Sources:** doctor.webmd.com/practice/palm-vascular-centers-f7a3c1f2-fc2b-e511-a966-001f29e3eb44; doctor.webmd.com/practice/miami-beach-vein-institute-1215a9fd-7f00-e311-a62b-001f29e3eb44-overview; npifinder.com/1164181533/palm-vascular-center-of-coral-gables; npifinder.com/1093499766/palm-vascular-center-of-south-miami-llc; doctor.webmd.com/practice/palm-vascular-center-broward-5adf99cc-b778-4009-a03c-48004ffaff80; hmpgloballearningnetwork.com/site/vdm/spotlight-interview/palm-vascular-centers (2022 OBL spotlight, via search snippet); hmpglobalevents.com/faculty/ISET/1396 (Dr. Beasley); superpages.com/miami-beach-fl/bpp/miami-beach-vein-institute-478408648; npiregistry.cms.hhs.gov (NPI 1164181533); npiregistry.cms.hhs.gov (NPI 1093499766); npiregistry.cms.hhs.gov (NPI 1588098669)
 
@@ -63,11 +63,11 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1501 S Miami Ave, Suite 100, Miami, FL 33129 (Brickell)
 - **Phone:** (305) 854-1555 (alt. (866) 443-4580; a UHealth page lists (305) 243-0783 for Dr. Almeida – likely university line)
-- **Website:** Not confirmed (no official site found)
+- **Website:** miamivein.com
 - **Contact:** Dr. Jose I. Almeida, MD, FACS, RVT – Founder, Vascular Surgeon
 - **Email:** Not public – call office
 - **Specialties:** Endovenous radiofrequency and laser ablation, ambulatory phlebectomy (verify), sclerotherapy, venous disease/DVT care
-- **Notes:** Verified 2026-12-11: NPI confirms 1501 S Miami Ave, (305) 854-1555, AO Dr. Jose Almeida (record last updated 2010). Founder is a nationally known venous surgeon running endovascular venous surgery in a private office setting. Also holds a University of Miami affiliation – confirm the practice is still independent. Phones conflict – verify.
+- **Notes:** Verified 2026-12-11: NPI confirms 1501 S Miami Ave, (305) 854-1555, AO Dr. Jose Almeida (record last updated 2010). Founder is a nationally known venous surgeon running endovascular venous surgery in a private office setting. Also holds a University of Miami affiliation – confirm the practice is still independent. Phones conflict – verify. Official site confirmed (Dr. Jose Almeida, 1501 S Miami Ave); also runs a Jacksonville branch (jax.miamivein.com); Sunbiz shows the 2002 LLC inactive – verify entity.
 - **Sources:** doctor.webmd.com/practice/miami-vein-center-llc-67e4afc7-4703-e211-a42b-001f29e3eb44; doximity.com/pub/jose-almeida-md; veindirectory.org/doctor/miami-vein-center-677; healthgrades.com/group-directory/fl-florida/miami/miami-vein-center-ujddypb400; doctors.umiamihealth.org/provider/jose-i-almeida/4858777; npiregistry.cms.hhs.gov (NPI 1386947265)
 
 ---
@@ -77,11 +77,11 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 9175 SW 87th Ave, Building C, Miami, FL 33176 (Dr. Oscar Sosa NPI, updated 2025); practice NPI still lists 7867 N Kendall Dr, Suite 130, Miami, FL 33156 (updated 2022)
 - **Phone:** (305) 598-1555 (NPI, both addresses)
-- **Website:** Not confirmed
+- **Website:** visfl.com
 - **Contact:** Dr. Oscar Sosa, MD – Vascular & Interventional Radiologist, Medical Director (per patient-review/directory text)
 - **Email:** Not public – call office
 - **Specialties:** PAD (angioplasty/stenting), varicose veins, other vascular & interventional radiology procedures
-- **Notes:** Verified 2026-12-11: phone (305) 598-1555 confirmed by NPI for both addresses; practice entity Vascular and Interventional Specialists, LLC (AO Peter Clayton). Newer NPI points to 9175 SW 87th Ave. Independent IR practice since 2005 per directory text; described as office-based. Two addresses in directories – confirm current site and phone before outreach.
+- **Notes:** Verified 2026-12-11: phone (305) 598-1555 confirmed by NPI for both addresses; practice entity Vascular and Interventional Specialists, LLC (AO Peter Clayton). Newer NPI points to 9175 SW 87th Ave. Independent IR practice since 2005 per directory text; described as office-based. Two addresses in directories – confirm current site and phone before outreach. Official site confirmed; lists 9175 SW 87th Ave, Bldg C, Miami 33176 and appointments line 305-230-4664.
 - **Sources:** mapquest.com/us/florida/vascular-interventional-specialists-431671801; tebra.com/care/practice/vascular-interventional-specialists-648858; tebra.com/care/provider/oscar-sosa-md-1972567733; yellowpages.com/miami-fl/mip/vascular-and-interventional-specialists-of-florida-496630189; naicslist.com/company-profile/vascular-and-interventional-specialists-llc-kendall-fl-33156; npiregistry.cms.hhs.gov (NPI 1942956669); npiregistry.cms.hhs.gov (NPI 1972567733)
 
 ---
@@ -91,11 +91,11 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 7480 Bird Rd, Suite 560, Miami, FL 33155 (second office listed: 4160 W 16th Ave, Hialeah, FL)
 - **Phone:** (305) 450-1239 (NPI practice line); Hialeah listing (305) 707-5688
-- **Website:** Not confirmed
+- **Website:** advancedvcv.com
 - **Contact:** Dr. Enrique Hernandez, MD – physician-owner
 - **Email:** Not public – call office
 - **Specialties:** Peripheral artery disease, varicose veins, cardiology
-- **Notes:** Verified 2026-12-11: NPI confirms 7480 Bird Rd Ste 560, (305) 450-1239, AO Dr. Enrique Hernandez. Advanced Vascular Cardiac & Veins PLLC (NPI 1164060497). Two offices (Bird Rd and Hialeah). Confirm whether procedures are done in-office (OBL) vs. hospital.
+- **Notes:** Verified 2026-12-11: NPI confirms 7480 Bird Rd Ste 560, (305) 450-1239, AO Dr. Enrique Hernandez. Advanced Vascular Cardiac & Veins PLLC (NPI 1164060497). Two offices (Bird Rd and Hialeah). Confirm whether procedures are done in-office (OBL) vs. hospital. Official site confirmed; lists Miami (Bird Rd), Miami Lakes and Doral offices; appointments 305-707-5688.
 - **Sources:** npino.org/npi/advanced-vascular-cardiac-veins-pllc-1164060497.html; npifinder.com/1164060497/advanced-vascular-cardiac-veins-pllc; mapquest.com/us/florida/advanced-vascular-cardiac-veins-enrique-hernandez-md-425414393; superpages.com/hialeah-fl/bpp/advanced-vascular-cardiac-veins-enrique-hernandez-m-d-574906893; medifind.com/doctors/enrique-hernandez/7829780; npiregistry.cms.hhs.gov (NPI 1164060497)
 
 ---
@@ -109,8 +109,8 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Contact:** Practice administrator (not public). Physicians named: Dr. Jaime Ghitelman (does procedures at the group's OBL), Dr. Diego Celli, MD, FACC, RPVI; ASC: Dr. Dan Blumenthal – 100% owner (AHCA); Jerry Patterson – ASC Administrator (AHCA)
 - **Email:** Not public – use mycardiologist.com contact form / call (305) 666-4633
 - **Specialties:** Peripheral angiography & intervention, peripheral vascular intervention, cardiac catheterization
-- **Chain:** CMA MSO, LLC (ASC management company since 8/2024, per AHCA)
-- **Notes:** Verified 2026-12-11: AHCA lists the ASC as 100% owned by Dr. Dan Blumenthal, managed by CMA MSO, LLC since 8/7/2024 – check whether CMA MSO is a PE-backed platform before pitching. Independent cardiology group: ~9 offices + cardiac immediate-care clinic; acquired South Miami Heart Specialists. Opened a cardiology-only ambulatory care center in Miami Lakes (Becker's). One agreement could cover OBL + ASC.
+- **Chain:** CMA MSO
+- **Notes:** Verified 2026-12-11: AHCA lists the ASC as 100% owned by Dr. Dan Blumenthal, managed by CMA MSO, LLC since 8/7/2024 – check whether CMA MSO is a PE-backed platform before pitching. Independent cardiology group: ~9 offices + cardiac immediate-care clinic; acquired South Miami Heart Specialists. Opened a cardiology-only ambulatory care center in Miami Lakes (Becker's). One agreement could cover OBL + ASC. CMA MSO, LLC is the ASC management company since 8/2024 (AHCA).
 - **Sources:** mycardiologist.com/staff/dr-jaime-ghitelman/; mycardiologist.com/south-miami-medical-arts/; mycardiologist.com/south-miami-medical-square/; mycardiologist.com/miami-lakes/; mycardiologist.com/?p=3633 (services); beckersasc.com/cardiology/florida-cardiology-only-asc-launches-amid-outpatient-shift/; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=520543
 
 ---
@@ -134,11 +134,11 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 15600 NW 67th Ave, Suite 101, Miami Lakes, FL 33014 (Plantation office also listed – address not confirmed)
 - **Phone:** (786) 534-2555 (Vitals); alt. (954) 805-3764 (NPI)
-- **Website:** Not confirmed
+- **Website:** flinterventional.com
 - **Contact:** Practice administrator (not public). Physicians listed: Dr. Shaun L. Samuels, Dr. Curtis L. Anderson, Dr. Nicholas J. Hendricks, Dr. Vinayak Thakur and others (8 listed on WebMD) (NPI authorized official: Curtis Anderson)
 - **Email:** Not public – call office
 - **Specialties:** Angioplasty and stenting, minimally invasive image-guided IR procedures, women's health (UFE not confirmed)
-- **Notes:** Verified 2026-12-11: NPI record (AO Curtis Anderson) last updated 2016 – practice may be inactive; STATUS UNCERTAIN. Florida Endovascular and Interventional LLC (NPI 1801243209). WebMD shows 'not accepting new patients / Medicare not accepted' – may be a hospital-contracted IR group with limited office work; verify that it runs its own procedure suite before pitching.
+- **Notes:** Verified 2026-12-11: NPI record (AO Curtis Anderson) last updated 2016 – practice may be inactive; STATUS UNCERTAIN. Florida Endovascular and Interventional LLC (NPI 1801243209). WebMD shows 'not accepting new patients / Medicare not accepted' – may be a hospital-contracted IR group with limited office work; verify that it runs its own procedure suite before pitching. Official site confirmed; locations page lists Miami Lakes and Plantation offices (786-534-2555), so practice appears active.
 - **Sources:** doctor.webmd.com/practice/florida-endovascular-and-interventional-f99859e5-9351-48c4-a404-00a786aef0cf; vitals.com/practice/florida-endovascular-and-interventional-f99859e5-9351-48c4-a404-00a786aef0cf; npifinder.com/1801243209/florida-endovascular-and-interventional-llc; cortico.health/clinics/miami-lakes-fl/curtis-l-anderson-74852/
 
 ---
@@ -190,11 +190,11 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Tier:** B – Independent ASC
 - **Address:** 2140 W 68th St, Suite 300, Hialeah, FL 33016
 - **Phone:** (305) 822-4107 (AHCA + NPI); alt. (305) 330-1974 (AHCA mailing line)
-- **Website:** Not confirmed
+- **Website:** surgerycenterofmiami.com
 - **Contact:** Yariela Castro – Administrator (AHCA); owners Drs. Francisco Maderal, Jeff L. Gonzalez, Joel Kertznus-Schwarz, Jorge Castaneda, Jose Martinez, Victor Padilla (16% each, AHCA)
 - **Email:** Not public – call center
 - **Specialties:** Endoscopic and surgical GI procedures
-- **Notes:** Verified 2026-12-11: AHCA lic. 1573 LICENSED to 5/21/2028, AAAHC per AHCA licence; six physicians own 16% each; mailing address 21 SW 57th Ave, Miami 33144. Shares administrator with The Palmetto Surgery Center (DMA) – pitch together. Same building (and same phone as DMA's Hialeah office) as The Palmetto Surgery Center – may be related to Digestive Medicine Associates; confirm before pitching separately. Ownership not public.
+- **Notes:** Verified 2026-12-11: AHCA lic. 1573 LICENSED to 5/21/2028, AAAHC per AHCA licence; six physicians own 16% each; mailing address 21 SW 57th Ave, Miami 33144. Shares administrator with The Palmetto Surgery Center (DMA) – pitch together. Same building (and same phone as DMA's Hialeah office) as The Palmetto Surgery Center – may be related to Digestive Medicine Associates; confirm before pitching separately. Ownership not public. Website per AHCA profile (not seen in search).
 - **Sources:** cortico.health/clinics/hialeah-fl/surgery-center-of-miami-72654/; stedi.com/site/npi-registry/npis/1669971495; incerto.ai/ascs/surgery-center-of-miami-llc-1669971495; doctor.webmd.com/practice/digestive-medicine-associates-49c430c8-4703-e211-a42b-001f29e3eb44-overview; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=414213
 
 ---
@@ -204,11 +204,11 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Tier:** B – Independent ASC
 - **Address:** 6660 SW 117th Ave, Miami, FL 33183
 - **Phone:** (305) 661-8588 (NPI; fax (305) 661-4963); alt. (786) 475-3856 (WebMD)
-- **Website:** Not confirmed
+- **Website:** centerforeyesurgery.org
 - **Contact:** Barbara Cabrera – Administrator (AHCA); Dr. Zachary Segal – 95% owner (AHCA)
 - **Email:** Not public – call center
 - **Specialties:** Cataract / IOL surgery and other ophthalmic procedures
-- **Notes:** Verified 2026-12-11: AHCA lic. 1412 LICENSED to 9/4/2028, AAAHC per AHCA licence; Dr. Zachary Segal 95%, Sanjay Smith 5% – independent. Owner not public (12 physicians listed on WebMD). Check Sunbiz/NPI authorized official before outreach.
+- **Notes:** Verified 2026-12-11: AHCA lic. 1412 LICENSED to 9/4/2028, AAAHC per AHCA licence; Dr. Zachary Segal 95%, Sanjay Smith 5% – independent. Owner not public (12 physicians listed on WebMD). Check Sunbiz/NPI authorized official before outreach. Website per AHCA profile (not seen in search).
 - **Sources:** carelistings.com/surgical-centers/miami-fl/center-for-eye-surgery/619b15d04ddd7966636bfdde; npifinder.com/1134677990/center-for-eye-surgery-llc; doctor.webmd.com/practice/center-for-eye-surgery-b7a6e8b5-8cbd-45b9-bd08-2b2fd6d2d565; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=387255
 
 ---
@@ -218,12 +218,12 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Tier:** B – Independent ASC
 - **Address:** 2550 S Douglas Rd, Suite 100, Coral Gables, FL 33134; and 1097 S Le Jeune Rd, 2nd Floor, Coral Gables, FL 33134 (owner office 7600 Corporate Center Dr, Miami 33126)
 - **Phone:** Douglas Laser (786) 924-1745 (AHCA); Surgery Center of Coral Gables (305) 461-1300 (AHCA + NPI); Aran Eye office (305) 815-3556 (AHCA)
-- **Website:** Not confirmed
+- **Website:** www.araneye.com/surgery-centers
 - **Contact:** Lucelia Plaza – Administrator of both ASCs (AHCA); Dr. Alberto Aran – board member (AHCA)
 - **Email:** Not public – call center
 - **Specialties:** Ophthalmic surgery (cataract, refractive)
-- **Chain:** Aran Eye Holdings LLC (owner of both ASCs)
-- **Notes:** Verified 2026-12-11: AHCA shows both ASCs (lic. 867 Douglas Laser, lic. 836 Surgery Center of Coral Gables, both LICENSED, AAAHC per AHCA licence) are 100% owned by Aran Eye Holdings LLC with the same administrator – one pitch covers both. Merged the two former rows. Earlier sources tied Douglas Laser to Beraja; AHCA now names Aran Eye. Board members include Collin LeMaistre and Lee Scott Stern (check whether Aran Eye has an outside investor).
+- **Chain:** Aran Eye Holdings
+- **Notes:** Verified 2026-12-11: AHCA shows both ASCs (lic. 867 Douglas Laser, lic. 836 Surgery Center of Coral Gables, both LICENSED, AAAHC per AHCA licence) are 100% owned by Aran Eye Holdings LLC with the same administrator – one pitch covers both. Merged the two former rows. Earlier sources tied Douglas Laser to Beraja; AHCA now names Aran Eye. Board members include Collin LeMaistre and Lee Scott Stern (check whether Aran Eye has an outside investor). Aran Eye Holdings LLC owns both ASCs. Aran Eye surgery-centers page covers both ASCs; Douglas Laser also has douglaslaserandsurgerycenter.com (AHCA).
 - **Sources:** doctor.webmd.com/practice/beraja-clinics-laser-and-surgery-center-53b9d02d-c9ae-4abd-a643-9bfe55685740; vitals.com/practice/beraja-clinics-laser-and-surgery-center-53b9d02d-c9ae-4abd-a643-9bfe55685740; stedi.com/site/npi-registry/npis/1386654630; doximity.com/pub/victor-beraja-md; yellowpages.com/coral-gables-fl/mip/beraja-medical-institute-479350737; npiscan.com/npi/1487627642; npino.org/npi/surgery-center-of-coral-gables-llc-1487627642.html; cortico.health/clinics/coral-gables-fl/surgery-center-of-coral-gables-72355/; doctor.webmd.com/practice/surgery-center-of-coral-gables-1f552d0f-241f-4b4c-bd1a-ab069f041f3a; npifinder.com/1588669204/surgery-center-of-coral-gables-llc; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5582; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5517
 
 ---
@@ -233,12 +233,12 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Tier:** B – Independent ASC
 - **Address:** 2122 W Cypress Creek Rd, Suite 120, Fort Lauderdale, FL 33309
 - **Phone:** (954) 900-3382 (AHCA)
-- **Website:** Not confirmed
+- **Website:** ccosc.net
 - **Contact:** Liliana R. Lehmann – Administrator (AHCA)
 - **Email:** Not public – call center
 - **Specialties:** Orthopedic/hand, ENT, general surgery, ophthalmology, pain management, podiatry, neurosurgery
-- **Chain:** Axis Health Care Partners LLC (management company; also manages Hallandale Outpatient SC and Surgery Center of Weston)
-- **Notes:** Verified 2026-12-11: AHCA lic. 1414 LICENSED to 9/25/2028, AAAHC per AHCA licence (not closed). Owners: Lehmann family (LJL Member Holdings 40%, Liliana R. Lehmann) and physicians via a holding company; Axis Health Care Partners LLC manages (since 2/2018) and holds 15%.
+- **Chain:** Axis Health Care Partners
+- **Notes:** Verified 2026-12-11: AHCA lic. 1414 LICENSED to 9/25/2028, AAAHC per AHCA licence (not closed). Owners: Lehmann family (LJL Member Holdings 40%, Liliana R. Lehmann) and physicians via a holding company; Axis Health Care Partners LLC manages (since 2/2018) and holds 15%. Axis Health Care Partners LLC is the management company (also manages Hallandale Outpatient SC and Surgery Center of Weston). Official site confirmed (2122 W Cypress Creek Rd Ste 120).
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=372597; stedi.com/site/npi-registry/npis/1679086078; carelistings.com/surgical-centers/fort-lauderdale-fl/cypress-creek-outpatient-surgical-center/619b15d04ddd7966636bfddb; incerto.ai/ascs/cypress-creek-outpatient-surgical-center-1679086078; turquoise.health/care/providers/28729/
 
 ---
@@ -248,12 +248,12 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Tier:** B – Independent ASC
 - **Address:** 306 E Hallandale Beach Blvd, Hallandale Beach, FL 33009
 - **Phone:** (954) 458-1689
-- **Website:** Not confirmed
+- **Website:** hbosc.com
 - **Contact:** Maday L. Ramos – Administrator (AHCA)
 - **Email:** Not public – call center
 - **Specialties:** Multispecialty incl. ophthalmic (cataract) cases
-- **Chain:** Axis Health Care Partners LLC (management company)
-- **Notes:** Verified 2026-12-11: AHCA lic. 1256 LICENSED to 12/2/2028, AAAHC per AHCA licence. Owners: Hallandale Surgical Group LLCs (physicians) and LJL Member Holdings (Lehmann, 40%); managed by Axis Health Care Partners since 3/2017 – same group as Cypress Creek; pitch together.
+- **Chain:** Axis Health Care Partners
+- **Notes:** Verified 2026-12-11: AHCA lic. 1256 LICENSED to 12/2/2028, AAAHC per AHCA licence. Owners: Hallandale Surgical Group LLCs (physicians) and LJL Member Holdings (Lehmann, 40%); managed by Axis Health Care Partners since 3/2017 – same group as Cypress Creek; pitch together. Axis Health Care Partners LLC is the management company. Official site confirmed; names Axis Healthcare Partners as managing partner (ophthalmology).
 - **Sources:** quality.dev.healthfinder.fl.gov/Facility-Provider/Profile/?LID=165491; npichecker.com/npi/1659443042/hallandale-outpatient-surgical-center-ltd; doctor.webmd.com/practice/hallandale-outpatient-surgical-center-08ec58c7-4703-e211-a42b-001f29e3eb44; carelistings.com/surgical-centers/hallandale-fl/hallandale-outpatient-surgical-center/5ace87ff93efd2372f97a6e2; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=165491
 
 ---
@@ -263,11 +263,11 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Tier:** B – Independent ASC
 - **Address:** 5 W Sample Rd, Pompano Beach (Deerfield Beach per NPI), FL 33064
 - **Phone:** (954) 782-1700 (fax (954) 782-3432)
-- **Website:** Not confirmed
+- **Website:** randeye.com
 - **Contact:** Deborah G. Rand – Administrator (AHCA); Dr. William J. Rand – owner (AHCA)
 - **Email:** Not public – call center
 - **Specialties:** Cataract and ophthalmic surgery
-- **Notes:** Verified 2026-12-11: AHCA lic. 794 LICENSED to 9/28/2027, Joint Commission; owner William J. Rand – independent. Rand Surgical Pavillion Corp (NPI 1578515995); shares address/phone with Rand Eye Institute – likely physician-owned, verify.
+- **Notes:** Verified 2026-12-11: AHCA lic. 794 LICENSED to 9/28/2027, Joint Commission; owner William J. Rand – independent. Rand Surgical Pavillion Corp (NPI 1578515995); shares address/phone with Rand Eye Institute – likely physician-owned, verify. Rand Eye Institute site, listed as the ASC website on its AHCA profile.
 - **Sources:** carelistings.com/surgical-centers/pompano-beach-fl/rand-surgical-pavillion/5ace87fe93efd2372f97a519; npifinder.com/1578515995/rand-surgical-pavillion-corp; cortico.health/clinics/pompano-beach-fl/rand-surgical-pavilion-68841/; doximity.com/pub/william-rand-md-34d238d0; superpages.com/pompano-beach-fl/bpp/rand-eye-institute-10296452; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5318
 
 ---
@@ -277,12 +277,12 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Tier:** B – Independent ASC
 - **Address:** 150 SW 12th Ave, Suite 450, Pompano Beach, FL 33069 (owner mailing: 7171 N University Dr, Tamarac)
 - **Phone:** (954) 708-1184 (AHCA)
-- **Website:** Not confirmed
+- **Website:** soflosameday.com
 - **Contact:** Jessica Schlembach – Administrator (AHCA)
 - **Email:** Not public – call center
 - **Specialties:** Spine / pain (per owner name – verify)
-- **Chain:** VBC Spine OpCo, LLC (100% owner, per AHCA)
-- **Notes:** Verified 2026-12-11: AHCA lic. 1015 LICENSED to 11/30/2028, AAAHC per AHCA licence; 100% owned by VBC Spine OpCo, LLC – if that is a corporate spine platform, move to tier C. Opened per Becker's (date shown only as 'April 17', year not confirmed). Ownership not stated.
+- **Chain:** VBC Spine OpCo, LLC
+- **Notes:** Verified 2026-12-11: AHCA lic. 1015 LICENSED to 11/30/2028, AAAHC per AHCA licence; 100% owned by VBC Spine OpCo, LLC – if that is a corporate spine platform, move to tier C. Opened per Becker's (date shown only as 'April 17', year not confirmed). Ownership not stated. VBC Spine OpCo, LLC is the 100% owner (AHCA). Website per AHCA profile (not seen in search).
 - **Sources:** beckersasc.com/new-asc-development/multispecialty-asc-opens-in-florida/; npifinder.com/1831807288/south-florida-same-day-surgery-center; npino.org/npi/south-florida-same-day-surgery-center-1831807288.html; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5527
 
 ---
@@ -292,12 +292,12 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 9035 Sunset Dr (SW 72nd St), Suite 200, Miami, FL 33173
 - **Phone:** (786) 615-6210
-- **Website:** Not confirmed
+- **Website:** miamisurgsuites.com
 - **Contact:** Maria Isabel Fuego – Administrator (AHCA)
 - **Email:** Not public – call center
 - **Specialties:** Orthopedics, pain, podiatry, ENT
-- **Chain:** USPI (USP Domestic Holdings, Inc. owner; managed by USP Orlando, Inc. since 12/2022)
-- **Notes:** Verified 2026-12-11, moved B→C: AHCA lists USP Domestic Holdings, Inc. (USPI) at the top of ownership, with Surgical Center Development #3 LLC 60% and physician LLCs below; managed by USP Orlando, Inc. since 12/1/2022. Lic. 1395 LICENSED to 6/11/2027, Joint Commission. Originally SurgCenter Development's 101st ASC (2017).
+- **Chain:** USPI (Tenet)
+- **Notes:** Verified 2026-12-11, moved B→C: AHCA lists USP Domestic Holdings, Inc. (USPI) at the top of ownership, with Surgical Center Development #3 LLC 60% and physician LLCs below; managed by USP Orlando, Inc. since 12/1/2022. Lic. 1395 LICENSED to 6/11/2027, Joint Commission. Originally SurgCenter Development's 101st ASC (2017). Owner USP Domestic Holdings, Inc.; managed by USP Orlando, Inc. since 12/2022. Official site confirmed (9035 Sunset Dr Ste 200).
 - **Sources:** beckersasc.com/asc-transactions-and-valuation-issues/surgcenter-development-partners-with-miami-surgical-suites-5-key-points.html; carelistings.com/surgical-centers/miami-fl/miami-surgical-suites/5ace880093efd2372f97a7d4; doctor.webmd.com/practice/miami-surgical-suites-llc-f5dddd90-76fc-4971-b5df-87a0c48d5d60; turquoise.health/care/providers/32737/; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=377088
 
 ---
@@ -307,12 +307,12 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Doral: 3399 NW 72nd Ave, Suite 101-103, Miami, FL 33122; North Miami: 13936 NW 7th Ave (opened Aug 2025); Southwest Miami (117th Ave, Peñate Medical Center – Kendall); Hialeah; Hallandale Beach: 1711 E Hallandale Beach Blvd, FL 33009 (incl. USA Fibroid Centers); Tamarac: 5409 N State Road 7, Suite A, FL
 - **Phone:** Doral (786) 698-8734; North Miami (305) 692-0108; SW Miami (305) 570-2676; Hallandale (954) 688-3928 / fibroid (754) 999-9451; Tamarac (754) 357-0369
-- **Website:** usaveinclinics.com; usavascularcenters.com; usafibroidcenters.com
+- **Website:** www.usaveinclinics.com/company/locations/florida/miami
 - **Contact:** Corporate supply chain / procurement (USA Clinics Group) – not public
 - **Email:** Not public – corporate
 - **Specialties:** Vein ablation/VenaSeal/sclerotherapy, PAD, UFE
 - **Chain:** USA Clinics Group
-- **Notes:** Verified 2026-12-11: NPI confirms Doral (3399 NW 72nd Ave Ste 101A, (786) 698-8734), Hallandale (1711 E Hallandale Beach Blvd, (954) 688-3928) and Tamarac (5409 N SR 7 Ste A, (754) 357-0369); AO Yan Katsnelson. Chain already logged. 6+ sites in this area (USA Vascular Centers of Miami PLLC NPI listings).
+- **Notes:** Verified 2026-12-11: NPI confirms Doral (3399 NW 72nd Ave Ste 101A, (786) 698-8734), Hallandale (1711 E Hallandale Beach Blvd, (954) 688-3928) and Tamarac (5409 N SR 7 Ste A, (754) 357-0369); AO Yan Katsnelson. Chain already logged. 6+ sites in this area (USA Vascular Centers of Miami PLLC NPI listings). Main field is the USA Vein Clinics Miami locations page; sister brands: usavascularcenters.com, usafibroidcenters.com.
 - **Sources:** usaveinclinics.com/company/locations/florida/miami; usaveinclinics.com/?p=21375; usaveinclinics.com/?p=27265; usaveinclinics.com/?p=279; usafibroidcenters.com/?p=11147; npifinder.com/1033984208/usa-vascular-centers-of-miami-pllc; npiregistry.cms.hhs.gov (NPI 1033984208); npiregistry.cms.hhs.gov (NPI 1861884595); npiregistry.cms.hhs.gov (NPI 1477229870)
 
 ---
@@ -356,7 +356,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Contact:** Eduardo Soler – Administrator (AHCA)
 - **Email:** Not public – corporate
 - **Specialties:** Endoscopy, colonoscopy
-- **Chain:** Gastro Health (OMERS)
+- **Chain:** Gastro Health
 - **Notes:** Verified 2026-12-11: no licensed ASC named "Gastrointestinal Center of Hialeah" in the AHCA list; Gastro Health's licensed Hialeah ASC is Westland Endoscopy Center, owned by GastroHealth Endoscopy LLC (lic. 1006 LICENSED to 10/28/2027, AAAHC per AHCA licence). Chain already logged.
 - **Sources:** prweb.com/releases/gastro_health_acquires_hialeah_ambulatory_surgical_center/prweb14568232.htm; beckersasc.com/gastroenterology-and-endoscopy/gastro-health-acquires-gastrointestinal-center-of-hialeah-4-insights.html; beckersasc.com/gastroenterology-and-endoscopy/what-to-know-about-gastro-health; beckersasc.com/gastroenterology-and-endoscopy/gastro-health-to-recapitalize-with-audax-private-equity-5-things-to-know; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5303
 
@@ -371,7 +371,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Contact:** Daniel Navarro – Administrator (AHCA); Dr. Alejandro Badia – 24% owner (AHCA)
 - **Email:** Not public – corporate
 - **Specialties:** Orthopedics/sports medicine, urology, general surgery, pain management
-- **Chain:** SCA Health (Optum)
+- **Chain:** SCA Health (Optum / UnitedHealth)
 - **Notes:** Verified 2026-12-11, chain corrected: AHCA lists SCAI Holdings, LLC (SCA Health) as owner and SCA Health as manager since 12/2016 (Surgery Center Holdings 45%, Dr. Alejandro Badia 24%) – not Surgery Partners. Lic. 1301 LICENSED to 2/28/2027, AAAHC per AHCA licence.
 - **Sources:** surgerycenteratdoral.com/about-us/contact-and-directions/; surgerycenteratdoral.com/physicians; freida.ama-assn.org/institution/119840; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=232936
 
@@ -382,12 +382,12 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2645 Douglas Rd (SW 37th Ave), Suite 400, Miami (Coral Gables), FL 33133
 - **Phone:** (305) 461-3229 (AHCA + NPI); alt. (305) 606-9252 (AHCA)
-- **Website:** Not confirmed
+- **Website:** coralgablessurgery.com
 - **Contact:** Liliana Cabal – Administrator (AHCA)
 - **Email:** Not public – corporate
 - **Specialties:** Orthopedics, ophthalmology, pain management, plastics, podiatry
-- **Chain:** USPI (USPI Holding Company owner of record; National Surgery Center Holdings 74% and manager)
-- **Notes:** Verified 2026-12-11: AHCA lists USPI Holding Company, Inc at 100% above National Surgery Center Holdings, Inc. (74%), which manages it since 12/2020; physicians hold small stakes. Lic. 1163 LICENSED to 12/8/2028, AAAHC per AHCA licence. NSCH check 2026-12-11: on every AHCA licence that names National Surgery Center Holdings (NSCH), the owner of record at the top is USPI Holding Company, Inc. (100%), with NSCH as intermediate owner and manager; filed under USPI. NSCH (USPI entity, per AHCA licence).
+- **Chain:** USPI (Tenet)
+- **Notes:** Verified 2026-12-11: AHCA lists USPI Holding Company, Inc at 100% above National Surgery Center Holdings, Inc. (74%), which manages it since 12/2020; physicians hold small stakes. Lic. 1163 LICENSED to 12/8/2028, AAAHC per AHCA licence. NSCH check 2026-12-11: on every AHCA licence that names National Surgery Center Holdings (NSCH), the owner of record at the top is USPI Holding Company, Inc. (100%), with NSCH as intermediate owner and manager; filed under USPI. NSCH (USPI entity, per AHCA licence). USPI Holding Company owner of record; National Surgery Center Holdings 74% and manager. Official site confirmed (2645 Douglas Rd Ste 400).
 - **Sources:** fhf-new-uat.azurewebsites.net/Facility-Provider/Profile/?LID=143380 (AHCA FloridaHealthFinder profile); beckersasc.com/uncategorized/aaahc-awards-coral-gables-surgery-center-three-year-accreditation-4-things-to-know/; communitynewspapers.com/?p=132952; mapquest.com/us/florida/coral-gables-surgery-center-373238825; carelistings.com/surgical-centers/miami-fl/coral-gables-surgery-center/5ace87ff93efd2372f97a64c; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=143380
 
 ---
@@ -397,12 +397,12 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2229 N Commerce Pkwy, Weston, FL 33326
 - **Phone:** (954) 703-3000 (AHCA); AmSurg corporate (615) 240-3820
-- **Website:** Not confirmed
+- **Website:** westonoutpatient.com
 - **Contact:** Ashley Manresa – Administrator (AHCA)
 - **Email:** Not public – corporate
 - **Specialties:** GI, general surgery, gynecology, orthopedics, ENT, pain, plastics, urology, podiatry, ophthalmology
 - **Chain:** AmSurg
-- **Notes:** Verified 2026-12-11: AHCA owner AmSurg FCHN ASC Ventures LLC (AmSurg confirmed); lic. 1102 LICENSED to 6/13/2027, AAAHC per AHCA licence.
+- **Notes:** Verified 2026-12-11: AHCA owner AmSurg FCHN ASC Ventures LLC (AmSurg confirmed); lic. 1102 LICENSED to 6/13/2027, AAAHC per AHCA licence. Website per AHCA profile (not seen in search).
 - **Sources:** beckersasc.com/asc-accreditation-and-patient-safety/aaahc-accredits-weston-outpatient-surgical-center-in-florida-5-key-notes/; stedi.com/site/npi-registry/npis/1700888658; carelistings.com/surgical-centers/weston-fl/weston-outpatient-surgical-center/5ace87fe93efd2372f97a5f9; mapquest.com/us/florida/weston-outpatient-surgical-center-274310373; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5422
 
 ---
@@ -412,12 +412,12 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 4485 N State Road 7, Lauderdale Lakes, FL 33319
 - **Phone:** (954) 735-0096
-- **Website:** Not confirmed (USPI-hosted patient documents)
+- **Website:** sc-fortlauderdale.com
 - **Contact:** Estella Castoreno – Administrator (AHCA)
 - **Email:** Not public – corporate
 - **Specialties:** Orthopedic, endoscopy, ophthalmology, pain, foot, plastics
-- **Chain:** USPI (United Surgical Partners International)
-- **Notes:** Verified 2026-12-11: AHCA owner USPI Holding Co.; managed by Specialty Surgicenters Inc since 1999; lic. 1074 LICENSED to 5/22/2028, Joint Commission.
+- **Chain:** USPI (Tenet)
+- **Notes:** Verified 2026-12-11: AHCA owner USPI Holding Co.; managed by Specialty Surgicenters Inc since 1999; lic. 1074 LICENSED to 5/22/2028, Joint Commission. Website per AHCA profile (not seen in search).
 - **Sources:** edge.sitecorecloud.io/unitedsurgi1178-uspi-prod-c5b4/media/Project/Uspi/Sites/The-Surgery-Center-of-Ft-Lauderdale/English-FRN.pdf; doctor.webmd.com/practice/the-surgery-center-of-fort-lauderdale-97aee6c7-4703-e211-a42b-001f29e3eb44; carelistings.com/surgical-centers/lauderdale-lakes-fl/the-surgery-center-of-ft-lauderdale/5ace87fe93efd2372f97a5c9; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5379
 
 ---

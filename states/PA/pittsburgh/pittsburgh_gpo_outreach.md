@@ -68,7 +68,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1597 Washington Pike, Suite A14, Bridgeville, PA 15017
 - **Phone:** (412) 489-6919 (DOH list); alt. (412) 276-9030 (NPI and CMS)
-- **Website:** tmakidneydoctors.com (DOH-listed)
+- **Website:** https://www.tmakidneydoctors.com
 - **Contact:** Dr. Pradip Teredesai, MD – President (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** AV fistula/graft angioplasty and stenting, catheter placement, dialysis-access maintenance
@@ -82,7 +82,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 2550 Mosside Blvd, Suite 105, Monroeville, PA 15146
 - **Phone:** (412) 373-9580
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Mario T. Plaza-Ponte, MD – Member/Owner, Medical Director
 - **Email:** Not public – call the office
 - **Specialties:** Varicose/spider vein treatment, venous insufficiency (ablation, sclerotherapy)
@@ -96,7 +96,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 16000 Perry Hwy, Suite 2, Warrendale, PA 15086
 - **Phone:** (724) 934-8346 (practice ads); alt. (724) 935-4200 (NPI)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Dr. Terrance R. Krysinski, MD – Owner, Founding Physician
 - **Email:** Not public – call the office
 - **Specialties:** Lower-extremity venous disease: ablation, sclerotherapy, phlebectomy; cosmetic laser
@@ -110,7 +110,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 10475 Perry Hwy, Suite 205, Wexford, PA 15090
 - **Phone:** (412) 440-5000 (NPI)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Kathleen Latouf, DO, MPM – Owner (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Phlebology (per NPI) – procedures not public
@@ -124,7 +124,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 20826 Route 19, Cranberry Medical Arts Bldg II, Cranberry Township, PA 16066 (NPI; other listings: 20555 Route 19 and 2467 Gribbel Rd – verify)
 - **Phone:** (888) 610-3974 (NPI)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Dr. Ann K. Blakeley, DO – President (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Varicose and spider veins, venous insufficiency (minimally invasive treatment)
@@ -138,7 +138,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 51 Dutilh Rd, Suite 100, Cranberry Township, PA 16066
 - **Phone:** (724) 201-2399 (NPI, both entities); alt. (724) 278-3484 (directory – verify)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Justin Wallace, MD – Vascular Surgeon (Wallace Vascular); Dr. Ahmed Fadl – Physician Owner (Integrated VIR Associates)
 - **Email:** Not public – call the office
 - **Specialties:** Vascular surgery, vascular & interventional radiology
@@ -152,7 +152,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 333 Allegheny Ave, Suite 200, Oakmont, PA 15139
 - **Phone:** (412) 780-4034 (NPI); alt. (412) 794-4020 (MediFind)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Valerie Drnovsek, MD – Owner (NPI authorized official), Interventional Radiologist
 - **Email:** Not public – call the office
 - **Specialties:** Vascular & interventional radiology; vein treatment
@@ -166,11 +166,11 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 995 Beaver Grade Rd, Suite B2, Coraopolis, PA 15108
 - **Phone:** (412) 264-9500
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Tamara Hall – Practice Manager (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Cardiovascular disease; vascular
-- **Notes:** Fits tier A only if it does peripheral procedures in the office. Not confirmed: no peripheral intervention, ablation or dialysis-access billing appears for this address in 2024 Medicare data (small volumes are suppressed, so this does not rule it out). Ask on first call; move to "not a fit" if cardiology only. NPI record updated 2020.
+- **Notes:** Fits tier A only if it does peripheral procedures in the office. Not confirmed: no peripheral intervention, ablation or dialysis-access billing appears for this address in 2024 Medicare data (small volumes are suppressed, so this does not rule it out). Ask on first call; move to "not a fit" if cardiology only. NPI record updated 2020. Website: AHN lists AGH Cardiology / AGH McGinnis Cardiovascular Institute at this same suite (ahn.org/location-search/agh-cardiology-1041) – the practice may now be part of Allegheny Health Network; verify before outreach.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1578508867); npichecker.com (Pittsburgh Cardiac & Vascular Associates PC); data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (no rows for this address – checked 2026-12-11)
 
 ---
@@ -180,7 +180,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** B – Independent ASC
 - **Address:** 107 Gamma Dr, Suite 200, Pittsburgh, PA 15238
 - **Phone:** (412) 963-7917
-- **Website:** gammasurgerycenter.com (DOH-listed)
+- **Website:** https://gammasurgerycenter.com
 - **Contact:** Jonathan Bailey – Authorized Official (NPI; role/ownership unconfirmed)
 - **Email:** Not public – call the office
 - **Specialties:** Multi-specialty
@@ -194,7 +194,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** B – Independent ASC
 - **Address:** 725 Cherrington Pkwy, Suite 101, Moon Township, PA 15108
 - **Phone:** (412) 262-1000
-- **Website:** gihealth.com (DOH-listed)
+- **Website:** https://www.gihealth.com
 - **Contact:** Dr. Lester Stine, MD – President and Medical Director (NPI)
 - **Email:** Not public – call the office
 - **Specialties:** Gastroenterology, endoscopy
@@ -208,7 +208,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** B – Independent ASC
 - **Address:** 2589 Boyce Plaza Rd, Pittsburgh, PA 15241
 - **Phone:** (412) 838-0400
-- **Website:** pghgastro.com (DOH-listed)
+- **Website:** https://www.pghgastro.com
 - **Contact:** Beth Garofalo – Administrator (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Gastroenterology, endoscopy
@@ -222,7 +222,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** B – Independent ASC
 - **Address:** 5727 Centre Ave, Pittsburgh, PA 15206
 - **Phone:** (412) 363-6626
-- **Website:** drcapone.com (DOH-listed)
+- **Website:** https://www.drcapone.com
 - **Contact:** Dr. Raymond Capone, MD – Medical Director (NPI)
 - **Email:** Not public – call the office
 - **Specialties:** Surgical specialties – mix not public
@@ -236,7 +236,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** B – Independent ASC
 - **Address:** 500 N Lewis Run Rd, Suite 202, West Mifflin, PA 15122
 - **Phone:** (412) 469-6964
-- **Website:** southwesternasc.com (DOH-listed)
+- **Website:** https://www.southwesternasc.com
 - **Contact:** Trevor Castaneda – Officer / Authorized Official (NPI)
 - **Email:** Not public – call the office
 - **Specialties:** Multi-specialty
@@ -250,7 +250,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** B – Independent ASC
 - **Address:** 150 N Meadows Dr, Suite 120, Wexford, PA 15090
 - **Phone:** (412) 748-1200
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Dr. Brian Jewell – Medical Director (NPI)
 - **Email:** Not public – call the office
 - **Specialties:** Orthopedics
@@ -264,7 +264,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** B – Independent ASC
 - **Address:** 80 Landings Dr, Suite 101, Washington, PA 15301 (NPI; older listings show 95 Leonard Ave and 2545 Gribbel Rd – the Landings Dr site is the post-relocation address)
 - **Phone:** (724) 225-8800
-- **Website:** tri-statesurgery.com (DOH-listed)
+- **Website:** https://tri-statesurgery.com
 - **Contact:** Administrator (not public); Kristen Spahn – Finance Manager (NPI)
 - **Email:** Not public – call the office
 - **Specialties:** Multi-specialty (mix not confirmed – verify)
@@ -278,7 +278,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** B – Independent ASC
 - **Address:** 463 Brush Run Rd, Greensburg, PA 15601
 - **Phone:** (724) 691-0354 (DOH list); alt. (724) 830-9305 (NPI)
-- **Website:** artisan-plasticsurgery.com (DOH-listed; older listing delmontsc.com)
+- **Website:** https://artisan-plasticsurgery.com
 - **Contact:** Lauren Stewart – Nurse Administrator (NPI)
 - **Email:** Not public – call the office
 - **Specialties:** Specialty mix not confirmed (verify)
@@ -292,7 +292,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** B – Independent ASC
 - **Address:** 100 Knowlson Ave, Beaver Falls, PA 15010
 - **Phone:** (724) 891-2100 (NPI)
-- **Website:** vgafourseasons.com (DOH-listed)
+- **Website:** https://www.vgafourseasons.com
 - **Contact:** Dr. Sean Connelly, DO – Medical Director (NPI)
 - **Email:** Not public – call the office
 - **Specialties:** Gastroenterology, endoscopy
@@ -306,7 +306,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** B – Independent ASC
 - **Address:** 105 Brandt Dr, Suite 101, Cranberry Township, PA 16066
 - **Phone:** (724) 772-1766 (NPI)
-- **Website:** cranberrysurgery.com (DOH-listed)
+- **Website:** https://www.cranberrysurgery.com
 - **Contact:** Dr. William Christie – Owner/Physician (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Not confirmed – the owner, Dr. William Christie, appears to be an ophthalmologist (verify); likely eye-focused
@@ -320,7 +320,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** B – Independent ASC
 - **Address:** 6001 Stonewood Dr, Wexford, PA 15090 (branch: 103 Pleasant Dr, Aliquippa, PA 15001)
 - **Phone:** (724) 933-3800 Wexford (DOH, CMS, NPI); Aliquippa (724) 203-3340 (DOH, CMS), alt. (724) 933-3810 (NPI)
-- **Website:** wpasc.com; wpasc-bcb.com (DOH-listed; not opened – host blocked here)
+- **Website:** https://www.wpasc.com
 - **Contact:** Dr. Glenn Buterbaugh – Medical Director (NPI authorized official, both LLCs)
 - **Email:** Not public – call the center
 - **Specialties:** Orthopedic hand/upper-extremity surgery likely core (medical director Dr. Glenn Buterbaugh is a hand surgeon with Western Pennsylvania Hand Center / Hand & UpperEx Center in the same buildings); full specialty mix not confirmed – verify. CMS lists 5 ORs (Wexford) and 4 (Aliquippa).
@@ -334,7 +334,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** B – Independent ASC
 - **Address:** 701 Boyce Rd (at Washington Pike), Bridgeville, PA 15017
 - **Phone:** (412) 220-2336 (DOH, CMS, NPI); alt. (412) 220-8181 (directories – verify)
-- **Website:** radiancesurgerycenter.com (DOH-listed; not opened – host blocked here)
+- **Website:** https://radiancesurgerycenter.com
 - **Contact:** Dr. Sudhir Rao – President/CEO (NPI authorized official)
 - **Email:** Not public – call the center
 - **Specialties:** Orthopedic, pain, podiatry and plastic surgery (CareListings); Radiance Plastic Surgery (Dr. Lori Cherup) uses the building – verify current mix. 2 ORs.
@@ -348,7 +348,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** B – Independent ASC
 - **Address:** 100 Stoops Dr, Ground Floor, Monongahela, PA 15063
 - **Phone:** (724) 483-2760 (DOH, CMS, NPI)
-- **Website:** spartanhealthsurgicenter.com (DOH-listed); also spartansurg.com (local ads) – not opened
+- **Website:** https://www.spartanhealthsurgicenter.com
 - **Contact:** Patrick Garman – Administrator (NPI authorized official; NPI last updated 2014 – verify)
 - **Email:** Not public – call the center
 - **Specialties:** Multi-specialty: GI/endoscopy, colorectal, ophthalmology, ENT, orthopedics, pain, podiatry (directory lists vary – verify). 4 ORs.
@@ -363,7 +363,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** B – Independent ASC
 - **Address:** 750 E Beau St, Washington, PA 15301
 - **Phone:** (724) 228-7477 (DOH, CMS); practice (724) 228-2982 (NPI)
-- **Website:** swpaeyecenter.com (DOH-listed; not opened – host blocked here)
+- **Website:** https://swpaeyecenter.com
 - **Contact:** Dr. E. Ronald Salvitti – Founder/Medical Director (NPI authorized official); Dr. Jennifer Salvitti-Davis – ophthalmologist
 - **Email:** Not public – call the center
 - **Specialties:** Ophthalmology: cataract, LASIK, glaucoma, cornea, retina, eyelid surgery. 2 ORs.
@@ -377,7 +377,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** B – Independent ASC
 - **Address:** 516 Pellis Rd, Greensburg, PA 15601
 - **Phone:** (724) 836-1177 (DOH, CMS, NPI)
-- **Website:** hartmaneye.com (DOH-listed; not opened – host blocked here)
+- **Website:** https://hartmaneye.com
 - **Contact:** Dr. H. Hartman – Owner/Medical Doctor (NPI authorized official; first name not given in NPI – verify)
 - **Email:** Not public – call the center
 - **Specialties:** Ophthalmology (cataract/refractive likely – verify). 1 OR.
@@ -391,7 +391,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 9970 Mountain View Dr, Suite 100, West Mifflin, PA 15122
 - **Phone:** (412) 655-3046
-- **Website:** ocli.net (DOH-listed)
+- **Website:** https://www.ocli.net
 - **Contact:** Dr. Lisa Cibik, MD – Medical Director (NPI); Michael Lutz – COO, Associates in Ophthalmology (NPI)
 - **Email:** Not public – call the office
 - **Specialties:** Cataract and eye surgery
@@ -406,7 +406,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 51 Dutilh Rd, Suite 100, Cranberry Township, PA 16066
 - **Phone:** (724) 201-2399 (DOH list and CMS); alt. (877) 658-6800 (NPI)
-- **Website:** lifelinevascular.com (DOH-listed)
+- **Website:** https://lifelinevascular.com
 - **Contact:** Jason Lohmeyer – Chief Financial Officer (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Not public – co-located with vascular/IR practices
@@ -436,7 +436,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 5910 Kirkwood St, Pittsburgh, PA 15206
 - **Phone:** (412) 441-9729
-- **Website:** Not confirmed
+- **Website:** https://azuravascularcare.com/
 - **Contact:** Azura Vascular Care corporate supply chain; Raymond Figueroa – CEO (NPI authorized official)
 - **Email:** Not public – corporate
 - **Specialties:** Dialysis access, vascular & interventional radiology
@@ -451,7 +451,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Bethel Park Surgery Center, 990 Higbee Dr, Bethel Park 15102; AHN Monroeville Surgery Center, 4121 Monroeville Blvd, Monroeville 15146; Wexford Surgery Center (Allegheny Clinic), 12311 Perry Hwy, Wexford 15090; AHN Endoscopy Center Westmoreland, 118 Nature Park Rd Ste 200, Greensburg 15601; AHN Surgery Center at Waterfront (Waterfront Surgery Center LLC), 495 E Waterfront Dr Ste 110, Homestead 15120; Surgery Center at Edgeworth Commons, 301 Ohio River Blvd Ste 100, Sewickley 15143; Beaver Valley Ambulatory Surgery Center, 79 Wagner Rd Ste 101, Monaca 15061; AHN North Fayette Surgery Center (Allegheny Clinic), 200 Quinn Dr, Suite 140, Pittsburgh, PA 15275; McCandless Endoscopy Center LLC, 9335 McKnight Rd, Suite 200, Pittsburgh 15237; North Shore Endoscopy Center LLC, 1307 Federal St, Suite 101, Pittsburgh 15212
 - **Phone:** Bethel Park (412) 854-7900 (DOH list; alt. (412) 854-7910); Monroeville (412) 380-5167 (DOH list; alt. (412) 544-0914); Wexford/Allegheny Clinic (878) 332-4321 (DOH list; alt. (412) 980-1620); Endoscopy Westmoreland (724) 689-1080 (DOH); Waterfront (412) 325-2174; Edgeworth (412) 741-1170; Beaver Valley (724) 624-9902 (DOH; alt. (724) 624-9901); North Fayette (412) 294-1270 (DOH); McCandless Endoscopy (412) 367-1064 (DOH and CMS); North Shore Endoscopy (412) 231-6550
-- **Website:** ahn.org; waterfrontsurgerycenter.com; surgerycenteredgeworthcommons.com
+- **Website:** https://www.ahn.org
 - **Contact:** AHN / Highmark Health system supply chain
 - **Email:** Not public – corporate
 - **Specialties:** Multi-specialty, endoscopy, orthopedics
@@ -481,7 +481,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 102 Technology Dr, Suite 130, Butler, PA 16001
 - **Phone:** (724) 431-0740
-- **Website:** independence.health; butlerhealthsystem.org/locations/the-surgery-center-at-benbrook
+- **Website:** https://www.independence.health
 - **Contact:** Administrator (not public); Alex Byers – Executive Director (NPI, 2008 – may be dated)
 - **Email:** Not public – call
 - **Specialties:** ENT, GI, ophthalmology, orthopedics, pain, plastics, podiatry, urology
@@ -496,7 +496,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 300 Spring Creek Ln, Lower Level, Uniontown, PA 15401
 - **Phone:** (724) 439-8906 (DOH, CMS); alt. (724) 437-8840 (NPI); practice line (724) 437-7677
-- **Website:** usdigestivehealth.com (DOH-listed); usdhealth.com/for-patients/locations/southwestern-endoscopy-center
+- **Website:** https://usdigestivehealth.com
 - **Contact:** Robert Stokes – Secretary (NPI authorized official); corporate: US Digestive Health supply chain (not public)
 - **Email:** Not public – call the center
 - **Specialties:** GI endoscopy: colonoscopy, EGD, endoscopic ultrasound. 2 ORs.

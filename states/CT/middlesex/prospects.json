@@ -11,11 +11,11 @@
       "specialties": "Colonoscopy, upper endoscopy (3 procedure rooms, ~7,500 sq ft per CSA)",
       "address": "410 Saybrook Rd, Suite 200, Middletown, CT 06457",
       "phone": "(860) 343-1240 (NPI); practice line Middlesex Gastroenterology Associates (860) 347-4620",
-      "website": "",
+      "website": "csasurgery.com/partnered-centers/middlesex-endoscopy-center/",
       "contact": "Steven Bessette – VP (NPI authorized official); Dr. Mario Ricci – Managing Partner, Middlesex Gastroenterology Associates (NPI)",
       "email": "Not public – call (860) 343-1240",
-      "notes": "Joint venture with Middlesex Gastroenterology Associates, LLC (physician group, same building Ste 201) per CSA's partnered-centers page (search snippet; site not reachable from this session). CSA appears as management/development partner, so the center keeps tier B. MGA is described as 'affiliated with Middlesex Hospital' and Middlesex Health lists it in its location finder – whether Middlesex Health holds equity in the endoscopy center is not confirmed; if it does, move to C. DPH licence 000287, active to 2027-03-31. Opened ~2006 (NPI).",
-      "chain": "Constitution Surgery Alliance (CSA, partner – verify); Middlesex Gastroenterology Associates (physician JV partner)",
+      "notes": "Joint venture with Middlesex Gastroenterology Associates, LLC (physician group, same building Ste 201) per CSA's partnered-centers page (search snippet; site not reachable from this session). CSA appears as management/development partner, so the center keeps tier B. MGA is described as 'affiliated with Middlesex Hospital' and Middlesex Health lists it in its location finder – whether Middlesex Health holds equity in the endoscopy center is not confirmed; if it does, move to C. DPH licence 000287, active to 2027-03-31. Opened ~2006 (NPI). Chain detail (moved from chain field 2026-12-11): Constitution Surgery Alliance (CSA, partner – verify); Middlesex Gastroenterology Associates (physician JV partner).",
+      "chain": "Constitution Surgery Alliance (CSA)",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1972522985 – Middlesex Endoscopy Center LLC; NPI 1205894375 – Middlesex Gastroenterology Associates, LLC)",
@@ -33,11 +33,11 @@
       "specialties": "Orthopedics incl. total joints, spine, pain (3 ORs per OHS table)",
       "address": "510 Saybrook Rd, Middletown, CT 06457",
       "phone": "(860) 346-2267 (NPI location line); alt. (860) 343-0402 (NPI authorized-official line)",
-      "website": "",
+      "website": "mcaos.com",
       "contact": "Jason Benedict – Executive Director (NPI authorized official, record updated 2023 – verify current)",
       "email": "Not public – call (860) 346-2267",
-      "notes": "50/50 joint venture: Middlesex Hospital owns 50%; orthopedic surgeons own 50% through Orthos Holding Company, LLC (2008 OHCA CON decision; Becker's). Opened July 2010; developed and managed by Healthcare Venture Professionals at opening. Surgeon side now largely Middlesex Orthopedic & Spine Associates (MOSA, formed 2023). Put in C because the hospital holds an equal stake and supply contracts likely run through Middlesex Health – a borderline call (physicians still own half); state chat may prefer B. DPH licence 000329, active to 2028-03-31.",
-      "chain": "Middlesex Health (Middlesex Hospital, 50% JV partner)",
+      "notes": "50/50 joint venture: Middlesex Hospital owns 50%; orthopedic surgeons own 50% through Orthos Holding Company, LLC (2008 OHCA CON decision; Becker's). Opened July 2010; developed and managed by Healthcare Venture Professionals at opening. Surgeon side now largely Middlesex Orthopedic & Spine Associates (MOSA, formed 2023). Put in C because the hospital holds an equal stake and supply contracts likely run through Middlesex Health – a borderline call (physicians still own half); state chat may prefer B. DPH licence 000329, active to 2028-03-31. Chain detail (moved from chain field 2026-12-11): Middlesex Health (Middlesex Hospital, 50% JV partner).",
+      "chain": "Middlesex Health",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1932438553)",
@@ -55,11 +55,11 @@
       "specialties": "Colonoscopy, colorectal procedures (1 OR, 1 procedure room per OHS table)",
       "address": "929 Boston Post Rd, Suite 1, Old Saybrook, CT 06475",
       "phone": "(860) 395-0554 (NPI, last updated 2013 – verify)",
-      "website": "",
+      "website": "None found",
       "contact": "Dr. Maurizio Nichele, MD – President (NPI; 51% owner per 2013 CON); Dr. Jay Zimmerman, MD – 49% owner (2013)",
       "email": "Not public – call (860) 395-0554",
-      "notes": "OHCA approved (Agreed Settlement, 9 July 2013, docket 12-31786-CON) the transfer of Shoreline's assets to Middlesex Hospital for $1,875,000, after which it was to run as a Middlesex Hospital outpatient department, co-managed with Drs. Nichele and Zimmerman. It still appears in the OHS licensed outpatient surgical facilities table under Advanced Colon Care Inc., is not in the eLicense active roster pull or the CMS ASC quality data, and the NPI has not been updated since 2013. Likely a hospital outpatient department now (would normally be left out) – verify whether it still operates and who holds the licence. [accreditation detail removed]",
-      "chain": "Middlesex Health (Middlesex Hospital – asset purchase approved 2013)",
+      "notes": "OHCA approved (Agreed Settlement, 9 July 2013, docket 12-31786-CON) the transfer of Shoreline's assets to Middlesex Hospital for $1,875,000, after which it was to run as a Middlesex Hospital outpatient department, co-managed with Drs. Nichele and Zimmerman. It still appears in the OHS licensed outpatient surgical facilities table under Advanced Colon Care Inc., is not in the eLicense active roster pull or the CMS ASC quality data, and the NPI has not been updated since 2013. Likely a hospital outpatient department now (would normally be left out) – verify whether it still operates and who holds the licence. [accreditation detail removed] Chain detail (moved from chain field 2026-12-11): Middlesex Health (Middlesex Hospital – asset purchase approved 2013).",
+      "chain": "Middlesex Health",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1689608697 – Advanced Colon Care Inc, other name Shoreline Colonoscopy Suites)",
@@ -85,26 +85,6 @@
         "centerforvein.com/locations/cromwell (search snippet)",
         "centerforvein.com/cvr-book-connecticut (search snippet)",
         "npiregistry.cms.hhs.gov (NPI 1265318794; NPI 1063094019)"
-      ]
-    },
-    {
-      "tier": "C",
-      "facility": "K&H Medical CT PLLC – Cromwell (likely USA Clinics Group physician entity) – STATUS UNCERTAIN",
-      "type": "Vascular & interventional radiology office (registered 2020)",
-      "specialties": "Vascular & interventional radiology (NPI taxonomy)",
-      "address": "160 West St, Building 1, Suite 7, Cromwell, CT 06416 (NPI; mailing 120 Hicksville Rd, Bethpage, NY)",
-      "phone": "(516) 717-1839 (NPI – NY number)",
-      "website": "",
-      "contact": "Dr. Eliezer Halpert – Owner (NPI authorized official)",
-      "email": "Not public – call (516) 717-1839",
-      "notes": "Chain already logged (probable). The Long Island list treats K & H Medical PLLC (same owner, Bethpage/516 lines) as a USA Clinics Group physician entity; the Philadelphia list links K&H Medical Phil PLLC to Mobile Vascular Physicians / Metro Vascular Care. No web listing found for a clinic at 160 West St, Cromwell, and USA Vein Clinics' CT page shows only Fairfield and North Haven. NPI created 2020, not updated since 2021 – may never have opened or may have closed. Verify before any use.",
-      "chain": "USA Clinics Group (probable – via K&H Medical entities)",
-      "status": "Not contacted",
-      "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1417574708; related K&H Medical NPIs 1659066983, 1710640495, 1023631215)",
-        "npifinder.com/1417574708/kh-medical-ct-pllc",
-        "usaveinclinics.com/company/locations/connecticut (search snippet)",
-        "states/NY/long-island/prospects.json and states/PA/philadelphia/prospects.json (earlier helper findings)"
       ]
     }
   ]

@@ -6,14 +6,14 @@ Owned by the **NJ state chat**. Only that chat edits this folder (helpers write 
 
 | Area | Folder | Status | Notes |
 |---|---|---|---|
-| North Jersey (Bergen, Essex, Hudson, Passaic, Morris, Union) | `north-jersey` | Done | 35 prospects (A 14, B 12, C 9), list only. NPI + CMS ASC file checked; NJ DOH ASC list cited (IAC citations removed 2026-12-11). Top A: Cardiovascular Care Group / Vein Institute of NJ (Westfield + 5 sites), Advanced Medical Group / Omni Medical (North Bergen, in-office lab), Valley Interventional Associates (Oakland, OBL), Advanced Vascular Associates (Morristown), Chuback Vein Center (Paramus). |
-| Central Jersey (Middlesex, Monmouth, Somerset, Mercer, Ocean) | `central-jersey` | Done | 58 prospects (A 12, B 34, C 12), list only, after a directory cross-check (Care Compare/CMS, NJ DOH ASC list, NPI; AAAHC citations later removed). NPI + CMS POS checked. Top A: Vein Treatment Access Care (N. Brunswick), Jersey Shore Surgery & Vein (Toms River), Vascular & Vein Center of NJ (Eatontown), Cardiac & Vascular Interventions of NJ (New Brunswick), Redefine Vascular (Edison/Princeton). |
+| North Jersey (Bergen, Essex, Hudson, Passaic, Morris, Union) | `north-jersey` | Done | 35 prospects (A 14, B 11, C 10), list only. NPI + CMS ASC file checked; NJ DOH ASC list cited (IAC citations removed 2026-12-11). Top A: Cardiovascular Care Group / Vein Institute of NJ (Westfield + 5 sites), Advanced Medical Group / Omni Medical (North Bergen, in-office lab), Valley Interventional Associates (Oakland, OBL), Advanced Vascular Associates (Morristown), Chuback Vein Center (Paramus). |
+| Central Jersey (Middlesex, Monmouth, Somerset, Mercer, Ocean) | `central-jersey` | Done | 58 prospects (A 12, B 32, C 14), list only, after a directory cross-check (Care Compare/CMS, NJ DOH ASC list, NPI; AAAHC citations later removed). NPI + CMS POS checked. Top A: Vein Treatment Access Care (N. Brunswick), Jersey Shore Surgery & Vein (Toms River), Vascular & Vein Center of NJ (Eatontown), Cardiac & Vascular Interventions of NJ (New Brunswick), Redefine Vascular (Edison/Princeton). |
 | South Jersey (Camden, Burlington, Gloucester, Atlantic, Cape May) | `south-jersey` | Done | 30 prospects (A 9, B 12, C 9), list only. NPI + CMS POS checked. Top A: Pulse Vascular (Vineland IR lab, ~12 SJ offices + Kearny/Long Branch/Freehold), Vein & Vascular Institute (Voorhees), Shore Vascular & Vein (Somers Point), Atlantic Medical Imaging Vascular Institute (Galloway), Advanced Cardiology & Vein (Mullica Hill). Tier A thin: most vascular surgeons are with Cooper/Virtua/Inspira/Jefferson/Penn. |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search NJ <folder>`.
 
-All three areas done, and the Central Jersey directory cross-check is done too (2026-12-11). Next step: phone verification of ownership flags (state chat can't call; for the user/team).
+All three areas done, and the Central Jersey directory cross-check and the ownership-ties pass are done too (2026-12-11). NJ total 123 (A 35, B 55, C 33). Next step: phone verification of ownership flags (state chat can't call; for the user/team).
 
 ## Where to look
 NJ DOH licensed facility search (nj.gov/health), NPI registry, CMS ASC list. NJ has many ASCs: expect plenty of tier B.
@@ -31,7 +31,7 @@ _Anything specific to New Jersey: towns to include or skip, local chains, what's
 ## Handoff to main
 _Items for the main chat: new chains (name + parent company + areas), questions, decisions needed. The main chat clears them after `/sync-main`._
 
-> Handled by main on 2026-12-11: everything below, through Vein Specialist Centers and the Central Jersey cross-check (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
+> Handled by main on 2026-12-11: everything below, through the ownership-ties pass (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
 
 **Central Jersey (done 2026-12-11)**: Handled by main on 2026-12-11 (chains logged).
 - Logged chains, NJ sites found: USA Clinics Group (Monroe, Toms River, Tinton Falls); CVR (Hamilton, Freehold, Howell, East Brunswick); Metro Vein (Marlboro, Princeton); VIP Medical Group / Vein Treatment Clinic (Princeton, Iselin); Azura (likely: Piscataway Endovascular Center, via NPI official only); USPI (Central Jersey SC Eatontown, Toms River SC, Shrewsbury SC, Northern Monmouth Regional Manalapan; ~7 more likely, verify).
@@ -78,3 +78,26 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - Removed every aaahc.org and quada.org citation from all three NJ areas. Accreditation facts that only AAAHC gave are now "[accreditation detail removed]". Accreditor names the NJ DOH ASC list gives are kept and credited to NJ DOH.
 - Dropped: the USA Vascular Trenton site from the Central Jersey USA Clinics row (found only through AAAHC). No facility rows were dropped: every affected row still has NPI and CMS POS/Care Compare or NJ DOH sources.
 - Counts unchanged: North 35 (A 14, B 12, C 9), Central 58 (A 12, B 34, C 12), South 30 (A 9, B 12, C 9); total 123.
+
+**Websites cleanup (2026-12-11)**
+- All 95 placeholder `website` values fixed (Central 51, North 25, South 19): 29 now hold an official URL, 66 are "None found". All 123 NJ rows are now a URL or "None found"; all three areas rebuilt. No tiers or other fields changed.
+- Most small ASCs and solo vein practices have no site of their own. Doubtful URLs (found only in directory or price-transparency listings, or couldn't be opened here) say so in notes: Cardio Medical & Vein, Surgery Center at Hamilton, Physicians' Surgicenter, Raritan Valley SC, Vascular Epicenter, NNJ Eye Institute, First GI, Advanced Vascular Associates, Pulse Vascular, DKP GI, Premier Orthopaedic, Heart House.
+- **Possible tier changes, flagged in notes and not made (verify):** Virtua's locations page lists Endo Surgi Center of Old Bridge, Campus Eye Group ASC (Central) and Bergen-Passaic Cataract (North): likely Virtua JVs, so B → C, as with Seashore. Hamilton Endoscopy & Surgery Center is on rwjbh.org's locations page (possible RWJBarnabas stake). Franklin Surgical Center: a 2018 trade-press item ties it to SCA. Teaneck Gastroenterology & Endoscopy Center: a price-transparency listing ties it to Covenant Physician Partners (PE-backed GI platform). North Jersey Vein Laser Center shares its address with CVR's North Bergen clinic (may have been absorbed).
+- **Chains:** possible new chain for chains.md: Covenant Physician Partners (Teaneck). Inspira's own site lists Ambulatory Care Center (Vineland), which supports the Inspira tie. NASPAC has a Penn Medicine practice page (check for a Penn affiliation).
+
+**Ownership-ties pass (2026-12-11)**
+Sources: search results only (virtua.org, rwjbh.org, pennmedicine.org and beckersasc.com can't be fetched here; NJ DOH's ASC list shows no owners). Counts now North 35 (A 14, B 11, C 10), Central 58 (A 12, B 32, C 14), South 30 (A 9, B 12, C 9); total 123 (A 35, B 55, C 33).
+- **Bergen-Passaic Cataract (North): B → C.** Becker's and SCA's release (c. 2016): jointly owned by SCA, Virtua and physician investors. `chain` SCA Health; Virtua Health. Same coverage says the SCA–Virtua NJ partnership spans nine centers, so SCA may sit behind other Virtua JV rows.
+- **Campus Eye Group ASC (Central): B → C.** Jan 2022: The Beekman Group (PE) partnered with Campus Eye via Campus Eye Holdings (with Total Eye Care, Levittown PA), which partnered with Virtua to manage the surgery center; Virtua lists it among its JV ASCs. `chain` Virtua Health.
+- **Endo Surgi Center of Old Bridge (Central): B → C (verify)**, on the Seashore basis: Virtua location page only, no deal news, not on Virtua's award lists. Back to B if Virtua holds no equity.
+- **Teaneck GI & Endoscopy (North): stays B, `chain` Allied Digestive Health.** Allied job postings call Teaneck Gastroenterology "a division of Allied Digestive Health". The Covenant tie is one price-transparency listing with no Covenant source: probably stale, so don't log Teaneck under Covenant yet. Who owns the ASC entity still needs checking.
+- **Hamilton Endoscopy (Central): stays B, `chain` RWJBarnabas Health, verify.** RWJBH calls it part of its "family" (location page, 2023 blog post), with no stake given and no JV news. C if RWJBH holds 50% or more.
+- **Franklin Surgical Center (Central): stays B, chain blank, verify.** The SCA tie is only a CB Insights profile (2016 peripheral vascular program). CMS resurveyed it in 2023 (active).
+- **North Jersey Vein Laser Center (North): stays A, STATUS UNCERTAIN.** No link to CVR found; Dr. Hadaya now appears at Trenton/Hamilton and Huntingdon Valley PA. Probably wound down: call before pitching, drop if disconnected.
+- **NASPAC (South, Hainesport): affiliation only.** Penn Medicine lists it as an "independent practice", providers not Penn-employed. Tiers unchanged.
+- **Every NJ `chain` value is now an exact bold name from chains.md** (multiple parents joined with "; ", qualifiers moved to notes). Changed: CCG, USPI (Tenet), SCA Health (incl. PE GI), VIP (Vein Specialist Centers, possible only), Azura, Virtua, NASPAC / Relievus / Wills Eye (all three use the combined row name), AtlantiCare, Inspira and Hunterdon (all use the combined NJ smaller-systems row name).
+- **For chains.md:**
+  - New parent: **The Beekman Group / Campus Eye Holdings** (PE eye-care platform; Campus Eye Group ASC, Hamilton Square, NJ Central; Total Eye Care, Levittown PA, which is PA Philadelphia area: check the PA list).
+  - Add to rows: Allied Digestive Health (Teaneck Gastroenterology, NJ North). SCA Health (Bergen-Passaic, with Virtua, NJ North). Virtua (Campus Eye and Old Bridge confirmed as listed; drop "pending NJ review"). Penn Medicine (NASPAC is an independent directory listing, not Penn: remove the "check"). Covenant (the Teaneck tie is weak; mark it "unconfirmed, likely Allied").
+  - Suggestion: split the combined "AtlantiCare, Inspira, Hunterdon, …" row (and maybe "North American Spine & Pain / Relievus / Wills Eye") into separate rows, so each `chain` value names one parent.
+

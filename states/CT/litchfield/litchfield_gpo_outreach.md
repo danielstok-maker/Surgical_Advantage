@@ -24,6 +24,7 @@ Email drafts paused (2026-12-11) – list only. 2 facilities: 0 A, 0 B, 2 C. Lit
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 245 Alvord Park Rd, Torrington, CT 06790
 - **Phone:** (860) 482-4866
+- **Website:** hartfordhealthcaremedicalgroup.org/locations/location-details?Id=a1P5b00000a2tRcEAI
 - **Contact:** Dr. Douglas Wisch – Medical Director (NPI authorized official); Dr. Lane Spero testified for the center at the 2023 OHS hearing; corporate: Hartford HealthCare (HHC Surgery Center Holdings)
 - **Email:** Not public – call the center
 - **Specialties:** Orthopedics (incl. sports medicine, foot & ankle, spine), some total joints; ophthalmology and other specialties likely – verify
@@ -38,11 +39,12 @@ Email drafts paused (2026-12-11) – list only. 2 facilities: 0 A, 0 B, 2 C. Lit
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 245 Alvord Park Rd, Suite B, Torrington, CT 06790
 - **Phone:** (860) 489-2190 (NPI, directories); alt. (860) 496-0455 (Connecticut GI, PC – Torrington, same building)
+- **Website:** hartfordhealthcare.org/services/swallowing-reflux-stomach-and-esophageal-disorders/locations/locations-detail?id=a1P5b00000a2tS0EAI
 - **Contact:** Dr. Robert Lindenberg – Medical Director (NPI authorized official)
 - **Email:** Not public – call the center
 - **Specialties:** Colonoscopy, upper endoscopy
-- **Chain:** Hartford HealthCare (Charlotte Hungerford Hospital); Connecticut GI / GI Alliance
-- **Notes:** Chain already logged (Hartford HealthCare; Connecticut GI also linked to GI Alliance / Cardinal Health in chains.md). Charlotte Hungerford Hospital (HHC since 2018) filed a CON to buy 51% from the five physician owners for $3.3M (~3,900 procedures/yr); final OHS decision not found, but HHC lists the center among its 21 affiliated ambulatory/endoscopy centers – ownership split to verify. HHC lists Connecticut GI, PC – Torrington in Building B. Litchfield County Gastroenterology Associates, LLC (NPI 1871513283, Building B, Dr. Lindenberg as member) is probably the original physician group – how it relates to Connecticut GI is unconfirmed. DPH licence 000278, active to 2027-12-31.
+- **Chain:** Hartford HealthCare; GI Alliance / Cardinal Health
+- **Notes:** Chain already logged (Hartford HealthCare; Connecticut GI also linked to GI Alliance / Cardinal Health in chains.md). Charlotte Hungerford Hospital (HHC since 2018) filed a CON to buy 51% from the five physician owners for $3.3M (~3,900 procedures/yr); final OHS decision not found, but HHC lists the center among its 21 affiliated ambulatory/endoscopy centers – ownership split to verify. HHC lists Connecticut GI, PC – Torrington in Building B. Litchfield County Gastroenterology Associates, LLC (NPI 1871513283, Building B, Dr. Lindenberg as member) is probably the original physician group – how it relates to Connecticut GI is unconfirmed. DPH licence 000278, active to 2027-12-31. Chain detail (moved from chain field 2026-12-11): Hartford HealthCare (Charlotte Hungerford Hospital); Connecticut GI / GI Alliance.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1275507527; NPI 1871513283); elicense.ct.gov ASC roster (licence 000278); portal.ct.gov OHS 2022 Facilities Inventory, Table 6; data.cms.gov ASC quality dataset; hartfordbusiness.com/article/charlotte-hungerford-hospital-seeks-majority-interest-in-torrington-endoscopy-center-for/ (search snippet); beckersasc.com (Connecticut hospital attempting to acquire endoscopy center for $3.3M; search snippet); hartfordhealthcare.org/locations-partners/ambulatory-centers (search snippet); carelistings.com/surgical-centers/torrington-ct/endoscopy-ctr-of-northwest-ct
 
 ---

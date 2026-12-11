@@ -9,19 +9,20 @@
       "facility": "Varis Vein Institute – Hermitage office",
       "type": "Vein practice (office-based vein treatment, vascular lab)",
       "specialties": "Varicose/spider veins, venous insufficiency, venous ulcers; vein ablation, sclerotherapy; claims an accredited vascular lab",
-      "address": "Hermitage, PA 16148 – street address not found (verify). Main office: 8952 E Market St, Warren (Howland), OH 44484",
-      "phone": "(330) 856-5334 (main office, Warren OH, per NPI); Hermitage number not found",
-      "website": "varisvein.com (not reachable from this session; verify)",
+      "address": "701 N Hermitage Rd, Suite 3, Hermitage, PA 16148 (per varisvein.com). Main office: 8952 E Market St, Warren (Howland), OH 44484",
+      "phone": "Hermitage (724) 979-4664 (varisvein.com); main office (330) 856-5334 (Warren OH, per NPI)",
+      "website": "https://www.varisvein.com/",
       "contact": "Dr. Mehrdad Zarrinmakan, MD – Owner (NPI authorized official), cardiothoracic/vascular surgeon",
       "email": "Not public – call the main office",
-      "notes": "Physician-owned vein group based in Ohio (Boardman, Howland/Warren) with a Hermitage PA site; added a Boardman center in 2025 (Business Journal, from search snippet). The ONLY independent vascular/vein practice found in the two counties. No 2024 Medicare vein-ablation lines appear under a Mercer County address: procedures are probably billed from the Ohio offices, so the Hermitage site may be a consult/ultrasound office (verify). Main office is outside our states, so it is listed once here (like Maryland Vascular Specialists). Not the same as the Sharon Regional Vein Center (hospital) or the USA Vein Clinics Erie site that a BBB listing confuses with 'Varis'.",
+      "notes": "Physician-owned vein group based in Ohio (Boardman, Howland/Warren) with a Hermitage PA site; added a Boardman center in 2025 (Business Journal, from search snippet). The ONLY independent vascular/vein practice found in the two counties. No 2024 Medicare vein-ablation lines appear under a Mercer County address: procedures are probably billed from the Ohio offices, so the Hermitage site may be a consult/ultrasound office (verify). Main office is outside our states, so it is listed once here (like Maryland Vascular Specialists). Not the same as the Sharon Regional Vein Center (hospital) or the USA Vein Clinics Erie site that a BBB listing confuses with 'Varis'. Hermitage street address and phone added 2026-12-11 from varisvein.com (homepage lists Boardman OH, Howland OH and Hermitage PA).",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1245513910 Varis Vein Institute; NPI 1043208309 Dr. Zarrinmakan)",
         "businessjournaldaily.com/varis-vein-institute-expands-valley-footprint (search snippet only: locations Boardman, Howland, Hermitage)",
         "mapquest.com/us/ohio/varis-vein-379900171 (search snippet only: Canfield, Warren, Hermitage PA)",
-        "data.cms.gov Medicare Physician & Other Practitioners 2024 (no vein/PAD lines in Mercer or Venango towns)"
+        "data.cms.gov Medicare Physician & Other Practitioners 2024 (no vein/PAD lines in Mercer or Venango towns)",
+        "varisvein.com (official site; homepage locations, via search results)"
       ]
     },
     {
@@ -31,7 +32,7 @@
       "specialties": "Colonoscopy, upper endoscopy",
       "address": "949 N Hermitage Rd, Hermitage, PA 16148",
       "phone": "(724) 979-8515 (DOH/CMS) (alt. (330) 399-7215, Ohio business office per NPI)",
-      "website": "northeastohiogastro.com (per DOH listing)",
+      "website": "https://northeastohiogastro.com",
       "contact": "Dr. Adel Youssef – President (NPI authorized official). Administrator (not public)",
       "email": "Not public – call the center",
       "notes": "Physician-owned GI ASC tied to an Ohio GI group (DOH lists northeastohiogastro.com; the same official signs for Warren Gastro Endoscopy Ctr Inc, Warren OH, NPI 1396738936, whose mailing address is a Cleveland PO box: possible billing/management service, verify). Medicare-certified since 2021-12-21 (CCN 39C0001371). DOH-surveyed regularly 2024-2026. Dr. Nicholas Katz (UPMC Horizon-affiliated) named as practicing here by a directory (verify). One agreement could also cover the Warren OH center.",
@@ -52,7 +53,7 @@
       "specialties": "Oral and maxillofacial surgery (office-based anesthesia, implants, jaw surgery)",
       "address": "3041 Innovation Way, Hermitage, PA 16148",
       "phone": "(724) 981-8884",
-      "website": "keystoneoms.com (practice, Keystone Oral & Maxillofacial Surgery)",
+      "website": "https://keystoneoms.com",
       "contact": "Dr. John W. Clemenza, DMD, MD, FACS – Member/Owner (NPI authorized official)",
       "email": "Not public – call the office",
       "notes": "Surgeon-owned ASC attached to Dr. Clemenza's practice (Keystone OMS / The Oral and Facial Surgical Center, LLC, same address). NPI enumerated Feb 2025; first DOH surveys Sep and Nov 2026, so a newly licensed ASC. Not yet in the CMS POS ASC file (Medicare certification not found). Narrow specialty, small supply spend: weak fit, but independent. Not the same as the closed 'Surgery Center at Linden Pointe' at 3055 Innovation Way.",

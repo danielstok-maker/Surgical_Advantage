@@ -37,7 +37,7 @@ Lehigh and Northampton counties (Allentown, Bethlehem, Easton), plus a few Monro
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 95 Highland Ave, Suite 130, Bethlehem, PA 18017 (corporate office); vascular clinic 'The Vascular Center – Easton', 3735 Easton-Nazareth Hwy, Suite 206, Easton, PA 18045
 - **Phone:** (610) 868-1100 (corporate, NPI); Vascular Center Easton (610) 252-8281; alt. IR line (484) 526-4805
-- **Website:** Not captured (site could not be fetched – verify)
+- **Website:** https://www.progressivephysicians.com/
 - **Contact:** Administrator (not public). NPI lists IR physicians incl. Dr. Prashant Patel, Dr. Noy Bassik, Dr. Brandon Shearer, Dr. Michael Neuwirth
 - **Email:** Not public – call the office (no email published)
 - **Specialties:** IR (embolization, venous ablation, dialysis access, PAD), vascular surgery, diagnostic radiology
@@ -51,7 +51,7 @@ Lehigh and Northampton counties (Allentown, Bethlehem, Easton), plus a few Monro
 - **Tier:** B – Independent ASC
 - **Address:** 250 Cetronia Rd, Suite 300, Allentown, PA 18104
 - **Phone:** (484) 223-2880 (alt. (484) 477-0622)
-- **Website:** scoallentown.com (DOH-listed)
+- **Website:** https://scoallentown.com
 - **Contact:** Jeffrey Snodgrass – President (NPI authorized official)
 - **Email:** Not public – call the office (no email published)
 - **Specialties:** Orthopedics, hand, ophthalmology, plastics, pain, colorectal
@@ -65,7 +65,7 @@ Lehigh and Northampton counties (Allentown, Bethlehem, Easton), plus a few Monro
 - **Tier:** B – Independent ASC
 - **Address:** 3147 College Heights Blvd, Allentown, PA 18104
 - **Phone:** (610) 841-2432
-- **Website:** collegeheightsendoscopy.com (DOH-listed)
+- **Website:** https://collegeheightsendoscopy.com
 - **Contact:** Jeffrey Snodgrass – President (NPI); Victoria Bowyer – Administrative Director (second NPI 1578525515)
 - **Email:** Not public – call the office (no email published)
 - **Specialties:** GI endoscopy
@@ -79,7 +79,7 @@ Lehigh and Northampton counties (Allentown, Bethlehem, Easton), plus a few Monro
 - **Tier:** B – Independent ASC
 - **Address:** 4250 Fritch Dr, Bethlehem, PA 18020
 - **Phone:** (610) 954-9040
-- **Website:** valleypainspecialists.com (DOH-listed)
+- **Website:** https://valleypainspecialists.com
 - **Contact:** Dr. Steven A. Mortazavi, MD – President (NPI authorized official), pain medicine
 - **Email:** Not public – call the office (no email published)
 - **Specialties:** Interventional pain, spine injections
@@ -93,7 +93,7 @@ Lehigh and Northampton counties (Allentown, Bethlehem, Easton), plus a few Monro
 - **Tier:** B – Independent ASC
 - **Address:** 2851 Baglyos Cir, Suite 100, Bethlehem, PA 18020
 - **Phone:** (484) 821-0550
-- **Website:** thecenterforspecializedsurgery.com (DOH-listed; could not be opened from this session)
+- **Website:** https://www.thecenterforspecializedsurgery.com
 - **Contact:** Scott Macomber – CFO (NPI authorized official)
 - **Email:** Not public – call the office (no email published)
 - **Specialties:** Orthopedics, ENT, OB/GYN, ophthalmology, podiatry
@@ -107,7 +107,7 @@ Lehigh and Northampton counties (Allentown, Bethlehem, Easton), plus a few Monro
 - **Tier:** B – Independent ASC
 - **Address:** 5201 Hamilton Blvd, Allentown, PA 18106
 - **Phone:** (610) 395-3659 (alt. admin (610) 530-4444)
-- **Website:** sightmd.com (DOH-listed)
+- **Website:** https://www.sightmd.com
 - **Contact:** Lori Feinsilber – Administrator (NPI authorized official)
 - **Email:** Not public – call the office (no email published)
 - **Specialties:** Cataract and eye surgery
@@ -122,6 +122,7 @@ Lehigh and Northampton counties (Allentown, Bethlehem, Easton), plus a few Monro
 - **Tier:** B – Independent ASC
 - **Address:** 201 Drift Ct, Bethlehem, PA 18020
 - **Phone:** (610) 882-9111
+- **Website:** None found
 - **Contact:** Anthony Dippolito – President (NPI); Francine Pagats – Administrator (NPI 1144453689)
 - **Email:** Not public – call the office (no email published)
 - **Specialties:** GI endoscopy (per CMS service flags)
@@ -135,7 +136,7 @@ Lehigh and Northampton counties (Allentown, Bethlehem, Easton), plus a few Monro
 - **Tier:** B – Independent ASC
 - **Address:** 1146 S Cedar Crest Blvd, Allentown, PA 18103
 - **Phone:** (610) 984-1300 (DOH list and CMS); alt. (610) 366-9000 (NPI)
-- **Website:** None listed by DOH
+- **Website:** None found
 - **Contact:** Heather Youse – Billing Manager (NPI authorized official); administrator not public
 - **Email:** Not public – call the office (no email published)
 - **Specialties:** Specialty not confirmed
@@ -149,6 +150,7 @@ Lehigh and Northampton counties (Allentown, Bethlehem, Easton), plus a few Monro
 - **Tier:** B – Independent ASC
 - **Address:** 250 Cetronia Rd, Suite 303, Allentown, PA 18104 (mailing Suite 301)
 - **Phone:** (610) 437-2378
+- **Website:** None found
 - **Contact:** Johnny Chung – Partner (NPI authorized official)
 - **Email:** Not public – call the office (no email published)
 - **Specialties:** Specialty not confirmed
@@ -207,7 +209,7 @@ Lehigh and Northampton counties (Allentown, Bethlehem, Easton), plus a few Monro
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2014 City Line Rd, Suite 101, Bethlehem, PA 18017
 - **Phone:** (610) 264-5199
-- **Website:** azuravascularcare.com/center/lehighvalley; DOH lists kidneyaccess.com
+- **Website:** https://www.azuravascularcare.com/center/lehighvalley/
 - **Contact:** Gregg Miller – Authorized Official (Azura, NPI); Dr. Ravindra Bollu – President, Valley Kidney Access Center LLC (NPI); Dr. Eric Fels – Medical Director, Valley Kidney Specialists (NPI)
 - **Email:** Not public – call the office (no email published)
 - **Specialties:** Dialysis access: fistulagrams, angioplasty/stents, catheters
@@ -222,7 +224,7 @@ Lehigh and Northampton counties (Allentown, Bethlehem, Easton), plus a few Monro
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1685 Valley Center Pkwy, Unit 200, Bethlehem, PA 18017
 - **Phone:** (610) 867-8760
-- **Website:** ocli.net (DOH-listed)
+- **Website:** https://www.ocli.net
 - **Contact:** Tami Santora – AO (NPI; Garden City, NY office); lead physician named in one listing: Dr. Joseph Kavchok Jr., MD
 - **Email:** Not public – call the office (no email published)
 - **Specialties:** Cataract and eye surgery

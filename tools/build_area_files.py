@@ -7,6 +7,7 @@ Writes <area>_gpo_prospects.xlsx and <area>_gpo_outreach.md next to the JSON.
 Format: playbook/file-format.md. Needs openpyxl (pip install openpyxl).
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -24,6 +25,10 @@ TIER_LABEL = {
 PLACEHOLDERS = "`[GPO Name]`, `[X–Y]%`, `[Your Name]`, `[Title]`, `[Phone]`, `[Email]`, `[Website]`"
 
 
+WEBSITE_RE = re.compile(r"^(https?://)?[A-Za-z0-9.-]+\.[A-Za-z]{2,}(/\S*)?$")
+DIRECTORIES = ("zocdoc", "healthgrades", "yelp", "npiregistry", "vitals.com", "webmd")
+
+
 def load(path):
     data = json.loads(path.read_text())
     facs = data.get("facilities") or []
@@ -32,6 +37,9 @@ def load(path):
         missing = [k for k in REQUIRED if not f.get(k)]
         if missing:
             problems.append(f"  #{i} {f.get('facility', '?')}: missing {', '.join(missing)}")
+        w = (f.get("website") or "").strip()
+        if w and (w != "None found" and not WEBSITE_RE.match(w) or any(d in w.lower() for d in DIRECTORIES)):
+            problems.append(f"  #{i} {f.get('facility', '?')}: website must be a URL or exactly \"None found\" (put doubts in notes), not {w[:40]!r}")
         if f.get("tier") not in TIER_LABEL:
             problems.append(f"  #{i} {f.get('facility', '?')}: tier must be A, B or C")
         if bool(f.get("email_subject")) != bool(f.get("email_body")):

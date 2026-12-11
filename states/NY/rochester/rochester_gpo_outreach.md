@@ -26,7 +26,7 @@ Monroe County plus Ontario, Wayne, Livingston and Genesee counties. THIN AREA, N
 | 10 | C | Gastroenterology Group of Rochester, LLP (GI Alliance), incl. Greater Rochester Digestive & Liver Diseases Center | GI group + endoscopy center (NPI coded as ASC; not a Medicare ASC); GI Alliance member | 2080 S Clinton Ave, Rochester, NY 14618 (practice); endoscopy center 222 Alexander St, Suite 3100 (alt. Suite 5000), Rochester, NY 14607 | (585) 271-2800 (alt. (585) 325-2390 for the Alexander St center, NPI) | Dr. Anil Sharma – Managing Partner (NPI authorized official, GGR LLP); Dr. William Chey – Medical Director of the Alexander St center (NPI, may be dated) |
 | 11 | C | USA Vein Clinics – Rochester (USA Clinics Group) | National vein OBL chain | 1892 S Winton Rd, Suite 190B, Rochester (Brighton), NY 14618 | (585) 505-8255 | Corporate supply chain (USA Clinics Group) |
 | 12 | C | Borg & Ide Imaging (RadNet) | Imaging group with interventional radiology services (RadNet-owned) | Saredon Place and other Rochester-area sites (radnet.com/borg-and-ide/locations); Ridgeway Ave site lists vascular & IR | Use radnet.com/borg-and-ide scheduling line | RadNet corporate supply chain |
-| 13 | C | FLH Medical, PC – Gastroenterology (Finger Lakes Health) | Hospital-system GI practice with office endoscopy (Ontario County) | 821 Pre-Emption Rd, Suite 300, Geneva, NY 14456 (Ontario County) | (315) 787-5310 | Wendy Disbrow – CAO (NPI authorized official); Dr. Christine Yu – gastroenterologist |
+| 13 | C | FLH Medical, PC – Gastroenterology (Finger Lakes Health) | Hospital-system GI practice with office endoscopy (Ontario County) | 1150 State Route 5 & 20, Geneva, NY 14456 (Ontario County) | (315) 787-5310 | Wendy Disbrow – CAO (NPI authorized official); Dr. Christine Yu – gastroenterologist |
 
 ## Facility details
 
@@ -35,6 +35,7 @@ Monroe County plus Ontario, Wayne, Livingston and Genesee counties. THIN AREA, N
 - **Tier:** B – Independent ASC
 - **Address:** 980 Westfall Rd, Suite 300, Rochester, NY 14618
 - **Phone:** (585) 295-8500
+- **Website:** https://www.brightonsurgery.com/
 - **Contact:** Cody Blackley – Chief Operating Officer (NPI authorized official). A 2015 patient-rights form lists physician owners Drs. Allan Robbins, Andrew Goodfriend, Brian Connolly, Dennis Asselin (list cut off; verify current owners)
 - **Email:** Not public – call main line
 - **Specialties:** Ophthalmology, orthopedics, podiatry/foot surgery
@@ -48,6 +49,7 @@ Monroe County plus Ontario, Wayne, Livingston and Genesee counties. THIN AREA, N
 - **Tier:** B – Independent ASC
 - **Address:** 135 Canal Landing Blvd, Rochester (Greece), NY 14626
 - **Phone:** (585) 857-6305 (CMS); practice main line (585) 328-0153 (alt. (585) 225-0270 in a price listing)
+- **Website:** https://www.cornerstoneeye.com/
 - **Contact:** Dr. Steve B. Park, MD – Owner (NPI authorized official), founder of Cornerstone Eye Associates
 - **Email:** Not public – call practice
 - **Specialties:** Cataract, cornea/keratoconus, glaucoma, LASIK
@@ -61,6 +63,7 @@ Monroe County plus Ontario, Wayne, Livingston and Genesee counties. THIN AREA, N
 - **Tier:** B – Independent ASC
 - **Address:** 325 West St, Canandaigua, NY 14424 (Ontario County)
 - **Phone:** (585) 394-2020
+- **Website:** https://theeyecarecenter.com/
 - **Contact:** Dr. Holly B. Hindman, MD, MPH – Managing Member (NPI authorized official, surgical services PLLC); Dr. Sungjun J. Hwang, MD – President, Finger Lakes Ophthalmology, PC
 - **Email:** Not public – call office
 - **Specialties:** Cataract surgery (incl. laser cataract), YAG, cornea, glaucoma, eyelid
@@ -74,6 +77,7 @@ Monroe County plus Ontario, Wayne, Livingston and Genesee counties. THIN AREA, N
 - **Tier:** B – Independent ASC
 - **Address:** 2440 Ridgeway Ave, Suite 100, Rochester, NY 14626
 - **Phone:** (585) 720-1550
+- **Website:** https://www.rocgastro.com/
 - **Contact:** Dr. Andrej Strapko, MD – Partner (NPI authorized official). Other GIs: Drs. Manish Madan, Anthony Baratta, Alexander Dao, Mark Pereira
 - **Email:** Not public – call office
 - **Specialties:** Colonoscopy, polypectomy, upper endoscopy
@@ -101,6 +105,7 @@ Monroe County plus Ontario, Wayne, Livingston and Genesee counties. THIN AREA, N
 - **Tier:** B – Independent ASC
 - **Address:** 973 East Ave, Suite 101, Rochester, NY 14607
 - **Phone:** (585) 244-1000 (NPI); alt. (585) 721-4680 (CMS/NYS DOH; CMS shows the same number for RRH's Unity Linden Oaks SC – verify)
+- **Website:** https://www.quatela.com/about/the-lindsay-house/
 - **Contact:** Katherine Sheridan – Clinical Director (NPI authorized official)
 - **Email:** Not public – call
 - **Specialties:** Facial plastic and cosmetic surgery, oculoplastics
@@ -159,11 +164,12 @@ Monroe County plus Ontario, Wayne, Livingston and Genesee counties. THIN AREA, N
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2080 S Clinton Ave, Rochester, NY 14618 (practice); endoscopy center 222 Alexander St, Suite 3100 (alt. Suite 5000), Rochester, NY 14607
 - **Phone:** (585) 271-2800 (alt. (585) 325-2390 for the Alexander St center, NPI)
+- **Website:** https://gialliance.com/gastroenterology-group-of-rochester-main-office
 - **Contact:** Dr. Anil Sharma – Managing Partner (NPI authorized official, GGR LLP); Dr. William Chey – Medical Director of the Alexander St center (NPI, may be dated)
 - **Email:** Not public – call office
 - **Specialties:** Colonoscopy, upper endoscopy, capsule endoscopy, fecal transplant
-- **Chain:** GI Alliance (Cardinal Health)
-- **Notes:** Dec 2024 press release says GGR is part of GI Alliance (majority-owned by Cardinal Health), so tier C. Sister entity 'Texas Digestive Disease Consultants PLLC' (NPI 1568283422, 2024) shares GGR's address and phone. NPI also shows 919 Westfall Rd Bldg C-100. The Alexander St center now uses GGR's phone in one directory, so it was probably absorbed. STATUS UNCERTAIN: no current CMS ASC record.
+- **Chain:** GI Alliance / Cardinal Health
+- **Notes:** Dec 2024 press release says GGR is part of GI Alliance (majority-owned by Cardinal Health), so tier C. Sister entity 'Texas Digestive Disease Consultants PLLC' (NPI 1568283422, 2024) shares GGR's address and phone. NPI also shows 919 Westfall Rd Bldg C-100. The Alexander St center now uses GGR's phone in one directory, so it was probably absorbed. STATUS UNCERTAIN: no current CMS ASC record. Chain detail: GI Alliance (Cardinal Health).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1366535940 GGR LLP; NPI 1366640575 Greater Rochester Digestive & Liver Diseases Center; NPI 1568283422); manilatimes.net/2024/12/18 (GlobeNewswire: Gastroenterology Group of Rochester welcomes new physicians, GI Alliance); cortico.health/clinics/city-of-rochester-ny/greater-rochester-digestive-liver-diseases-center-76530/; freida.ama-assn.org/institution/350007
 
 ---
@@ -201,13 +207,14 @@ Monroe County plus Ontario, Wayne, Livingston and Genesee counties. THIN AREA, N
 ### 13. FLH Medical, PC – Gastroenterology (Finger Lakes Health)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
-- **Address:** 821 Pre-Emption Rd, Suite 300, Geneva, NY 14456 (Ontario County)
+- **Address:** 1150 State Route 5 & 20, Geneva, NY 14456 (Ontario County)
 - **Phone:** (315) 787-5310
+- **Website:** https://www.flhealth.org/location/finger-lakes-gastroenterology
 - **Contact:** Wendy Disbrow – CAO (NPI authorized official); Dr. Christine Yu – gastroenterologist
 - **Email:** Not public
 - **Specialties:** Colonoscopy, EGD
 - **Chain:** Finger Lakes Health
-- **Notes:** Physician arm of Finger Lakes Health (Geneva General Hospital). 2024 Medicare data shows high office-setting endoscopy volume (Dr. Yu: 124 EGD, 97+67 colonoscopy). Hospital-owned, so tier C.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1164766325; NPI 1447496807); data.cms.gov Medicare Physician & Other Practitioners by Provider and Service 2024 (NPI 1447496807; POS O)
+- **Notes:** Physician arm of Finger Lakes Health (Geneva General Hospital). 2024 Medicare data shows high office-setting endoscopy volume (Dr. Yu: 124 EGD, 97+67 colonoscopy). Hospital-owned, so tier C. WEBSITE CHECK 2026-12-11: Finger Lakes Health says Finger Lakes Gastroenterology moved (2023) from 821 Pre-Emption Rd, Suite 300, Geneva, NY 14456 to 1150 State Route 5 & 20; phone unchanged. Procedures at Geneva General Hospital and Finger Lakes Surgery Center.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1164766325; NPI 1447496807); data.cms.gov Medicare Physician & Other Practitioners by Provider and Service 2024 (NPI 1447496807; POS O); flhealth.org/patients-visitors/news/2023-news/finger-lakes-gastroenterology-moves-to-new-location
 
 ---

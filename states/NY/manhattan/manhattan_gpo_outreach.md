@@ -39,7 +39,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 | 23 | B | Hudson Surgery Center, LLC | Multi-specialty ASC (3 ORs, Medicare-certified; accredited by AAAASF per CMS POS) | 234-238 E 23rd St, New York, NY 10010 | (203) 917-0793 (NPI/CMS; CT number) | Valentyna Mino – Administrator (NPI authorized official) |
 | 24 | B | Hudson Yards Surgery Center, LLC (dba Hudson Specialty Surgery Center; also Westside ASC, LLC) | Ophthalmic ASC (3 ORs, Medicare-certified) | 450 W 31st St, Unit 2S, New York, NY 10001 | (212) 604-9800 (NPI); alt. (646) 422-7571 (Westside ASC, CMS) | Dr. John J. Khadem, MD, MPH – Owner / Director (retina surgeon) |
 | 25 | B | Retinal Ambulatory Surgery Center of New York, Inc. | Ophthalmic (retina) ASC (2 ORs, Medicare-certified; accredited by The Joint Commission per CMS POS) | 138-140 E 80th St, New York, NY 10075 | (212) 772-6830 (NPI); alt. (212) 772-0600 (CMS) | Ben Cohen – Owner (NPI authorized official) |
-| 26 | B | Manhattan Surgery Center (Roosevelt Surgery Center, LLC) | Multi-specialty ASC (4 ORs, Medicare-certified) – STATUS UNCERTAIN | 619 W 54th St, Suite 602, New York, NY 10019 | (212) 231-7778 (NPI; CMS shows the same number with an extra leading 1) | Jacqueline Jones – President (NPI authorized official) |
+| 26 | B | Manhattan Surgery Center (Roosevelt Surgery Center, LLC) | Multi-specialty ASC (4 ORs, Medicare-certified) | 619 W 54th St, Suite 602, New York, NY 10019 | (212) 231-7778 (NPI; CMS shows the same number with an extra leading 1) | Jacqueline Jones – President (NPI authorized official) |
 | 27 | C | USA Vein Clinics / USA Vascular Centers – Manhattan sites (USA Clinics Group) | National OBL chain – vein, vascular | 1153 1st Ave, New York, NY 10065 (Lenox Hill); 262 W 145th St, 10039 (Harlem); 314 W 23rd St, 10011 (Chelsea); 155 Dyckman St, 10040 (Inwood); 122 Fulton St, Fl 5, 10038 (Lower Manhattan); Washington Heights 1264 St Nicholas Ave, 10033 and East Harlem 1974 1st Ave (both verify) | (888) 768-3467 (central scheduling) | Corporate supply chain (not public) |
 | 28 | C | Metro Vein Centers – Manhattan (Midtown & SoHo) | Vein clinic chain ([accreditation detail removed]) | 111 E 57th St, Suite 202, New York, NY 10022 (Midtown flagship); 100 Crosby St, Room 406, New York, NY 10012 (SoHo) | Not confirmed – use metroveincenters.com | Corporate procurement (not public) |
 | 29 | C | Vein Treatment Clinic – Manhattan (Midtown & FiDi) (VIP Medical Group) | Vein clinic chain | 290 Madison Ave, Fl 2, New York, NY 10017 (Midtown); 156 William St, 3rd Fl, New York, NY 10038 (FiDi) | Not confirmed – use veintreatmentclinic.com | Corporate procurement (not public) |
@@ -73,7 +73,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 166 E 88th St, Fl 1, New York, NY 10128
 - **Phone:** (212) 433-4421 (NPI)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Vicken Pamoukian, MD – Vascular Surgeon, President/Owner (NPI authorized official)
 - **Email:** Not public – call (212) 433-4421
 - **Specialties:** Office vein procedures; outpatient angiography and stenting (PAD)
@@ -87,11 +87,11 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 372 Central Park W, Apt/Suite 1D, New York, NY 10025
 - **Phone:** (212) 516-8772 (NPI)
-- **Website:** No official site confirmed (only unofficial github.io / pages.dev pages)
+- **Website:** None found
 - **Contact:** Dr. Amir Salem, MD – Founder, Vascular & Interventional Radiologist
 - **Email:** Not public – call (212) 516-8772
 - **Specialties:** Vein ablation, sclerotherapy; vascular causes of knee pain (embolization not confirmed)
-- **Notes:** Independent IR-led practice, mostly listed in Manhattan (per NY state notes). Second entity Radiology Specialist NYC PC (NPI 1639034820, 83 Spring St). A separate Zocdoc profile shows Forest Hills and Great Neck offices – same doctor not confirmed. Practice web pages are promotional and unofficial.
+- **Notes:** Independent IR-led practice, mostly listed in Manhattan (per NY state notes). Second entity Radiology Specialist NYC PC (NPI 1639034820, 83 Spring St). A separate Zocdoc profile shows Forest Hills and Great Neck offices – same doctor not confirmed. Practice web pages are promotional and unofficial. Only unofficial-looking github.io / pages.dev pages found.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1114729423 Dr Amir Salem PLLC; 1639034820 Radiology Specialist NYC PC; 1326487513 Amir Salem MD); vitals.com/doctors/1qg034/amir-salem; zocdoc.com/doctor/amir-salem-md-712951; connect.medicalnewstoday.com/provider/dr-amir-salem-1326487513
 
 ---
@@ -101,7 +101,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 327 E 65th St, New York, NY 10065
 - **Phone:** (212) 249-6117 (NPI); alt. 1-888-334-8346 (eDoctors)
-- **Website:** Not confirmed (veindirectory.org profile)
+- **Website:** None found
 - **Contact:** Dr. Luis Navarro, MD, FACS – Founder & Medical Director (est. 1982)
 - **Email:** Not public – call (212) 249-6117
 - **Specialties:** Endovenous laser ("Endolaser"), sclerotherapy, laser, ambulatory vein surgery
@@ -115,7 +115,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 32 E 37th St, Suite M014, New York, NY 10016
 - **Phone:** (212) 365-8788 (NPI, Doximity)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Ross T. Lyon, MD – Vascular & Endovascular Surgeon (NPI authorized official)
 - **Email:** Not public – call (212) 365-8788
 - **Specialties:** Venous disease, varicose veins, endovascular care
@@ -129,11 +129,11 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 108 E 96th St, Front 1, New York, NY 10128 (practice sites); also 380 2nd Ave, Ste 1004, New York, NY 10010. NPI address: 161 Madison Ave, Rm 9SE, New York, NY 10016 – verify current office
 - **Phone:** (212) 473-1877 (NPI) – the two practice sites list different numbers, verify
-- **Website:** veinsdoc.com; varicoseveintreatmentnyc.com
+- **Website:** veinsdoc.com
 - **Contact:** Dr. Norman Chideckel, MD – Surgeon / practice lead
 - **Email:** Not public – call (212) 473-1877 or use website contact form
 - **Specialties:** Endovenous laser ablation, phlebectomy, sclerotherapy
-- **Notes:** Independent vein surgeon; addresses differ across NPI, MapQuest and his own sites – confirm by phone. The 380 2nd Ave office is in the Gramercy Surgery Center building.
+- **Notes:** Independent vein surgeon; addresses differ across NPI, MapQuest and his own sites – confirm by phone. The 380 2nd Ave office is in the Gramercy Surgery Center building. Website not confirmed; the practice may also use varicoseveintreatmentnyc.com – verify which is current.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1548377096); veinsdoc.com; varicoseveintreatmentnyc.com; mapquest.com/us/new-york/vascular-surgery-vein-center-372867027
 
 ---
@@ -143,7 +143,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1787 Madison Ave, Suite 50C, New York, NY 10035
 - **Phone:** (212) 348-9400 (NPI, directories)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Henock Saint-Jacques, MD, FACC – Owner, Interventional Cardiologist
 - **Email:** Not public – call (212) 348-9400
 - **Specialties:** Cardiology incl. peripheral vascular disease; stress tests, echo
@@ -157,7 +157,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 111 Wadsworth Ave, New York, NY 10033 (Washington Heights)
 - **Phone:** (973) 795-4309 (NPI; NJ number)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Deanne Vanjonack – COO (NPI authorized official); physicians not public
 - **Email:** Not public – call (973) 795-4309
 - **Specialties:** Registered taxonomies: interventional cardiology, vascular & interventional radiology
@@ -171,7 +171,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 20 E 46th St, Fl 9, New York, NY 10017
 - **Phone:** (347) 868-1902 (NPI); alt. (212) 241-5586 / (212) 257-0031 (directories)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Prakash Krishnan, MD, FACC, FSCAI – Owner (NPI authorized official), interventional cardiologist
 - **Email:** Not public – call (347) 868-1902
 - **Specialties:** Peripheral/endovascular intervention, coronary intervention
@@ -199,11 +199,11 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** Manhattan: 1041 3rd Ave, Suite 201, New York, NY 10065 (Sartawi NPI location, updated 2026-03; same suite as OMNY Medical Group); alt. 635 Madison Ave, New York, NY 10022 (directory). Long Island: 377 Pearsall Ave, Ste B, Cedarhurst, NY 11516 (company NPIs) and 14 Franklin Pl, Woodmere (Integra Vascular – verify). Brooklyn: 2361 Nostrand Ave, Brooklyn, NY 11210. Bronx: 3620 E Tremont Ave
 - **Phone:** (212) 319-3977 (Sartawi NPI, Manhattan); (516) 862-4900 (Cedarhurst company NPIs)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Dr. Rami Sartawi, MD, RPVI – President (company NPIs); Medical Director, Integra Vascular since 2021; diagnostic and interventional radiologist
 - **Email:** Not public – call (212) 319-3977 or (516) 862-4900
 - **Specialties:** PAD / endovascular intervention, vein, vascular IR
-- **Notes:** Listed in Manhattan because his current individual NPI (updated March 2026) gives Manhattan as his main location. His company NPIs (Empire Vascular LLC 1750057006; Empire State Interventional & Endovascular Medicine PC 1568041739) are older (2021) and in Cedarhurst. The Long Island list left him for Manhattan, and he is not on the Brooklyn list. Office lab supported by CMS data: Dr. Sartawi's 2024 Medicare billing at 1041 3rd Ave, Ste 201 shows office lower-extremity atherectomy (CPT 37225, 48; 37229, 59), pelvic/leg arterial catheterisation (36247, 31), vein ablation (36475/36478) and heavy sclerotherapy (36465, 769), plus arterial/venous duplex. [accreditation detail removed] (Woodmere site). IMPORTANT: his Manhattan address and phone are the same as OMNY Medical Group / OMNI Medical of NY / Alpha Ambulatory Surgery Center (row above), and directories list him under 'Omny Vein and Cardiovascular' – likely one group, so pitch together and don't double-count. His NPI also lists out-of-state sites (Pikeville KY, Orlando FL) and East Setauket.
+- **Notes:** Listed in Manhattan because his current individual NPI (updated March 2026) gives Manhattan as his main location. His company NPIs (Empire Vascular LLC 1750057006; Empire State Interventional & Endovascular Medicine PC 1568041739) are older (2021) and in Cedarhurst. The Long Island list left him for Manhattan, and he is not on the Brooklyn list. Office lab supported by CMS data: Dr. Sartawi's 2024 Medicare billing at 1041 3rd Ave, Ste 201 shows office lower-extremity atherectomy (CPT 37225, 48; 37229, 59), pelvic/leg arterial catheterisation (36247, 31), vein ablation (36475/36478) and heavy sclerotherapy (36465, 769), plus arterial/venous duplex. [accreditation detail removed] (Woodmere site). IMPORTANT: his Manhattan address and phone are the same as OMNY Medical Group / OMNI Medical of NY / Alpha Ambulatory Surgery Center (row above), and directories list him under 'Omny Vein and Cardiovascular' – likely one group, so pitch together and don't double-count. His NPI also lists out-of-state sites (Pikeville KY, Orlando FL) and East Setauket. No official site found for Empire Vascular or Integra Vascular.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1063679447 Rami Sartawi; 1750057006 Empire Vascular LLC; 1568041739 Empire State Interventional & Endovascular Medicine PC); data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1063679447: 37225, 37229, 36247 in office at 1041 3rd Ave); theorg.com/org/integra-vascular/org-chart/rami-sartawi-m-d; zocdoc.com/doctor/rami-sartawi-md-rpvi-416267; everydayhealth.care/providers/2610255/dr-rami-sartawi-md
 
 ---
@@ -213,11 +213,11 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 136 E 57th St, Suite 1001, New York, NY 10022
 - **Phone:** Not confirmed – see Zocdoc/Doximity listing
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Dr. Bradley Radwaner, MD, FACC – Founder & Medical Director (cardiologist; Lenox Hill privileges per press release)
 - **Email:** Not public – call the office (number not confirmed)
 - **Specialties:** Radiofrequency vein ablation, venous insufficiency, varicose/spider veins; preventive cardiology
-- **Notes:** Independent cardiologist-led vein practice. Service details come from a Dec 2025 self-promotional press release – verify. Phone and NPI not yet confirmed.
+- **Notes:** Independent cardiologist-led vein practice. Service details come from a Dec 2025 self-promotional press release – verify. Phone and NPI not yet confirmed. A Dec 2025 press release confirms the practice at 136 E 57th St; no site address confirmed.
 - **Sources:** doximity.com/cv/bradley-radwaner-md-2; zocdoc.com/doctor/bradley-radwaner-md-facc-308775; markets.financialcontent.com (abnewswire 2025-12-6, Elite Veins New York...)
 
 ---
@@ -241,7 +241,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** B – Independent ASC
 - **Address:** 1049 5th Ave, New York, NY 10028; extension clinic 305 E 47th St, New York, NY 10017
 - **Phone:** (212) 772-6667 (NPI/CMS); extension clinic (631) 495-5262 (CMS)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Anthony DeGradi – Managing Partner (NPI authorized official, updated 2026-12-10)
 - **Email:** Not public – call (212) 772-6667
 - **Specialties:** Ophthalmology, orthopedics, pain, plastics; extension clinic: ortho, pain, other
@@ -255,11 +255,11 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** B – Independent ASC
 - **Address:** 1210 2nd Ave, New York, NY 10065
 - **Phone:** (646) 928-5900 (NPI/CMS); alt. (212) 751-2100 (Midtown Surgery Center NPI)
-- **Website:** Not found
+- **Website:** midtownsurgery.com
 - **Contact:** Ashley Poulos – Administrator (NPI authorized official for both entities)
 - **Email:** Not public – call (646) 928-5900
 - **Specialties:** Endoscopy, orthopedics, pain, plastics, other
-- **Notes:** Two operating entities share the site (New York Center for Ambulatory Surgery LLC NPI 1467933002; Midtown Surgery Center LLC NPI 1770810798). State records conflict on which operator is current. FREIDA lists ownership as non-profit – verify, could be hospital-linked. CMS CCN 33C0001190 (and 33C0001114 for Midtown Surgery Center).
+- **Notes:** Two operating entities share the site (New York Center for Ambulatory Surgery LLC NPI 1467933002; Midtown Surgery Center LLC NPI 1770810798). State records conflict on which operator is current. FREIDA lists ownership as non-profit – verify, could be hospital-linked. CMS CCN 33C0001190 (and 33C0001114 for Midtown Surgery Center). Website: Midtown Surgery Center site (seen through a mirror page saying it moved to 1210 Second Ave); not opened directly – verify.
 - **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001190, 33C0001114); npiregistry.cms.hhs.gov (NPI 1467933002, 1770810798); opengovny.com/health-facility/10373; freida.ama-assn.org/institution/359738
 
 ---
@@ -269,13 +269,13 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** B – Independent ASC
 - **Address:** 535 2nd Ave, New York, NY 10016
 - **Phone:** (212) 889-5477 (NPI/CMS)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Elizabeth Yuen – Administrator (NPI, updated 2026-09); Dr. Alex Sherman – Medical Director (older NPI listing)
 - **Email:** Not public – call (212) 889-5477
 - **Specialties:** GI endoscopy
-- **Chain:** Covenant Physician Partners (management partner – verify)
-- **Notes:** A clinic directory says it partners with Covenant Physician Partners (physician-services / ASC management company) – verify; if Covenant holds a majority it is tier C. Open since 2004. CMS CCN 33C0001078.
-- **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001078); npiregistry.cms.hhs.gov (NPI 1912909169); cortico.health/clinics/new-york-ny/kips-bay-endoscopy-center-66904; opengovny.com/health-facility/6624
+- **Chain:** Covenant Physician Partners / Covenant Surgical Partners
+- **Notes:** A clinic directory says it partners with Covenant Physician Partners (physician-services / ASC management company) – verify; if Covenant holds a majority it is tier C. Open since 2004. CMS CCN 33C0001078. Open (checked 2026-12-11): NPI updated 2026-09 at 535 2nd Ave, ~2,550 Medicare services billed in 2024 and 3,883 colonoscopy cases in the 2025 CMS ASC quality release; the 'closed' listings are stale. Covenant tie confirmed by a clinic directory only – verify. Chain detail: Covenant Physician Partners (management partner – verify).
+- **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001078); npiregistry.cms.hhs.gov (NPI 1912909169); cortico.health/clinics/new-york-ny/kips-bay-endoscopy-center-66904; opengovny.com/health-facility/6624; data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1912909169; data.cms.gov/provider-data ASC Quality Measures – Facility, 2025 release (dataset 4jcv-atw7) – CCN 33C0001078
 
 ---
 
@@ -298,12 +298,12 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** B – Independent ASC
 - **Address:** 619 W 54th St, 8th Fl, New York, NY 10019
 - **Phone:** (212) 874-3384 (NPI); alt. (646) 878-2350 (CMS)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Administrator (not public). Christine Frasco – Director, HR (NPI authorized official)
 - **Email:** Not public – call (212) 874-3384
 - **Specialties:** GI endoscopy
-- **Chain:** Frontier Healthcare (management partner)
-- **Notes:** Founded by gastroenterologists affiliated with St. Luke's-Roosevelt, with Frontier Healthcare as management partner (same model as the Queens Frontier centers, tier B per decisions 2026-12-11). Check whether Mount Sinai (St. Luke's-Roosevelt's successor) holds a stake – if so, tier C. CMS CCN 33C0001127.
+- **Chain:** Frontier Healthcare
+- **Notes:** Founded by gastroenterologists affiliated with St. Luke's-Roosevelt, with Frontier Healthcare as management partner (same model as the Queens Frontier centers, tier B per decisions 2026-12-11). Check whether Mount Sinai (St. Luke's-Roosevelt's successor) holds a stake – if so, tier C. CMS CCN 33C0001127. Chain detail: Frontier Healthcare (management partner).
 - **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001127); npiregistry.cms.hhs.gov (NPI 1588938682); beckersasc.com/?p=17314 (West Side GI opens); press-news.org/63093-west-side-gi-launches...
 
 ---
@@ -313,7 +313,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** B – Independent ASC
 - **Address:** 201 E 93rd St, 2nd Fl, New York, NY 10128
 - **Phone:** (212) 897-1006 (NPI); alt. (917) 281-0100 (CMS)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Maria Rodriguez – Administrator (NPI authorized official)
 - **Email:** Not public – call (212) 897-1006
 - **Specialties:** GI endoscopy
@@ -331,8 +331,8 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Contact:** Jeffrey Singerman – Administrator (Manhattan Endoscopy, NPI); Juliana De Campos – Administrator (Liberty, NPI)
 - **Email:** Not public – call (212) 682-2828
 - **Specialties:** GI endoscopy
-- **Chain:** Summit Health / Gotham Gastroenterology (affiliation – verify ownership)
-- **Notes:** Gotham Gastroenterology physicians operate at both (Summit Health 2021 announcement). Summit Health (now with VillageMD) is a corporate group, so ASC ownership needs checking: if Summit owns them, tier C. 7 ORs at Manhattan Endoscopy, 3 at Liberty. CMS CCN 33C0001119, 33C0001166.
+- **Chain:** Summit Health
+- **Notes:** Gotham Gastroenterology physicians operate at both (Summit Health 2021 announcement). Summit Health (now with VillageMD) is a corporate group, so ASC ownership needs checking: if Summit owns them, tier C. 7 ORs at Manhattan Endoscopy, 3 at Liberty. CMS CCN 33C0001119, 33C0001166. Chain detail: Summit Health / Gotham Gastroenterology (affiliation – verify ownership).
 - **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001119, 33C0001166); npiregistry.cms.hhs.gov (NPI 1124324181, 1689029316); summithealth.com/news/summit-health-adds-gotham-gastroenterology...; doctor.webmd.com/practice/liberty-endoscopy-center-22220610-8245-4065-9bc1-eba0e8c1792d
 
 ---
@@ -342,7 +342,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** B – Independent ASC
 - **Address:** 800 2nd Ave, 7th Fl, New York, NY 10017
 - **Phone:** (212) 867-0609 (NPI/CMS)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Maureen Karabin – Manager, Business Office Operations (NPI authorized official); Administrator not public
 - **Email:** Not public – call (212) 867-0609
 - **Specialties:** Orthopedics, other
@@ -356,7 +356,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** B – Independent ASC
 - **Address:** 438 W 51st St, 5th Fl, New York, NY 10019
 - **Phone:** (212) 584-9526 (NPI); alt. (212) 584-3526 (CMS)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Aaron Kessler – Chief Operating Officer (NPI authorized official)
 - **Email:** Not public – call (212) 584-9526
 - **Specialties:** Orthopedics, pain, other
@@ -370,7 +370,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** B – Independent ASC
 - **Address:** 234-238 E 23rd St, New York, NY 10010
 - **Phone:** (203) 917-0793 (NPI/CMS; CT number)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Valentyna Mino – Administrator (NPI authorized official)
 - **Email:** Not public – call (203) 917-0793
 - **Specialties:** Orthopedics, pain, other
@@ -384,7 +384,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** B – Independent ASC
 - **Address:** 450 W 31st St, Unit 2S, New York, NY 10001
 - **Phone:** (212) 604-9800 (NPI); alt. (646) 422-7571 (Westside ASC, CMS)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. John J. Khadem, MD, MPH – Owner / Director (retina surgeon)
 - **Email:** Not public – call (212) 604-9800
 - **Specialties:** Ophthalmology / retina
@@ -398,12 +398,12 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** B – Independent ASC
 - **Address:** 138-140 E 80th St, New York, NY 10075
 - **Phone:** (212) 772-6830 (NPI); alt. (212) 772-0600 (CMS)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Ben Cohen – Owner (NPI authorized official)
 - **Email:** Not public – call (212) 772-6830
 - **Specialties:** Retina / vitreous surgery
-- **Notes:** Small single-specialty eye ASC; no chain found. CMS ZIP shows 10018 (typo; 10075 per NPI). CMS CCN 33C0001096.
-- **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001096); npiregistry.cms.hhs.gov (NPI 1508810656)
+- **Notes:** Small single-specialty eye ASC; no chain found. CMS ZIP shows 10018 (typo; 10075 per NPI). CMS CCN 33C0001096. Open (checked 2026-12-11): ~1,530 Medicare services billed in 2024 (mostly cataract 66984 and retina 67036); the 'closed' map labels are stale. Next door to Retina Associates of New York (140 E 80th St, Dr. Ben Cohen) – likely the owners' practice.
+- **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001096); npiregistry.cms.hhs.gov (NPI 1508810656); data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1508810656
 
 ---
 
@@ -412,12 +412,12 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** B – Independent ASC
 - **Address:** 619 W 54th St, Suite 602, New York, NY 10019
 - **Phone:** (212) 231-7778 (NPI; CMS shows the same number with an extra leading 1)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Jacqueline Jones – President (NPI authorized official)
 - **Email:** Not public – call (212) 231-7778
 - **Specialties:** Endoscopy, ophthalmology, orthopedics, other
-- **Notes:** Active in the CMS Q3 2026 file, but one directory lists it as closed – confirm it is operating. Same building as West Side GI; no link found. Open since 2013. CMS CCN 33C0001133.
-- **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001133); npiregistry.cms.hhs.gov (NPI 1598039125); opengovny.com/health-facility/9490; carelistings.com/surgical-centers/manhattan-ny/manhattan-surgery-center
+- **Notes:** Same building as West Side GI; no link found. Open since 2013. CMS CCN 33C0001133. Open (checked 2026-12-11): ~1,500 Medicare services billed in 2024 (ortho, eye, breast); the 'closed' listings are stale. Opened 2013 as a partnership of Roosevelt Hospital (now Mount Sinai West), local surgeons and ASCOA (Becker's 2012) – check whether Mount Sinai still holds equity; if a majority, tier C.
+- **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001133); npiregistry.cms.hhs.gov (NPI 1598039125); opengovny.com/health-facility/9490; carelistings.com/surgical-centers/manhattan-ny/manhattan-surgery-center; data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1598039125; beckersasc.com – ASCOA partners with New York City hospital, local surgeons for new surgery center
 
 ---
 
@@ -460,8 +460,8 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Contact:** Corporate procurement (not public)
 - **Email:** Not public – use veintreatmentclinic.com
 - **Specialties:** Vein ablation (RFA, EVLA), VenaSeal, sclerotherapy
-- **Chain:** Vein Treatment Clinic (VIP Medical Group)
-- **Notes:** Chain already logged (VIP Medical Group). The Manhattan sites appear to be the group's flagships – likely where corporate purchasing sits.
+- **Chain:** VIP Medical Group
+- **Notes:** Chain already logged (VIP Medical Group). The Manhattan sites appear to be the group's flagships – likely where corporate purchasing sits. Chain detail: Vein Treatment Clinic (VIP Medical Group).
 - **Sources:** veintreatmentclinic.com/locations/new-york/midtown; veintreatmentclinic.com/locations/new-york/manhattan; veintreatmentclinic.com/doctor/dr-gulshan-sethi
 
 ---
@@ -486,12 +486,12 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 36 E 31st St, 10th Fl, New York, NY 10016 (CMS); NPI location 250 Park Ave S, 8th Fl, New York, NY 10003 – verify
 - **Phone:** (212) 979-3237 (NPI/CMS)
-- **Website:** Not found
+- **Website:** gpddc.com
 - **Contact:** Corporate (Surgery Partners). NPI authorized official: Jennifer Baldock, Surgery Partners EVP
 - **Email:** Not public – call (212) 979-3237
 - **Specialties:** GI endoscopy
 - **Chain:** Surgery Partners
-- **Notes:** Chain already logged (Surgery Partners). Its NPI official is a Surgery Partners executive, which points to Surgery Partners ownership. CMS ZIP 10033 looks like a typo. CMS CCN 33C0001100.
+- **Notes:** Chain already logged (Surgery Partners). Its NPI official is a Surgery Partners executive, which points to Surgery Partners ownership. CMS ZIP 10033 looks like a typo. CMS CCN 33C0001100. Website domain seen in a brand listing for GPDDC; not opened – verify.
 - **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001100); npiregistry.cms.hhs.gov (NPI 1619166097); theorg.com/org/surgery-partners/org-chart/jennifer-baldock
 
 ---
@@ -501,13 +501,13 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 380 2nd Ave, Concourse A, New York, NY 10010
 - **Phone:** (212) 375-1065 (NPI/CMS)
-- **Website:** Not found
+- **Website:** mountsinai.org
 - **Contact:** Helen Lowenwirth – Administrator (NPI authorized official)
 - **Email:** Not public – call (212) 375-1065
 - **Specialties:** GI endoscopy, pain management
-- **Chain:** Mount Sinai Health System; Physicians Endoscopy (PE GI Solutions)
-- **Notes:** JV of Beth Israel Medical Center (now Mount Sinai), 24 physician owners and Physicians Endoscopy (PE GI Solutions, ASC management). Hospital JV, so tier C (per state notes). Same building as Gramercy Surgery Center. CMS CCN 33C0001108.
-- **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001108); npiregistry.cms.hhs.gov (NPI 1720215320); news.cision.com (NAPA partners with East Side Endoscopy); prnewswire.com (Physicians Endoscopy adds pain management to East Side Endoscopy)
+- **Chain:** Mount Sinai Health System / NYEE; PE GI Solutions / Physicians Endoscopy
+- **Notes:** JV of Beth Israel Medical Center (now Mount Sinai), 24 physician owners and Physicians Endoscopy (PE GI Solutions, ASC management). Hospital JV, so tier C (per state notes). Same building as Gramercy Surgery Center. CMS CCN 33C0001108. Website: parent Mount Sinai Health System; no location page found for East Side Endoscopy. Open (checked 2026-12-11): NPI updated 2025-11, ~1,460 Medicare services billed in 2024 and 1,717 colonoscopy cases in the 2025 CMS ASC quality release. Chain detail: Mount Sinai Health System; Physicians Endoscopy (PE GI Solutions).
+- **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001108); npiregistry.cms.hhs.gov (NPI 1720215320); news.cision.com (NAPA partners with East Side Endoscopy); prnewswire.com (Physicians Endoscopy adds pain management to East Side Endoscopy); data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1720215320; data.cms.gov/provider-data ASC Quality Measures – Facility, 2025 release (dataset 4jcv-atw7) – CCN 33C0001108
 
 ---
 
@@ -516,12 +516,12 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Carnegie Hill: 1516 Lexington Ave, New York, NY 10029; Upper West Side Endoscopy: 280 W 74th St, New York, NY 10023 (CMS; NPI says 230 W 74th St – verify)
 - **Phone:** Carnegie Hill (212) 860-6300 (NPI), alt. (215) 589-9000 (CMS, PA number); UWS Endoscopy (914) 677-0179 (CMS), alt. (203) 894-2162 (NPI)
-- **Website:** Not found
+- **Website:** mountsinai.org
 - **Contact:** Carnegie Hill: Scott Williams – Administrator (NPI). UWS Endoscopy: Brent Stackhouse – President (Managing Director, Mount Sinai Ventures)
 - **Email:** Not public – call (212) 860-6300
 - **Specialties:** GI endoscopy
-- **Chain:** Mount Sinai Health System (Mount Sinai Ventures)
-- **Notes:** Both appear tied to Mount Sinai's ambulatory ventures arm (MarketScreener), so tier C; Carnegie Hill is also NYGA-affiliated. Its PA billing number suggests a management company (possibly Physicians Endoscopy) – verify. One MapQuest listing marks Carnegie Hill closed, but CMS and NPI (updated 2025-11) show it active. CMS CCN 33C0001124, 33C0001203.
+- **Chain:** Mount Sinai Health System / NYEE
+- **Notes:** Both appear tied to Mount Sinai's ambulatory ventures arm (MarketScreener), so tier C; Carnegie Hill is also NYGA-affiliated. Its PA billing number suggests a management company (possibly Physicians Endoscopy) – verify. One MapQuest listing marks Carnegie Hill closed, but CMS and NPI (updated 2025-11) show it active. CMS CCN 33C0001124, 33C0001203. Website: parent Mount Sinai Health System; no location page found for either center. Chain detail: Mount Sinai Health System (Mount Sinai Ventures).
 - **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001124, 33C0001203); npiregistry.cms.hhs.gov (NPI 1497068761, 1477142784); marketscreener.com/insider/BRENT-STACKHOUSE-A33BJK; cbinsights.com/company/carnegie-hill-endoscopy
 
 ---
@@ -531,12 +531,12 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 787 11th Ave, Fl 6, New York, NY 10019; 16 W 25th St, New York, NY 10010
 - **Phone:** Midtown West (212) 516-8204; Flatiron (212) 516-8211 (CMS)
-- **Website:** mountsinai.org (Peakpoint press release)
+- **Website:** mountsinai.org
 - **Contact:** Sarah Sanford – Member Manager (NPI authorized official, both entities)
 - **Email:** Not public – call (212) 516-8204
 - **Specialties:** Midtown West: ortho, spine, pain (4 ORs, 23-hour stays); Flatiron: ophthalmology (6 ORs)
-- **Chain:** Mount Sinai Health System; Merritt Healthcare
-- **Notes:** JV of Mount Sinai, surgeons and Merritt Healthcare (Ridgefield, CT ASC developer/manager). Merritt also runs Peakpoint Central Nassau (Long Island). Hospital JV, so tier C. CMS CCN 33C0001221, 33C0001222.
+- **Chain:** Mount Sinai Health System / NYEE; Merritt Healthcare
+- **Notes:** JV of Mount Sinai, surgeons and Merritt Healthcare (Ridgefield, CT ASC developer/manager). Merritt also runs Peakpoint Central Nassau (Long Island). Hospital JV, so tier C. CMS CCN 33C0001221, 33C0001222. Website: parent Mount Sinai Health System; only a 2024 press release found (Midtown West opening), no location page. Peakpoint Flatiron's opening not confirmed – verify.
 - **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001221, 33C0001222); npiregistry.cms.hhs.gov (NPI 1508643610, 1023895133); mountsinai.org/about/newsroom/2024/...peakpoint-midtown-west-surgery-center; beckersasc.com/new-asc-development/mount-sinai-opens-new-york-city-asc
 
 ---
@@ -550,7 +550,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Contact:** Maurice Carper – Administrator (NPI authorized official)
 - **Email:** Not public – call (212) 241-3364
 - **Specialties:** Multi-specialty surgery (Mount Sinai Dept. of Surgery)
-- **Chain:** Mount Sinai Health System
+- **Chain:** Mount Sinai Health System / NYEE
 - **Notes:** Mount Sinai-owned; health-system supply chain. CMS CCN 33C0001211.
 - **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001211); npiregistry.cms.hhs.gov (NPI 1821672957); mountsinai.org/care/surgery/services/ambulatory-surgery-center
 
@@ -561,12 +561,12 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 200 W 13th St, New York, NY 10011
 - **Phone:** (929) 292-3700 (NPI/CMS)
-- **Website:** Not found
+- **Website:** northwell.edu
 - **Contact:** Susan Fitzpatrick – Director (NPI authorized official)
 - **Email:** Not public – call (929) 292-3700
 - **Specialties:** Orthopedics, pain
 - **Chain:** Northwell Health
-- **Notes:** Opened 2017 by Lenox Health Greenwich Village (Northwell Health). Northwell supply chain. CMS CCN 33C0001171.
+- **Notes:** Opened 2017 by Lenox Health Greenwich Village (Northwell Health). Northwell supply chain. CMS CCN 33C0001171. Website: parent Northwell Health; no location page found for the ASC (Lenox Health Greenwich Village campus).
 - **Sources:** data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001171); npiregistry.cms.hhs.gov (NPI 1396265377); beckersasc.com/new-asc-development/northwell-health-opens-asc; amny.com/news/northwell-opens-village-surgery-center-med-pavilion-2
 
 ---

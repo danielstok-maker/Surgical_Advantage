@@ -46,11 +46,11 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1976 Crotona Pkwy, 3rd Fl, Suite 3C, Bronx, NY 10460 (BBB lists Ste 3A1 – verify suite); Dr. Goyal's NPI also lists 441 Central Park Ave, Ste 627, Scarsdale (Westchester)
 - **Phone:** (914) 200-1586 (NPI)
-- **Website:** swiftvascular.com (not opened from this session – verify)
+- **Website:** swiftvascular.com
 - **Contact:** Dr. Pradeep Goyal, MD – Owner (NPI authorized official), Interventional Radiologist
 - **Email:** Not public – use website contact form or call
 - **Specialties:** Vein treatment; NPI taxonomies add vascular & interventional radiology, interventional cardiology and cardiovascular/vascular-interventional technologists, which suggests an office cath/angio lab
-- **Notes:** Bronx OBL lead, but the office lab is unconfirmed. The organisation NPI's taxonomy mix (vascular & interventional radiology, interventional cardiology, cardiovascular/vascular-interventional technologists) suggests an angio/interventional suite, not just vein. Dr. Goyal (NPI 1699054601) has no rows in the 2024 Medicare by-provider-and-service data, so CMS billing neither confirms nor refutes office procedures: confirm PAD/vein work in the office. [accreditation detail removed] Same building as Crotona Parkway ASC (#8, 6 ORs). Ask whether they are affiliated. Dr. Goyal's NPI lists a Scarsdale office (441 Central Park Ave) – the Westchester list says none was found, so tell the state chat. Website could not be opened from this session.
+- **Notes:** Bronx OBL lead, but the office lab is unconfirmed. The organisation NPI's taxonomy mix (vascular & interventional radiology, interventional cardiology, cardiovascular/vascular-interventional technologists) suggests an angio/interventional suite, not just vein. Dr. Goyal (NPI 1699054601) has no rows in the 2024 Medicare by-provider-and-service data, so CMS billing neither confirms nor refutes office procedures: confirm PAD/vein work in the office. [accreditation detail removed] Same building as Crotona Parkway ASC (#8, 6 ORs). Ask whether they are affiliated. Dr. Goyal's NPI lists a Scarsdale office (441 Central Park Ave) – the Westchester list says none was found, so tell the state chat. Website could not be opened from this session. Website not opened or confirmed from this session – verify.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1548940273, dba Swift Vein and Vascular); npiregistry.cms.hhs.gov (Pradeep Goyal NPI 1699054601: Bronx + Scarsdale locations); data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (no rows for NPI 1699054601); birdeye.com/swift-vein-and-vascular-176607946097906; medifind.com/doctors/pradeep-goyal/12922509
 
 ---
@@ -60,7 +60,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 3175 E Tremont Ave, Bronx, NY 10461
 - **Phone:** (718) 823-7135 (NPI / Englewood Health profile)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Mayank V. Patel, MD – Owner (NPI), Vascular Surgeon; Dr. Nilesh N. Balar, MD also listed at this practice
 - **Email:** Not public – call the office
 - **Specialties:** Vascular surgery; office PAD atherectomy, dialysis-circuit interventions, vascular ultrasound
@@ -74,6 +74,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 3485 E Tremont Ave, Suite 1C, Bronx, NY 10465 (second NPI: 2 Bennett Ave, Mezzanine, New York, NY 10033 – Washington Heights)
 - **Phone:** (917) 388-3214 (NPI, Bronx); (917) 388-3204 (NPI, Manhattan)
+- **Website:** None found
 - **Contact:** Dr. Nelson F. Chavarria, MD – Owner (NPI), interventional cardiologist (also on staff at NYC H+H Jacobi)
 - **Email:** Not public – call the office
 - **Specialties:** Interventional cardiology, vascular medicine, veins
@@ -87,6 +88,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 2825 3rd Ave, Suite 201, Bronx, NY 10455 (also 2510 Westchester Ave, Ste 104, Bronx, NY 10461; 91-73 111th St, Richmond Hill/Jamaica, NY 11418 per Sharecare)
 - **Phone:** (718) 887-7171 (NPI)
+- **Website:** None found
 - **Contact:** Dr. Srinivas Kesanakurthy, MD – President (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Interventional cardiology, vascular
@@ -100,6 +102,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 571 E 138th St, Bronx, NY 10454
 - **Phone:** (929) 800-5539 (NPI)
+- **Website:** None found
 - **Contact:** Dr. Tawseef Dar, MD – Owner (NPI authorized official); primary taxonomy Interventional Cardiology
 - **Email:** Not public – call the office
 - **Specialties:** Interventional cardiology
@@ -113,6 +116,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1262 Boston Rd, Bronx, NY 10456
 - **Phone:** (917) 991-7563 (NPI)
+- **Website:** None found
 - **Contact:** Dr. Dayana Eslava, MD – President (NPI authorized official); primary taxonomy Interventional Cardiology
 - **Email:** Not public – call the office
 - **Specialties:** Interventional cardiology
@@ -126,7 +130,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** B – Independent ASC
 - **Address:** 1976 Crotona Pkwy, Suite 2A, Bronx, NY 10460
 - **Phone:** (718) 307-5700 (CMS POS); alt. (203) 917-0793 (NPI)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Valentyna Mino – Administrator (NPI authorized official); Dr. Boleslav Kosharsky, MD – lab director (NYS Wadsworth record)
 - **Email:** Not public – call the office
 - **Specialties:** Multi-specialty
@@ -140,11 +144,12 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** B – Independent ASC
 - **Address:** 3170 Webster Ave, Suite A, Bronx, NY 10467
 - **Phone:** (718) 708-5777 (NPI / NYS); CMS POS shows (781) 820-3788 (likely management-company line)
+- **Website:** None found
 - **Contact:** Anthony DeGradi – Managing Partner (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Multi-specialty same-day surgery
-- **Chain:** ASCOA – Ambulatory Surgical Centers of America (management, per news item – verify); hospital clinical partner (Mount Sinai per news item – verify)
-- **Notes:** Opened 2015 (NYS operator Bronx SC, LLC). A news item says Ambulatory Surgical Centers of America (ASCOA) administers it, with a Sinai hospital as clinical partner. If a hospital holds equity it should move to tier C: verify ownership.
+- **Chain:** ASCOA
+- **Notes:** Opened 2015 (NYS operator Bronx SC, LLC). A news item says Ambulatory Surgical Centers of America (ASCOA) administers it, with a Sinai hospital as clinical partner. If a hospital holds equity it should move to tier C: verify ownership. Chain detail: ASCOA – Ambulatory Surgical Centers of America (management, per news item – verify); hospital clinical partner (Mount Sinai per news item – verify).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1720407273; NPI updated 2026-12-10); data.cms.gov POS iQIES Q3 2026 file (CCN 33C0001148, 4 ORs); data.cms.gov ASC Quality Measures – Facility (4jcv-atw7); norwoodnews.org (Webster Avenue surgery center opening; ASCOA to administer, 'Sinai' clinical partner); carelistings.com (Empire State Ambulatory Surgery Center)
 
 ---
@@ -154,7 +159,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** B – Independent ASC
 - **Address:** 2522 Hughes Ave, Bronx, NY 10458
 - **Phone:** (718) 933-1900 (NPI); alt. (718) 933-1938 (CMS / NYS)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Shahriar Daneshvar, CASC – CEO/Administrator (NPI; Becker's); Dr. Suzanne G. Yu, MD – lab director (NYS Wadsworth)
 - **Email:** Not public – call the office
 - **Specialties:** Orthopedics, podiatry, GI, urology, interventional pain
@@ -168,6 +173,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** B – Independent ASC
 - **Address:** 951 Brook Ave, Bronx, NY 10451
 - **Phone:** (914) 629-0989 (NPI / CMS)
+- **Website:** None found
 - **Contact:** Dr. Louis Rose, MD – Medical Director (NPI authorized official); Dr. Paul H. Tallaj, MD – lab director (NYS Wadsworth)
 - **Email:** Not public – call the office
 - **Specialties:** Multi-specialty
@@ -181,6 +187,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** B – Independent ASC
 - **Address:** 550 E 180th St, Bronx, NY 10457
 - **Phone:** (718) 253-0000 (CMS POS / directories); alt. (718) 382-7900 (NPI)
+- **Website:** None found
 - **Contact:** Dr. Mark Gladstein, MD – Owner (NPI authorized official) and lab director (NYS Wadsworth)
 - **Email:** Not public – call the office
 - **Specialties:** Surgery (one directory says bariatric – unconfirmed)
@@ -194,6 +201,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** B – Independent ASC
 - **Address:** 930 E Tremont Ave, Bronx, NY 10460
 - **Phone:** (718) 620-6068 (CMS POS); alt. (718) 764-1633 (NPI); (718) 860-1111 (WebMD)
+- **Website:** http://etm.uthcm.com/Services.aspx?MenuID=4&svID=2040
 - **Contact:** Hisham Ahmed – Director of Administration (NPI authorized official, 2008 – verify current)
 - **Email:** Not public – call the office
 - **Specialties:** Multi-specialty
@@ -207,6 +215,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** B – Independent ASC
 - **Address:** 1101 Pelham Pkwy N, Bronx, NY 10469
 - **Phone:** (718) 515-3500 (NPI / CMS); alt. (718) 519-1000 (New York Eye Surgery Center listings)
+- **Website:** https://nyeye.com/
 - **Contact:** Erin Duffy – Administrator (NPI, 2013 – verify current); Dr. Jerome H. Levy, MD – director (NYS record)
 - **Email:** Not public – call the office
 - **Specialties:** Cataract, glaucoma, refractive, retina
@@ -220,11 +229,12 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** B – Independent ASC
 - **Address:** 3130 Grand Concourse, Suite B5, Bronx, NY 10458
 - **Phone:** (917) 693-5738 (NPI / CMS); alt. (718) 502-3937 (NYS record)
+- **Website:** https://www.fromereye.com/
 - **Contact:** Dr. Mark D. Fromer, MD – Medical Director (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Ophthalmology
-- **Notes:** Physician-owned eye ASC. 'Eye Surgery Centers of New York' (plural) suggests other sites: check other areas.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1306249453, dba Eye Surgery Centers of New York); data.cms.gov POS iQIES Q3 2026 file (CCN 33C0001153, 3 ORs); data.cms.gov ASC Quality Measures – Facility (4jcv-atw7); opengovny.com/health-facility/9793 (snippet: opened 2015-04-07); wadsworth.org/node/560081
+- **Notes:** Physician-owned eye ASC. 'Eye Surgery Centers of New York' (plural) suggests other sites: check other areas. WEBSITE CHECK 2026-12-11: fromereye.com says Fromer Eye Centers permanently ceased operations (patient care ended 2025-09-19) after Dr. Mark Fromer's death; this ASC was the practice's surgery center, so treat as closed (verify with NYS DOH). Do not pitch.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1306249453, dba Eye Surgery Centers of New York); data.cms.gov POS iQIES Q3 2026 file (CCN 33C0001153, 3 ORs); data.cms.gov ASC Quality Measures – Facility (4jcv-atw7); opengovny.com/health-facility/9793 (snippet: opened 2015-04-07); wadsworth.org/node/560081; fromereye.com (closure notice, search results 2026-12-11)
 
 ---
 
@@ -233,6 +243,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** B – Independent ASC
 - **Address:** 5500 Broadway, Suite A, Bronx, NY 10463
 - **Phone:** (718) 548-7900 (NPI / CMS)
+- **Website:** https://www.aec-gi.com/
 - **Contact:** Steven Housberg – CEO (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Gastroenterology / endoscopy
@@ -246,6 +257,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** B – Independent ASC
 - **Address:** 1200 Waters Pl, Suite M-117, Bronx, NY 10461
 - **Phone:** (718) 863-0575 (NPI / CMS)
+- **Website:** https://nygicenter.com/
 - **Contact:** Dr. James C. DiLorenzo, MD – Director (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Gastroenterology / endoscopy
@@ -259,6 +271,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** B – Independent ASC
 - **Address:** 1000 Pelham Pkwy S, Bronx, NY 10461
 - **Phone:** (201) 693-2233 (NPI); authorized official line (917) 414-7333
+- **Website:** None found
 - **Contact:** Soloman Rutenberg – Manager and Member (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Unknown
@@ -272,11 +285,12 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 51 W Burnside Ave, Bronx, NY 10453 (CMS lists 10457)
 - **Phone:** (917) 791-6004 (NPI / Becker's); CMS POS shows (215) 589-9024 (manager line)
+- **Website:** https://midbronxendo.com/
 - **Contact:** Celine Vasquez – Administrator (NPI authorized official); Dr. Prospere Remy, MD – Medical Director (Becker's)
 - **Email:** Not public – call the office
 - **Specialties:** Gastroenterology
-- **Chain:** BronxCare Health System (JV) + PE GI Solutions / Physicians Endoscopy (manager)
-- **Notes:** JV of BronxCare (Bronx-Lebanon Hospital), Morris Heights Health Center and 8 GI physicians. Physicians Endoscopy / PE GI Solutions manages it. Hospital JV, so tier C; PE GI Solutions is the corporate pitch.
+- **Chain:** BronxCare; PE GI Solutions / Physicians Endoscopy
+- **Notes:** JV of BronxCare (Bronx-Lebanon Hospital), Morris Heights Health Center and 8 GI physicians. Physicians Endoscopy / PE GI Solutions manages it. Hospital JV, so tier C; PE GI Solutions is the corporate pitch. Chain detail: BronxCare Health System (JV) + PE GI Solutions / Physicians Endoscopy (manager).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1023551413); data.cms.gov POS iQIES Q3 2026 file (CCN 33C0001168, 2017); data.cms.gov ASC Quality Measures – Facility (4jcv-atw7); beckersasc.com (Mid-Bronx Endoscopy Center officially opens after lengthy CON process); turquoise.health (affiliation: PE GI Solutions); prnewswire.com (Mid-Bronx Endoscopy Center commencement of operations)
 
 ---
@@ -335,7 +349,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Contact:** Corporate supply chain (CVR, HQ Maryland)
 - **Email:** Not public – corporate
 - **Specialties:** Vein treatment
-- **Chain:** Center for Vein Restoration
+- **Chain:** Center for Vein Restoration (CVR)
 - **Notes:** Chain already logged. Note for chains.md: CVR does have Bronx sites (there is none in Queens). A Highbridge page also exists, and an old 1245 Edward L Grant Hwy listing is marked closed.
 - **Sources:** centerforvein.com/our-clinics/locations/bronx-new-york (search snippet; site blocked); centerforvein.com/our-clinics/locations/bronx-new-york-1; centerforvein.com/locations/bronx-highbridge/; doctor.webmd.com (Center for Vein Restoration)
 
@@ -365,8 +379,8 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Contact:** Dr. Zaher Hamadeh, MD – director (NYS Wadsworth lab record); Robert Lynn – shareholder (NPI); Deborah Helmer – manager (Bronx Endovascular Center NPI)
 - **Email:** info@aamcaccess.com (published on practice website, seen in search snippet – verify)
 - **Specialties:** Dialysis access, ultrasound flow studies, PAD
-- **Chain:** RMS Lifeline Inc. / Lifeline Vascular Access (manager; parent unconfirmed – DaVita-linked)
-- **Notes:** The practice's own site says RMS Lifeline Inc. (Lifeline Vascular Access) manages it, so it is tier C. The NPI for 'Bronx Endovascular Center LLC' (nephrology + IR) at the same suite was issued in April 2026: possibly a new office lab or ASC entity. New chain for chains.md. Lifeline's parent is unclear: its press releases are on DaVita's newsroom.
+- **Chain:** RMS Lifeline / Lifeline Vascular Access
+- **Notes:** The practice's own site says RMS Lifeline Inc. (Lifeline Vascular Access) manages it, so it is tier C. The NPI for 'Bronx Endovascular Center LLC' (nephrology + IR) at the same suite was issued in April 2026: possibly a new office lab or ASC entity. New chain for chains.md. Lifeline's parent is unclear: its press releases are on DaVita's newsroom. Chain detail: RMS Lifeline Inc. / Lifeline Vascular Access (manager; parent unconfirmed – DaVita-linked).
 - **Sources:** advanced-access.squarespace.com (practice site: managed by RMS Lifeline Inc., Joint Commission); npiregistry.cms.hhs.gov (Advanced Access Medical Care 1689014987; Bronx Endovascular Center LLC 1740124411, issued 2026-04-15); wadsworth.org/node/559689 (Bronx Endovascular, Zaher Hamadeh MD); mapquest.com (Zaher Hamadeh, MD)
 
 ---

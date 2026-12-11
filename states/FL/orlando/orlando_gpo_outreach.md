@@ -26,7 +26,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 | 10 | A | Central Florida Vascular Center, PA (Lumina Vein & Aesthetic Institute) | Vascular surgery / vein office | 13528 Summerport Village Pkwy, Windermere, FL 34786 | (407) 612-7738 (NPI and directories agree) | Dr. Lina Vargas Abello (Lina M. Vargas), MD, FACS, RPVI – Vascular Surgeon (NPI authorized official) |
 | 11 | A | Vascular Health Institute, Inc. (Obinna Nwobi, MD) | Vascular office – multi-site (verify scope) | 4355 Bear Gully Rd, Winter Park, FL 32792; 1410 W Broadway St, Suite 105, Oviedo, FL 32765; 572 Ocoee Commerce Pkwy, Ocoee, FL 34761 (all NPI) | (877) 817-8346 (NPI, all three sites) | Dr. Obinna Nwobi, MD – Owner (NPI authorized official) |
 | 12 | A | Dominion Vascular Surgical Specialists (Olubunmi Esan, MD) | Vascular surgery practice | 917 Rinehart Rd, Suite 2041, Lake Mary, FL 32746 (NPI); alt. 1355 S International Pkwy, Suite 1491, Lake Mary (NPI/directories) | Conflicting: (407) 543-6411 (HCA directory); NPI records show non-local numbers – verify | Dr. Olubunmi Esan, MD – Vascular Surgeon (NPI authorized official) |
-| 13 | A | Vein Clinic of St Cloud, LLC (Jorge Larranaga, MD) | IR-led vein clinic (office-based) | 27 E 13th St, Saint Cloud, FL 34769 | (321) 436-1783 (NPI) | Dr. Jorge Larranaga, MD – Owner (NPI authorized official), Interventional Radiologist |
+| 13 | A | Vein Clinic of St Cloud, LLC (Jorge Larranaga, MD) – STATUS UNCERTAIN | IR-led vein clinic (office-based) | 27 E 13th St, Saint Cloud, FL 34769 | (321) 436-1783 (NPI) | Dr. Jorge Larranaga, MD – Owner (NPI authorized official), Interventional Radiologist |
 | 14 | B | Endo-Surgical Center of Florida (and sister Endo Surgical Center of Kissimmee) | GI / endoscopy ASCs – physician-owned (2 sites) | 100 N Dean Rd, Suite 102, Orlando, FL 32825; sister ASC 737 W Oak St, Suite 201, Kissimmee, FL 34741 | (407) 506-0006 (AHCA, both sites) | Dr. Srinivas Seela – Administrator & 50% owner (AHCA, Orlando); Dr. Harinath Sheela – 50% owner. Kissimmee: Dorota Smosny – Administrator; owners Drs. Seela, Sheela, Basher Atiquzzaman, Moin Kola (25% each) |
 | 15 | B | Advanced Joint and Spine Institute Orlando | Orthopedic / spine ASC (5 ORs, AAAHC per AHCA licence) | 7974 Lake Underhill Rd, Orlando, FL 32822 | (321) 710-9899 (AHCA) | Bryon R. Johnson – Administrator/CFO (AHCA). Owners: Max B. Medary 28%, Ronald V. Hudanich 28%, Brian Vickayrous 12%, Robert Meuret 12% |
 | 16 | B | Surgical Institute of Central Florida | Multi-specialty ASC (3 ORs, AAAHC per AHCA licence) | 12363 W Colonial Dr, Suite 100, Winter Garden, FL 34787 | (407) 347-4044 (AHCA) | Dr. Patrick Aaron Wik – Administrator & 50% owner (AHCA); Elizabeth Anne Dovec – 50% owner |
@@ -58,11 +58,11 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 80 W Michigan St, Orlando, FL 32806 (main, NPI); Clermont office 1120 Citrus Tower Blvd, Suite 120, Clermont, FL 34711 (NPI). Directories also list 7460 Docs Grove Cir (Orlando), 10000 W Colonial Dr (Ocoee), 8400 Red Bug Lake Rd (Oviedo): verify current sites
 - **Phone:** (407) 648-4323 (NPI, Orlando); Clermont (352) 241-7585 (NPI)
-- **Website:** arteryandvein.com (from a directory; not reachable from this environment)
+- **Website:** arteryandvein.com
 - **Contact:** Dr. Charles S. Thompson, MD, FACS – Owner/Vascular Surgeon (NPI authorized official); Dr. Michael Cohen, MD – Owner, Clermont office (NPI). Other surgeons listed: Dr. Jon M. Wesley, Dr. Adam B. Levitt, Dr. Richard Teed, Dr. Kevin Treto
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** PAD/endovascular, aortic, carotid, venous disease, DVT; outpatient-based lab for minimally invasive procedures
-- **Notes:** Orlando Magazine (2023) calls it the oldest and largest private vascular surgery group in Central Florida, running ambulatory surgery centers and an outpatient-based lab. 8–11 physicians depending on listing. Dr. Thompson also has an Orlando Health physician-finder profile (likely privileges): confirm the group is still independent. Best tier-A lead in the area.
+- **Notes:** Orlando Magazine (2023) calls it the oldest and largest private vascular surgery group in Central Florida, running ambulatory surgery centers and an outpatient-based lab. 8–11 physicians depending on listing. Dr. Thompson also has an Orlando Health physician-finder profile (likely privileges): confirm the group is still independent. Best tier-A lead in the area. Site lists Clermont at 2080 Oakley Seaver Dr, Ste 100 (not the NPI address 1120 Citrus Tower Blvd).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1811976004) – Vascular Specialists of Central Florida Inc; npiregistry.cms.hhs.gov (NPI 1942323555) – Clermont; orlandomagazine.com/?p=268013 (2023 Physician Spotlight); doctor.webmd.com/practice/vascular-specialists-of-central-florida-106d6685-932b-41d0-8ff5-816b80b84ce6; orlandohealth.com/physician-finder/charles-s-thompson-md
 
 ---
@@ -72,11 +72,11 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1200 Edgewater Dr, Orlando, FL 32804 (main, NPI); also 100 N Dean Rd (Orlando), 4106 W Lake Mary Blvd, Suite 325, Lake Mary, FL 32746, Kissimmee, Davenport, The Villages (directory listings – verify)
 - **Phone:** (407) 244-8559 (NPI and directories agree); Lake Mary (407) 936-2671 (directory)
-- **Website:** Not confirmed (practice site not reachable from this environment)
+- **Website:** bestveintreatment.com
 - **Contact:** Dr. Samuel P. Martin, MD, FACS – Founder & Medical Director, Vascular Surgeon (NPI authorized official)
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Varicose and spider veins, venous insufficiency, vascular surgery
-- **Notes:** Describes itself as the only stand-alone vascular and vein center in Central Florida dedicated to vascular care; ~6 offices (2013 press release). Related entity VVC Viera LLC (same owner/address). Independent multi-site group: one agreement could cover all offices. No acquisition found.
+- **Notes:** Describes itself as the only stand-alone vascular and vein center in Central Florida dedicated to vascular care; ~6 offices (2013 press release). Related entity VVC Viera LLC (same owner/address). Independent multi-site group: one agreement could cover all offices. No acquisition found. Also listed in the WellMed (Optum) provider directory. (2026-12-11: WellMed/Optum directory listings are insurance-network listings, not ownership; tier unchanged.)
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1255331666) – Vascular Center of Orlando, P.A.; npiregistry.cms.hhs.gov (NPI 1891243051) – VVC Viera LLC; doctor.webmd.com/practice/vascular-vein-centers-235b8fc8-4703-e211-a42b-001f29e3eb44; ifoundmydoctor.com/practices/vascular-vein-centers/; orlandomagazine.com/?p=254653; pr.com/press-release/471342
 
 ---
@@ -86,7 +86,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 905 N John Young Pkwy, Kissimmee, FL 34741
 - **Phone:** (407) 256-0933 (AHCA and NPI agree)
-- **Website:** ohasc.com (AHCA; not reachable from this environment)
+- **Website:** ohasc.com
 - **Contact:** Nancy Kastner – Administrator (AHCA, NPI). Physician owners (AHCA, 8–13% each): Drs. Atul Madan, Khurram Moin, Manoj Agrawal, Padma Raju, Saqib Ali Gowani, Sunil Kumar, Rajan Kalia, Vinay Kumar Katukuri
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Cardiovascular / likely peripheral vascular procedures (owners are cardiologists; procedure mix not confirmed)
@@ -100,12 +100,12 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** ASC: 6424 Alexandra Louise Dr, Suite 400, Orlando (Lake Nona), FL 32827. Practice main office: 1723 Lucerne Terrace, Suite 100, Orlando, FL 32806; also Lake Mary, Lake Nona and Curry Ford Rd offices
 - **Phone:** ASC (386) 690-8424 (AHCA); alt. (407) 610-6648 (NPI). Practice: not confirmed – check directory listing
-- **Website:** Not confirmed (ASC has no website on its AHCA profile)
+- **Website:** lakenonasurgery.com
 - **Contact:** Amy B. Ziegler – Administrator (AHCA); Rey Estevan – Manager (NPI). AHCA lists Dr. Siva Gummadi at 100% ownership; board members Drs. Adam Waldman, Ali Alsaad, Arnold Einhorn, David Bello, Israel Mantecon, Lushantha Gunasekera, Mark Steiner
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Cardiology / interventional and peripheral vascular (board includes interventional cardiologists, e.g. Dr. Mark Steiner – PVD)
-- **Chain:** Cardiovascular Associates of America (CVAUSA) – verify
-- **Notes:** AHCA names the management company as The Cardiovascular Institute of Central Florida, LLC. The board members practise with The Cardiovascular Center of Florida, which a PracticeLink listing places under Cardiovascular Associates of America (CVAUSA, PE-backed, Orlando-based; CVAUSA ACO LLC is in Celebration). If confirmed, pitch CVAUSA corporate as well as the ASC. Licensed 3/6/2026 – brand new, so contracts may still be open. Verify the CVAUSA link and the ownership record.
+- **Chain:** Cardiovascular Associates of America (CVAUSA)
+- **Notes:** AHCA names the management company as The Cardiovascular Institute of Central Florida, LLC. The board members practise with The Cardiovascular Center of Florida, which a PracticeLink listing places under Cardiovascular Associates of America (CVAUSA, PE-backed, Orlando-based; CVAUSA ACO LLC is in Celebration). If confirmed, pitch CVAUSA corporate as well as the ASC. Licensed 3/6/2026 – brand new, so contracts may still be open. Verify the CVAUSA link and the ownership record. CVAUSA link: verify. ASC site; the practice's own site is findmycardiologist.com.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=547667 (AHCA ASC lic 1568, LICENSED, AAAHC); npiregistry.cms.hhs.gov (NPI 1396605507); orlandomagazine.com/?p=289121 (2024 Finest Physicians: The Cardiovascular Center of Florida); jobs.practicelink.com/facility/the-cardiovascular-center-of-florida/cardiovascular-associates-of-america-cvausa; npiregistry.cms.hhs.gov (NPI 1912689837) – CVAUSA ACO LLC, Celebration; hcafloridahealthcare.com/physicians/profile/Dr-Mark-A-Steiner-MD
 
 ---
@@ -115,11 +115,11 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1206 N Mills Ave, Orlando, FL 32803 (NPI); other offices in Davenport (Polk) and Sebring (outside area)
 - **Phone:** (407) 898-8449 (NPI)
-- **Website:** Not confirmed
+- **Website:** veinguru.com
 - **Contact:** Dr. Ashish Pal, MD, FACC – CEO/Medical Director (NPI authorized official)
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Cardiac catheterization, peripheral vascular interventions (in-office testing and treatment)
-- **Notes:** Directory says the centre offers in-office testing and treatment including cardiac catheterization; NPI record updated 11/2026. Three sites – one agreement could cover all. Confirm the office lab is active.
+- **Notes:** Directory says the centre offers in-office testing and treatment including cardiac catheterization; NPI record updated 11/2026. Three sites – one agreement could cover all. Confirm the office lab is active. Dr. Ashish Pal's site (Orlando, Sebring and Davenport offices).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1518175470); mapquest.com/us/florida/dr-ashish-pal-md-facc-357701611; stedi.com/site/npi-registry/npis/1518175470
 
 ---
@@ -129,11 +129,11 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 2170 W State Road 434, Suite 190, Longwood, FL 32779
 - **Phone:** (407) 990-1921 (NPI and directories agree)
-- **Website:** Not confirmed
+- **Website:** heartveinvascular.com
 - **Contact:** Dr. Babak A. Vakili, MD, FACC – President (NPI authorized official), Interventional Cardiologist
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Peripheral endovascular cardiology, vascular medicine, vein ablation and sclerotherapy
-- **Notes:** Office handles most vein procedures including ablation; Dr. Vakili lists peripheral endovascular intervention. Also on AdventHealth's doctor directory (privileges) – practice itself appears independent; verify.
+- **Notes:** Office handles most vein procedures including ablation; Dr. Vakili lists peripheral endovascular intervention. Also on AdventHealth's doctor directory (privileges) – practice itself appears independent; verify. Also listed in the WellMed (Optum) provider directory. (2026-12-11: WellMed/Optum directory listings are insurance-network listings, not ownership; tier unchanged.)
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1447782875); doximity.com/cv/heartveinvascular; adventhealth.com/doctors/babak-vakili-md-1407877384; vitals.com/doctors/Dr_Babak_A_Vakili.html
 
 ---
@@ -143,11 +143,11 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 450 W Central Pkwy, Suite 2000, Altamonte Springs, FL 32714 (vein center listed as Suite 2001)
 - **Phone:** (407) 767-8554 (Orlando Heart & Vascular Institute, NPI); vein center (407) 865-7091 (NPI)
-- **Website:** Not confirmed
+- **Website:** heartorlando.com
 - **Contact:** Dr. Nandkishore (Kishore) Ranadive, MD – President (NPI authorized official), Interventional Cardiologist; Christi Hudiburg – Practice Administrator, Center for Vein and Vascular Disease (NPI, 2013)
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Interventional cardiology, venous disease, peripheral vascular
-- **Notes:** Vein centre opened 2011 in the same building; one listing marks it CLOSED – STATUS UNCERTAIN for the vein centre. Link between the two entities assumed from shared address – verify.
+- **Notes:** Vein centre opened 2011 in the same building; one listing marks it CLOSED – STATUS UNCERTAIN for the vein centre. Link between the two entities assumed from shared address – verify. Practice is also listed in the WellMed/Optum directories. (2026-12-11: WellMed/Optum directory listings are insurance-network listings, not ownership; tier unchanged.)
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1942795000) – Orlando Heart & Vascular Institute LLC; npiregistry.cms.hhs.gov (NPI 1316385404) – Center for Vein and Vascular Disease; mapquest.com/us/florida/center-for-vein-and-vascular-disease-365028487; adventhealth.com/doctors/nandkishore-v-ranadive-md-1235150103
 
 ---
@@ -157,11 +157,11 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 720 W Oak St, Suite 309, Kissimmee, FL 34741 (suites 314 and 380 also listed)
 - **Phone:** (407) 518-4982 (NPI); alt. (407) 278-8602 (directory)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Dr. Scott R. Hannum, DO – President (NPI authorized official), Vascular Surgeon
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Varicose veins, PAD, DVT, lymphedema
-- **Notes:** Solo independent vascular surgeon. One aggregator marks the listing closed – verify status.
+- **Notes:** Solo independent vascular surgeon. One aggregator marks the listing closed – verify status. Website: none found in search (Facebook page and directories only; listed in the WellMed/Optum directories). (2026-12-11: WellMed/Optum directory listings are insurance-network listings, not ownership; tier unchanged.)
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1356448534); veindirectory.org/doctor/the-vascular-clinic-and-cosmetic-vein-center-1090; hcafloridahealthcare.com/es-US/physicians/profile/Dr-Scott-R-Hannum-DO
 
 ---
@@ -171,11 +171,11 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 7412 Docs Grove Cir, Orlando, FL 32819 (NPI); Zocdoc also lists 9400 Turkey Lake Rd, Orlando
 - **Phone:** (407) 363-7760 (NPI)
-- **Website:** Not confirmed
+- **Website:** orlandoveins.com
 - **Contact:** Dr. Charles S. Garnette, MD – Founder/President, Vascular Surgeon (NPI authorized official)
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Vascular and endovascular surgery, vein care
-- **Notes:** STATUS UNCERTAIN – one MapQuest listing marks the Docs Grove office closed; other directories show it accepting patients.
+- **Notes:** STATUS UNCERTAIN – one MapQuest listing marks the Docs Grove office closed; other directories show it accepting patients. Site looks old (2006 footer). Optum/WellMed list the practice as 'Vascular Surgery and Vein Care Center'. (2026-12-11: WellMed/Optum directory listings are insurance-network listings, not ownership; tier unchanged.)
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1245350388); hcafloridahealthcare.com/physicians/profile/Dr-Charles-S-Garnette-MD; mapquest.com/us/florida/charles-s-garnette-md-vascular-surgery-vein-care-372914471; phppd.providence.org/Intel/Provider/View/560707994860226
 
 ---
@@ -185,11 +185,11 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 13528 Summerport Village Pkwy, Windermere, FL 34786
 - **Phone:** (407) 612-7738 (NPI and directories agree)
-- **Website:** Not confirmed
+- **Website:** luminaflorida.com
 - **Contact:** Dr. Lina Vargas Abello (Lina M. Vargas), MD, FACS, RPVI – Vascular Surgeon (NPI authorized official)
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Vascular and endovascular surgery, vein treatment (RPVI)
-- **Notes:** Name has changed: Orlando Medical News reported the office opening as a site of The Vascular Experts; her bio now calls it Lumina Vein & Aesthetic Institute. Confirm current owner (independent vs The Vascular Experts) before pitching.
+- **Notes:** Name has changed: Orlando Medical News reported the office opening as a site of The Vascular Experts; her bio now calls it Lumina Vein & Aesthetic Institute. Confirm current owner (independent vs The Vascular Experts) before pitching. Lumina is led by Dr. Lina Vargas.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1396304960); orlandomedicalnews.com/the-vascular-experts-announces-new-office-location-in-florida--cms-3010; upx.sciton.com/?p=1809; adventhealth.com/doctors/lina-vargas-abello-md-1306072483
 
 ---
@@ -199,11 +199,11 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 4355 Bear Gully Rd, Winter Park, FL 32792; 1410 W Broadway St, Suite 105, Oviedo, FL 32765; 572 Ocoee Commerce Pkwy, Ocoee, FL 34761 (all NPI)
 - **Phone:** (877) 817-8346 (NPI, all three sites)
-- **Website:** Not confirmed
+- **Website:** vascularhealthcenter.com
 - **Contact:** Dr. Obinna Nwobi, MD – Owner (NPI authorized official)
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Vascular (NPI vascular taxonomy); procedure mix not confirmed
-- **Notes:** Three NPI-registered sites (2022–2023) but no web presence found in search – verify that the practice is active and what it does before outreach.
+- **Notes:** Three NPI-registered sites (2022–2023) but no web presence found in search – verify that the practice is active and what it does before outreach. Dr. Nwobi also runs Vein Health Clinics (veinhealthclinics.com). BBB lists the Oviedo office at 1000 Executive Dr Ste 8.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1508591108); npiregistry.cms.hhs.gov (NPI 1730961038); npiregistry.cms.hhs.gov (NPI 1851026454)
 
 ---
@@ -213,7 +213,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 917 Rinehart Rd, Suite 2041, Lake Mary, FL 32746 (NPI); alt. 1355 S International Pkwy, Suite 1491, Lake Mary (NPI/directories)
 - **Phone:** Conflicting: (407) 543-6411 (HCA directory); NPI records show non-local numbers – verify
-- **Website:** Not confirmed
+- **Website:** dominionvascular.com
 - **Contact:** Dr. Olubunmi Esan, MD – Vascular Surgeon (NPI authorized official)
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Vascular surgery, PAD / limb salvage (gangrene listed)
@@ -222,16 +222,16 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 13. Vein Clinic of St Cloud, LLC (Jorge Larranaga, MD)
+### 13. Vein Clinic of St Cloud, LLC (Jorge Larranaga, MD) – STATUS UNCERTAIN
 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 27 E 13th St, Saint Cloud, FL 34769
 - **Phone:** (321) 436-1783 (NPI)
-- **Website:** Not confirmed
+- **Website:** veinclinicofstcloud.com
 - **Contact:** Dr. Jorge Larranaga, MD – Owner (NPI authorized official), Interventional Radiologist
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Vascular & interventional radiology; vein treatment
-- **Notes:** Only independent IR-owned office found in the area; NPI record updated 11/2026 (possibly new). Nothing found in web search – verify it is open.
+- **Notes:** Only independent IR-owned office found in the area; NPI record updated 11/2026 (possibly new). Nothing found in web search – verify it is open. 2026-12-11: still no sign it has opened. The NPI was created/updated 11/2026, the site shows 'Coming soon to St Cloud', and web search finds no listing, reviews or Medicare billing. Kept as a new-practice lead; call before outreach.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1003774464)
 
 ---
@@ -241,11 +241,11 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** B – Independent ASC
 - **Address:** 100 N Dean Rd, Suite 102, Orlando, FL 32825; sister ASC 737 W Oak St, Suite 201, Kissimmee, FL 34741
 - **Phone:** (407) 506-0006 (AHCA, both sites)
-- **Website:** escf.us; esck.us (AHCA)
+- **Website:** escf.us
 - **Contact:** Dr. Srinivas Seela – Administrator & 50% owner (AHCA, Orlando); Dr. Harinath Sheela – 50% owner. Kissimmee: Dorota Smosny – Administrator; owners Drs. Seela, Sheela, Basher Atiquzzaman, Moin Kola (25% each)
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** GI endoscopy
-- **Notes:** Two physician-owned GI centres under the same owners – one agreement covers both. Orlando: 1 OR, Joint Commission; Kissimmee: 2 ORs, Joint Commission.
+- **Notes:** Two physician-owned GI centres under the same owners – one agreement covers both. Orlando: 1 OR, Joint Commission; Kissimmee: 2 ORs, Joint Commission. Kissimmee sister site: esck.us.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=292162 (AHCA ASC lic 1349); quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=427031 (AHCA ASC lic 1477)
 
 ---
@@ -255,7 +255,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** B – Independent ASC
 - **Address:** 7974 Lake Underhill Rd, Orlando, FL 32822
 - **Phone:** (321) 710-9899 (AHCA)
-- **Website:** www.ajasio.com (AHCA)
+- **Website:** ajasio.com
 - **Contact:** Bryon R. Johnson – Administrator/CFO (AHCA). Owners: Max B. Medary 28%, Ronald V. Hudanich 28%, Brian Vickayrous 12%, Robert Meuret 12%
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Joint replacement, spine
@@ -269,7 +269,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** B – Independent ASC
 - **Address:** 12363 W Colonial Dr, Suite 100, Winter Garden, FL 34787
 - **Phone:** (407) 347-4044 (AHCA)
-- **Website:** surgicalinstitutecfl.com (AHCA)
+- **Website:** surgicalinstitutecfl.com
 - **Contact:** Dr. Patrick Aaron Wik – Administrator & 50% owner (AHCA); Elizabeth Anne Dovec – 50% owner
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Not confirmed – check website
@@ -283,7 +283,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** B – Independent ASC
 - **Address:** 6900 Turkey Lake Rd, Suite 2-5, Orlando, FL 32819
 - **Phone:** (407) 354-5401 (AHCA)
-- **Website:** www.ascoforlando.com (AHCA)
+- **Website:** ascoforlando.com
 - **Contact:** Antonia Collins – Administrator (AHCA). Owners: Nguyen Partnership LLLP 80%, Nam Dinh 10%, Sergio Martinez 10%
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Not confirmed – check website
@@ -297,7 +297,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** B – Independent ASC
 - **Address:** 1500 S Orlando Ave, Suite 100, Winter Park, FL 32789
 - **Phone:** (407) 917-2601 (AHCA)
-- **Website:** orlandoavesc.com (AHCA)
+- **Website:** orlandoavesc.com
 - **Contact:** Randall Loy – Administrator & 50% owner (AHCA); Sharon Jaffe – 50% owner
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Not confirmed – check website
@@ -311,11 +311,11 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** B – Independent ASC
 - **Address:** 652 Palm Springs Dr, Altamonte Springs, FL 32701; sister 4355 Bear Gully Rd, Winter Park, FL 32792
 - **Phone:** (407) 332-9871 (AHCA); sister (321) 282-0561
-- **Website:** aascspine.com; surgerycenterwinterpark.com (AHCA)
+- **Website:** aascspine.com
 - **Contact:** Jill Ricciardulli – Administrator of both (AHCA). AASC owners: Dr. Scott Katzman 90%, Tricoli Enterprises LLC 10%; sister: Tricoli Enterprises 75%, Jeffery Hartog 25%
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Spine (AASC); aesthetic/plastic surgery (sister)
-- **Notes:** Shared administrator and common owner (Tricoli Enterprises) – one conversation covers both.
+- **Notes:** Shared administrator and common owner (Tricoli Enterprises) – one conversation covers both. Sister site surgerycenterwinterpark.com ('Surgery Center of Winter Park', 4355 Bear Gully Rd) describes spine/ortho/pain work, not aesthetics.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5371 (AHCA ASC lic 1056); quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=165441 (AHCA ASC lic 1199)
 
 ---
@@ -325,7 +325,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** B – Independent ASC
 - **Address:** 160 Boston Ave, Altamonte Springs, FL 32701
 - **Phone:** (407) 834-7776 (AHCA)
-- **Website:** floridaeyeclinic.com (AHCA)
+- **Website:** www.floridaeyeclinic.com/our-surgery-center
 - **Contact:** Brian Lee Bauer – Administrator (AHCA). Owners: Drs. Harry R. Pappas 29%, James M. Jochum 24%, Catherine Wang 20%, Ross A. Parks 15%, MyHanh Nguyen 12%
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Ophthalmology (cataract etc.)
@@ -339,7 +339,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** B – Independent ASC
 - **Address:** 1070 Greenwood Blvd, Lake Mary, FL 32746
 - **Phone:** (407) 333-5111 (AHCA)
-- **Website:** filutowskieye.com (AHCA)
+- **Website:** filutowskieye.com
 - **Contact:** Sebastian Filutowski – Administrator (AHCA); Dr. Konrad W. Filutowski – 100% owner
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Ophthalmology / refractive
@@ -353,7 +353,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** B – Independent ASC
 - **Address:** 1825 N Mills Ave, Orlando, FL 32803
 - **Phone:** (407) 206-2375 (AHCA)
-- **Website:** magrudereye.com/locations/lakeside-surgery-center-location/ (AHCA)
+- **Website:** www.magrudereye.com/locations/lakeside-surgery-center-location
 - **Contact:** Jeileen M. Diaz Agrait – Administrator (AHCA); John Tagher Lehr – officer
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Ophthalmology
@@ -367,7 +367,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** B – Independent ASC
 - **Address:** 2712 Rew Cir, Ocoee, FL 34761
 - **Phone:** (407) 347-8958 (AHCA)
-- **Website:** gmcasc.com (AHCA)
+- **Website:** gmcasc.com
 - **Contact:** Denise Masson – Administrator & 50% owner (AHCA); Robert Masson – 50% owner
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Not confirmed – check website
@@ -381,11 +381,11 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** B – Independent ASC
 - **Address:** 921 N Main St, Kissimmee, FL 34744
 - **Phone:** (407) 933-7800 (AHCA)
-- **Website:** dscmea.com (AHCA)
+- **Website:** dscmea.com
 - **Contact:** Desiree Pearson – Administrator (AHCA); Dr. Mont J. Cartwright – 100% owner
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Not confirmed – check website
-- **Notes:** Single physician owner; only independent general ASC found in Osceola besides the GI and cardiology centres.
+- **Notes:** Single physician owner; only independent general ASC found in Osceola besides the GI and cardiology centres. Site looks old.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5490 (AHCA ASC lic 934)
 
 ---
@@ -410,12 +410,12 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Center for Digestive Endoscopy, 1817 N Mills Ave, Orlando 32803; Central Florida Surgical Center, 11140 W Colonial Dr Ste 3, Ocoee 34761; Citrus Ambulatory Surgery Center, 2861 S Delaney Ave Ste B, Orlando 32806; Palm Endoscopy Center, 623 Maitland Ave Ste 1100, Altamonte Springs 32701; Kissimmee Endoscopy Center, 715 Oak Commons Blvd, Kissimmee 34741
 - **Phone:** (407) 241-3268; (407) 656-2700; (407) 472-5095; (407) 478-0871; (407) 931-2816 (AHCA)
-- **Website:** centralfloridagicenters.com and others
+- **Website:** centralfloridagicenters.com
 - **Contact:** AmSurg corporate supply chain; site administrators on AHCA (e.g. Leslie Cheney, Laura Morell, Robyn O'Keefe, Babette Pearce, Maria Calderon)
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** GI endoscopy
 - **Chain:** AmSurg
-- **Notes:** Chain already logged. Physician groups hold 49% (Central Florida Surgical Partners LLP; Gastro Health holds 14% of Kissimmee).
+- **Notes:** Chain already logged. Physician groups hold 49% (Central Florida Surgical Partners LLP; Gastro Health holds 14% of Kissimmee). This site covers Central Florida Surgical Center and Citrus ASC; no sites were checked for Center for Digestive Endoscopy, Palm Endoscopy or Kissimmee Endoscopy.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5462; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5653; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=154844; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5465; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5457
 
 ---
@@ -425,12 +425,12 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Millenia Surgery Center, 4901 S Vineland Rd Ste 150, Orlando 32811; Park Place Surgery Center, 2450 Maitland Center Pkwy Ste 100, Maitland 32751; Lake Mary Surgery Center, 460 St Charles Ct, Lake Mary 32746; Downtown Surgery Center (NovaMed), 801 N Orange Ave Ste 630, Orlando 32801
 - **Phone:** (407) 370-3272; (407) 875-0296; (407) 585-0263; (407) 650-0051 (AHCA)
-- **Website:** milleniasurgerycenter.com etc.
+- **Website:** milleniasurgerycenter.com
 - **Contact:** Surgery Partners corporate supply chain; administrators Matthew Solis, Ashton Felice, Heather S. Stelzer, Jasen Winters (AHCA)
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Multi-specialty; Millenia SC has a cardiology partner (Florida Arrhythmia Associates 5%)
 - **Chain:** Surgery Partners
-- **Notes:** Chain already logged. NovaMed is a Surgery Partners subsidiary.
+- **Notes:** Chain already logged. NovaMed is a Surgery Partners subsidiary. Main site is for Millenia; no sites were checked for Park Place, Lake Mary SC or Downtown SC.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=165462; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=165448; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=165459; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=219196
 
 ---
@@ -440,12 +440,12 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Orlando Orthopaedic Outpatient Surgery Center, 45 W Crystal Lake St Ste 300, Orlando 32806; Currency Circle Surgery Center, 835 Currency Cir Unit 1021, Lake Mary 32746
 - **Phone:** (407) 254-2549; (407) 544-6643 (AHCA)
-- **Website:** orlandoorthoasc.com; cypressasc.com
+- **Website:** orlandoorthoasc.com
 - **Contact:** USPI corporate supply chain; administrators Tercia Collard, Julie A. Lewis (AHCA)
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Orthopedics; multi-specialty
-- **Chain:** USPI (United Surgical Partners International)
-- **Notes:** NSCH check 2026-12-11: on every AHCA licence that names National Surgery Center Holdings (NSCH), the owner of record at the top is USPI Holding Company, Inc. (100%), with NSCH as intermediate owner and manager; filed under USPI. NSCH (USPI entity, per AHCA licence). Currency Circle SC: USPI Holding Company 100%, managed by NSCH. Chain already logged. Orlando Ophthalmology SC and University Surgical Center are Orlando Health/USP joint ventures and AdventHealth Mills Park is an AdventHealth/USPI JV – left out as hospital-owned.
+- **Chain:** USPI (Tenet)
+- **Notes:** NSCH check 2026-12-11: on every AHCA licence that names National Surgery Center Holdings (NSCH), the owner of record at the top is USPI Holding Company, Inc. (100%), with NSCH as intermediate owner and manager; filed under USPI. NSCH (USPI entity, per AHCA licence). Currency Circle SC: USPI Holding Company 100%, managed by NSCH. Chain already logged. Orlando Ophthalmology SC and University Surgical Center are Orlando Health/USP joint ventures and AdventHealth Mills Park is an AdventHealth/USPI JV – left out as hospital-owned. FLAG: a CBRE press release says Currency Circle's building was sold with GI platform United Digestive as tenant. Check the operator against the USPI licence.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=286044; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=476862
 
 ---
@@ -455,12 +455,12 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Sand Lake Surgery Center, 7477 Sand Lake Commons Blvd, Orlando 32819; Celebration Ambulatory Surgical Center, 2960 Mallory Cir, Celebration 34747
 - **Phone:** (407) 264-9633; (407) 966-1777 (AHCA)
-- **Website:** sandlakesurgical.com; celebrationasc.com
+- **Website:** sandlakesurgical.com
 - **Contact:** SCA Health corporate supply chain; administrators Abigail Lamm, Christy Anne Anderson (AHCA)
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Multi-specialty
-- **Chain:** SCA Health (Optum)
-- **Notes:** Chain already in Tampa Bay list. Three AdventHealth/SCA JV centres (Innovation Tower, Maitland, Lake Mary) left out as hospital-owned.
+- **Chain:** SCA Health (Optum / UnitedHealth)
+- **Notes:** Chain already in Tampa Bay list. Three AdventHealth/SCA JV centres (Innovation Tower, Maitland, Lake Mary) left out as hospital-owned. Celebration site: celebrationasc.com (it calls itself physician-owned).
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=222854; quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=444974
 
 ---
@@ -470,12 +470,12 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 740 S Concourse Pkwy, Suite 100, Maitland, FL 32751
 - **Phone:** (407) 644-4222 (AHCA)
-- **Website:** mnhsc.com (AHCA)
+- **Website:** mnhsc.com
 - **Contact:** Amanda Bennett – Administrator (AHCA); corporate: Covenant Surgical Partners
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** GI endoscopy
-- **Chain:** Covenant Surgical Partners (with Gastro Health)
-- **Notes:** AHCA: Covenant Surgical Parent Corp 100%; Gastro Health/USP Surgery Centers IV 51%. Gastro Health already logged; Covenant Surgical Partners is new.
+- **Chain:** Covenant Physician Partners / Covenant Surgical Partners
+- **Notes:** AHCA: Covenant Surgical Parent Corp 100%; Gastro Health/USP Surgery Centers IV 51%. Gastro Health already logged; Covenant Surgical Partners is new. Covenant with Gastro Health.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5385 (AHCA ASC lic 1072)
 
 ---
@@ -560,7 +560,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Orlando sites incl. 2014 S Orange Ave Ste 100; 250 N Alafaya Trl Ste 115; 7148 Curry Ford Rd Ste 300; 7350 Sand Lake Commons Blvd; 10415 Moss Park Rd; Winter Park 2111 Glenwood Dr; Kissimmee 1111 Kevstin Dr & 819 E Oak St; Lake Mary 1307 S International Pkwy; Altamonte 247 Maitland Ave; Oviedo 8400 Red Bug Lake Rd; Ocoee; Winter Garden; Clermont; Apopka (all NPI)
 - **Phone:** Varies by site – e.g. (407) 649-1234 (S Orange Ave, NPI)
-- **Website:** Not confirmed
+- **Website:** upperlinehealth.com/metro/orlando
 - **Contact:** Corporate (Upperline Healthcare, Ponte Vedra Beach); NPI official Michael King – President
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Foot & ankle surgery, wound care / limb salvage (vascular services not confirmed locally)

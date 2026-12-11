@@ -37,11 +37,11 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 6 Wellness Way, Suite G02, Latham, NY 12110 (formerly 6 Autopark Dr; one listing gives 713 Troy Schenectady Rd Ste 125). Other VHP offices: Queensbury, Amsterdam, Saratoga Springs. Community Vein Care: 6 Wellness Way, Suite G05, Latham
 - **Phone:** (518) 782-3900 (VHP, per practice listing – verify); CCP main (518) 782-3700 (NPI); Community Vein Care (518) 262-5149
-- **Website:** vhp.communitycare.com; communitycare.com/practices/community-vein-care/
+- **Website:** vhp.communitycare.com
 - **Contact:** Dr. Manish Mehta, MD, MPH – Director & Co-founder, Vascular Surgeon; Dr. Philip Paty, MD – Vascular Surgeon (co-founder, joined CCP 2015)
 - **Email:** Not public – use the website contact page / call
 - **Specialties:** PAD/CLI angioplasty, stenting and atherectomy (fem-pop and tibial), IVUS, angiography; venous disease, varicose veins; CCP IR also does vein ablation, phlebectomy, sclerotherapy, pelvic congestion, varicocele
-- **Notes:** Best Capital Region lead and the only confirmed office-based lab. 2024 Medicare billing at 6 Wellness Way Ste G02, place of service office: Dr. Mehta (NPI 1376534602) – femoral-popliteal atherectomy+stent 37227 (60), tibial atherectomy 37229/37233 (45/43), iliac stent 37221 (34), fem-pop atherectomy 37225 (25), tibial angioplasty 37228/37232, IVUS 37252/37253 (149/755), angiography 75710/75716/75625; Dr. Paty (NPI 1033190541) – 37227 (19), IVUS, angiography. Practice describes an 'interventional care suite' in Latham and an Interventional & Endoscopy Suite ('the Quad'), plus outpatient interventional service in Queensbury. Also Drs. Kostun and Jayakumar bill there. Community Care Physicians is a large physician-owned multispecialty group (not hospital-owned) – one agreement could cover VHP, CCP IR/Community Vein Care and the CCP endoscopy suite. Dr. Mehta is also Professor of Surgery, Albany Medical College (faculty title, not ownership). CCP IR doctors (Dr. Allen Herr, NPI 1083798839) bill vein/IR work mainly in facility settings. Org NPI 1922048370 (Community Care Physicians, PLLC).
+- **Notes:** Best Capital Region lead and the only confirmed office-based lab. 2024 Medicare billing at 6 Wellness Way Ste G02, place of service office: Dr. Mehta (NPI 1376534602) – femoral-popliteal atherectomy+stent 37227 (60), tibial atherectomy 37229/37233 (45/43), iliac stent 37221 (34), fem-pop atherectomy 37225 (25), tibial angioplasty 37228/37232, IVUS 37252/37253 (149/755), angiography 75710/75716/75625; Dr. Paty (NPI 1033190541) – 37227 (19), IVUS, angiography. Practice describes an 'interventional care suite' in Latham and an Interventional & Endoscopy Suite ('the Quad'), plus outpatient interventional service in Queensbury. Also Drs. Kostun and Jayakumar bill there. Community Care Physicians is a large physician-owned multispecialty group (not hospital-owned) – one agreement could cover VHP, CCP IR/Community Vein Care and the CCP endoscopy suite. Dr. Mehta is also Professor of Surgery, Albany Medical College (faculty title, not ownership). CCP IR doctors (Dr. Allen Herr, NPI 1083798839) bill vein/IR work mainly in facility settings. Org NPI 1922048370 (Community Care Physicians, PLLC). Community Vein Care page: communitycare.com/practices/community-vein-care/
 - **Sources:** vhp.communitycare.com/contact/locations/latham/; communitycare.com/doctors/manish-mehta/; communitycare.com/community-care-physicians-welcomes-distinguished-vascular-surgeons/; communitycare.com/practices/community-vein-care/; npiregistry.cms.hhs.gov (NPI 1922048370, 1376534602, 1033190541, 1083798839); data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1376534602, 1033190541, street 6 Wellness Way Ste G02
 
 ---
@@ -51,11 +51,11 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 7 Southwoods Blvd, Albany, NY 12211 (Corporate Woods; main office). Other offices incl. 2231 Burdett Ave Ste 160, Troy, NY 12180
 - **Phone:** (518) 292-6000 (NPI/main); Troy (518) 292-6200
-- **Website:** capitalcardiology.com (site could not be opened from this session)
+- **Website:** capitalcardiology.com
 - **Contact:** Dr. Augustin DeLago, MD – President & CEO (NPI authorized official), interventional/structural cardiologist
 - **Email:** Not public – call (518) 292-6000
 - **Specialties:** General, interventional and structural cardiology, EP, vascular ultrasound, office vein ablation (small volume), cardiac CT; also runs Capital Bariatrics and a walk-in Enhanced Cardiac Access clinic
-- **Notes:** Capital Region's largest independent cardiology group (~20 cardiologists billing at 7 Southwoods Blvd in 2024 Medicare data; formed 1990 from Troy Cardiology Group + F2G2). 2024 Medicare office-setting billing is mostly ECG, echo, device checks, stress tests, vascular ultrasound and cardiac CT; office vein ablation 36475 by Dr. Pamela Telisky (NPI 1871973602, 14 services). No office atherectomy/angioplasty found – peripheral and coronary interventions are hospital-based (St. Peter's, Albany Med, Samaritan). Fit is weaker than a true OBL: pitch on vein, imaging, cath-lab-adjacent and clinic supplies. Independence: CCA doctors appear on St. Peter's and Albany Med provider directories as affiliated staff, and Dr. DeLago is listed as Director of Interventional Cardiology at Albany Med – verify the PC is still physician-owned. Org NPI 1518952332.
+- **Notes:** Capital Region's largest independent cardiology group (~20 cardiologists billing at 7 Southwoods Blvd in 2024 Medicare data; formed 1990 from Troy Cardiology Group + F2G2). 2024 Medicare office-setting billing is mostly ECG, echo, device checks, stress tests, vascular ultrasound and cardiac CT; office vein ablation 36475 by Dr. Pamela Telisky (NPI 1871973602, 14 services). No office atherectomy/angioplasty found – peripheral and coronary interventions are hospital-based (St. Peter's, Albany Med, Samaritan). Fit is weaker than a true OBL: pitch on vein, imaging, cath-lab-adjacent and clinic supplies. Independence: CCA doctors appear on St. Peter's and Albany Med provider directories as affiliated staff, and Dr. DeLago is listed as Director of Interventional Cardiology at Albany Med – verify the PC is still physician-owned. Org NPI 1518952332. Website could not be opened from this session – verify.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1518952332, 1114911633, 1871973602); data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – street 7 Southwoods Blvd; NPI 1871973602; capitalcardiology.squarespace.com/the-history-of-cca (search snippet); albanymed.org/physician/augustin-delago/ (search snippet); healthgrades.com/group-directory/ny-new-york/albany/capital-cardiology-associates-xcs8g6b
 
 ---
@@ -65,7 +65,7 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 - **Tier:** B – Independent ASC
 - **Address:** 1 Wellness Dr, Burnt Hills, NY 12027 (Saratoga County)
 - **Phone:** (518) 831-1550 (CMS/NPI)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Dr. George B. Boyar, MD – Medical Director (NPI authorized official); Deborah Hunt, RN – Administrator (2016 article, verify current)
 - **Email:** Not public – call (518) 831-1550
 - **Specialties:** Colonoscopy, EGD, GI endoscopy
@@ -97,8 +97,8 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 - **Contact:** Dr. Frank Congiusta – Medical Director (NPI authorized official)
 - **Email:** Not public – call (518) 689-6100
 - **Specialties:** Orthopedics (hip, knee, spine, shoulder, hand, ankle), adult and pediatric ENT, pain
-- **Chain:** OrthoNY (52%); Albany ENT & Allergy Services (28%); St. Peter's Health Partners / Trinity Health (20%)
-- **Notes:** Ownership per Becker's (state approval report): OrthoNY 52%, Albany ENT & Allergy Services 28%, St. Peter's Health Partners 20% – physicians hold 80%, so kept tier B; St. Peter's (Trinity Health) is a minority partner. CMS 33C0001186, certified 2021-07-01, 6 ORs, accreditor code 3 (AAAHC per CMS POS). Same OrthoNY decision-makers as the OrthoNY row – pitch together.
+- **Chain:** OrthoNY; Trinity Health
+- **Notes:** Ownership per Becker's (state approval report): OrthoNY 52%, Albany ENT & Allergy Services 28%, St. Peter's Health Partners 20% – physicians hold 80%, so kept tier B; St. Peter's (Trinity Health) is a minority partner. CMS 33C0001186, certified 2021-07-01, 6 ORs, accreditor code 3 (AAAHC per CMS POS). Same OrthoNY decision-makers as the OrthoNY row – pitch together. Chain detail: OrthoNY (52%); Albany ENT & Allergy Services (28%); St. Peter's Health Partners / Trinity Health (20%).
 - **Sources:** data.cms.gov Provider of Services File – iQIES Q3 2026 (dataset 086e48c4-87a6-4be1-8823-29e8da8f225b) – CCN 33C0001186; npiregistry.cms.hhs.gov (NPI 1164083911); beckersasc.com/new-asc-development/8-4m-joint-venture-asc-gets-new-york-state-approval-4-insights/ (search snippet); healthcarefacilitiestoday.com (Albany ENT & Allergy Services and Everett ASC break ground)
 
 ---
@@ -108,11 +108,11 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 - **Tier:** B – Independent ASC
 - **Address:** 1367 Washington Ave, Suite 401, Albany, NY 12206
 - **Phone:** (518) 438-7638 (CMS/NPI); alt. (518) 489-2666 (directory)
-- **Website:** Not confirmed
+- **Website:** theboneandjointcenter.com/services/ambulatory-surgery-center
 - **Contact:** Dr. Shankar P. Das, MD – Medical Director (NPI authorized official)
 - **Email:** Not public – call (518) 438-7638
 - **Specialties:** Orthopedics, spine, pain
-- **Notes:** CMS 33C0001055, certified 2016-04-28 (NYS DOH open date 2000-11-21), 6 ORs. A directory built from the group's site lists it as a surgery center of The Bone & Joint Center (1367 Washington Ave; described as a division of Capital Neurological Associates PC) – ownership not confirmed in an official source. Shares its CMS phone with the Center for Advanced Ambulatory Surgery (Malta), the Bone & Joint/Albany Med/Saratoga Hospital JV (tier C row). Verify no hospital equity here.
+- **Notes:** CMS 33C0001055, certified 2016-04-28 (NYS DOH open date 2000-11-21), 6 ORs. A directory built from the group's site lists it as a surgery center of The Bone & Joint Center (1367 Washington Ave; described as a division of Capital Neurological Associates PC) – ownership not confirmed in an official source. Shares its CMS phone with the Center for Advanced Ambulatory Surgery (Malta), the Bone & Joint/Albany Med/Saratoga Hospital JV (tier C row). Verify no hospital equity here. Website: Bone & Joint Center's ASC page, taken from a price-transparency listing; not opened – verify.
 - **Sources:** data.cms.gov Provider of Services File – iQIES Q3 2026 (dataset 086e48c4-87a6-4be1-8823-29e8da8f225b) – CCN 33C0001055; npiregistry.cms.hhs.gov (NPI 1942292545); opengovny.com/health-facility/6214 (search snippet); mapquest.com Bone & Joint Center listing (search snippet)
 
 ---
@@ -122,11 +122,11 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 - **Tier:** B – Independent ASC
 - **Address:** 5 Johnson Rd, Latham, NY 12110
 - **Phone:** (518) 782-1181 (CMS)
-- **Website:** Not confirmed
+- **Website:** albanyregionaleye.com
 - **Contact:** Dr. Aida S. Wakil, MD – Director (NYS DOH Wadsworth listing); Dr. Robert E. Brass, MD named as leading physician in one listing
 - **Email:** Not public – call (518) 782-1181
 - **Specialties:** Cataract, refractive/LASIK, ophthalmic surgery
-- **Notes:** CMS 33C0001059, certified 2012-03-28, 5 ORs, accreditor code 3 (AAAHC per CMS POS). Linked practices: Bailey Wakil Eye Physicians, Brass Eye Center. Owners not published – looks physician-owned. NPI 1467407833.
+- **Notes:** CMS 33C0001059, certified 2012-03-28, 5 ORs, accreditor code 3 (AAAHC per CMS POS). Linked practices: Bailey Wakil Eye Physicians, Brass Eye Center. Owners not published – looks physician-owned. NPI 1467407833. Website from a price-transparency listing; not opened – verify.
 - **Sources:** data.cms.gov Provider of Services File – iQIES Q3 2026 (dataset 086e48c4-87a6-4be1-8823-29e8da8f225b) – CCN 33C0001059; npiregistry.cms.hhs.gov (NPI 1467407833); wadsworth.org/node/557070 (search snippet); beckersasc.com (ASC to know: Albany Regional Eye Surgery Center; search snippet)
 
 ---
@@ -136,7 +136,7 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 - **Tier:** B – Independent ASC
 - **Address:** 207 Troy-Schenectady Rd, Latham, NY 12110
 - **Phone:** (518) 423-7784 (CMS/NPI)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Dr. Glenn W. Thompson, MD – Director (NYS DOH Wadsworth listing); Dr. Edward Wladis – Medical Director (NPI authorized official)
 - **Email:** Not public – call (518) 423-7784
 - **Specialties:** Cataract, oculoplastic and ophthalmic surgery, laser
@@ -150,12 +150,12 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 - **Tier:** B – Independent ASC
 - **Address:** 1375 Washington Ave, Suite 201, Albany, NY 12206
 - **Phone:** (518) 533-3420 (CMS/NPI)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** James Torre – Executive Director/Administrator (NPI authorized official)
 - **Email:** Not public – call (518) 533-3420
 - **Specialties:** GI endoscopy, general, gynecology, ENT, plastics
-- **Chain:** Albany Gastroenterology Consultants / Allied Digestive Health; St. Peter's Hospital (Trinity Health) co-owner – share to verify
-- **Notes:** Ownership (2024 NYS PHHPC filing, project 232204): JV of AGC Associates, LLC – the physicians of Albany Gastroenterology Consultants – and St. Peter's Hospital; the filing moved an 84.57% interest in a member LLC to 16 new physician members, which points to physician majority, but the hospital's exact share was not visible. Albany Gastroenterology Consultants is partnered with Allied Digestive Health (PE-backed GI group, already logged for NJ). Kept B; move to C if St. Peter's/Trinity holds the majority. CMS 33C0001064, certified 2019-04-17. NPI 1750376836.
+- **Chain:** Trinity Health; Allied Digestive Health
+- **Notes:** Ownership (2024 NYS PHHPC filing, project 232204): JV of AGC Associates, LLC – the physicians of Albany Gastroenterology Consultants – and St. Peter's Hospital; the filing moved an 84.57% interest in a member LLC to 16 new physician members, which points to physician majority, but the hospital's exact share was not visible. Albany Gastroenterology Consultants is partnered with Allied Digestive Health (PE-backed GI group, already logged for NJ). Kept B; move to C if St. Peter's/Trinity holds the majority. CMS 33C0001064, certified 2019-04-17. NPI 1750376836. No site found for the center itself; co-owner St. Peter's Health Partners is at sphp.com. Chain detail: Albany Gastroenterology Consultants / Allied Digestive Health; St. Peter's Hospital (Trinity Health) co-owner – share to verify.
 - **Sources:** data.cms.gov Provider of Services File – iQIES Q3 2026 (dataset 086e48c4-87a6-4be1-8823-29e8da8f225b) – CCN 33C0001064; npiregistry.cms.hhs.gov (NPI 1750376836); health.ny.gov PHHPC 2024-06-06 revised_232204.pdf (search snippet; file blocked); practicelink.com job posting – Albany Gastroenterology Consultants / Allied Digestive Health (search snippet)
 
 ---
@@ -165,12 +165,12 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 - **Tier:** B – Independent ASC
 - **Address:** 5 Irongate Center, Glens Falls, NY 12801 (Warren County)
 - **Phone:** (518) 793-5034 (CMS); alt. (518) 745-5423 (NPI)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Dr. Kevin Herlihy – Managing Physician (NPI authorized official)
 - **Email:** Not public – call (518) 793-5034
 - **Specialties:** Colonoscopy, EGD
-- **Notes:** Warren County. CMS 33C0001161, certified 2016-03-22, 3 ORs, accreditor code 3 (AAAHC per CMS POS). Gastroenterology Associates of Northern New York, PC practices at the same address – likely the physician owners (verify). NPI 1629461934.
-- **Sources:** data.cms.gov Provider of Services File – iQIES Q3 2026 (dataset 086e48c4-87a6-4be1-8823-29e8da8f225b) – CCN 33C0001161; npiregistry.cms.hhs.gov (NPI 1629461934); opengovny.com/health-facility/9848 (search snippet)
+- **Notes:** Warren County. CMS 33C0001161, certified 2016-03-22, 3 ORs, accreditor code 3 (AAAHC per CMS POS). Gastroenterology Associates of Northern New York, PC practices at the same address – likely the physician owners (verify). NPI 1629461934. Open (checked 2026-12-11): billed Medicare in 2024 as an ASC (NPI 1629461934, ~990 services) and reported 1,492 colonoscopy cases in the 2025 CMS ASC quality release; the 'closed' map label is stale.
+- **Sources:** data.cms.gov Provider of Services File – iQIES Q3 2026 (dataset 086e48c4-87a6-4be1-8823-29e8da8f225b) – CCN 33C0001161; npiregistry.cms.hhs.gov (NPI 1629461934); opengovny.com/health-facility/9848 (search snippet); data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1629461934; data.cms.gov/provider-data ASC Quality Measures – Facility, 2025 release (dataset 4jcv-atw7) – CCN 33C0001161
 
 ---
 
@@ -179,12 +179,12 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 - **Tier:** B – Independent ASC
 - **Address:** 135 North Rd, Building 2, Wilton, NY 12831 (Saratoga County; relocating to a new Wilton building in 2026 per one profile)
 - **Phone:** (518) 580-0553 (CMS/NPI)
-- **Website:** Not confirmed
+- **Website:** eyesny.com
 - **Contact:** Amjad Hammad – CEO (NPI authorized official)
 - **Email:** Not public – call (518) 580-0553
 - **Specialties:** Cataract and ophthalmic surgery
-- **Chain:** EyesNY (physician group); Glens Falls Hospital / Albany Med minority (verify)
-- **Notes:** Opened 2013 as a JV of local ophthalmologists (majority) and Glens Falls Hospital (Glens Falls Hospital is now part of Albany Med Health System); later reports say EyesNY partners own and operate it. CMS 33C0001134, certified 2013-09-28, accreditor code 1 (The Joint Commission per CMS POS). Verify current hospital share. NPI 1093053381.
+- **Chain:** EyesNY
+- **Notes:** Opened 2013 as a JV of local ophthalmologists (majority) and Glens Falls Hospital (Glens Falls Hospital is now part of Albany Med Health System); later reports say EyesNY partners own and operate it. CMS 33C0001134, certified 2013-09-28, accreditor code 1 (The Joint Commission per CMS POS). Verify current hospital share. NPI 1093053381. Website: EyesNY (physician group) site; the center's own page and its EyesNY tie were not confirmed – verify. Chain detail: EyesNY (physician group); Glens Falls Hospital / Albany Med minority (verify).
 - **Sources:** data.cms.gov Provider of Services File – iQIES Q3 2026 (dataset 086e48c4-87a6-4be1-8823-29e8da8f225b) – CCN 33C0001134; npiregistry.cms.hhs.gov (NPI 1093053381); beckersasc.com (New NY joint-venture ophthalmology surgery center coming to Wilton; search snippet); glensfalls.com/glensfallsbusinessjournal/2013/02/new-eye-care-center/ (search snippet); opengovny.com/health-facility/9518 (search snippet)
 
 ---
@@ -194,11 +194,11 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 - **Tier:** B – Independent ASC
 - **Address:** 1072 Troy Schenectady Rd, Latham, NY 12110
 - **Phone:** (518) 786-7000 (CMS/NPI); alt. (518) 783-0035
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Dr. Edwin Williams – Owner (NPI authorized official); Tammy Quinn – Director of Nursing (older NPI)
 - **Email:** Not public – call (518) 786-7000
 - **Specialties:** Plastic and cosmetic surgery, laser
-- **Notes:** Low fit (cosmetic; few device categories). CMS 33C0001040, certified 2018-01-05, 2 ORs. Owner-operated. NPIs 1942628938, 1053303826.
+- **Notes:** Low fit (cosmetic; few device categories). CMS 33C0001040, certified 2018-01-05, 2 ORs. Owner-operated. NPIs 1942628938, 1053303826. Same address as Dr. Edwin Williams' practice (Williams Center Plastic Surgery Specialists) – likely affiliated; no site confirmed for the center.
 - **Sources:** data.cms.gov Provider of Services File – iQIES Q3 2026 (dataset 086e48c4-87a6-4be1-8823-29e8da8f225b) – CCN 33C0001040; npiregistry.cms.hhs.gov (NPI 1942628938, 1053303826)
 
 ---
@@ -208,12 +208,12 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 4 Medical Park Dr, Malta, NY 12020 (Saratoga Medical Park)
 - **Phone:** (518) 438-7638 (CMS)
-- **Website:** saratogahospital.org (Malta campus page)
+- **Website:** saratogahospital.org/locations-directions-s/malta-campus/center-for-advanced-ambulatory-surgery
 - **Contact:** Administrator (not public)
 - **Email:** Not public – call (518) 438-7638
 - **Specialties:** Orthopedics, spine, pain
-- **Chain:** Albany Med Health System (Albany Med + Saratoga Hospital) with The Bone & Joint Center
-- **Notes:** Partnership of The Bone & Joint Center, Albany Med and Saratoga Hospital (Saratoga Hospital is part of Albany Med Health System), opened 2021 ($19.1M). Ownership split not published – two hospital partners, so tier C; would be B if the Bone & Joint Center holds the majority. CMS 33C0001195, certified 2021-06-17, 6 ORs, accreditor code 3 (AAAHC per CMS POS). Same phone as Capital Region ASC (B row).
+- **Chain:** Albany Med Health System
+- **Notes:** Partnership of The Bone & Joint Center, Albany Med and Saratoga Hospital (Saratoga Hospital is part of Albany Med Health System), opened 2021 ($19.1M). Ownership split not published – two hospital partners, so tier C; would be B if the Bone & Joint Center holds the majority. CMS 33C0001195, certified 2021-06-17, 6 ORs, accreditor code 3 (AAAHC per CMS POS). Same phone as Capital Region ASC (B row). Also listed at albanymed.org/location/center-for-advanced-ambulatory-surgery/. Chain detail: Albany Med Health System (Albany Med + Saratoga Hospital) with The Bone & Joint Center.
 - **Sources:** data.cms.gov Provider of Services File – iQIES Q3 2026 (dataset 086e48c4-87a6-4be1-8823-29e8da8f225b) – CCN 33C0001195; beckersasc.com/asc-news/partners-not-competitors-orthopedic-group-hospitals-open-19-1m-asc/ (search snippet); saratoga.com/saratogabusinessjournal/2021/10/center-for-advanced-ambulatory-surgery/ (search snippet)
 
 ---
@@ -238,7 +238,7 @@ Email drafts paused – list only. Counties: Albany, Schenectady, Rensselaer, Sa
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 391 Myrtle Ave, 5th Floor (Suite 5), Albany, NY 12208; ~6 offices incl. Glens Falls (102 Park St) and Niskayuna; Kingston office at 117 Marys Ave, Kingston, NY (left off the Hudson Valley list for this row)
 - **Phone:** (518) 262-5640 (NPI)
-- **Website:** albanymed.org (Vascular Surgery)
+- **Website:** albanymed.org/location/vascular-surgery-myrtle-avenue/
 - **Contact:** Dr. Ralph Darling, MD – Chief (The Vascular Group NPI authorized official); Frances Albert – EVP/COO/CFO (clinic NPI)
 - **Email:** Not public – call (518) 262-5640
 - **Specialties:** Vascular surgery, dialysis access, vein, angiography

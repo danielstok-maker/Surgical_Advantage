@@ -42,12 +42,12 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 5149 N 9th Ave, Suite 120, Pensacola, FL 32504 (HQ). Other NPI sites: 5149 N 9th Ave Ste G21; 1851 N 9th Ave Ste A&B; 2301 N 9th Ave Ste 100; 2130 E Johnson Ave Ste B120 (Pensacola); 5970 Berryhill Rd, Milton; 7552 Navarre Pkwy Unit 13, Navarre; 1032 Mar Walt Dr Unit 250, Fort Walton Beach; 4012 Commons Dr W Ste 110 and 7720 US-98 W Ste 240, Destin/Miramar Beach; 4585 E Hwy 20 Ste 125, Niceville; 327 Medcrest Dr Unit B, Crestview
 - **Phone:** (850) 479-1805 (NPI, all sites); alt. (850) 912-8843 (1851 N 9th Ave, Lifeline/CVI Center listing)
-- **Website:** Not confirmed (practice site not reachable from this environment)
+- **Website:** coastalvi.com
 - **Contact:** Danelle Fischer – Administrator (NPI authorized official); Dr. Christopher LeCroy, MD – Owner/Vascular Surgeon (NPI official on 1285888180). Other physicians on NPI/Medicare at this suite: Drs. Mark Lytle, Geoffrey Risley, John Axley, Huey McDaniel, William Kaiser, Fernando Kafie (vascular); Christopher Bosarge, Aaron Montgomery (IR)
 - **Email:** Not public – call office / use website contact form
 - **Specialties:** PAD angioplasty and atherectomy, dialysis access, vein ablation/VenaSeal, carotid (TCAR), peripheral angiography
-- **Chain:** Possible JV with Azura Vascular Care (Lifeline entities) – verify
-- **Notes:** Best fit in the area: largest vascular/IR group in the Panhandle, ~13 NPI sites across all three counties. 2024 Medicare office (POS=O) billing at 5149 N 9th Ave: 37225 (LeCroy 26, Patel 51, Montgomery 18, Bosarge 20), 36471/36475/36478/36482 vein work in the hundreds, 75710/75716 angiography; Dr. Kafie (Ste G21) 37227 atherectomy-stent 14, 36902 dialysis access 25. Two CVI addresses (1851 N 9th Ave Ste B; 4585 E Hwy 20 Ste 125, Niceville) are also NPI sites of Lifeline Pensacola LLC (d/b/a 'Coastal Vascular & Interventional Center') and Lifeline Vascular Center Niceville LLC – Fresenius/Azura access-center entities: CVI appears to run dialysis-access centers as a JV with Azura. No outside owner of the PLLC found, but confirm the Azura relationship and independence (CVI physicians also appear on the Ascension Sacred Heart directory, probably privileges). Dr. Shonak Patel has since opened his own practice (separate row).
+- **Chain:** Coastal Vascular & Interventional
+- **Notes:** Best fit in the area: largest vascular/IR group in the Panhandle, ~13 NPI sites across all three counties. 2024 Medicare office (POS=O) billing at 5149 N 9th Ave: 37225 (LeCroy 26, Patel 51, Montgomery 18, Bosarge 20), 36471/36475/36478/36482 vein work in the hundreds, 75710/75716 angiography; Dr. Kafie (Ste G21) 37227 atherectomy-stent 14, 36902 dialysis access 25. Two CVI addresses (1851 N 9th Ave Ste B; 4585 E Hwy 20 Ste 125, Niceville) are also NPI sites of Lifeline Pensacola LLC (d/b/a 'Coastal Vascular & Interventional Center') and Lifeline Vascular Center Niceville LLC – Fresenius/Azura access-center entities: CVI appears to run dialysis-access centers as a JV with Azura. No outside owner of the PLLC found, but confirm the Azura relationship and independence (CVI physicians also appear on the Ascension Sacred Heart directory, probably privileges). Dr. Shonak Patel has since opened his own practice (separate row). Possible JV with Azura Vascular Care (Lifeline entities) at two sites: verify. FLAG: coastalvi.com says CVI is moving its four Pensacola offices (5149, 1851, 2301 N 9th Ave and 2130 E Johnson Ave) into one new centre at 4451 Bayou Blvd. Update addresses.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1316510910, 1285888180, 1841869773, 1295304137, 1861061798, 1639748577, 1194394031, 1346819281, 1912576851, 1164091005, 1851960793, 1760055289) – Coastal Vascular and Interventional PLLC; npiregistry.cms.hhs.gov (NPI 1083950356) – Lifeline Pensacola LLC; (NPI 1962849794) – Lifeline Vascular Center Niceville LLC; npiregistry.cms.hhs.gov (NPI 1821204983 LeCroy, 1790760478 Kafie, 1437117124 Bosarge, 1144278169 Montgomery); data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPIs 1821204983, 1215164108, 1437117124, 1144278169, 1578565735, 1528421708, 1790760478 – office PAD/vein/dialysis-access codes); doctor.webmd.com/practice/coastal-vascularinterventional-cvicoastal-21b68d51-e57d-41f6-a6ff-117f60180281; healthcare.ascension.org/find-care/provider/1790760478/fernando-kafie; weartv.com/health/vascular-vein/first-to-offer-innovative-tcar-procedure-for-the-treatment-of-carotid-artery-disease
 
 ---
@@ -57,11 +57,11 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1502 Creighton Rd, Suite A, Pensacola, FL 32504
 - **Phone:** (850) 437-3777 (NPI); alt. (850) 877-5183 (directory)
-- **Website:** Not confirmed
+- **Website:** pvss.surgery
 - **Contact:** Dr. Lincoln Roland, MD – Owner, Vascular Surgeon (NPI authorized official); Dr. Matthew Sanders (listed in a directory as second member – verify)
 - **Email:** Not public – call office
 - **Specialties:** PAD angioplasty/stent/atherectomy, peripheral angiography, vein ablation, carotid and aortic surgery
-- **Notes:** Strong office-lab signal: 2024 Medicare office billing for Dr. Roland – 37225 (fem-pop atherectomy) 47, 37229 (tibial atherectomy) 60, 75710 33, 75716 41, 36465 110, 36482 72. Same building as Panhandle Outpatient Surgery Center (1502 Creighton Rd Ste C). Dr. John Tucker (older NPI, John A Tucker MD PA) shares the phone. Privileges listed at Baptist, Gulf Breeze and HCA West – no employer found. One directory gives 5151 N 9th Ave (Sacred Heart campus): verify current office.
+- **Notes:** Strong office-lab signal: 2024 Medicare office billing for Dr. Roland – 37225 (fem-pop atherectomy) 47, 37229 (tibial atherectomy) 60, 75710 33, 75716 41, 36465 110, 36482 72. Same building as Panhandle Outpatient Surgery Center (1502 Creighton Rd Ste C). Dr. John Tucker (older NPI, John A Tucker MD PA) shares the phone. Privileges listed at Baptist, Gulf Breeze and HCA West – no employer found. One directory gives 5151 N 9th Ave (Sacred Heart campus): verify current office. Site lists Dr. Lincoln Roland and a Limb Salvage Institute; offices in Pensacola and Gulf Breeze.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1861929606) – Panhandle Vascular Surgical Specialists; npiregistry.cms.hhs.gov (NPI 1235365032) – Lincoln Roland MD; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1235365032, office PAD/vein codes); medicaredforall.com/physician-1235365032-lincoln-roland-pensacola; vitals.com/doctors/lincoln-roland-q6n4kh
 
 ---
@@ -71,11 +71,11 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 9440 Scenic Hwy, Pensacola, FL 32514
 - **Phone:** (321) 795-3373 (NPI – out-of-area number); alt. (850) 912-8249 (directory)
-- **Website:** Not found
+- **Website:** None found
 - **Contact:** Dr. Shonak B. Patel, MD, FACS – Owner, Vascular Surgeon (NPI authorized official)
 - **Email:** Not public – call office
 - **Specialties:** PAD intervention, vein ablation, dialysis access
-- **Notes:** New entity (NPI updated 12/2025). In 2024 Dr. Patel billed the highest office PAD/vein volume at CVI: 37225 51, 37229 18, 36471 205, 36475 86, 75716 65. If he has left CVI to set up his own lab, he is buying devices from scratch – good timing. His individual NPI still shows an Oklahoma City address; HCA Florida and Broward Health profiles also exist. Confirm the practice is open and where he operates.
+- **Notes:** New entity (NPI updated 12/2025). In 2024 Dr. Patel billed the highest office PAD/vein volume at CVI: 37225 51, 37229 18, 36471 205, 36475 86, 75716 65. If he has left CVI to set up his own lab, he is buying devices from scratch – good timing. His individual NPI still shows an Oklahoma City address; HCA Florida and Broward Health profiles also exist. Confirm the practice is open and where he operates. Website: none found in search (NPI-registry listings only; Dr. Patel is still listed under CVI on Ascension and other directories).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1437013919) – Vascular and Vitality Institute PLLC; npiregistry.cms.hhs.gov (NPI 1215164108) – Shonak Patel MD; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1215164108); healthcare.ascension.org/find-care/provider/1215164108/shonak-patel
 
 ---
@@ -85,7 +85,7 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 12671 US-98 W / Emerald Coast Pkwy, Unit 210, Miramar Beach (Destin), FL 32550; also 2802 E Cervantes St, Pensacola, FL 32503 (directory) and Foley, AL
 - **Phone:** (850) 226-4345 (Superpages); alt. (850) 837-4043 (NPI); (800) 910-8346 (directory)
-- **Website:** Not confirmed
+- **Website:** veincenterofflorida.com
 - **Contact:** Dr. James M. (Jay) Jimenez, MD – Founder, Interventional Radiologist
 - **Email:** Not public – call office
 - **Specialties:** Vein ablation (RF/laser), sclerotherapy, phlebectomy
@@ -99,11 +99,11 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 129 E Redstone Ave, Suite A, Crestview, FL 32539 (offices also in Destin, Niceville, Fort Walton Beach per directory)
 - **Phone:** (850) 682-7212 (NPI); alt. (850) 424-5638 (Destin office, directory)
-- **Website:** Not confirmed
+- **Website:** okaloosaheart.com
 - **Contact:** Dr. Juan C. Zarate, MD – Interventional Cardiologist; Dr. Anthony Al-Dehneh, DO – Cardiologist; Kim Williams – Billing Manager (NPI official)
 - **Email:** Not public – call office
 - **Specialties:** General/interventional cardiology, vein ablation, vascular testing
-- **Notes:** 2024 Medicare office billing: Dr. Al-Dehneh 36478 (laser vein ablation) 30. No office PAD codes seen – office cath/peripheral lab not confirmed. NPI updated 11/2026. Weaker tier A; check whether they do peripheral work in office.
+- **Notes:** 2024 Medicare office billing: Dr. Al-Dehneh 36478 (laser vein ablation) 30. No office PAD codes seen – office cath/peripheral lab not confirmed. NPI updated 11/2026. Weaker tier A; check whether they do peripheral work in office. Site also lists Valparaiso, Panama City and Marianna offices.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1144270240) – Okaloosa Heart & Vascular Center LLC; npiregistry.cms.hhs.gov (NPI 1336134220 Zarate, 1518902634 Al-Dehneh); data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1518902634); doctor.webmd.com/practice/okaloosa-heart-and-vascular-center-bdbeef06-0446-4ff1-aba4-d4f5ec7dfacd-overview
 
 ---
@@ -113,11 +113,11 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 4800 N 9th Ave, Pensacola, FL 32503 (directory); NPI address 1717 N E St, Suite 533, Pensacola, FL 32501
 - **Phone:** (850) 429-0102 (NPI)
-- **Website:** Not confirmed
+- **Website:** bodybylayne.com
 - **Contact:** Dr. Layne R. Yonehiro, MD, FACS – Owner, General & Vascular Surgeon
 - **Email:** Not public – call office
 - **Specialties:** Vein ablation, peripheral vascular surgery
-- **Notes:** Small solo practice. 2024 Medicare office billing: 36471 80, 36478 13. NPI not updated since 2011 and addresses conflict (4800 N 9th Ave, 1717 N E St, 1619 Creighton Rd): verify the current office.
+- **Notes:** Small solo practice. 2024 Medicare office billing: 36471 80, 36478 13. NPI not updated since 2011 and addresses conflict (4800 N 9th Ave, 1717 N E St, 1619 Creighton Rd): verify the current office. Practice now presents as Body by Layne / Southeast Vascular Group at 4800 N 9th Ave (vein care plus EMSCULPT); the older email domain legsbylayne.com was not seen as a site.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1083699276) – Layne Yonehiro MD; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1083699276); doctor.webmd.com/practice/legs-by-layne-e486d4c7-4703-e211-a42b-001f29e3eb44
 
 ---
@@ -127,11 +127,11 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 - **Tier:** B – Independent ASC
 - **Address:** 4600 N Davis Hwy, Pensacola, FL 32503
 - **Phone:** (850) 494-0048 (AHCA and NPI agree)
-- **Website:** Not confirmed
+- **Website:** nfsc-asc.com
 - **Contact:** Sonya Jill Weeks – Administrator (AHCA); Dr. George Tipton McKnight – Medical Director (NPI official)
 - **Email:** Not public – call office
 - **Specialties:** Spine/neurosurgery, ophthalmology
-- **Notes:** Physician-owned: Charles Wolff (neurosurgery), Robert Harbour (ophthalmology), Tipton G. McKnight 29% each (AHCA). No management company. Licensed since 2001.
+- **Notes:** Physician-owned: Charles Wolff (neurosurgery), Robert Harbour (ophthalmology), Tipton G. McKnight 29% each (AHCA). No management company. Licensed since 2001. Own site uses the name North Florida Surgery Center (same 4600 N Davis Hwy address).
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5500 (AHCA ASC lic 842, LICENSED); npiregistry.cms.hhs.gov (NPI 1033113402); npiregistry.cms.hhs.gov (NPI 1649254855 Wolff, 1174519185 Harbour)
 
 ---
@@ -141,11 +141,11 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 - **Tier:** B – Independent ASC
 - **Address:** 511 Hewitt St, Pensacola, FL 32503
 - **Phone:** (850) 912-6505 (AHCA and NPI agree)
-- **Website:** Not confirmed
+- **Website:** www.panhandleortho.com/cornerstone-facility.php
 - **Contact:** Carl Bryan Taylor – Administrator (AHCA); Dr. Michael D. Gilmore – Board member, 49% owner
 - **Email:** Not public – call office
 - **Specialties:** Orthopedics
-- **Notes:** Physician-owned: Michael D. Gilmore 49%, Clark S. Metzger 25%, Pablo Concepcion 13%, Carrie A. Steichen 8% (AHCA). Gilmore and Metzger are orthopaedic surgeons. No management company.
+- **Notes:** Physician-owned: Michael D. Gilmore 49%, Clark S. Metzger 25%, Pablo Concepcion 13%, Carrie A. Steichen 8% (AHCA). Gilmore and Metzger are orthopaedic surgeons. No management company. No standalone site found; the facility page is on Panhandle Orthopaedics' site.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=287195 (AHCA ASC lic 1355, LICENSED); npiregistry.cms.hhs.gov (NPI 1033468442); npiregistry.cms.hhs.gov (NPI 1013961283 Gilmore, 1972583193 Metzger)
 
 ---
@@ -155,11 +155,11 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 - **Tier:** B – Independent ASC
 - **Address:** 4724 N Davis Hwy, Suite 301, Pensacola, FL 32503
 - **Phone:** (850) 444-9702 (AHCA); alt. (850) 696-4811 (CareListings); group (850) 696-4000
-- **Website:** Not confirmed
+- **Website:** tscaw.com
 - **Contact:** Jessica Clark – Administrator (AHCA); owners Drs. Ashley King, Brett Parra, Davinder Sekhon, Frank J. Greskovich, Jeffrey P. Wolters (urologists)
 - **Email:** Not public – call office
 - **Specialties:** Urology
-- **Notes:** Five urologists of Woodlands Medical Specialists own 20% each (AHCA). No management company. Licensed 6/2020.
+- **Notes:** Five urologists of Woodlands Medical Specialists own 20% each (AHCA). No management company. Licensed 6/2020. Parent group site: woodlandsmed.com.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=430107 (AHCA ASC lic 1457, LICENSED); npiregistry.cms.hhs.gov (NPI 1053334318 Sekhon, 1285611236 Greskovich, 1679770051 Wolters, 1962480624 Parra); carelistings.com/surgical-centers/pensacola-fl/the-surgery-center-at-woodlands/619b15d14ddd7966636bfe2c
 
 ---
@@ -169,12 +169,12 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 - **Tier:** B – Independent ASC
 - **Address:** 1502 Creighton Rd, Suite C, Pensacola, FL 32504
 - **Phone:** (850) 876-8200 (AHCA); alt. (561) 630-6277 (NPI)
-- **Website:** Not confirmed
+- **Website:** poscmd.com
 - **Contact:** Amber Winkis – Administrator (AHCA); Karl Thorpe – Director of Operations (NPI official)
 - **Email:** Not public – call office
 - **Specialties:** Orthopedics, neurosurgery/spine
-- **Chain:** Possibly USPI (job posting) – verify
-- **Notes:** AHCA owners shown: Erik C. Nilssen 13%, Matthew Mai 13% (orthopaedics), Mark Giovanini 10% (neurosurgery), Jason Capra 7% – only 43% listed, no management company named. A USPI job posting places it in the USPI network and the NPI uses a Palm Beach (561) number: may be USPI-managed or part-owned. Tier C if USPI holds the rest – verify. Same building as Panhandle Vascular Surgical Specialists.
+- **Chain:** USPI (Tenet)
+- **Notes:** AHCA owners shown: Erik C. Nilssen 13%, Matthew Mai 13% (orthopaedics), Mark Giovanini 10% (neurosurgery), Jason Capra 7% – only 43% listed, no management company named. A USPI job posting places it in the USPI network and the NPI uses a Palm Beach (561) number: may be USPI-managed or part-owned. Tier C if USPI holds the rest – verify. Same building as Panhandle Vascular Surgical Specialists. USPI link from a job posting only: verify. poscmd.com seen in search (surgeons page), not otherwise checked. Status checked 2026-12-11: the AHCA profile shows licence LICENSED, FacilityIsClosed False and no closed date; the 'Facility Closed' text a search tool picked up is page template code. Open.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=431191 (AHCA ASC lic 1464, LICENSED); npiregistry.cms.hhs.gov (NPI 1346865078); jobs.silkroad.com/USPI/ExternalCareerPortal/jobs/72507
 
 ---
@@ -184,12 +184,12 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 - **Tier:** B – Independent ASC
 - **Address:** 4810 N Davis Hwy, Pensacola, FL 32503
 - **Phone:** (850) 474-8988 (AHCA)
-- **Website:** Not confirmed
+- **Website:** gastrohealth.com/florida/pensacola
 - **Contact:** Stephen H. Dunn – Administrator (AHCA); physician officers Carl G. Speer, Fares S. Hakim, Frederic B. Newman, Mounzer Soued, Patrick F. Reilly, Richard R. Dobhan (15% each)
 - **Email:** Not public – call office
 - **Specialties:** Gastroenterology – colonoscopy, EGD
-- **Chain:** Gastro Health (8% minority)
-- **Notes:** AHCA: Gulf Coast Diversified LLC 60%, 'Endoscopy Center' 32%, GastroHealth Endoscopy LLC 8%. Six gastroenterologists listed at 15% each – physician-owned with a minority Gastro Health stake (OMERS-backed; already logged). Licensed since 1998.
+- **Chain:** Gastro Health
+- **Notes:** AHCA: Gulf Coast Diversified LLC 60%, 'Endoscopy Center' 32%, GastroHealth Endoscopy LLC 8%. Six gastroenterologists listed at 15% each – physician-owned with a minority Gastro Health stake (OMERS-backed; already logged). Licensed since 1998. Gastro Health is an 8% minority holder. Gastro Health's Pensacola page; its 'The Endoscopy Center' location page (gastrohealth.com/locations/the-endoscopy-center) shows a 703 phone number, so it may not be the Pensacola site. Verify.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5559 (AHCA ASC lic 883, LICENSED); coordination/chains.md (Gastro Health)
 
 ---
@@ -199,7 +199,7 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 - **Tier:** B – Independent ASC
 - **Address:** 8333 N Davis Hwy, Pensacola, FL 32514
 - **Phone:** (850) 969-2121 (AHCA and NPI agree)
-- **Website:** Not confirmed
+- **Website:** medicalcenterclinic.com/specialties.asp?bid=5220
 - **Contact:** Tina Chase – Administrator (AHCA); Richelle Harrelson – CAO (NPI); Marshall Popple – President/EVP (older NPI records)
 - **Email:** Not public – call office
 - **Specialties:** Multi-specialty (75+ provider specialty group: dermatology, general surgery, others)
@@ -213,12 +213,12 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 - **Tier:** B – Independent ASC
 - **Address:** 1034 Mar Walt Dr, Suite 300, Fort Walton Beach, FL 32547
 - **Phone:** (850) 315-9385 (AHCA and NPI agree)
-- **Website:** Not confirmed
+- **Website:** www.orthoassociates.net/surgical-specialists-asc
 - **Contact:** Dr. James Francis Watt, DO – Administrator (AHCA), orthopaedic hand surgeon; Chase DeRoberto – Admin (NPI official)
 - **Email:** Not public – call office
 - **Specialties:** Orthopedics, hand surgery
-- **Chain:** HCA (25% minority)
-- **Notes:** AHCA: Emerald Coast Diversified FWB LLC 75% (physician holding – verify members), Fort Walton Beach Medical Center Inc (HCA Florida Fort Walton-Destin) 25%. Minority hospital stake – kept tier B.
+- **Chain:** HCA Healthcare Surgery Ventures
+- **Notes:** AHCA: Emerald Coast Diversified FWB LLC 75% (physician holding – verify members), Fort Walton Beach Medical Center Inc (HCA Florida Fort Walton-Destin) 25%. Minority hospital stake – kept tier B. HCA is a 25% minority holder. ASC page on Orthopaedic Associates' site (same building).
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=217156 (AHCA ASC lic 1293, LICENSED); npiregistry.cms.hhs.gov (NPI 1780871319); npiregistry.cms.hhs.gov (NPI 1700087897) – James Watt DO
 
 ---
@@ -228,7 +228,7 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 - **Tier:** B – Independent ASC
 - **Address:** 1480 Hickory St, Suite 106, Niceville, FL 32578
 - **Phone:** (850) 760-0520 (AHCA and NPI agree)
-- **Website:** Not confirmed
+- **Website:** www.eyemdofniceville.com/surgerycenter/about-us.html
 - **Contact:** Maria Ruttig – Administrator / Practice Administrator (AHCA, NPI); Dr. Nathaniel Ruttig – Owner (100%)
 - **Email:** Not public – call office
 - **Specialties:** Ophthalmology – cataract
@@ -246,7 +246,7 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 - **Contact:** Corporate supply chain (Azura). Kathy Howard – Administrator (AHCA); Gregg Miller – officer/authorized official
 - **Email:** Not public – corporate
 - **Specialties:** Dialysis access – fistulagrams, angioplasty, catheters
-- **Chain:** Azura Vascular Care (Fresenius)
+- **Chain:** Azura Vascular Care
 - **Notes:** AHCA: Fresenius Vascular Care Pensacola LLC 100%, managed by Fresenius Vascular Care / US Vascular Access Holdings. Licensed since 11/2017. Lifeline sites share addresses with Coastal Vascular & Interventional (see tier A row) – likely a JV. Chain already logged.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=397795 (AHCA ASC lic 1408, LICENSED); npiregistry.cms.hhs.gov (NPI 1285031963, 1760151682, 1144990003) – Fresenius Vascular Care Pensacola LLC; npiregistry.cms.hhs.gov (NPI 1083950356, 1962849794) – Lifeline entities; coordination/chains.md (Azura)
 
@@ -261,8 +261,8 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 - **Contact:** Corporate supply chain (SCA Health). Administrators: Naomi Michelle Sadler (Summit), Anne E. Kachelhoffer (Emerald Coast)
 - **Email:** Not public – corporate
 - **Specialties:** Multi-specialty, orthopedics
-- **Chain:** SCA Health (Optum) – JV with Ascension
-- **Notes:** Summit: SVHS-SCA Florida JV LLC 78% (Ascension–SCA joint venture), physicians David Mills 6%, Kirby Turnage 5%, David Fiedler 4%; SCAI Holdings manager. Emerald Coast: SVHS-SCA Emerald Coast JV 65%, White Wilson Surgery Group 32%; licence 'IN REVIEW' (effective 11/2024) – check status. Chain already logged (SCA).
+- **Chain:** SCA Health (Optum / UnitedHealth)
+- **Notes:** Summit: SVHS-SCA Florida JV LLC 78% (Ascension–SCA joint venture), physicians David Mills 6%, Kirby Turnage 5%, David Fiedler 4%; SCAI Holdings manager. Emerald Coast: SVHS-SCA Emerald Coast JV 65%, White Wilson Surgery Group 32%; licence 'IN REVIEW' (effective 11/2024) – check status. Chain already logged (SCA). SCA JV with Ascension.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=458304 (AHCA ASC lic 1458, LICENSED); quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5504 (AHCA ASC lic 966, IN REVIEW); npiregistry.cms.hhs.gov (NPI 1437114378) – Emerald Coast Surgery Center LP; coordination/chains.md (SCA Health)
 
 ---
@@ -287,12 +287,12 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 5102 N Davis Hwy, Pensacola, FL 32503; 180 E Redstone Ave, Ste A, Crestview, FL 32539
 - **Phone:** Pensacola (678) 794-2106 (AHCA), NPI (855) 527-7246; Crestview (850) 439-5425 (AHCA), alt. (850) 484-4080 (NPI)
-- **Website:** Not confirmed
+- **Website:** clearwaypain.com/location/pensacola-surgical-center
 - **Contact:** Lindsey Mathes – Administrator (Pensacola); Damean Freas – Administrator (Crestview); Kacey Montgomery – Regional Medical Director (NPI official)
 - **Email:** Not public – corporate
 - **Specialties:** Interventional pain management
-- **Chain:** Clearway Pain Solutions (NexPhase Capital)
-- **Notes:** Owner of record: Gulf Coast Pain Consultants LLC 100% (Pensacola) and 60% (Crestview; Drs. David DiSanto and Varun Rimmalapudi 20% each). Gulf Coast Pain Institute was recapitalized by NexPhase Capital in 2018 to form Clearway Pain Solutions (13+ sites in the Panhandle and Alabama; added West Alabama Spine & Pain 2025). Pensacola ASC also trades as Interventional Therapeutics Institute LLC (NPI). Placed in C as a PE-controlled platform; tier B if the physicians hold the majority – verify. A 'Clearway Surgery Center of Sarasota' NPI appeared 12/2026 (noted in Sarasota/Bradenton). New chain.
+- **Chain:** Clearway Pain Solutions
+- **Notes:** Owner of record: Gulf Coast Pain Consultants LLC 100% (Pensacola) and 60% (Crestview; Drs. David DiSanto and Varun Rimmalapudi 20% each). Gulf Coast Pain Institute was recapitalized by NexPhase Capital in 2018 to form Clearway Pain Solutions (13+ sites in the Panhandle and Alabama; added West Alabama Spine & Pain 2025). Pensacola ASC also trades as Interventional Therapeutics Institute LLC (NPI). Placed in C as a PE-controlled platform; tier B if the physicians hold the majority – verify. A 'Clearway Surgery Center of Sarasota' NPI appeared 12/2026 (noted in Sarasota/Bradenton). New chain. Clearway Pain Solutions is backed by NexPhase Capital. Crestview ASC page: clearwaypain.com/location/crestview-surgical-center/.
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=202130 (AHCA ASC lic 1241, LICENSED); quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=438408 (AHCA ASC lic 1478, LICENSED); npiregistry.cms.hhs.gov (NPI 1144291923, 1477108900); mergr.com/transaction/nexphase-capital-acquires-clearway-pain-solutions; privsource.com/acquisitions/deal/y3SGVx
 
 ---
@@ -302,12 +302,12 @@ Covers Escambia, Santa Rosa and Okaloosa counties: Pensacola, Gulf Breeze, Milto
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1549 Airport Blvd, Suite 420, Pensacola, FL 32504
 - **Phone:** (850) 290-4576 (AHCA); alt. (850) 484-8800 (NPI)
-- **Website:** Not confirmed
+- **Website:** None found
 - **Contact:** Nathan Silverman – Administrator (AHCA); Devin Larsen – CEO (NPI official); officers Dennis Smythe, Jason Foland
 - **Email:** Not public – call office
 - **Specialties:** Interventional pain management
-- **Chain:** Blue Cloud Ascension Holdings LLC (parent unconfirmed)
-- **Notes:** AHCA: Blue Cloud Ascension Holdings LLC 100%. Name suggests a link to Blue Cloud (logged in Orlando as a pediatric/dental ASC group) – parent not confirmed, verify. Licensed since 2008.
+- **Chain:** Blue Cloud Ascension Holdings LLC
+- **Notes:** AHCA: Blue Cloud Ascension Holdings LLC 100%. Name suggests a link to Blue Cloud (logged in Orlando as a pediatric/dental ASC group) – parent not confirmed, verify. Licensed since 2008. Blue Cloud Ascension Holdings LLC: parent unconfirmed (may be Blue Cloud Pediatric Surgery Centers). Website: none found in search (directory listings only; NPI also lists the name Pensacola Children's Surgery Center).
 - **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5378 (AHCA ASC lic 1061, LICENSED); npiregistry.cms.hhs.gov (NPI 1205839487)
 
 ---

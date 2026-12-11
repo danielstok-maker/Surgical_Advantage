@@ -46,6 +46,7 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 100 College Pkwy, Suite 120, Williamsville, NY 14221 (Doximity lists Suite 102: verify)
 - **Phone:** (716) 822-2400 (alt. (716) 480-2203 on Dr. Blessios's individual NPI)
+- **Website:** None found
 - **Contact:** Dr. George Blessios, MD – Founder, Medical Director (NPI authorized official), transplant & vascular surgeon
 - **Email:** Not public – call the office
 - **Specialties:** Hemodialysis access: fistulagram, venous and arterial angioplasty of AV access (36901–36907), tunneled catheters (36589), vein care / ablation per directory
@@ -59,10 +60,11 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1900 Ridge Rd, Suite 209, West Seneca, NY 14224; 2nd office 3041 Orchard Park Rd, Suite D, Orchard Park, NY 14127
 - **Phone:** (716) 671-8393
+- **Website:** https://www.vascularassociateswny.com/
 - **Contact:** Dr. William F. Bevilacqua, MD – Shareholder / Board President (NPI authorized official). Other surgeons: Dr. Julio Alvarez-Perez, Dr. Daniel Leary, Dr. Joyce Lin, Dr. Brendon Reilly
 - **Email:** Not public – call the office
 - **Specialties:** PAD, aneurysm, carotid, varicose veins; office aortography (75625) in 2024 Medicare data; vascular lab
-- **Notes:** Five-surgeon independent PC (NPI updated May 2025, Bevilacqua as shareholder). 2024 Medicare office claims: 75625 (15, Bevilacqua). Catholic Health's provider directory lists the surgeons with Mercy Hospital affiliation; that looks like medical-staff listing, not employment, but verify the group is not Catholic Health–employed. 'Diagnostic Vascular Lab Inc' and 'Surgical Associates Diagnostics PLLC' appear at the Orchard Park suite (same group, verify).
+- **Notes:** Five-surgeon independent PC (NPI updated May 2025, Bevilacqua as shareholder). 2024 Medicare office claims: 75625 (15, Bevilacqua). Catholic Health's provider directory lists the surgeons with Mercy Hospital affiliation; that looks like medical-staff listing, not employment, but verify the group is not Catholic Health–employed. 'Diagnostic Vascular Lab Inc' and 'Surgical Associates Diagnostics PLLC' appear at the Orchard Park suite (same group, verify). Practice site lists second office at 7060 Erie Rd, Ste 400, Derby, NY 14047 (Orchard Park office not listed – verify).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1902159304; Bevilacqua NPI 1306080619); CMS Medicare Physician & Other Practitioners by provider & service, 2024 (data.cms.gov), place of service O; chsbuffalo.org/providers/william-f-bevilacqua-md/; chsbuffalo.org/providers/julio-a-alvarez-perez-md/; doctor.webmd.com/practice/vascular-associates-of-wny-7e0a780f-f560-e211-a5a4-001f29e3eb44; vitals.com/doctors/brendon-reilly-tygxxg
 
 ---
@@ -72,10 +74,11 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 4960 Harlem Rd, Suite 100, Amherst, NY 14226 (NPI record says 4690 – likely typo); also 100 High St, Suite C1, Buffalo, NY 14203 (Buffalo General / Gates Vascular Institute campus)
 - **Phone:** (716) 859-3301
+- **Website:** https://bevsapractice.com/
 - **Contact:** Dr. Sonya S. Noor, MD, FACS – Managing Partner & Cofounder (NPI authorized official). Also Dr. Paul S. Lajos, Dr. Ryan Bird
 - **Email:** Not public – call the office
 - **Specialties:** PAD and limb salvage, endovascular aneurysm repair, carotid, dialysis access, venous disease; office aortography (75625) in 2024 data
-- **Notes:** Founded 2007 by Dr. Noor and Dr. Richard Curl as an independent practice. Dr. Noor is also Director of Endovascular / Medical Director at Kaleida's Gates Vascular Institute, so most interventions are likely done at GVI (hospital). Office claims are small (75625 ×13 under Dr. Lajos, 2024). Pitch for office-lab supplies and any future OBL. One MapQuest listing marks a 4600 Main St office closed (old site). Verify still independent (no Kaleida/UBMD acquisition found).
+- **Notes:** Founded 2007 by Dr. Noor and Dr. Richard Curl as an independent practice. Dr. Noor is also Director of Endovascular / Medical Director at Kaleida's Gates Vascular Institute, so most interventions are likely done at GVI (hospital). Office claims are small (75625 ×13 under Dr. Lajos, 2024). Pitch for office-lab supplies and any future OBL. One MapQuest listing marks a 4600 Main St office closed (old site). Verify still independent (no Kaleida/UBMD acquisition found). Practice site contact page gives 4600 Main St, Buffalo – verify current office.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1225222177; Lajos NPI 1437342797); CMS Medicare Physician & Other Practitioners by provider & service, 2024 (data.cms.gov), place of service O; vascular.org/node/1488 (Noor profile: independent practice founded 2007); evtoday.com/articles/2021-aug/an-interview-with-sonya-noor-md-facs; doctor.webmd.com/practice/buffalo-endovascular-and-vascular-surgical-associates-cc068bc7-4703-e211-a42b-001f29e3eb44
 
 ---
@@ -85,11 +88,11 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 6337 Transit Rd, Depew, NY 14043 (NPI city Lancaster; a sister NPI 'Buffalo Vascular Center' uses 6335 Transit Rd); also 100 High St, Buffalo, NY 14203
 - **Phone:** (716) 852-1977 (alt. (716) 859-1062 on the Buffalo Vascular Center NPI)
-- **Website:** viabuf.com (per WGRZ segment)
+- **Website:** viabuf.com
 - **Contact:** Dr. Azher Iqbal, MD – President (NPI authorized official), vascular & interventional radiologist
 - **Email:** Not public – call the office
 - **Specialties:** PAD diagnosis and endovascular therapy, uterine fibroid and pelvic congestion embolization, genicular (knee) embolization, varicose veins, vertebral augmentation
-- **Notes:** Opened its outpatient angiography suite on Transit Rd in Sept 2016 (local TV profile). 2024 Medicare claims coded office setting show 37229 (atherectomy, 15) and 75710 (17) under Dr. Iqbal, but billed at the 100 High St (Buffalo General) address, so whether the Transit Rd suite still runs is unclear. Practice NPI last updated 2017. Verify by phone before any outreach.
+- **Notes:** Opened its outpatient angiography suite on Transit Rd in Sept 2016 (local TV profile). 2024 Medicare claims coded office setting show 37229 (atherectomy, 15) and 75710 (17) under Dr. Iqbal, but billed at the 100 High St (Buffalo General) address, so whether the Transit Rd suite still runs is unclear. Practice NPI last updated 2017. Verify by phone before any outreach. Website cited in a WGRZ segment; not confirmed – verify.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1881735496; Vascular Interventional Services / Buffalo Vascular Center NPI 1851739601; Iqbal NPI 1467476291); CMS Medicare Physician & Other Practitioners by provider & service, 2024 (data.cms.gov), place of service O; mtec-sc.org/life-sciences/buffalo-vascular-care; wgrz.com/article/entertainment/television/programs/wny-living/june-30-buffalo-vascular-care/71-568259886 (search snippet); doctor.webmd.com/practice/vascular-interventional-associates-35c98f37-93b8-42b2-a068-096d74cdc4e6
 
 ---
@@ -113,6 +116,7 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 5225 Sheridan Dr, Williamsville, NY 14221; 2nd office 3680 Eggert Rd, Orchard Park, NY 14127
 - **Phone:** (716) 839-3638
+- **Website:** https://www.veinsveinsveins.com/
 - **Contact:** Dr. Hratch L. Karamanoukian, MD – Senior Partner (NPI authorized official), cardiothoracic/vascular surgeon
 - **Email:** Not public – call the office
 - **Specialties:** Endovenous laser (36478), VenaSeal, foam sclerotherapy (36471), ambulatory phlebectomy (37765)
@@ -126,6 +130,7 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 69 E Fairmount Ave, Lakewood, NY 14750 (Chautauqua County)
 - **Phone:** (814) 723-4560 (NPI; Pennsylvania area code, may be his Warren PA office: verify)
+- **Website:** None found
 - **Contact:** Dr. David DiMarco, MD – thoracic surgeon (practice lead)
 - **Email:** Not public – call the office
 - **Specialties:** Venous embolization/sclerotherapy (37241 ×64 in 2024 Medicare office claims)
@@ -153,6 +158,7 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Tier:** B – Independent ASC
 - **Address:** 60 Maple Rd, Suite 2, Williamsville, NY 14221; also 250 Windward Rd, Suite 140, Orchard Park, NY 14127 and Endoscopy Center of Niagara, 6930 Williams Rd, Suite 3010, Niagara Falls, NY 14304
 - **Phone:** (716) 332-1000 (Williamsville/Orchard Park); Niagara (716) 284-3264
+- **Website:** https://gastrowny.com/
 - **Contact:** Pat Graham – Administrator (NPI authorized official for all three); Dr. Christopher J. Bartolone, MD – Director (NYS Wadsworth listing)
 - **Email:** Not public – call the office
 - **Specialties:** Colonoscopy, upper endoscopy
@@ -166,6 +172,7 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Tier:** B – Independent ASC
 - **Address:** 550 Orchard Park Rd, Suite B101, West Seneca, NY 14224
 - **Phone:** (716) 677-4400 (NPI lists (716) 677-4161)
+- **Website:** https://www.ascbuffalo.com/
 - **Contact:** Michael Grant – President (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Orthopedics, GI/endoscopy, ophthalmology, general surgery (hernia), gynecology, pain
@@ -193,6 +200,7 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Tier:** B – Independent ASC
 - **Address:** 170 Maple Rd, Williamsville, NY 14221
 - **Phone:** (716) 632-2020 (NPI); alt. (716) 634-4050 (CMS/NYS); practice (716) 634-6100
+- **Website:** https://eyehealthasc.com/
 - **Contact:** Nina Bender – Administrator (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Cataract and eye surgery
@@ -206,10 +214,11 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Tier:** B – Independent ASC
 - **Address:** 6500 Porter Rd, Suite 2030, Niagara Falls, NY 14304
 - **Phone:** (716) 285-2020 (NPI); alt. (716) 564-2060 (CMS)
+- **Website:** https://www.ascofniagara.com/
 - **Contact:** Kimberly Fullone – Administrator (NPI authorized official); Dr. Michael J. Endl, MD – Director (NYS listing; Fichte, Endl & Elmer Eyecare)
 - **Email:** Not public – call the office
 - **Specialties:** Cataract and eye surgery
-- **Notes:** CMS: 2 ORs, certified 2016, Joint Commission per accreditation code. Same building as Fichte, Endl & Elmer Eyecare (Suite 2020). The administrator's phone is a Rochester (585) number, which hints at an outside manager: check before pitching.
+- **Notes:** CMS: 2 ORs, certified 2016, Joint Commission per accreditation code. Same building as Fichte, Endl & Elmer Eyecare (Suite 2020). The administrator's phone is a Rochester (585) number, which hints at an outside manager: check before pitching. Site ties the ASC to Fichte, Endl & Elmer Eye Care (ophthalmology).
 - **Sources:** CMS POS ASC file, Oct 2026 processing (data.cms.gov) (CCN 33C0001160); npiregistry.cms.hhs.gov (NPI 1588046361); opengovny.com/health-facility/9892; wadsworth.org/node/560247/printable/print
 
 ---
@@ -219,6 +228,7 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Tier:** B – Independent ASC
 - **Address:** 5844 Southwestern Blvd, Suite 700, Hamburg, NY 14075 (CMS lists Lake View 14085)
 - **Phone:** (716) 348-2759 (NPI/CMS); alt. (716) 898-2100 (NYS)
+- **Website:** None found
 - **Contact:** Dr. Vishal Sharma, MD – Owner (NPI authorized official), ophthalmologist, founder and CMO of Premier Medical Center
 - **Email:** Not public – call the office
 - **Specialties:** Ophthalmology
@@ -232,6 +242,7 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Tier:** B – Independent ASC
 - **Address:** 3112 Sheridan Dr, Amherst, NY 14226
 - **Phone:** (716) 343-7979
+- **Website:** https://amherstsurgerycenterwny.com/
 - **Contact:** Peter Caprioli – Administrator (NPI authorized official); Dr. Romanth Waghmarae, MD – Director (NYS listing)
 - **Email:** Not public – call the office
 - **Specialties:** Pain management procedures, orthopedics, spine
@@ -245,11 +256,12 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Tier:** B – Independent ASC
 - **Address:** 50 George Karl Blvd, Suite 200, Williamsville (Amherst), NY 14221
 - **Phone:** (716) 218-1000
+- **Website:** https://atlassurgery.com/
 - **Contact:** Michael Cournyea – CEO (NPI authorized official); Dr. Elad Levy, MD – neurosurgeon owner quoted by Becker's
 - **Email:** Not public – call the office
 - **Specialties:** Spine fusion, disc surgery, compression fractures, movement disorders, pain procedures
-- **Chain:** Ambulatory Partner Holdings LLC (proposed majority buyer)
-- **Notes:** Owned by UBNS-affiliated neurosurgeons (UBNS is the neurosurgery group within UBMD). CMS: 6 ORs, certified 2022-07, AAAHC per accreditation code. Becker's reported the owners proposed selling 60% to Ambulatory Partner Holdings LLC (former UnitedHealth subsidiary) for $54M; if it closes, move to tier C.
+- **Chain:** Ambulatory Partner Holdings
+- **Notes:** Owned by UBNS-affiliated neurosurgeons (UBNS is the neurosurgery group within UBMD). CMS: 6 ORs, certified 2022-07, AAAHC per accreditation code. Becker's reported the owners proposed selling 60% to Ambulatory Partner Holdings LLC (former UnitedHealth subsidiary) for $54M; if it closes, move to tier C. Chain detail: Ambulatory Partner Holdings LLC (proposed majority buyer).
 - **Sources:** CMS POS ASC file, Oct 2026 processing (data.cms.gov) (CCN 33C0001207); npiregistry.cms.hhs.gov (NPI 1922676667); beckersasc.com/asc-transactions-and-valuation-issues/surgeon-owners-propose-54m-sale-of-majority-stake-in-asc/; beckersasc.com/new-asc-development/17m-new-york-asc-is-region-s-first-for-neurosurgery/; wgrz.com/article/news/local/atlas-surgery-center-to-open-as-regions-first-outpatient-neurosurgery-center-buffalo-business-first/71-e32b75d3-421b-4c92-8786-2a258c1e591a (search snippet)
 
 ---
@@ -259,6 +271,7 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 945 Sweet Home Rd, Amherst, NY 14226
 - **Phone:** (716) 831-9435
+- **Website:** https://snapshot.chsbuffalo.org/ambulatory-surgery-centers/
 - **Contact:** Corporate supply chain, Catholic Health (Buffalo); Administrator (not public)
 - **Email:** Not public – call the office
 - **Specialties:** Ophthalmology, orthopedics, pain, sports medicine
@@ -273,12 +286,13 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 303 Sterling Dr, Orchard Park, NY 14127
 - **Phone:** (716) 712-0600
+- **Website:** https://www.chsbuffalo.org/locations/sterling-surgical-center/
 - **Contact:** Corporate supply chain, Catholic Health; Dr. Albert Diaz-Ordaz – Medical Director (NPI)
 - **Email:** Not public – call the office
 - **Specialties:** Endoscopy
 - **Chain:** Catholic Health (Buffalo)
-- **Notes:** Catholic Health became sole owner in 2019. CMS: 2 ORs, Joint Commission per accreditation code.
-- **Sources:** CMS POS ASC file, Oct 2026 processing (data.cms.gov) (CCN 33C0001065); npiregistry.cms.hhs.gov (NPI 1659338382); chsbuffalo.org/wp-content/uploads/2019/04/4-11-19-Sterling-Surgical.pdf
+- **Notes:** Catholic Health became sole owner in 2019. CMS: 2 ORs, Joint Commission per accreditation code. WEBSITE CHECK 2026-12-11: Catholic Health announced (May 2026) it is closing Sterling and moving cases to its Amherst, Cheektowaga and Lockport ASCs; closure needs NYS DOH approval (verify). Do not pitch.
+- **Sources:** CMS POS ASC file, Oct 2026 processing (data.cms.gov) (CCN 33C0001065); npiregistry.cms.hhs.gov (NPI 1659338382); chsbuffalo.org/wp-content/uploads/2019/04/4-11-19-Sterling-Surgical.pdf; buffalonews.com (Catholic Health plans to close surgery center in Orchard Park, 2026-05); beckersasc.com (New York health system to shutter ASC amid declining patient volume)
 
 ---
 
@@ -287,6 +301,7 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 5959 Big Tree Rd, Suite 100, Orchard Park, NY 14127
 - **Phone:** (716) 859-5600 (CMS); alt. (716) 740-8330
+- **Website:** https://www.kaleidahealth.org/locations/
 - **Contact:** Corporate, Kaleida Health (NPI authorized official Donald Boyd, Kaleida executive)
 - **Email:** Not public – call the office
 - **Specialties:** Orthopedics incl. total joints
@@ -301,10 +316,11 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 111 N Maplemere Rd, Williamsville (Amherst), NY 14221 (716 Health building)
 - **Phone:** (716) 817-0450
+- **Website:** https://northtownsasc.com/
 - **Contact:** Ronald Mornelli – CEO (NPI authorized official); corporate, Kaleida Health
 - **Email:** Not public – call the office
 - **Specialties:** Orthopedics, general surgery, GI endoscopy
-- **Chain:** Kaleida Health / UBMD
+- **Chain:** Kaleida Health
 - **Notes:** Opened Oct 2024; JV of Kaleida Health, UBMD Physicians' Group and physician owners. Not yet in the Oct 2026 CMS POS ASC file: verify Medicare certification.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1073384855); ormanager.com/briefs/new-smart-asc-opens-to-advance-outpatient-care-in-western-new-york; beckersasc.com/new-asc-development/states-largest-asc-opening-in-new-york/
 
@@ -334,8 +350,8 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Contact:** Corporate, US Radiology Specialists; Dr. Janet Sung – President, Windsong Radiology Group PC (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Uterine fibroid embolization, pelvic congestion, varicose veins (RFA, VenaSeal, microphlebectomy, sclerotherapy)
-- **Chain:** US Radiology Specialists (Welsh Carson)
-- **Notes:** New chain: US Radiology Specialists (Welsh, Carson, Anderson & Stowe) bought the owners' interests in Dec 2020 (owners kept stock in the parent). $1.2M office IR suite at the main campus. US Radiology may now trade as Lumexa Imaging: verify.
+- **Chain:** US Radiology Specialists / Windsong
+- **Notes:** New chain: US Radiology Specialists (Welsh, Carson, Anderson & Stowe) bought the owners' interests in Dec 2020 (owners kept stock in the parent). $1.2M office IR suite at the main campus. US Radiology may now trade as Lumexa Imaging: verify. Chain detail: US Radiology Specialists (Welsh Carson).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1821048562); prnewswire.com/news-releases/us-radiology-enters-new-york-state-in-partnership-with-windsong-radiology-grows-national-physician-practice-301182089.html; radiologybusiness.com/topics/healthcare-management/leadership/us-radiology-specialists-expands-new-york-state-imaging; windsongwny.com/?p=2099 (search snippet)
 
 ---
@@ -345,6 +361,7 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2121 Main St, Suite 316, Buffalo, NY 14214; also Amherst, Hamburg and 1 Colomba Dr, Niagara Falls, NY 14305
 - **Phone:** (716) 837-2400
+- **Website:** https://www.chsbuffalo.org/
 - **Contact:** Corporate supply chain, Catholic Health; Dr. Paul M. Anain, Dr. Joseph M. Anain (surgeons)
 - **Email:** Not public – call the office
 - **Specialties:** Vascular surgery, endovascular, varicose veins, dialysis access
@@ -359,6 +376,7 @@ Erie and Niagara counties, plus Chautauqua, Cattaraugus and Wyoming (checked; on
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 6245 Sheridan Dr, Suite 116, Buffalo (Williamsville), NY 14221 (directory listing: verify)
 - **Phone:** Not found – use metroveincenters.com booking
+- **Website:** https://www.metroveincenters.com/locations/new-york/buffalo
 - **Contact:** Corporate procurement, Metro Vein Centers; Dr. Richa Sharma listed as a Metro Vein physician (site not confirmed)
 - **Email:** Not public – call the office
 - **Specialties:** Radiofrequency ablation, sclerotherapy, vein treatments

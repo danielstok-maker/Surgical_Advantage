@@ -103,7 +103,7 @@ Left out: Surgery Center at Linden Pointe / Advanced Pain and Rehab ASC (Medicar
 ## Handoff to main
 _Items for the main chat: new chains (name + parent company + areas), questions, decisions needed. The main chat clears them after `/sync-main`._
 
-> Handled by main on 2026-12-11: everything below, through Venango/Mercer (PA complete) (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
+> Handled by main on 2026-12-11: everything below, through the websites backfill (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
 
 **Philadelphia & suburbs (done 2026-12-11)**: Handled by main on 2026-12-11 (chains logged; McGuckin network stays tier A in Philadelphia, see decisions.md; apps.health.pa.gov now allowed).
 - Logged chains, PA sites (all tier C): **Azura** NE Phila (7959 Bustleton Ave), S Phila, Langhorne, Elkins Park ASC (managed); **USA Clinics Group** 8352 Bustleton Ave (possibly 2 S Broad St entities); **CVR** Bensalem, Horsham, King of Prussia, Wayne; **Surgery Partners** ReVaMP Heart & Vascular (510 N Broad St), MUVE West Chester and Chadds Ford (inferred from shared NPI official); **USPI** Grant Surgicenter, Premier at Exton. Not found: Metro Vein, VIP Medical Group, AmSurg.
@@ -187,3 +187,8 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - New: **Meadville Medical Center** owns Shenango Valley Cardiology (Hermitage); hospital-owned, no row.
 - Systems, no rows: **Tenor Health Foundation** owns Sharon Regional since March 2025 (incl. Vein Center, 2395 Garden Way, Hermitage; cardiac services run with Butler Memorial / Independence Health since Jan 2026); UPMC Northwest and Horizon; AHN Grove City.
 - PA total: 141 (A 37, B 61, C 43) across 7 areas.
+
+**Websites backfill (done 2026-12-11)**
+- Every row in all 7 PA areas now has `website` (141 rows): 104 rows filled or cleaned (18 were empty: Philadelphia 16, Lehigh Valley 2; the rest held notes like "Not found"/"DOH-listed"). 41 rows are "None found". Sources: PA DOH ASC layer (PASDA) websites and search results on the official domain; no directory links. All 7 areas rebuilt.
+- Changed rows: **Varis Vein Institute** (Venango/Mercer) now has its Hermitage address, 701 N Hermitage Rd Ste 3, and phone (724) 979-4664 from varisvein.com. **Pittsburgh Cardiac & Vascular Associates** (Pittsburgh): AHN lists AGH Cardiology at the same suite, so it may now be part of AHN (Highmark). Tier unchanged; marked "verify" in notes.
+- Note: the DOH layer's premierexton.com for Premier Surgical Center (Erie) is a data error; Erie row set to "None found".

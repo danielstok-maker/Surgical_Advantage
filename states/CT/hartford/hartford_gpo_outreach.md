@@ -44,6 +44,7 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 115 Elm St, Suite 106, Enfield, CT 06082
 - **Phone:** (860) 741-5619
+- **Website:** None found
 - **Contact:** Dr. Vasilios D. Karabinis, MD – Owner (NPI authorized official), vascular/general surgeon
 - **Email:** Not public – call office
 - **Specialties:** Vascular and general surgery (NPI taxonomy vascular surgery)
@@ -57,11 +58,12 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 40 Dale Rd, Suite 103, Avon, CT 06001; second office 540 Hopmeadow St, Simsbury, CT 06070
 - **Phone:** (860) 272-4646 (NPI, both offices); Simsbury alt. (860) 651-3355 (Dr. Buffo NPI)
+- **Website:** None found
 - **Contact:** Dr. Ofer Sagiv, MD – Owner / President (NPI authorized official), cardiologist; Dr. Gerard C. Buffo, MD, FACR – radiologist (VIR taxonomy) at Simsbury office
 - **Email:** Not public – call office
 - **Specialties:** Cardiology; Dr. Gerard Buffo (vascular & interventional radiology taxonomy) practises at the Simsbury office
-- **Notes:** LOW CONFIDENCE tier A: listed only because it is an independent cardiology group that also has a vascular/IR physician. No source shows peripheral or vein procedures in the office – ask. Same building as Metro Vein Centers Avon (Ste 201) but no link found. NPI for Avon Cardiology updated Oct 2026 (active); Avon Medical Wellness record from 2016. Other independent cardiology groups found in NPI (Hartford County Cardiology – Glastonbury, Hartford Heart PC – East Hartford, Connecticut Heart Physicians – Windsor, Cardiology Consultations – West Hartford, Bristol Cardiovascular Associates) showed no office cath lab and were not listed.
-- **Sources:** npiregistry.cms.hhs.gov (Avon Cardiology LLC NPI 1821995978; Avon Medical Wellness Center LLC NPI 1134509615; Dr. Buffo NPI 1427016849); pricemedic.com/provider/gerard-c-buffo-mdf-utci (links Buffo to Avon Medical Wellness Center); vitals.com (Dr. Ofer Sagiv, cardiovascular disease, Avon)
+- **Notes:** LOW CONFIDENCE tier A: listed only because it is an independent cardiology group that also has a vascular/IR physician. No source shows peripheral or vein procedures in the office – ask. Same building as Metro Vein Centers Avon (Ste 201) but no link found. NPI for Avon Cardiology updated Oct 2026 (active); Avon Medical Wellness record from 2016. Other independent cardiology groups found in NPI (Hartford County Cardiology – Glastonbury, Hartford Heart PC – East Hartford, Connecticut Heart Physicians – Windsor, Cardiology Consultations – West Hartford, Bristol Cardiovascular Associates) showed no office cath lab and were not listed. Verify (2026-12): Dr. Ofer Sagiv is now listed at Trinity Health Of New England Hoffman Heart & Vascular Institute, Canton (trinityhealthofne.org), and a Tebra profile ties Avon Medical Wellness Center LLC to the US Virgin Islands. May be hospital-employed now (→ C). Status check (2026-12-11), not settled: Trinity Health Of New England's directory lists Dr. Sagiv (Medical Group / Care Alliance) at the Hoffman Heart & Vascular Institute, 110 Albany Tpke Ste 209, Canton, with no Avon office. But a new NPI for Avon Cardiology LLC (1821995978) was created 2026-10-22 with Dr. Sagiv as authorized official at 40 Dale Rd Ste 103, Avon, (860) 272-4646, which points to his own practice still running. Care Alliance also covers independent doctors. Trinity's site could not be read directly. Kept tier A, VERIFY: if he is Trinity-employed, remove (hospital-employed doctors aren't prospects).
+- **Sources:** npiregistry.cms.hhs.gov (Avon Cardiology LLC NPI 1821995978; Avon Medical Wellness Center LLC NPI 1134509615; Dr. Buffo NPI 1427016849); pricemedic.com/provider/gerard-c-buffo-mdf-utci (links Buffo to Avon Medical Wellness Center); vitals.com (Dr. Ofer Sagiv, cardiovascular disease, Avon); trinityhealthofne.org (Dr. Ofer Sagiv, Hoffman Heart & Vascular Institute – Canton); npiregistry.cms.hhs.gov (Avon Cardiology LLC NPI 1821995978, created 2026-10-22); trinityhealthofne.org/provider/ofer-sagiv-md-cardiology (search snippet)
 
 ---
 
@@ -70,11 +72,12 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** B – Independent ASC
 - **Address:** 129 Woodland St, Hartford, CT 06105
 - **Phone:** (860) 714-3939
+- **Website:** trinityhealthofne.org/location/lighthouse-surgery-center-1
 - **Contact:** Dr. Michael Joyce – President/CEO (NPI authorized official), Lighthouse Surgery Holdings
 - **Email:** Not public – call center
 - **Specialties:** Orthopedics, spine, pain management (6 ORs, 1 procedure room per OHS Table 6)
-- **Chain:** Trinity Health Of New England (Saint Francis, minority JV partner)
-- **Notes:** Opened Feb 2020 ($26M, ~33–35k sq ft). Proposed split: Lighthouse Surgery Holdings (independent orthopedic surgeons, pain specialists, anesthesiologists) 65%, Saint Francis 35% – final split not confirmed. Physician-majority, so tier B; Trinity Health Of New England is the minority partner. CT DPH licence 000369, active to 12/31/2027.
+- **Chain:** Trinity Health
+- **Notes:** Opened Feb 2020 ($26M, ~33–35k sq ft). Proposed split: Lighthouse Surgery Holdings (independent orthopedic surgeons, pain specialists, anesthesiologists) 65%, Saint Francis 35% – final split not confirmed. Physician-majority, so tier B; Trinity Health Of New England is the minority partner. CT DPH licence 000369, active to 12/31/2027. Chain detail (moved from chain field 2026-12-11): Trinity Health Of New England (Saint Francis, minority JV partner).
 - **Sources:** elicense.ct.gov roster – Ambulatory Surgical Center (licence 000369); portal.ct.gov OHS 2022 inventory Table 6; npiregistry.cms.hhs.gov (NPI 1902459084); hartfordbusiness.com/article/st-francis-doc-group-propose-new-265m-orthopedic-surgery-center; beckersasc.com/new-asc-development/26m-joint-venture-asc-opens-in-connecticut; hartfordbusiness.com/article/qa-with-dr-michael-joyce-of-lighthouse-surgery-holdings
 
 ---
@@ -84,6 +87,7 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** B – Independent ASC
 - **Address:** 55 South Rd, Suite 100, Farmington, CT 06032
 - **Phone:** (860) 247-5555
+- **Website:** ctsurgerycenter.com
 - **Contact:** Anna Gengel – Chief Administrative Officer (NPI authorized official)
 - **Email:** Not public – call center
 - **Specialties:** Multi-specialty (3 ORs, 3 procedure rooms per OHS Table 6)
@@ -97,11 +101,12 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** B – Independent ASC
 - **Address:** 150 Enterprise Dr, Rocky Hill, CT 06067
 - **Phone:** (860) 529-0295
+- **Website:** csasurgery.com/partnered-centers/orthopedic-associates-surgery-center/
 - **Contact:** Kenneth Rosenquest – COO (NPI authorized official; same official on several CSA/HHC centers)
 - **Email:** Not public – call center
 - **Specialties:** Orthopedics incl. total joints (5 ORs, 1 procedure room per OHS Table 6)
-- **Chain:** Constitution Surgery Alliance (CSA, management partner)
-- **Notes:** Developed 2004 by Orthopedic Associates of Hartford with Constitution Surgery Alliance as the region's first physician-owned orthopedic ASC; named to Newsweek's best ASCs 2027 list. No HHC stake found for this centre (HHC's stake is in HHC Hartford Surgery Center, also with OAH and CSA) – verify. LICENCE CHECK: DPH roster shows it ACTIVE but with expiration 09/30/2026 – confirm renewal.
+- **Chain:** Constitution Surgery Alliance (CSA)
+- **Notes:** Developed 2004 by Orthopedic Associates of Hartford with Constitution Surgery Alliance as the region's first physician-owned orthopedic ASC; named to Newsweek's best ASCs 2027 list. No HHC stake found for this centre (HHC's stake is in HHC Hartford Surgery Center, also with OAH and CSA) – verify. LICENCE CHECK: DPH roster shows it ACTIVE but with expiration 09/30/2026 – confirm renewal. Chain detail (moved from chain field 2026-12-11): Constitution Surgery Alliance (CSA, management partner).
 - **Sources:** elicense.ct.gov roster – Ambulatory Surgical Center (licence 000361); portal.ct.gov OHS 2022 inventory Table 6; npiregistry.cms.hhs.gov (NPI 1457370447); beckersspine.com (Orthopedic Associates of Hartford opens $30M outpatient surgery center); webull.com/news/15740938708329472 (Newsweek 2027 list press release)
 
 ---
@@ -111,11 +116,12 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** B – Independent ASC
 - **Address:** 178 Hartford Rd, Manchester, CT 06040
 - **Phone:** (860) 649-9973
+- **Website:** sightmd.com/sightmd-ct/locations/profile/manchester
 - **Contact:** Andrew Castaldi – Chief Compliance Officer (NPI authorized official)
 - **Email:** Not public – call center
 - **Specialties:** Cataract / refractive eye surgery
-- **Chain:** SightMD (affiliation likely – verify)
-- **Notes:** SightMD (NY-based ophthalmology group) practices at the same address (Dr. Richard Fichman, Dr. Steve Tu listed) – likely SightMD-affiliated; a CT OHS filing covers a transfer of ownership of the LLC (buyer not shown in snippet). If SightMD/its investors own the ASC, move to tier C. DPH licence 000163, active to 06/30/2027.
+- **Chain:** SightMD
+- **Notes:** SightMD (NY-based ophthalmology group) practices at the same address (Dr. Richard Fichman, Dr. Steve Tu listed) – likely SightMD-affiliated; a CT OHS filing covers a transfer of ownership of the LLC (buyer not shown in snippet). If SightMD/its investors own the ASC, move to tier C. DPH licence 000163, active to 06/30/2027. SightMD's site says SightMD Connecticut was formed by merging Fichman Eye Center with Laser & Vision Surgery Center, which confirms the SightMD link. Chain detail (moved from chain field 2026-12-11): SightMD (affiliation likely – verify).
 - **Sources:** elicense.ct.gov roster – Ambulatory Surgical Center (licence 000163); portal.ct.gov OHS 2022 inventory Table 6; npiregistry.cms.hhs.gov (NPI 1528274719); dphconwebportal.ct.gov/Report/CONAttachment_Download?aid=3385 (transfer-of-ownership filing; search snippet); sightmd.com/locations/manchester (search snippet)
 
 ---
@@ -129,8 +135,8 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Contact:** William A. Wollman – Executive Director (NPI authorized official)
 - **Email:** Not public – call center
 - **Specialties:** Colonoscopy, upper endoscopy (4 procedure rooms per OHS Table 6)
-- **Chain:** ECHN / Prospect Medical (listed as an ECHN location – ownership verify)
-- **Notes:** Opened Feb 2009 (applicant: Evergreen Endoscopy Center, LLC). ECHN (Manchester Memorial / Prospect Medical network) lists it as one of its locations, but no ownership document found – if ECHN owns it, tier C. Connecticut GI (GI Alliance) has an office in the same building (Ste 101). One aggregator marks it closed, but the DPH licence is active to 12/31/2026 – verify.
+- **Chain:** ECHN / Prospect Medical
+- **Notes:** Opened Feb 2009 (applicant: Evergreen Endoscopy Center, LLC). ECHN (Manchester Memorial / Prospect Medical network) lists it as one of its locations, but no ownership document found – if ECHN owns it, tier C. Connecticut GI (GI Alliance) has an office in the same building (Ste 101). One aggregator marks it closed, but the DPH licence is active to 12/31/2026 – verify. Chain detail (moved from chain field 2026-12-11): ECHN / Prospect Medical (listed as an ECHN location – ownership verify).
 - **Sources:** elicense.ct.gov roster – Ambulatory Surgical Center (licence 000324); portal.ct.gov OHS 2022 inventory Table 6; npiregistry.cms.hhs.gov (NPI 1093974602); echn.org/locations/evergreen-endoscopy; portal.ct.gov/-/media/ohs/ohca/condecisions/decisions_2009/0930739mdfpdf.pdf
 
 ---
@@ -140,11 +146,12 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** B – Independent ASC
 - **Address:** 440 New Britain Ave, Suite 1, Plainville, CT 06062
 - **Phone:** (860) 793-8500
+- **Website:** hartfordhealthcare.org/services/swallowing-reflux-stomach-and-esophageal-disorders/locations/locations-detail?id=a1P5b00000a2tRvEAI
 - **Contact:** Meaghan Watson – Administrator (NPI authorized official, 2020)
 - **Email:** Not public – call center
 - **Specialties:** Endoscopy (3 procedure rooms per OHS Table 6)
-- **Chain:** Hartford HealthCare (listed as HHC-affiliated – ownership verify)
-- **Notes:** Single-specialty endoscopy centre (CON 2004). Hartford HealthCare's digestive-health pages list it among its locations, but no ownership document found – if HHC holds a stake, move to tier C (state chat's call). DPH licence 000291, active to 09/30/2027.
+- **Chain:** Hartford HealthCare
+- **Notes:** Single-specialty endoscopy centre (CON 2004). Hartford HealthCare's digestive-health pages list it among its locations, but no ownership document found – if HHC holds a stake, move to tier C (state chat's call). DPH licence 000291, active to 09/30/2027. Chain detail (moved from chain field 2026-12-11): Hartford HealthCare (listed as HHC-affiliated – ownership verify).
 - **Sources:** elicense.ct.gov roster – Ambulatory Surgical Center (licence 000291); portal.ct.gov OHS 2022 inventory Table 6; npiregistry.cms.hhs.gov (NPI 1124131636); hartfordhealthcare.org/services/digestive-health-institute/locations (search snippet); portal.ct.gov/-/media/ohs/ohca/condecisions/0330187pdf.pdf
 
 ---
@@ -154,12 +161,12 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 505 Willard Ave, Building 1, Newington, CT 06111 (Access Center; moved from Hartford ~2017). Vein care seen in Glastonbury (289 Western Blvd), Wethersfield (1210/1260 Silas Deane Hwy) and New Britain (1 Lake St) – verify
 - **Phone:** (860) 665-7070 (Access Center, per Starling news page – verify); Starling main (860) 258-3470
-- **Website:** starlingphysicians.com/accesscenter (not reached from this session)
+- **Website:** starlingphysicians.com
 - **Contact:** Administrator (not public). Jeffrey Lebenger – CEO (NPI authorized official on Starling records, 2024); Dr. Jarrod Post named CEO in a Hartford Business Journal headline (verify who is current). Vein Center: Dr. Robert Napoletano (introduced the center, 2016) and Dr. Mathur (office-based vein procedures) – verify
 - **Email:** Not public – call (860) 258-3470
 - **Specialties:** Dialysis access: fistula/graft creation and maintenance, fistulagram, angioplasty, thrombectomy (per Starling news pages); office-based varicose vein procedures (Vein Center, launched 2016)
-- **Chain:** VillageMD (acquired Starling Physicians, 2023)
-- **Notes:** Best OBL-type device buyer found in the county: Starling calls it one of the only dedicated vascular access centers in CT and says 'we operate our own Surgery Access Center in Newington'. OWNERSHIP FLAG: Starling (≈30 CT sites, HQ Rocky Hill) was acquired by VillageMD (Walgreens-backed) in March 2023; Starling says it remains physician owned and led. Kept tier A as an office-based lab inside a physician group – state chat may prefer C under the 'chain-owned' rule. No 2024–26 report of VillageMD selling Starling was found. CT OHS opened an inquiry into the 2023 deal; outcome not found. No separate NPI found for the Access Center. Tier C per main chat (2026-12-11): VillageMD owns Starling (ownership rule).
+- **Chain:** VillageMD
+- **Notes:** Best OBL-type device buyer found in the county: Starling calls it one of the only dedicated vascular access centers in CT and says 'we operate our own Surgery Access Center in Newington'. OWNERSHIP FLAG: Starling (≈30 CT sites, HQ Rocky Hill) was acquired by VillageMD (Walgreens-backed) in March 2023; Starling says it remains physician owned and led. Kept tier A as an office-based lab inside a physician group – state chat may prefer C under the 'chain-owned' rule. No 2024–26 report of VillageMD selling Starling was found. CT OHS opened an inquiry into the 2023 deal; outcome not found. No separate NPI found for the Access Center. Tier C per main chat (2026-12-11): VillageMD owns Starling (ownership rule). Chain detail (moved from chain field 2026-12-11): VillageMD (acquired Starling Physicians, 2023).
 - **Sources:** patch.com/connecticut/newington/starling-physicians-debuts-state-art-access-center; starlingphysicians.com/starling-physicians-access-center-moved-505-willard-avenue-newington (search snippet); hartfordbusiness.com/article/starling-physicians-opening-newington-access-center-for-dialysis-patients; starlingphysicians.com/veincare (search snippet); villagemd.com/press-releases/villagemd-acquires-starling-physicians-and-broadens-its-footprint-in-the-northeast; hartfordbusiness.com/article/ct-healthcare-regulator-opens-inquiry-into-villagemd-starling-physicians-deal; npiregistry.cms.hhs.gov (Starling Physicians PLLC NPIs 1467537290, 1477074649, 1043669153 – 375 Willard Ave, Newington)
 
 ---
@@ -169,6 +176,7 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 31 Seymour St, Suite 300, Hartford, CT 06102
 - **Phone:** (605) 953-5008 (NPI – looks like an out-of-state billing line; get the local number)
+- **Website:** hartfordhospital.org/locations/hartford-healthcare-surgery-centers/hartford-surgery-center
 - **Contact:** Cheryl Parent – Administrator (NPI authorized official; also on Glastonbury Surgery Center)
 - **Email:** Not public – call center
 - **Specialties:** Orthopedics and multi-specialty (4 ORs, 1 procedure room); Joint Commission advanced certification reported
@@ -183,6 +191,7 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 195 Eastern Blvd, Suite 200, Glastonbury, CT 06033
 - **Phone:** (860) 633-0003
+- **Website:** hartfordhospital.org/locations/hartford-healthcare-surgery-centers/glastonbury-surgery-center
 - **Contact:** Cheryl Parent – Administrator (NPI authorized official)
 - **Email:** Not public – call center
 - **Specialties:** Neurosurgery, orthopedics, pain management, podiatry (3 ORs)
@@ -201,8 +210,8 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Contact:** Kenneth Rosenquest – COO (NPI authorized official)
 - **Email:** Not public – call center
 - **Specialties:** Ophthalmology (3 ORs)
-- **Chain:** Hartford HealthCare (HOCC, 51% sought); Constitution Surgery Alliance (CSA)
-- **Notes:** Owned by 13 surgeons and CSA; HHC's Hospital of Central Connecticut sought a 51% stake and HHC lists it as a JV. If that stake was never completed, it is physician-owned and should move to tier B – verify.
+- **Chain:** Hartford HealthCare; Constitution Surgery Alliance (CSA)
+- **Notes:** Owned by 13 surgeons and CSA; HHC's Hospital of Central Connecticut sought a 51% stake and HHC lists it as a JV. If that stake was never completed, it is physician-owned and should move to tier B – verify. Chain detail (moved from chain field 2026-12-11): Hartford HealthCare (HOCC, 51% sought); Constitution Surgery Alliance (CSA).
 - **Sources:** elicense.ct.gov roster – Ambulatory Surgical Center (licence 000367); portal.ct.gov OHS 2022 inventory Table 6; npiregistry.cms.hhs.gov (NPI 1083188478); hartfordbusiness.com/article/hospital-of-central-ct-eyes-stake-in-rocky-hill-surgery-facility; beckersasc.com (Hartford HealthCare, Constitution Surgery open new ASC – 4 insights)
 
 ---
@@ -212,11 +221,12 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 10 Jolley Dr, Suite 101, Bloomfield, CT 06002 (DPH licence address; NPI still lists 4 Northwestern Dr)
 - **Phone:** (860) 242-0079 (NPI)
+- **Website:** hartfordhealthcare.org/services/digestive-health-institute/locations/location-detail?id=a1P5b00000a2tRnEAI
 - **Contact:** Dr. Joseph Cappa – Medical Director (NPI authorized official)
 - **Email:** Not public – call center
 - **Specialties:** Endoscopy (3 procedure rooms per OHS Table 6)
-- **Chain:** Hartford HealthCare (affiliate); GI Alliance / Cardinal Health (Connecticut GI partner – verify)
-- **Notes:** Hartford HealthCare lists it among its affiliated endoscopy centers. The physician group, Connecticut GI (85 Seymour St, Hartford; president Dr. Jeffrey Nestler), appears to have partnered with GI Alliance (now majority-owned by Cardinal Health) – gialliance.com has Connecticut GI Hartford/South Windsor pages; deal date not found. Physician group with an endoscopy ASC would normally be tier B, but with HHC and GI Alliance involved it is tier C – state chat may revisit.
+- **Chain:** Hartford HealthCare; GI Alliance / Cardinal Health
+- **Notes:** Hartford HealthCare lists it among its affiliated endoscopy centers. The physician group, Connecticut GI (85 Seymour St, Hartford; president Dr. Jeffrey Nestler), appears to have partnered with GI Alliance (now majority-owned by Cardinal Health) – gialliance.com has Connecticut GI Hartford/South Windsor pages; deal date not found. Physician group with an endoscopy ASC would normally be tier B, but with HHC and GI Alliance involved it is tier C – state chat may revisit. Chain detail (moved from chain field 2026-12-11): Hartford HealthCare (affiliate); GI Alliance / Cardinal Health (Connecticut GI partner – verify).
 - **Sources:** elicense.ct.gov roster – Ambulatory Surgical Center (licence 000371); portal.ct.gov OHS 2022 inventory Table 6; npiregistry.cms.hhs.gov (NPI 1063593952; Connecticut GI PLLC NPI 1023124625); hartfordhealthcare.org/locations-partners/ambulatory-centers (search snippet); gialliance.com/connecticut-gi-hartford; beckersasc.com/gastroenterology-and-endoscopy/gi-alliance-partners-with-connecticut-gi
 
 ---
@@ -226,11 +236,12 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 300 Western Blvd, Suite B, Glastonbury, CT 06033 (some listings say Suite A)
 - **Phone:** (714) 843-5997 (NPI – out-of-state line, likely billing; get the local number)
+- **Website:** hartfordhealthcare.org/services/digestive-health-institute/locations/location-detail?id=a1P5b00000a2tS5EAI
 - **Contact:** Dr. Jeffrey Nestler – Medical Director (NPI authorized official; also President of Connecticut GI PLLC)
 - **Email:** Not public – call center
 - **Specialties:** Endoscopy
-- **Chain:** Hartford HealthCare (Hartford Hospital JV); GI Alliance / Cardinal Health (via Connecticut GI – verify)
-- **Notes:** 2008 CON names Hartford Hospital and CTGI Glastonbury Endoscopy Center, LLC as applicants; HHC lists it under Connecticut GI locations. Same group as Connecticut GI Endoscopy Center (Bloomfield) – one pitch could cover both.
+- **Chain:** Hartford HealthCare; GI Alliance / Cardinal Health
+- **Notes:** 2008 CON names Hartford Hospital and CTGI Glastonbury Endoscopy Center, LLC as applicants; HHC lists it under Connecticut GI locations. Same group as Connecticut GI Endoscopy Center (Bloomfield) – one pitch could cover both. Chain detail (moved from chain field 2026-12-11): Hartford HealthCare (Hartford Hospital JV); GI Alliance / Cardinal Health (via Connecticut GI – verify).
 - **Sources:** elicense.ct.gov roster – Ambulatory Surgical Center (licence 000327); portal.ct.gov OHS 2022 inventory Table 6; npiregistry.cms.hhs.gov (NPI 1659525020); portal.ct.gov/-/media/ohs/ohca/condecisions/decisions_2008/0830920mdfpdf.pdf
 
 ---
@@ -240,11 +251,12 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 580 Cottage Grove Rd, Suite 211, Bloomfield, CT 06002
 - **Phone:** (914) 556-6266 (NPI – same SCA regional line as Summer Street ASC, Stamford; get the local number)
+- **Website:** bloomfieldasc.com
 - **Contact:** Carissa Beaulieu – Administrator (NPI authorized official)
 - **Email:** Not public – call center
 - **Specialties:** Eye and foot surgery growth planned; 2 ORs, 1 procedure room
-- **Chain:** SCA Health (Surgical Care Affiliates / Optum)
-- **Notes:** Surgical Care Affiliates (Optum) filed a CON in 2021 to take a controlling interest and took over management in Dec 2020/21. Pitch through SCA corporate.
+- **Chain:** SCA Health (Optum / UnitedHealth)
+- **Notes:** Surgical Care Affiliates (Optum) filed a CON in 2021 to take a controlling interest and took over management in Dec 2020/21. Pitch through SCA corporate. Chain detail (moved from chain field 2026-12-11): SCA Health (Surgical Care Affiliates / Optum).
 - **Sources:** elicense.ct.gov roster – Ambulatory Surgical Center (licence 000350); portal.ct.gov OHS 2022 inventory Table 6; npiregistry.cms.hhs.gov (NPI 1255797726); hartfordbusiness.com/article/optum-move-to-buy-bloomfield-surgical-center-highlights-post-pandemic-shifts-in-care
 
 ---
@@ -254,11 +266,12 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 4 Northwestern Dr, Suite 400, Bloomfield, CT 06002
 - **Phone:** (608) 243-2020 (NPI – corporate line; get the local number)
+- **Website:** bloomfieldeye.com
 - **Contact:** Jeffrey Snodgrass – President (NPI authorized official; AmSurg officer also on Wilton Surgery Center and Diagnostic Endoscopy, Fairfield list)
 - **Email:** Not public – call center
 - **Specialties:** Cataract and other eye surgery (1 OR, 1 procedure room)
-- **Chain:** AmSurg (Ascension)
-- **Notes:** Physicians hold 49% through a holding company and AmSurg Holdings 51%; included in Ascension's $3.9B AmSurg acquisition (FTC approved June 2026; closed). ReFocus Eye Health's Bloomfield practice is in the same building.
+- **Chain:** AmSurg
+- **Notes:** Physicians hold 49% through a holding company and AmSurg Holdings 51%; included in Ascension's $3.9B AmSurg acquisition (FTC approved June 2026; closed). ReFocus Eye Health's Bloomfield practice is in the same building. AmSurg is owned by Ascension (2026).
 - **Sources:** elicense.ct.gov roster – Ambulatory Surgical Center (licence 000271); portal.ct.gov OHS 2022 inventory Table 6; npiregistry.cms.hhs.gov (NPI 1265405203); bloomfieldct.gov/DocumentCenter/View/7504/Public-Notice-Ascension-4896-8248-2804-2; cthosp.org/daily-news-clip/5-ct-surgical-centers-included-in-ascensions-3-9b-bid-to-acquire-amsurg; about.ascension.org/news/2026/06/ftc-approves-ascensions-acquisition-of-amsurg-ascs
 
 ---
@@ -268,11 +281,12 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 360 Bloomfield Ave, Suite 204, Windsor, CT 06095
 - **Phone:** (561) 330-3381 (NPI – billing manager line; get the local number)
+- **Website:** trinityhealthofne.org/location/saint-francis-gi-endoscopy-llc-windsor
 - **Contact:** Ellen Kelting – Billing Manager (NPI authorized official); Administrator (not public)
 - **Email:** Not public – call center
 - **Specialties:** Endoscopy (3 procedure rooms)
-- **Chain:** Trinity Health Of New England (Saint Francis)
-- **Notes:** Saint Francis (Trinity Health Of New England) endoscopy centre. Pitch through Trinity supply chain.
+- **Chain:** Trinity Health
+- **Notes:** Saint Francis (Trinity Health Of New England) endoscopy centre. Pitch through Trinity supply chain. Chain detail (moved from chain field 2026-12-11): Trinity Health Of New England (Saint Francis).
 - **Sources:** elicense.ct.gov roster – Ambulatory Surgical Center (licence 000321); portal.ct.gov OHS 2022 inventory Table 6; npiregistry.cms.hhs.gov (NPI 1558524298); doctor.webmd.com/practice/saint-francis-gi-endoscopy-llc-2bc078c7-4703-e211-a42b-001f29e3eb44
 
 ---
@@ -282,11 +296,12 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 148 Hazard Ave, Suite 200, Enfield, CT 06082
 - **Phone:** (860) 714-7025
+- **Website:** trinityhealthofne.org/location/enfield-surgery-center-1
 - **Contact:** Deborah Bitsoli – President (NPI authorized official; also President of Trinity Health Of New England Provider Network)
 - **Email:** Not public – call center
 - **Specialties:** Multi-specialty (replaced Johnson Surgery Center at the same campus)
-- **Chain:** Trinity Health Of New England (Johnson Memorial Hospital)
-- **Notes:** Newest licensed ASC in the county (DPH licence 11/19/2024). Planned 51/49 Trinity/physician JV was dropped; now wholly owned by Trinity, which may invite physicians later. The old Johnson Surgery Center NPI (1255338232, same address) is likely superseded.
+- **Chain:** Trinity Health
+- **Notes:** Newest licensed ASC in the county (DPH licence 11/19/2024). Planned 51/49 Trinity/physician JV was dropped; now wholly owned by Trinity, which may invite physicians later. The old Johnson Surgery Center NPI (1255338232, same address) is likely superseded. Chain detail (moved from chain field 2026-12-11): Trinity Health Of New England (Johnson Memorial Hospital).
 - **Sources:** elicense.ct.gov roster – Ambulatory Surgical Center (licence 000381); npiregistry.cms.hhs.gov (NPI 1144001181); beckersasc.com/new-asc-development/johnson-memorial-hospital-opens-asc; hartfordbusiness.com/article/johnson-memorial-hospital-eyes-178m-enfield-surgical-center-to-be-partially-owned-by
 
 ---
@@ -296,12 +311,12 @@ Email drafts paused (2026-12-11) – list only. 22 facilities: 3 A, 6 B, 13 C. H
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 399 Farmington Ave, Farmington, CT 06032 (IR physicians' NPI address; Farmington Imaging Center LLC is Ste 130 – verify clinic suite). Group billing address 80 Seymour St, Hartford
 - **Phone:** (860) 289-3375 (group line, NPI)
-- **Website:** jeffersonradiology.com (not reached from this session)
+- **Website:** jeffersonradiology.com/locations/farmington/
 - **Contact:** IR physicians named: Dr. Grant Yanagi (UFE), Dr. Dennis Martin (venous interventions). Blake Graves – Sr VP Revenue Cycle (NPI authorized official). Procurement via Radiology Partners.
 - **Email:** Not public – call group line
 - **Specialties:** Uterine fibroid and ovarian vein embolization (done in the Farmington outpatient clinic under moderate sedation), venous interventions, arterial work
-- **Chain:** Radiology Partners (via Mednax 2017/2020); Hartford HealthCare (Connecticut Imaging Partners JV)
-- **Notes:** CT's largest private radiology group; acquired by Mednax in 2017 and part of Radiology Partners since Mednax sold its radiology business in 2020. Hartford HealthCare reportedly holds a 49% stake through the long-standing Connecticut Imaging Partners JV. A real office-based IR site, but corporate-owned, so tier C. Vein Treatment Clinic (VIP Medical Group) is also at 399 Farmington Ave (LL2).
+- **Chain:** Radiology Partners; Hartford HealthCare
+- **Notes:** CT's largest private radiology group; acquired by Mednax in 2017 and part of Radiology Partners since Mednax sold its radiology business in 2020. Hartford HealthCare reportedly holds a 49% stake through the long-standing Connecticut Imaging Partners JV. A real office-based IR site, but corporate-owned, so tier C. Vein Treatment Clinic (VIP Medical Group) is also at 399 Farmington Ave (LL2). Chain detail (moved from chain field 2026-12-11): Radiology Partners (via Mednax 2017/2020); Hartford HealthCare (Connecticut Imaging Partners JV).
 - **Sources:** npiregistry.cms.hhs.gov (Jefferson Radiology PC NPI 1396795951; Farmington Imaging Center LLC NPI 1275987802; Dr. Grant Yanagi NPI 1851615405; Dr. Dennis Martin NPI 1871053793); jeffersonradiology.com/services/uterine-fibroid-ovarian-vein-embolization (search snippet); jeffersonradiology.com/news/2026/07/02/nbc-ct-live-features-dr-dennis-martin-on-uterine-fibroid-embolization (search snippet); radiologybusiness.com (MEDNAX acquires Connecticut-based Jefferson Radiology); hartfordbusiness.com/article/greater-hartford-radiology-groups-duel-over-expansion-plans; portal.ct.gov/-/media/ohs/ohca/condecisions/0530433decpdf.pdf (Connecticut Imaging Partners JV)
 
 ---
