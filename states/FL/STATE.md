@@ -13,7 +13,7 @@ Owned by the **FL state chat**. Only that chat edits this folder (helpers write 
 | Jacksonville | `jacksonville` | Done | 38 (A 13 · B 13 · C 12), 2026-12-11. Duval, St. Johns, Clay, Nassau. All 42 licensed ASCs reviewed via AHCA ownership; practices via NPI. Nassau/Clay thin; hospital systems dominate. |
 | Fort Myers/Naples | `fort-myers-naples` | Searching | Lee, Collier (Charlotte edge if thin). |
 | Sarasota/Bradenton | `sarasota-bradenton` | Searching | Sarasota, Manatee. |
-| Space Coast | `space-coast` | Searching | Brevard (Indian River edge if thin). |
+| Space Coast | `space-coast` | Done | 34 (A 13 · B 14 · C 7), 2026-12-11. Brevard + Indian River edge (rows labelled). All 28 licensed ASCs reviewed via AHCA ownership; NPI; 2024 Medicare billing for office procedures. |
 | Gainesville/Ocala | `gainesville-ocala` | Not started | Alachua, Marion. |
 | Tallahassee | `tallahassee` | Not started | Leon and surrounding. |
 | Pensacola | `pensacola` | Not started | Escambia, Santa Rosa, Okaloosa. |
@@ -22,6 +22,16 @@ Status values: Not started · Searching · Done · Verifying (calls under way) �
 To add an area: add a row here, then `/area-search FL <folder>`.
 
 Six more areas approved 2026-12-11: Fort Myers/Naples, Sarasota/Bradenton, Space Coast searching; then Gainesville/Ocala, Tallahassee, Pensacola.
+
+### Space Coast: top leads
+1. Interventional & Vascular Center, PLLC (415 S Wickham Rd, West Melbourne + Rockledge; (321) 400-1220): Drs. Brian Dunfee, Robert Kennedy (IR). Strongest OBL: 2024 Medicare shows in-office atherectomy/stenting, dialysis access, embolization. No outside owner found.
+2. Space Coast Heart & Vascular Surgery Center (1917 Murrell Rd, Rockledge; licensed 4/28/2026): six cardiologists 14% each + CCA OpCo 14%. Sheree Leppinen, administrator. New: contracts may be open.
+3. Cardio Solz ASC / Medical Associates of Brevard (1305 S Apollo Blvd, Melbourne; licensed 12/2024): physicians 90%, CCA OpCo 10%, managed by Heart Beat Health.
+4. Heart Care CFL (Dr. Ravi Rao, Titusville/Merritt Island): in-office atherectomy and venous stenting.
+5. Advanced Vascular Solutions (Dr. Hadi Shalhoub, Sebastian + Melbourne): in-office atherectomy, high vein volume.
+Best tier B: Apollo Surgery Center + Digestive and Liver Center of Melbourne (shared administrator; physician-owned).
+
+Doubtful: Ambulatory Surgical Care LLC (no owners on AHCA, Ohio phone, 3/2026 licence); Advanced Surgical Care of Viera (only 9% ownership shown); Atlantic Surgery & Laser (administrator listed 100% owner); Dr. Akash Patel (two practice names, possibly Privia); Viera Heart and Vascular (NPI 2014); Dr. Hany Guirgis (no practice name); Joseph Wasselle (possibly hospital-employed); Vascular and Embolization Specialists (low 2024 volume); Vero Vascular Surgery (NPI 2009). Most other Brevard vascular/cardiology physicians are Health First or Orlando Health employed.
 
 ### Orlando: top leads
 1. Vascular Specialists of Central Florida (80 W Michigan St, Orlando; Clermont office): oldest/largest private vascular group in Central FL, own ASCs + OBL. Dr. Charles S. Thompson (NPI AO). He also has an Orlando Health profile: confirm independence.
@@ -153,3 +163,9 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 
 **QuadA/AAAHC clean-up (2026-12-11):** No FL row cited quada.org or aaahc.org as a source, and no facility was found only through them. Removed the QuadA directory-search notes (Jacksonville, Orlando). "AAAHC" accreditation mentions now read "AAAHC per AHCA licence": the accrediting body comes from the AHCA licence profile, not AAAHC's site. Becker's news items about AAAHC accreditation (Miami) are kept as news sources. Counts unchanged: 171.
 
+**From Space Coast (2026-12-11):**
+- Possible new groups: **Privia Health** (may be behind Dr. Akash Patel's SCVIR / Elite Vascular Care; verify). **Star Medical LLC** (manages Surgery Center of Viera; family-linked, kept tier B).
+- Question: Ophthalmology Center of Brevard is 29% owned by Health First (hospital). Kept tier B; should a hospital minority stake move it to C?
+- Health systems: **Orlando Health** bought the former Steward hospitals (Rockledge, Melbourne Regional, Sebastian River) in 2024. **Health First** executive is an officer of both SCA Health Brevard centres (likely Health First JVs).
+- Chains seen again (add Space Coast sites): **AmSurg** (Space Coast Endoscopy, Surgery Center of Melbourne), **SCA Health** (Merritt Island SC, Melbourne SC), **Surgery Partners** (Space Coast SC), **USPI** (Titusville/Titan Health; Intracoastal, SCD #4 57%, USP manages; Advanced Center for Surgery–Vero), **Physician Partners of America** (Merritt Island Outpatient SC), **Upperline Healthcare** (Melbourne), **United Vein & Vascular Centers** (Vero Beach: now 3 FL areas), **Heart Beat Health / CCA OpCo** (Cardio Solz, Space Coast HVSC; both tier A; now 2 FL areas). Not found: USA Clinics, CVR, Azura, Metro Vein.
+- Left out: Health First Babcock, Cleveland Clinic Grove Place (hospital); Vascular Vein Centers' Viera office (listed under Orlando).
