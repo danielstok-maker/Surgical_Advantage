@@ -10,13 +10,13 @@ Owned by the **PA state chat**. Only that chat edits this folder (helpers write 
 | Pittsburgh | `pittsburgh` | Done | 27 (A 9, B 13, C 5), verified 2026-12-11 (DOH surveys, CMS billing/POS, NPI). Allegheny + Butler, Washington, Westmoreland, Beaver. Independent vascular is thin: most A are small vein offices. 2026-12-11 |
 | Lehigh Valley | `lehigh-valley` | Done | 26 (A 9, B 11, C 6). Lehigh + Northampton, plus a few Monroe/Carbon sites (area thin). Tier A weak: LVHN/Jefferson and St. Luke's dominate vascular care. 2026-12-11 |
 | Harrisburg/Lancaster/York | `harrisburg-lancaster-york` | Done | 30 (A 7, B 15, C 8), ASCs checked against PA DOH licensed-ASC list (PASDA, Sep 2025). Dauphin, Cumberland, Lancaster, York. Small independent pool: UPMC, Penn State Health, WellSpan and LGH employ most vascular/IR. 2026-12-11 |
-| Scranton/Wilkes-Barre | `scranton-wilkes-barre` | Searching | Approved 2026-12-11 |
-| Erie | `erie` | Searching | Approved 2026-12-11 |
+| Scranton/Wilkes-Barre | `scranton-wilkes-barre` | Done | 19 (A 5, B 8, C 6). Lackawanna + Luzerne (+1 Wayne ASC). Thin: Geisinger, LVHN/Jefferson and Tenor Health employ nearly all vascular/IR; A2–A5 weak. ASCs checked vs DOH list, DOH surveys, CMS POS. 2026-12-11 |
+| Erie | `erie` | Done | 8 (A 1, B 1, C 6). Erie + Crawford + Warren. Very thin: UPMC Hamot, AHN Saint Vincent and LECOM employ nearly all vascular/cardiology; no independent office PAD/dialysis-access billing in 2024. 2026-12-11 |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search PA <folder>`.
 
-Original three areas done (2026-12-11); verification passes running. Harrisburg/Lancaster/York done; Scranton/Wilkes-Barre and Erie searching; Lehigh Valley re-verification and a PA-wide PASDA licensure check still to do.
+Original three areas done (2026-12-11); verification passes running. All six PA areas searched (2026-12-11); Lehigh Valley re-verification and a PA-wide PASDA licensure check still to do.
 
 ## Where to look
 PA DOH ambulatory surgical facility list, NPI registry, CMS ASC list.
@@ -69,10 +69,26 @@ Doubtful: Northwood Surgery Center (building for sale, not on CMS list), Valley 
 PA DOH licence check (2026-12-11): the DOH licensed ASC list is on the PASDA mirror (DepHealth map service, layer "DOH Ambulatory Surgery Centers 202509"; public state data, no use limits found) and gives each ASC's website. Changes: Carlisle Endoscopy Center moved to C (US Digestive Health/SCA); Hanover Surgicenter is UPMC (STATUS UNCERTAIN, Medicare ended 2025-07-10); QITA's ASC probably not running (UPMC Community Surgery Center in that building); Capital Surgery and Laser Center (website vistauraeye.com) may belong to a PE eye platform, verify; Pennsylvania Eye Surgery Center confirmed Memorial Eye Institute (Vision Innovation Partners). Owning groups found: Premier Eye Care, Susquehanna Pain Center, Keystone Urology Specialists (check for PE/MSO partner), GI Associates of Central PA, Hillside Pain.
 Doubtful: Apple Hill Surgical Center put in C (WellSpan stake, split not public; B if physicians hold majority); North Pointe Surgery Center ownership unknown (kept B); Medicare terminated and left out: Grandview Surgery & Laser (2024), Hillside Endoscopy (2024), Hanover Surgicenter (2025); UPMC Leader Surgery Center lost its Medicare number 2023 but still DOH-surveyed; a BBB listing puts USA Vein Clinics at 896 Plaza Blvd, Lancaster (same building as Advanced Vein & Laser), possibly stale. centerforvein.com, usaveinclinics.com and metroveincenters.com are blocked here.
 
+### Scranton/Wilkes-Barre: top leads
+1. NEPA Vascular Interventions / ISSWB ASC / NEPA Vascular Institute / Vascular & Vein Clinics of NEPA (ASC 1327 Hwy 315 Blvd, Wilkes-Barre; also Berwick, Scranton; Dr. John Guerriero, owner; Dr. Luis Nadal, IR): physician-owned licensed, Medicare-certified ASC (2023), 107 office ablations in 2024. Clear best lead. Check: one listing says the Wilkes-Barre suite is closed, and LVHN's directory lists the practice.
+2. Surgical Specialists of Wyoming Valley (Plains; Drs. DeRojas, Yavorski): independent vascular surgery with office vascular lab; no office interventions found.
+3. Northeastern Pennsylvania Cardiology Associates (Plains): independent cardiology; caths in hospital.
+4. North Penn Cardiovascular Specialists (Clarks Summit; Dr. Samir Pancholy): interventional cardiology, independence to verify.
+5. Kevin H. Olsen, MD, PC (Scranton): solo cardiologist, weak.
+
+Doubtful: Hazleton Ambulatory Surgical Center (B) shares a DOH-listed website with USPI-linked Hazleton Surgery Center; move to C if the same operation. Northeast Regional Surgery Center ownership unknown. Left out as closed (CMS end dates): North East Surgery Center Dickson City (2023-12-22), Eynon Surgery Center (2023), Riverview ASC Kingston (2023). isswb.com and lvhn.org are blocked here.
+
+### Erie: leads
+1. Premier Surgical Center, Erie (B): eye-only ASC owned by Dr. E. Matthew Zimm, (814) 453-4575, ~364 cataract cases 2024; management partner Sunvera Group. Only real independent prospect.
+2. Vascular & Endovascular Surgical Associates (A, STATUS UNCERTAIN): Dr. Carl Lauer, 145 W 23rd St, (814) 456-6663; no 2024 Medicare billing, linked to AHN Saint Vincent. Call first.
+3. LECOM Ambulatory Surgery Center (C): opened Oct 2024 with a cath lab; benchmark/secondary-contract pitch to LECOM.
+
+Doubtful: Pine Grove ASC (Russell) closed Dec 2024, left out; Saint Vincent's two centers DOH-licensed but Medicare ASC certification ended (2012, 2003); Premier's DOH website (premierexton.com) looks like a data error; Vista Veins' Erie address (2409 State St) unconfirmed, no row. Out of scope for later: The Surgery & Laser Center (Seneca, Venango Co.), Varis Vein Institute (Hermitage, Mercer Co.).
+
 ## Handoff to main
 _Items for the main chat: new chains (name + parent company + areas), questions, decisions needed. The main chat clears them after `/sync-main`._
 
-> Handled by main on 2026-12-11: everything below, through Harrisburg/Lancaster/York (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
+> Handled by main on 2026-12-11: everything below, through Erie (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
 
 **Philadelphia & suburbs (done 2026-12-11)**: Handled by main on 2026-12-11 (chains logged; McGuckin network stays tier A in Philadelphia, see decisions.md; apps.health.pa.gov now allowed).
 - Logged chains, PA sites (all tier C): **Azura** NE Phila (7959 Bustleton Ave), S Phila, Langhorne, Elkins Park ASC (managed); **USA Clinics Group** 8352 Bustleton Ave (possibly 2 S Broad St entities); **CVR** Bensalem, Horsham, King of Prussia, Wayne; **Surgery Partners** ReVaMP Heart & Vascular (510 N Broad St), MUVE West Chester and Chadds Ford (inferred from shared NPI official); **USPI** Grant Surgicenter, Premier at Exton. Not found: Metro Vein, VIP Medical Group, AmSurg.
@@ -121,3 +137,17 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
   - For the record: Orthopedic Institute of PA (Slate Hill ASC) and OSS Health are physician groups (tier B).
 - For NJ: **Relievus Surgery Center of Lancaster** (DOH surveyed Nov 2026) belongs to the Relievus group listed under NJ; left out here, add as a note on the NJ row.
 - No McGuckin, Azura or Metro Vein site found here.
+
+**Scranton/Wilkes-Barre (done 2026-12-11)**
+- Logged chains (tier C): **AmSurg (Ascension)** Scranton Endoscopy Center and Surgical Specialty Center of NEPA, Forty Fort (AmSurg CEO on both NPIs); **USPI (likely, unconfirmed)** Hazleton Surgery Center and Gateway Surgery Center, Edwardsville; **Geisinger**; **Jefferson/LVHN** (incl. Dr. Brian Marien's Kingston office, now LVPG). Not found: USA Clinics, CVR, Metro Vein, VIP, Azura.
+- **McGuckin**: Vascular Access Center of Kingston (517 Pierce St) added as a note in the Philadelphia row; McGuckin network now seen in 4 PA areas.
+- New chains:
+  - **Vision Innovation Partners** (Centre Partners PE): Northeastern Eye Institute and its Scranton ASC (bought 2021). Second PA area after Harrisburg/Lancaster/York. Tier C.
+  - **Tenor Health Foundation**: nonprofit that bought the former Commonwealth Health/CHS hospitals 2026-02-01 (Regional Hospital of Scranton, Moses Taylor, Wilkes-Barre General); owns Intermountain Medical Group and the Center for Same Day Surgery at Wilkes-Barre General (likely JV). chains.md references to CHS/Commonwealth in NEPA should be updated.
+  - Possible shared management: **Amanda Ricca** is CEO of Pain Center of Wyoming Valley (B here) and of Fort Washington Surgery Center and Advanced Surgical Ambulatory Partners of Havertown (both B in Philadelphia).
+
+**Erie (done 2026-12-11)**
+- Logged chains (tier C): **USA Clinics Group** USA Vein Clinics Erie, 2057 W 8th St (area's only busy office vein work; USA Clinics now in 3 PA areas); **Surgery Partners** Village SurgiCenter of Erie (equity split not public); **EyeSouth Partners** majority stake (2024) in Community Eye Care Specialists, Community Surgery & Laser Center, Warren (first PA site); **UPMC** Hamot Surgery Center; **AHN** Saint Vincent Surgery Center and Endoscopy Center (endoscopy opened as a JV with Physicians Endoscopy, now SCA Health).
+- New chains:
+  - **Sunvera Group** (Michigan eye-practice management): partnered with Premier Surgical Center / Dr. Zimm's practice, Jan 2023. Premier stays tier B (physician-owned).
+  - **LECOM Health** (Erie health system): LECOM Ambulatory Surgery Center, Millcreek Community Hospital, Corry Memorial Hospital. Tier C.
