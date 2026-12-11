@@ -4,6 +4,8 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
 
+- **Product split into three sections of one app, built one at a time.** (1) CRM: accounts, contacts, pipeline, activity, dashboard; starts now as a new build, by the CRM chat (formerly "dashboard chat") in `dashboard/`. (2) Catalog / inventory and (3) invoice tracking + pricing (prospect invoices to savings reports): later; they stay in the existing Base44 app for now. The CRM keeps stable account IDs so the later sections can link to them. CRM pipeline stages: Targeted, Contacted, Qualified, Invoices received, Report approved, Report delivered, Membership signed, Onboarding, Savings verified, Lost / Not now. No prices or invoices in the CRM or in git.
+
 - **PA Scranton/Wilkes-Barre merged: 19 prospects (5 A, 8 B, 6 C).** Thin area, not padded: Geisinger, LVHN/Jefferson and Tenor Health employ nearly all vascular/IR doctors. Best lead: NEPA Vascular Interventions / ISSWB ASC (Wilkes-Barre), with a possible LVHN tie to check. The PA DOH licensed-ASC list on PASDA was added to research-rules as a state licensure source.
 
 - **NY accreditation clean-up merged.** All NY lists now cite CMS POS for accreditors and 2024 Medicare billing (place of service "office") to confirm office labs. 7 rows dropped as inactive or with no office procedures (Rye Eye Surgery, Northeast Surgery, Victory Endoscopy, DLD Endoscopy, BG Medical, LI Vein Care & Surgery, Heart and Health Medical). Bronx NY Cardiac & Vascular became a note on the LI Dr. Gujja row (same owner); the Vein Specialist Centers Staten Island row became a note (listed once under NJ North). NY now 176 across 7 areas; the 5 upstate rows are added.
