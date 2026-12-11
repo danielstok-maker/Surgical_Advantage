@@ -13,7 +13,7 @@
       "phone": "(321) 400-1220 (NPI; directories agree)",
       "contact": "Dr. Brian L. Dunfee, MD – President, Interventional Radiologist (NPI authorized official); Dr. Robert J. Kennedy, MD – Interventional Radiologist (member, Imaging & Vascular Consultants)",
       "email": "Not public – call the office",
-      "notes": "Strongest OBL found in Brevard. 2024 Medicare data shows office (place of service O) leg atherectomy/stent (CPT 37225, 37227, 37229), dialysis-circuit work (36901-36907), embolization (37243) and venous angioplasty billed by both doctors. The Rockledge site is the old address of vascular surgeon Dr. Hani Agrama (Hani M Agrama MD PA, no 2024 Medicare billing). He may have joined this practice or retired: verify. No outside owner found.",
+      "notes": "Strongest OBL found in Brevard. 2024 Medicare data shows office (place of service O) leg atherectomy/stent (CPT 37225, 37227, 37229), dialysis-circuit work (36901-36907), embolization (37243) and venous angioplasty billed by both doctors. The Rockledge site is the old address of vascular surgeon Dr. Hani Agrama (Hani M Agrama MD PA, no 2024 Medicare billing). He may have joined this practice or retired: verify. No outside owner found. Website: none found in search (MapQuest/Cortico/NPI directory listings only).",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1174980973)",
         "npiregistry.cms.hhs.gov (NPI 1366998171)",
@@ -23,7 +23,7 @@
         "data.cms.gov 2024 Medicare Physician & Other Practitioners by Provider and Service (NPI 1740220789)",
         "mapquest.com (Robert J Kennedy, MD – Interventional & Vascular Center)"
       ],
-      "website": "Not confirmed (practice site not reachable from this environment)",
+      "website": "None found",
       "chain": "",
       "status": "Not contacted"
     },
@@ -35,9 +35,9 @@
       "address": "ASC: 1305 S Apollo Blvd, Suite 100, Melbourne, FL 32901. Cardiology office: 2200 W Eau Gallie Blvd, Suite 200, Melbourne, FL 32935",
       "phone": "ASC (321) 952-9009 (AHCA); AHCA mailing line (727) 692-8882; Medical Associates of Brevard (321) 253-2900 / cardiology office (321) 255-1500 (NPI)",
       "contact": "Krishna Patel – ASC Administrator (AHCA; NPI lists Sheree Leppinen as administrator); physician officers Dr. Dinesh Patel, Dr. Gopal Gadodia, Dr. Rakesh Patel (AHCA board members/officers; interventional cardiologists)",
-      "notes": "AHCA: Cardio-Solz LLC 90%, CCA OpCo Holdco Melbourne LLC 10%; managed by CCA Management LLC (officers from Heart Beat Health Parent LLC). Physician-majority, so kept tier A with the partner in chain. Dr. Dinesh Patel billed office diagnostic caths (93458/93460, place of service O) in 2024. Medical Associates of Brevard is a large multi-specialty group with 10+ Brevard offices. Its ownership was not checked: verify. Its IR physician Dr. Akash Patel is listed separately (SCVIR row).",
-      "chain": "Heart Beat Health / CCA OpCo (10%, manager) – already logged (Palm Beach)",
-      "website": "cardiosolz.com (AHCA); mabmd.com",
+      "notes": "AHCA: Cardio-Solz LLC 90%, CCA OpCo Holdco Melbourne LLC 10%; managed by CCA Management LLC (officers from Heart Beat Health Parent LLC). Physician-majority, so kept tier A with the partner in chain. Dr. Dinesh Patel billed office diagnostic caths (93458/93460, place of service O) in 2024. Medical Associates of Brevard is a large multi-specialty group with 10+ Brevard offices. Its ownership was not checked: verify. Its IR physician Dr. Akash Patel is listed separately (SCVIR row). CCA OpCo holds 10% and manages. ASC website per AHCA profile; cardiology group site is mabmd.com (Eau Gallie office page: https://www.mabmd.com/locations/melbourne.html).",
+      "chain": "Heart Beat Health / CCA OpCo",
+      "website": "www.cardiosolz.com",
       "sources": [
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=510003",
         "npiregistry.cms.hhs.gov (NPI 1407680804)",
@@ -60,9 +60,9 @@
       "address": "1917 Murrell Rd, Rockledge, FL 32955",
       "phone": "(321) 358-3211 (AHCA); AHCA mailing line (727) 692-8882",
       "contact": "Sheree Leppinen – Administrator (AHCA). Physician owners at 14% each: Drs. Ajit Janardhan, Amit Sharma, Biju Mathews, Hany Guirgis, Hong Jeong, Ravi Rao",
-      "notes": "AHCA: six cardiologists at 14% each plus CCA OpCo Holdco Space Coast LLC at 14%. Same CCA/Heart Beat Health platform and administrator/mailing line as Cardio Solz ASC. New centre, so supply contracts may still be open. Owners come from several practices: Heart Care CFL (Rao), Florida Heart and Vascular Specialists (Sharma), Viera Heart and Vascular Clinic (Jeong), Florida Cardiovascular Association (Mathews), Janardhan (EP, Titusville) and Guirgis (Viera). Pitch the ASC once and use the practice rows for follow-up. Website from AHCA, not checked.",
-      "chain": "Heart Beat Health / CCA OpCo (14%) – already logged (Palm Beach)",
-      "website": "spacecoasthvsc.com (AHCA)",
+      "notes": "AHCA: six cardiologists at 14% each plus CCA OpCo Holdco Space Coast LLC at 14%. Same CCA/Heart Beat Health platform and administrator/mailing line as Cardio Solz ASC. New centre, so supply contracts may still be open. Owners come from several practices: Heart Care CFL (Rao), Florida Heart and Vascular Specialists (Sharma), Viera Heart and Vascular Clinic (Jeong), Florida Cardiovascular Association (Mathews), Janardhan (EP, Titusville) and Guirgis (Viera). Pitch the ASC once and use the practice rows for follow-up. Website from AHCA, not checked. CCA OpCo holds 14%. Website per AHCA profile.",
+      "chain": "Heart Beat Health / CCA OpCo",
+      "website": "spacecoasthvsc.com",
       "sources": [
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=564344",
         "npiregistry.cms.hhs.gov (NPI 1518172279)",
@@ -83,14 +83,14 @@
       "address": "3822 S Washington Ave, Titusville, FL 32780; also 270 N Sykes Creek Pkwy, Suite 110, Merritt Island, FL 32953",
       "phone": "(321) 636-6914 (NPI)",
       "contact": "Dr. Ravi Rao, MD – Interventional Cardiologist, owner (NPI authorized official)",
-      "notes": "2024 Medicare: office (place of service O) leg atherectomy (37225, 37229), venous stent (37238), extremity angiography and sclerotherapy. Dr. Rao is also a 14% owner of Space Coast Heart & Vascular Surgery Center. The best fit among North Brevard cardiology practices.",
+      "notes": "2024 Medicare: office (place of service O) leg atherectomy (37225, 37229), venous stent (37238), extremity angiography and sclerotherapy. Dr. Rao is also a 14% owner of Space Coast Heart & Vascular Surgery Center. The best fit among North Brevard cardiology practices. Site confirmed (Heart Care Centers of Florida, Dr. Ravi Rao, 3822 S Washington Ave, Titusville).",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1265760045)",
         "npiregistry.cms.hhs.gov (NPI 1245288505)",
         "data.cms.gov 2024 Medicare Physician & Other Practitioners by Provider and Service (NPI 1245288505)",
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=564344"
       ],
-      "website": "Not confirmed (practice site not reachable from this environment)",
+      "website": "heartcarecfl.com",
       "chain": "",
       "status": "Not contacted",
       "email": "Not public – call the office"
@@ -103,8 +103,8 @@
       "address": "336 N Babcock St, Suite 101, Melbourne, FL 32935 (SCVIR, NPI); Elite Vascular Care listed at 1616 S Apollo Blvd, Melbourne, FL 32901 (NPI, updated 9/2026)",
       "phone": "(321) 364-1001 (NPI Elite Vascular Care; Doximity); NPI also gives (601) 954-8560 (old Mississippi line)",
       "contact": "Dr. Akash M. Patel, MD, FSIR – Owner, Interventional Radiologist (NPI authorized official; former IR chair, Univ. of Mississippi Medical Center per directories)",
-      "notes": "2024 Medicare: office vein sclerotherapy/ablation (36465, 36466, 36482) and iliac/leg catheterization (36247/36248). A myprivia.com/scvir page suggests a Privia Health affiliation, and mabmd.com and Medifind tie him to Medical Associates of Brevard. Two NPI names and two addresses, so the current practice name and address need checking.",
-      "chain": "Possibly Privia Health (physician-enablement MSO) and/or Medical Associates of Brevard – verify",
+      "notes": "2024 Medicare: office vein sclerotherapy/ablation (36465, 36466, 36482) and iliac/leg catheterization (36247/36248). A myprivia.com/scvir page suggests a Privia Health affiliation, and mabmd.com and Medifind tie him to Medical Associates of Brevard. Two NPI names and two addresses, so the current practice name and address need checking. Possibly Privia Health and/or Medical Associates of Brevard: verify. SCVIR page on the Privia Health site (Dr. Akash Patel listed); no separate Elite Vascular Care site found.",
+      "chain": "Privia Health",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1477261550)",
         "npiregistry.cms.hhs.gov (NPI 1659080349)",
@@ -115,7 +115,7 @@
         "mabmd.com/physicians/akash-patel.html",
         "vitals.com/doctors/akash-patel-3vgfgx"
       ],
-      "website": "Not confirmed (practice site not reachable from this environment)",
+      "website": "myprivia.com/scvir",
       "status": "Not contacted",
       "email": "Not public – call the office"
     },
@@ -127,14 +127,14 @@
       "address": "1706 Berglund Ln, Melbourne (Viera), FL 32940 (physician NPI; the LLC NPI lists 3361 Thurloe Dr, Rockledge, which may be a mailing address)",
       "phone": "(321) 421-7525 (physician NPI); LLC NPI line (804) 677-8956",
       "contact": "Dr. Hong Jeong, MD – President, Interventional Cardiologist (NPI authorized official)",
-      "notes": "2024 Medicare: large office vein volume (36475, 36478, 36479, 36465, 36471). Dr. Jeong is a 14% owner of Space Coast Heart & Vascular Surgery Center. Practice name and current address need checking (LLC NPI last updated 2014).",
+      "notes": "2024 Medicare: large office vein volume (36475, 36478, 36479, 36465, 36471). Dr. Jeong is a 14% owner of Space Coast Heart & Vascular Surgery Center. Practice name and current address need checking (LLC NPI last updated 2014). Site confirmed (1706 Berglund Ln, Suite 101; phone 321-421-7525).",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1912312497)",
         "npiregistry.cms.hhs.gov (NPI 1467663872)",
         "data.cms.gov 2024 Medicare Physician & Other Practitioners by Provider and Service (NPI 1467663872)",
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=564344"
       ],
-      "website": "Not confirmed (practice site not reachable from this environment)",
+      "website": "vieraheart.com",
       "chain": "",
       "status": "Not contacted",
       "email": "Not public – call the office"
@@ -147,13 +147,13 @@
       "address": "1765 Berglund Ln, Suite 1, Melbourne (Viera), FL 32940 (NPI)",
       "phone": "(321) 421-7544 (NPI)",
       "contact": "Dr. Hany Guirgis, MD – Cardiologist (owner)",
-      "notes": "2024 Medicare: office vein ablation (36475, 104 services) and loop-recorder implants. 14% owner of Space Coast Heart & Vascular Surgery Center. No group NPI found, so the practice trade name is unknown: verify. He is on the same street as Dr. Jeong and may share a practice with him.",
+      "notes": "2024 Medicare: office vein ablation (36475, 104 services) and loop-recorder implants. 14% owner of Space Coast Heart & Vascular Surgery Center. No group NPI found, so the practice trade name is unknown: verify. He is on the same street as Dr. Jeong and may share a practice with him. Website: none found in search (directory listings only; directories name the practice Prestige Cardiology Consultants LLC).",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1598720039)",
         "data.cms.gov 2024 Medicare Physician & Other Practitioners by Provider and Service (NPI 1598720039)",
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=564344"
       ],
-      "website": "Not confirmed (practice site not reachable from this environment)",
+      "website": "None found",
       "chain": "",
       "status": "Not contacted",
       "email": "Not public – call the office"
@@ -166,14 +166,14 @@
       "address": "3155 Suntree Blvd, Unit 102, Rockledge (Viera), FL 32955; also 915 N Courtenay Pkwy, Merritt Island, FL 32953 and 640 Classic Ct, Suite 108, Melbourne, FL",
       "phone": "(321) 346-4501 (NPI); Merritt Island (321) 441-8749 (physician NPI)",
       "contact": "Dr. Amit Sharma, MD – Owner, Interventional Cardiologist (NPI authorized official)",
-      "notes": "No office peripheral procedures in 2024 Medicare data (caths are in facilities). Listed tier A because Dr. Sharma is a 14% owner of Space Coast Heart & Vascular Surgery Center and runs three offices. A weaker lead than the rows above.",
+      "notes": "No office peripheral procedures in 2024 Medicare data (caths are in facilities). Listed tier A because Dr. Sharma is a 14% owner of Space Coast Heart & Vascular Surgery Center and runs three offices. A weaker lead than the rows above. Site names the practice 'Florida Heart & Cardiovascular Specialists' (Dr. Amit Sharma, 915 N Courtenay Pkwy, 321-346-4501) - name variant, verify.",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1962264283)",
         "npiregistry.cms.hhs.gov (NPI 1730396706)",
         "data.cms.gov 2024 Medicare Physician & Other Practitioners by Provider and Service (NPI 1730396706)",
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=564344"
       ],
-      "website": "Not confirmed (practice site not reachable from this environment)",
+      "website": "theheartvascular.com",
       "chain": "",
       "status": "Not contacted",
       "email": "Not public – call the office"
@@ -186,7 +186,7 @@
       "address": "13110 US Highway 1, Sebastian, FL 32958 (Indian River County, main); Melbourne office 1250 S Harbor City Blvd, Suite A, Melbourne, FL 32901",
       "phone": "(772) 581-8900 Sebastian (NPI, Medifind); Melbourne (321) 725-8919 (NPI)",
       "contact": "Dr. Hadi Shalhoub, DO, FACOS – Owner, Vascular Surgeon; Stephanie Campion – Administrative Director (NPI authorized official)",
-      "notes": "2024 Medicare: office leg atherectomy (37225, 37229), vein ablation (36475/36478, 534 sclerotherapy services), dialysis-circuit work and a very busy vascular lab. HQ is just over the Indian River county line. Listed here because of the Melbourne office. The Sebastian NPI names an \"external consultant\" (Jad Shalhoub) as authorized official; no outside owner found.",
+      "notes": "2024 Medicare: office leg atherectomy (37225, 37229), vein ablation (36475/36478, 534 sclerotherapy services), dialysis-circuit work and a very busy vascular lab. HQ is just over the Indian River county line. Listed here because of the Melbourne office. The Sebastian NPI names an \"external consultant\" (Jad Shalhoub) as authorized official; no outside owner found. Website: none found in search (Healthgrades/MapQuest/Medifind listings only).",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1104459783)",
         "npiregistry.cms.hhs.gov (NPI 1689429219)",
@@ -196,7 +196,7 @@
         "medifind.com/doctors/hadi-a-shalhoub/8584762",
         "superpages.com/sebastian-fl/bpp/advanced-vascular-solutions-559154884"
       ],
-      "website": "Not confirmed (practice site not reachable from this environment)",
+      "website": "None found",
       "chain": "",
       "status": "Not contacted",
       "email": "Not public – call the office"
@@ -209,13 +209,13 @@
       "address": "2300 State Road 524, Suite 106, Cocoa, FL 32926",
       "phone": "(321) 321-3001 (NPI)",
       "contact": "Dr. Derek Mittleider, MD – Owner, Interventional Radiologist (NPI authorized official)",
-      "notes": "Formed 12/2023. 2024 Medicare shows little office procedure work yet (tunneled lines in facility, arterial ultrasound in office), so it may be early-stage or mainly hospital-based. Activity unconfirmed: verify before pitching.",
+      "notes": "Formed 12/2023. 2024 Medicare shows little office procedure work yet (tunneled lines in facility, arterial ultrasound in office), so it may be early-stage or mainly hospital-based. Activity unconfirmed: verify before pitching. Website: none found in search (MapQuest/YP/NPI listings only).",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1629846910)",
         "npiregistry.cms.hhs.gov (NPI 1538234414)",
         "data.cms.gov 2024 Medicare Physician & Other Practitioners by Provider and Service (NPI 1538234414)"
       ],
-      "website": "Not confirmed (practice site not reachable from this environment)",
+      "website": "None found",
       "chain": "",
       "status": "Not contacted",
       "email": "Not public – call the office"
@@ -228,13 +228,13 @@
       "address": "240 N Wickham Rd, Suite 311, Melbourne, FL 32935 (NPI)",
       "phone": "(321) 752-1660 (NPI)",
       "contact": "Dr. Joseph Wasselle, MD – Vascular / General Surgeon",
-      "notes": "2024 Medicare shows only office vascular-lab studies; interventions appear to be done at the hospital. Two NPI records (one with a Tampa practice location, 17 Davis Blvd) and an older practice location at 2222 S Harbor City Blvd (former Osler/HMA medical group, now Orlando Health). Possibly hospital-employed: STATUS UNCERTAIN – verify independence.",
+      "notes": "2024 Medicare shows only office vascular-lab studies; interventions appear to be done at the hospital. Two NPI records (one with a Tampa practice location, 17 Davis Blvd) and an older practice location at 2222 S Harbor City Blvd (former Osler/HMA medical group, now Orlando Health). Possibly hospital-employed: STATUS UNCERTAIN – verify independence. FLAG: Orlando Health lists him as Orlando Health Medical Group Vascular Surgery - Melbourne (240 N Wickham Rd, Suite 311), so likely hospital-employed.",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1245295898)",
         "npiregistry.cms.hhs.gov (NPI 1598260754)",
         "data.cms.gov 2024 Medicare Physician & Other Practitioners by Provider and Service (NPI 1245295898)"
       ],
-      "website": "Not confirmed (practice site not reachable from this environment)",
+      "website": "www.orlandohealth.com/physician-finder/joseph-wasselle-jr-md",
       "chain": "",
       "status": "Not contacted",
       "email": "Not public – call the office"
@@ -247,13 +247,13 @@
       "address": "960 37th Pl, Suite 104, Vero Beach, FL 32960; also 2215 Nebraska Ave, Suites 3-C/3-D, Fort Pierce, FL",
       "phone": "(772) 567-8482 (NPI)",
       "contact": "Dr. Pranay Ramdev, MD – President, Vascular Surgeon (NPI authorized official)",
-      "notes": "Indian River County (edge of area). 2024 Medicare: office leg atherectomy (37225, 20 services) and vein ablation (36475). The Fort Pierce site is in St. Lucie County, which no FL area covers yet.",
+      "notes": "Indian River County (edge of area). 2024 Medicare: office leg atherectomy (37225, 20 services) and vein ablation (36475). The Fort Pierce site is in St. Lucie County, which no FL area covers yet. Site confirmed (Dr. Pranay Ramdev; Vero Beach and Fort Pierce offices).",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1235380510)",
         "npiregistry.cms.hhs.gov (NPI 1588629620)",
         "data.cms.gov 2024 Medicare Physician & Other Practitioners by Provider and Service (NPI 1588629620)"
       ],
-      "website": "Not confirmed (practice site not reachable from this environment)",
+      "website": "vivamyveins.com",
       "chain": "",
       "status": "Not contacted",
       "email": "Not public – call the office"
@@ -266,13 +266,13 @@
       "address": "3770 7th Ter, Suite 101, Vero Beach, FL 32960",
       "phone": "(772) 567-6602 (NPI)",
       "contact": "Dr. William Beckett, MD – Owner, Vascular Surgeon (NPI authorized official)",
-      "notes": "2024 Medicare: office laser ablation (36478) and phlebectomy (37765/37766). The NPI was last updated in 2009–2010, so contact details may be old: verify. A small vein-only practice.",
+      "notes": "2024 Medicare: office laser ablation (36478) and phlebectomy (37765/37766). The NPI was last updated in 2009–2010, so contact details may be old: verify. A small vein-only practice. FLAG: website none found (directory listings only) and one directory (MapQuest) shows the listing as closed; NPI data stale - verify still operating.",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1235101700)",
         "npiregistry.cms.hhs.gov (NPI 1548232333)",
         "data.cms.gov 2024 Medicare Physician & Other Practitioners by Provider and Service (NPI 1548232333)"
       ],
-      "website": "Not confirmed (practice site not reachable from this environment)",
+      "website": "None found",
       "chain": "",
       "status": "Not contacted",
       "email": "Not public – call the office"
@@ -285,8 +285,8 @@
       "address": "375 S Wickham Rd, West Melbourne, FL 32904",
       "phone": "(321) 726-9393 (AHCA)",
       "contact": "Mary Rebecca Allen – Administrator (AHCA); owner Dr. Maged Farid (99%)",
-      "notes": "AHCA: Maged Farid 99%, Shireen F. Gadallah 1%. Sister centre of Digestive and Liver Center of Melbourne (same administrator, shared phone, owners reversed): pitch both together. Licensed since 2008.",
-      "website": "apollosurgerycenter.com (AHCA)",
+      "notes": "AHCA: Maged Farid 99%, Shireen F. Gadallah 1%. Sister centre of Digestive and Liver Center of Melbourne (same administrator, shared phone, owners reversed): pitch both together. Licensed since 2008. Website per AHCA profile.",
+      "website": "apollosurgerycenter.com",
       "sources": [
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=190483"
       ],
@@ -302,8 +302,8 @@
       "address": "25 E Silver Palm Ave, Melbourne, FL 32901",
       "phone": "(321) 725-4150 (AHCA; alt. (321) 726-9393)",
       "contact": "Mary Rebecca Allen – Administrator (AHCA); owner Dr. Shireen F. Gadallah (99%)",
-      "notes": "AHCA: Shireen F. Gadallah 99%, Maged Farid 1%. Pitch together with Apollo Surgery Center.",
-      "website": "digestiveandlivercenterofmelbourne.com (AHCA)",
+      "notes": "AHCA: Shireen F. Gadallah 99%, Maged Farid 1%. Pitch together with Apollo Surgery Center. Website per AHCA profile.",
+      "website": "digestiveandlivercenterofmelbourne.com",
       "sources": [
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=144946"
       ],
@@ -319,8 +319,8 @@
       "address": "Eye Institute SC: 1995 W NASA Blvd, Suite 100, Melbourne, FL 32901 (3 ORs); Brevard Surgery Center: 665 S Apollo Blvd, Melbourne, FL 32901",
       "phone": "Eye Institute SC (321) 450-5566; Brevard Surgery Center (321) 984-3200 (AHCA)",
       "contact": "Dr. Rafael Trespalacios – 100% owner of both (administrator of Brevard Surgery Center); Kenneth Edward Whalen – Administrator, Eye Institute SC (AHCA)",
-      "notes": "Both licences are 100% Rafael Trespalacios (AHCA), so one pitch covers both.",
-      "website": "tresvision.com (AHCA)",
+      "notes": "Both licences are 100% Rafael Trespalacios (AHCA), so one pitch covers both. Website per AHCA profile for Brevard Surgery Center (AHCA lists none for Eye Institute Surgery Center).",
+      "website": "tresvision.com",
       "sources": [
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=165469",
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5529"
@@ -337,8 +337,8 @@
       "address": "8040 N Wickham Rd, Melbourne, FL 32940",
       "phone": "(321) 757-7276 (AHCA)",
       "contact": "Jason Darlington – Administrator and 100% owner of record (AHCA)",
-      "notes": "AHCA lists Jason Darlington as sole owner and administrator. Physician owners not shown, so ownership structure needs checking.",
-      "website": "atlanticeyeconsultants.org (AHCA)",
+      "notes": "AHCA lists Jason Darlington as sole owner and administrator. Physician owners not shown, so ownership structure needs checking. Website per AHCA profile.",
+      "website": "www.atlanticeyeconsultants.org/content/surgery-center",
       "sources": [
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=253222"
       ],
@@ -354,9 +354,9 @@
       "address": "7955 Spyglass Hill Rd, Suite B, Melbourne (Viera), FL 32940",
       "phone": "(321) 775-0848 (AHCA)",
       "contact": "Dr. Ara J. Deukmedjian – Administrator and owner (AHCA)",
-      "notes": "AHCA: SCV Physicians LLC 30%, Ara and Sun Deukmedjian 20% each, two family trusts 10% each, Star Medical LLC 10% (also the manager, family-linked). Physician-owned.",
-      "chain": "Star Medical, LLC (manager, owner-affiliated)",
-      "website": "surgerycenterofviera.com (AHCA)",
+      "notes": "AHCA: SCV Physicians LLC 30%, Ara and Sun Deukmedjian 20% each, two family trusts 10% each, Star Medical LLC 10% (also the manager, family-linked). Physician-owned. Star Medical, LLC is the manager (owner-affiliated). Website per AHCA profile.",
+      "chain": "Star Medical LLC",
+      "website": "surgerycenterofviera.com",
       "sources": [
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=348462"
       ],
@@ -371,8 +371,8 @@
       "address": "8240 Devereux Dr, Suite 100, Melbourne (Viera), FL 32940",
       "phone": "(321) 795-0497 (AHCA; alt. (321) 543-3688)",
       "contact": "Danielle Warren – Administrator (AHCA). Physicians listed: Dr. Pasquale Reino (ortho, 9%), Dr. Alexandros Pappas (ophthalmology), Dr. Bassem Eldaif (urology), Dr. Kyle Moyles (hand surgery)",
-      "notes": "AHCA shows only 9% ownership (Reino); the remaining owners are not shown. Dr. Kyle Moyles also has a trust stake in Intracoastal Surgery Center (USPI). Ownership not fully known: verify. Kept B as physician-led.",
-      "website": "ascofviera.com (AHCA)",
+      "notes": "AHCA shows only 9% ownership (Reino); the remaining owners are not shown. Dr. Kyle Moyles also has a trust stake in Intracoastal Surgery Center (USPI). Ownership not fully known: verify. Kept B as physician-led. Website per AHCA profile.",
+      "website": "ascofviera.com",
       "sources": [
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=489611",
         "npiregistry.cms.hhs.gov (NPI 1629275102)",
@@ -392,8 +392,8 @@
       "address": "1045 N Courtenay Pkwy, Merritt Island, FL 32953",
       "phone": "(321) 452-4448 (AHCA); AHCA mailing line (216) 797-7500 (Ohio)",
       "contact": "Janice Wade – Administrator (AHCA); Dr. Joseph J. Ross – officer (AHCA)",
-      "notes": "AHCA shows officers at 0% and no named owner, and the Ohio mailing number may point to an outside group. The 2026 licence date may be a change of ownership on an older centre. Ownership needs checking: tier C if a platform owns it.",
-      "website": "youreyeclinic.com/asc (AHCA)",
+      "notes": "AHCA shows officers at 0% and no named owner, and the Ohio mailing number may point to an outside group. The 2026 licence date may be a change of ownership on an older centre. Ownership needs checking: tier C if a platform owns it. Website per AHCA profile.",
+      "website": "youreyeclinic.com/asc",
       "sources": [
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5314"
       ],
@@ -409,9 +409,9 @@
       "address": "719 E New Haven Ave, Melbourne, FL 32901 (mailing 502 E New Haven Ave)",
       "phone": "(321) 727-2020 (AHCA; alt. (321) 984-4405)",
       "contact": "Yvonne Santiago – Administrator (AHCA)",
-      "notes": "AHCA: ASC of Brevard II LLC 70%, Health First Shared Services Inc. 29% (hospital minority stake). Tier B confirmed by main 2026-12-11: a minority hospital stake doesn't move a centre to tier C.",
-      "chain": "Health First (29% minority)",
-      "website": "ascofbrevard.com (AHCA)",
+      "notes": "AHCA: ASC of Brevard II LLC 70%, Health First Shared Services Inc. 29% (hospital minority stake). Tier B confirmed by main 2026-12-11: a minority hospital stake doesn't move a centre to tier C. Health First is a 29% minority holder. Website per AHCA profile.",
+      "chain": "Health First",
+      "website": "ascofbrevard.com",
       "sources": [
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5498"
       ],
@@ -426,8 +426,8 @@
       "address": "275 18th St, Vero Beach, FL 32960",
       "phone": "(772) 299-5005 (AHCA)",
       "contact": "Elizabeth Hunter – Administrator (AHCA); owners Dr. Pramod Joseph (50%), South Florida Medical Associates LLC (50%); Dr. Allen Licht – officer",
-      "notes": "Physician-owned per AHCA. Who is behind South Florida Medical Associates LLC was not identified: verify.",
-      "website": "liveoakendoscopycenter.com (AHCA)",
+      "notes": "Physician-owned per AHCA. Who is behind South Florida Medical Associates LLC was not identified: verify. Website per AHCA profile.",
+      "website": "liveoakendoscopycenter.com",
       "sources": [
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=140053"
       ],
@@ -443,8 +443,8 @@
       "address": "3500 US Highway 1, Vero Beach, FL 32960",
       "phone": "(772) 299-1404 (AHCA)",
       "contact": "Dr. William J. Mallon – Administrator and 85% owner (AHCA); Drs. Alexander Blandford (10%), Derek Ohlstein (5%)",
-      "notes": "Physician-owned.",
-      "website": "caec.info (AHCA)",
+      "notes": "Physician-owned. Website per AHCA profile.",
+      "website": "caec.info",
       "sources": [
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=171163"
       ],
@@ -460,8 +460,8 @@
       "address": "1255 37th St, Vero Beach, FL 32960 (mailing 1986 35th Ave)",
       "phone": "(772) 299-0033 (AHCA)",
       "contact": "Dr. Joseph P. Crawford, MD – Administrator and 100% owner (AHCA)",
-      "notes": "Physician-owned.",
-      "website": "associatesforsurgicalcare.com (AHCA)",
+      "notes": "Physician-owned. Website per AHCA profile.",
+      "website": "associatesforsurgicalcare.com",
       "sources": [
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=221036"
       ],
@@ -477,8 +477,8 @@
       "address": "1055 37th Pl, Vero Beach, FL 32960",
       "phone": "(772) 257-8700 (AHCA)",
       "contact": "Dr. James Allen Hughes – Administrator (AHCA); physician officers Christopher Seery, David John O'Brien, Robert Marshall Reinauer, Stephen Merritt Tate",
-      "notes": "AHCA: New Vision Eye Center LLC 99% (physician practice).",
-      "website": "newvisioneyecenter.com (AHCA)",
+      "notes": "AHCA: New Vision Eye Center LLC 99% (physician practice). Website per AHCA profile.",
+      "website": "newvisioneyecenter.com",
       "sources": [
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=296506"
       ],
@@ -494,8 +494,8 @@
       "address": "14410 US Highway 1, Sebastian, FL 32958",
       "phone": "(772) 589-8111 (AHCA)",
       "contact": "Laurie A. Wamsley – Administrator (AHCA); owner Dr. Brett E. Steinwand (100%)",
-      "notes": "Physician-owned. Specialty not confirmed.",
-      "website": "myriverside.com (AHCA)",
+      "notes": "Physician-owned. Specialty not confirmed. Website per AHCA profile.",
+      "website": "myriverside.com",
       "sources": [
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5586"
       ],
@@ -511,8 +511,8 @@
       "address": "2750 Indian River Blvd, Vero Beach, FL 32960",
       "phone": "(772) 569-9500 (AHCA)",
       "contact": "Victor Basile – Administrator/CFO (AHCA); owners Florida Eye Institute PA (50%), Dr. Thomas Baudo (50%)",
-      "notes": "Physician-owned. Licensed since 1996.",
-      "website": "fleye.com (AHCA)",
+      "notes": "Physician-owned. Licensed since 1996. Website per AHCA profile.",
+      "website": "fleye.com",
       "sources": [
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5628"
       ],
@@ -528,9 +528,9 @@
       "address": "Space Coast Endoscopy Center: 1974 Rockledge Blvd, Rockledge, FL 32955. The Surgery Center of Melbourne: 1401 Apollo Blvd, Melbourne, FL 32901",
       "phone": "Space Coast Endoscopy (321) 504-4440; Surgery Center of Melbourne (321) 725-5151 (AHCA); AmSurg Nashville (615) 240-3820",
       "contact": "Patricia Drake – Administrator, Space Coast Endoscopy; Lauren Moreth – Administrator, Surgery Center of Melbourne (AHCA); AmSurg corporate supply chain",
-      "notes": "AHCA: AmSurg Holdings 51% / Brevard GI Associates LLC 49% (Space Coast Endoscopy); AmSurg Melbourne 51% / Melbourne ASC Inc 49%. Chain already logged.",
-      "chain": "AmSurg (Ascension) – chain already logged",
-      "website": "spacecoastendocenter.com; surgerymelbourne.com (AHCA)",
+      "notes": "AHCA: AmSurg Holdings 51% / Brevard GI Associates LLC 49% (Space Coast Endoscopy); AmSurg Melbourne 51% / Melbourne ASC Inc 49%. Chain already logged. AmSurg with Ascension. Websites per AHCA: Space Coast Endoscopy Center spacecoastendocenter.com; The Surgery Center of Melbourne surgerymelbourne.com.",
+      "chain": "AmSurg",
+      "website": "spacecoastendocenter.com",
       "sources": [
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=167408",
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5352"
@@ -546,9 +546,9 @@
       "address": "Merritt Island SC: 220 N Sykes Creek Pkwy, Suite 101, Merritt Island, FL 32953 (4 ORs). Melbourne SC: 95 Bulldog Blvd, Melbourne, FL 32901 (5 ORs)",
       "phone": "Merritt Island (321) 459-0015; Melbourne (321) 729-9493 (AHCA)",
       "contact": "Brian Joseph Rye – Administrator of both (AHCA); SCA Health corporate supply chain",
-      "notes": "AHCA: Merritt Island – SCA JV II LLC 50%, SCSC Inc 18%, Murrell Surgery Center LLC 11%, managed by Surgical Care Affiliates. Melbourne – Surgical Care Partners of Melbourne 100% (Brevard County ASC Melbourne Holdings 52%), managed by SCA Health. Health First executive Mike Mullowney is an officer of both, so these are likely Health First JVs. Chain already logged.",
-      "chain": "SCA Health (Optum), likely with Health First – chain already logged",
-      "website": "merrittislandsurgerycenter.com; melbournesurgerycenter.com (AHCA)",
+      "notes": "AHCA: Merritt Island – SCA JV II LLC 50%, SCSC Inc 18%, Murrell Surgery Center LLC 11%, managed by Surgical Care Affiliates. Melbourne – Surgical Care Partners of Melbourne 100% (Brevard County ASC Melbourne Holdings 52%), managed by SCA Health. Health First executive Mike Mullowney is an officer of both, so these are likely Health First JVs. Chain already logged. SCA likely with Health First. Websites per AHCA: Merritt Island SC merrittislandsurgerycenter.com; Melbourne SC melbournesurgerycenter.com.",
+      "chain": "SCA Health (Optum / UnitedHealth)",
+      "website": "merrittislandsurgerycenter.com",
       "sources": [
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5299",
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5535"
@@ -564,9 +564,9 @@
       "address": "595 N Courtenay Pkwy, Merritt Island, FL 32953",
       "phone": "(321) 890-1800 (AHCA)",
       "contact": "Tiffani Howell – Administrator (AHCA); Surgery Partners corporate supply chain",
-      "notes": "AHCA: Surgery Partners of Merritt Island 55%, Surgery Partners Acquisition Co 45%; managed by SGRY SP Management Services. Chain already logged.",
-      "chain": "Surgery Partners – chain already logged",
-      "website": "spacecoastsurgerycenter.com (AHCA)",
+      "notes": "AHCA: Surgery Partners of Merritt Island 55%, Surgery Partners Acquisition Co 45%; managed by SGRY SP Management Services. Chain already logged. Website per AHCA profile.",
+      "chain": "Surgery Partners",
+      "website": "spacecoastsurgerycenter.com",
       "sources": [
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=270726"
       ],
@@ -581,9 +581,9 @@
       "address": "Titusville: 814 S Washington Ave, Titusville, FL 32780. Intracoastal: 2200 W Eau Gallie Blvd, Suite 100, Melbourne, FL 32935. Vero: 3955 Indian River Blvd, Vero Beach, FL 32960",
       "phone": "Titusville (321) 567-6300; Intracoastal (321) 795-6095 (alt. (321) 610-3460); Vero (772) 213-3600 (AHCA)",
       "contact": "Jennifer Manteufel (Titusville), John Wheeler (Intracoastal), Ronald Bierman (Vero) – Administrators (AHCA); USPI corporate supply chain",
-      "notes": "AHCA: Titusville – Titan Health of Titusville 59% (physicians 3–11% each), managed by USP Domestic Holdings. Intracoastal – Surgical Center Development #4 LLC 57%, managed by USP Orlando (USP Domestic Holdings). Vero – USP Fort Lauderdale 53%. Chain already logged.",
-      "chain": "USPI (Tenet) – chain already logged",
-      "website": "titusvillesurgicalexcellence.net; intracoastalsurg.com; veroasc.com (AHCA)",
+      "notes": "AHCA: Titusville – Titan Health of Titusville 59% (physicians 3–11% each), managed by USP Domestic Holdings. Intracoastal – Surgical Center Development #4 LLC 57%, managed by USP Orlando (USP Domestic Holdings). Vero – USP Fort Lauderdale 53%. Chain already logged. Websites per AHCA: Titusville titusvillesurgicalexcellence.net; Intracoastal intracoastalsurg.com; Vero veroasc.com.",
+      "chain": "USPI (Tenet)",
+      "website": "titusvillesurgicalexcellence.net",
       "sources": [
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=294125",
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=414005",
@@ -600,9 +600,9 @@
       "address": "450 E Merritt Island Cswy, Suite 400, Merritt Island, FL 32952",
       "phone": "(321) 735-6221 (AHCA); PPOA Tampa (813) 549-2134",
       "contact": "Stephanie Smith – Administrator (AHCA); Physician Partners of America corporate",
-      "notes": "AHCA: PPOA ASC Holdings 85%, Physician Partners of America 10%, Total Spine & Wellness 5%. Chain already logged.",
-      "chain": "Physician Partners of America – chain already logged",
-      "website": "physicianpartnersofamerica.com (AHCA)",
+      "notes": "AHCA: PPOA ASC Holdings 85%, Physician Partners of America 10%, Total Spine & Wellness 5%. Chain already logged. Parent site per AHCA profile (no location page confirmed).",
+      "chain": "Physician Partners of America",
+      "website": "physicianpartnersofamerica.com",
       "sources": [
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=425901"
       ],
@@ -617,13 +617,13 @@
       "address": "1601 S Apollo Blvd, Melbourne, FL 32901",
       "phone": "(321) 952-1234 (NPI)",
       "contact": "Michael King – President (NPI authorized official); corporate",
-      "notes": "Two Upperline NPIs at this address (updated 2026). Chain already logged.",
-      "chain": "Upperline Healthcare – chain already logged",
+      "notes": "Two Upperline NPIs at this address (updated 2026). Chain already logged. Location page confirmed (1601 S Apollo Blvd; podiatrist Amy Bodart, DPM).",
+      "chain": "Upperline Healthcare",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1720698160)",
         "npiregistry.cms.hhs.gov (NPI 1821672254)"
       ],
-      "website": "Not confirmed (practice site not reachable from this environment)",
+      "website": "upperlinehealth.com/location/melbourne",
       "status": "Not contacted",
       "email": "Not public – call the office"
     },
@@ -635,13 +635,13 @@
       "address": "3755 7th Ter, Suite 202, Vero Beach, FL 32960 (practice location on Wazni, PLLC NPI)",
       "phone": "(800) 991-6117 (UVVC central line)",
       "contact": "Kevin McGovern – CFO (NPI authorized official); corporate procurement, HQ Tampa",
-      "notes": "Opening reported in a news item (\"United Vein & Vascular Centers Brings Specialized Vein Care to Vero Beach's Medical District\"). Chain already logged.",
-      "chain": "United Vein & Vascular Centers (Amulet Capital Partners) – chain already logged",
+      "notes": "Opening reported in a news item (\"United Vein & Vascular Centers Brings Specialized Vein Care to Vero Beach's Medical District\"). Chain already logged. Location page confirmed (3755 7th Ter, Suite 202; opened 10/26/2026 per PR Newswire, led by Dr. James Estes).",
+      "chain": "United Vein & Vascular Centers",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1114353026)",
         "webull.com/news/15815303566602240"
       ],
-      "website": "Not confirmed (practice site not reachable from this environment)",
+      "website": "unitedveincenters.com/find-a-clinic/florida/vero-beach",
       "status": "Not contacted",
       "email": "Not public – call the office"
     }
