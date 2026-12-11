@@ -6,14 +6,17 @@ Owned by the **PA state chat**. Only that chat edits this folder (helpers write 
 
 | Area | Folder | Status | Notes |
 |---|---|---|---|
-| Philadelphia & suburbs | `philadelphia` | Done | 31 (A 12, B 11, C 8). Philadelphia + Bucks, Montgomery, Delaware, Chester. 2026-12-11 |
-| Pittsburgh | `pittsburgh` | Done | 29 (A 11, B 13, C 5). Allegheny + Butler, Washington, Westmoreland, Beaver. Independent vascular is thin: most A are small vein offices. 2026-12-11 |
+| Philadelphia & suburbs | `philadelphia` | Done | 33 (A 13, B 12, C 8), verified 2026-12-11 (CMS POS, DOH surveys, 2024 Medicare billing, NPI). Philadelphia + Bucks, Montgomery, Delaware, Chester. 2026-12-11 |
+| Pittsburgh | `pittsburgh` | Done | 27 (A 9, B 13, C 5), verified 2026-12-11 (DOH surveys, CMS billing/POS, NPI). Allegheny + Butler, Washington, Westmoreland, Beaver. Independent vascular is thin: most A are small vein offices. 2026-12-11 |
 | Lehigh Valley | `lehigh-valley` | Done | 26 (A 9, B 11, C 6). Lehigh + Northampton, plus a few Monroe/Carbon sites (area thin). Tier A weak: LVHN/Jefferson and St. Luke's dominate vascular care. 2026-12-11 |
+| Harrisburg/Lancaster/York | `harrisburg-lancaster-york` | Searching | Approved 2026-12-11 |
+| Scranton/Wilkes-Barre | `scranton-wilkes-barre` | Searching | Approved 2026-12-11 |
+| Erie | `erie` | Not started | Approved 2026-12-11 |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search PA <folder>`.
 
-All three PA areas done (2026-12-11). Next: verification calls, or new areas (e.g. Harrisburg/Lancaster/York, Scranton/Wilkes-Barre, Erie) if the main chat wants them.
+Original three areas done (2026-12-11); verification passes running. Next: Harrisburg/Lancaster/York, then Scranton/Wilkes-Barre, then Erie (approved 2026-12-11).
 
 ## Where to look
 PA DOH ambulatory surgical facility list, NPI registry, CMS ASC list.
@@ -32,6 +35,10 @@ PA DOH ambulatory surgical facility list, NPI registry, CMS ASC list.
 
 Doubtful: Philadelphia Surgi Center (STATUS UNCERTAIN: MapQuest closed, still on CMS list); Grant Surgicenter (one listing says closed); stale NPI records for Artery and Vein Institute, Center for Advanced Vein Therapy, Vincera, Turks Head; Cardiology Consultants of Philadelphia left out pending ownership check ("Penn Medicine CCP" NPI); Pennsylvania Phlebology Group (Exton) left out, Oak Brook IL mailing address suggests a chain.
 
+**Philadelphia verification (2026-12-11):** CMS Provider of Services ASC file (data.cms.gov) and AAAHC used; IAC citations removed (rule 0). Removed: Endoscopic Associates (Medicare ASC ended 2012), Grant Surgicenter (ended 2025-08-01), Azura Langhorne (ended 2022) and Elkins Park (ended 2025-01-31). Added tier B: Abington Surgical Center (Willow Grove, AAAHC lists Vascular), Advanced Surgical Ambulatory Partners of Havertown (certified 2026-05, AAAHC lists IR; shares CEO Amanda Ricca with Fort Washington Surgery Center). Corrected: Metro Vascular (nephrology group's ASC lost certification 2021; certified ASC there is now "Metro Vascular Care", K&H Medical Phil PLLC, possibly USA Clinics: verify); McGuckin's Market St ASC lost Medicare certification 2023-01-07 (ask if it still runs as an office lab); Atlas ASC not yet Medicare-certified. Philadelphia Surgi Center is probably open (still certified, AAAHC).  PA DOH licensure still unchecked (locator not found; www.pa.gov and imagery.pasda.psu.edu blocked).
+
+**Philadelphia rule-0 cleanup (2026-12-11):** all AAAHC/QuadA citations and AAAHC-only facts removed; replaced with CMS POS, PA DOH Surveys Posted (latest survey month on every licensed ASC) and 2024 Medicare billing. Confirmed: BMMSA does peripheral work (ASC billed 37227/37229); Mid-Atlantic Vein & Vascular does office atherectomy and venous stents (strong A); Artery and Vein Institute and Kowalski active; Philadelphia Surgi Center, Vincera, Turks Head open. Added A (verify): Wolf Vascular Institute (Bala Cynwyd; office atherectomy/stent; FL/NY phones, linked to Metro Vascular Care) and The IR Center – Chesterbrook (DOH-licensed ASC only; no NPI/phone; could be system-owned). Dropped by state chat: Cardiology & Endovascular Interventional Associates (only echo billing). Still unconfirmed: Center for Advanced Vein Therapy; Precision Vein Care's Lansdale office (physician bills from Allentown); AMS peripheral work.
+
 ### Pittsburgh: top leads
 1. Greater Pittsburgh Vascular Associates / Jefferson Cardiology Association (Jefferson Hills; Dr. Gennady Geskin, President/owner): office-based peripheral cath lab plus Greater Pittsburgh Surgery ASC and US Cardio Washington ASC, ~7 sites. Strongest lead.
 2. TMA Vascular Access Center (Bridgeville; Dr. Pradip Teredesai): independent nephrology group's AAAHC-accredited, Medicare-certified dialysis-access ASC.
@@ -40,6 +47,8 @@ Doubtful: Philadelphia Surgi Center (STATUS UNCERTAIN: MapQuest closed, still on
 5. Wallace Vascular / Integrated Vascular & IR Associates (Cranberry): shares 51 Dutilh Rd Ste 100 with Vascular Access Centers and GPS Cranberry ASC; check ownership before pitching.
 
 Doubtful: Happel Laser & Vein (STATUS UNCERTAIN: physician reportedly died 2020, NPI active); Vein Institute's Robinson site listed closed; Vista Veins and Vein Wellness Clinic NPI-only; Dr. Drnovsek (Vein Specialists of Pittsburgh) may now be AHN-employed; Pittsburgh Cardiac & Vascular, peripheral work unconfirmed; Tri-State Surgery Center may be tied to Washington Health System/WVU Medicine; Gamma, Southwestern ASC, Pittsburgh Orthopaedic Surgical Suites ownership unknown; Benbrook open/closed conflict (still AAAHC-accredited). Sources: AAAHC search worked for this area; the IAC and QuadA locators were blocked by the permission system and not checked.
+
+**Pittsburgh verification (2026-12-11):** PA DOH monthly "Surveys Posted" lists (apps.health.pa.gov/surveyspostedDAAC/DAAC-SurveysPosted_YYYYMM.aspx, Jan 2024–Nov 2026) used as licence evidence: every listed ASC was surveyed (not a formal licence lookup). data.cms.gov 2024 Medicare billing by provider/service confirmed in-office work. **QuadA, AAAHC and IAC dropped under rule 0** (QuadA terms ban commercial use and automated access; AAAHC allows personal non-commercial use only); AAAHC-only details removed, rows marked "[AAAHC detail removed]". Removed: Happel Laser & Vein (very likely closed: physician reported dead 2020, NPI stale). Merged: Vein Wellness Clinic into TMA row (TMA nephrologist). Moved to C: Digestive Health & Endoscopy Center (UPMC; now in UPMC row with UPMC South, West Mifflin, St. Margaret Harmar, Children's North, REI). Added B: Surgery Center at Cranberry (SCAC LLC; possibly eye-only). Confirmed: Vein Institute of Pittsburgh busy (301 in-office ablations 2024); Greater Pittsburgh Vascular does in-office ablation and ASC PAD work, second licensed ASC "Greater Pittsburgh Surgery Washington"; Benbrook open. Dr. Drnovsek (Oakmont) STATUS UNCERTAIN (NPI now Las Vegas). Laurel Surgical Center (Greensburg) is Independence Health, not independent.
 
 ### Lehigh Valley: top leads
 1. Progressive Physician Associates (Bethlehem; NPI 1881646859; (610) 868-1100): private IR/vascular surgery group, 100+ providers; staffs St. Luke's Vascular Center sites, so ask whether they run their own office lab.
@@ -86,3 +95,9 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
   - Possible: **Genesis Vascular** (parent in West Berlin, NJ, unknown), kept tier A, verify.
 
 **All PA areas done.** Summary for the board: Philadelphia 31 (A12 B11 C8), Pittsburgh 29 (A11 B13 C5), Lehigh Valley 26 (A9 B11 C6) = 86 facilities (McGuckin site rows folded into the Philadelphia row). Cross-area chains in PA: Vascular Access Centers/McGuckin (3 areas), Azura (Philadelphia, Pittsburgh, Lehigh Valley), USA Clinics (Philadelphia, Pittsburgh). PA licensure (DOH) not checked in any area; IAC/QuadA locators not queryable automatically.
+
+**Philadelphia verification (2026-12-11)**
+- **USA Clinics Group**: add Broad Street Professional Medical Services (AAAHC office-based surgery, IR + Vascular, Philadelphia); possibly K&H Medical Phil PLLC "Metro Vascular Care", 235 N Broad St (kept tier A with "USA Clinics Group? (verify)").
+- **Foundation Surgery Affiliates**: Huntingdon Valley ASC is registered (NPI, AAAHC) as "Foundation Surgery Affiliates of Huntingdon Valley, LP", which conflicts with Becker's naming SCA Health as parent. Verify which owns it.
+- Possible small group: Advanced Surgical Ambulatory Partners (Havertown) and Fort Washington Surgery Center share a CEO.
+- Azura PA sites now: 2 Philadelphia ASCs only (Langhorne and Elkins Park terminated).
