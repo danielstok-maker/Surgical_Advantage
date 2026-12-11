@@ -3,6 +3,9 @@
 Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
+- **Independent multi-site physician groups across states** (PA question on Dr. McGuckin's Vascular Access Centers, ~21 sites): treated like American Endovascular. **Tier A, listed once in the HQ area** (PA: Philadelphia); sites in other areas or states are noted in that row and in `chains.md`, not listed again (NJ's Eatontown/Trenton/West Orange rows and PA's Cranberry row become notes). If a PE or corporate owner turns up, it moves to tier C.
+- Directory sites that render with JavaScript (QuadA, AAAHC, Care Compare) can be read with the pre-installed Playwright Chromium; Care Compare's ASC data is also on data.cms.gov. Joint Commission refuses automated requests (403). Added apps.health.pa.gov (PA licensure) to the environment.
+- Merged PA Philadelphia & suburbs: 31 (A 12, B 11, C 8). PA licensure not yet checked. Azura now in 4 areas across 3 states.
 - Merged NJ Central Jersey: 32 prospects (A 10, B 13, C 9), checked against NPI and the CMS Provider of Services file. Hospital JV ASCs (RWJBarnabas, Virtua, Hackensack Meridian, Atlantic, Hunterdon) are tier C, grouped one row per system. CVR and USPI now span two states.
 - Added ASC/OBL listing sources (user's ask): QuadA, AAAHC, Joint Commission, IAC, Medicare Care Compare, and NJ/PA/CT licensing sites, allowed in the `Surgical_Advantage` environment and listed in `playbook/research-rules.md`.
 - **Continuous mode (user's ask).** Every state chat works through all its areas without stopping: finish an area, commit and push, tell the main chat, start the next. The main chat merges each area as it lands. State chats run on one branch each: `claude/state-<st>` (lowercase).
