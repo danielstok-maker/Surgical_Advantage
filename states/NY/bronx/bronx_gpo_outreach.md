@@ -74,6 +74,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 3485 E Tremont Ave, Suite 1C, Bronx, NY 10465 (second NPI: 2 Bennett Ave, Mezzanine, New York, NY 10033 – Washington Heights)
 - **Phone:** (917) 388-3214 (NPI, Bronx); (917) 388-3204 (NPI, Manhattan)
+- **Website:** None found
 - **Contact:** Dr. Nelson F. Chavarria, MD – Owner (NPI), interventional cardiologist (also on staff at NYC H+H Jacobi)
 - **Email:** Not public – call the office
 - **Specialties:** Interventional cardiology, vascular medicine, veins
@@ -87,6 +88,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 2825 3rd Ave, Suite 201, Bronx, NY 10455 (also 2510 Westchester Ave, Ste 104, Bronx, NY 10461; 91-73 111th St, Richmond Hill/Jamaica, NY 11418 per Sharecare)
 - **Phone:** (718) 887-7171 (NPI)
+- **Website:** None found
 - **Contact:** Dr. Srinivas Kesanakurthy, MD – President (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Interventional cardiology, vascular
@@ -100,6 +102,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 571 E 138th St, Bronx, NY 10454
 - **Phone:** (929) 800-5539 (NPI)
+- **Website:** None found
 - **Contact:** Dr. Tawseef Dar, MD – Owner (NPI authorized official); primary taxonomy Interventional Cardiology
 - **Email:** Not public – call the office
 - **Specialties:** Interventional cardiology
@@ -113,6 +116,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1262 Boston Rd, Bronx, NY 10456
 - **Phone:** (917) 991-7563 (NPI)
+- **Website:** None found
 - **Contact:** Dr. Dayana Eslava, MD – President (NPI authorized official); primary taxonomy Interventional Cardiology
 - **Email:** Not public – call the office
 - **Specialties:** Interventional cardiology
@@ -140,6 +144,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** B – Independent ASC
 - **Address:** 3170 Webster Ave, Suite A, Bronx, NY 10467
 - **Phone:** (718) 708-5777 (NPI / NYS); CMS POS shows (781) 820-3788 (likely management-company line)
+- **Website:** None found
 - **Contact:** Anthony DeGradi – Managing Partner (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Multi-specialty same-day surgery
@@ -168,6 +173,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** B – Independent ASC
 - **Address:** 951 Brook Ave, Bronx, NY 10451
 - **Phone:** (914) 629-0989 (NPI / CMS)
+- **Website:** None found
 - **Contact:** Dr. Louis Rose, MD – Medical Director (NPI authorized official); Dr. Paul H. Tallaj, MD – lab director (NYS Wadsworth)
 - **Email:** Not public – call the office
 - **Specialties:** Multi-specialty
@@ -181,6 +187,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** B – Independent ASC
 - **Address:** 550 E 180th St, Bronx, NY 10457
 - **Phone:** (718) 253-0000 (CMS POS / directories); alt. (718) 382-7900 (NPI)
+- **Website:** None found
 - **Contact:** Dr. Mark Gladstein, MD – Owner (NPI authorized official) and lab director (NYS Wadsworth)
 - **Email:** Not public – call the office
 - **Specialties:** Surgery (one directory says bariatric – unconfirmed)
@@ -194,6 +201,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** B – Independent ASC
 - **Address:** 930 E Tremont Ave, Bronx, NY 10460
 - **Phone:** (718) 620-6068 (CMS POS); alt. (718) 764-1633 (NPI); (718) 860-1111 (WebMD)
+- **Website:** http://etm.uthcm.com/Services.aspx?MenuID=4&svID=2040
 - **Contact:** Hisham Ahmed – Director of Administration (NPI authorized official, 2008 – verify current)
 - **Email:** Not public – call the office
 - **Specialties:** Multi-specialty
@@ -207,6 +215,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** B – Independent ASC
 - **Address:** 1101 Pelham Pkwy N, Bronx, NY 10469
 - **Phone:** (718) 515-3500 (NPI / CMS); alt. (718) 519-1000 (New York Eye Surgery Center listings)
+- **Website:** https://nyeye.com/
 - **Contact:** Erin Duffy – Administrator (NPI, 2013 – verify current); Dr. Jerome H. Levy, MD – director (NYS record)
 - **Email:** Not public – call the office
 - **Specialties:** Cataract, glaucoma, refractive, retina
@@ -220,11 +229,12 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** B – Independent ASC
 - **Address:** 3130 Grand Concourse, Suite B5, Bronx, NY 10458
 - **Phone:** (917) 693-5738 (NPI / CMS); alt. (718) 502-3937 (NYS record)
+- **Website:** https://www.fromereye.com/
 - **Contact:** Dr. Mark D. Fromer, MD – Medical Director (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Ophthalmology
-- **Notes:** Physician-owned eye ASC. 'Eye Surgery Centers of New York' (plural) suggests other sites: check other areas.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1306249453, dba Eye Surgery Centers of New York); data.cms.gov POS iQIES Q3 2026 file (CCN 33C0001153, 3 ORs); data.cms.gov ASC Quality Measures – Facility (4jcv-atw7); opengovny.com/health-facility/9793 (snippet: opened 2015-04-07); wadsworth.org/node/560081
+- **Notes:** Physician-owned eye ASC. 'Eye Surgery Centers of New York' (plural) suggests other sites: check other areas. WEBSITE CHECK 2026-12-11: fromereye.com says Fromer Eye Centers permanently ceased operations (patient care ended 2025-09-19) after Dr. Mark Fromer's death; this ASC was the practice's surgery center, so treat as closed (verify with NYS DOH). Do not pitch.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1306249453, dba Eye Surgery Centers of New York); data.cms.gov POS iQIES Q3 2026 file (CCN 33C0001153, 3 ORs); data.cms.gov ASC Quality Measures – Facility (4jcv-atw7); opengovny.com/health-facility/9793 (snippet: opened 2015-04-07); wadsworth.org/node/560081; fromereye.com (closure notice, search results 2026-12-11)
 
 ---
 
@@ -233,6 +243,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** B – Independent ASC
 - **Address:** 5500 Broadway, Suite A, Bronx, NY 10463
 - **Phone:** (718) 548-7900 (NPI / CMS)
+- **Website:** https://www.aec-gi.com/
 - **Contact:** Steven Housberg – CEO (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Gastroenterology / endoscopy
@@ -246,6 +257,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** B – Independent ASC
 - **Address:** 1200 Waters Pl, Suite M-117, Bronx, NY 10461
 - **Phone:** (718) 863-0575 (NPI / CMS)
+- **Website:** https://nygicenter.com/
 - **Contact:** Dr. James C. DiLorenzo, MD – Director (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Gastroenterology / endoscopy
@@ -259,6 +271,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** B – Independent ASC
 - **Address:** 1000 Pelham Pkwy S, Bronx, NY 10461
 - **Phone:** (201) 693-2233 (NPI); authorized official line (917) 414-7333
+- **Website:** None found
 - **Contact:** Soloman Rutenberg – Manager and Member (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Unknown
@@ -272,6 +285,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 51 W Burnside Ave, Bronx, NY 10453 (CMS lists 10457)
 - **Phone:** (917) 791-6004 (NPI / Becker's); CMS POS shows (215) 589-9024 (manager line)
+- **Website:** https://midbronxendo.com/
 - **Contact:** Celine Vasquez – Administrator (NPI authorized official); Dr. Prospere Remy, MD – Medical Director (Becker's)
 - **Email:** Not public – call the office
 - **Specialties:** Gastroenterology
