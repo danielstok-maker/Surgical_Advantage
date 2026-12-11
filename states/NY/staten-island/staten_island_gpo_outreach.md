@@ -1,4 +1,4 @@
-# Staten Island, NY GPO outreach: 20 prospects
+# Staten Island, NY GPO outreach: 19 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -8,32 +8,31 @@ Priority tiers: **A** = independent vascular/IR/OBL (best fit) · **B** = indepe
 
 Searched on 2026-12-11.
 
-Small area: 20 facilities (A 5, B 10, C 5); not padded. CMS lists only 3 Medicare-certified ASCs on Staten Island (Empire CSS 33C0001230, Richmond Pain Management ASC 33C0001165, Staten Island Endoscopy Center 33C0001228). Richmond Pain Management ASC (Richmond ASC LLC, 1360 Hylan Blvd, Dr. Kenneth Chapman; NPI 1730540600) and Dr. Chapman's related office-surgery entities were removed under the coordinator's 2026-12-11 rule leaving out pain-only practices; the rest are QuadA/AAAHC office-based suites. Tier-A independents are few: most SI vascular surgeons and interventional cardiologists are employed by Northwell (SIUH, 475/501 Seaview Ave), Richmond University Medical Center (RUMC, 355 Bard Ave / 1161 Victory Blvd / 2066 Richmond Ave), Mount Sinai Doctors SI (1441 South Ave, 11 Ralph Pl) or NYU Langone (65 Cromwell Ave, 5091 Amboy Rd). Those were left out as hospital/system physician practices. Not listed because they are already on another NY list: Zarcone Vein & Aesthetics / John Zarcone MD PC / Island Cardiovascular Surgery PC (3556 Richmond Ave, 10312, (718) 227-8346; NPIs 1376789073, 1982262440), listed under Long Island; Laser & Varicose Vein Treatment Center (Dr. Inam Haq; SI office 500 Seaview Ave Ste 240, 10305, (718) 667-1777, NPI 1558450312), listed under Brooklyn. Triborough GI (GI group in Brooklyn, SI and Bronx) is behind Staten Island Endoscopy Center; its Bronx office suite was noted, not listed, in the Bronx list. Left out: Northwell Health Physician Partners vascular and cardiology (501 Seaview Ste 302; 2384 Victory Blvd, Dr. Christopher Varughese); RUMC Ambulatory Center & GI/Endoscopy Suites and Vascular Institute; Mount Sinai Doctors Staten Island Gastroenterology (1441 South Ave, QuadA); NYU Langone Surgery Associates (65 Cromwell Ave); AdvantageCare Physicians (Optum) Clove Rd; office-based plastic, OB/GYN, urology, pain and oral-surgery suites from QuadA (e.g., George P. Smith MD Plastic Surgery / Richmond Surgical Center Corp, 2066 Richmond Ave; Staten Island Special Surgery PC / MJA Medical, 1112 South Ave; Landmark Surgical; Keith S. Berman MD; Staten Island Urological Associates; Pain Management of Richmond County, 3225 Victory Blvd; Trinity Pain Management, 3930 Richmond Ave). No Center for Vein Restoration site found on SI. Practice websites (empirecss.com, statenislandgsc.com, richmondasc.com, azuravascularcare.com) are blocked in this environment, so leadership details come from NPI, CMS, AAAHC, QuadA and search results.
+Small area: 20 facilities (A 5, B 10, C 5); not padded. CMS lists only 3 Medicare-certified ASCs on Staten Island (Empire CSS 33C0001230, Richmond Pain Management ASC 33C0001165, Staten Island Endoscopy Center 33C0001228). Richmond Pain Management ASC (Richmond ASC LLC, 1360 Hylan Blvd, Dr. Kenneth Chapman; NPI 1730540600) and Dr. Chapman's related office-surgery entities were removed under the coordinator's 2026-12-11 rule leaving out pain-only practices; the rest are QuadA/AAAHC office-based suites. Tier-A independents are few: most SI vascular surgeons and interventional cardiologists are employed by Northwell (SIUH, 475/501 Seaview Ave), Richmond University Medical Center (RUMC, 355 Bard Ave / 1161 Victory Blvd / 2066 Richmond Ave), Mount Sinai Doctors SI (1441 South Ave, 11 Ralph Pl) or NYU Langone (65 Cromwell Ave, 5091 Amboy Rd). Those were left out as hospital/system physician practices. Not listed because they are already on another NY list: Zarcone Vein & Aesthetics / John Zarcone MD PC / Island Cardiovascular Surgery PC (3556 Richmond Ave, 10312, (718) 227-8346; NPIs 1376789073, 1982262440), listed under Long Island; Laser & Varicose Vein Treatment Center (Dr. Inam Haq; SI office 500 Seaview Ave Ste 240, 10305, (718) 667-1777, NPI 1558450312), listed under Brooklyn. Triborough GI (GI group in Brooklyn, SI and Bronx) is behind Staten Island Endoscopy Center; its Bronx office suite was noted, not listed, in the Bronx list. Left out: Northwell Health Physician Partners vascular and cardiology (501 Seaview Ste 302; 2384 Victory Blvd, Dr. Christopher Varughese); RUMC Ambulatory Center & GI/Endoscopy Suites and Vascular Institute; Mount Sinai Doctors Staten Island Gastroenterology (1441 South Ave, QuadA); NYU Langone Surgery Associates (65 Cromwell Ave); AdvantageCare Physicians (Optum) Clove Rd; office-based plastic, OB/GYN, urology, pain and oral-surgery suites from QuadA (e.g., George P. Smith MD Plastic Surgery / Richmond Surgical Center Corp, 2066 Richmond Ave; Staten Island Special Surgery PC / MJA Medical, 1112 South Ave; Landmark Surgical; Keith S. Berman MD; Staten Island Urological Associates; Pain Management of Richmond County, 3225 Victory Blvd; Trinity Pain Management, 3930 Richmond Ave). No Center for Vein Restoration site found on SI. Practice websites (empirecss.com, statenislandgsc.com, richmondasc.com, azuravascularcare.com) are blocked in this environment, so leadership details come from NPI, CMS, AAAHC, QuadA and search results. Vein Specialist Centers (physician-owned NJ/NY vein group, Dr. Simon Smith) has a Staten Island site at 2627 Hylan Blvd, Suite A4 (address from a directory listing only – verify); the group is listed once, under NJ North Jersey (HQ rule), so it is not repeated here.
 
 ## Prospect list
 
 | # | Tier | Facility | Type | Address | Phone | Key contact |
 |---|---|---|---|---|---|---|
 | 1 | A | NY Cardiac & Vascular PLLC (QuadA name: Cardiovascular and Vein Center of NY) | Cardiology / vascular practice with QuadA-accredited office procedure suite (OBL) | 1112 South Ave, Suite B, Staten Island, NY 10314 | (718) 761-8800 | Dr. Mohammad Zgheib, MD – Interventional Cardiologist, NPI authorized official; Dr. Michael Manolios, MD – Interventional Cardiologist (same address) |
-| 2 | A | Vein Specialist Centers – Staten Island | Vein clinic (part of a physician-owned NJ/NY vein group) | 2627 Hylan Blvd, Suite A4, Staten Island, NY 10306 (address from a directory listing only – verify) | Not confirmed. QuadA lists 'New York Medical Practice P.C.' at 2627 Hylan Blvd, (917) 406-3069; its link to this clinic is unconfirmed. | Dr. Simon Smith, DO – Cardiologist / vein specialist (named as clinic lead). Group physicians also listed: Dr. Faisal Siddiqi, Dr. Claudia Rios, Dr. Ankur Aggarwal |
-| 3 | A | Christos D. Dossa, MD (vascular surgery office) | Vascular & endovascular surgeon office – office-procedure capability unconfirmed | 1101 Victory Blvd, Staten Island, NY 10301 (NPI); alt. 2460 Hylan Blvd, Staten Island, NY 10306 (other directories) | (718) 667-7927 | Dr. Christos D. Dossa, MD, FACS – Vascular & Endovascular Surgeon |
-| 4 | A | BG Medical and Diagnostic PC | Cardiology / diagnostic practice – STATUS of office procedures unconfirmed | 2071 Clove Rd, Staten Island, NY 10304 | (718) 442-5550 | Dr. Billy Geris – President (NPI authorized official) |
-| 5 | A | Staten Island Vein Treatment & Practice PLLC | Vein practice – STATUS UNCERTAIN | 449 Medina St, Unit 1D, Staten Island, NY 10306 | (718) 667-5339 (NPI) | Stuart Pomper – named as authorized official ('Medical Doctor') in the NPI record; unverified |
-| 6 | B | Empire Center for Special Surgery (Empire CSS, LLC) | Multi-specialty ASC (Medicare-certified 2025, AAAHC deemed status) | 4855 Hylan Blvd, Staten Island, NY 10312 | (718) 804-5422 (NPI/AAAHC); alt. (718) 682-8180 (CMS) | Dr. Jason D. Kofinas – Board Chair (NPI authorized official); Afsana Islam – listed contact on SI Chamber page (role not stated) |
-| 7 | B | Staten Island Endoscopy Center (Staten Island GSC LLC) | GI / endoscopy ASC (Medicare-certified 2025, QuadA) | 2043 Richmond Ave, 1st Fl, Staten Island, NY 10314 | (718) 975-7574 (CMS/NPI); Triborough GI office at same address (718) 987-1700 | Dr. Alexander Brun, MD – Gastroenterologist, Vice President (NPI authorized official) |
-| 8 | B | Sampat Gastrohealth – SAV Endoscopy PC / Tristar Endoscopy | Office-based endoscopy suite (QuadA Outpatient Procedural) | 4277 Richmond Ave, Staten Island, NY 10312 | (718) 227-1282 | Dr. Anu Sampat, MD – Gastroenterologist, Owner (NPI authorized official) |
-| 9 | B | Victory Endoscopy Unit PLLC (Purow & Shaps) | Office-based endoscopy suite (QuadA Outpatient Procedural) | 2281 Victory Blvd, Staten Island, NY 10314 | (718) 761-4948 (alt. practice (718) 761-9386) | Dr. Jeffrey Shaps, MD – Director (NPI authorized official); Dr. Elias Purow – President, Purow MD Shaps MD PC |
-| 10 | B | Empire Ambulatory Endoscopy Center (Empire Ambulatory Endoscopy, P.C.) | Office-based endoscopy suite (QuadA Outpatient Procedural) | 5091 Amboy Rd, Staten Island, NY 10312 | (718) 948-0221 | Dr. Sherif Farag – Owner (NPI authorized official) |
-| 11 | B | DLD Endoscopy PLLC / DLDC Endoscopy Center (with PRS Endoscopy) | Office-based endoscopy suite (QuadA Outpatient Surgical/Procedural) | 800 Manor Rd, #7, Staten Island, NY 10314 (QuadA); NPI address 5 Little Clove Rd, 10301; PRS Endoscopy also at 305 Seguine Ave, 10309 | (718) 876-9600; PRS Endoscopy (718) 605-5000 / (718) 317-8317 | Dr. Divyang Parikh – Medical Director/President, DLD Endoscopy (NPI); Dr. Kiranpreet Parmar – Director, PRS Endoscopy Associates LLC (NPI) |
-| 12 | B | Scope & Blood Ambulatory, LLC (St. Mark Health) | Ambulatory endoscopy / infusion center (NPI ASC taxonomy; not Medicare-certified) | 3710 Richmond Ave, Staten Island, NY 10312 | (718) 450-0515 | Dr. Rewais Morcus, MD – Owner (NPI authorized official) |
-| 13 | B | Victory Blvd Medical Procedures PC (Mostafavi Eye) | Office-based ophthalmic surgery suite (QuadA Outpatient Surgical) | 3860 Victory Blvd, Staten Island, NY 10314 | (718) 370-2222 | Dr. Ramin Mostafavi – Owner (NPI authorized official) |
-| 14 | B | Aesthetic Pavilion Ambulatory Surgery Center LLC | Office-based plastic surgery ASC (QuadA Outpatient Surgical) | 2777 Hylan Blvd, Staten Island, NY 10306 | (718) 987-9165 (NPI); alt. (718) 987-0300 (QuadA) | Dr. John DeCorato – President (NPI authorized official) |
-| 15 | B | Allure Plastic Surgery & ENT, PC (Advanced Surgical Arts Facility) | Office-based surgery suite (AAAHC OBS) | 1424 Richmond Ave, Staten Island, NY 10314 | (718) 477-2020 | Dr. Elliot Heller – President, Advanced Surgical Arts Facility (NPI, 2007); Maria Monteiro – Manager (Allure NPI) |
-| 16 | C | Verrazano Vascular Associates at American Access Care Physician (Azura Vascular Care) | Dialysis-access / vascular center – national network | 2025 Richmond Ave, Suite 1LL, Staten Island, NY 10314 | (718) 370-0307 (Dr. Rodino NPI); center line not found | Dr. Frank Tarantini, MD, FACS – Medical Director; Dr. William Rodino, MD, FACS – Vascular Surgeon; Azura corporate supply chain |
-| 17 | C | USA Vein Clinics – Staten Island (USA Clinics Group) | National vein / vascular OBL chain | 1975 Hylan Blvd, Suite C, Staten Island, NY 10306 | Use website scheduling / corporate line (NPI lists (847) 305-3346, Illinois corporate) | Corporate supply chain (USA Clinics Group). Local physicians listed: Dr. Chaim Fishfeld, Dr. Glenn Faust |
-| 18 | C | Metro Vein Centers – Staten Island | Vein clinic chain (IAC-accredited vascular testing) | 1200 South Ave, Suite 302, Staten Island, NY 10314 | Use website scheduling / corporate line | Corporate procurement. Local physicians: Dr. Anthony Forestine, Dr. Patrick McGovern |
-| 19 | C | Vein Treatment Clinic – Staten Island (VIP Medical Group) | Vein clinic chain | 4236 Hylan Blvd, Staten Island, NY 10312 | Use website scheduling / corporate line | Corporate procurement. Local physician: Dr. Kyle Mele, MD |
-| 20 | C | NYU Langone Cardiovascular Associates – Staten Island (Trinity Cardiovascular Services PLLC) | Health-system cardiology practice with QuadA office procedure suite | 5091 Amboy Rd, Staten Island, NY 10312 | (718) 984-2100 | Dr. Ayman Farid, MD – Medical Director (owner/AO of Trinity Cardiovascular Services PLLC per NPI); NYU Langone supply chain |
+| 2 | A | Christos D. Dossa, MD (vascular surgery office) | Vascular & endovascular surgeon office – office-procedure capability unconfirmed | 1101 Victory Blvd, Staten Island, NY 10301 (NPI); alt. 2460 Hylan Blvd, Staten Island, NY 10306 (other directories) | (718) 667-7927 | Dr. Christos D. Dossa, MD, FACS – Vascular & Endovascular Surgeon |
+| 3 | A | BG Medical and Diagnostic PC | Cardiology / diagnostic practice – STATUS of office procedures unconfirmed | 2071 Clove Rd, Staten Island, NY 10304 | (718) 442-5550 | Dr. Billy Geris – President (NPI authorized official) |
+| 4 | A | Staten Island Vein Treatment & Practice PLLC | Vein practice – STATUS UNCERTAIN | 449 Medina St, Unit 1D, Staten Island, NY 10306 | (718) 667-5339 (NPI) | Stuart Pomper – named as authorized official ('Medical Doctor') in the NPI record; unverified |
+| 5 | B | Empire Center for Special Surgery (Empire CSS, LLC) | Multi-specialty ASC (Medicare-certified 2025, AAAHC deemed status) | 4855 Hylan Blvd, Staten Island, NY 10312 | (718) 804-5422 (NPI/AAAHC); alt. (718) 682-8180 (CMS) | Dr. Jason D. Kofinas – Board Chair (NPI authorized official); Afsana Islam – listed contact on SI Chamber page (role not stated) |
+| 6 | B | Staten Island Endoscopy Center (Staten Island GSC LLC) | GI / endoscopy ASC (Medicare-certified 2025, QuadA) | 2043 Richmond Ave, 1st Fl, Staten Island, NY 10314 | (718) 975-7574 (CMS/NPI); Triborough GI office at same address (718) 987-1700 | Dr. Alexander Brun, MD – Gastroenterologist, Vice President (NPI authorized official) |
+| 7 | B | Sampat Gastrohealth – SAV Endoscopy PC / Tristar Endoscopy | Office-based endoscopy suite (QuadA Outpatient Procedural) | 4277 Richmond Ave, Staten Island, NY 10312 | (718) 227-1282 | Dr. Anu Sampat, MD – Gastroenterologist, Owner (NPI authorized official) |
+| 8 | B | Victory Endoscopy Unit PLLC (Purow & Shaps) | Office-based endoscopy suite (QuadA Outpatient Procedural) | 2281 Victory Blvd, Staten Island, NY 10314 | (718) 761-4948 (alt. practice (718) 761-9386) | Dr. Jeffrey Shaps, MD – Director (NPI authorized official); Dr. Elias Purow – President, Purow MD Shaps MD PC |
+| 9 | B | Empire Ambulatory Endoscopy Center (Empire Ambulatory Endoscopy, P.C.) | Office-based endoscopy suite (QuadA Outpatient Procedural) | 5091 Amboy Rd, Staten Island, NY 10312 | (718) 948-0221 | Dr. Sherif Farag – Owner (NPI authorized official) |
+| 10 | B | DLD Endoscopy PLLC / DLDC Endoscopy Center (with PRS Endoscopy) | Office-based endoscopy suite (QuadA Outpatient Surgical/Procedural) | 800 Manor Rd, #7, Staten Island, NY 10314 (QuadA); NPI address 5 Little Clove Rd, 10301; PRS Endoscopy also at 305 Seguine Ave, 10309 | (718) 876-9600; PRS Endoscopy (718) 605-5000 / (718) 317-8317 | Dr. Divyang Parikh – Medical Director/President, DLD Endoscopy (NPI); Dr. Kiranpreet Parmar – Director, PRS Endoscopy Associates LLC (NPI) |
+| 11 | B | Scope & Blood Ambulatory, LLC (St. Mark Health) | Ambulatory endoscopy / infusion center (NPI ASC taxonomy; not Medicare-certified) | 3710 Richmond Ave, Staten Island, NY 10312 | (718) 450-0515 | Dr. Rewais Morcus, MD – Owner (NPI authorized official) |
+| 12 | B | Victory Blvd Medical Procedures PC (Mostafavi Eye) | Office-based ophthalmic surgery suite (QuadA Outpatient Surgical) | 3860 Victory Blvd, Staten Island, NY 10314 | (718) 370-2222 | Dr. Ramin Mostafavi – Owner (NPI authorized official) |
+| 13 | B | Aesthetic Pavilion Ambulatory Surgery Center LLC | Office-based plastic surgery ASC (QuadA Outpatient Surgical) | 2777 Hylan Blvd, Staten Island, NY 10306 | (718) 987-9165 (NPI); alt. (718) 987-0300 (QuadA) | Dr. John DeCorato – President (NPI authorized official) |
+| 14 | B | Allure Plastic Surgery & ENT, PC (Advanced Surgical Arts Facility) | Office-based surgery suite (AAAHC OBS) | 1424 Richmond Ave, Staten Island, NY 10314 | (718) 477-2020 | Dr. Elliot Heller – President, Advanced Surgical Arts Facility (NPI, 2007); Maria Monteiro – Manager (Allure NPI) |
+| 15 | C | Verrazano Vascular Associates at American Access Care Physician (Azura Vascular Care) | Dialysis-access / vascular center – national network | 2025 Richmond Ave, Suite 1LL, Staten Island, NY 10314 | (718) 370-0307 (Dr. Rodino NPI); center line not found | Dr. Frank Tarantini, MD, FACS – Medical Director; Dr. William Rodino, MD, FACS – Vascular Surgeon; Azura corporate supply chain |
+| 16 | C | USA Vein Clinics – Staten Island (USA Clinics Group) | National vein / vascular OBL chain | 1975 Hylan Blvd, Suite C, Staten Island, NY 10306 | Use website scheduling / corporate line (NPI lists (847) 305-3346, Illinois corporate) | Corporate supply chain (USA Clinics Group). Local physicians listed: Dr. Chaim Fishfeld, Dr. Glenn Faust |
+| 17 | C | Metro Vein Centers – Staten Island | Vein clinic chain (IAC-accredited vascular testing) | 1200 South Ave, Suite 302, Staten Island, NY 10314 | Use website scheduling / corporate line | Corporate procurement. Local physicians: Dr. Anthony Forestine, Dr. Patrick McGovern |
+| 18 | C | Vein Treatment Clinic – Staten Island (VIP Medical Group) | Vein clinic chain | 4236 Hylan Blvd, Staten Island, NY 10312 | Use website scheduling / corporate line | Corporate procurement. Local physician: Dr. Kyle Mele, MD |
+| 19 | C | NYU Langone Cardiovascular Associates – Staten Island (Trinity Cardiovascular Services PLLC) | Health-system cardiology practice with QuadA office procedure suite | 5091 Amboy Rd, Staten Island, NY 10312 | (718) 984-2100 | Dr. Ayman Farid, MD – Medical Director (owner/AO of Trinity Cardiovascular Services PLLC per NPI); NYU Langone supply chain |
 
 ## Facility details
 
@@ -51,22 +50,7 @@ Small area: 20 facilities (A 5, B 10, C 5); not padded. CMS lists only 3 Medicar
 
 ---
 
-### 2. Vein Specialist Centers – Staten Island
-
-- **Tier:** A – Independent vascular / IR / OBL (best fit)
-- **Address:** 2627 Hylan Blvd, Suite A4, Staten Island, NY 10306 (address from a directory listing only – verify)
-- **Phone:** Not confirmed. QuadA lists 'New York Medical Practice P.C.' at 2627 Hylan Blvd, (917) 406-3069; its link to this clinic is unconfirmed.
-- **Website:** veinspecialistcenters.com (per Gust profile; not checked)
-- **Contact:** Dr. Simon Smith, DO – Cardiologist / vein specialist (named as clinic lead). Group physicians also listed: Dr. Faisal Siddiqi, Dr. Claudia Rios, Dr. Ankur Aggarwal
-- **Email:** Not public – use the website contact form or call
-- **Specialties:** Varicose and spider vein treatment (ablation, sclerotherapy)
-- **Chain:** Vein Specialist Centers (independent multi-site group – verify)
-- **Notes:** The group calls itself physician-owned and physician-led, with clinics in NJ (Princeton, Paramus, Wayne) and NY (Great Neck, Syosset, Manhattan 115 E 57th St per Dr. Smith's NPI, Staten Island). Its HQ is unclear and it is not on any other area list yet. **State chat: decide its home area** (NJ North or Manhattan may fit better). The same phone, (917) 406-3069, is on QuadA records for 'Manhattan Medical Practice' (1432 Hylan Blvd), which may be part of the same group. Verify ownership and the SI address.
-- **Sources:** poyst.com/business/vein-specialist-centers-staten-island; jobs.aapc.com/company/20192/vein-specialist-centers/; zocdoc.com/doctor/simon-smith-do-316614; npiregistry.cms.hhs.gov (NPI 1740532613, Simon Smith DO); quada.org facility directory (New York Medical Practice P.C., 2627 Hylan Blvd)
-
----
-
-### 3. Christos D. Dossa, MD (vascular surgery office)
+### 2. Christos D. Dossa, MD (vascular surgery office)
 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1101 Victory Blvd, Staten Island, NY 10301 (NPI); alt. 2460 Hylan Blvd, Staten Island, NY 10306 (other directories)
@@ -80,7 +64,7 @@ Small area: 20 facilities (A 5, B 10, C 5); not padded. CMS lists only 3 Medicar
 
 ---
 
-### 4. BG Medical and Diagnostic PC
+### 3. BG Medical and Diagnostic PC
 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 2071 Clove Rd, Staten Island, NY 10304
@@ -94,7 +78,7 @@ Small area: 20 facilities (A 5, B 10, C 5); not padded. CMS lists only 3 Medicar
 
 ---
 
-### 5. Staten Island Vein Treatment & Practice PLLC
+### 4. Staten Island Vein Treatment & Practice PLLC
 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 449 Medina St, Unit 1D, Staten Island, NY 10306
@@ -108,7 +92,7 @@ Small area: 20 facilities (A 5, B 10, C 5); not padded. CMS lists only 3 Medicar
 
 ---
 
-### 6. Empire Center for Special Surgery (Empire CSS, LLC)
+### 5. Empire Center for Special Surgery (Empire CSS, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 4855 Hylan Blvd, Staten Island, NY 10312
@@ -122,7 +106,7 @@ Small area: 20 facilities (A 5, B 10, C 5); not padded. CMS lists only 3 Medicar
 
 ---
 
-### 7. Staten Island Endoscopy Center (Staten Island GSC LLC)
+### 6. Staten Island Endoscopy Center (Staten Island GSC LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 2043 Richmond Ave, 1st Fl, Staten Island, NY 10314
@@ -137,7 +121,7 @@ Small area: 20 facilities (A 5, B 10, C 5); not padded. CMS lists only 3 Medicar
 
 ---
 
-### 8. Sampat Gastrohealth – SAV Endoscopy PC / Tristar Endoscopy
+### 7. Sampat Gastrohealth – SAV Endoscopy PC / Tristar Endoscopy
 
 - **Tier:** B – Independent ASC
 - **Address:** 4277 Richmond Ave, Staten Island, NY 10312
@@ -151,7 +135,7 @@ Small area: 20 facilities (A 5, B 10, C 5); not padded. CMS lists only 3 Medicar
 
 ---
 
-### 9. Victory Endoscopy Unit PLLC (Purow & Shaps)
+### 8. Victory Endoscopy Unit PLLC (Purow & Shaps)
 
 - **Tier:** B – Independent ASC
 - **Address:** 2281 Victory Blvd, Staten Island, NY 10314
@@ -165,7 +149,7 @@ Small area: 20 facilities (A 5, B 10, C 5); not padded. CMS lists only 3 Medicar
 
 ---
 
-### 10. Empire Ambulatory Endoscopy Center (Empire Ambulatory Endoscopy, P.C.)
+### 9. Empire Ambulatory Endoscopy Center (Empire Ambulatory Endoscopy, P.C.)
 
 - **Tier:** B – Independent ASC
 - **Address:** 5091 Amboy Rd, Staten Island, NY 10312
@@ -179,7 +163,7 @@ Small area: 20 facilities (A 5, B 10, C 5); not padded. CMS lists only 3 Medicar
 
 ---
 
-### 11. DLD Endoscopy PLLC / DLDC Endoscopy Center (with PRS Endoscopy)
+### 10. DLD Endoscopy PLLC / DLDC Endoscopy Center (with PRS Endoscopy)
 
 - **Tier:** B – Independent ASC
 - **Address:** 800 Manor Rd, #7, Staten Island, NY 10314 (QuadA); NPI address 5 Little Clove Rd, 10301; PRS Endoscopy also at 305 Seguine Ave, 10309
@@ -193,7 +177,7 @@ Small area: 20 facilities (A 5, B 10, C 5); not padded. CMS lists only 3 Medicar
 
 ---
 
-### 12. Scope & Blood Ambulatory, LLC (St. Mark Health)
+### 11. Scope & Blood Ambulatory, LLC (St. Mark Health)
 
 - **Tier:** B – Independent ASC
 - **Address:** 3710 Richmond Ave, Staten Island, NY 10312
@@ -207,7 +191,7 @@ Small area: 20 facilities (A 5, B 10, C 5); not padded. CMS lists only 3 Medicar
 
 ---
 
-### 13. Victory Blvd Medical Procedures PC (Mostafavi Eye)
+### 12. Victory Blvd Medical Procedures PC (Mostafavi Eye)
 
 - **Tier:** B – Independent ASC
 - **Address:** 3860 Victory Blvd, Staten Island, NY 10314
@@ -221,7 +205,7 @@ Small area: 20 facilities (A 5, B 10, C 5); not padded. CMS lists only 3 Medicar
 
 ---
 
-### 14. Aesthetic Pavilion Ambulatory Surgery Center LLC
+### 13. Aesthetic Pavilion Ambulatory Surgery Center LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 2777 Hylan Blvd, Staten Island, NY 10306
@@ -235,7 +219,7 @@ Small area: 20 facilities (A 5, B 10, C 5); not padded. CMS lists only 3 Medicar
 
 ---
 
-### 15. Allure Plastic Surgery & ENT, PC (Advanced Surgical Arts Facility)
+### 14. Allure Plastic Surgery & ENT, PC (Advanced Surgical Arts Facility)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1424 Richmond Ave, Staten Island, NY 10314
@@ -249,7 +233,7 @@ Small area: 20 facilities (A 5, B 10, C 5); not padded. CMS lists only 3 Medicar
 
 ---
 
-### 16. Verrazano Vascular Associates at American Access Care Physician (Azura Vascular Care)
+### 15. Verrazano Vascular Associates at American Access Care Physician (Azura Vascular Care)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2025 Richmond Ave, Suite 1LL, Staten Island, NY 10314
@@ -264,7 +248,7 @@ Small area: 20 facilities (A 5, B 10, C 5); not padded. CMS lists only 3 Medicar
 
 ---
 
-### 17. USA Vein Clinics – Staten Island (USA Clinics Group)
+### 16. USA Vein Clinics – Staten Island (USA Clinics Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1975 Hylan Blvd, Suite C, Staten Island, NY 10306
@@ -279,7 +263,7 @@ Small area: 20 facilities (A 5, B 10, C 5); not padded. CMS lists only 3 Medicar
 
 ---
 
-### 18. Metro Vein Centers – Staten Island
+### 17. Metro Vein Centers – Staten Island
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1200 South Ave, Suite 302, Staten Island, NY 10314
@@ -294,7 +278,7 @@ Small area: 20 facilities (A 5, B 10, C 5); not padded. CMS lists only 3 Medicar
 
 ---
 
-### 19. Vein Treatment Clinic – Staten Island (VIP Medical Group)
+### 18. Vein Treatment Clinic – Staten Island (VIP Medical Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 4236 Hylan Blvd, Staten Island, NY 10312
@@ -309,7 +293,7 @@ Small area: 20 facilities (A 5, B 10, C 5); not padded. CMS lists only 3 Medicar
 
 ---
 
-### 20. NYU Langone Cardiovascular Associates – Staten Island (Trinity Cardiovascular Services PLLC)
+### 19. NYU Langone Cardiovascular Associates – Staten Island (Trinity Cardiovascular Services PLLC)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 5091 Amboy Rd, Staten Island, NY 10312
