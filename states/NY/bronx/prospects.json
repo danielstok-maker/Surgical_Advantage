@@ -2,24 +2,25 @@
   "state": "NY",
   "area": "Bronx",
   "searched_on": "2026-12-11",
-  "notes": "Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in hospitals (Montefiore Einstein, NYC H+H Jacobi/Lincoln/North Central Bronx, SBH, BronxCare, ColumbiaDoctors/NYP). ASC list: CMS POS iQIES Q3 2026 file (12 Bronx ASC CCNs; SurgiCare Ambulatory Surgery Center of NY, 3250 Westchester Ave, terminated 2016) plus the CMS ASC Quality Measures dataset and an NPI 'Ambulatory Surgical' search. OBLs: QuadA directory (full Bronx ZIP list, ~50 entries) and NPI taxonomy searches (Vascular Surgery, Vascular & Interventional Radiology, Cardiovascular Disease, Interventional Cardiology, Radiology). Not reachable from this session: practice and chain websites (swiftvascular.com, metroveincenters.com, centerforvein.com, beckersasc.com). The IAC locator query was not permitted. profiles.health.ny.gov was not tried (it is blocked per STATE.md). NYS details come from opengovny/opendatany/wadsworth snippets. Left out, already listed elsewhere: Astra Vein Bronx (American Vascular Medical PLLC, 869 E Tremont Ave, QuadA; MapQuest marks it closed) – Brooklyn list; Nirav Patel Medical PC (4256 Bronx Blvd, QuadA) – probably Premier Vascular NY (Dr. Nirav Patel), Brooklyn list, verify; Omni Medical of NY PC (3620 E Tremont Ave, Bronx, QuadA 'Outpatient Procedural', omnymd.com) – OMNY Medical Group, Manhattan list. NY Surgical & Anesthesia Suites PC and Premier Endoscopy Suites PC share that address and may be the same suite. Excluded as hospital practices: ColumbiaDoctors Eastern Vascular (3219 E Tremont Ave; IAC vein center), Montefiore, H+H, SBH and BronxCare departments, and Gun Hill MRI (Montefiore). Skipped as poor fits or inactive: Sancor Medical Enterprises / Sancor Vascular Imaging (3219 E Tremont LL2, NPI not updated since 2008); Cean Surgical Plaza (pain/anesthesia, NPI 2009); Integrated Medical Professionals (urology, 2510 Westchester Ave; Long Island-based group); the office endoscopy suites in QuadA (Triborough GI, The Endoscopy Place, Riverdale Gastroenterology, Bronx Endoscopy LLC, Gastrointestinal Care of LI); pain and plastic surgery suites; Dorado Medical (pain). No Bronx office found for Fox Vein & Vascular or MetroVascular. AAAHC directory (city=Bronx) checked afterwards: it confirmed the ASCs listed and added no new targets. New York Advanced Surgical Intervention Care PLLC (1250 Waters Pl Ste 710, Medicare-deemed ASC; NPI 1457537227) is a pain clinic and was skipped. Perkins Sole Proprietorship (174 E 205th St, office-based surgery) was skipped as a likely plastic surgery suite (Lyons Plastic Surgery is at the same address in QuadA). Joint Commission not searched (it refuses automated requests).",
+  "notes": "Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in hospitals (Montefiore Einstein, NYC H+H Jacobi/Lincoln/North Central Bronx, SBH, BronxCare, ColumbiaDoctors/NYP). ASC list: CMS POS iQIES Q3 2026 file (12 Bronx ASC CCNs; SurgiCare Ambulatory Surgery Center of NY, 3250 Westchester Ave, terminated 2016) plus the CMS ASC Quality Measures dataset and an NPI 'Ambulatory Surgical' search. ASC accreditors are as named in the CMS POS file (acrdtn_type_cd). OBLs: NPI taxonomy searches (Vascular Surgery, Vascular & Interventional Radiology, Cardiovascular Disease, Interventional Cardiology, Radiology); in-office procedures checked against the 2024 Medicare Physician & Other Practitioners by-provider-and-service data (place of service 'O' = office). Rule-0 clean-up 2026-12-11: citations of accreditation directories whose terms forbid commercial/automated use were removed, and facts that rested only on them were re-sourced from CMS POS, CMS 2024 billing data or the NPI registry, or marked '[accreditation detail removed]'. No facility had to be dropped (each is confirmed by NPI and/or CMS POS). Not reachable from this session: practice and chain websites (swiftvascular.com, metroveincenters.com, centerforvein.com, beckersasc.com). profiles.health.ny.gov was not tried (it is blocked per STATE.md). NYS details come from opengovny/opendatany/wadsworth snippets. Left out, already listed elsewhere: Astra Vein Bronx (American Vascular Medical PLLC, 869 E Tremont Ave, NPI 1053110387; MapQuest marks it closed) – Brooklyn list; Omni Medical of NY PC (OMNY Medical Group; NPI 1487023768 is at 115 E 57th St) – Manhattan list, which also covers Dr. Rami Sartawi's Bronx NPI site at 3620 E Tremont Ave. NY Surgical & Anesthesia Suites PC (NPI 1780810150, Ste 102) and Premier Endoscopy Suites PC (NPI 1932644531, Ste 104) are also at 3620 E Tremont Ave. Excluded as hospital practices: ColumbiaDoctors Eastern Vascular (3219 E Tremont Ave), Montefiore, H+H, SBH and BronxCare departments, and Gun Hill MRI (Montefiore). Skipped as poor fits or inactive: Sancor Medical Enterprises / Sancor Vascular Imaging (3219 E Tremont LL2, NPI not updated since 2008); Cean Surgical Plaza (pain/anesthesia, NPI 2009); Integrated Medical Professionals (urology, 2510 Westchester Ave; Long Island-based group); office endoscopy, pain and plastic surgery suites; Dorado Medical (pain); New York Advanced Surgical Intervention Care PLLC (1250 Waters Pl Ste 710, NPI 1457537227; pain clinic). No Bronx office found for Fox Vein & Vascular or MetroVascular. Joint Commission not searched (it refuses automated requests). NY Cardiac and Vascular Medical, PLLC (813 Southern Blvd, Bronx, NY 10459) removed 2026-12-11: its owner Dr. Karthik Gujja runs Long Island Heart and Vascular Specialists (Westbury), where his office procedures are billed, so it is pitched once under Long Island.",
   "facilities": [
     {
       "tier": "A",
       "facility": "Swift Vein and Vascular (South Westchester Vein & Vascular, PLLC)",
-      "type": "Vein / vascular / IR office (OBL) – QuadA-accredited office surgical suite",
+      "type": "Vein / vascular / IR practice – office lab unconfirmed",
       "specialties": "Vein treatment; NPI taxonomies add vascular & interventional radiology, interventional cardiology and cardiovascular/vascular-interventional technologists, which suggests an office cath/angio lab",
-      "address": "1976 Crotona Pkwy, 3rd Fl, Suite 3C, Bronx, NY 10460 (BBB lists Ste 3A1 – verify suite)",
-      "phone": "(914) 200-1586 (NPI / QuadA)",
-      "website": "swiftvascular.com",
+      "address": "1976 Crotona Pkwy, 3rd Fl, Suite 3C, Bronx, NY 10460 (BBB lists Ste 3A1 – verify suite); Dr. Goyal's NPI also lists 441 Central Park Ave, Ste 627, Scarsdale (Westchester)",
+      "phone": "(914) 200-1586 (NPI)",
+      "website": "swiftvascular.com (not opened from this session – verify)",
       "contact": "Dr. Pradeep Goyal, MD – Owner (NPI authorized official), Interventional Radiologist",
       "email": "Not public – use website contact form or call",
-      "notes": "Best Bronx OBL lead. QuadA lists it as an 'Outpatient Surgical' facility. The NPI taxonomy mix suggests an arterial/interventional suite, not just vein: confirm PAD work. Same building as Crotona Parkway ASC (#8, 6 ORs). Ask whether they are affiliated. The 'South Westchester' name suggests a Westchester office too: check before the Westchester search. Website could not be opened from this session.",
+      "notes": "Bronx OBL lead, but the office lab is unconfirmed. The organisation NPI's taxonomy mix (vascular & interventional radiology, interventional cardiology, cardiovascular/vascular-interventional technologists) suggests an angio/interventional suite, not just vein. Dr. Goyal (NPI 1699054601) has no rows in the 2024 Medicare by-provider-and-service data, so CMS billing neither confirms nor refutes office procedures: confirm PAD/vein work in the office. [accreditation detail removed] Same building as Crotona Parkway ASC (#8, 6 ORs). Ask whether they are affiliated. Dr. Goyal's NPI lists a Scarsdale office (441 Central Park Ave) – the Westchester list says none was found, so tell the state chat. Website could not be opened from this session.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1548940273, dba Swift Vein and Vascular)",
-        "quada.org/facility-directory (hubspot-cache.json) – 'Outpatient Surgical', swiftvascular.com",
+        "npiregistry.cms.hhs.gov (Pradeep Goyal NPI 1699054601: Bronx + Scarsdale locations)",
+        "data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (no rows for NPI 1699054601)",
         "birdeye.com/swift-vein-and-vascular-176607946097906",
         "medifind.com/doctors/pradeep-goyal/12922509"
       ]
@@ -27,19 +28,20 @@
     {
       "tier": "A",
       "facility": "East Tremont Vascular Health Care, PLLC",
-      "type": "Vascular surgery office (OBL) – QuadA-accredited outpatient procedural suite",
-      "specialties": "Vascular surgery, office-based procedures",
+      "type": "Vascular surgery office (OBL) – in-office atherectomy and dialysis-access work per 2024 Medicare billing",
+      "specialties": "Vascular surgery; office PAD atherectomy, dialysis-circuit interventions, vascular ultrasound",
       "address": "3175 E Tremont Ave, Bronx, NY 10461",
-      "phone": "(718) 823-7135 (NPI / QuadA / Englewood Health profile)",
-      "website": "QuadA lists www.easternvascular.com (verify – may be confused with ColumbiaDoctors Eastern Vascular at 3219 E Tremont)",
+      "phone": "(718) 823-7135 (NPI / Englewood Health profile)",
+      "website": "Not found",
       "contact": "Dr. Mayank V. Patel, MD – Owner (NPI), Vascular Surgeon; Dr. Nilesh N. Balar, MD also listed at this practice",
       "email": "Not public – call the office",
-      "notes": "QuadA-accredited office procedure suite. Dr. Patel also holds Montefiore and Englewood Health privileges. The PLLC appears independent: verify it is not hospital-owned. Do not confuse it with ColumbiaDoctors Eastern Vascular (3219 E Tremont Ave), a Columbia/NYP hospital practice that is excluded.",
+      "notes": "Office lab supported by CMS data: Dr. Mayank Patel (NPI 1902804768) billed Medicare in 2024 at 3175 E Tremont Ave in the office setting for lower-extremity atherectomy (CPT 37229, 17 services) and dialysis-circuit interventions (36902, 15), plus arterial/venous duplex; Dr. Balar (NPI 1568460491) billed office vascular ultrasound there. [accreditation detail removed] Dr. Patel also holds Montefiore and Englewood Health privileges. The PLLC appears independent: verify it is not hospital-owned. Do not confuse it with ColumbiaDoctors Eastern Vascular (3219 E Tremont Ave), a Columbia/NYP hospital practice that is excluded.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1285632117)",
-        "quada.org/facility-directory (hubspot-cache.json) – 'Outpatient Procedural'",
+        "npiregistry.cms.hhs.gov (Mayank Patel 1902804768; Nilesh Balar 1568460491)",
+        "data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1902804768: 37229 and 36902 in office; NPI 1568460491: office duplex)",
         "zocdoc.com/practice/east-tremont-vascular-healthcare-45251",
         "englewoodhealth.org/providers/mayank-patel",
         "montefioreeinstein.org/profiles/1902804768/mayank-v-patel",
@@ -86,23 +88,6 @@
     },
     {
       "tier": "A",
-      "facility": "NY Cardiac and Vascular Medical, PLLC",
-      "type": "Cardiology / vascular practice – office lab unconfirmed",
-      "specialties": "Cardiovascular disease, vascular medicine",
-      "address": "813 Southern Blvd, Bronx, NY 10459",
-      "phone": "(718) 675-5520 (NPI)",
-      "website": "",
-      "contact": "Dr. Karthik Gujja, MD – Owner (NPI authorized official)",
-      "email": "Not public – call the office",
-      "notes": "Found only in the NPI registry; there is no website or QuadA listing. 'Vascular' in the name, but in-office peripheral work is unconfirmed. Weak lead: verify before outreach.",
-      "chain": "",
-      "status": "Not contacted",
-      "sources": [
-        "npiregistry.cms.hhs.gov (NPI 1629937669)"
-      ]
-    },
-    {
-      "tier": "A",
       "facility": "Cardiovascular Medicine of New York, PLLC",
       "type": "Interventional cardiology practice – office lab unconfirmed",
       "specialties": "Interventional cardiology",
@@ -138,20 +123,19 @@
     {
       "tier": "B",
       "facility": "Crotona Parkway Ambulatory Surgery Center (Crotona Parkway ASC, LLC)",
-      "type": "Multi-specialty ASC (6 ORs, Medicare-certified 2023)",
+      "type": "Multi-specialty ASC (6 ORs, Medicare-certified 2023; CMS POS names no accreditor – state-surveyed)",
       "specialties": "Multi-specialty",
       "address": "1976 Crotona Pkwy, Suite 2A, Bronx, NY 10460",
-      "phone": "(718) 307-5700 (CMS POS / QuadA); alt. (203) 917-0793 (NPI)",
-      "website": "crotonasurgery.com",
+      "phone": "(718) 307-5700 (CMS POS); alt. (203) 917-0793 (NPI)",
+      "website": "Not confirmed",
       "contact": "Valentyna Mino – Administrator (NPI authorized official); Dr. Boleslav Kosharsky, MD – lab director (NYS Wadsworth record)",
-      "email": "Not public – call or use crotonasurgery.com",
+      "email": "Not public – call the office",
       "notes": "Newest large ASC in the Bronx, in the same building as Swift Vein and Vascular (#1). If they are affiliated, one conversation could cover both. Ownership not found.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1922754605)",
         "data.cms.gov POS iQIES Q3 2026 file (CCN 33C0001217, 6 ORs, participation 07/12/2023)",
-        "quada.org/facility-directory (hubspot-cache.json) – 'Medicare Surgical (ASC)', crotonasurgery.com",
         "opendatany.com/health-facility.php?id=15300 (NYS: multi-specialty ambulatory surgery, opened 2022-06-10)",
         "wadsworth.org/node/553580"
       ]
@@ -159,7 +143,7 @@
     {
       "tier": "B",
       "facility": "Empire State Ambulatory Surgery Center (Bronx SC, LLC)",
-      "type": "Multi-specialty ASC (4 ORs, Medicare-certified, AAAHC)",
+      "type": "Multi-specialty ASC (4 ORs, Medicare-certified; accredited by The Joint Commission per CMS POS)",
       "specialties": "Multi-specialty same-day surgery",
       "address": "3170 Webster Ave, Suite A, Bronx, NY 10467",
       "phone": "(718) 708-5777 (NPI / NYS); CMS POS shows (781) 820-3788 (likely management-company line)",
@@ -180,24 +164,24 @@
     {
       "tier": "B",
       "facility": "Avicenna ASC, Inc. (Avicenna Surgery Center)",
-      "type": "Multi-specialty ASC (4 ORs, Medicare-certified, AAAHC)",
+      "type": "Multi-specialty ASC (4 ORs, Medicare-certified; accredited by AAAHC per CMS POS)",
       "specialties": "Orthopedics, podiatry, GI, urology, interventional pain",
       "address": "2522 Hughes Ave, Bronx, NY 10458",
       "phone": "(718) 933-1900 (NPI); alt. (718) 933-1938 (CMS / NYS)",
-      "website": "avicennasurgery.com",
+      "website": "Not confirmed",
       "contact": "Shahriar Daneshvar, CASC – CEO/Administrator (NPI; Becker's); Dr. Suzanne G. Yu, MD – lab director (NYS Wadsworth)",
       "email": "Not public – call the office",
-      "notes": "Related: Medalliance Medical Health Services, 625 E Fordham Rd (same 718-933-1900 line, QuadA 'Outpatient Procedural'). One pitch could cover both.",
+      "notes": "Related: Medalliance Medical Health Services, 625 E Fordham Rd (NPI 1558356741 and others: same 718-933-1900 line and the same authorized official, Shahriar Daneshvar). One pitch could cover both.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1619398542)",
+        "npiregistry.cms.hhs.gov (Medalliance Medical Health Services 1558356741, 625 E Fordham Rd)",
         "data.cms.gov POS iQIES Q3 2026 file (CCN 33C0001154, 4 ORs)",
+        "data.cms.gov POS iQIES Q3 2026 file – accreditor code 3 (AAAHC)",
         "data.cms.gov ASC Quality Measures – Facility (4jcv-atw7)",
-        "quada.org/facility-directory (hubspot-cache.json) – Avicenna Surgery, avicennasurgery.com",
         "beckersasc.com (Avicenna ASC achieves accreditation)",
-        "wadsworth.org/node/559916",
-        "aaahc.org/find-accredited-organizations/?city=Bronx (ASC, Medicare Deemed Status)"
+        "wadsworth.org/node/559916"
       ]
     },
     {
@@ -223,7 +207,7 @@
     {
       "tier": "B",
       "facility": "Triborough Ambulatory Surgery Center (Triborough ASC, LLC)",
-      "type": "ASC (2 ORs, Medicare-certified 2025)",
+      "type": "ASC (2 ORs, Medicare-certified 2025; accredited by AAAHC per CMS POS)",
       "specialties": "Surgery (one directory says bariatric – unconfirmed)",
       "address": "550 E 180th St, Bronx, NY 10457",
       "phone": "(718) 253-0000 (CMS POS / directories); alt. (718) 382-7900 (NPI)",
@@ -237,14 +221,13 @@
         "npiregistry.cms.hhs.gov (NPI 1720638497)",
         "data.cms.gov POS iQIES Q3 2026 file (CCN 33C0001223, 2 ORs, participation 02/09/2025)",
         "opendatany.com/health-facility.php?id=13981 (NYS open date 2020-12-24)",
-        "wadsworth.org/node/525577",
-        "aaahc.org/find-accredited-organizations/?city=Bronx (OBS, Ambulatory Accreditation)"
+        "wadsworth.org/node/525577"
       ]
     },
     {
       "tier": "B",
       "facility": "East Tremont Ambulatory Surgery Center (Uptown Healthcare Management, Inc. / East Tremont Medical Center)",
-      "type": "Multi-specialty ASC (3 ORs + 2 minor rooms, Medicare-certified, AAAHC)",
+      "type": "Multi-specialty ASC (3 ORs + 2 minor rooms, Medicare-certified; CMS POS names no accreditor – Becker's reported AAAHC accreditation for East Tremont Medical Center, date unknown)",
       "specialties": "Multi-specialty",
       "address": "930 E Tremont Ave, Bronx, NY 10460",
       "phone": "(718) 620-6068 (CMS POS); alt. (718) 764-1633 (NPI); (718) 860-1111 (WebMD)",
@@ -265,7 +248,7 @@
     {
       "tier": "B",
       "facility": "Ambulatory Surgery Center of Greater New York (New York Eye Surgery Center)",
-      "type": "Ophthalmic ASC (2 ORs, Medicare-certified)",
+      "type": "Ophthalmic ASC (2 ORs, Medicare-certified; accredited by AAAHC per CMS POS)",
       "specialties": "Cataract, glaucoma, refractive, retina",
       "address": "1101 Pelham Pkwy N, Bronx, NY 10469",
       "phone": "(718) 515-3500 (NPI / CMS); alt. (718) 519-1000 (New York Eye Surgery Center listings)",
@@ -281,14 +264,13 @@
         "data.cms.gov ASC Quality Measures – Facility (4jcv-atw7)",
         "carelistings.com (Ambulatory Surgery Center of Greater New York)",
         "beckersasc.com (5 Ophthalmology-Driven ASCs to Know)",
-        "doctor.webmd.com (New York Eye Surgery Center)",
-        "aaahc.org/find-accredited-organizations/?city=Bronx (ASC, Medicare Deemed Status)"
+        "doctor.webmd.com (New York Eye Surgery Center)"
       ]
     },
     {
       "tier": "B",
       "facility": "Eye Surgery Center of New York (Mark Fromer, LLC)",
-      "type": "Ophthalmic ASC (3 ORs, Medicare-certified)",
+      "type": "Ophthalmic ASC (3 ORs, Medicare-certified; accredited by AAAHC per CMS POS)",
       "specialties": "Ophthalmology",
       "address": "3130 Grand Concourse, Suite B5, Bronx, NY 10458",
       "phone": "(917) 693-5738 (NPI / CMS); alt. (718) 502-3937 (NYS record)",
@@ -303,14 +285,13 @@
         "data.cms.gov POS iQIES Q3 2026 file (CCN 33C0001153, 3 ORs)",
         "data.cms.gov ASC Quality Measures – Facility (4jcv-atw7)",
         "opengovny.com/health-facility/9793 (snippet: opened 2015-04-07)",
-        "wadsworth.org/node/560081",
-        "aaahc.org/find-accredited-organizations/?city=Bronx (OBS, Ambulatory Accreditation (as Eye Surgery Centers of New York))"
+        "wadsworth.org/node/560081"
       ]
     },
     {
       "tier": "B",
       "facility": "Advanced Endoscopy Center, LLC",
-      "type": "GI / endoscopy ASC (5 rooms per CMS, Medicare-certified, AAAHC)",
+      "type": "GI / endoscopy ASC (5 rooms per CMS, Medicare-certified; [accreditation detail removed] – CMS POS names no accreditor)",
       "specialties": "Gastroenterology / endoscopy",
       "address": "5500 Broadway, Suite A, Bronx, NY 10463",
       "phone": "(718) 548-7900 (NPI / CMS)",
@@ -326,14 +307,13 @@
         "data.cms.gov ASC Quality Measures – Facility (4jcv-atw7)",
         "wadsworth.org/node/557697",
         "prnewswire.com (Advanced Endoscopy Center welcomes new physicians)",
-        "doctor.webmd.com (Advanced Endoscopy Center)",
-        "aaahc.org/find-accredited-organizations/?city=Bronx (OBS, Ambulatory Accreditation)"
+        "doctor.webmd.com (Advanced Endoscopy Center)"
       ]
     },
     {
       "tier": "B",
       "facility": "New York GI Center, LLC",
-      "type": "GI / endoscopy ASC (7 rooms per CMS, Medicare-certified)",
+      "type": "GI / endoscopy ASC (7 rooms per CMS, Medicare-certified; accredited by AAAHC per CMS POS)",
       "specialties": "Gastroenterology / endoscopy",
       "address": "1200 Waters Pl, Suite M-117, Bronx, NY 10461",
       "phone": "(718) 863-0575 (NPI / CMS)",
@@ -349,8 +329,7 @@
         "data.cms.gov ASC Quality Measures – Facility (4jcv-atw7)",
         "opengovny.com/health-facility/6920 (snippet)",
         "einsteinmed.edu (GI division lists it among endoscopy sites)",
-        "carelistings.com (New York GI Center, LLC)",
-        "aaahc.org/find-accredited-organizations/?city=Bronx (ASC, Ambulatory Accreditation)"
+        "carelistings.com (New York GI Center, LLC)"
       ]
     },
     {
@@ -398,26 +377,25 @@
       "facility": "USA Vein Clinics / USA Vascular Centers – Bronx sites (USA Clinics Group)",
       "type": "National OBL chain – vein, PAD (chain already logged)",
       "specialties": "Vein ablation, PAD angioplasty/atherectomy",
-      "address": "11 E Fordham Rd, Ste A/B, 10468; 947 Southern Blvd, Ste A/B, 10459 (Foxhurst); 5199 Broadway, 10463 (NPI entity Marble Hill Medical of NY LLC at 5221 Broadway); 384 E 149th St, Ste 201, 10455 (Mott Haven); 3485-91 Jerome Ave, 10467 (Norwood); 1949 Westchester Ave, Ste B, 10462; 2157 White Plains Rd, 10462 (Pelham Pkwy); possibly 4770 White Plains Rd, 10470 (Vascular Radiology Medical Care P.C. – verify); K & H Medical PLLC, 2160 Powell Ave and 2510 Westchester Ave, 10462/10461; Primary Vascular Care, 21-60 Powell Ave, 10462 (all Bronx, NY)",
-      "phone": "(718) 301-1100 (NPI, several entities); Vascular Radiology Medical Care P.C. (888) 885-8346 (same line USA Clinics uses in QuadA listings)",
+      "address": "11 E Fordham Rd, Ste A/B, 10468; 947 Southern Blvd, Ste A/B, 10459 (Foxhurst); 5199 Broadway, 10463 (NPI entity Marble Hill Medical of NY LLC at 5221 Broadway); 384 E 149th St, Ste 201, 10455 (Mott Haven); 3485-91 Jerome Ave, 10467 (Norwood); 1949 Westchester Ave, Ste B, 10462; 2157 White Plains Rd, 10462 (Pelham Pkwy); possibly 4770 White Plains Rd, 10470 (Vascular Radiology Medical Care P.C. – verify) (all Bronx, NY)",
+      "phone": "(718) 301-1100 (NPI, several entities); Vascular Radiology Medical Care P.C. (888) 885-8346 (NPI; USA Clinics marketing line – verify)",
       "website": "usaveinclinics.com",
       "contact": "Corporate supply chain / procurement (USA Clinics Group; NPI owner Yan Katsnelson)",
       "email": "Not public – corporate",
-      "notes": "Chain already logged. About 7-9 Bronx sites, the biggest chain presence in the borough. Vascular Radiology Medical Care P.C. (NPI issued 2026-05, owner Edward Esses) uses the USA Clinics line: probably a new site. K & H Medical / Primary Vascular Care are USA Clinics physician entities (see the Long Island notes). AAAHC lists the Norwood (3485-91 Jerome Ave) and Foxhurst (947 Southern Blvd) entities as Medicare-deemed ASCs, so at least two Bronx sites are certified ASC-level suites. St. Nicholas Professional Medical Services of NY LLC (1949 Westchester Ave, Ste A) is a further USA Clinics entity.",
+      "notes": "Chain already logged. About 7-9 Bronx sites, the biggest chain presence in the borough. Vascular Radiology Medical Care P.C. (NPI issued 2026-05, owner Edward Esses) uses a USA Clinics line: probably a new site. USA Clinics physician entities K & H Medical PLLC (NPI 1518458751, Bethpage) and Primary Vascular Care are logged in the Long Island notes; earlier Bronx addresses for them (Powell Ave / Westchester Ave) came from a no-longer-used directory and were removed – verify with the chain. None of the Bronx sites is in the CMS POS ASC file, so none is a Medicare-certified ASC. [accreditation detail removed] St. Nicholas Professional Medical Services of NY LLC (1949 Westchester Ave, Ste A) is a further USA Clinics entity (verify in NPI).",
       "chain": "USA Clinics Group",
       "status": "Not contacted",
       "sources": [
         "usaveinclinics.com/were-expanding/ (7 Bronx locations)",
         "npiregistry.cms.hhs.gov (Fordham 1124524970/1205332905; Foxhurst 1366956260/1730547522; Marble Hill 1962868687; Mott Haven 1922525781/1457873234; Norwood 1528547312/1336628130; Pelham Pkwy 1063926962/1285156067; Vascular Radiology Medical Care 1619805280)",
-        "quada.org/facility-directory (hubspot-cache.json) – K & H Medical PLLC (2 Bronx sites), Primary Vascular Care",
         "superpages.com (USA Vascular Centers, 2157 White Plains Rd)",
-        "aaahc.org/find-accredited-organizations/?city=Bronx (Norwood and Foxhurst entities: ASC, Medicare Deemed Status; Mott Haven, Pelham Parkway (11 E Fordham Rd, 5199 Broadway, 2157 White Plains Rd) and St. Nicholas Professional Medical Services (1949 Westchester Ave, Ste A): AAAHC-accredited)"
+        "data.cms.gov POS iQIES Q3 2026 file (no Bronx USA Clinics CCN)"
       ]
     },
     {
       "tier": "C",
       "facility": "Metro Vein Centers – Bronx (Morris Park & Third Avenue)",
-      "type": "Vein clinic chain (IAC vascular testing) – chain already logged",
+      "type": "Vein clinic chain ([accreditation detail removed]) – chain already logged",
       "specialties": "Vein treatment",
       "address": "34 Marconi St, Suite 260, Bronx, NY 10461 (Morris Park); 522 Courtlandt Ave, 2nd Fl, Bronx, NY 10451 ('Third Avenue' location)",
       "phone": "Use website scheduling / corporate line (Bronx numbers not confirmed)",

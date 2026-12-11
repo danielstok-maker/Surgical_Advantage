@@ -8,31 +8,31 @@ Priority tiers: **A** = independent vascular/IR/OBL (best fit) · **B** = indepe
 
 Searched on 2026-12-11.
 
-Registry-verified on 2026-12-11: every facility was re-checked against the NPI registry API, the CMS Provider of Services file (iQIES, Q3 2026) and ASC Quality Measures (2025 data), the AAAHC directory and QuadA's facility directory data; registry values replace search-snippet values (old values kept in notes as 'snippet said …'). NYS profiles.health.ny.gov returned errors and health.data.ny.gov is blocked, so NYS Article 28 status was not re-checked. Status 'Verified' = registries confirm the facility is active at that address (not yet contacted); 'Not contacted' rows still have an open question. Email drafts paused (2026-12-11) – list only. Queens is thin on independent OBLs: most vascular/IR capacity is hospital-based (NYP Queens, Mount Sinai Queens, Jamaica, Flushing, Queens Hospital) and excluded. Brooklyn-pitched groups with Queens sites were left out (see state chat report): American Endovascular / Queens Endovascular (30-30 Northern Blvd Ste 501, LIC), Astra Vein (30-71 Steinway St, Astoria), Premier Vascular (37-12 92nd St, Jackson Heights), Chinatown Cardiology (42-35 Main St Ste 3M, Flushing). Gramercy Surgery Center's Queens extension (59-25 Kissena Blvd) left for Manhattan (main site 380 2nd Ave). Several state sites (profiles.health.ny.gov, opengovny.com) could not be fetched directly; their data came from search snippets. Registry pass also found (not added, see state chat report): United Vein & Vascular Centers in Rego Park (New York Medical United PLLC, 98-36 Queens Blvd Ste 401, NPI 1265121693, Tampa HQ line (800) 991-6117) – first NY site of that chain; and more independent ASCs (CitiMed Surgery Center, Jamaica; ASC of Rockaway Beach; Rego Park Endo LLC; Woodside ASC LLC). No Queens NPI with Azura's authorized official (Gregg Miller) or Malvern PA line was found.
+Registry-verified on 2026-12-11: every facility was re-checked against the NPI registry API, the CMS Provider of Services file (iQIES, Q3 2026; it also names each ASC's accreditor) and ASC Quality Measures (2025 data); registry values replace search-snippet values (old values kept in notes as 'snippet said …'). Rule-0 clean-up the same day: confirmations from accreditation directories whose terms forbid commercial/automated use were removed; facts resting only on them were re-sourced (CMS POS accreditor field, the 2024 Medicare Physician & Other Practitioners by-provider-and-service data, NPI) or marked '[accreditation detail removed]'. No 'Verified' status rested only on those directories, so none was reverted, and no facility had to be dropped (Mackool Eye Institute and EMU Surgical Center are confirmed by CMS POS and NPI). NYS profiles.health.ny.gov returned errors and health.data.ny.gov is blocked, so NYS Article 28 status was not re-checked. Status 'Verified' = registries confirm the facility is active at that address (not yet contacted); 'Not contacted' rows still have an open question. Email drafts paused (2026-12-11) – list only. Queens is thin on independent OBLs: most vascular/IR capacity is hospital-based (NYP Queens, Mount Sinai Queens, Jamaica, Flushing, Queens Hospital) and excluded. Brooklyn-pitched groups with Queens sites were left out (see state chat report): American Endovascular / Queens Endovascular (30-30 Northern Blvd Ste 501, LIC), Astra Vein (30-71 Steinway St, Astoria), Premier Vascular (37-12 92nd St, Jackson Heights), Chinatown Cardiology (42-35 Main St Ste 3M, Flushing). Gramercy Surgery Center's Queens extension (59-25 Kissena Blvd) left for Manhattan (main site 380 2nd Ave). Several state sites (profiles.health.ny.gov, opengovny.com) could not be fetched directly; their data came from search snippets. Registry pass also found (not added, see state chat report): United Vein & Vascular Centers in Rego Park (New York Medical United PLLC, 98-36 Queens Blvd Ste 401, NPI 1265121693, Tampa HQ line (800) 991-6117) – first NY site of that chain; and more independent ASCs (CitiMed Surgery Center, Jamaica; ASC of Rockaway Beach; Rego Park Endo LLC; Woodside ASC LLC). No Queens NPI with Azura's authorized official (Gregg Miller) or Malvern PA line was found.
 
 ## Prospect list
 
 | # | Tier | Facility | Type | Address | Phone | Key contact |
 |---|---|---|---|---|---|---|
 | 1 | A | Medex Diagnostic and Treatment Center | Article 28 diagnostic & treatment center + Medicare-certified ASC (2 ORs, CMS 33C0001214) with vascular/vein service | 111-29 Queens Blvd, Forest Hills, NY 11375 | (718) 275-8900 (NPI and CMS; Vitals alt. (718) 804-5198 – unconfirmed) | Oleg Aronov – Owner / Managing Member (NPI records). Dr. Mohammed Islam – vein/vascular specialist per clinic site (verify: the only Queens NPI for that name is internal medicine at other addresses). Stanislav Grinberg, Ph.D. – Director on NYS Wadsworth record (role unconfirmed). |
-| 2 | A | Heart Vein NYC (Back Kim MD PC) | Cardiology & vein practice (office-based vein procedures) – 2 sites | 136-68 Roosevelt Ave, Suite 2C, Flushing, NY 11354 (QuadA-accredited office suite listed at 136-20 38th Ave, Flushing 11354; second office 727 Avenue of the Americas, Manhattan) | (718) 997-9000 (Flushing – NPI and QuadA); Manhattan (212) 226-8000 (NPI) | Dr. Back K. Kim, MD – Cardiologist, Chief Medical Officer (per Superpages listing) |
+| 2 | A | Heart Vein NYC (Back Kim MD PC) | Cardiology & vein practice (office-based vein procedures per 2024 Medicare billing) – 2 sites | 136-68 Roosevelt Ave, Suite 2C, Flushing, NY 11354 (NPI mailing 136-20 38th Ave Ste 8J, Flushing; second office 727 Avenue of the Americas, Manhattan) | (718) 997-9000 (Flushing – NPI); Manhattan (212) 226-8000 (NPI) | Dr. Back K. Kim, MD – Cardiologist, Chief Medical Officer (per Superpages listing) |
 | 3 | A | Flushing Vascular Center | Vascular surgery office (vein / non-invasive vascular lab) – STATUS UNCERTAIN, likely closed | 132-49 41st Rd, Suite 1B, Flushing, NY 11355 | Not found – no registry or reliable public number (Majlessi Rye office (914) 967-0400 and Ilkhanizadeh Brooklyn office (718) 768-3560 per NPI) | Dr. Heshmat Majlessi, MD – Vascular Surgeon; Dr. Rahman Ilkhanizadeh, MD, FACS – Vascular Surgeon (both list this address on Zocdoc) |
-| 4 | A | New York Heart and Vascular Care, PC | Cardiology practice (interventional cardiologist; carotid/peripheral artery screening & treatment) | 102-34 Atlantic Ave, Suite 1, Ozone Park, NY 11416 (also 1 Fulton Ave, Hempstead 11550 per NPI) | (347) 480-5287 (NPI) | Dr. Ahmed Aslam, MD, FACC – Owner (NPI authorized official), interventional cardiologist |
+| 4 | A | New York Heart and Vascular Care, PC | Cardiology practice (interventional cardiologist; carotid/peripheral artery screening & treatment) – office lab unconfirmed | 102-34 Atlantic Ave, Suite 1, Ozone Park, NY 11416 (also 1 Fulton Ave, Hempstead 11550 per NPI) | (347) 480-5287 (NPI) | Dr. Ahmed Aslam, MD, FACC – Owner (NPI authorized official), interventional cardiologist |
 | 5 | A | Lucio Flores, MD (vascular surgery office) | Private vascular surgery office | 40-45 78th St, Elmhurst, NY 11373 (also 9413 Flatlands Ave Ste 203E, Brooklyn – per Sharecare) | (718) 209-1400 (Elmhurst, directory – verify); NPI lists (718) 240-8446 (OBH Brooklyn) | Dr. Lucio Flores, MD – Vascular Surgeon (board certified per Sharecare) |
-| 6 | A | Ankur Shah, MD / Complete Heart and Vascular Care PC | Interventional cardiology practice – peripheral work unconfirmed | 100-12 101st Ave, Ozone Park, NY 11416 (NPI practice location); group practice Complete Heart and Vascular Care PC at 2051 Flatbush Ave, Brooklyn 11234 | (917) 300-2728 (Complete Heart and Vascular Care PC, NPI); individual NPI lists (412) 491-7611 | Dr. Ankur Shah, MD – Interventional Cardiologist, CEO of Complete Heart and Vascular Care PC (NPI) |
+| 6 | A | Ankur Shah, MD / Complete Heart and Vascular Care PC | Interventional cardiology practice – in-office peripheral atherectomy and vein ablation per 2024 Medicare billing | 100-12 101st Ave, Ozone Park, NY 11416 (NPI practice location); group practice Complete Heart and Vascular Care PC at 2051 Flatbush Ave, Brooklyn 11234 | (917) 300-2728 (Complete Heart and Vascular Care PC, NPI); individual NPI lists (412) 491-7611 | Dr. Ankur Shah, MD – Interventional Cardiologist, CEO of Complete Heart and Vascular Care PC (NPI) |
 | 7 | B | New York Surgery Center Queens, LLC | Multi-specialty ASC (5 ORs; NYS DTC) – Medicare status unclear | 46-04 31st Ave, Astoria (Long Island City), NY 11103 | (718) 545-5050 (NPI and CMS) | Dror Rosenfeld – Administrator (NPI authorized official) |
-| 8 | B | The Endoscopy Center of Queens | GI / endoscopy ASC (3 ORs, Medicare-certified CMS 33C0001163, AAAHC deemed status) | 23-25 31st St, 2nd Fl, Astoria, NY 11105 | (718) 932-1234 (CMS and new NPI); alt. (347) 417-9097 (older NPI) | Yvonne Baskin – Administrator (NPI, Oct 2026); earlier administrator Brian Marmor (2015 NPI). Affiliated practice: Metropolitan Gastroenterology (same building) |
+| 8 | B | The Endoscopy Center of Queens | GI / endoscopy ASC (3 ORs, Medicare-certified CMS 33C0001163; accredited by AAAHC per CMS POS) | 23-25 31st St, 2nd Fl, Astoria, NY 11105 | (718) 932-1234 (CMS and new NPI); alt. (347) 417-9097 (older NPI) | Yvonne Baskin – Administrator (NPI, Oct 2026); earlier administrator Brian Marmor (2015 NPI). Affiliated practice: Metropolitan Gastroenterology (same building) |
 | 9 | B | Physicians Choice Surgicenter | Multi-specialty ASC (Medicare-certified CMS 33C0001052; 1 OR per CMS) | 82-12 151st Ave, Suite 12, Howard Beach, NY 11414 | (718) 322-9800 (NPI) | Dr. Mayer J. Saad – Medical Director (NPI record); administrator not public |
 | 10 | B | Mason Eye Surgery Center (Mason ESC, LLC) | Ophthalmic ASC (2 ORs, Medicare-certified CMS 33C0001147; NYS DTC) | 105-12 101st Ave, Ozone Park (Jamaica), NY 11416 | (718) 505-0100 (NPI and CMS); Mason Eye Care practice (718) 847-2600 (NPI) | Dr. Benjamin F. Mason, MD – Medical Director (NPI) / President of Mason Eye Care LLC |
 | 11 | B | Hillside Diagnostic and Treatment Center, LLC | ASC (NYS DTC) – STATUS UNCERTAIN: Medicare certification terminated 2017 | 188-11 Hillside Ave, Hollis (Jamaica), NY 11423 | (718) 264-6700 (NPI); CMS lists (718) 291-8200 | Doug Wissmann – Finance Director (NPI authorized official, 2008); administrator not public |
-| 12 | B | Queens Surgical Center, LLC | Multi-specialty ASC (3 ORs, Medicare-certified CMS 33C0001192, AAAHC deemed status) | 36-36 Main St, Suite 1S, Flushing, NY 11354 | (347) 592-1120 (NPI); alt. (917) 733-1836 (CMS) | Brian Pun – Managing Member (NPI authorized official); administrator not public |
+| 12 | B | Queens Surgical Center, LLC | Multi-specialty ASC (3 ORs, Medicare-certified CMS 33C0001192; accredited by AAAHC per CMS POS) | 36-36 Main St, Suite 1S, Flushing, NY 11354 | (347) 592-1120 (NPI); alt. (917) 733-1836 (CMS) | Brian Pun – Managing Member (NPI authorized official); administrator not public |
 | 13 | B | Flushing Endoscopy Center, LLC | GI / endoscopy ASC (Medicare-certified CMS 33C0001140, 6 rooms per CMS) | 136-02 Roosevelt Ave, Flushing, NY 11354 | (718) 886-6648 (NPI, updated 2026-07); CMS lists (860) 810-1361 (Connecticut number, likely a management office) | Dr. Alan Yao – Medical Director (NPI authorized official); administrator not public |
 | 14 | B | Queens Endoscopy ASC, LLC | GI / endoscopy ASC (5 ORs, Medicare-certified) | Utopia Center, 176-60 Union Tpke, Fresh Meadows (Flushing), NY 11366 | (718) 425-3300 (NPI); alt. (347) 238-2400 (CMS) | Leslie Hernandez – CEO (NPI authorized official). Founders: Dr. Neil Brodsky, MD and Dr. Donald Palmadessa, MD (2013 press) |
-| 15 | B | Queens Boulevard Endoscopy Center (Queens Boulevard ASC, LLC) | GI / endoscopy ASC (4 ORs, Medicare-certified CMS 33C0001131, QuadA) | 95-25 Queens Blvd, 3rd Fl, Rego Park, NY 11374 | (718) 406-8000 (NPI and CMS) | Dr. Azeem Khan, MD – Owner (NPI authorized official); co-founder Dr. Thomas Izquierdo, MD (2013 press); administrator not public |
-| 16 | B | The Mackool Eye Institute (ASC) | Ophthalmic ASC (4 ORs, Medicare-certified CMS 33C0001003, AAAHC) | 31-27 41st St, Astoria, NY 11103 | (718) 728-3400 (NPI and CMS) | Christine Keane – Authorized Official (NPI); administrator not public |
-| 17 | B | EMU Surgical Center (EMUSC, LLC; EMU Health) | Multi-specialty ASC (5 ORs, Medicare-certified CMS 33C0001029, AAAHC deemed status) | 83-40 Woodhaven Blvd, Glendale, NY 11385 | (718) 849-8700 (NPI and CMS) | Daniel Lowy – CEO (NPI authorized official); administrator not public |
+| 15 | B | Queens Boulevard Endoscopy Center (Queens Boulevard ASC, LLC) | GI / endoscopy ASC (4 ORs, Medicare-certified CMS 33C0001131; accredited by AAAASF per CMS POS) | 95-25 Queens Blvd, 3rd Fl, Rego Park, NY 11374 | (718) 406-8000 (NPI and CMS) | Dr. Azeem Khan, MD – Owner (NPI authorized official); co-founder Dr. Thomas Izquierdo, MD (2013 press); administrator not public |
+| 16 | B | The Mackool Eye Institute (ASC) | Ophthalmic ASC (4 ORs, Medicare-certified CMS 33C0001003; accredited by AAAHC per CMS POS) | 31-27 41st St, Astoria, NY 11103 | (718) 728-3400 (NPI and CMS) | Christine Keane – Authorized Official (NPI); administrator not public |
+| 17 | B | EMU Surgical Center (EMUSC, LLC; EMU Health) | Multi-specialty ASC (5 ORs, Medicare-certified CMS 33C0001029; accredited by AAAHC per CMS POS) | 83-40 Woodhaven Blvd, Glendale, NY 11385 | (718) 849-8700 (NPI and CMS) | Daniel Lowy – CEO (NPI authorized official); administrator not public |
 | 18 | C | USA Vein Clinics / USA Vascular Centers / USA Fibroid Centers – Queens sites (USA Clinics Group) | National OBL chain – vein, vascular, fibroid | 116-02 Queens Blvd Ste A, Forest Hills 11375; 162-03 Jamaica Ave Ste 200A, Jamaica 11432; 40-04 Forley St, Jackson Heights 11372; 30-33 Steinway St, Astoria 11103; 59-20 Myrtle Ave, Ridgewood 11385 | (718) 301-1100 (all five NPIs); Forest Hills booking (347) 535-5608; USA Fibroid Queens (718) 814-7915 | Corporate supply chain / procurement (USA Clinics Group, not public) |
-| 19 | C | Metro Vein Centers – Queens (Forest Hills & Astoria) | Vein clinic chain (IAC-accredited vascular testing) | 68-60 Austin St, Suite 400, Forest Hills, NY 11375; 27-47 Crescent St, Suite 107, Astoria, NY 11102 (from a Zocdoc physician listing – verify) | (929) 493-5928 (Forest Hills, Healthline – verify) | Corporate procurement; Queens physicians: Dr. Philip LoPresti, DO; Dr. Denisse Inoa, MD |
+| 19 | C | Metro Vein Centers – Queens (Forest Hills & Astoria) | Vein clinic chain ([accreditation detail removed]) | 68-60 Austin St, Suite 400, Forest Hills, NY 11375; 27-47 Crescent St, Suite 107, Astoria, NY 11102 (from a Zocdoc physician listing – verify) | (929) 493-5928 (Forest Hills, Healthline – verify) | Corporate procurement; Queens physicians: Dr. Philip LoPresti, DO; Dr. Denisse Inoa, MD |
 | 20 | C | Vein Treatment Clinic – Astoria (VIP Medical Group) | Vein clinic chain | 23-25 31st St, Suite 410, Astoria, NY 11105 | (917) 768-7275 | Dr. Shaun Cole – lead physician (QNS); corporate procurement |
 | 21 | C | American Access Care Queens (Azura Vascular Care) | Dialysis-access / vascular center – national network | 206-06 Hillside Ave, Queens Village, NY 11427 (Azura); alt. 176-60 Union Tpke Ste 130, Flushing 11366 (older directory) | (718) 820-9729 | Azura corporate supply chain; physicians listed: Dr. Saqib Chaudhry, Dr. Kamran Karimi, Dr. Shurin (interventional nephrology) |
 | 22 | C | North Queens Surgical Center (NYEEQASC, LLC) | Hospital-affiliated multi-specialty/ophthalmic ASC (4 ORs, Medicare-certified CMS 33C0001146) | 45-64 Francis Lewis Blvd, Suite 200, Bayside, NY 11361 | (929) 258-7720 | Anthony DeGradi – Managing Partner (NPI authorized official); supply chain via New York Eye and Ear Infirmary of Mount Sinai (not public) |
@@ -56,14 +56,14 @@ Registry-verified on 2026-12-11: every facility was re-checked against the NPI r
 ### 2. Heart Vein NYC (Back Kim MD PC)
 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
-- **Address:** 136-68 Roosevelt Ave, Suite 2C, Flushing, NY 11354 (QuadA-accredited office suite listed at 136-20 38th Ave, Flushing 11354; second office 727 Avenue of the Americas, Manhattan)
-- **Phone:** (718) 997-9000 (Flushing – NPI and QuadA); Manhattan (212) 226-8000 (NPI)
+- **Address:** 136-68 Roosevelt Ave, Suite 2C, Flushing, NY 11354 (NPI mailing 136-20 38th Ave Ste 8J, Flushing; second office 727 Avenue of the Americas, Manhattan)
+- **Phone:** (718) 997-9000 (Flushing – NPI); Manhattan (212) 226-8000 (NPI)
 - **Website:** Not confirmed (WebMD/Vitals listings)
 - **Contact:** Dr. Back K. Kim, MD – Cardiologist, Chief Medical Officer (per Superpages listing)
 - **Email:** Not public – call office
 - **Specialties:** Varicose veins, DVT, venous insufficiency, general cardiology
-- **Notes:** Flushing is the physician's NPI practice location (136-68 Roosevelt Ave; NPI 1699833327, mailing 136-20 38th Ave Ste 8J). The group NPI (Back Kim MD PC dba HeartVein NYC, 1326368630, updated 2019) lists only 727 6th Ave, Manhattan – Manhattan search should not re-list. QuadA's directory data lists 'Back Kim MD PC' at 136-20 38th Ave, Flushing, (718) 997-9000, as an accredited office (Outpatient Procedural) – so in-office procedures are done in Flushing; confirm which suite. Taxonomies include interventional cardiology. Kew Gardens address unconfirmed. Korean/Spanish speaking.
-- **Sources:** doctor.webmd.com/practice/heart-vein-nyc-9b3040b1-21bc-4d92-b826-cdc3cb4bd377; vitals.com/practice/heart-vein-nyc-9b3040b1-21bc-4d92-b826-cdc3cb4bd377; care.healthline.com/find-care/provider/dr-back-kim-1699833327; mapquest.com/us/new-york/heart-vein-nyc-355005602; providers.sharecare.com/doctor/dr-back-k-kim; npiregistry.cms.hhs.gov (NPI 1699833327; group NPI 1326368630); quada.org/facility-directory (directory data file)
+- **Notes:** Flushing is the physician's NPI practice location (136-68 Roosevelt Ave; NPI 1699833327, mailing 136-20 38th Ave Ste 8J). The group NPI (Back Kim MD PC dba HeartVein NYC, 1326368630, updated 2019) lists only 727 6th Ave, Manhattan – Manhattan search should not re-list. In-office procedures confirmed by CMS data: Dr. Kim's 2024 Medicare billing at 136-68 Roosevelt Ave shows office venous catheterisation (CPT 36012, 19 services) and venous balloon angioplasty (37248, 19), plus arterial/venous duplex. [accreditation detail removed] Taxonomies include interventional cardiology. Kew Gardens address unconfirmed. Korean/Spanish speaking.
+- **Sources:** doctor.webmd.com/practice/heart-vein-nyc-9b3040b1-21bc-4d92-b826-cdc3cb4bd377; vitals.com/practice/heart-vein-nyc-9b3040b1-21bc-4d92-b826-cdc3cb4bd377; care.healthline.com/find-care/provider/dr-back-kim-1699833327; mapquest.com/us/new-york/heart-vein-nyc-355005602; providers.sharecare.com/doctor/dr-back-k-kim; npiregistry.cms.hhs.gov (NPI 1699833327; group NPI 1326368630); data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1699833327: 36012, 37248 in office)
 
 ---
 
@@ -76,8 +76,8 @@ Registry-verified on 2026-12-11: every facility was re-checked against the NPI r
 - **Contact:** Dr. Heshmat Majlessi, MD – Vascular Surgeon; Dr. Rahman Ilkhanizadeh, MD, FACS – Vascular Surgeon (both list this address on Zocdoc)
 - **Email:** Not public – no phone found for this site; reach physicians at their NPI offices
 - **Specialties:** Varicose & spider vein treatment (laser, RF ablation), arterial and venous diagnostic testing
-- **Notes:** STATUS UNCERTAIN (registries do not settle it, but point to closed): no NPI, AAAHC or QuadA record exists for Flushing Vascular Center or this address; MapQuest marks it CLOSED. Dr. Majlessi's NPI (1811063159, last updated 2007) lists only 233 Purchase St, Rye (he is Westchester #2); Dr. Ilkhanizadeh's NPI (1750300950, updated 2025-05) lists only 849 57th St, Brooklyn. Another practice owned by Dr. Ahmed Aslam (Community Health Medical Care PC, NPI 1508534470) is now in Suite 1C of the same building. Epoch Times covered a 2019 opening. Low priority; reach the physicians at their other offices if pursued.
-- **Sources:** zocdoc.com/doctor/heshmat-majlessi-md-344007; zocdoc.com/doctor/rahman-ilkhanizadeh-md-facs-158338; mtec-sc.org/life-sciences/flushing-vascular-center; startpage.mapquest.com/us/new-york/flushing-vascular-center-431167680; epochtimes.com/b5/22/6/28/n13769376.htm; npiregistry.cms.hhs.gov (NPI 1811063159 Majlessi; 1750300950 Ilkhanizadeh; no NPI for the center); aaahc.org/find-accredited-organizations/?city=Flushing (not listed); quada.org/facility-directory (directory data file) (not listed)
+- **Notes:** STATUS UNCERTAIN (registries do not settle it, but point to closed): no NPI record exists for Flushing Vascular Center or this address, and it is not in the CMS POS ASC file; MapQuest marks it CLOSED. Dr. Majlessi's NPI (1811063159, last updated 2007) lists only 233 Purchase St, Rye (he is Westchester #2); Dr. Ilkhanizadeh's NPI (1750300950, updated 2025-05) lists only 849 57th St, Brooklyn. Another practice owned by Dr. Ahmed Aslam (Community Health Medical Care PC, NPI 1508534470) is now in Suite 1C of the same building. Epoch Times covered a 2019 opening. Low priority; reach the physicians at their other offices if pursued.
+- **Sources:** zocdoc.com/doctor/heshmat-majlessi-md-344007; zocdoc.com/doctor/rahman-ilkhanizadeh-md-facs-158338; mtec-sc.org/life-sciences/flushing-vascular-center; startpage.mapquest.com/us/new-york/flushing-vascular-center-431167680; epochtimes.com/b5/22/6/28/n13769376.htm; npiregistry.cms.hhs.gov (NPI 1811063159 Majlessi; 1750300950 Ilkhanizadeh; no NPI for the center); data.cms.gov POS iQIES file Q3 2026 (dataset 086e48c4) (not listed)
 
 ---
 
@@ -90,8 +90,8 @@ Registry-verified on 2026-12-11: every facility was re-checked against the NPI r
 - **Contact:** Dr. Ahmed Aslam, MD, FACC – Owner (NPI authorized official), interventional cardiologist
 - **Email:** Not public – call office
 - **Specialties:** Cardiac catheterization/PCI (hospital-based), carotid & peripheral artery disease screening and treatment
-- **Notes:** NPI 1669070058 (group, updated 2026-12-04; taxonomy cardiovascular disease; second location 1 Fulton Ave, Hempstead) and 1982665311 (Dr. Aslam, interventional cardiology). Dr. Aslam also owns Community Health Medical Care PC (NPI 1508534470, 132-49 41st Rd Ste 1C, Flushing, (718) 799-0767) – one pitch covers both. No accredited office lab found (not in AAAHC or QuadA data) – verify whether peripheral interventions are office-based or hospital-only.
-- **Sources:** zocdoc.com/practice/new-york-heart-and-vascular-care-pc-64703; zocdoc.com/doctor/ahmed-aslam-md-344008; mapquest.com/us/new-york/new-york-heart-vascular-care-pc-428459283; npiregistry.cms.hhs.gov (NPI 1669070058, 1982665311, 1508534470)
+- **Notes:** NPI 1669070058 (group, updated 2026-12-04; taxonomy cardiovascular disease; second location 1 Fulton Ave, Hempstead) and 1982665311 (Dr. Aslam, interventional cardiology). Dr. Aslam also owns Community Health Medical Care PC (NPI 1508534470, 132-49 41st Rd Ste 1C, Flushing, (718) 799-0767) – one pitch covers both. Office lab not supported by CMS data: Dr. Aslam's 2024 Medicare billing (address 550 1st Ave, New York) shows office vascular ultrasound only, no peripheral interventions – verify whether interventions are office-based or hospital-only.
+- **Sources:** zocdoc.com/practice/new-york-heart-and-vascular-care-pc-64703; zocdoc.com/doctor/ahmed-aslam-md-344008; mapquest.com/us/new-york/new-york-heart-vascular-care-pc-428459283; npiregistry.cms.hhs.gov (NPI 1669070058, 1982665311, 1508534470); data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1982665311: office duplex only)
 
 ---
 
@@ -117,9 +117,9 @@ Registry-verified on 2026-12-11: every facility was re-checked against the NPI r
 - **Website:** Not found
 - **Contact:** Dr. Ankur Shah, MD – Interventional Cardiologist, CEO of Complete Heart and Vascular Care PC (NPI)
 - **Email:** Not public – call office
-- **Specialties:** Interventional cardiology
-- **Notes:** NPI 1144411745 (individual, interventional cardiology, updated 2024-07-03) at Ozone Park; group NPI 1679148464 'Complete Heart and Vascular Care PC' (2021) at 2051 Flatbush Ave, Brooklyn – not on the Brooklyn list, so kept here. No accredited office lab found in AAAHC/QuadA data – verify an office cath/peripheral lab before outreach. Snippet gave no phone.
-- **Sources:** everydayhealth.care/providers/561859/ankur-raju-shah-md; npiregistry.cms.hhs.gov (NPI 1144411745; group NPI 1679148464)
+- **Specialties:** Interventional cardiology; office PAD atherectomy, RF vein ablation, vascular ultrasound
+- **Notes:** NPI 1144411745 (individual, interventional cardiology, updated 2024-07-03) at Ozone Park; group NPI 1679148464 'Complete Heart and Vascular Care PC' (2021) at 2051 Flatbush Ave, Brooklyn – not on the Brooklyn list, so kept here. Office lab supported by CMS data: Dr. Shah's 2024 Medicare billing at 100-12 101st Ave, Ozone Park shows office lower-extremity atherectomy (CPT 37225, 12; 37229, 15), RF vein ablation (36475, 69) and sclerotherapy, plus arterial/venous duplex; coronary caths are billed in facilities. Snippet gave no phone.
+- **Sources:** everydayhealth.care/providers/561859/ankur-raju-shah-md; npiregistry.cms.hhs.gov (NPI 1144411745; group NPI 1679148464); data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1144411745: 37225, 37229, 36475 in office)
 
 ---
 
@@ -142,12 +142,12 @@ Registry-verified on 2026-12-11: every facility was re-checked against the NPI r
 - **Tier:** B – Independent ASC
 - **Address:** 23-25 31st St, 2nd Fl, Astoria, NY 11105
 - **Phone:** (718) 932-1234 (CMS and new NPI); alt. (347) 417-9097 (older NPI)
-- **Website:** tecqasc.com (AAAHC listing)
+- **Website:** Not confirmed
 - **Contact:** Yvonne Baskin – Administrator (NPI, Oct 2026); earlier administrator Brian Marmor (2015 NPI). Affiliated practice: Metropolitan Gastroenterology (same building)
 - **Email:** Not public – call facility
 - **Specialties:** Colonoscopy, upper endoscopy
 - **Notes:** CMS: certified 2016-07-20, active; 1,039 colonoscopy cases in 2025 quality data. A new NPI for 'The Endoscopy Center of Queens, LLC' (1619871589) was issued 2026-10-05 at Suite 200 alongside the original 'Inc' NPI (1457725392) – possible reorganization or ownership change; ask. Same building as Vein Treatment Clinic Astoria (chain).
-- **Sources:** carelistings.com/surgical-centers/astoria-ny/the-endoscopy-center-of-queens/5ace88a393efd2372f988403; opengovny.com/health-facility/9897; beckersasc.com – Metropolitan Gastroenterology receives accreditation; npiregistry.cms.hhs.gov (NPI 1457725392; 1619871589); data.cms.gov POS iQIES file Q3 2026 (dataset 086e48c4) – CCN 33C0001163; data.cms.gov ASC Quality Measures (4jcv-atw7, 2025 data); aaahc.org/find-accredited-organizations/?city=Astoria
+- **Sources:** carelistings.com/surgical-centers/astoria-ny/the-endoscopy-center-of-queens/5ace88a393efd2372f988403; opengovny.com/health-facility/9897; beckersasc.com – Metropolitan Gastroenterology receives accreditation; npiregistry.cms.hhs.gov (NPI 1457725392; 1619871589); data.cms.gov POS iQIES file Q3 2026 (dataset 086e48c4) – CCN 33C0001163; data.cms.gov ASC Quality Measures (4jcv-atw7, 2025 data)
 
 ---
 
@@ -198,12 +198,12 @@ Registry-verified on 2026-12-11: every facility was re-checked against the NPI r
 - **Tier:** B – Independent ASC
 - **Address:** 36-36 Main St, Suite 1S, Flushing, NY 11354
 - **Phone:** (347) 592-1120 (NPI); alt. (917) 733-1836 (CMS)
-- **Website:** nyqsc.org (AAAHC listing)
+- **Website:** Not confirmed
 - **Contact:** Brian Pun – Managing Member (NPI authorized official); administrator not public
 - **Email:** Not public – call facility
-- **Specialties:** General surgery, ophthalmology, orthopedics, podiatry, urology, dentistry, anesthesia (AAAHC); endoscopy (CMS)
-- **Notes:** Status resolved: OPEN. CMS certified 2021-04-16 with no termination and reported 2025 quality data; AAAHC lists current Medicare Deemed Status accreditation; NPI 1083220123 updated 2025-02-05. The MapQuest 'CLOSED' flag (snippet) is wrong. Snippet alt. (718) 425-4850 not in any registry.
-- **Sources:** carelistings.com/surgical-centers/flushing-ny/queens-surgical-center-llc/619b16a54ddd7966636c0f01; opengovny.com/health-facility/13957; npiregistry.cms.hhs.gov (NPI 1083220123); data.cms.gov POS iQIES file Q3 2026 (dataset 086e48c4) – CCN 33C0001192; data.cms.gov ASC Quality Measures (4jcv-atw7, 2025 data); aaahc.org/find-accredited-organizations/?city=Flushing
+- **Specialties:** Endoscopy, OB/GYN, orthopedics, pain, other (CMS POS service flags)
+- **Notes:** Status resolved: OPEN. CMS certified 2021-04-16 with no termination and reported 2025 quality data; CMS POS names AAAHC as its accreditor; NPI 1083220123 updated 2025-02-05. The MapQuest 'CLOSED' flag (snippet) is wrong. Snippet alt. (718) 425-4850 not in any registry.
+- **Sources:** carelistings.com/surgical-centers/flushing-ny/queens-surgical-center-llc/619b16a54ddd7966636c0f01; opengovny.com/health-facility/13957; npiregistry.cms.hhs.gov (NPI 1083220123); data.cms.gov POS iQIES file Q3 2026 (dataset 086e48c4) – CCN 33C0001192; data.cms.gov ASC Quality Measures (4jcv-atw7, 2025 data)
 
 ---
 
@@ -217,7 +217,7 @@ Registry-verified on 2026-12-11: every facility was re-checked against the NPI r
 - **Email:** Not public – call facility
 - **Specialties:** Colonoscopy, upper endoscopy
 - **Chain:** Frontier Healthcare (ASC management partner)
-- **Notes:** Physician-owned, opened with Frontier Healthcare (NY ASC management co.). NPI 1861743601 (updated 2026-07-01) gives dba 'SoHo Ambulatory Surgery Center' – the same LLC runs that Manhattan site (168 Centre St), which explains the (212) number in the snippet. CMS: certified 2013-10-17, active; 738 colonoscopy cases in 2025 quality data; CMS accreditor code is not AAAHC (likely Joint Commission). Dr. Yao also signs ABC Medical Services PLLC (NPI 1538485149, 132-52 41st Ave). PHHPC contingent approval early 2023. Frontier stays a management partner – tier B per decisions 2026-12-11.
+- **Notes:** Physician-owned, opened with Frontier Healthcare (NY ASC management co.). NPI 1861743601 (updated 2026-07-01) gives dba 'SoHo Ambulatory Surgery Center' – the same LLC runs that Manhattan site (168 Centre St), which explains the (212) number in the snippet. CMS: certified 2013-10-17, active; 738 colonoscopy cases in 2025 quality data; CMS POS names The Joint Commission as accreditor. Dr. Yao also signs ABC Medical Services PLLC (NPI 1538485149, 132-52 41st Ave). PHHPC contingent approval early 2023. Frontier stays a management partner – tier B per decisions 2026-12-11.
 - **Sources:** carelistings.com/surgical-centers/flushing-ny/flushing-endoscopy-center-llc/5ace88a293efd2372f9883cf; beckersasc.com – Frontier Healthcare opens Flushing Endoscopy; wadsworth.org/node/510009; health.ny.gov PHHPC 2023-02-09 agenda; npiregistry.cms.hhs.gov (NPI 1861743601); data.cms.gov POS iQIES file Q3 2026 (dataset 086e48c4) – CCN 33C0001140; data.cms.gov ASC Quality Measures (4jcv-atw7, 2025 data)
 
 ---
@@ -242,13 +242,13 @@ Registry-verified on 2026-12-11: every facility was re-checked against the NPI r
 - **Tier:** B – Independent ASC
 - **Address:** 95-25 Queens Blvd, 3rd Fl, Rego Park, NY 11374
 - **Phone:** (718) 406-8000 (NPI and CMS)
-- **Website:** queensboulevardendo.com (QuadA directory data)
+- **Website:** Not confirmed
 - **Contact:** Dr. Azeem Khan, MD – Owner (NPI authorized official); co-founder Dr. Thomas Izquierdo, MD (2013 press); administrator not public
 - **Email:** Not public – call facility
 - **Specialties:** Colonoscopy, upper endoscopy
 - **Chain:** Frontier Healthcare (ASC management partner)
-- **Notes:** NPI 1558612762 (updated 2022). CMS: certified 2013-07-19, active, 4 rooms (snippet said 5); 448 colonoscopy cases in 2025 quality data. QuadA's directory lists it as a Medicare ASC; not in the current AAAHC directory (2013 press said AAAHC). Medicare-certified, so the directory claim 'not accepting Medicare' is wrong. Opened March 2013 with Frontier Healthcare.
-- **Sources:** prnewswire.com – Queens gastroenterologists open endoscopy center in Rego Park; beckersasc.com – Queens Boulevard Endoscopy Center earns AAAHC accreditation; doctor.webmd.com/practice/queens-boulevard-endoscopy-center-32458567-6296-4633-8f59-481568402c59; npiregistry.cms.hhs.gov (NPI 1558612762); data.cms.gov POS iQIES file Q3 2026 (dataset 086e48c4) – CCN 33C0001131; data.cms.gov ASC Quality Measures (4jcv-atw7, 2025 data); quada.org/facility-directory (directory data file)
+- **Notes:** NPI 1558612762 (updated 2022). CMS: certified 2013-07-19, active, 4 rooms (snippet said 5); 448 colonoscopy cases in 2025 quality data. CMS POS names AAAASF as its current accreditor (2013 press said AAAHC). Medicare-certified, so a directory claim 'not accepting Medicare' is wrong. Opened March 2013 with Frontier Healthcare.
+- **Sources:** prnewswire.com – Queens gastroenterologists open endoscopy center in Rego Park; doctor.webmd.com/practice/queens-boulevard-endoscopy-center-32458567-6296-4633-8f59-481568402c59; beckersasc.com – Queens Boulevard Endoscopy Center earns AAAHC accreditation; npiregistry.cms.hhs.gov (NPI 1558612762); data.cms.gov POS iQIES file Q3 2026 (dataset 086e48c4) – CCN 33C0001131; data.cms.gov ASC Quality Measures (4jcv-atw7, 2025 data)
 
 ---
 
@@ -261,8 +261,8 @@ Registry-verified on 2026-12-11: every facility was re-checked against the NPI r
 - **Contact:** Christine Keane – Authorized Official (NPI); administrator not public
 - **Email:** Not public – call facility
 - **Specialties:** Cataract and oculoplastic surgery
-- **Notes:** Added in the registry pass: independent physician-owned eye ASC, Medicare-certified since 1986 (CMS), AAAHC-accredited, reported 2025 quality data. NPI 1851343719 updated 2025-03-25. Not in any other NY list.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1851343719); data.cms.gov POS iQIES file Q3 2026 (dataset 086e48c4) – CCN 33C0001003; data.cms.gov ASC Quality Measures (4jcv-atw7, 2025 data); aaahc.org/find-accredited-organizations/?city=Astoria
+- **Notes:** Added in the registry pass: independent physician-owned eye ASC, Medicare-certified since 1986 (CMS POS, active, accreditor AAAHC per CMS POS), reported 2025 quality data. NPI 1851343719 (ambulatory surgical / ophthalmologic surgery taxonomies) updated 2025-03-25, same address and phone. Kept after the rule-0 clean-up: CMS POS and NPI confirm it. Not in any other NY list.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1851343719); data.cms.gov POS iQIES file Q3 2026 (dataset 086e48c4) – CCN 33C0001003; data.cms.gov ASC Quality Measures (4jcv-atw7, 2025 data)
 
 ---
 
@@ -274,9 +274,9 @@ Registry-verified on 2026-12-11: every facility was re-checked against the NPI r
 - **Website:** emuhealth.com
 - **Contact:** Daniel Lowy – CEO (NPI authorized official); administrator not public
 - **Email:** Not public – use website contact form or call
-- **Specialties:** Ophthalmology, orthopedics, pain, podiatry, urology, general and plastic surgery, dentistry (AAAHC)
-- **Notes:** Added in the registry pass. Medicare-certified since 1992 (CMS), AAAHC Medicare deemed status; in 2025 ASC quality file (few reportable cases). NPI 1265988182 (updated 2019). Ownership not confirmed – appears independent (EMU Health multi-specialty group); verify. Not in any other NY list.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1265988182); data.cms.gov POS iQIES file Q3 2026 (dataset 086e48c4) – CCN 33C0001029; data.cms.gov ASC Quality Measures (4jcv-atw7, 2025 data); aaahc.org/find-accredited-organizations/?city=Glendale; emuhealth.com/service-item/ambulatory-surgery-center/
+- **Specialties:** Ophthalmology, orthopedics, pain, podiatry, OB/GYN, ENT, plastic surgery, dentistry, other (CMS POS service flags)
+- **Notes:** Added in the registry pass. Medicare-certified since 1992 (CMS POS, active; accreditor AAAHC per CMS POS); in 2025 ASC quality file (few reportable cases). NPI 1265988182 (updated 2019; also NPIs 1588115042 and 1912458159 for EMUSC, LLC at the same address). Kept after the rule-0 clean-up: CMS POS and NPI confirm it. Ownership not confirmed – appears independent (EMU Health multi-specialty group); verify. Not in any other NY list.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1265988182); data.cms.gov POS iQIES file Q3 2026 (dataset 086e48c4) – CCN 33C0001029; data.cms.gov ASC Quality Measures (4jcv-atw7, 2025 data); emuhealth.com/service-item/ambulatory-surgery-center/
 
 ---
 
@@ -290,8 +290,8 @@ Registry-verified on 2026-12-11: every facility was re-checked against the NPI r
 - **Email:** Not public – corporate
 - **Specialties:** Vein ablation, PAD, UFE
 - **Chain:** USA Clinics Group
-- **Notes:** Chain already logged. All five sites confirmed by NPI, each a separate LLC signed by Yan or Flora Katsnelson (Northbrook IL): Queens Professional Medical Services of NY (Forest Hills, NPI 1184138091), Jamaica Queens Professional Medical Services of NY (1578080966), Corona Medical of NY (Jackson Heights, 1437691920), Astoria Medical of NY (1790156982), USA Professional Medical Services of NY (Ridgewood, 1962895680). Forest Hills and Jamaica are AAAHC-accredited office-based surgery suites (IR/vascular).
-- **Sources:** usaveinclinics.com/company/locations/new-york/queens; usafibroidcenters.com/locations/queens; z1biz.com USA Vascular Centers listing; npiregistry.cms.hhs.gov (NPI 1184138091, 1578080966, 1437691920, 1790156982, 1962895680); aaahc.org/find-accredited-organizations/?city=Forest Hills, ?city=Jamaica
+- **Notes:** Chain already logged. All five sites confirmed by NPI, each a separate LLC signed by Yan or Flora Katsnelson (Northbrook IL): Queens Professional Medical Services of NY (Forest Hills, NPI 1184138091), Jamaica Queens Professional Medical Services of NY (1578080966), Corona Medical of NY (Jackson Heights, 1437691920), Astoria Medical of NY (1790156982), USA Professional Medical Services of NY (Ridgewood, 1962895680). [accreditation detail removed] None of the five is in the CMS POS ASC file.
+- **Sources:** usaveinclinics.com/company/locations/new-york/queens; usafibroidcenters.com/locations/queens; z1biz.com USA Vascular Centers listing; npiregistry.cms.hhs.gov (NPI 1184138091, 1578080966, 1437691920, 1790156982, 1962895680); data.cms.gov POS iQIES file Q3 2026 (dataset 086e48c4) (no Queens USA Clinics CCN)
 
 ---
 
@@ -305,8 +305,8 @@ Registry-verified on 2026-12-11: every facility was re-checked against the NPI r
 - **Email:** Not public – corporate
 - **Specialties:** EVLA, RFA, VenaSeal, Varithena, sclerotherapy, microphlebectomy
 - **Chain:** Metro Vein Centers
-- **Notes:** Chain already logged. No Metro Vein Centers organization NPI found in NY. Dr. LoPresti's NPI (1417047648) lists 108-10 72nd Ave, Forest Hills, (718) 261-1471, where his Forest Hills Surgical Care PLLC (NPI 1881087161) is a QuadA-accredited office surgery suite (website medvein.com) – check whether that is Metro Vein's Forest Hills site or his own practice; the 68-60 Austin St address is from the chain's site only.
-- **Sources:** metroveincenters.com/locations/new-york/queens-forest-hills; metroveincenters.com/locations/new-york/queens-astoria; care.healthline.com/find-care/provider/dr-philip-lopresti-1417047648; zocdoc.com/doctor/omar-tamimi-md-1032034; npiregistry.cms.hhs.gov (NPI 1417047648; 1881087161); quada.org/facility-directory (directory data file)
+- **Notes:** Chain already logged. No Metro Vein Centers organization NPI found in NY. Dr. LoPresti's NPI (1417047648) lists 108-10 72nd Ave, Forest Hills, (718) 261-1471, where he also has Forest Hills Surgical Care PLLC (NPI 1881087161); his 2024 Medicare billing at that address shows office sclerotherapy (CPT 36465) and venous duplex. Check whether that is Metro Vein's Forest Hills site or his own practice; the 68-60 Austin St address is from the chain's site only. [accreditation detail removed]
+- **Sources:** metroveincenters.com/locations/new-york/queens-forest-hills; metroveincenters.com/locations/new-york/queens-astoria; care.healthline.com/find-care/provider/dr-philip-lopresti-1417047648; zocdoc.com/doctor/omar-tamimi-md-1032034; npiregistry.cms.hhs.gov (NPI 1417047648; 1881087161); data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1417047648)
 
 ---
 
@@ -345,12 +345,12 @@ Registry-verified on 2026-12-11: every facility was re-checked against the NPI r
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 45-64 Francis Lewis Blvd, Suite 200, Bayside, NY 11361
 - **Phone:** (929) 258-7720
-- **Website:** northqsc.com (QuadA directory data)
+- **Website:** Not confirmed
 - **Contact:** Anthony DeGradi – Managing Partner (NPI authorized official); supply chain via New York Eye and Ear Infirmary of Mount Sinai (not public)
 - **Email:** Not public – call facility
 - **Specialties:** Ophthalmology and other surgery
 - **Chain:** Mount Sinai Health System (New York Eye and Ear Infirmary)
-- **Notes:** NEW group for chains.md: opened by NYEE of Mount Sinai (2014 report); likely on Mount Sinai contracts. Benchmark pitch only. NPI 1851717383 updated 2026-12-10. CMS: certified 2015-05-07, active; accreditor code is not AAAHC and it is not in AAAHC's Bayside listing (snippet said AAAHC). CMS phone (781) 812-4465. Current Mount Sinai stake not confirmed by a registry – verify.
+- **Notes:** NEW group for chains.md: opened by NYEE of Mount Sinai (2014 report); likely on Mount Sinai contracts. Benchmark pitch only. NPI 1851717383 updated 2026-12-10. CMS: certified 2015-05-07, active; CMS POS names The Joint Commission as accreditor (snippet and a Becker's item said AAAHC). CMS phone (781) 812-4465. Current Mount Sinai stake not confirmed by a registry – verify.
 - **Sources:** carelistings.com/surgical-centers/bayside-ny/north-queens-surgical-center/5ace88a293efd2372f9883d4; npiregistry.cms.hhs.gov (NPI 1851717383); qns.com/2014/11/mount-sinai-medical-center-opening-in-new-bayside-office-and-retail-building/; beckersasc.com – AAAHC accredits North Queens Surgical Center; data.cms.gov POS iQIES file Q3 2026 (dataset 086e48c4) – CCN 33C0001146; data.cms.gov ASC Quality Measures (4jcv-atw7, 2025 data)
 
 ---

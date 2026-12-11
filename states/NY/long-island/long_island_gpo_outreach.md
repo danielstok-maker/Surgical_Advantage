@@ -1,4 +1,4 @@
-# Long Island (Nassau & Suffolk), NY GPO outreach: 33 prospects
+# Long Island (Nassau & Suffolk), NY GPO outreach: 31 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -8,59 +8,57 @@ Priority tiers: **A** = independent vascular/IR/OBL (best fit) · **B** = indepe
 
 Searched on 2026-12-11.
 
-Email drafts paused – list only. ASC list built from the CMS ASC Quality Measures dataset (30 Medicare-certified ASCs in Nassau/Suffolk) with NPI registry checks; vascular practices from NPI taxonomy searches (Vascular Surgery, Vascular & Interventional Radiology). Many LI ASCs are hospital JVs (Northwell, Catholic Health/Regent) or Optum – listed as tier C. Hospital-employed vascular groups (Northwell, NYU Langone, Stony Brook, Mount Sinai South Nassau, Mather's 'Vascular Associates of Long Island' in East Setauket) excluded. Left off: Empire State Interventional & Endovascular / Empire Vascular (Dr. Rami Sartawi, 377 Pearsall Ave, Cedarhurst; directories list Manhattan offices at 635 Madison Ave / 1041 3rd Ave – left for the Manhattan search); Pear Vascular Care (Bellmore NPI, 212 phone – likely Manhattan-based). Not listed pending checks: Atlantic SC LLC (West Islip) and Hauppauge SC LLC (likely Northwell JVs), Lynbrook SC LLC / South Shore Ambulatory Surgery Center (444 Merrick Rd, Lynbrook; possibly the same JV pattern), OSSM Surgical Institute (Syosset), Long Island Vascular Center (Dr. John B. Chang, 1050 Northern Blvd, Roslyn; NPI not updated since 2010). profiles.health.ny.gov and the chain websites could not be read from this session; NYS details came from opengovny/wadsworth snippets. QuadA directory (full LI list checked) added Heart and Health Medical and confirmed accredited office suites for Suffolk Vascular Associates (3 sites), Vascular Surgery Associates of Suffolk County, LI Heart & Vascular Specialists and LI Vein Care & Surgery. Left off from QuadA: Premier Cardiology Consultants (2001 Marcus Ave, Lake Success; QuadA outpatient procedural; its physicians appear on nyulangone.org – likely NYU Langone-affiliated, verify), Integravascular (14 Franklin Pl, Woodmere – Dr. Rami Sartawi's group, see Manhattan note), hospital-group sites (NYU Langone Vascular Surgery Associates-Mineola, Mather Medical Group Vascular Surgery, North Shore-LIJ Vascular Associates of LI). The IAC locator could not be queried from this session; Medicare Care Compare data came from the same CMS ASC dataset. Pain-only practices removed 2026-12-11 (outside device categories, per main chat): Ainsworth Surgical Center.
+Email drafts paused – list only. ASC list built from the CMS ASC Quality Measures dataset (30 Medicare-certified ASCs in Nassau/Suffolk) with NPI registry checks; vascular practices from NPI taxonomy searches (Vascular Surgery, Vascular & Interventional Radiology). Many LI ASCs are hospital JVs (Northwell, Catholic Health/Regent) or Optum – listed as tier C. Hospital-employed vascular groups (Northwell, NYU Langone, Stony Brook, Mount Sinai South Nassau, Mather's 'Vascular Associates of Long Island' in East Setauket) excluded. Left off: Empire State Interventional & Endovascular / Empire Vascular (Dr. Rami Sartawi, 377 Pearsall Ave, Cedarhurst; directories list Manhattan offices at 635 Madison Ave / 1041 3rd Ave – left for the Manhattan search); Pear Vascular Care (Bellmore NPI, 212 phone – likely Manhattan-based). Not listed pending checks: Atlantic SC LLC (West Islip) and Hauppauge SC LLC (likely Northwell JVs), Lynbrook SC LLC / South Shore Ambulatory Surgery Center (444 Merrick Rd, Lynbrook; possibly the same JV pattern), OSSM Surgical Institute (Syosset), Long Island Vascular Center (Dr. John B. Chang, 1050 Northern Blvd, Roslyn; NPI not updated since 2010). profiles.health.ny.gov and the chain websites could not be read from this session; NYS details came from opengovny/wadsworth snippets. Office-lab claims for Suffolk Vascular Associates, Vascular Surgery Associates of Suffolk County and LI Heart & Vascular Specialists rest on 2024 Medicare billing by NPI (data.cms.gov: in-office atherectomy/angioplasty); Heart and Health Medical is marked 'office lab unconfirmed'. ASC accreditors, where given, are per CMS POS. Left off: Premier Cardiology Consultants (2001 Marcus Ave, Lake Success; its physicians appear on nyulangone.org – likely NYU Langone-affiliated, verify), Integravascular (14 Franklin Pl, Woodmere – Dr. Rami Sartawi's group, see Manhattan note), hospital-group sites (NYU Langone Vascular Surgery Associates-Mineola, Mather Medical Group Vascular Surgery, North Shore-LIJ Vascular Associates of LI). Medicare Care Compare data came from the same CMS ASC dataset. Pain-only practices removed 2026-12-11 (outside device categories, per main chat): Ainsworth Surgical Center. Clean-up 2026-12-11 under rule 0: citations of accreditation directories whose terms forbid commercial/automated use were removed; facts that came only from them (extra Suffolk Vascular sites, accredited-suite claims, directory phone lines) are removed or marked '[accreditation detail removed]'. Dropped 2026-12-11 under rule 0: Long Island Vein Care & Surgery, PLLC (1325 Franklin Ave, Garden City; Dr. Edwin Rosenwasser) – found only through an accreditation directory; NPI data from 2015 (physician 2009), no website, and no Medicare billing by Dr. Rosenwasser 2020-2024, so no allowed source shows it active. Heart and Health Medical, PLLC (Dr. David Kavesteen; Massapequa / North Babylon) dropped 2026-12-11: 2024 Medicare billing shows diagnostics only, no office peripheral procedures, so it doesn't fit tier A.
 
 ## Prospect list
 
 | # | Tier | Facility | Type | Address | Phone | Key contact |
 |---|---|---|---|---|---|---|
-| 1 | A | Suffolk Vascular Associates / Vascular Interventional Services, PLLC (Suffolk Vascular & Vein Center) | Vascular surgery practice with office-based endovascular suite (OBL) – multi-site | 1110B Hallock Ave, Port Jefferson Station, NY 11776 (QuadA-listed sites also at 1324 Motor Pkwy, Hauppauge 11749 and 1149 Old Country Rd, Riverhead 11901) | (631) 476-9100 (NPI/QuadA); Hauppauge (631) 979-0222; Riverhead (631) 591-9003 (QuadA) | Dr. Robert M. Pollina, MD – Owner/President, Vascular Surgeon (NPI authorized official) |
-| 2 | A | Long Island Heart and Vascular Specialists / Empire City Heart and Vascular Specialists, PC | Cardiology practice offering peripheral vascular intervention (IAC-accredited per listing) | 1600 Stewart Ave, Suite 105, Westbury, NY 11590 | (516) 833-5505 (NPI; alt. (516) 833-5566; older NPI line (347) 350-7225) | Dr. Karthik Gujja, MD – Owner/Medical Director, Cardiologist (NPI authorized official) |
-| 3 | A | Heart and Health Medical, PLLC | Cardiology practice with QuadA-accredited office surgical suite – multi-site | 6175 Sunrise Hwy, Massapequa, NY 11758 (QuadA 'Outpatient Surgical' site); also 1350 Deer Park Ave, North Babylon 11703; listings add Plainview, Coram, Levittown | (516) 804-2100 (Massapequa, QuadA/WebMD; NPI (516) 643-4654); North Babylon (631) 482-1355 | Dr. David Kavesteen, MD, FACC – Managing Partner (NPI authorized official) |
-| 4 | A | Medford Dialysis Access, P.C. | Dialysis-access / interventional office (NPI taxonomy: Vascular & Interventional Radiology) | 3241 Route 112, Bldg 7, Medford, NY 11763 | (631) 732-4600 (NPI) | Dr. Purshotam Nagwani, MD – President/Owner (NPI authorized official; nephrologist, Eastern Suffolk Nephrology, Riverhead) |
-| 5 | A | Great South Bay Surgical Associates and Vascular Lab, LLP | Vascular / general surgery group with vascular lab; vein division (Island Vein Specialists) | 580 Union Blvd, West Islip, NY 11795 | (631) 321-6801 (NPI; fax (631) 321-3869) | Dr. John W. Francfort, MD; Dr. John F. Gallagher, MD (also Director, Island Vein Specialists); Dr. Michael J. Sacca, MD (Co-Director, vascular lab). Denise Bello – Office Manager (NPI) |
-| 6 | A | Long Island Laser Center for Vein Treatment | Vein / vascular surgery office (office-based vein procedures) | 175 Jericho Tpke, Suite 201, Syosset, NY 11791 | (516) 682-4800 (NPI/Vitals; alt. 1-888-334-8346) | Dr. Hormoz Mansouri, MD, FACS – Surgeon (listed with center). Also listed: Alla Khalfin, Julie Ann Skulikidis |
-| 7 | A | The Vein Center at Port Washington (John Zarcone, MD, PC / Zarcone Vein & Aesthetics) | Vein practice (office-based vein procedures) – 2 sites | 639 Port Washington Blvd, Port Washington, NY 11050 (second office 3556 Richmond Ave, Staten Island 10312) | (516) 883-2212 (NPI); Staten Island (718) 227-8346 | Dr. John Zarcone, MD – Physician/Owner (NPI authorized official) |
-| 8 | A | North Shore Vascular Surgery, PC | Private vascular surgery practice | 620 Belle Terre Rd, Suite 2, Port Jefferson, NY 11777 | (631) 524-5960 (NPI) | Dr. Ahmad F. Bhatti, MD – Vascular Surgeon/Owner (NPI authorized official) |
-| 9 | A | Vascular Surgery Associates of Suffolk County, PLLC | Vascular surgery / vein practice (QuadA-accredited outpatient procedural suite) | 33 Medford Ave, Suite A, Patchogue, NY 11772 | (631) 569-5410 (NPI) | Dr. Ravi Pulipati – vascular physician (Medifind/NPI address). Danielle Cowan – Manager (NPI authorized official) |
-| 10 | A | Long Island Vascular and Endovascular Surgery, PC | Vascular / endovascular surgery practice | 300 E Main St, Suite 2, Smithtown, NY 11787 | (631) 298-7720 (NPI) | Dr. Gustavo Torres, MD – Owner (NPI authorized official) |
-| 11 | A | Long Island Vein Care & Surgery, PLLC | Vein / surgery office (QuadA 'Outpatient Surgical' listing) | 1325 Franklin Ave, Suite 103B, Garden City, NY 11530 | (516) 536-1818 (NPI) | Dr. Edwin Rosenwasser – President (NPI authorized official) |
-| 12 | B | Port Jefferson Surgery Center (Port Jefferson ASC, LLC) | Multi-specialty ASC (Medicare-certified) | 1500 Route 112, Bldg 3, Port Jefferson Station, NY 11776 | (720) 287-5362 (NPI – manager line); local number not confirmed | Lisa Austin – Manager (NPI authorized official) |
-| 13 | B | North Shore Surgi-Center, Inc. | Multi-specialty ASC (Medicare-certified; open since 1989) | 989 W Jericho Tpke, Smithtown, NY 11787 | (631) 864-7100 (NPI) | Brian A. Slepian, MD – Director (NYS Wadsworth record). Paula Bruno – Billing Manager (NPI) |
-| 14 | B | Long Island Ambulatory Surgery Center (LIASC) | ASC – ophthalmic focus (SightMD); NYS lists multi-specialty | 601 Suffolk Ave, Brentwood, NY 11717 | (631) 231-4949 (NPI) | John G. Passarelli, MD – Director (NYS Wadsworth record). Ellen Winter – Nurse/Administrator (NPI, 2017) |
-| 15 | B | Progressive Surgery Center, LLC | Multi-specialty ASC (AAAHC per listing; Medicare-certified) | 340 Broadhollow Rd, Farmingdale, NY 11735 | (631) 694-0000 (NPI) | Kendel McKenna – Administrator (NPI, 2012 – may be dated) |
-| 16 | B | Long Island Hand & Orthopedic Surgery Center, LLC | Orthopedic / hand ASC (Medicare-certified) | 166 E Main St, Huntington, NY 11743 | (631) 427-4263 (NPI) | Jerry Ellstein – President (NPI authorized official) |
-| 17 | B | Island Eye Surgicenter, LLC | Ophthalmic ASC (Medicare-certified) | 1500 Jericho Tpke, Westbury, NY 11590 (CMS lists Carle Place) | (516) 877-2400 (NPI) | Sarah Malaniak – Executive Director (NPI authorized official) |
-| 18 | B | Star Surgical Suites (Star Suites, LLC) | ASC (Medicare-certified; NYS DTC opened 2020) – GI/endoscopy and anesthesia | 623 Stewart Ave, Suite 101, Garden City, NY 11530 | (516) 650-3355 (NPI; alt. (516) 222-7827 on Wadsworth lab record) | Inessa Montes – Administrator (NPI authorized official) |
-| 19 | B | New Hyde Park Endoscopy (NHPE, LLC) + Northeast Endoscopy, LLC | GI / endoscopy ASCs (both Medicare-certified) – same physician owners | 1991 Marcus Ave, Suite M202, New Hyde Park, NY 11042 (second center: 235 N Belle Mead Ave, East Setauket, NY 11733) | NHPE (317) 796-7565 (NPI – out-of-state line, likely billing/manager); Northeast Endoscopy (631) 675-2777 | Dr. Nilesh Mehta, MD – Medical Director, NHPE (NPI). Suzan Sattler – VP, Northeast Endoscopy (NPI) |
-| 20 | B | Great South Bay Endoscopy Center, LLC | GI / endoscopy ASC (Medicare-certified) | 260 Patchogue Yaphank Rd, Suite C, East Patchogue, NY 11772 | (631) 307-9181 (NPI) | Alicia Mohan – Administrator (NPI authorized official) |
-| 21 | B | Meadowbrook Endoscopy Center | GI / endoscopy ASC (Medicare-certified; freestanding) | 865 Merrick Ave, Suite 150N, Westbury, NY 11590 | (516) 542-3636 (NPI) | Gautam M. Reddy, MD – Director (NYS Wadsworth record). Jennifer Baldock – Officer (NPI) |
-| 22 | B | Long Island Center for Digestive Health | GI / endoscopy ASC (Medicare-certified) | 106 Charles Lindbergh Blvd, Uniondale, NY 11553 | (516) 794-1868 (NPI) | Sharon Hohlfeld – Co-Treasurer (NPI authorized official) |
-| 23 | B | Long Island Digestive Endoscopy Center | GI / endoscopy ASC (Medicare-certified) | 1500 Route 112, Bldg 5, Port Jefferson Station, NY 11776 | (631) 828-3400 (NPI) | Nina Esperance – CEO (NPI authorized official) |
-| 24 | B | Island Endoscopy Center, LLC | GI / endoscopy ASC (Medicare-certified) | 1175 Montauk Hwy, West Islip, NY 11795 | (631) 482-1652 (NPI) | Nora Viola – Administrator (NPI, 2010 – may be dated) |
-| 25 | C | Renal Focus ASC (Renal Focus ASC, LLC – Plainview) | Dialysis-access ASC (Medicare-certified ASC; NYS DTC opened 2022) | 671 Old Country Rd, Plainview, NY 11803 | (516) 898-7299 (NPI and NYS records) | Gregg Miller – Authorized Official (NPI). Yevgeny Savransky, MD – Director (NYS Wadsworth record) |
-| 26 | C | Northwell Health JV ASCs – multi-specialty (Melville Surgery Center; South Shore Surgery Center, Bay Shore; Garden City SurgiCenter; Syosset SurgiCenter) | Hospital-system joint-venture ASCs | 1895 Walt Whitman Rd, Melville 11747 (Melville SC LLC); 53 Brentwood Rd, Bay Shore 11706 (South Shore SC LLC); 400 Endo Blvd, Garden City 11530 and 240 Jericho Tpke, Syosset 11791 (Endo Group LLC) | Melville (631) 293-9700; Bay Shore NPI (781) 733-2235; Garden City (516) 832-8504; Syosset (516) 517-5300 | Northwell Health supply chain (not public) |
-| 27 | C | Northwell Health JV GI ASCs (Endoscopy Center of Long Island; Digestive Health Center of Huntington) | Hospital-system joint-venture endoscopy ASCs | 711 Stewart Ave, Suite 114, Garden City 11530; 195 E Main St, Huntington 11743 | Garden City (516) 227-2354; Huntington (631) 385-8677 | Northwell Health supply chain; Zachary Marwil – Managing Director, Endoscopy Center of LI (NPI) |
-| 28 | C | Regent Surgical Health / Catholic Health JV ASCs (East Hills Surgery Center; PrecisionCare Surgery Center) | Hospital + management-company JV ASCs | 2200 Northern Blvd, Suite 100, Greenvale 11548 (SF Nassau ASC); 28 Research Way, East Setauket 11733 (Precision SC LLC) | East Hills (516) 234-8521; PrecisionCare (631) 380-2901 | Regent Surgical Health / Catholic Health supply chain. Alene Stewart – VP (East Hills NPI); Steve Puopolo – President of Governing Body (PrecisionCare NPI) |
-| 29 | C | Optum (formerly ProHEALTH) ASCs – ProHEALTH Ambulatory Surgery Center; Optum Day-OP Ambulatory Surgery Center | Corporate-owned ASCs (UnitedHealth/Optum) | 2800 Marcus Ave, New Hyde Park (Lake Success) 11042; 225 Froehlich Farm Blvd, Woodbury 11797 (NYS record still lists 110 Willis Ave, Mineola) | ProHEALTH ASC (516) 622-7405; Day-OP (516) 557-6965 | Optum supply chain; Christine Torre – Director (NPI, both centers) |
-| 30 | C | USA Vein Clinics / USA Vascular Centers – Long Island sites (USA Clinics Group) | National OBL chain – vein, vascular | 4025 Hempstead Tpke, Bethpage 11714; 260 W Sunrise Hwy, Ste 102, Valley Stream 11581; 2350 Nesconset Hwy, Stony Brook 11790 ('coming soon' on one page – verify); possibly 1229 Broadway, Ste 103, Hewlett 11557 (NPI entity owned by Yan Katsnelson – verify brand); K & H Medical PLLC, 120 Hicksville Rd, Bethpage 11714 (Dr. Eliezer Halpert, listed as Director of Interventional Services at USA Vein Clinics & Vascular Centers; QuadA-listed) | Valley Stream entity NPI (718) 310-1100; Stony Brook entity NPI (631) 364-0617 | Corporate supply chain (not public); Yan Katsnelson – owner on Valley Stream and Hewlett NPIs |
-| 31 | C | Metro Vein Centers – Long Island sites | Vein clinic chain | 51 Atlantic Ave, Floral Park 11001 (Nassau County); 115 Broadhollow Rd, Ste 320, Melville 11747; 1500 Route 112, Bldg 10, Port Jefferson Station 11776; Merrick and Hauppauge (addresses not found) | Not confirmed – use central line on metroveincenters.com | Corporate procurement (not public) |
-| 32 | C | Vein Treatment Clinic – Long Island (VIP Medical Group) | Vein clinic chain | 350 Jericho Tpke, Suite 1A, Jericho 11753; 500 Montauk Hwy, Suite G, West Islip 11795; 225 W Montauk Hwy, Suite 3, Hampton Bays 11946 | (844) 690-1788 (central booking line) | Corporate procurement (not public); Dr. Novak – vascular surgeon named for West Islip (first name not given) |
-| 33 | C | American Access Care – Great Neck & Suffolk County (Azura Vascular Care) | Dialysis-access / vascular centers – national network | 900 Northern Blvd, Suite 140, Great Neck 11021; 32 Central Ave, Hauppauge 11788 (WebMD – verify) | Great Neck (516) 570-6818 / (516) 466-6760 (NPIs); Hauppauge (631) 582-9729 | Azura corporate supply chain; Dr. Peter Patetsios (vascular surgeon, Great Neck); Dr. Toufic Safa (AAA Vascular Care PLLC AO) |
+| 1 | A | Suffolk Vascular Associates / Vascular Interventional Services, PLLC (Suffolk Vascular & Vein Center) | Vascular surgery practice with office-based endovascular suite (OBL – supported by 2024 Medicare data) | 1110B Hallock Ave, Port Jefferson Station, NY 11776 | (631) 476-9100 (NPI) | Dr. Robert M. Pollina, MD – Owner/President, Vascular Surgeon (NPI authorized official) |
+| 2 | A | Long Island Heart and Vascular Specialists / Empire City Heart and Vascular Specialists, PC | Cardiology practice with office-based peripheral vascular intervention (OBL – supported by 2024 Medicare data) | 1600 Stewart Ave, Suite 105, Westbury, NY 11590 | (516) 833-5505 (NPI; alt. (516) 833-5566; older NPI line (347) 350-7225) | Dr. Karthik Gujja, MD – Owner/Medical Director, Cardiologist (NPI authorized official) |
+| 3 | A | Medford Dialysis Access, P.C. | Dialysis-access / interventional office (NPI taxonomy: Vascular & Interventional Radiology) | 3241 Route 112, Bldg 7, Medford, NY 11763 | (631) 732-4600 (NPI) | Dr. Purshotam Nagwani, MD – President/Owner (NPI authorized official; nephrologist, Eastern Suffolk Nephrology, Riverhead) |
+| 4 | A | Great South Bay Surgical Associates and Vascular Lab, LLP | Vascular / general surgery group with vascular lab; vein division (Island Vein Specialists) | 580 Union Blvd, West Islip, NY 11795 | (631) 321-6801 (NPI; fax (631) 321-3869) | Dr. John W. Francfort, MD; Dr. John F. Gallagher, MD (also Director, Island Vein Specialists); Dr. Michael J. Sacca, MD (Co-Director, vascular lab). Denise Bello – Office Manager (NPI) |
+| 5 | A | Long Island Laser Center for Vein Treatment | Vein / vascular surgery office (office-based vein procedures) | 175 Jericho Tpke, Suite 201, Syosset, NY 11791 | (516) 682-4800 (NPI/Vitals; alt. 1-888-334-8346) | Dr. Hormoz Mansouri, MD, FACS – Surgeon (listed with center). Also listed: Alla Khalfin, Julie Ann Skulikidis |
+| 6 | A | The Vein Center at Port Washington (John Zarcone, MD, PC / Zarcone Vein & Aesthetics) | Vein practice (office-based vein procedures) – 2 sites | 639 Port Washington Blvd, Port Washington, NY 11050 (second office 3556 Richmond Ave, Staten Island 10312) | (516) 883-2212 (NPI); Staten Island (718) 227-8346 | Dr. John Zarcone, MD – Physician/Owner (NPI authorized official) |
+| 7 | A | North Shore Vascular Surgery, PC | Private vascular surgery practice | 620 Belle Terre Rd, Suite 2, Port Jefferson, NY 11777 | (631) 524-5960 (NPI) | Dr. Ahmad F. Bhatti, MD – Vascular Surgeon/Owner (NPI authorized official) |
+| 8 | A | Vascular Surgery Associates of Suffolk County, PLLC | Vascular surgery / vein practice with office-based endovascular suite (OBL – supported by 2024 Medicare data) | 33 Medford Ave, Suite A, Patchogue, NY 11772 | (631) 569-5410 (NPI) | Dr. Ravi Pulipati – vascular physician (Medifind/NPI address). Danielle Cowan – Manager (NPI authorized official) |
+| 9 | A | Long Island Vascular and Endovascular Surgery, PC | Vascular / endovascular surgery practice | 300 E Main St, Suite 2, Smithtown, NY 11787 | (631) 298-7720 (NPI) | Dr. Gustavo Torres, MD – Owner (NPI authorized official) |
+| 10 | B | Port Jefferson Surgery Center (Port Jefferson ASC, LLC) | Multi-specialty ASC (Medicare-certified) | 1500 Route 112, Bldg 3, Port Jefferson Station, NY 11776 | (720) 287-5362 (NPI – manager line); local number not confirmed | Lisa Austin – Manager (NPI authorized official) |
+| 11 | B | North Shore Surgi-Center, Inc. | Multi-specialty ASC (Medicare-certified; open since 1989) | 989 W Jericho Tpke, Smithtown, NY 11787 | (631) 864-7100 (NPI) | Brian A. Slepian, MD – Director (NYS Wadsworth record). Paula Bruno – Billing Manager (NPI) |
+| 12 | B | Long Island Ambulatory Surgery Center (LIASC) | ASC – ophthalmic focus (SightMD); NYS lists multi-specialty | 601 Suffolk Ave, Brentwood, NY 11717 | (631) 231-4949 (NPI) | John G. Passarelli, MD – Director (NYS Wadsworth record). Ellen Winter – Nurse/Administrator (NPI, 2017) |
+| 13 | B | Progressive Surgery Center, LLC | Multi-specialty ASC (Medicare-certified; accredited by AAAHC per CMS POS) | 340 Broadhollow Rd, Farmingdale, NY 11735 | (631) 694-0000 (NPI) | Kendel McKenna – Administrator (NPI, 2012 – may be dated) |
+| 14 | B | Long Island Hand & Orthopedic Surgery Center, LLC | Orthopedic / hand ASC (Medicare-certified) | 166 E Main St, Huntington, NY 11743 | (631) 427-4263 (NPI) | Jerry Ellstein – President (NPI authorized official) |
+| 15 | B | Island Eye Surgicenter, LLC | Ophthalmic ASC (Medicare-certified) | 1500 Jericho Tpke, Westbury, NY 11590 (CMS lists Carle Place) | (516) 877-2400 (NPI) | Sarah Malaniak – Executive Director (NPI authorized official) |
+| 16 | B | Star Surgical Suites (Star Suites, LLC) | ASC (Medicare-certified; NYS DTC opened 2020) – GI/endoscopy and anesthesia | 623 Stewart Ave, Suite 101, Garden City, NY 11530 | (516) 650-3355 (NPI; alt. (516) 222-7827 on Wadsworth lab record) | Inessa Montes – Administrator (NPI authorized official) |
+| 17 | B | New Hyde Park Endoscopy (NHPE, LLC) + Northeast Endoscopy, LLC | GI / endoscopy ASCs (both Medicare-certified) – same physician owners | 1991 Marcus Ave, Suite M202, New Hyde Park, NY 11042 (second center: 235 N Belle Mead Ave, East Setauket, NY 11733) | NHPE (317) 796-7565 (NPI – out-of-state line, likely billing/manager); Northeast Endoscopy (631) 675-2777 | Dr. Nilesh Mehta, MD – Medical Director, NHPE (NPI). Suzan Sattler – VP, Northeast Endoscopy (NPI) |
+| 18 | B | Great South Bay Endoscopy Center, LLC | GI / endoscopy ASC (Medicare-certified) | 260 Patchogue Yaphank Rd, Suite C, East Patchogue, NY 11772 | (631) 307-9181 (NPI) | Alicia Mohan – Administrator (NPI authorized official) |
+| 19 | B | Meadowbrook Endoscopy Center | GI / endoscopy ASC (Medicare-certified; freestanding) | 865 Merrick Ave, Suite 150N, Westbury, NY 11590 | (516) 542-3636 (NPI) | Gautam M. Reddy, MD – Director (NYS Wadsworth record). Jennifer Baldock – Officer (NPI) |
+| 20 | B | Long Island Center for Digestive Health | GI / endoscopy ASC (Medicare-certified) | 106 Charles Lindbergh Blvd, Uniondale, NY 11553 | (516) 794-1868 (NPI) | Sharon Hohlfeld – Co-Treasurer (NPI authorized official) |
+| 21 | B | Long Island Digestive Endoscopy Center | GI / endoscopy ASC (Medicare-certified) | 1500 Route 112, Bldg 5, Port Jefferson Station, NY 11776 | (631) 828-3400 (NPI) | Nina Esperance – CEO (NPI authorized official) |
+| 22 | B | Island Endoscopy Center, LLC | GI / endoscopy ASC (Medicare-certified) | 1175 Montauk Hwy, West Islip, NY 11795 | (631) 482-1652 (NPI) | Nora Viola – Administrator (NPI, 2010 – may be dated) |
+| 23 | C | Renal Focus ASC (Renal Focus ASC, LLC – Plainview) | Dialysis-access ASC (Medicare-certified ASC; NYS DTC opened 2022) | 671 Old Country Rd, Plainview, NY 11803 | (516) 898-7299 (NPI and NYS records) | Gregg Miller – Authorized Official (NPI). Yevgeny Savransky, MD – Director (NYS Wadsworth record) |
+| 24 | C | Northwell Health JV ASCs – multi-specialty (Melville Surgery Center; South Shore Surgery Center, Bay Shore; Garden City SurgiCenter; Syosset SurgiCenter) | Hospital-system joint-venture ASCs | 1895 Walt Whitman Rd, Melville 11747 (Melville SC LLC); 53 Brentwood Rd, Bay Shore 11706 (South Shore SC LLC); 400 Endo Blvd, Garden City 11530 and 240 Jericho Tpke, Syosset 11791 (Endo Group LLC) | Melville (631) 293-9700; Bay Shore NPI (781) 733-2235; Garden City (516) 832-8504; Syosset (516) 517-5300 | Northwell Health supply chain (not public) |
+| 25 | C | Northwell Health JV GI ASCs (Endoscopy Center of Long Island; Digestive Health Center of Huntington) | Hospital-system joint-venture endoscopy ASCs | 711 Stewart Ave, Suite 114, Garden City 11530; 195 E Main St, Huntington 11743 | Garden City (516) 227-2354; Huntington (631) 385-8677 | Northwell Health supply chain; Zachary Marwil – Managing Director, Endoscopy Center of LI (NPI) |
+| 26 | C | Regent Surgical Health / Catholic Health JV ASCs (East Hills Surgery Center; PrecisionCare Surgery Center) | Hospital + management-company JV ASCs | 2200 Northern Blvd, Suite 100, Greenvale 11548 (SF Nassau ASC); 28 Research Way, East Setauket 11733 (Precision SC LLC) | East Hills (516) 234-8521; PrecisionCare (631) 380-2901 | Regent Surgical Health / Catholic Health supply chain. Alene Stewart – VP (East Hills NPI); Steve Puopolo – President of Governing Body (PrecisionCare NPI) |
+| 27 | C | Optum (formerly ProHEALTH) ASCs – ProHEALTH Ambulatory Surgery Center; Optum Day-OP Ambulatory Surgery Center | Corporate-owned ASCs (UnitedHealth/Optum) | 2800 Marcus Ave, New Hyde Park (Lake Success) 11042; 225 Froehlich Farm Blvd, Woodbury 11797 (NYS record still lists 110 Willis Ave, Mineola) | ProHEALTH ASC (516) 622-7405; Day-OP (516) 557-6965 | Optum supply chain; Christine Torre – Director (NPI, both centers) |
+| 28 | C | USA Vein Clinics / USA Vascular Centers – Long Island sites (USA Clinics Group) | National OBL chain – vein, vascular | 4025 Hempstead Tpke, Bethpage 11714; 260 W Sunrise Hwy, Ste 102, Valley Stream 11581; 2350 Nesconset Hwy, Stony Brook 11790 ('coming soon' on one page – verify); possibly 1229 Broadway, Ste 103, Hewlett 11557 (NPI entity owned by Yan Katsnelson – verify brand); K & H Medical PLLC, 120 Hicksville Rd, Bethpage 11714 (Dr. Eliezer Halpert, listed as Director of Interventional Services at USA Vein Clinics & Vascular Centers) | Valley Stream entity NPI (718) 310-1100; Stony Brook entity NPI (631) 364-0617 | Corporate supply chain (not public); Yan Katsnelson – owner on Valley Stream and Hewlett NPIs |
+| 29 | C | Metro Vein Centers – Long Island sites | Vein clinic chain | 51 Atlantic Ave, Floral Park 11001 (Nassau County); 115 Broadhollow Rd, Ste 320, Melville 11747; 1500 Route 112, Bldg 10, Port Jefferson Station 11776; Merrick and Hauppauge (addresses not found) | Not confirmed – use central line on metroveincenters.com | Corporate procurement (not public) |
+| 30 | C | Vein Treatment Clinic – Long Island (VIP Medical Group) | Vein clinic chain | 350 Jericho Tpke, Suite 1A, Jericho 11753; 500 Montauk Hwy, Suite G, West Islip 11795; 225 W Montauk Hwy, Suite 3, Hampton Bays 11946 | (844) 690-1788 (central booking line) | Corporate procurement (not public); Dr. Novak – vascular surgeon named for West Islip (first name not given) |
+| 31 | C | American Access Care – Great Neck & Suffolk County (Azura Vascular Care) | Dialysis-access / vascular centers – national network | 900 Northern Blvd, Suite 140, Great Neck 11021; 32 Central Ave, Hauppauge 11788 (WebMD – verify) | Great Neck (516) 570-6818 / (516) 466-6760 (NPIs); Hauppauge (631) 582-9729 | Azura corporate supply chain; Dr. Peter Patetsios (vascular surgeon, Great Neck); Dr. Toufic Safa (AAA Vascular Care PLLC AO) |
 
 ## Facility details
 
 ### 1. Suffolk Vascular Associates / Vascular Interventional Services, PLLC (Suffolk Vascular & Vein Center)
 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
-- **Address:** 1110B Hallock Ave, Port Jefferson Station, NY 11776 (QuadA-listed sites also at 1324 Motor Pkwy, Hauppauge 11749 and 1149 Old Country Rd, Riverhead 11901)
-- **Phone:** (631) 476-9100 (NPI/QuadA); Hauppauge (631) 979-0222; Riverhead (631) 591-9003 (QuadA)
+- **Address:** 1110B Hallock Ave, Port Jefferson Station, NY 11776
+- **Phone:** (631) 476-9100 (NPI)
 - **Website:** Not confirmed
 - **Contact:** Dr. Robert M. Pollina, MD – Owner/President, Vascular Surgeon (NPI authorized official)
 - **Email:** Not public – call (631) 476-9100
-- **Specialties:** Arterial and venous disease, PAD, DVT, varicose veins; QuadA-accredited outpatient procedural sites (3)
-- **Notes:** Three QuadA-accredited 'Outpatient Procedural' sites (Port Jefferson Station, Hauppauge, Riverhead) – one agreement could cover all. Strongest Suffolk OBL lead: separate 'Vascular Interventional Services' entity suggests an interventional suite. Two NPIs: practice 1720059926, interventional entity 1144553025; physician NPI 1013988088. Suite is 1110 vs 1110B in different sources. Fax conflicts (631-476-4919 vs 631-479-4919). Also on staff at St. Charles Hospital (Catholic Health) – practice itself appears independent.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1720059926, 1144553025, 1013988088); doctor.webmd.com/practice/suffolk-vascular-associates-3a37c2c7-4703-e211-a42b-001f29e3eb44; care.healthline.com/find-care/provider/dr-robert-pollina-1013988088; dandb.com (Suffolk Vascular Assoc, 1110 Hallock Ave); quada.org/facility-directory (hubspot-cache.json) – 3 Suffolk Vascular Associates sites
+- **Specialties:** Arterial and venous disease, PAD (office atherectomy), dialysis-access angioplasty, DVT, varicose veins (RFA)
+- **Notes:** Strongest Suffolk OBL lead: 2024 Medicare billing for Dr. Pollina (NPI 1013988088, 1110 Hallock Ave) shows office-setting lower-extremity atherectomy (CPT 37225), aortic catheterization and extremity angiography (36200, 75716), dialysis-circuit angioplasty (36902, 36907), radiofrequency vein ablation (36475) and sclerotherapy – a full office peripheral lab. Separate 'Vascular Interventional Services' entity holds the suite. Other Suffolk sites reported earlier (Hauppauge, Riverhead) are not confirmed by allowed sources – [accreditation detail removed]; ask. Two NPIs: practice 1720059926, interventional entity 1144553025; physician NPI 1013988088. Suite is 1110 vs 1110B in different sources. Fax conflicts (631-476-4919 vs 631-479-4919). Also on staff at St. Charles Hospital (Catholic Health) – practice itself appears independent.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1720059926, 1144553025, 1013988088); doctor.webmd.com/practice/suffolk-vascular-associates-3a37c2c7-4703-e211-a42b-001f29e3eb44; care.healthline.com/find-care/provider/dr-robert-pollina-1013988088; dandb.com (Suffolk Vascular Assoc, 1110 Hallock Ave); data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1013988088
 
 ---
 
@@ -73,26 +71,12 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Contact:** Dr. Karthik Gujja, MD – Owner/Medical Director, Cardiologist (NPI authorized official)
 - **Email:** Not public – call office
 - **Specialties:** General and interventional cardiology, peripheral vascular intervention, PAD, endovascular care
-- **Notes:** Listed in the QuadA accredited-facility directory. Cortico listing names 'Peripheral Vascular Intervention' among services; confirm whether PVI is done in an office lab or in hospital. Listings also mention Mineola, Richmond Hill and Ridgewood (Queens) offices – not on the Queens list; NPI main office is Westbury. Two entity NPIs: 1144828542 (Empire City), 1710472782 (LI Heart & Vascular); physician NPI 1780843086.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1144828542, 1710472782, 1780843086); cortico.health/clinics/westbury-ny/empire-city-heart-and-vascular-specialists-69776; southnassau.org/sn/find-a-doctor/1341 (Dr. Jeffrey Le – primary location LI Heart & Vascular); doctor.webmd.com/practice/long-island-heart-and-vascular-specialists-ab7e4fa0-37fa-482c-9f0f-95bcc97a85b7; mapquest.com (Long Island Heart & Vascular – IAC accredited); quada.org/facility-directory (hubspot-cache.json) – Long Island Heart and Vascular Specialist PC, 1600 Stewart Ave
+- **Notes:** 2024 Medicare billing for Dr. Gujja (NPI 1780843086, 1600 Stewart Ave Ste 105) shows office-setting lower-extremity atherectomy and stenting (CPT 37225, 37227, 37229, 37231, 37233), angioplasty (37232), IVUS (37252/37253) and vein ablation (36482, 36465) – an active office peripheral lab; coronary work is billed in a facility. Listings also mention Mineola, Richmond Hill and Ridgewood (Queens) offices – not on the Queens list; NPI main office is Westbury. Two entity NPIs: 1144828542 (Empire City), 1710472782 (LI Heart & Vascular); physician NPI 1780843086. Office lab [accreditation detail removed]. Dr. Gujja also owns NY Cardiac and Vascular Medical, PLLC, 813 Southern Blvd, Bronx, (718) 675-5520 (NPI) – a site of this practice, not listed separately in the Bronx.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1144828542, 1710472782, 1780843086); cortico.health/clinics/westbury-ny/empire-city-heart-and-vascular-specialists-69776; southnassau.org/sn/find-a-doctor/1341 (Dr. Jeffrey Le – primary location LI Heart & Vascular); doctor.webmd.com/practice/long-island-heart-and-vascular-specialists-ab7e4fa0-37fa-482c-9f0f-95bcc97a85b7; data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1780843086
 
 ---
 
-### 3. Heart and Health Medical, PLLC
-
-- **Tier:** A – Independent vascular / IR / OBL (best fit)
-- **Address:** 6175 Sunrise Hwy, Massapequa, NY 11758 (QuadA 'Outpatient Surgical' site); also 1350 Deer Park Ave, North Babylon 11703; listings add Plainview, Coram, Levittown
-- **Phone:** (516) 804-2100 (Massapequa, QuadA/WebMD; NPI (516) 643-4654); North Babylon (631) 482-1355
-- **Website:** Not confirmed
-- **Contact:** Dr. David Kavesteen, MD, FACC – Managing Partner (NPI authorized official)
-- **Email:** Not public – call (516) 804-2100
-- **Specialties:** General cardiology, atherosclerosis/PAD and blood-clot care; office procedures (scope to confirm)
-- **Notes:** Found via QuadA directory. Massapequa site is accredited as 'Outpatient Surgical'; North Babylon also listed. Not yet confirmed that peripheral angiography/intervention is done in-office – ask. Entity NPIs 1154098036 (Massapequa) and 1477725208 (North Babylon).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1154098036, 1477725208); quada.org/facility-directory (hubspot-cache.json) – Heart and Health PLLC (Massapequa), Heart and Health Medical (North Babylon); doctor.webmd.com/practice/heart-and-health-medical-pllc-a1aefe08-5718-4e36-9541-0c902738bf58; zocdoc.com/practice/heart-and-health-medical-16218
-
----
-
-### 4. Medford Dialysis Access, P.C.
+### 3. Medford Dialysis Access, P.C.
 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 3241 Route 112, Bldg 7, Medford, NY 11763
@@ -106,7 +90,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 5. Great South Bay Surgical Associates and Vascular Lab, LLP
+### 4. Great South Bay Surgical Associates and Vascular Lab, LLP
 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 580 Union Blvd, West Islip, NY 11795
@@ -120,7 +104,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 6. Long Island Laser Center for Vein Treatment
+### 5. Long Island Laser Center for Vein Treatment
 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 175 Jericho Tpke, Suite 201, Syosset, NY 11791
@@ -134,7 +118,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 7. The Vein Center at Port Washington (John Zarcone, MD, PC / Zarcone Vein & Aesthetics)
+### 6. The Vein Center at Port Washington (John Zarcone, MD, PC / Zarcone Vein & Aesthetics)
 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 639 Port Washington Blvd, Port Washington, NY 11050 (second office 3556 Richmond Ave, Staten Island 10312)
@@ -148,7 +132,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 8. North Shore Vascular Surgery, PC
+### 7. North Shore Vascular Surgery, PC
 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 620 Belle Terre Rd, Suite 2, Port Jefferson, NY 11777
@@ -162,7 +146,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 9. Vascular Surgery Associates of Suffolk County, PLLC
+### 8. Vascular Surgery Associates of Suffolk County, PLLC
 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 33 Medford Ave, Suite A, Patchogue, NY 11772
@@ -171,12 +155,12 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Contact:** Dr. Ravi Pulipati – vascular physician (Medifind/NPI address). Danielle Cowan – Manager (NPI authorized official)
 - **Email:** Not public – call (631) 569-5410
 - **Specialties:** Venous insufficiency, varicose veins, May-Thurner, stenting, angioplasty
-- **Notes:** QuadA directory lists this office as an accredited 'Outpatient Procedural' facility – in-office procedures likely. NPI updated 2025-12 – active. Stenting/angioplasty expertise listed, but office vs hospital setting not confirmed.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1477893113; Dr. Pulipati NPI 1487810305); providers.sharecare.com (Vascular Surgery Associates, Patchogue); medifind.com/doctors/ravi-pulipati/11093272; quada.org/facility-directory (hubspot-cache.json) – 33 Medford Ave, Patchogue
+- **Notes:** 2024 Medicare billing for Dr. Pulipati (NPI 1487810305, 33 Medford Ave) shows office-setting iliac angioplasty (CPT 37220/37222), lower-extremity atherectomy and stenting (37225, 37227, 37229), IVUS and laser/chemical vein ablation (36478, 36465) – an active office peripheral lab. NPI updated 2025-12 – active. Office suite [accreditation detail removed].
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1477893113; Dr. Pulipati NPI 1487810305); providers.sharecare.com (Vascular Surgery Associates, Patchogue); medifind.com/doctors/ravi-pulipati/11093272; data.cms.gov Medicare Physician & Other Practitioners – by Provider and Service, 2024 (dataset 92396110-2aed-4d63-a6a2-5d6207d46a29) – NPI 1487810305
 
 ---
 
-### 10. Long Island Vascular and Endovascular Surgery, PC
+### 9. Long Island Vascular and Endovascular Surgery, PC
 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 300 E Main St, Suite 2, Smithtown, NY 11787
@@ -190,21 +174,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 11. Long Island Vein Care & Surgery, PLLC
-
-- **Tier:** A – Independent vascular / IR / OBL (best fit)
-- **Address:** 1325 Franklin Ave, Suite 103B, Garden City, NY 11530
-- **Phone:** (516) 536-1818 (NPI)
-- **Website:** Not confirmed
-- **Contact:** Dr. Edwin Rosenwasser – President (NPI authorized official)
-- **Email:** Not public – call (516) 536-1818
-- **Specialties:** Vein care, surgery
-- **Notes:** QuadA directory lists it as an 'Outpatient Surgical' facility (accreditation dates not shown), which suggests it is active, but NPI data is from 2015 and there is no website – call to confirm before outreach.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1699155655; physician NPI 1225170723); quada.org/facility-directory (hubspot-cache.json) – 1325 Franklin Ave, Garden City
-
----
-
-### 12. Port Jefferson Surgery Center (Port Jefferson ASC, LLC)
+### 10. Port Jefferson Surgery Center (Port Jefferson ASC, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1500 Route 112, Bldg 3, Port Jefferson Station, NY 11776
@@ -219,7 +189,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 13. North Shore Surgi-Center, Inc.
+### 11. North Shore Surgi-Center, Inc.
 
 - **Tier:** B – Independent ASC
 - **Address:** 989 W Jericho Tpke, Smithtown, NY 11787
@@ -233,7 +203,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 14. Long Island Ambulatory Surgery Center (LIASC)
+### 12. Long Island Ambulatory Surgery Center (LIASC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 601 Suffolk Ave, Brentwood, NY 11717
@@ -248,7 +218,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 15. Progressive Surgery Center, LLC
+### 13. Progressive Surgery Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 340 Broadhollow Rd, Farmingdale, NY 11735
@@ -258,11 +228,11 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Email:** Not public – call (631) 694-0000
 - **Specialties:** Orthopedic/hand, general surgery, urology (listings vary)
 - **Notes:** Listing says it is led by two surgeons. Specialty lists conflict across directories.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1477645711); data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7) – CMS ID 33C0001074; opengovny.com/health-facility/6557; doctor.webmd.com/practice/progressive-surgery-center-c4b814af-9f9e-4bc6-b414-b9c234d37df0
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1477645711); data.cms.gov/provider-data ASC Quality Measures – Facility (dataset 4jcv-atw7) – CMS ID 33C0001074; opengovny.com/health-facility/6557; doctor.webmd.com/practice/progressive-surgery-center-c4b814af-9f9e-4bc6-b414-b9c234d37df0; data.cms.gov Provider of Services File – iQIES Q3 2026 (ASC records) – CCN 33C0001074 – accreditor AAAHC per CMS POS (acrdtn_type_cd 3)
 
 ---
 
-### 16. Long Island Hand & Orthopedic Surgery Center, LLC
+### 14. Long Island Hand & Orthopedic Surgery Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 166 E Main St, Huntington, NY 11743
@@ -276,7 +246,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 17. Island Eye Surgicenter, LLC
+### 15. Island Eye Surgicenter, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 1500 Jericho Tpke, Westbury, NY 11590 (CMS lists Carle Place)
@@ -290,7 +260,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 18. Star Surgical Suites (Star Suites, LLC)
+### 16. Star Surgical Suites (Star Suites, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 623 Stewart Ave, Suite 101, Garden City, NY 11530
@@ -304,7 +274,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 19. New Hyde Park Endoscopy (NHPE, LLC) + Northeast Endoscopy, LLC
+### 17. New Hyde Park Endoscopy (NHPE, LLC) + Northeast Endoscopy, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 1991 Marcus Ave, Suite M202, New Hyde Park, NY 11042 (second center: 235 N Belle Mead Ave, East Setauket, NY 11733)
@@ -318,7 +288,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 20. Great South Bay Endoscopy Center, LLC
+### 18. Great South Bay Endoscopy Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 260 Patchogue Yaphank Rd, Suite C, East Patchogue, NY 11772
@@ -333,7 +303,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 21. Meadowbrook Endoscopy Center
+### 19. Meadowbrook Endoscopy Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 865 Merrick Ave, Suite 150N, Westbury, NY 11590
@@ -347,7 +317,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 22. Long Island Center for Digestive Health
+### 20. Long Island Center for Digestive Health
 
 - **Tier:** B – Independent ASC
 - **Address:** 106 Charles Lindbergh Blvd, Uniondale, NY 11553
@@ -361,7 +331,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 23. Long Island Digestive Endoscopy Center
+### 21. Long Island Digestive Endoscopy Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 1500 Route 112, Bldg 5, Port Jefferson Station, NY 11776
@@ -375,7 +345,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 24. Island Endoscopy Center, LLC
+### 22. Island Endoscopy Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 1175 Montauk Hwy, West Islip, NY 11795
@@ -389,7 +359,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 25. Renal Focus ASC (Renal Focus ASC, LLC – Plainview)
+### 23. Renal Focus ASC (Renal Focus ASC, LLC – Plainview)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 671 Old Country Rd, Plainview, NY 11803
@@ -404,7 +374,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 26. Northwell Health JV ASCs – multi-specialty (Melville Surgery Center; South Shore Surgery Center, Bay Shore; Garden City SurgiCenter; Syosset SurgiCenter)
+### 24. Northwell Health JV ASCs – multi-specialty (Melville Surgery Center; South Shore Surgery Center, Bay Shore; Garden City SurgiCenter; Syosset SurgiCenter)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1895 Walt Whitman Rd, Melville 11747 (Melville SC LLC); 53 Brentwood Rd, Bay Shore 11706 (South Shore SC LLC); 400 Endo Blvd, Garden City 11530 and 240 Jericho Tpke, Syosset 11791 (Endo Group LLC)
@@ -419,7 +389,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 27. Northwell Health JV GI ASCs (Endoscopy Center of Long Island; Digestive Health Center of Huntington)
+### 25. Northwell Health JV GI ASCs (Endoscopy Center of Long Island; Digestive Health Center of Huntington)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 711 Stewart Ave, Suite 114, Garden City 11530; 195 E Main St, Huntington 11743
@@ -434,7 +404,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 28. Regent Surgical Health / Catholic Health JV ASCs (East Hills Surgery Center; PrecisionCare Surgery Center)
+### 26. Regent Surgical Health / Catholic Health JV ASCs (East Hills Surgery Center; PrecisionCare Surgery Center)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2200 Northern Blvd, Suite 100, Greenvale 11548 (SF Nassau ASC); 28 Research Way, East Setauket 11733 (Precision SC LLC)
@@ -449,7 +419,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 29. Optum (formerly ProHEALTH) ASCs – ProHEALTH Ambulatory Surgery Center; Optum Day-OP Ambulatory Surgery Center
+### 27. Optum (formerly ProHEALTH) ASCs – ProHEALTH Ambulatory Surgery Center; Optum Day-OP Ambulatory Surgery Center
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2800 Marcus Ave, New Hyde Park (Lake Success) 11042; 225 Froehlich Farm Blvd, Woodbury 11797 (NYS record still lists 110 Willis Ave, Mineola)
@@ -464,22 +434,22 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 30. USA Vein Clinics / USA Vascular Centers – Long Island sites (USA Clinics Group)
+### 28. USA Vein Clinics / USA Vascular Centers – Long Island sites (USA Clinics Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
-- **Address:** 4025 Hempstead Tpke, Bethpage 11714; 260 W Sunrise Hwy, Ste 102, Valley Stream 11581; 2350 Nesconset Hwy, Stony Brook 11790 ('coming soon' on one page – verify); possibly 1229 Broadway, Ste 103, Hewlett 11557 (NPI entity owned by Yan Katsnelson – verify brand); K & H Medical PLLC, 120 Hicksville Rd, Bethpage 11714 (Dr. Eliezer Halpert, listed as Director of Interventional Services at USA Vein Clinics & Vascular Centers; QuadA-listed)
+- **Address:** 4025 Hempstead Tpke, Bethpage 11714; 260 W Sunrise Hwy, Ste 102, Valley Stream 11581; 2350 Nesconset Hwy, Stony Brook 11790 ('coming soon' on one page – verify); possibly 1229 Broadway, Ste 103, Hewlett 11557 (NPI entity owned by Yan Katsnelson – verify brand); K & H Medical PLLC, 120 Hicksville Rd, Bethpage 11714 (Dr. Eliezer Halpert, listed as Director of Interventional Services at USA Vein Clinics & Vascular Centers)
 - **Phone:** Valley Stream entity NPI (718) 310-1100; Stony Brook entity NPI (631) 364-0617
 - **Website:** usaveinclinics.com
 - **Contact:** Corporate supply chain (not public); Yan Katsnelson – owner on Valley Stream and Hewlett NPIs
 - **Email:** Not public – corporate
 - **Specialties:** Vein ablation, PAD, fibroid (brand-dependent)
 - **Chain:** USA Clinics Group
-- **Notes:** Chain already logged. Local entity NPIs: Valley Stream Professional Medical Services LLC (1356739668), New York Healthcare Medical Services LLC (1639904824, Stony Brook), Williamsburg Medical of New York LLC (1740100858, Hewlett). K & H Medical PLLC (NPI 1518458751, Vascular & Interventional Radiology; phone 516-717-1817, QuadA line 888-885-8346) appears to be a USA Clinics physician entity – same owner also holds 'Primary Vascular Care Michigan PLLC'.
-- **Sources:** usaveinclinics.com/company/locations/new-york/long-island (search snippet; site not reachable from this session); npiregistry.cms.hhs.gov (NPI 1356739668, 1639904824, 1740100858); npiregistry.cms.hhs.gov (NPI 1518458751, 1255255352); care.healthline.com/find-care/provider/dr-eliezer-halpert-1881848687; quada.org/facility-directory (hubspot-cache.json) – K & H Medical PLLC
+- **Notes:** Chain already logged. Local entity NPIs: Valley Stream Professional Medical Services LLC (1356739668), New York Healthcare Medical Services LLC (1639904824, Stony Brook), Williamsburg Medical of New York LLC (1740100858, Hewlett). K & H Medical PLLC (NPI 1518458751, Vascular & Interventional Radiology; phone 516-717-1817) appears to be a USA Clinics physician entity – same owner also holds 'Primary Vascular Care Michigan PLLC'.
+- **Sources:** usaveinclinics.com/company/locations/new-york/long-island (search snippet; site not reachable from this session); npiregistry.cms.hhs.gov (NPI 1356739668, 1639904824, 1740100858); npiregistry.cms.hhs.gov (NPI 1518458751, 1255255352); care.healthline.com/find-care/provider/dr-eliezer-halpert-1881848687
 
 ---
 
-### 31. Metro Vein Centers – Long Island sites
+### 29. Metro Vein Centers – Long Island sites
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 51 Atlantic Ave, Floral Park 11001 (Nassau County); 115 Broadhollow Rd, Ste 320, Melville 11747; 1500 Route 112, Bldg 10, Port Jefferson Station 11776; Merrick and Hauppauge (addresses not found)
@@ -494,7 +464,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 32. Vein Treatment Clinic – Long Island (VIP Medical Group)
+### 30. Vein Treatment Clinic – Long Island (VIP Medical Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 350 Jericho Tpke, Suite 1A, Jericho 11753; 500 Montauk Hwy, Suite G, West Islip 11795; 225 W Montauk Hwy, Suite 3, Hampton Bays 11946
@@ -509,7 +479,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 
 ---
 
-### 33. American Access Care – Great Neck & Suffolk County (Azura Vascular Care)
+### 31. American Access Care – Great Neck & Suffolk County (Azura Vascular Care)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 900 Northern Blvd, Suite 140, Great Neck 11021; 32 Central Ave, Hauppauge 11788 (WebMD – verify)
@@ -519,7 +489,7 @@ Email drafts paused – list only. ASC list built from the CMS ASC Quality Measu
 - **Email:** Not public – corporate
 - **Specialties:** Dialysis access, PAD, varicose veins
 - **Chain:** Azura Vascular Care
-- **Notes:** Chain already logged. The Great Neck suite is also listed as 'AAA Vascular Care PLLC' / 'AAA Long Island Vascular Care' – same Azura partner site, not an independent.
-- **Sources:** centers.azuravascularcare.com/ny/great-neck/american-access-care-great-neck (snippet); azuravascularcare.com/center/american-access-care-suffolk-county (snippet); npiregistry.cms.hhs.gov (NPI 1679732531, 1427500891); doctor.webmd.com/practice/american-access-care-a7cbf8c7-4703-e211-a42b-001f29e3eb44; quada.org/facility-directory (hubspot-cache.json) – AAA Vascular Care, 900 Northern Blvd, Great Neck
+- **Notes:** Chain already logged. The Great Neck suite is also registered as 'AAA Vascular Care PLLC' (NPI 1679732531, 900 Northern Blvd Ste 140) – same Azura partner site, not an independent.
+- **Sources:** centers.azuravascularcare.com/ny/great-neck/american-access-care-great-neck (snippet); azuravascularcare.com/center/american-access-care-suffolk-county (snippet); npiregistry.cms.hhs.gov (NPI 1679732531, 1427500891); doctor.webmd.com/practice/american-access-care-a7cbf8c7-4703-e211-a42b-001f29e3eb44
 
 ---

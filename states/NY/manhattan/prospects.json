@@ -2,7 +2,7 @@
   "state": "NY",
   "area": "Manhattan",
   "searched_on": "2026-12-11",
-  "notes": "Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30), but few independent vascular/IR office labs: most PAD/IR work is hospital-based (NYU, Mount Sinai, NYP/Columbia/Weill Cornell, Northwell). An IAC/AAAHC pass (via web search; the IAC locator could not be queried directly) added OMNY Medical Group and Elite Veins NY. Tier A is mostly independent vein surgeons plus a few interventional practices where an office lab is unconfirmed (#7-9). ASC data come from the CMS Provider of Services iQIES Q3 2026 file and the NPI registry. profiles.health.ny.gov does not list ASCs; health.data.ny.gov and practice websites were blocked, so state-record details come from search snippets. Left out as already listed elsewhere: Heart Vein NYC (727 6th Ave; Queens list); Chinatown Cardiology HQ (139 Centre St; Brooklyn list); American Endovascular Harlem / NY Endovascular Center LLC (505 E 116th St Ste 300, Medicare-certified 2-OR ASC, CCN 33C0001213; Brooklyn list); SoHo Ambulatory Surgery Center (168 Centre St, operated by Flushing Endoscopy Center LLC, already on the Queens list under Frontier). Skipped: the many office-based plastic/cosmetic surgery suites (poor fit), the fertility ASC (Manhattan Reproductive Surgery Center) and hospital departments.",
+  "notes": "Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30), but few independent vascular/IR office labs: most PAD/IR work is hospital-based (NYU, Mount Sinai, NYP/Columbia/Weill Cornell, Northwell). OMNY Medical Group and Elite Veins NY were added in a later pass; both are confirmed by allowed sources (NPI/CMS billing and directory/press listings respectively). Tier A is mostly independent vein surgeons plus a few interventional practices where an office lab is unconfirmed (#7-9). ASC data come from the CMS Provider of Services iQIES Q3 2026 file (accreditors as named in its acrdtn_type_cd field) and the NPI registry. In-office procedures were checked against the 2024 Medicare Physician & Other Practitioners by-provider-and-service data (place of service 'O'). Rule-0 clean-up 2026-12-11: citations of accreditation directories whose terms forbid commercial/automated use were removed and the facts re-sourced or marked '[accreditation detail removed]'; no facility had to be dropped. profiles.health.ny.gov does not list ASCs; health.data.ny.gov and practice websites were blocked, so state-record details come from search snippets. Left out as already listed elsewhere: Heart Vein NYC (727 6th Ave; Queens list); Chinatown Cardiology HQ (139 Centre St; Brooklyn list); American Endovascular Harlem / NY Endovascular Center LLC (505 E 116th St Ste 300, Medicare-certified 2-OR ASC, CCN 33C0001213; Brooklyn list); SoHo Ambulatory Surgery Center (168 Centre St, operated by Flushing Endoscopy Center LLC, already on the Queens list under Frontier). Skipped: the many office-based plastic/cosmetic surgery suites (poor fit), the fertility ASC (Manhattan Reproductive Surgery Center) and hospital departments.",
   "facilities": [
     {
       "tier": "A",
@@ -185,19 +185,19 @@
     {
       "tier": "A",
       "facility": "OMNY Medical Group (formerly OMNY Vein & Cardiovascular; OMNI Medical of NY, PC)",
-      "type": "Cardiology + vein practice (IAC-accredited vein center) – multi-site; possible affiliated ASC",
+      "type": "Cardiology + vein practice with office peripheral/vein procedures (per 2024 Medicare billing) – multi-site; possible affiliated ASC",
       "specialties": "Vein ablation/sclerotherapy, cardiovascular care; multispecialty",
       "address": "1041 3rd Ave, Suite 201, New York, NY 10065 (Vitals); OMNI Medical of NY, PC: 115 E 57th St, Suite 1240, New York, NY 10022 (NPI). Also Bronx and Washington Heights sites (addresses not confirmed)",
       "phone": "(833) 666-9834 (Vitals); (212) 319-3977 (OMNI Medical of NY NPI)",
       "website": "veincardiovascular.com",
       "contact": "Dr. Ali Aboufares – Owner, cardiologist (NPI authorized official for OMNI Medical of NY, PC). Administrator not public",
       "email": "Not public – call (833) 666-9834 or use veincardiovascular.com",
-      "notes": "IAC lists 'OMNI Medical of NY, PC' (New York, NY) as a continuously accredited vein center. Crain's job ads call OMNY Medical Group a physician-led multispecialty group, formerly OMNY Vein & Cardiovascular, with ~8 physicians. Possible links, ALL UNCONFIRMED – verify before pitching separately: (1) same building as Fox Vein & Vascular (1041 3rd Ave); (2) OMNY has a Washington Heights site, like MetroVascular LLC (111 Wadsworth Ave); (3) (212) 319-3977 is also the NPI phone of Alpha Ambulatory Surgery Center, LLC (110 E 60th St, Ste 404; NPI 1033836093), a new Medicare-certified ASC ('Alpha Ambulatory Project', CMS CCN 33C0001224). Confirmed link: Dr. Rami Sartawi (Empire Vascular / Integra Vascular, next row) gives this suite and the (212) 319-3977 phone on his NPI and is listed under 'Omny Vein and Cardiovascular'. If these are one group, it is the strongest Manhattan lead: multi-site OBL/vein group with its own ASC. MapQuest marks the 3rd Ave listing closed; LocalMint shows hours – verify.",
+      "notes": "[accreditation detail removed] Office lab supported by CMS data: Dr. Aboufares (NPI 1508837287) billed Medicare in 2024 at 115 E 57th St for office lower-extremity atherectomy (CPT 37225, 28; 37229, 46), RF vein ablation and sclerotherapy; Dr. Sartawi billed office atherectomy at 1041 3rd Ave Ste 201 (next row). Crain's job ads call OMNY Medical Group a physician-led multispecialty group, formerly OMNY Vein & Cardiovascular, with ~8 physicians. Possible links, ALL UNCONFIRMED – verify before pitching separately: (1) same building as Fox Vein & Vascular (1041 3rd Ave); (2) OMNY has a Washington Heights site, like MetroVascular LLC (111 Wadsworth Ave); (3) (212) 319-3977 is also the NPI phone of Alpha Ambulatory Surgery Center, LLC (110 E 60th St, Ste 404; NPI 1033836093), a new Medicare-certified ASC ('Alpha Ambulatory Project', CMS CCN 33C0001224). Confirmed link: Dr. Rami Sartawi (Empire Vascular / Integra Vascular, next row) gives this suite and the (212) 319-3977 phone on his NPI and is listed under 'Omny Vein and Cardiovascular'. If these are one group, it is the strongest Manhattan lead: multi-site OBL/vein group with its own ASC. MapQuest marks the 3rd Ave listing closed; LocalMint shows hours – verify.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
-        "intersocietal.org/vein-center-recognition (OMNI Medical of NY, PC)",
-        "npiregistry.cms.hhs.gov (NPI 1487023768 OMNI Medical of NY PC; NPI 1033836093 Alpha Ambulatory Surgery Center)",
+        "npiregistry.cms.hhs.gov (NPI 1487023768 OMNI Medical of NY PC; NPI 1508837287 Ali Aboufares; NPI 1033836093 Alpha Ambulatory Surgery Center)",
+        "data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1508837287: 37225, 37229, 36475 in office)",
         "data.cms.gov Provider of Services iQIES Q3 2026 (CCN 33C0001224, Alpha Ambulatory Project)",
         "vitals.com/practice/omny-vein-and-cardiovascular-47d99d50-1b10-4d92-8f1d-637ce177f929",
         "jobs.crainsnewyork.com (OMNY Medical Group listing)",
@@ -207,22 +207,22 @@
     {
       "tier": "A",
       "facility": "Empire Vascular / Empire State Interventional & Endovascular Medicine / Integra Vascular (Dr. Rami Sartawi)",
-      "type": "Interventional radiology vascular practice (OBL) – multi-site",
+      "type": "Interventional radiology vascular practice (OBL – office atherectomy per 2024 Medicare billing) – multi-site",
       "specialties": "PAD / endovascular intervention, vein, vascular IR",
-      "address": "Manhattan: 1041 3rd Ave, Suite 201, New York, NY 10065 (Sartawi NPI location, updated 2026-03; same suite as OMNY Medical Group); alt. 635 Madison Ave, New York, NY 10022 (directory). Long Island: 377 Pearsall Ave, Ste B, Cedarhurst, NY 11516 (company NPIs) and 14 Franklin Pl, Woodmere (Integra Vascular, QuadA office suite). Brooklyn: 2361 Nostrand Ave, Brooklyn, NY 11210. Bronx: 3620 E Tremont Ave",
+      "address": "Manhattan: 1041 3rd Ave, Suite 201, New York, NY 10065 (Sartawi NPI location, updated 2026-03; same suite as OMNY Medical Group); alt. 635 Madison Ave, New York, NY 10022 (directory). Long Island: 377 Pearsall Ave, Ste B, Cedarhurst, NY 11516 (company NPIs) and 14 Franklin Pl, Woodmere (Integra Vascular – verify). Brooklyn: 2361 Nostrand Ave, Brooklyn, NY 11210. Bronx: 3620 E Tremont Ave",
       "phone": "(212) 319-3977 (Sartawi NPI, Manhattan); (516) 862-4900 (Cedarhurst company NPIs)",
       "website": "Not confirmed",
       "contact": "Dr. Rami Sartawi, MD, RPVI – President (company NPIs); Medical Director, Integra Vascular since 2021; diagnostic and interventional radiologist",
       "email": "Not public – call (212) 319-3977 or (516) 862-4900",
-      "notes": "Listed in Manhattan because his current individual NPI (updated March 2026) gives Manhattan as his main location. His company NPIs (Empire Vascular LLC 1750057006; Empire State Interventional & Endovascular Medicine PC 1568041739) are older (2021) and in Cedarhurst. The Long Island list left him for Manhattan, and he is not on the Brooklyn list. Office lab: the Long Island search found Integravascular's Woodmere site in the QuadA directory of accredited office procedure suites, which supports an office-based lab; there is no Manhattan lab evidence – verify. IMPORTANT: his Manhattan address and phone are the same as OMNY Medical Group / OMNI Medical of NY / Alpha Ambulatory Surgery Center (row above), and directories list him under 'Omny Vein and Cardiovascular' – likely one group, so pitch together and don't double-count. His NPI also lists out-of-state sites (Pikeville KY, Orlando FL) and East Setauket.",
+      "notes": "Listed in Manhattan because his current individual NPI (updated March 2026) gives Manhattan as his main location. His company NPIs (Empire Vascular LLC 1750057006; Empire State Interventional & Endovascular Medicine PC 1568041739) are older (2021) and in Cedarhurst. The Long Island list left him for Manhattan, and he is not on the Brooklyn list. Office lab supported by CMS data: Dr. Sartawi's 2024 Medicare billing at 1041 3rd Ave, Ste 201 shows office lower-extremity atherectomy (CPT 37225, 48; 37229, 59), pelvic/leg arterial catheterisation (36247, 31), vein ablation (36475/36478) and heavy sclerotherapy (36465, 769), plus arterial/venous duplex. [accreditation detail removed] (Woodmere site). IMPORTANT: his Manhattan address and phone are the same as OMNY Medical Group / OMNI Medical of NY / Alpha Ambulatory Surgery Center (row above), and directories list him under 'Omny Vein and Cardiovascular' – likely one group, so pitch together and don't double-count. His NPI also lists out-of-state sites (Pikeville KY, Orlando FL) and East Setauket.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1063679447 Rami Sartawi; 1750057006 Empire Vascular LLC; 1568041739 Empire State Interventional & Endovascular Medicine PC)",
+        "data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1063679447: 37225, 37229, 36247 in office at 1041 3rd Ave)",
         "theorg.com/org/integra-vascular/org-chart/rami-sartawi-m-d",
         "zocdoc.com/doctor/rami-sartawi-md-rpvi-416267",
-        "everydayhealth.care/providers/2610255/dr-rami-sartawi-md",
-        "states/NY/long-island/prospects.json notes (QuadA: Integravascular, 14 Franklin Pl, Woodmere)"
+        "everydayhealth.care/providers/2610255/dr-rami-sartawi-md"
       ]
     },
     {
@@ -247,7 +247,7 @@
     {
       "tier": "B",
       "facility": "Gramercy Surgery Center, Inc.",
-      "type": "Multi-specialty ASC (4 ORs, Medicare-certified, AAAHC) – multi-site",
+      "type": "Multi-specialty ASC (4 ORs, Medicare-certified; accredited by AAAHC per CMS POS) – multi-site",
       "specialties": "Ophthalmology, orthopedics, pain, plastics, other",
       "address": "380 2nd Ave, 10th Fl, Suite 1000, New York, NY 10010",
       "phone": "(212) 254-3570 (NPI); alt. (212) 254-5350 (CMS)",
@@ -268,7 +268,7 @@
     {
       "tier": "B",
       "facility": "Fifth Avenue Surgery Center, LLC (with 305 E 47th St extension clinic)",
-      "type": "Multi-specialty ASC – 2 sites (Medicare-certified, AAAHC)",
+      "type": "Multi-specialty ASC – 2 sites (Medicare-certified; main site accredited by AAAHC per CMS POS, extension clinic no accreditor named)",
       "specialties": "Ophthalmology, orthopedics, pain, plastics; extension clinic: ortho, pain, other",
       "address": "1049 5th Ave, New York, NY 10028; extension clinic 305 E 47th St, New York, NY 10017",
       "phone": "(212) 772-6667 (NPI/CMS); extension clinic (631) 495-5262 (CMS)",
@@ -288,7 +288,7 @@
     {
       "tier": "B",
       "facility": "New York Center for Ambulatory Surgery / Midtown Surgery Center",
-      "type": "Multi-specialty ASC (4 ORs, Medicare-certified, AAAHC)",
+      "type": "Multi-specialty ASC (4 ORs, Medicare-certified; accredited by AAAHC per CMS POS)",
       "specialties": "Endoscopy, orthopedics, pain, plastics, other",
       "address": "1210 2nd Ave, New York, NY 10065",
       "phone": "(646) 928-5900 (NPI/CMS); alt. (212) 751-2100 (Midtown Surgery Center NPI)",
@@ -308,7 +308,7 @@
     {
       "tier": "B",
       "facility": "Kips Bay Endoscopy Center, LLC",
-      "type": "GI / endoscopy ASC (4 ORs, Medicare-certified, AAAHC)",
+      "type": "GI / endoscopy ASC (4 ORs, Medicare-certified; accredited by AAAHC per CMS POS)",
       "specialties": "GI endoscopy",
       "address": "535 2nd Ave, New York, NY 10016",
       "phone": "(212) 889-5477 (NPI/CMS)",
@@ -367,7 +367,7 @@
     {
       "tier": "B",
       "facility": "The Endoscopy Center of New York (Yorkville Endoscopy, LLC)",
-      "type": "GI / endoscopy ASC (5 ORs, Medicare-certified, AAAHC)",
+      "type": "GI / endoscopy ASC (5 ORs, Medicare-certified; accredited by AAAHC per CMS POS)",
       "specialties": "GI endoscopy",
       "address": "201 E 93rd St, 2nd Fl, New York, NY 10128",
       "phone": "(212) 897-1006 (NPI); alt. (917) 281-0100 (CMS)",
@@ -407,7 +407,7 @@
     {
       "tier": "B",
       "facility": "SurgiCare of Manhattan, LLC",
-      "type": "Multi-specialty ASC (6 ORs, Medicare-certified, Joint Commission)",
+      "type": "Multi-specialty ASC (6 ORs, Medicare-certified; accredited by The Joint Commission per CMS POS)",
       "specialties": "Orthopedics, other",
       "address": "800 2nd Ave, 7th Fl, New York, NY 10017",
       "phone": "(212) 867-0609 (NPI/CMS)",
@@ -427,7 +427,7 @@
     {
       "tier": "B",
       "facility": "SurgiCare of Westside, LLC",
-      "type": "Multi-specialty ASC (4 ORs, Medicare-certified, Joint Commission)",
+      "type": "Multi-specialty ASC (4 ORs, Medicare-certified; accredited by The Joint Commission per CMS POS)",
       "specialties": "Orthopedics, pain, other",
       "address": "438 W 51st St, 5th Fl, New York, NY 10019",
       "phone": "(212) 584-9526 (NPI); alt. (212) 584-3526 (CMS)",
@@ -446,7 +446,7 @@
     {
       "tier": "B",
       "facility": "Hudson Surgery Center, LLC",
-      "type": "Multi-specialty ASC (3 ORs, Medicare-certified, AAAASF)",
+      "type": "Multi-specialty ASC (3 ORs, Medicare-certified; accredited by AAAASF per CMS POS)",
       "specialties": "Orthopedics, pain, other",
       "address": "234-238 E 23rd St, New York, NY 10010",
       "phone": "(203) 917-0793 (NPI/CMS; CT number)",
@@ -485,7 +485,7 @@
     {
       "tier": "B",
       "facility": "Retinal Ambulatory Surgery Center of New York, Inc.",
-      "type": "Ophthalmic (retina) ASC (2 ORs, Medicare-certified, Joint Commission)",
+      "type": "Ophthalmic (retina) ASC (2 ORs, Medicare-certified; accredited by The Joint Commission per CMS POS)",
       "specialties": "Retina / vitreous surgery",
       "address": "138-140 E 80th St, New York, NY 10075",
       "phone": "(212) 772-6830 (NPI); alt. (212) 772-0600 (CMS)",
@@ -543,7 +543,7 @@
     {
       "tier": "C",
       "facility": "Metro Vein Centers – Manhattan (Midtown & SoHo)",
-      "type": "Vein clinic chain (IAC-accredited)",
+      "type": "Vein clinic chain ([accreditation detail removed])",
       "specialties": "Endovenous laser/RF ablation, VenaSeal, Varithena, sclerotherapy",
       "address": "111 E 57th St, Suite 202, New York, NY 10022 (Midtown flagship); 100 Crosby St, Room 406, New York, NY 10012 (SoHo)",
       "phone": "Not confirmed – use metroveincenters.com",
@@ -599,7 +599,7 @@
     {
       "tier": "C",
       "facility": "Gramercy Park Digestive Disease Center (GPDDC, LLC) – Surgery Partners",
-      "type": "GI ASC (4 ORs, Medicare-certified, AAAHC) – national operator",
+      "type": "GI ASC (4 ORs, Medicare-certified; accredited by AAAHC per CMS POS) – national operator",
       "specialties": "GI endoscopy",
       "address": "36 E 31st St, 10th Fl, New York, NY 10016 (CMS); NPI location 250 Park Ave S, 8th Fl, New York, NY 10003 – verify",
       "phone": "(212) 979-3237 (NPI/CMS)",
