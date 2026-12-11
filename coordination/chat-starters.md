@@ -60,6 +60,8 @@ Start by showing me the FL areas and suggesting the first one.
 The product is split into three sections of **one app**, built one at a time:
 1. **CRM** (accounts, contacts, pipeline, activity, dashboard): **now**, built new.
 2. **Catalog / inventory** (products, vendors, pack sizes, GPO prices): later; stays in the existing Base44 app for now.
+
+The Base44 app is an early attempt, not something the user is happy with or wants kept as is. Treat it, and the mockups, as ideas to learn from: what to keep, what to fix. Its sections may be rebuilt.
 3. **Invoice tracking + pricing** (prospect invoices matched to the catalog → savings report): later; also in Base44 for now.
 
 Start the CRM chat in the **Surgical_Advantage** repository on `main`, with the **Google Drive connector** on, and paste the link to the earlier specs/mockups folder right after the opener.
@@ -71,7 +73,8 @@ our existing Base44 app for now; don't build them). Read CLAUDE.md, playbook/fil
 playbook/targets.md, coordination/STATUS.md and coordination/chains.md. Then open the Google Drive
 folder I paste below: read Specs/SA_Spec_Notes (pipeline, Account/Contact/Opportunity/Activity
 entities, seeding) and the CRM mockups (A_dashboard, B_accounts, C_account360); skip the catalog
-and pricing parts. You own dashboard/ only: never edit states/, coordination/ or playbook/.
+and pricing parts. The Base44 app and the mockups are early ideas I'm not fully happy
+with: learn from them, don't copy them, and tell me what you'd do differently. You own dashboard/ only: never edit states/, coordination/ or playbook/.
 
 THE DATA (read-only source)
 - ~700 facilities across NY, NJ, PA, CT, FL (more areas still coming), one prospects.json per area:
@@ -105,8 +108,8 @@ RULES
 
 HOW TO START
 1. Read the above. Ask me every question you need before choosing anything.
-2. Recommend a stack for a new build (hosting, database, Google auth, map) that the catalog and
-   invoice sections can join later; wait for my OK.
+2. Recommend a stack for a new build (hosting, database, Google auth, map) that rebuilt catalog
+   and invoice sections can join later. Don't assume Base44 is kept. Wait for my OK.
 3. Build in small steps (data model + import, accounts, account page, pipeline, dashboard, map,
    admin), showing each working. Commit under dashboard/ on your session branch, push, and tell
    the main chat what's ready.

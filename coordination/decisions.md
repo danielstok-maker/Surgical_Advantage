@@ -4,6 +4,8 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
 
+- **The existing Base44 app is not a baseline.** The user started it but isn't happy with what was built. Every section (CRM, catalog, invoices) treats it and the mockups as ideas to learn from, may rebuild, and doesn't assume Base44 stays. "Stays in Base44 for now" only means nothing replaces it until that section starts.
+
 - **FL Space Coast merged: 34 prospects (13 A, 14 B, 7 C)**, Brevard plus the Indian River edge; all 28 licensed ASCs checked against AHCA ownership. **Ophthalmology Center of Brevard stays tier B:** Health First holds 29%, a minority stake, so the ownership rule keeps it physician-owned. Best leads: Interventional & Vascular Center (IR office lab), Space Coast Heart & Vascular SC, Cardio Solz ASC, Heart Care CFL, Advanced Vascular Solutions.
 
 - **PA Erie merged: 8 prospects (1 A, 1 B, 6 C); all six PA areas searched.** Very thin: UPMC Hamot, AHN Saint Vincent and LECOM employ nearly everyone, and 2024 Medicare billing shows no independent office PAD or dialysis-access work. The tier A (Vascular & Endovascular Surgical Associates) is STATUS UNCERTAIN. Possible later PA area if wanted: Venango/Mercer (Seneca, Hermitage). PA still has a Lehigh Valley re-verification and a licence check for Philadelphia and Pittsburgh running.
