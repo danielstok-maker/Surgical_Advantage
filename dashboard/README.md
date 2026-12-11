@@ -5,7 +5,10 @@ The sales CRM: the first section of the app that will later also hold the catalo
 ## Open it
 - `dashboard/index.html` in a browser (Chrome/Edge/Firefox), or serve the folder: `cd dashboard && python3 -m http.server` → http://localhost:8000
 - No build step, no server, no logins yet. "Viewing as" (top right) switches between demo users to test roles.
-- Rep edits (stage, owner, notes, activity…) are saved **in this browser only**. Data & import → Export rep data / Restore to move them.
+- Where rep edits (stage, owner, notes, activity…) are saved:
+  - **On the claude.ai link:** in the page's shared store, one document per record, live for the whole team. Moving to AWS or Google later means reading those same records.
+  - **Opened from the repo:** in this browser only (Data & import → Export / Restore to move them).
+- Prices and invoices (step 3b) are stored in the app's data, **never in git**.
 
 ## Refresh the research data
 ```bash
@@ -41,5 +44,6 @@ Targeted → Contacted → Qualified → Invoices received → Report approved �
 ## Steps
 1. ✅ Data model + import (`tools/import_research.py`, permanent IDs, chain mapping, contact split, data-quality list)
 2. ✅ Accounts table: search, filters, saved views, bulk owner/priority, research card per account
-3. Account page: checkpoints, contacts, activity log, timeline, documents, next step
+3. ✅ Account page: stage strip + checkpoints, move with reason when boxes are unticked, Lost / Not now (reason + revisit) and reopen, new-build path, next step + date, qualifying facts, contacts (add, edit, confirm, hide, decision maker), log call/visit/email/note (edit, delete), timeline, group sites under a parent account; shared store
+3b. Upload a document or invoice; Claude reads it; review; save invoice, lines and dated prices (cost per each) to the account
 4. Pipeline board · 5. Dashboard · 6. Map · 7. Admin (users, roles and permissions, reports, data-quality queue, export)

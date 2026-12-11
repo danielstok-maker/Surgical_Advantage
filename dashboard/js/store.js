@@ -1,58 +1,120 @@
-/* The store: research snapshot (read-only) + rep data (this browser). Rep data is keyed by the stable IDs, so a new
-   research import can add or refresh facilities but can never touch stage, owner, notes or activity. */
+/* The store: research snapshot (read-only) + rep data.
+   Rep data is keyed by the stable IDs, so a new research import can add or refresh facilities but never touches
+   stage, owner, notes or activity.
+   Where rep data lives:
+   - On the claude.ai link: the page's shared store (`db`), one document per record, live for everyone on the team.
+   - Opened from disk: this browser's localStorage (single person; use Export/Restore to move it). */
 (function () {
-  const KEY = "sa_crm_v1";
+  const LOCAL_KEY = "sa_crm_v1";
+  const ME_KEY = "sa_crm_me";
   const R = { sites: [], accounts: [], chains: [], contacts: [], issues: [], areas: [] }; // research
-  let D = null; // rep data
   const listeners = new Set();
 
   const today = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
   const nowIso = () => new Date().toISOString();
   const uid = (p) => p + "-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
   const daysBetween = (a, b) => Math.floor((new Date(b + "T12:00:00") - new Date(a + "T12:00:00")) / 864e5);
+  const clone = (x) => JSON.parse(JSON.stringify(x));
 
+  /* Collections of rep data. Each record is one document `<collection>/<id>` in the shared store. */
+  const COLS = ["accounts", "opportunities", "stage_changes", "activities", "contacts", "contact_edits",
+                "documents", "issue_resolutions", "users", "roles", "meta", "audit"];
   function blank() {
-    return {
-      version: 1, created: nowIso(), currentUserId: "U-001",
-      users: JSON.parse(JSON.stringify(SA.DEFAULT_USERS)), roles: JSON.parse(JSON.stringify(SA.DEFAULT_ROLES)),
-      settings: { stall: Object.fromEntries(SA.STAGES.map((s) => [s.key, s.stall])) },
-      accounts: {},        // id -> {owner_id, priority, parent_account_id, new_build, next_step, next_step_date, qual:{...}}
-      opportunities: {},   // id -> Opportunity (only stored once changed; defaults are derived)
-      stage_changes: [], activities: [], contacts: [], contact_edits: {}, documents: [],
-      issue_resolutions: {}, audit: [], research_seen: null, saved_views: [],
-    };
+    const D = Object.fromEntries(COLS.map((c) => [c, {}]));
+    return D;
   }
-  function load() {
-    try { const s = localStorage.getItem(KEY); if (s) D = Object.assign(blank(), JSON.parse(s)); } catch (e) { /* storage blocked */ }
-    if (!D) D = blank();
+  let D = blank();
+
+  /* Defaults are derived, never written on load: the first real edit stores them. */
+  const users = () => { const u = Object.values(D.users); return u.length ? u.sort((a, b) => a.id.localeCompare(b.id)) : clone(SA.DEFAULT_USERS); };
+  const roles = () => (Object.keys(D.roles).length ? Object.fromEntries(Object.values(D.roles).map((r) => [r.name, r.perms])) : clone(SA.DEFAULT_ROLES));
+  const settings = () => Object.assign({ stall: Object.fromEntries(SA.STAGES.map((s) => [s.key, s.stall])) }, (D.meta.settings || {}));
+  const researchSeen = () => D.meta.research_seen || null;
+
+  /* ------------------------------------------------------------ backends */
+  let mode = "local";          // "shared" once the db answers
+  let db = null, storageOk = true, sharedStatus = "connecting", sharedError = "";
+  function emit() { listeners.forEach((fn) => fn()); }
+
+  function loadLocal() {
+    try { const s = localStorage.getItem(LOCAL_KEY); if (s) { const x = JSON.parse(s); if (x && x.users && !Array.isArray(x.users)) D = Object.assign(blank(), x); } }
+    catch (e) { storageOk = false; }
   }
-  let saveTimer = null, storageOk = true;
-  function save() {
+  let saveTimer = null;
+  function saveLocal() {
     clearTimeout(saveTimer);
-    saveTimer = setTimeout(() => {
-      try { localStorage.setItem(KEY, JSON.stringify(D)); storageOk = true; } catch (e) { storageOk = false; }
-    }, 150);
-    listeners.forEach((fn) => fn());
+    saveTimer = setTimeout(() => { try { localStorage.setItem(LOCAL_KEY, JSON.stringify(D)); storageOk = true; } catch (e) { storageOk = false; emit(); } }, 150);
+  }
+  const writing = {};           // one write at a time per document
+  async function writeDoc(col, id, val) {
+    const key = col + "/" + id;
+    while (writing[key]) await writing[key];
+    const p = (async () => {
+      try {
+        const ref = db.doc(key);
+        if (val == null) await ref.delete(); else await ref.set(clone(val));
+      } catch (e) {
+        if (e && e.code === "unavailable") { await new Promise((r) => setTimeout(r, 400 + Math.random() * 600)); try { const ref = db.doc(key); if (val == null) await ref.delete(); else await ref.set(clone(val)); return; } catch (e2) { e = e2; } }
+        sharedError = (e && (e.code === "quota_exceeded" ? "The shared store is full: " : "Couldn't save: ") + (e.message || e.code)) || "Couldn't save.";
+        if (e && e.code === "invalid_argument") sharedError = "You can view but not change the shared data (ask for Contributor access).";
+        emit();
+      }
+    })();
+    writing[key] = p; await p; if (writing[key] === p) delete writing[key];
+  }
+  function put(col, id, val) {          // local echo + persist
+    if (val == null) delete D[col][id]; else D[col][id] = val;
+    if (mode === "shared") writeDoc(col, id, val); else saveLocal();
+    caches();
+    emit();
+  }
+  async function connectShared() {
+    if (!window.claude || !window.claude.use) { sharedStatus = "off"; return; }
+    let api = null;
+    try { api = await window.claude.use("db"); } catch (e) { api = null; }
+    if (!api) { sharedStatus = "off"; emit(); return; }
+    db = api; mode = "shared"; D = blank(); caches();
+    let pending = new Set(COLS);
+    const timer = setTimeout(() => { if (pending.size) { sharedStatus = "slow"; emit(); } }, 10000);
+    COLS.forEach((col) => {
+      db.collection(col).onSnapshot((snap) => {
+        const m = {}; snap.docs.forEach((d) => { if (d.exists) m[d.id] = d.data(); });
+        // keep our own unconfirmed writes visible
+        D[col] = m;
+        if (!snap.metadata.fromCache) { pending.delete(col); if (!pending.size) { clearTimeout(timer); sharedStatus = "live"; } }
+        caches(); emit();
+      }, (e) => { sharedStatus = "error"; sharedError = (e && e.message) || "Lost the shared store."; emit(); });
+    });
+    emit();
   }
 
   /* ------------------------------------------------------------ indexes */
   let IX = {};
   function index() {
-    IX = { site: {}, account: {}, chain: {}, sitesByAccount: {}, issuesBySite: {}, contactsByAccount: {}, chainByName: {} };
+    IX = { site: {}, account: {}, chain: {}, issuesBySite: {}, contactsByAccount: {}, chainByName: {} };
     R.sites.forEach((s) => (IX.site[s.id] = s));
     R.accounts.forEach((a) => (IX.account[a.id] = a));
     R.chains.forEach((c) => { IX.chain[c.id] = c; IX.chainByName[c.name] = c; });
     R.issues.forEach((i) => (IX.issuesBySite[i.site_id] = IX.issuesBySite[i.site_id] || []).push(i));
     R.contacts.forEach((c) => (IX.contactsByAccount[c.account_id] = IX.contactsByAccount[c.account_id] || []).push(c));
   }
+  let C = {};                    // caches derived from rep data
+  function caches() {
+    C = { lastAct: {}, children: {}, oppByAcc: {} };
+    Object.values(D.activities).forEach((x) => { if (!C.lastAct[x.account_id] || C.lastAct[x.account_id] < x.date) C.lastAct[x.account_id] = x.date; });
+    Object.entries(D.accounts).forEach(([id, v]) => { if (v.parent_account_id) (C.children[v.parent_account_id] = C.children[v.parent_account_id] || []).push(id); });
+    Object.values(D.opportunities).forEach((o) => { if (!o.superseded) C.oppByAcc[o.account_id] = o; });
+  }
 
   /* ------------------------------------------------------------ permissions */
-  function me() { return D.users.find((u) => u.id === D.currentUserId) || D.users[0]; }
+  let meId = null;
+  try { meId = localStorage.getItem(ME_KEY); } catch (e) {}
+  function me() { const u = users(); return u.find((x) => x.id === meId && x.active) || u[0]; }
   function can(perm, user) {
     user = user || me();
     if (!user || !user.active) return false;
     if (user.overrides && perm in user.overrides) return !!user.overrides[perm];
-    return !!(D.roles[user.role] || {})[perm];
+    return !!(roles()[user.role] || {})[perm];
   }
   function canEditAccount(acc, user) {
     user = user || me();
@@ -62,132 +124,140 @@
 
   /* ------------------------------------------------------------ opportunities */
   // Facility accounts pitched directly, and corporate accounts of chains that own sites, have one open opportunity.
-  function pitchable(a) { return a.kind === "corporate" ? !!a.has_c_sites : !a.pitch_via_chain; }
+  // A facility grouped under a parent account is pitched through the parent.
+  function pitchable(a) {
+    if ((D.accounts[a.id] || {}).parent_account_id) return false;
+    return a.kind === "corporate" ? !!a.has_c_sites : !a.pitch_via_chain;
+  }
   function oppIdFor(accId) { return "OP-" + accId.replace(/^SA-/, "") + "-1"; }
-  function defaultOpp(a) {
-    return { id: oppIdFor(a.id), account_id: a.id, stage: "targeted", stage_entered: (D.research_seen && D.research_seen.first) || today(),
-             checks: {}, lost_reason: "", revisit_date: "", created: (D.research_seen && D.research_seen.first) || today(), is_default: true };
-  }
+  function startDate() { const s = researchSeen(); return (s && s.first) || today(); }
   function openOpp(accId) {
-    const stored = Object.values(D.opportunities).filter((o) => o.account_id === accId);
-    const open = stored.find((o) => !o.closed_superseded);
-    if (open) return open;
     const a = IX.account[accId];
-    return a && pitchable(a) ? defaultOpp(a) : null;
+    if (!a || !pitchable(a)) return null;
+    return C.oppByAcc[accId] || { id: oppIdFor(accId), account_id: accId, stage: "targeted", stage_entered: startDate(), checks: {}, created: startDate(), is_default: true };
   }
-  function writeOpp(o) { const c = Object.assign({}, o); delete c.is_default; D.opportunities[c.id] = c; return c; }
+  function writeOpp(o) { const c = Object.assign({}, o); delete c.is_default; put("opportunities", c.id, c); return c; }
 
-  /* ------------------------------------------------------------ audit */
-  function audit(entity, id, field, from, to) {
-    D.audit.push({ at: nowIso(), by: me().id, entity, id, field, from: from === undefined ? null : from, to: to === undefined ? null : to });
-    if (D.audit.length > 5000) D.audit.splice(0, D.audit.length - 5000);
+  /* ------------------------------------------------------------ audit: one document per day */
+  const SESSION = Math.random().toString(36).slice(2, 8);   // one audit document per day per open page: no write races
+  function audit(entity, id, field, from, to, accId) {
+    const day = today() + "_" + SESSION;
+    const doc = D.audit[day] ? clone(D.audit[day]) : { day: today(), entries: [] };
+    doc.entries.push({ at: nowIso(), by: me().id, entity, id, field, from: from === undefined ? null : from, to: to === undefined ? null : to, account_id: accId || "" });
+    put("audit", day, doc);
   }
+  const auditEntries = () => Object.values(D.audit).flatMap((d) => d.entries || []);
 
   /* ------------------------------------------------------------ joined account view */
   function accountView(id) {
     const a = IX.account[id];
     if (!a) return null;
     const rep = D.accounts[id] || {};
-    const children = Object.entries(D.accounts).filter(([, v]) => v.parent_account_id === id).map(([k]) => k);
-    const siteIds = a.site_ids.slice();
-    const sites = siteIds.map((s) => IX.site[s]).filter(Boolean);
+    const sites = a.site_ids.map((s) => IX.site[s]).filter(Boolean);
     const s0 = sites[0] || {};
     const opp = openOpp(id);
-    let parentOpp = null;
-    if (!opp && a.pitch_via_chain && a.chain_id) parentOpp = openOpp(IX.chain[a.chain_id].account_id);
-    if (!opp && rep.parent_account_id) parentOpp = openOpp(rep.parent_account_id);
+    let parentOpp = null, via = "";
+    if (!opp && rep.parent_account_id) { parentOpp = openOpp(rep.parent_account_id); via = "parent"; }
+    else if (!opp && a.pitch_via_chain && a.chain_id) { parentOpp = openOpp(IX.chain[a.chain_id].account_id); via = "chain"; }
     const o = opp || parentOpp;
-    const stall = o && D.settings.stall[o.stage];
+    const st = settings().stall;
     const days = o && !["lost", "not_now"].includes(o.stage) ? daysBetween(o.stage_entered, today()) : null;
-    const issues = siteIds.flatMap((s) => IX.issuesBySite[s] || []).filter((i) => !(D.issue_resolutions[i.id]));
+    const issues = a.site_ids.flatMap((s) => IX.issuesBySite[s] || []).filter((i) => !D.issue_resolutions[i.id]);
     const chain = a.chain_id ? IX.chain[a.chain_id] : null;
     return {
-      ...a, rep, sites, site: s0, chain, children,
+      ...a, rep, sites, site: s0, chain, children: C.children[id] || [],
       owner_id: rep.owner_id || "", priority: rep.priority || a.suggested_priority, priority_is_suggested: !rep.priority,
       new_build: !!rep.new_build, parent_account_id: rep.parent_account_id || "",
-      opp, parent_opp: parentOpp, stage: o ? o.stage : "", days_in_stage: days, stalled: days != null && stall != null && days > stall,
+      opp, parent_opp: parentOpp, via, stage: o ? o.stage : "", days_in_stage: days,
+      stalled: days != null && st[o.stage] != null && days > st[o.stage],
       next_step: rep.next_step || "", next_step_date: rep.next_step_date || "",
       next_due: !!rep.next_step_date && rep.next_step_date <= today(),
       issues, flags: new Set(issues.map((i) => i.kind)),
       website: s0.website || "", phone: s0.phone || "", area: a.area || s0.area || "", state: a.state || s0.state || "",
-      last_activity: lastActivity(id),
+      last_activity: C.lastAct[id] || "",
     };
-  }
-  let actIx = null;
-  function lastActivity(id) {
-    if (!actIx) { actIx = {}; D.activities.forEach((x) => { if (!actIx[x.account_id] || actIx[x.account_id] < x.date) actIx[x.account_id] = x.date; }); }
-    return actIx[id] || "";
   }
 
   /* ------------------------------------------------------------ mutations (all audited) */
   function setAccount(id, patch) {
     const cur = D.accounts[id] || {};
-    Object.entries(patch).forEach(([k, v]) => { if ((cur[k] || "") !== (v || "")) audit("Account", id, k, cur[k], v); });
-    D.accounts[id] = Object.assign({}, cur, patch);
-    save();
+    const changed = Object.entries(patch).filter(([k, v]) => JSON.stringify(cur[k] ?? "") !== JSON.stringify(v ?? ""));
+    if (!changed.length) return;
+    put("accounts", id, Object.assign({}, cur, patch, { updated: nowIso(), updated_by: me().id }));
+    changed.forEach(([k, v]) => { if (k !== "qual") audit("Account", id, k, cur[k], v, id); });
+    if (changed.some(([k]) => k === "qual")) audit("Account", id, "qualifying facts", null, null, id);
   }
   function moveStage(accId, to, { reason = "", skipped = [], lost_reason = "", revisit_date = "" } = {}) {
     const o = openOpp(accId);
     if (!o) return;
     const from = o.stage;
     const ch = { id: uid("SC"), opportunity_id: o.id, account_id: accId, from, to, at: nowIso(), date: today(), by: me().id,
-                 days_in_from: daysBetween(o.stage_entered, today()), skipped_checks: skipped, reason };
-    D.stage_changes.push(ch);
+                 days_in_from: daysBetween(o.stage_entered, today()), skipped_checks: skipped, reason, lost_reason, revisit_date };
+    put("stage_changes", ch.id, ch);
     const n = Object.assign({}, o, { stage: to, stage_entered: today() });
     if (to === "lost" || to === "not_now") { n.lost_reason = lost_reason; n.revisit_date = revisit_date; n.closed_from = from; }
     else { n.lost_reason = ""; n.revisit_date = ""; }
     writeOpp(n);
-    audit("Opportunity", o.id, "stage", from, to);
-    save();
   }
   function toggleCheck(accId, stageKey, idx) {
     const o = openOpp(accId);
     const checks = Object.assign({}, o.checks);
     const k = stageKey + ":" + idx;
-    checks[k] = checks[k] ? null : { by: me().id, at: nowIso() };
-    if (!checks[k]) delete checks[k];
+    const on = !checks[k];
+    if (on) checks[k] = { by: me().id, at: nowIso() }; else delete checks[k];
     writeOpp(Object.assign({}, o, { checks }));
-    audit("Opportunity", o.id, "check " + k, !checks[k], !!checks[k]);
-    save();
+    audit("Opportunity", o.id, "checkpoint", on ? null : k, on ? k : null, accId);
   }
   function logActivity(x) {
     const a = Object.assign({ id: uid("AC"), by: me().id, created: nowIso() }, x);
-    D.activities.push(a); actIx = null;
-    audit("Activity", a.id, "created", null, a.type);
-    save(); return a;
+    put("activities", a.id, a); return a;
   }
   function updateActivity(id, patch) {
-    const a = D.activities.find((x) => x.id === id); if (!a) return;
-    Object.assign(a, patch, { edited: nowIso() }); actIx = null; audit("Activity", id, "edited", null, null); save();
+    const a = D.activities[id]; if (!a) return;
+    put("activities", id, Object.assign({}, a, patch, { edited: nowIso(), edited_by: me().id }));
+    audit("Activity", id, "edited", null, null, a.account_id);
   }
-  function deleteActivity(id) { D.activities = D.activities.filter((x) => x.id !== id); actIx = null; audit("Activity", id, "deleted", null, null); save(); }
+  function deleteActivity(id) {
+    const a = D.activities[id]; if (!a) return;
+    put("activities", id, null); audit("Activity", id, "deleted", a.type + " " + a.date, null, a.account_id);
+  }
   function addContact(c) {
     const x = Object.assign({ id: uid("CT"), source: "rep", verified: true, created: nowIso(), by: me().id }, c);
-    D.contacts.push(x); audit("Contact", x.id, "created", null, x.name); save(); return x;
+    put("contacts", x.id, x); audit("Contact", x.id, "added", null, x.name, x.account_id); return x;
   }
-  function editContact(id, patch) {
-    if (id.startsWith("RC-")) { D.contact_edits[id] = Object.assign({}, D.contact_edits[id], patch); }
-    else { const c = D.contacts.find((x) => x.id === id); if (c) Object.assign(c, patch); }
-    audit("Contact", id, Object.keys(patch).join(","), null, null); save();
+  function editContact(id, patch, accId) {
+    if (id.startsWith("RC-")) put("contact_edits", id, Object.assign({}, D.contact_edits[id], patch));
+    else { const c = D.contacts[id]; if (c) put("contacts", id, Object.assign({}, c, patch)); }
+    audit("Contact", id, Object.keys(patch).join(", "), null, null, accId);
   }
   function contactsFor(accId) {
-    const rc = (IX.contactsByAccount[accId] || []).map((c) => Object.assign({}, c, D.contact_edits[c.id] || {})).filter((c) => !c.hidden);
-    return rc.concat(D.contacts.filter((c) => c.account_id === accId && !c.hidden));
+    const rc = (IX.contactsByAccount[accId] || []).map((c) => Object.assign({}, c, D.contact_edits[c.id] || {}));
+    return rc.concat(Object.values(D.contacts).filter((c) => c.account_id === accId));
   }
-  function resolveIssue(id, status, note) {
-    if (!status) delete D.issue_resolutions[id];
-    else D.issue_resolutions[id] = { status, note: note || "", by: me().id, at: nowIso() };
-    audit("Issue", id, "resolution", null, status); save();
+  function resolveIssue(id, status, note, accId) {
+    put("issue_resolutions", id, status ? { status, note: note || "", by: me().id, at: nowIso() } : null);
+    audit("Issue", id, "resolution", null, status, accId);
+  }
+
+  /* ------------------------------------------------------------ timeline for one account */
+  function timeline(accId) {
+    const ids = new Set([accId].concat(C.children[accId] || []));
+    const acts = Object.values(D.activities).filter((x) => ids.has(x.account_id)).map((x) => ({ kind: "activity", at: x.date + "T" + (x.created || "").slice(11), x }));
+    const moves = Object.values(D.stage_changes).filter((x) => ids.has(x.account_id)).map((x) => ({ kind: "stage", at: x.at, x }));
+    const changes = auditEntries().filter((e) => ids.has(e.account_id) && e.entity !== "Activity" && e.entity !== "Opportunity").map((x) => ({ kind: "change", at: x.at, x }));
+    return acts.concat(moves, changes).sort((a, b) => b.at.localeCompare(a.at));
   }
 
   /* ------------------------------------------------------------ import latest */
   function siteHash(s) {
     const keys = ["facility", "tier", "type", "address", "phone", "website", "contact_text", "email", "notes", "chain_raw", "research_status"];
-    return keys.map((k) => s[k] || "").join("|");
+    let h = 5381; const t = keys.map((k) => s[k] || "").join("|");
+    for (let i = 0; i < t.length; i++) h = ((h << 5) + h + t.charCodeAt(i)) | 0;
+    return (h >>> 0).toString(36);
   }
   function pendingImport() {
-    const seen = D.research_seen;
-    if (!seen) return null;
+    const seen = researchSeen();
+    if (!seen) return { first: true, added: R.sites, changed: [], gone: [], generated_at: R.generated_at };
     if (seen.generated_at === R.generated_at) return null;
     const added = [], changed = [], gone = [];
     const now = new Set();
@@ -197,24 +267,31 @@
       else if (seen.hashes[s.id] !== siteHash(s)) changed.push(s);
     });
     Object.keys(seen.hashes).forEach((id) => { if (!now.has(id)) gone.push(id); });
+    if (!added.length && !changed.length && !gone.length) return null;
     return { added, changed, gone, generated_at: R.generated_at };
   }
   function acceptImport() {
-    D.research_seen = { generated_at: R.generated_at, first: (D.research_seen && D.research_seen.first) || today(), at: nowIso(),
-                        hashes: Object.fromEntries(R.sites.map((s) => [s.id, siteHash(s)])) };
+    const prev = researchSeen();
+    put("meta", "research_seen", { generated_at: R.generated_at, first: (prev && prev.first) || today(), at: nowIso(), by: me().id,
+                                    hashes: Object.fromEntries(R.sites.map((s) => [s.id, siteHash(s)])) });
     audit("Import", R.generated_at, "accepted", null, R.sites.length + " sites");
-    save();
   }
+
+  /* ------------------------------------------------------------ users, roles, settings */
+  function saveUser(u) { const all = users(); if (!Object.keys(D.users).length) all.forEach((x) => x.id !== u.id && put("users", x.id, x)); put("users", u.id, u); audit("User", u.id, "saved", null, u.name); }
+  function saveRole(name, perms) { const all = roles(); if (!Object.keys(D.roles).length) Object.entries(all).forEach(([n, p]) => n !== name && put("roles", n, { name: n, perms: p })); put("roles", name, { name, perms }); audit("Role", name, "saved", null, null); }
+  function saveSettings(patch) { put("meta", "settings", Object.assign({}, D.meta.settings || {}, patch)); audit("Settings", "settings", Object.keys(patch).join(", "), null, null); }
 
   /* ------------------------------------------------------------ export (one table per entity) */
   function exportTables() {
-    const users = Object.fromEntries(D.users.map((u) => [u.id, u.name]));
+    const names = Object.fromEntries(users().map((u) => [u.id, u.name]));
     const Account = R.accounts.map((a) => {
-      const v = accountView(a.id);
+      const v = accountView(a.id), q = v.rep.qual || {};
       return { id: a.id, kind: a.kind, name: a.name, tier: a.tier, category: a.category, state: v.state, area: v.area,
-               chain_id: a.chain_id, parent_account_id: v.parent_account_id, owner_id: v.owner_id, owner: users[v.owner_id] || "",
+               chain_id: a.chain_id, parent_account_id: v.parent_account_id, owner_id: v.owner_id, owner: names[v.owner_id] || "",
                priority: v.priority, new_build: v.new_build, stage: v.stage, days_in_stage: v.days_in_stage,
-               next_step: v.next_step, next_step_date: v.next_step_date, site_ids: a.site_ids.join(" "),
+               next_step: v.next_step, next_step_date: v.next_step_date, current_gpo: q.current_gpo || "", gpo_end_date: q.gpo_end || "",
+               distributors: q.distributors || "", top_categories: q.categories || "", site_ids: a.site_ids.join(" "),
                website: v.website, phone: v.phone, open_issue_count: v.issues.length };
     });
     const Site = R.sites.map((s) => ({ id: s.id, account_id: s.account_id, chain_id: s.chain_id, facility: s.facility, tier: s.tier,
@@ -227,17 +304,16 @@
       tiers: c.tiers.join(""), states: c.states.join(" "), aliases: c.aliases.join(" | ") }));
     const Contact = R.accounts.flatMap((a) => contactsFor(a.id).map((c) => ({ id: c.id, account_id: c.account_id, site_id: c.site_id || "",
       name: c.name, role: c.role, role_kind: c.role_kind, phone: c.phone || "", email: c.email || "", source: c.source,
-      verified: !!c.verified, decision_maker: !!c.decision_maker, source_note: c.source_note || "" })));
-    const Opportunity = R.accounts.map((a) => openOpp(a.id)).filter(Boolean).concat(
-      Object.values(D.opportunities).filter((o) => o.closed_superseded)).map((o) => ({ id: o.id, account_id: o.account_id,
+      verified: !!c.verified, decision_maker: !!c.decision_maker, hidden: !!c.hidden, source_note: c.source_note || "", notes: c.notes || "" })));
+    const Opportunity = R.accounts.map((a) => openOpp(a.id)).filter(Boolean).map((o) => ({ id: o.id, account_id: o.account_id,
       stage: o.stage, stage_entered: o.stage_entered, path: (D.accounts[o.account_id] || {}).new_build ? "new_build" : "standard",
       checks_done: Object.keys(o.checks || {}).join(" "), lost_reason: o.lost_reason || "", revisit_date: o.revisit_date || "" }));
-    const StageChange = D.stage_changes.map((c) => Object.assign({}, c, { skipped_checks: (c.skipped_checks || []).join(" | ") }));
-    const Activity = D.activities.map((x) => ({ id: x.id, account_id: x.account_id, contact_id: x.contact_id || "", type: x.type,
+    const StageChange = Object.values(D.stage_changes).map((c) => Object.assign({}, c, { skipped_checks: (c.skipped_checks || []).join(" | ") }));
+    const Activity = Object.values(D.activities).map((x) => ({ id: x.id, account_id: x.account_id, contact_id: x.contact_id || "", type: x.type,
       date: x.date, outcome: x.outcome || "", notes: x.notes || "", by: x.by, created: x.created }));
-    const Document = D.documents.map((d) => ({ id: d.id, account_id: d.account_id, name: d.name, kind: d.kind, size: d.size,
+    const Document = Object.values(D.documents).map((d) => ({ id: d.id, account_id: d.account_id, name: d.name, kind: d.kind, size: d.size,
       uploaded_by: d.by, uploaded_at: d.at, note: d.note || "" }));
-    const User = D.users.map((u) => ({ id: u.id, name: u.name, role: u.role, active: u.active, overrides: JSON.stringify(u.overrides || {}) }));
+    const User = users().map((u) => ({ id: u.id, name: u.name, role: u.role, active: u.active, overrides: JSON.stringify(u.overrides || {}) }));
     return { Account, Site, Chain, Contact, Opportunity, StageChange, Activity, Document, User };
   }
   function toCSV(rows) {
@@ -246,31 +322,38 @@
     const esc = (v) => { v = v == null ? "" : String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
     return [cols.join(",")].concat(rows.map((r) => cols.map((c) => esc(r[c])).join(","))).join("\n");
   }
+  async function restore(obj) {   // write every record of an exported rep-data file
+    let n = 0;
+    for (const col of COLS) {
+      const m = obj[col]; if (!m || typeof m !== "object") continue;
+      for (const [id, v] of Object.entries(m)) { put(col, id, v); n++; if (mode === "shared" && n % 20 === 0) await new Promise((r) => setTimeout(r, 300)); }
+    }
+    return n;
+  }
 
   /* ------------------------------------------------------------ boot */
   async function boot() {
     let snap = window.SA_RESEARCH;
+    if (!snap) { try { const r = await fetch("data/research.json"); if (r.ok) snap = await r.json(); } catch (e) { /* opened from disk */ } }
     if (!snap) {
-      try { const r = await fetch("data/research.json"); snap = await r.json(); } catch (e) { /* fall back to the .js copy */ }
-    }
-    if (!snap) {
-      await new Promise((ok, bad) => { const s = document.createElement("script"); s.src = "data/research.js"; s.onload = ok; s.onerror = bad; document.head.appendChild(s); });
+      await new Promise((ok, bad) => { const s = document.createElement("script"); s.src = "data/research.js"; s.onload = ok; s.onerror = () => bad(new Error("data/research.js missing")); document.head.appendChild(s); });
       snap = window.SA_RESEARCH;
     }
     Object.assign(R, snap);
     index();
-    load();
-    if (!D.research_seen) acceptImport(); // first run: take the snapshot as-is
+    loadLocal(); caches();
+    connectShared();               // lights up later if this page runs on claude.ai with the shared store
   }
 
   SA.store = {
-    boot, R: () => R, D: () => D, IX: () => IX, me, can, canEditAccount, accountView, openOpp, pitchable,
+    boot, R: () => R, D: () => D, IX: () => IX, me, users, roles, settings, can, canEditAccount, accountView, openOpp, pitchable,
     setAccount, moveStage, toggleCheck, logActivity, updateActivity, deleteActivity, addContact, editContact, contactsFor,
-    resolveIssue, pendingImport, acceptImport, exportTables, toCSV, audit, save, today, daysBetween, uid,
+    resolveIssue, timeline, pendingImport, acceptImport, saveUser, saveRole, saveSettings, exportTables, toCSV, restore, audit,
+    auditEntries, today, daysBetween, uid,
+    mode: () => mode, sharedStatus: () => sharedStatus, sharedError: () => sharedError, clearError() { sharedError = ""; emit(); },
     storageOk: () => storageOk,
-    setUser(id) { D.currentUserId = id; save(); },
+    setUser(id) { meId = id; try { localStorage.setItem(ME_KEY, id); } catch (e) {} emit(); },
     subscribe(fn) { listeners.add(fn); return () => listeners.delete(fn); },
-    replaceRepData(obj) { D = Object.assign(blank(), obj); actIx = null; save(); },
-    resetRepData() { D = blank(); actIx = null; acceptImport(); },
+    resetLocal() { D = blank(); caches(); saveLocal(); emit(); },
   };
 })();

@@ -1,23 +1,28 @@
-/* Surgical Advantage CRM prototype: views. Preact + htm (no build step). */
+/* Surgical Advantage CRM prototype: views. Preact + htm (vendored, no build step). */
 {
 const { html, render, useState, useEffect, useMemo } = window.htmPreact;
 const S = SA.store;
 
 /* ---------------------------------------------------------------- small helpers */
-const fmtDate = (d) => { if (!d) return ""; const x = new Date(d.length === 10 ? d + "T12:00:00" : d); return x.toLocaleDateString(undefined, { month: "short", day: "numeric" }); };
-const userName = (id) => { const u = S.D().users.find((x) => x.id === id); return u ? u.name : ""; };
-const userInit = (id) => { const u = S.D().users.find((x) => x.id === id); return u ? u.initials : ""; };
-const linkify = (src) => { const m = /^(https?:\/\/)?([a-z0-9.-]+\.[a-z]{2,})(\/\S*)?/i.exec(src.trim()); return m ? "https://" + m[2] + (m[3] || "") : null; };
+const fmtDate = (d) => { if (!d) return ""; const x = new Date(d.length === 10 ? d + "T12:00:00" : d); return x.toLocaleDateString(undefined, { month: "short", day: "numeric", year: x.getFullYear() !== new Date().getFullYear() ? "numeric" : undefined }); };
+const fmtTime = (d) => { if (!d || d.length < 16) return ""; return new Date(d).toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" }); };
+const user = (id) => S.users().find((x) => x.id === id);
+const userName = (id) => (user(id) || {}).name || "";
+const userInit = (id) => (user(id) || {}).initials || "";
+const linkify = (src) => { const m = /^(https?:\/\/)?([a-z0-9.-]+\.[a-z]{2,})(\/\S*)?/i.exec((src || "").trim()); return m ? "https://" + m[2] + (m[3] || "") : null; };
 const shortArea = (a) => (a || "").replace(/\s*\(.*\)\s*$/, "");
 const tierClass = (t) => "tier tier-" + (t || "x");
+const ROLE_KINDS = ["Owner / physician", "Administrator", "Materials manager", "Medical director", "Physician", "Finance", "Other"];
+const OUTCOMES = ["Reached decision maker", "Spoke with staff", "Left voicemail", "No answer", "Meeting booked", "Asked to call back", "Not interested", "Wrong number"];
 
-function useStore() { const [, set] = useState(0); useEffect(() => S.subscribe(() => set((n) => n + 1)), []); }
+let version = 0;
+S.subscribe(() => version++);
+function useStore() { const [, set] = useState(0); useEffect(() => S.subscribe(() => set((n) => n + 1)), []); return version; }
 function useRoute() {
   const [h, set] = useState(location.hash.slice(1) || "accounts");
   useEffect(() => { const f = () => { set(location.hash.slice(1) || "accounts"); window.scrollTo(0, 0); }; addEventListener("hashchange", f); return () => removeEventListener("hashchange", f); }, []);
   return h;
 }
-const go = (h) => { location.hash = h; };
 
 /* ---------------------------------------------------------------- shell */
 function App() {
@@ -27,31 +32,35 @@ function App() {
   const pend = S.pendingImport();
   const nav = [["dashboard", "Dashboard"], ["accounts", "Accounts"], ["pipeline", "Pipeline"], ["chains", "Chains"], ["map", "Map"], ["admin", "Admin"], ["data", "Data & import"]];
   let body;
-  if (view === "account") body = html`<${AccountPage} id=${arg} />`;
+  if (view === "account") body = html`<${AccountPage} id=${arg} key=${arg} />`;
   else if (view === "accounts") body = html`<${Accounts} />`;
   else if (view === "data") body = html`<${DataPage} />`;
   else body = html`<${Later} view=${view} />`;
+  const mode = S.mode(), st = S.sharedStatus();
   return html`
     <header class="top">
       <div class="top-in">
         <a class="brand" href="#accounts"><b>Surgical Advantage</b><span>CRM prototype</span></a>
         <nav>${nav.map(([k, n]) => html`<a href=${"#" + k} class=${view === k || (k === "accounts" && view === "account") ? "on" : ""}>${n}</a>`)}</nav>
+        <span class=${"sync " + (mode === "shared" ? st : "local")} title=${mode === "shared" ? "Saved in the page's shared store: everyone on the team sees the same data" : "Saved in this browser only"}>
+          ${mode === "shared" ? (st === "live" ? "Shared · live" : st === "error" ? "Shared · offline" : "Shared · connecting") : "This browser only"}</span>
         <label class="who">Viewing as
-          <select id="who" value=${S.me().id} onChange=${(e) => S.setUser(e.target.value)}>
-            ${S.D().users.filter((u) => u.active).map((u) => html`<option value=${u.id}>${u.name} · ${u.role}</option>`)}
+          <select id="who" onChange=${(e) => S.setUser(e.target.value)}>
+            ${S.users().filter((u) => u.active).map((u) => html`<option value=${u.id} selected=${u.id === S.me().id}>${u.name} · ${u.role}</option>`)}
           </select>
         </label>
       </div>
     </header>
-    ${pend && html`<div class="banner"><div class="wrap">New research data: ${pend.added.length} new facilities, ${pend.changed.length} changed${pend.gone.length ? ", " + pend.gone.length + " no longer listed" : ""}. <a href="#data">Review and import</a></div></div>`}
-    ${!S.storageOk() && html`<div class="banner warn"><div class="wrap">This browser is blocking storage, so changes will be lost when the page closes. Use Data & import → Export rep data to keep them.</div></div>`}
+    ${S.sharedError() && html`<div class="banner warn"><div class="wrap">${S.sharedError()} <button class="link" onClick=${() => S.clearError()}>Dismiss</button></div></div>`}
+    ${pend && view !== "data" && html`<div class="banner"><div class="wrap">${pend.first ? html`Research data hasn't been imported yet (${pend.added.length} facilities).` : html`New research data: ${pend.added.length} new facilities, ${pend.changed.length} changed${pend.gone.length ? ", " + pend.gone.length + " no longer listed" : ""}.`} <a href="#data">Review and import</a></div></div>`}
+    ${!S.storageOk() && mode === "local" && html`<div class="banner warn"><div class="wrap">This browser is blocking storage, so changes will be lost when the page closes.</div></div>`}
     <main class="wrap">${body}</main>
-    <footer class="wrap foot">Prototype. Nothing is ever sent from this tool: calls, visits and emails are logged by hand. Research data is read-only and every facility shows its sources. Changes are saved in this browser only.</footer>`;
+    <footer class="wrap foot">Prototype. Nothing is ever sent from this tool: calls, visits and emails are logged by hand. Research data is read-only and every facility shows its sources.</footer>`;
 }
 
 function Later({ view }) {
-  const what = { dashboard: "Step 5: pipeline by stage, per rep, stalled, tasks due.", pipeline: "Step 4: the stage board with checkpoints.",
-    chains: "Step 3–4: corporate accounts and their sites.", map: "Step 6: accounts on a map.", admin: "Step 7: users, roles and permissions, activity reports, data-quality queue." }[view];
+  const what = { dashboard: "Step 5: pipeline by stage, per rep, stalled, tasks due.", pipeline: "Step 4: the stage board.",
+    chains: "Step 4: chains and their corporate accounts.", map: "Step 6: accounts on a map.", admin: "Step 7: users, roles and permissions, activity reports, data-quality queue." }[view];
   return html`<section class="later"><h1>${view ? view[0].toUpperCase() + view.slice(1) : "Not found"}</h1><p>Coming in ${what || "a later step."}</p><p><a href="#accounts">Back to accounts</a></p></section>`;
 }
 
@@ -59,7 +68,6 @@ function Later({ view }) {
 const FILTER_KEY = "sa_crm_filters";
 const blankFilters = { q: "", state: "", area: "", tier: "", category: "", chain: "", stage: "", owner: "", priority: "", flag: "", kind: "workable", sort: "tier" };
 function loadFilters() { try { return Object.assign({}, blankFilters, JSON.parse(localStorage.getItem(FILTER_KEY) || "{}")); } catch (e) { return Object.assign({}, blankFilters); } }
-
 const VIEWS = [
   { name: "Workable accounts", f: { kind: "workable" } },
   { name: "My accounts", f: { kind: "workable", owner: "@me" } },
@@ -72,18 +80,18 @@ const VIEWS = [
 ];
 
 function Accounts() {
+  const v = useStore();
   const [f, setF] = useState(loadFilters);
   const [limit, setLimit] = useState(100);
   const [sel, setSel] = useState(new Set());
   const [showF, setShowF] = useState(() => innerWidth > 700);
   const upd = (patch) => { const n = Object.assign({}, f, patch); setF(n); setLimit(100); try { localStorage.setItem(FILTER_KEY, JSON.stringify(n)); } catch (e) {} };
   const R = S.R();
-  const all = useMemo(() => R.accounts.map((a) => S.accountView(a.id)), [S.D().audit.length, S.D().activities.length, S.D().stage_changes.length]);
+  const all = useMemo(() => R.accounts.map((a) => S.accountView(a.id)), [v]);
   const areas = useMemo(() => [...new Set(R.sites.filter((s) => !f.state || s.state === f.state).map((s) => s.area))].sort(), [f.state]);
   const chains = useMemo(() => R.chains.filter((c) => c.site_ids.length > 1).map((c) => c.name).sort(), []);
   const cats = useMemo(() => [...new Set(R.accounts.map((a) => a.category))].sort(), []);
   const meId = S.me().id;
-
   const q = f.q.trim().toLowerCase();
   let rows = all.filter((a) => {
     if (f.kind === "workable" && (a.kind === "corporate" || a.pitch_via_chain || a.parent_account_id)) return false;
@@ -117,38 +125,37 @@ function Accounts() {
     days: (a, b) => (b.days_in_stage || 0) - (a.days_in_stage || 0),
     next: (a, b) => (a.next_step_date || "9999").localeCompare(b.next_step_date || "9999"),
     area: (a, b) => (a.state + a.area + a.name).localeCompare(b.state + b.area + b.name),
+    activity: (a, b) => (b.last_activity || "").localeCompare(a.last_activity || ""),
     issues: (a, b) => b.issues.length - a.issues.length,
   };
   rows.sort(sorters[f.sort] || sorters.tier);
   const nActive = ["state", "area", "tier", "category", "chain", "stage", "owner", "priority", "flag"].filter((k) => f[k]).length;
   const tierCount = { A: 0, B: 0, C: 0 }; rows.forEach((a) => (tierCount[a.tier] = (tierCount[a.tier] || 0) + 1));
-
-  const users = S.D().users.filter((u) => u.active);
+  const users = S.users().filter((u) => u.active);
   const bulk = (patch) => { sel.forEach((id) => { const a = S.accountView(id); if (S.canEditAccount(a)) S.setAccount(id, patch); }); setSel(new Set()); };
   const toggle = (id) => { const n = new Set(sel); n.has(id) ? n.delete(id) : n.add(id); setSel(n); };
-  const activeView = VIEWS.find((v) => Object.entries(Object.assign({}, blankFilters, v.f)).every(([k, val]) => k === "sort" || f[k] === val));
-  const Sel = ({ k, label, opts, all: allLabel }) => html`<label class="fl"><span>${label}</span><select id=${"f-" + k} value=${f[k]} onChange=${(e) => upd({ [k]: e.target.value, ...(k === "state" ? { area: "" } : {}) })}><option value="">${allLabel || "All"}</option>${opts.map((o) => Array.isArray(o) ? html`<option value=${o[0]}>${o[1]}</option>` : html`<option value=${o}>${o}</option>`)}</select></label>`;
-
+  const activeView = VIEWS.find((vw) => Object.entries(Object.assign({}, blankFilters, vw.f)).every(([k, val]) => k === "sort" || k === "q" || f[k] === val));
+  const Sel = ({ k, label, opts, all: allLabel }) => html`<label class="fl"><span>${label}</span><select id=${"f-" + k} onChange=${(e) => upd({ [k]: e.target.value, ...(k === "state" ? { area: "" } : {}) })}><option value="">${allLabel || "All"}</option>${opts.map((o) => { const [val, lab] = Array.isArray(o) ? o : [o, o]; return html`<option value=${val} selected=${f[k] === val}>${lab}</option>`; })}</select></label>`;
   return html`
     <div class="page-head">
       <div><h1>Accounts</h1><p class="sub">${rows.length.toLocaleString()} of ${all.length.toLocaleString()} · ${["A", "B", "C"].filter((t) => tierCount[t]).map((t) => t + " " + tierCount[t]).join(" · ")}</p></div>
-      <div class="views">${VIEWS.map((v) => html`<button class=${"chip" + (activeView === v ? " on" : "")} onClick=${() => upd(Object.assign({}, blankFilters, v.f, { q: f.q, sort: f.sort }))}>${v.name}</button>`)}</div>
+      <div class="views">${VIEWS.map((vw) => html`<button class=${"chip" + (activeView === vw ? " on" : "")} onClick=${() => upd(Object.assign({}, blankFilters, vw.f, { q: f.q, sort: f.sort }))}>${vw.name}</button>`)}</div>
     </div>
     <div class="fbar"><label class="fl grow"><span>Search</span><input id="f-q" type="search" placeholder="Name, ID, address, contact, phone, chain…" value=${f.q} onInput=${(e) => upd({ q: e.target.value })} /></label>
       <button class=${"btn" + (showF ? " on" : "")} onClick=${() => setShowF(!showF)}>Filters${nActive ? " (" + nActive + ")" : ""}</button>
-      ${nActive > 0 && html`<button class="link" onClick=${() => upd(Object.assign({}, blankFilters, { kind: "" }))}>Clear all</button>`}</div>
+      ${nActive > 0 && html`<button class="link" onClick=${() => upd(Object.assign({}, blankFilters, { q: f.q }))}>Clear filters</button>`}</div>
     ${showF && html`<div class="filters">
       <${Sel} k="state" label="State" opts=${["NY", "NJ", "PA", "CT", "FL"]} />
-      <${Sel} k="area" label="Area" opts=${areas} />
+      <${Sel} k="area" label="Area" opts=${areas.map((a) => [a, shortArea(a)])} />
       <${Sel} k="tier" label="Tier" opts=${[["A", "A · independent vascular"], ["B", "B · independent ASC"], ["C", "C · chain / hospital"]]} />
       <${Sel} k="category" label="Type" opts=${cats} />
       <${Sel} k="chain" label="Chain" opts=${chains} />
       <${Sel} k="stage" label="Stage" opts=${SA.STAGES.map((s) => [s.key, s.n + ". " + s.name]).concat(SA.CLOSED.map((s) => [s.key, s.name]))} />
       <${Sel} k="owner" label="Owner" opts=${[["@me", "Me"], ["@none", "Unowned"]].concat(users.map((u) => [u.id, u.name]))} all="Anyone" />
       <${Sel} k="priority" label="Priority" opts=${SA.PRIORITIES} all="Any" />
-      <${Sel} k="flag" label="Flags" opts=${[["@due", "Next step due"], ["@stalled", "Stalled"], ["@clean", "No open flags"]].concat(Object.entries(SA.ISSUE_KINDS).map(([k, v]) => [k, v.name]))} all="Any" />
+      <${Sel} k="flag" label="Flags" opts=${[["@due", "Next step due"], ["@stalled", "Stalled"], ["@clean", "No open flags"]].concat(Object.entries(SA.ISSUE_KINDS).map(([k, x]) => [k, x.name]))} all="Any" />
       <${Sel} k="kind" label="Show" opts=${[["workable", "Workable accounts"], ["corporate", "Corporate (chain) accounts"], ["chainsites", "Chain-owned sites"]]} all="Everything" />
-      <${Sel} k="sort" label="Sort" opts=${[["tier", "Tier, priority"], ["name", "Name"], ["area", "State, area"], ["stage", "Furthest stage"], ["days", "Days in stage"], ["next", "Next step date"], ["issues", "Most flags"]]} all="Tier, priority" />
+      <${Sel} k="sort" label="Sort" opts=${[["tier", "Tier, priority"], ["name", "Name"], ["area", "State, area"], ["stage", "Furthest stage"], ["days", "Days in stage"], ["next", "Next step date"], ["activity", "Latest activity"], ["issues", "Most flags"]]} all="Tier, priority" />
     </div>`}
     ${sel.size > 0 && html`<div class="bulk"><b>${sel.size} selected</b>
       ${S.can("assign_owner") && html`<select id="bulk-owner" onChange=${(e) => e.target.value && bulk({ owner_id: e.target.value === "-" ? "" : e.target.value })}><option value="">Assign owner…</option><option value="-">Nobody</option>${users.map((u) => html`<option value=${u.id}>${u.name}</option>`)}</select>`}
@@ -167,8 +174,8 @@ function Accounts() {
 function StagePill({ a }) {
   if (!a.stage) return html`<span class="sub">—</span>`;
   const via = !a.opp && a.parent_opp;
-  return html`<span class=${"stage st-" + a.stage + (a.stalled ? " stalled" : "")} title=${via ? "Pitched through the chain / parent account" : ""}>
-    ${SA.stageName(a.stage, a.new_build)}${a.days_in_stage != null ? html` <small>${a.days_in_stage}d</small>` : ""}${via ? html` <small>via chain</small>` : ""}</span>`;
+  return html`<span class=${"stage st-" + a.stage + (a.stalled ? " stalled" : "")} title=${via ? "Pitched through the " + a.via + " account" : ""}>
+    ${SA.stageName(a.stage, a.new_build)}${a.days_in_stage != null ? html` <small>${a.days_in_stage}d</small>` : ""}${via ? html` <small>via ${a.via}</small>` : ""}</span>`;
 }
 
 function Row({ a, sel, toggle }) {
@@ -177,7 +184,7 @@ function Row({ a, sel, toggle }) {
     <td class="cb"><input type="checkbox" aria-label="Select" checked=${sel} onChange=${() => toggle(a.id)} /></td>
     <td class="name"><a href=${"#account/" + a.id}>${a.name}</a>
       <div class="meta">${a.kind === "corporate" ? html`${a.site_ids.length} sites · ${(a.chain.states || []).join(", ")}` : html`${a.category}${s.city ? " · " + s.city : ""}${a.chain ? html` · <span class="chainref">${a.chain.name}</span>` : ""}`}
-        ${a.new_build ? html` · <b class="nb">New build</b>` : ""}</div></td>
+        ${a.new_build ? html` · <b class="nb">New build</b>` : ""}${a.children.length ? html` · ${a.children.length + 1} sites` : ""}</div></td>
     <td><span class=${tierClass(a.tier)}>${a.tier}</span></td>
     <td class="nowrap">${a.kind === "corporate" ? html`<span class="sub">${a.chain.areas.length} areas</span>` : html`${a.state} · ${shortArea(a.area)}`}</td>
     <td><${StagePill} a=${a} /></td>
@@ -198,53 +205,315 @@ function Flags({ a }) {
   return out.length ? out : html`<span class="sub">—</span>`;
 }
 
-/* ---------------------------------------------------------------- account page (research card for now; full page in step 3) */
+/* ================================================================ account page */
 function AccountPage({ id }) {
+  useStore();
   const a = S.accountView(id);
   if (!a) return html`<section class="later"><h1>No account ${id}</h1><p><a href="#accounts">Back to accounts</a></p></section>`;
   const editable = S.canEditAccount(a);
-  const users = S.D().users.filter((u) => u.active);
+  const users = S.users().filter((u) => u.active);
   const set = (patch) => S.setAccount(id, patch);
-  const contacts = S.contactsFor(id);
+  const parent = a.parent_account_id && S.accountView(a.parent_account_id);
+  const carrier = a.via === "chain" ? S.accountView(a.chain.account_id) : a.via === "parent" ? parent : null;
   return html`
     <p class="crumb"><a href="#accounts">Accounts</a> / ${a.id}</p>
     <div class="acct-head">
       <div>
         <h1>${a.name}</h1>
-        <p class="sub"><span class=${tierClass(a.tier)}>${a.tier}</span> ${SA.TIERS[a.tier] || ""} · ${a.category}${a.kind !== "corporate" ? " · " + a.state + " · " + a.area : ""}
-          ${a.chain && a.kind !== "corporate" ? html` · Chain: <b>${a.chain.name}</b>${a.site.chain_unsure ? " (unconfirmed)" : ""}` : ""}</p>
+        <p class="sub"><span class=${tierClass(a.tier)} title=${SA.TIERS[a.tier] || ""}>${a.tier}</span> ${a.category}${a.kind !== "corporate" ? " · " + a.state + " · " + shortArea(a.area) : ""}
+          ${a.chain && a.kind !== "corporate" ? html` · Chain: <a href=${"#account/" + a.chain.account_id}>${a.chain.name}</a>${a.site.chain_unsure ? " (unconfirmed)" : ""}` : ""}
+          ${parent ? html` · Part of <a href=${"#account/" + parent.id}>${parent.name}</a>` : ""}</p>
       </div>
       <div class="keys">
         <label class="fl"><span>Owner</span><select id="owner" disabled=${!S.can("assign_owner") || !editable} onChange=${(e) => set({ owner_id: e.target.value })}><option value="" selected=${!a.owner_id}>Nobody</option>${users.map((u) => html`<option value=${u.id} selected=${u.id === a.owner_id}>${u.name}</option>`)}</select></label>
         <label class="fl"><span>Priority${a.priority_is_suggested ? " (suggested)" : ""}</span><select id="priority" disabled=${!editable} onChange=${(e) => set({ priority: e.target.value })}>${SA.PRIORITIES.map((p) => html`<option value=${p} selected=${p === a.priority}>${p}</option>`)}</select></label>
-        <div class="fl"><span>Stage</span><${StagePill} a=${a} /></div>
+        ${a.kind !== "corporate" && html`<label class="fl check"><span>New ASC build</span><input id="newbuild" type="checkbox" disabled=${!editable} checked=${a.new_build} onChange=${(e) => set({ new_build: e.target.checked })} /></label>`}
       </div>
     </div>
-    ${a.pitch_via_chain && html`<p class="note">This site is owned by ${a.chain.name}. The pitch goes to the <a href=${"#account/" + a.chain.account_id}>corporate account</a>; the site is listed here for reference.</p>`}
+    ${!editable && html`<p class="note">You can view this account; your role can't edit accounts owned by ${userName(a.owner_id) || "others"}.</p>`}
     <div class="cols">
-      <section class="panel">
-        <h2>${a.kind === "corporate" ? "Sites in this chain (" + a.sites.length + ")" : "Research"}</h2>
-        ${a.kind === "corporate"
-          ? html`<ul class="sitelist">${a.sites.map((s) => html`<li><a href=${"#account/" + s.account_id}>${s.facility}</a> <span class=${tierClass(s.tier)}>${s.tier}</span><div class="meta">${s.state} · ${s.area} · ${s.address_primary}</div></li>`)}</ul>
-                 <p class="sub">Spellings seen in research: ${a.chain.aliases.join(" · ")}</p>`
-          : a.sites.map((s) => html`<${ResearchCard} s=${s} />`)}
-      </section>
-      <section class="panel">
-        <h2>Contacts (${contacts.length})</h2>
-        ${contacts.length ? html`<ul class="contacts">${contacts.map((c) => html`<li><b>${c.name}</b>${c.role ? " – " + c.role : ""}
-            <div class="meta">${c.role_kind}${c.source === "research" ? html` · <span class="flag light">from research, unverified</span>` : ""}${c.source_note ? " · " + c.source_note : ""}</div></li>`)}</ul>`
-          : html`<p class="sub">No named contacts in the research. ${a.site.contact_text ? "Research says: " + a.site.contact_text : ""}</p>`}
-        <p class="sub">Adding contacts, logging calls and visits, checkpoints, timeline and documents come in step 3.</p>
-        <h2>Open flags (${a.issues.length})</h2>
-        ${a.issues.length ? html`<ul class="issues">${a.issues.map((i) => html`<li><span class="flag">${SA.ISSUE_KINDS[i.kind].name}</span> ${i.detail}</li>`)}</ul>` : html`<p class="sub">None.</p>`}
-      </section>
+      <div class="colstack">
+        ${a.opp ? html`<${PipelineCard} a=${a} editable=${editable} />`
+          : carrier ? html`<section class="panel"><h2>Pipeline</h2><p>This ${a.via === "chain" ? "site is owned by " + a.chain.name : "site is grouped under " + carrier.name}, so it's pitched through <a href=${"#account/" + carrier.id}>${carrier.name}</a>.</p><p>Stage there: <${StagePill} a=${carrier} /></p></section>`
+          : html`<section class="panel"><h2>Pipeline</h2><p class="sub">Not in the pipeline.</p></section>`}
+        <${NextStep} a=${a} editable=${editable} />
+        <${LogActivity} a=${a} />
+        <${Timeline} a=${a} />
+      </div>
+      <div class="colstack">
+        ${a.kind !== "corporate" || a.has_c_sites ? html`<${Qualifying} a=${a} editable=${editable} />` : ""}
+        <${Contacts} a=${a} />
+        <${Sites} a=${a} editable=${editable} />
+        <section class="panel"><h2>Documents</h2><p class="sub">Upload an invoice or document and have Claude read it: step 3b.</p></section>
+        ${a.issues.length > 0 && html`<section class="panel"><h2>Open flags (${a.issues.length})</h2><ul class="issues">${a.issues.map((i) => html`<li><span class="flag">${SA.ISSUE_KINDS[i.kind].name}</span> ${i.detail}</li>`)}</ul><p class="sub">Resolving these comes with the data-quality queue (step 7).</p></section>`}
+      </div>
     </div>`;
 }
 
-function ResearchCard({ s }) {
+/* ---------------------------------------------------------------- pipeline card: stages, checkpoints, moves */
+function PipelineCard({ a, editable }) {
+  const o = a.opp;
+  const closed = o.stage === "lost" || o.stage === "not_now";
+  const cur = SA.stage(o.stage);
+  const idx = closed ? -1 : SA.STAGES.findIndex((s) => s.key === o.stage);
+  const next = idx >= 0 ? SA.STAGES[idx + 1] : null;
+  const checks = closed ? [] : SA.stageChecks(o.stage, a.new_build);
+  const done = (i) => o.checks && o.checks[o.stage + ":" + i];
+  const missing = checks.filter((c, i) => !done(i));
+  const [panel, setPanel] = useState(null);       // {to} or {close: "lost"|"not_now"}
+  const canMove = editable && S.can("move_stage");
+  const dm = S.contactsFor(a.id).find((c) => c.decision_maker && !c.hidden);
+  return html`<section class="panel pipe">
+    <div class="pipe-head"><h2>Pipeline</h2>
+      ${!closed && html`<span class=${"days" + (a.stalled ? " stalled" : "")}>${a.days_in_stage} days in ${SA.stageName(o.stage, a.new_build)}${a.stalled ? " · stalled (over " + S.settings().stall[o.stage] + ")" : ""}</span>`}</div>
+    <ol class="strip">${SA.STAGES.map((s, i) => html`<li class=${i < idx ? "done" : i === idx ? "now" : closed && o.closed_from === s.key ? "was" : ""} title=${SA.stageName(s.key, a.new_build)}><b>${s.n}</b><span>${SA.stageName(s.key, a.new_build)}</span></li>`)}</ol>
+    ${closed ? html`<div class="closed">
+        <p><b>${cur.name}</b> since ${fmtDate(o.stage_entered)} (was at ${SA.stageName(o.closed_from, a.new_build)}). Reason: ${o.lost_reason || "—"}.${o.revisit_date ? html` Revisit <b class=${o.revisit_date <= S.today() ? "late" : ""}>${fmtDate(o.revisit_date)}</b>.` : ""}</p>
+        ${canMove && S.can("close_reopen") && html`<button class="btn" onClick=${() => S.moveStage(a.id, o.closed_from || "targeted", { reason: "Reopened" })}>Reopen at ${SA.stageName(o.closed_from || "targeted", a.new_build)}</button>`}
+      </div>`
+    : html`<div class="checks"><h3>To move on from ${SA.stageName(o.stage, a.new_build)}</h3>
+        ${cur.manual && html`<p class="sub small">Ticked by hand until the invoice section is connected.</p>`}
+        ${checks.map((c, i) => html`<label class="ck"><input type="checkbox" disabled=${!canMove} checked=${!!done(i)} onChange=${() => S.toggleCheck(a.id, o.stage, i)} />
+          <span>${c}${o.stage === "targeted" && i === 0 && dm ? html` <small class="sub">(${dm.name} is marked decision maker)</small>` : ""}${done(i) ? html` <small class="sub">· ${userName(done(i).by)}, ${fmtDate(done(i).at.slice(0, 10))}</small>` : ""}</span></label>`)}
+        ${canMove && html`<div class="moves">
+          ${next && html`<button class="btn primary" onClick=${() => (missing.length ? setPanel({ to: next.key }) : S.moveStage(a.id, next.key))}>Move to ${SA.stageName(next.key, a.new_build)}</button>`}
+          ${!next && html`<span class="ok">Final stage reached.</span>`}
+          <select id="move-any" onChange=${(e) => { if (e.target.value) { setPanel({ to: e.target.value }); e.target.value = ""; } }}><option value="">Move to another stage…</option>${SA.STAGES.filter((s) => s.key !== o.stage).map((s) => html`<option value=${s.key}>${s.n}. ${SA.stageName(s.key, a.new_build)}</option>`)}</select>
+          ${S.can("close_reopen") && html`<button class="link" onClick=${() => setPanel({ close: "lost" })}>Lost / Not now…</button>`}
+        </div>`}
+      </div>`}
+    ${panel && html`<${MovePanel} a=${a} panel=${panel} missing=${missing} idx=${idx} close=${() => setPanel(null)} />`}
+  </section>`;
+}
+
+function MovePanel({ a, panel, missing, idx, close }) {
+  const [reason, setReason] = useState("");
+  const [kind, setKind] = useState(panel.close || "");
+  const [lost, setLost] = useState(SA.LOST_REASONS[0]);
+  const [revisit, setRevisit] = useState("");
+  const [err, setErr] = useState("");
+  if (panel.close) {
+    const go = (e) => { e.preventDefault();
+      if (kind === "not_now" && !revisit) return setErr("Pick a date to revisit.");
+      S.moveStage(a.id, kind, { lost_reason: lost, revisit_date: revisit, reason }); close(); };
+    return html`<form class="movepanel" onSubmit=${go}>
+      <div class="seg"><label><input type="radio" name="ck" checked=${kind === "lost"} onChange=${() => setKind("lost")} /> Lost</label>
+        <label><input type="radio" name="ck" checked=${kind === "not_now"} onChange=${() => setKind("not_now")} /> Not now</label></div>
+      <label class="fl"><span>Reason</span><select id="lost-reason" onChange=${(e) => setLost(e.target.value)}>${SA.LOST_REASONS.map((r) => html`<option selected=${r === lost}>${r}</option>`)}</select></label>
+      <label class="fl"><span>Revisit on${kind === "not_now" ? "" : " (optional)"}</span><input id="revisit" type="date" value=${revisit} onInput=${(e) => setRevisit(e.target.value)} /></label>
+      <label class="fl wide"><span>Note (e.g. "locked into Vizient until June 2027")</span><input id="lost-note" value=${reason} onInput=${(e) => setReason(e.target.value)} /></label>
+      ${err && html`<p class="late">${err}</p>`}
+      <div><button class="btn primary" type="submit">Save</button><button class="link" type="button" onClick=${close}>Cancel</button></div>
+    </form>`;
+  }
+  const toIdx = SA.STAGES.findIndex((s) => s.key === panel.to);
+  const forward = toIdx > idx;
+  const skipping = forward ? missing : [];
+  const allowed = !skipping.length || S.can("skip_checkpoint");
+  const go = (e) => { e.preventDefault();
+    if ((skipping.length || !forward) && !reason.trim()) return setErr(forward ? "Say why it's moving on without these." : "Say why it's moving back.");
+    S.moveStage(a.id, panel.to, { reason: reason.trim(), skipped: skipping }); close(); };
+  return html`<form class="movepanel" onSubmit=${go}>
+    <p><b>Move to ${SA.stageName(panel.to, a.new_build)}</b>${!forward ? " (back)" : toIdx > idx + 1 ? " (skipping ahead)" : ""}</p>
+    ${skipping.length > 0 && html`<p>Not ticked yet:</p><ul class="miss">${skipping.map((m) => html`<li>${m}</li>`)}</ul>`}
+    ${allowed ? html`<label class="fl wide"><span>Reason${skipping.length || !forward ? "" : " (optional)"}</span><input id="move-reason" value=${reason} onInput=${(e) => setReason(e.target.value)} /></label>
+        ${err && html`<p class="late">${err}</p>`}
+        <div><button class="btn primary" type="submit">Move</button><button class="link" type="button" onClick=${close}>Cancel</button></div>`
+      : html`<p class="late">Your role can't move an account on with checkpoints unticked.</p><button class="link" type="button" onClick=${close}>Close</button>`}
+  </form>`;
+}
+
+/* ---------------------------------------------------------------- next step */
+function NextStep({ a, editable }) {
+  const [t, setT] = useState(a.next_step), [d, setD] = useState(a.next_step_date);
+  useEffect(() => { setT(a.next_step); setD(a.next_step_date); }, [a.next_step, a.next_step_date]);
+  const dirty = t !== a.next_step || d !== a.next_step_date;
+  return html`<section class="panel"><h2>Next step</h2>
+    <form class="row" onSubmit=${(e) => { e.preventDefault(); S.setAccount(a.id, { next_step: t.trim(), next_step_date: d }); }}>
+      <label class="fl grow"><span>What</span><input id="next-step" value=${t} disabled=${!editable} placeholder="e.g. Call the administrator about current GPO" onInput=${(e) => setT(e.target.value)} /></label>
+      <label class="fl"><span>By</span><input id="next-date" type="date" value=${d} disabled=${!editable} onInput=${(e) => setD(e.target.value)} /></label>
+      ${editable && html`<button class="btn" type="submit" disabled=${!dirty}>Save</button>`}
+    </form>
+    ${a.next_due && !dirty && html`<p class="late small">Due ${a.next_step_date === S.today() ? "today" : "since " + fmtDate(a.next_step_date)}.</p>`}
+  </section>`;
+}
+
+/* ---------------------------------------------------------------- log a call / visit / email / note */
+function LogActivity({ a, edit, done }) {
+  const x = edit || {};
+  const [type, setType] = useState(x.type || "call");
+  const [date, setDate] = useState(x.date || S.today());
+  const [contact, setContact] = useState(x.contact_id || "");
+  const [outcome, setOutcome] = useState(x.outcome || "");
+  const [notes, setNotes] = useState(x.notes || "");
+  const [ns, setNs] = useState(""), [nd, setNd] = useState("");
+  const [msg, setMsg] = useState("");
+  if (!S.can("log_activity")) return "";
+  const contacts = S.contactsFor(a.id).filter((c) => !c.hidden);
+  const save = (e) => { e.preventDefault();
+    if (!notes.trim() && !outcome.trim()) return setMsg("Add an outcome or a note.");
+    const rec = { account_id: a.id, type, date, contact_id: contact, outcome: outcome.trim(), notes: notes.trim() };
+    if (edit) { S.updateActivity(edit.id, rec); done && done(); return; }
+    S.logActivity(rec);
+    if (ns.trim()) S.setAccount(a.id, { next_step: ns.trim(), next_step_date: nd });
+    setOutcome(""); setNotes(""); setNs(""); setNd(""); setMsg("Logged.");
+    setTimeout(() => setMsg(""), 2500);
+  };
+  const body = html`<form class="logform" onSubmit=${save}>
+      <div class="seg">${SA.ACTIVITY_TYPES.map((t) => html`<label class=${type === t.key ? "on" : ""}><input type="radio" name=${"atype" + (edit ? edit.id : "")} checked=${type === t.key} onChange=${() => setType(t.key)} />${t.name}</label>`)}</div>
+      <div class="row">
+        <label class="fl"><span>Date</span><input type="date" value=${date} max=${S.today()} onInput=${(e) => setDate(e.target.value)} /></label>
+        <label class="fl grow"><span>With</span><select onChange=${(e) => setContact(e.target.value)}><option value="">—</option>${contacts.map((c) => html`<option value=${c.id} selected=${c.id === contact}>${c.name}${c.role ? " – " + c.role : ""}</option>`)}</select></label>
+      </div>
+      ${type !== "note" && html`<label class="fl"><span>Outcome</span><input list="outcomes" value=${outcome} placeholder="Pick or type" onInput=${(e) => setOutcome(e.target.value)} /></label>`}
+      <label class="fl"><span>Notes</span><textarea rows="3" value=${notes} onInput=${(e) => setNotes(e.target.value)} placeholder=${type === "email" ? "What was emailed (sent outside this tool) and any reply" : "What happened, what you learned"}></textarea></label>
+      ${!edit && html`<div class="row"><label class="fl grow"><span>Next step (optional, replaces the current one)</span><input value=${ns} onInput=${(e) => setNs(e.target.value)} /></label>
+        <label class="fl"><span>By</span><input type="date" value=${nd} onInput=${(e) => setNd(e.target.value)} /></label></div>`}
+      <div><button class="btn primary" type="submit">${edit ? "Save changes" : "Log it"}</button>${edit && html`<button class="link" type="button" onClick=${done}>Cancel</button>`}
+        ${msg && html` <span class=${msg === "Logged." ? "ok" : "late"}>${msg}</span>`}</div>
+      <datalist id="outcomes">${OUTCOMES.map((o) => html`<option value=${o} />`)}</datalist>
+    </form>`;
+  return edit ? body : html`<section class="panel"><h2>Log a call, visit, email or note</h2>${body}<p class="sub small">Logging only: nothing is sent from here.</p></section>`;
+}
+
+/* ---------------------------------------------------------------- timeline */
+function Timeline({ a }) {
+  const items = S.timeline(a.id);
+  const [editing, setEditing] = useState(null);
+  const [n, setN] = useState(25);
+  const contacts = Object.fromEntries(S.contactsFor(a.id).map((c) => [c.id, c.name]));
+  const me = S.me();
+  const fieldName = { owner_id: "Owner", priority: "Priority", next_step: "Next step", next_step_date: "Next step date", new_build: "New build", parent_account_id: "Grouped under" };
+  const show = (k, v) => v === "" || v == null ? "—" : k === "owner_id" ? userName(v) || v : k === "parent_account_id" ? (S.accountView(v) || {}).name || v : k === "new_build" ? (v ? "yes" : "no") : k === "next_step_date" ? fmtDate(v) : String(v);
+  return html`<section class="panel"><h2>Timeline</h2>
+    ${!items.length && html`<p class="sub">Nothing logged yet.</p>`}
+    <ol class="tl">${items.slice(0, n).map((it) => {
+      if (it.kind === "activity") {
+        const x = it.x, mine = x.by === me.id;
+        if (editing === x.id) return html`<li class="act"><${LogActivity} a=${a} edit=${x} done=${() => setEditing(null)} /></li>`;
+        return html`<li class="act"><div class="tlh"><b>${(SA.ACTIVITY_TYPES.find((t) => t.key === x.type) || {}).name || x.type}</b>${x.contact_id && contacts[x.contact_id] ? " with " + contacts[x.contact_id] : ""}${x.outcome ? html` · <i>${x.outcome}</i>` : ""}
+            <span class="sub"> · ${fmtDate(x.date)} · ${userName(x.by)}${x.account_id !== a.id ? " · " + (S.accountView(x.account_id) || {}).name : ""}${x.edited ? " · edited" : ""}</span></div>
+          ${x.notes && html`<p class="tln">${x.notes}</p>`}
+          ${(mine || S.can("edit_others_activity")) && html`<div class="tla"><button class="link" onClick=${() => setEditing(x.id)}>Edit</button><button class="link" onClick=${() => { if (confirmDelete(x.id)) S.deleteActivity(x.id); }}>Delete</button></div>`}</li>`;
+      }
+      if (it.kind === "stage") {
+        const x = it.x;
+        return html`<li class="mv"><div class="tlh">${x.to === "lost" || x.to === "not_now" ? html`Marked <b>${SA.stageName(x.to)}</b> from ${SA.stageName(x.from, a.new_build)}` : html`Moved <b>${SA.stageName(x.from, a.new_build)} → ${SA.stageName(x.to, a.new_build)}</b>`}
+          <span class="sub"> · ${fmtDate(x.date)} ${fmtTime(x.at)} · ${userName(x.by)} · ${x.days_in_from} days in ${SA.stageName(x.from, a.new_build)}</span></div>
+          ${x.skipped_checks && x.skipped_checks.length ? html`<p class="tln">Moved on without: ${x.skipped_checks.join("; ")}</p>` : ""}
+          ${x.lost_reason ? html`<p class="tln">${x.lost_reason}${x.revisit_date ? " · revisit " + fmtDate(x.revisit_date) : ""}</p>` : ""}
+          ${x.reason ? html`<p class="tln">“${x.reason}”</p>` : ""}</li>`;
+      }
+      const x = it.x;
+      const what = x.entity === "Account" ? (fieldName[x.field] ? html`${fieldName[x.field]}: ${show(x.field, x.from)} → <b>${show(x.field, x.to)}</b>` : x.field === "qualifying facts" ? "Qualifying facts updated" : x.field) :
+        x.entity === "Contact" ? html`Contact ${x.field === "added" ? html`added: <b>${x.to}</b>` : "updated (" + x.field + ")"}` : x.entity + " " + x.field;
+      const who = x.account_id && x.account_id !== a.id ? (S.accountView(x.account_id) || {}).name + ": " : "";
+      return html`<li class="ch"><div class="tlh">${who}${what}<span class="sub"> · ${fmtDate(x.at.slice(0, 10))} ${fmtTime(x.at)} · ${userName(x.by)}</span></div></li>`;
+    })}</ol>
+    ${items.length > n && html`<button class="link" onClick=${() => setN(n + 50)}>Show older (${items.length - n})</button>`}
+  </section>`;
+}
+const pendingDelete = {};
+function confirmDelete(id) { if (pendingDelete[id] && Date.now() - pendingDelete[id] < 4000) return true; pendingDelete[id] = Date.now(); alertInline("Press Delete again to confirm."); return false; }
+function alertInline(t) { const el = document.createElement("div"); el.className = "toast"; el.textContent = t; document.body.appendChild(el); setTimeout(() => el.remove(), 2500); }
+
+/* ---------------------------------------------------------------- qualifying facts */
+function Qualifying({ a, editable }) {
+  const q = a.rep.qual || {};
+  const [ed, setEd] = useState(false);
+  const [f, setF] = useState(q);
+  const fields = [["current_gpo", "Current GPO", "e.g. Vizient, Premier, none"], ["gpo_end", "GPO contract ends", "", "date"],
+    ["distributors", "Main distributors", "e.g. Medline, Owens & Minor"], ["spend", "Monthly supply spend (approx.)", "e.g. about 40k"],
+    ["categories", "Top categories", "e.g. balloons, sheaths, contrast"], ["notes", "Other notes", ""]];
+  const filled = fields.filter(([k]) => q[k]).length;
+  if (!ed) return html`<section class="panel"><div class="pipe-head"><h2>Qualifying facts</h2>${editable && html`<button class="link" onClick=${() => { setF(q); setEd(true); }}>${filled ? "Edit" : "Add"}</button>`}</div>
+    ${filled ? html`<dl class="rc">${fields.filter(([k]) => q[k]).map(([k, l, , t]) => html`<dt>${l}</dt><dd>${t === "date" ? fmtDate(q[k]) : q[k]}</dd>`)}</dl>`
+      : html`<p class="sub">Not known yet. These are what "Qualified" needs: current GPO and end date, distributors, monthly spend, top categories.</p>`}</section>`;
+  return html`<section class="panel"><h2>Qualifying facts</h2>
+    <form onSubmit=${(e) => { e.preventDefault(); S.setAccount(a.id, { qual: f }); setEd(false); }}>
+      ${fields.map(([k, l, ph, t]) => html`<label class="fl"><span>${l}</span><input type=${t || "text"} value=${f[k] || ""} placeholder=${ph} onInput=${(e) => setF(Object.assign({}, f, { [k]: e.target.value }))} /></label>`)}
+      <div><button class="btn primary" type="submit">Save</button><button class="link" type="button" onClick=${() => setEd(false)}>Cancel</button></div>
+    </form></section>`;
+}
+
+/* ---------------------------------------------------------------- contacts */
+function Contacts({ a }) {
+  const all = S.contactsFor(a.id);
+  const shown = all.filter((c) => !c.hidden), hidden = all.filter((c) => c.hidden);
+  const [edit, setEdit] = useState(null);           // contact id, or "new"
+  const canC = S.can("manage_contacts");
+  return html`<section class="panel"><div class="pipe-head"><h2>Contacts (${shown.length})</h2>${canC && edit !== "new" && html`<button class="link" onClick=${() => setEdit("new")}>Add contact</button>`}</div>
+    ${edit === "new" && html`<${ContactForm} a=${a} done=${() => setEdit(null)} />`}
+    ${shown.length ? html`<ul class="contacts">${shown.map((c) => edit === c.id ? html`<li><${ContactForm} a=${a} c=${c} done=${() => setEdit(null)} /></li>` : html`<li>
+        <b>${c.name}</b>${c.role ? " – " + c.role : ""}${c.decision_maker ? html` <span class="flag dm">Decision maker</span>` : ""}
+        <div class="meta">${c.role_kind}${c.phone ? html` · <a href=${"tel:" + c.phone.replace(/[^\d+]/g, "")}>${c.phone}</a>` : ""}${c.email ? " · " + c.email : ""}
+          ${c.source === "research" ? (c.verified ? html` · <span class="flag ok-flag">confirmed</span>` : html` · <span class="flag light">from research, unverified</span>`) : ""}${c.source_note ? " · " + c.source_note : ""}</div>
+        ${c.notes && html`<div class="meta">${c.notes}</div>`}
+        ${canC && html`<div class="tla"><button class="link" onClick=${() => setEdit(c.id)}>Edit</button>
+          ${c.source === "research" && !c.verified && html`<button class="link" onClick=${() => S.editContact(c.id, { verified: true }, a.id)}>Confirmed</button>`}
+          <button class="link" onClick=${() => S.editContact(c.id, { hidden: true }, a.id)}>Hide</button></div>`}
+      </li>`)}</ul>`
+      : html`<p class="sub">No named contacts yet.${a.site.contact_text ? " Research says: " + a.site.contact_text : ""}</p>`}
+    ${hidden.length > 0 && html`<details><summary class="sub">Hidden (${hidden.length})</summary><ul class="contacts">${hidden.map((c) => html`<li class="sub">${c.name}${c.role ? " – " + c.role : ""} ${canC && html`<button class="link" onClick=${() => S.editContact(c.id, { hidden: false }, a.id)}>Show</button>`}</li>`)}</ul></details>`}
+    <p class="sub small">Never guess an email or phone: enter only what the contact or a public source gave you.</p>
+  </section>`;
+}
+function ContactForm({ a, c, done }) {
+  const [f, setF] = useState(c ? { name: c.name, role: c.role || "", role_kind: c.role_kind || "Other", phone: c.phone || "", email: c.email || "", decision_maker: !!c.decision_maker, notes: c.notes || "", source_note: c.source_note || "" }
+    : { name: "", role: "", role_kind: "Administrator", phone: "", email: "", decision_maker: false, notes: "", source_note: "" });
+  const [err, setErr] = useState("");
+  const set = (k) => (e) => setF(Object.assign({}, f, { [k]: e.target.type === "checkbox" ? e.target.checked : e.target.value }));
+  const save = (e) => { e.preventDefault();
+    if (!f.name.trim()) return setErr("Name is required.");
+    if (f.email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.trim())) return setErr("That email doesn't look right.");
+    const rec = Object.assign({}, f, { name: f.name.trim(), email: f.email.trim(), phone: f.phone.trim() });
+    if (c) S.editContact(c.id, c.source === "research" ? Object.assign(rec, { verified: true }) : rec, a.id); else S.addContact(Object.assign({ account_id: a.id }, rec));
+    done(); };
+  return html`<form class="cform" onSubmit=${save}>
+    <div class="row"><label class="fl grow"><span>Name</span><input value=${f.name} onInput=${set("name")} /></label>
+      <label class="fl grow"><span>Title / role</span><input value=${f.role} onInput=${set("role")} placeholder="e.g. Practice administrator" /></label></div>
+    <div class="row"><label class="fl"><span>Kind</span><select onChange=${set("role_kind")}>${ROLE_KINDS.map((k) => html`<option selected=${k === f.role_kind}>${k}</option>`)}</select></label>
+      <label class="fl check"><span>Decision maker</span><input type="checkbox" checked=${f.decision_maker} onChange=${set("decision_maker")} /></label></div>
+    <div class="row"><label class="fl grow"><span>Phone</span><input type="tel" value=${f.phone} onInput=${set("phone")} /></label>
+      <label class="fl grow"><span>Email</span><input type="email" value=${f.email} onInput=${set("email")} /></label></div>
+    <label class="fl"><span>Where this came from</span><input value=${f.source_note} onInput=${set("source_note")} placeholder="e.g. Told us on the call, 12/11" /></label>
+    <label class="fl"><span>Notes</span><input value=${f.notes} onInput=${set("notes")} /></label>
+    ${err && html`<p class="late">${err}</p>`}
+    <div><button class="btn primary" type="submit">Save</button><button class="link" type="button" onClick=${done}>Cancel</button></div>
+  </form>`;
+}
+
+/* ---------------------------------------------------------------- sites, grouping, research card */
+function Sites({ a, editable }) {
+  const [pick, setPick] = useState("");
+  const [err, setErr] = useState("");
+  const canMerge = editable && S.can("merge_accounts");
+  const R = S.R();
+  if (a.kind === "corporate") return html`<section class="panel"><h2>Sites in ${a.chain.name} (${a.sites.length})</h2>
+    <ul class="sitelist">${a.sites.map((s) => html`<li><a href=${"#account/" + s.account_id}>${s.facility}</a> <span class=${tierClass(s.tier)}>${s.tier}</span><div class="meta">${s.state} · ${shortArea(s.area)} · ${s.address_primary}</div></li>`)}</ul>
+    <p class="sub small">Spellings seen in research: ${a.chain.aliases.join(" · ")}</p></section>`;
+  const kids = a.children.map((id) => S.accountView(id)).filter(Boolean);
+  const group = (e) => { e.preventDefault();
+    const m = /SA-\d{5}/.exec(pick); if (!m) return setErr("Pick an account from the list.");
+    const pid = m[0]; if (pid === a.id) return setErr("That's this account.");
+    const p = S.accountView(pid); if (!p || p.parent_account_id) return setErr("Pick a top-level account (not one already grouped under another).");
+    S.setAccount(a.id, { parent_account_id: pid }); setPick(""); setErr(""); };
+  return html`<section class="panel"><h2>${kids.length ? "Sites (" + (kids.length + 1) + ")" : "Site"}</h2>
+    <${ResearchCard} s=${a.site} open=${true} />
+    ${kids.map((k) => html`<details class="kid"><summary><a href=${"#account/" + k.id}>${k.name}</a> <span class="sub">${k.site.address_primary}</span>
+        ${canMerge && html` <button class="link" onClick=${(e) => { e.preventDefault(); S.setAccount(k.id, { parent_account_id: "" }); }}>Ungroup</button>`}</summary><${ResearchCard} s=${k.site} /></details>`)}
+    ${a.parent_account_id ? html`<p class="small">Grouped under <a href=${"#account/" + a.parent_account_id}>${S.accountView(a.parent_account_id).name}</a>. ${canMerge && html`<button class="link" onClick=${() => S.setAccount(a.id, { parent_account_id: "" })}>Ungroup</button>`}</p>`
+      : canMerge && !kids.length ? html`<details><summary class="small">Group this site under a parent account…</summary>
+        <form class="row" onSubmit=${group}><label class="fl grow"><span>Parent account</span><input list="acct-list" value=${pick} onInput=${(e) => setPick(e.target.value)} placeholder="Type a name or SA-ID" /></label><button class="btn" type="submit">Group</button></form>
+        <datalist id="acct-list">${R.accounts.filter((x) => x.kind === "facility" && x.id !== a.id).map((x) => html`<option value=${x.name + " · " + x.id} />`)}</datalist>
+        ${err && html`<p class="late small">${err}</p>`}
+        <p class="sub small">One practice with several sites: group them so they share one pipeline, one owner and one timeline.</p></details>` : ""}
+  </section>`;
+}
+
+function ResearchCard({ s, open }) {
   const web = s.website && linkify(s.website);
-  return html`<dl class="rc">
-    <dt>Site ID</dt><dd>${s.id} <span class="sub">· account ${s.account_id}</span></dd>
+  return html`<details class="rcbox" open=${open}><summary>Research · ${s.id}</summary><dl class="rc">
     <dt>Type</dt><dd>${s.type}</dd>
     <dt>Specialties</dt><dd>${s.specialties || "—"}</dd>
     <dt>Address</dt><dd>${s.address}</dd>
@@ -255,10 +524,9 @@ function ResearchCard({ s }) {
     ${s.size_signal.length ? html`<dt>Size signal</dt><dd>${s.size_signal.join(" · ")}</dd>` : ""}
     <dt>Notes</dt><dd>${s.notes || "—"}</dd>
     ${s.chain_raw ? html`<dt>Chain (as researched)</dt><dd>${s.chain_raw}</dd>` : ""}
-    <dt>Research status</dt><dd>${s.research_status} <span class="sub">(information only; the CRM stage is what counts)</span></dd>
     <dt>Sources</dt><dd><ul class="src">${s.sources.map((x) => { const u = linkify(x); return html`<li>${u ? html`<a href=${u} target="_blank" rel="noopener">${x}</a>` : x}</li>`; })}</ul></dd>
     <dt>From</dt><dd class="sub">${s.source_file}${s.searched_on ? " · searched " + s.searched_on : ""}</dd>
-  </dl>`;
+  </dl></details>`;
 }
 
 /* ---------------------------------------------------------------- data & import page */
@@ -268,12 +536,13 @@ function download(name, text, type) {
   setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
 }
 function DataPage() {
+  useStore();
   const R = S.R(), D = S.D();
   const pend = S.pendingImport();
   const [msg, setMsg] = useState("");
   const ik = {}; R.issues.forEach((i) => (ik[i.kind] = (ik[i.kind] || 0) + 1));
-  const tables = () => S.exportTables();
-  const canExport = S.can("export");
+  const n = (col) => Object.keys(D[col]).length;
+  const seen = D.meta.research_seen;
   return html`
     <h1>Data & import</h1>
     <div class="cols">
@@ -287,31 +556,34 @@ function DataPage() {
           <tr><td>Contacts split from research text</td><td>${R.counts.research_contacts}</td></tr>
           <tr><td>Data-quality items</td><td>${R.counts.issues}</td></tr>
         </tbody></table>
-        <p class="sub">${Object.entries(ik).sort((a, b) => SA.ISSUE_KINDS[a[0]].rank - SA.ISSUE_KINDS[b[0]].rank).map(([k, n]) => SA.ISSUE_KINDS[k].name + " " + n).join(" · ")}</p>
+        <p class="sub">${Object.entries(ik).sort((x, y) => SA.ISSUE_KINDS[x[0]].rank - SA.ISSUE_KINDS[y[0]].rank).map(([k, c]) => SA.ISSUE_KINDS[k].name + " " + c).join(" · ")}</p>
         <h2>Import latest</h2>
-        ${pend ? html`<p><b>${pend.added.length}</b> new facilities, <b>${pend.changed.length}</b> with refreshed research${pend.gone.length ? html`, <b>${pend.gone.length}</b> no longer in the research files (kept, never deleted)` : ""}.</p>
-            ${pend.added.length ? html`<details><summary>New (${pend.added.length})</summary><ul class="mini">${pend.added.slice(0, 200).map((s) => html`<li>${s.id} ${s.facility} <span class="sub">${s.state} · ${s.area}</span></li>`)}</ul></details>` : ""}
-            ${pend.changed.length ? html`<details><summary>Changed (${pend.changed.length})</summary><ul class="mini">${pend.changed.slice(0, 200).map((s) => html`<li>${s.id} ${s.facility}</li>`)}</ul></details>` : ""}
+        ${pend ? html`${pend.first ? html`<p>First import: <b>${pend.added.length}</b> facilities. Days-in-stage start counting from the day you import.</p>`
+              : html`<p><b>${pend.added.length}</b> new facilities, <b>${pend.changed.length}</b> with refreshed research${pend.gone.length ? html`, <b>${pend.gone.length}</b> no longer in the research files (kept, never deleted)` : ""}.</p>
+            ${pend.added.length ? html`<details><summary>New (${pend.added.length})</summary><ul class="mini">${pend.added.slice(0, 200).map((s) => html`<li>${s.id} ${s.facility} <span class="sub">${s.state} · ${shortArea(s.area)}</span></li>`)}</ul></details>` : ""}
+            ${pend.changed.length ? html`<details><summary>Changed (${pend.changed.length})</summary><ul class="mini">${pend.changed.slice(0, 200).map((s) => html`<li>${s.id} ${s.facility}</li>`)}</ul></details>` : ""}`}
             <p class="sub">Stage, owner, priority, notes, contacts you added and activity are never touched: they are keyed by the permanent IDs.</p>
             <button class="btn primary" disabled=${!S.can("run_import")} onClick=${() => { S.acceptImport(); setMsg("Imported."); }}>Import</button>${!S.can("run_import") ? html` <span class="sub">Your role can't run imports.</span>` : ""}`
-          : html`<p>Up to date with the research snapshot (${(D.research_seen || {}).at ? "accepted " + fmtDate(D.research_seen.at) : ""}).</p>`}
-        <p class="sub">To refresh: run the script after research changes on <code>main</code>, then open this page. Permanent IDs live in <code>dashboard/data/id_map.json</code>: SA-xxxxx accounts, SI-xxxxx sites, CH-xxxx chains.</p>
+          : html`<p>Up to date with the research snapshot${seen && seen.at ? " (imported " + fmtDate(seen.at.slice(0, 10)) + " by " + userName(seen.by) + ")" : ""}.</p>`}
+        <p class="sub">Permanent IDs live in <code>dashboard/data/id_map.json</code>: SA-xxxxx accounts, SI-xxxxx sites, CH-xxxx chains.</p>
         ${msg && html`<p class="ok">${msg}</p>`}
       </section>
       <section class="panel">
+        <h2>Where changes are saved</h2>
+        ${S.mode() === "shared" ? html`<p><b>Shared store</b> (${S.sharedStatus()}): everyone on the team who opens this page sees the same accounts, stages and activity.</p>`
+          : html`<p><b>This browser only.</b> Open the claude.ai link to work in the shared store.</p>`}
+        <p class="sub">${n("activities")} activities · ${n("stage_changes")} stage changes · ${n("accounts")} accounts edited · ${n("contacts")} contacts added · ${S.auditEntries().length} logged changes</p>
         <h2>Export</h2>
         <p>One table per entity, ready for Excel or a Base44 import.</p>
-        ${canExport ? html`
-          <div class="exp">${Object.entries(tables()).map(([name, rows]) => html`<div><b>${name}</b> <span class="sub">${rows.length}</span>
+        ${S.can("export") ? html`
+          <div class="exp">${Object.entries(S.exportTables()).map(([name, rows]) => html`<div><b>${name}</b> <span class="sub">${rows.length}</span>
             <button class="link" onClick=${() => download(name + ".csv", "﻿" + S.toCSV(rows), "text/csv")}>CSV</button>
             <button class="link" onClick=${() => download(name + ".json", JSON.stringify(rows, null, 1), "application/json")}>JSON</button></div>`)}</div>
-          <p class="sub">CSV opens in Excel. If nothing downloads, this page is running inside a viewer that blocks downloads: open <code>dashboard/index.html</code> from the repo instead.</p>`
+          <p><button class="btn" onClick=${() => download("sa_crm_rep_data_" + S.today() + ".json", JSON.stringify(D), "application/json")}>Export all rep data</button>
+            ${S.can("manage_users") && html`<label class="btn">Restore from file<input type="file" accept=".json" hidden onChange=${async (e) => { const t = await e.target.files[0].text(); try { const k = await S.restore(JSON.parse(t)); setMsg("Restored " + k + " records."); } catch (err) { setMsg("That file isn't a rep-data export."); } }} /></label>`}</p>
+          <p class="sub">Downloads are blocked inside the claude.ai viewer for now (step 7 adds a save button there). From the repo they work.</p>`
           : html`<p class="sub">Your role can't export.</p>`}
-        <h2>Rep data in this browser</h2>
-        <p class="sub">${D.activities.length} activities · ${D.stage_changes.length} stage changes · ${Object.keys(D.accounts).length} accounts edited · ${D.audit.length} logged changes</p>
-        <p><button class="btn" onClick=${() => download("sa_crm_rep_data_" + S.today() + ".json", JSON.stringify(D), "application/json")}>Export rep data</button>
-          <label class="btn">Restore from file<input type="file" accept=".json" hidden onChange=${async (e) => { const t = await e.target.files[0].text(); try { S.replaceRepData(JSON.parse(t)); setMsg("Restored."); } catch (err) { setMsg("That file isn't a rep-data export."); } }} /></label></p>
-        <p><button class="btn danger" onClick=${() => { if (msg === "Press again to wipe") { S.resetRepData(); setMsg("Wiped. Starting fresh."); } else setMsg("Press again to wipe"); }}>Wipe rep data</button></p>
+        ${S.mode() === "local" && html`<p><button class="btn danger" onClick=${() => { if (msg === "Press again to wipe") { S.resetLocal(); setMsg("Wiped."); } else setMsg("Press again to wipe"); }}>Wipe this browser's data</button></p>`}
       </section>
     </div>`;
 }
