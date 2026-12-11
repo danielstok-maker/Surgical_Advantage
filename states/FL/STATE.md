@@ -9,13 +9,22 @@ Owned by the **FL state chat**. Only that chat edits this folder (helpers write 
 | Miami-Dade & Broward | `miami-dade-broward` | Done | 27 (A 9 · B 10 · C 8), 2026-12-11. Prospect list only (email drafts paused). Phones/addresses from search snippets: verify before use. |
 | Palm Beach | `palm-beach` | Done | 36 (A 12 · B 13 · C 11), 2026-12-11. All 46 licensed county ASCs reviewed via AHCA (ownership %); NPI + CMS ASC file cross-checks. Palm Vascular Centers and South Florida Vascular Associates skipped (in Miami-Dade & Broward). |
 | Tampa Bay | `tampa-bay` | Done | 35 (A 12 · B 13 · C 10), 2026-12-11. Hillsborough, Pinellas, Pasco. ASCs from AHCA licence profiles (ownership %), practices from NPI. Practice-site details marked "verify". |
-| Orlando | `orlando` | Searching |  |
+| Orlando | `orlando` | Done | 36 (A 13 · B 11 · C 12), 2026-12-11. Orange, Seminole, Osceola. All 50 licensed ASCs reviewed via AHCA ownership (17 hospital-owned left out); practices via NPI; QuadA checked (cosmetic suites only). Tier A thin past top 5. |
 | Jacksonville | `jacksonville` | Done | 38 (A 13 · B 13 · C 12), 2026-12-11. Duval, St. Johns, Clay, Nassau. All 42 licensed ASCs reviewed via AHCA ownership; practices via NPI. Nassau/Clay thin; hospital systems dominate. |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search FL <folder>`.
 
-Next: verification pass on Miami-Dade & Broward once Orlando and Jacksonville (searching) are done.
+All five areas done. Miami-Dade & Broward verification pass done 2026-12-11 (see its row).
+
+### Orlando: top leads
+1. Vascular Specialists of Central Florida (80 W Michigan St, Orlando; Clermont office): oldest/largest private vascular group in Central FL, own ASCs + OBL. Dr. Charles S. Thompson (NPI AO). He also has an Orlando Health profile: confirm independence.
+2. Osceola Heart and Ambulatory Surgical Center (905 N John Young Pkwy, Kissimmee): 100% owned by eight local cardiologists, no management company. Nancy Kastner, administrator.
+3. Vascular Vein Centers (Dr. Samuel P. Martin, 1200 Edgewater Dr): independent vascular/vein group, ~6 Central FL offices.
+4. Lake Nona Surgery Center / The Cardiovascular Center of Florida: cardiovascular ASC licensed 3/2026, 30-physician cardiology group; possibly CVA (one source); AHCA lists Dr. Siva Gummadi 100%. New, so contracts may be open.
+5. Interventional Cardiology & Vascular Consultants (Dr. Ashish Pal, 1206 N Mills Ave): in-office cath lab; Davenport and Sebring sites.
+
+Doubtful: Orlando Heart & Vascular / Center for Vein and Vascular Disease and The Vascular Clinic (Kissimmee) each have a listing marked closed; Vascular Health Institute and Vein Clinic of St Cloud have no web presence; Central Florida Vascular Center ownership unclear (traded as The Vascular Experts and Lumina); Dominion Vascular conflicting phones; Lakeside Surgery Center (Magruder) owned by Southeastern Eyecare Group LLC: tier C if an outside platform. Left out: Florida Heart Group (now AdventHealth), Florida Vascular Consultants (phone now Orlando Health Vein Clinic), 2 "Surgicare" centres (likely HCA).
 
 ### Jacksonville: top leads
 1. Cardiothoracic & Vascular Surgical Associates (CVSA), 1824 King St; (904) 384-3343 (alt. 398-3888). Largest independent vascular group; runs office-based Jacksonville Vascular Center (dialysis access, PAD) and Ellison Vein Institute. Larry Taylor, President. Check for an investor (a Heritage Capital Group deal page names it).
@@ -119,3 +128,12 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
   - Hospital JV platforms left off: Baptist–Compass Surgical Ventures, Baptist Health USP Surgery Centers, Ascension St. Vincent's STV-HOPCO (with Southeast Orthopedic Specialists).
 - Logged chains with Jacksonville sites: **USPI** (5 endoscopy centres; Jacksonville Center for Endoscopy x2 55% NSCH: same NSCH question), **Surgery Partners** (Jacksonville Beach SC, Riverside Surgical Center), **SCA Health** (First Coast Orthopedic Center, JV with Ascension St. Vincent's), **Physician Partners of America** (Jacksonville Outpatient SC, Orange Park), **Azura** (Azura Surgery Center, 2416 Dunn Ave), **USA Clinics Group** (Bartram Park, University Blvd W), **Radiology Partners** (Coastal Vein & Vascular Institute, Mori Bean & Brooks), **Vascular Access Centers** (6820 Southpoint Pkwy, uncertain), **Cardiovascular Logistics** (First Coast Cardiovascular Institute), **CVA USA Management** (First Coast Heart & Vascular), **SurgCenter Development** (51% Orange Park Endoscopy). Not found: United Vein & Vascular, CVR, Metro Vein (recruiting in Jacksonville), Gastro Health, EyeSouth, EyeCare Partners, Solara, AmSurg, Panoramic.
 - Cardiology platforms now in 2+ FL areas: Cardiovascular Logistics (Tampa Bay, Jacksonville), CVA (Palm Beach, Jacksonville). Practices stay tier A with the platform in `chain`.
+
+**From Orlando (2026-12-11):**
+- New chains to log:
+  - **Covenant Surgical Partners**: CFAGI Surgery Center, Maitland (Gastro Health holds 51%).
+  - **Regent Surgical Health**: BioSpine Orlando.
+  - **Upperline Healthcare**: podiatry/limb salvage, ~20 Orlando-area sites plus Tampa and NE FL; parent not confirmed. Limb-salvage overlap with our device categories.
+  - **Blue Cloud Pediatric Surgery Centers**: Orlando Children's SC (also Jacksonville, dental, left out there).
+- Chains seen again (add Orlando sites): **USA Clinics Group** (Millenia, Kissimmee, Altamonte), **AmSurg** (5 GI centres), **Surgery Partners** (Millenia, Park Place, Lake Mary, Downtown via NovaMed), **USPI** (Orlando Ortho Outpatient, Currency Circle), **Gastro Health** (51% CFAGI), **SCA Health** (Sand Lake SC, Celebration ASC), **Physician Partners of America** (Orlando Outpatient SC), **EyeSouth Partners** (Heathrow SC), **Prospira PainCare** (NSCOA Winter Park), **Solara/HealthNet** (8 Orlando Health JVs, left out), **Cardiovascular Associates of America** (PE-backed, Orlando HQ; possibly Lake Nona SC: now 3 FL areas). Not found: CVR, United Vein & Vascular, Azura, EyeCare Partners, Panoramic.
+- Hospital-owned left out: 17 ASCs (8 Orlando Health/Solara, 2 Orlando Health/USP, 4 AdventHealth JVs, 2 Surgicare likely HCA, 1 other).
