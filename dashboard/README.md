@@ -39,7 +39,7 @@ Targeted → Contacted → Qualified → Invoices received → Report approved �
 
 ## Rules
 - Nothing is ever sent from this tool. No contact details are invented; every site shows its sources.
-- No prices, invoices or contract terms in this section or in git. Size is shown as a signal (ORs, Medicare-certified, sites), never dollars.
+- Invoices and prices (step 3b) live in the app's data store only, never in git. They are internal: for before/after savings per client and averages across clients, never shown to other prospects. Research size is shown as a signal (ORs, Medicare-certified, sites).
 
 ## Steps
 1. ✅ Data model + import (`tools/import_research.py`, permanent IDs, chain mapping, contact split, data-quality list)
