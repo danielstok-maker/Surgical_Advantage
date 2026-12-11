@@ -27,6 +27,7 @@ Email drafts paused (2026-12-11) – list only. 5 facilities: 0 A, 1 B, 4 C. No 
 - **Tier:** B – Independent ASC
 - **Address:** 410 Saybrook Rd, Suite 200, Middletown, CT 06457
 - **Phone:** (860) 343-1240 (NPI); practice line Middlesex Gastroenterology Associates (860) 347-4620
+- **Website:** csasurgery.com/partnered-centers/middlesex-endoscopy-center/
 - **Contact:** Steven Bessette – VP (NPI authorized official); Dr. Mario Ricci – Managing Partner, Middlesex Gastroenterology Associates (NPI)
 - **Email:** Not public – call (860) 343-1240
 - **Specialties:** Colonoscopy, upper endoscopy (3 procedure rooms, ~7,500 sq ft per CSA)
@@ -41,6 +42,7 @@ Email drafts paused (2026-12-11) – list only. 5 facilities: 0 A, 1 B, 4 C. No 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 510 Saybrook Rd, Middletown, CT 06457
 - **Phone:** (860) 346-2267 (NPI location line); alt. (860) 343-0402 (NPI authorized-official line)
+- **Website:** mcaos.com
 - **Contact:** Jason Benedict – Executive Director (NPI authorized official, record updated 2023 – verify current)
 - **Email:** Not public – call (860) 346-2267
 - **Specialties:** Orthopedics incl. total joints, spine, pain (3 ORs per OHS table)
@@ -55,6 +57,7 @@ Email drafts paused (2026-12-11) – list only. 5 facilities: 0 A, 1 B, 4 C. No 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 929 Boston Post Rd, Suite 1, Old Saybrook, CT 06475
 - **Phone:** (860) 395-0554 (NPI, last updated 2013 – verify)
+- **Website:** None found
 - **Contact:** Dr. Maurizio Nichele, MD – President (NPI; 51% owner per 2013 CON); Dr. Jay Zimmerman, MD – 49% owner (2013)
 - **Email:** Not public – call (860) 395-0554
 - **Specialties:** Colonoscopy, colorectal procedures (1 OR, 1 procedure room per OHS table)
@@ -84,11 +87,12 @@ Email drafts paused (2026-12-11) – list only. 5 facilities: 0 A, 1 B, 4 C. No 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 160 West St, Building 1, Suite 7, Cromwell, CT 06416 (NPI; mailing 120 Hicksville Rd, Bethpage, NY)
 - **Phone:** (516) 717-1839 (NPI – NY number)
+- **Website:** usaveinclinics.com/company/locations/connecticut/
 - **Contact:** Dr. Eliezer Halpert – Owner (NPI authorized official)
 - **Email:** Not public – call (516) 717-1839
 - **Specialties:** Vascular & interventional radiology (NPI taxonomy)
 - **Chain:** USA Clinics Group (probable – via K&H Medical entities)
-- **Notes:** Chain already logged (probable). The Long Island list treats K & H Medical PLLC (same owner, Bethpage/516 lines) as a USA Clinics Group physician entity; the Philadelphia list links K&H Medical Phil PLLC to Mobile Vascular Physicians / Metro Vascular Care. No web listing found for a clinic at 160 West St, Cromwell, and USA Vein Clinics' CT page shows only Fairfield and North Haven. NPI created 2020, not updated since 2021 – may never have opened or may have closed. Verify before any use.
+- **Notes:** Chain already logged (probable). The Long Island list treats K & H Medical PLLC (same owner, Bethpage/516 lines) as a USA Clinics Group physician entity; the Philadelphia list links K&H Medical Phil PLLC to Mobile Vascular Physicians / Metro Vascular Care. No web listing found for a clinic at 160 West St, Cromwell, and USA Vein Clinics' CT page shows only Fairfield and North Haven. NPI created 2020, not updated since 2021 – may never have opened or may have closed. Verify before any use. USA Vein Clinics' CT pages (Dec 2026) show no Cromwell office, so this site may be closed.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1417574708; related K&H Medical NPIs 1659066983, 1710640495, 1023631215); npifinder.com/1417574708/kh-medical-ct-pllc; usaveinclinics.com/company/locations/connecticut (search snippet); states/NY/long-island/prospects.json and states/PA/philadelphia/prospects.json (earlier helper findings)
 
 ---

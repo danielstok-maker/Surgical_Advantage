@@ -24,6 +24,7 @@ Email drafts paused (2026-12-11) – list only. 2 facilities: 0 A, 0 B, 2 C. Lit
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 245 Alvord Park Rd, Torrington, CT 06790
 - **Phone:** (860) 482-4866
+- **Website:** hartfordhealthcaremedicalgroup.org/locations/location-details?Id=a1P5b00000a2tRcEAI
 - **Contact:** Dr. Douglas Wisch – Medical Director (NPI authorized official); Dr. Lane Spero testified for the center at the 2023 OHS hearing; corporate: Hartford HealthCare (HHC Surgery Center Holdings)
 - **Email:** Not public – call the center
 - **Specialties:** Orthopedics (incl. sports medicine, foot & ankle, spine), some total joints; ophthalmology and other specialties likely – verify
@@ -38,6 +39,7 @@ Email drafts paused (2026-12-11) – list only. 2 facilities: 0 A, 0 B, 2 C. Lit
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 245 Alvord Park Rd, Suite B, Torrington, CT 06790
 - **Phone:** (860) 489-2190 (NPI, directories); alt. (860) 496-0455 (Connecticut GI, PC – Torrington, same building)
+- **Website:** hartfordhealthcare.org/services/swallowing-reflux-stomach-and-esophageal-disorders/locations/locations-detail?id=a1P5b00000a2tS0EAI
 - **Contact:** Dr. Robert Lindenberg – Medical Director (NPI authorized official)
 - **Email:** Not public – call the center
 - **Specialties:** Colonoscopy, upper endoscopy
