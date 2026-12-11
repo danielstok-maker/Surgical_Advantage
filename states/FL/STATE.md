@@ -6,16 +6,35 @@ Owned by the **FL state chat**. Only that chat edits this folder (helpers write 
 
 | Area | Folder | Status | Notes |
 |---|---|---|---|
-| Miami-Dade & Broward | `miami-dade-broward` | Done | 27 (A 9 · B 10 · C 8), 2026-12-11. Prospect list only (email drafts paused). Phones/addresses from search snippets: verify before use. |
+| Miami-Dade & Broward | `miami-dade-broward` | Done | 26 (A 9 · B 8 · C 9), verified 2026-12-11 against AHCA licence profiles + NPI (was 27: two Aran Eye ASCs merged; Miami Surgical Suites B→C). Practice websites still unverified. |
 | Palm Beach | `palm-beach` | Done | 36 (A 12 · B 13 · C 11), 2026-12-11. All 46 licensed county ASCs reviewed via AHCA (ownership %); NPI + CMS ASC file cross-checks. Palm Vascular Centers and South Florida Vascular Associates skipped (in Miami-Dade & Broward). |
 | Tampa Bay | `tampa-bay` | Done | 35 (A 12 · B 13 · C 10), 2026-12-11. Hillsborough, Pinellas, Pasco. ASCs from AHCA licence profiles (ownership %), practices from NPI. Practice-site details marked "verify". |
-| Orlando | `orlando` | Searching |  |
-| Jacksonville | `jacksonville` | Searching |  |
+| Orlando | `orlando` | Done | 36 (A 13 · B 11 · C 12), 2026-12-11. Orange, Seminole, Osceola. All 50 licensed ASCs reviewed via AHCA ownership (17 hospital-owned left out); practices via NPI; QuadA checked (cosmetic suites only). Tier A thin past top 5. |
+| Jacksonville | `jacksonville` | Done | 38 (A 13 · B 13 · C 12), 2026-12-11. Duval, St. Johns, Clay, Nassau. All 42 licensed ASCs reviewed via AHCA ownership; practices via NPI. Nassau/Clay thin; hospital systems dominate. |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search FL <folder>`.
 
-Next: verification pass on Miami-Dade & Broward once Orlando and Jacksonville (searching) are done.
+All five areas done. Miami-Dade & Broward verification pass done 2026-12-11 (see its row).
+
+### Orlando: top leads
+1. Vascular Specialists of Central Florida (80 W Michigan St, Orlando; Clermont office): oldest/largest private vascular group in Central FL, own ASCs + OBL. Dr. Charles S. Thompson (NPI AO). He also has an Orlando Health profile: confirm independence.
+2. Osceola Heart and Ambulatory Surgical Center (905 N John Young Pkwy, Kissimmee): 100% owned by eight local cardiologists, no management company. Nancy Kastner, administrator.
+3. Vascular Vein Centers (Dr. Samuel P. Martin, 1200 Edgewater Dr): independent vascular/vein group, ~6 Central FL offices.
+4. Lake Nona Surgery Center / The Cardiovascular Center of Florida: cardiovascular ASC licensed 3/2026, 30-physician cardiology group; possibly CVA (one source); AHCA lists Dr. Siva Gummadi 100%. New, so contracts may be open.
+5. Interventional Cardiology & Vascular Consultants (Dr. Ashish Pal, 1206 N Mills Ave): in-office cath lab; Davenport and Sebring sites.
+
+Doubtful: Orlando Heart & Vascular / Center for Vein and Vascular Disease and The Vascular Clinic (Kissimmee) each have a listing marked closed; Vascular Health Institute and Vein Clinic of St Cloud have no web presence; Central Florida Vascular Center ownership unclear (traded as The Vascular Experts and Lumina); Dominion Vascular conflicting phones; Lakeside Surgery Center (Magruder) owned by Southeastern Eyecare Group LLC: tier C if an outside platform. Left out: Florida Heart Group (now AdventHealth), Florida Vascular Consultants (phone now Orlando Health Vein Clinic), 2 "Surgicare" centres (likely HCA).
+
+### Jacksonville: top leads
+1. Cardiothoracic & Vascular Surgical Associates (CVSA), 1824 King St; (904) 384-3343 (alt. 398-3888). Largest independent vascular group; runs office-based Jacksonville Vascular Center (dialysis access, PAD) and Ellison Vein Institute. Larry Taylor, President. Check for an investor (a Heritage Capital Group deal page names it).
+2. Well&You ASC, 15492 Max Leggett Pkwy: new cardiovascular/IR ASC (licensed 12/2024); Dr. Ragu Murthy, Priyanka Ghosh-Murthy (CEO). Independent, buying from scratch.
+3. First Coast Cardiovascular Institute + First Coast Cardiovascular Surgical Center, 7011 A.C. Skinner Pkwy: office PCI/peripheral, owns 100% of its ASC (licensed 9/2025). Dr. Yazan Khatib. Cardiovascular Logistics partner (same as Clearwater, Tampa Bay).
+4. First Coast Heart & Vascular Center, 14810 Old St. Augustine Rd Ste 210: office cardiac/peripheral cath lab since 2015; Dr. Daniel Blumenthal; Cardiovascular Associates of America partner.
+5. St. Johns Vein Center / St. Johns Interventional and Vascular Institute, 8767 Perimeter Park Blvd: Dr. James St. George (IR), four sites.
+Best tier B: Riverside + Kingsley Endoscopy (Digestive Disease Consultants).
+
+Doubtful: First Coast Vein (NPI 2016 only), Vascular Access Center of Jacksonville (NPI 2010, Philadelphia phone), Advanced Vascular Resources (NPI 2014), St. Johns Vein Perimeter Park site possibly closed, Surgery Center of Durbin (licensed 4/2026, no owners, Ohio phone; may be hospital); Duval Vascular Center conflicting records; Riverside/Kingsley licences reissued 4/2025 to a "REC Seller Holdco" owner (possible sale); Ponte Vedra Vein Institute and Coastal Vein & Vascular share 7741 Point Meadows Dr; Ansaarie has no confirmed office lab. A "Dan Blumenthal" is 100% owner of the MyCardiologist ASC in Miami Lakes; the Jacksonville Dr. Daniel Blumenthal's NPI is at Mayo: probably different people, verify.
 
 ### Palm Beach: top leads
 1. Premier Interventional (7556 Lake Worth Rd, Lake Worth + Delray): independent IR group; PAD, UFE, PAE, varicocele, dialysis access. Dr. Emilio Lopez, owner. Strongest IR fit.
@@ -44,7 +63,8 @@ Doubtful: Habana ASC (same building as USA Vein Clinics Tampa, Miami phone; may 
 4. Miami Vein Center (Dr. Jose Almeida): check independence given UM affiliation.
 5. Vascular & Interventional Specialists (Kendall): Dr. Oscar Sosa, office-based IR since 2005.
 
-Doubtful: two similarly named Coral Gables surgery centers (confirm separate); Hallandale Outpatient Surgical Center change of ownership 12/3/2024; Cypress Creek, Coral Gables Surgery Center and Azura Miami marked STATUS UNCERTAIN; Florida Endovascular and Interventional may be hospital-contracted only; Surgery Center of Miami (Hialeah) likely tied to Palmetto Surgery Center; several conflicting or missing phones.
+Verification (2026-12-11), resolved: Cypress Creek, Hallandale, Coral Gables SC all LICENSED; Azura Miami active (NPI 7/2026); the two Coral Gables eye ASCs are both owned by Aran Eye Holdings (merged into one row); Surgery Center of Miami is owned by six physicians and shares an administrator with Palmetto Surgery Center (pitch together); Cypress Creek and Hallandale are managed by Axis Health Care Partners. Corrected: Miami Surgical Suites is USPI-owned (tier C); Surgery Center at Doral is SCA Health, not Surgery Partners; Gastro Health's Hialeah ASC is Westland Endoscopy Center. MyCardiologist ASC confirmed (15501 NW 67th Ave, Miami Lakes; Dr. Dan Blumenthal 100%; managed by CMA MSO since 8/2024).
+Still doubtful: Florida Endovascular and Interventional (NPI last updated 2016); Vivid Vascular (NPI still lists Aventura); Fox Vein (NPI moved to Kendall 11/2026); South Florida Same Day SC is 100% VBC Spine OpCo (tier C if corporate); Miami Vascular Specialists works from Baptist hospital sites.
 
 ## Where to look
 AHCA FloridaHealthFinder (floridahealthfinder.gov), NPI registry, CMS ASC list. Large state: expect many chain (tier C) vein clinics.
@@ -52,13 +72,13 @@ AHCA FloridaHealthFinder (floridahealthfinder.gov), NPI registry, CMS ASC list. 
 ## State notes
 _Anything specific to Florida: towns to include or skip, local chains, what's working._
 
-- The helper's network could not reach floridahealthfinder.gov, the NPI registry, data.cms.gov or practice sites; Miami-Dade & Broward data came from search snippets. A verification pass is worthwhile if those hosts are allowed later.
+- AHCA (quality.healthfinder.fl.gov), the NPI registry and data.cms.gov are reachable now. AHCA licence profiles (`/Facility-Provider/Profile/?LID=…`) carry owners with %, management company, administrator and licence status as embedded JSON (curl works); the county ASC list needs Playwright. Practice websites mostly still don't resolve.
 - Hospital-owned ASCs (Baptist, Memorial, Cleveland Clinic, HCA, UHealth) were left out rather than listed as tier C.
 
 ## Handoff to main
 _Items for the main chat: new chains (name + parent company + areas), questions, decisions needed. The main chat clears them after `/sync-main`._
 
-> Handled by main on 2026-12-11: everything below, through Palm Beach (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
+> Handled by main on 2026-12-11: everything below, through the NSCH licence check (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
 
 **From Miami-Dade & Broward (2026-12-11):** Handled by main on 2026-12-11 (chains logged; registry access question passed to the user).
 - Logged chains, new FL sites: **USA Clinics Group**: Doral, North Miami, SW Miami/Kendall, Hialeah, Hallandale Beach, Tamarac. **Azura Vascular Care**: Miami (9200 S Dadeland Blvd; status uncertain).
@@ -98,3 +118,29 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - Chains seen again (add Palm Beach sites): **United Vein & Vascular Centers** (Boca, Lake Worth, Palm Beach Gardens, Loxahatchee: now 2 FL areas), **SCA Health (Optum)** (Boca Raton Outpatient Surgery & Laser, Orthopedic SC of PBC, Specialized Outpatient SC Boynton), **Physician Partners of America**, **USPI (Tenet)** (10 centers incl. HSS Palm Beach, Paley Institute, Wellington Endoscopy shared with Gastro Health; also a Tampa General–USPI JV), **Surgery Partners** (Lake Worth Surgical Center), **AmSurg** (Outpatient Surgery Center of Boca, 51%), **USA Clinics Group** (West Palm Beach). No Azura, CVR, Metro Vein or Vein Treatment Clinic sites.
 - Hospital-owned left out: Tampa General now runs the former Tenet Palm Beach Health Network (Prime Vascular Institute OBL, Mostafavi Heart & Vascular Institute Boynton); Baptist vascular surgeons (2800 S Seacrest); HCA Heart & Vascular Care.
 - Palm Vascular Centers Palm Beach County sites: 2580 Metrocentre Blvd, WPB (Dr. Warren Swee) and 4800 Linton Blvd E-301, Delray (listed under Miami-Dade & Broward).
+
+**From Jacksonville (2026-12-11):**
+- New chains to log:
+  - **Eye Health America**: 70% of Eye Surgery Center of North Florida (also seen in Tampa Bay).
+  - **Ascend Plastic Surgery Partners**: 100% of Ponte Vedra Ambulatory Surgery Center.
+  - **Borland Groover Clinic (BGC Holdings)**: independent GI group co-owning 45–49% of five USPI-managed endoscopy centres; one pitch could cover them.
+  - **Advanced Vascular Resources**: vascular brand, Jacksonville office (NPI 2014, status uncertain); parent not identified.
+  - **Paragon WSC / Medical Care America** (likely HCA): Parkside Surgery Center.
+  - Hospital JV platforms left off: Baptist–Compass Surgical Ventures, Baptist Health USP Surgery Centers, Ascension St. Vincent's STV-HOPCO (with Southeast Orthopedic Specialists).
+- Logged chains with Jacksonville sites: **USPI** (5 endoscopy centres; Jacksonville Center for Endoscopy x2 55% NSCH: same NSCH question), **Surgery Partners** (Jacksonville Beach SC, Riverside Surgical Center), **SCA Health** (First Coast Orthopedic Center, JV with Ascension St. Vincent's), **Physician Partners of America** (Jacksonville Outpatient SC, Orange Park), **Azura** (Azura Surgery Center, 2416 Dunn Ave), **USA Clinics Group** (Bartram Park, University Blvd W), **Radiology Partners** (Coastal Vein & Vascular Institute, Mori Bean & Brooks), **Vascular Access Centers** (6820 Southpoint Pkwy, uncertain), **Cardiovascular Logistics** (First Coast Cardiovascular Institute), **CVA USA Management** (First Coast Heart & Vascular), **SurgCenter Development** (51% Orange Park Endoscopy). Not found: United Vein & Vascular, CVR, Metro Vein (recruiting in Jacksonville), Gastro Health, EyeSouth, EyeCare Partners, Solara, AmSurg, Panoramic.
+- Cardiology platforms now in 2+ FL areas: Cardiovascular Logistics (Tampa Bay, Jacksonville), CVA (Palm Beach, Jacksonville). Practices stay tier A with the platform in `chain`.
+
+**From Orlando (2026-12-11):**
+- New chains to log:
+  - **Covenant Surgical Partners**: CFAGI Surgery Center, Maitland (Gastro Health holds 51%).
+  - **Regent Surgical Health**: BioSpine Orlando.
+  - **Upperline Healthcare**: podiatry/limb salvage, ~20 Orlando-area sites plus Tampa and NE FL; parent not confirmed. Limb-salvage overlap with our device categories.
+  - **Blue Cloud Pediatric Surgery Centers**: Orlando Children's SC (also Jacksonville, dental, left out there).
+- Chains seen again (add Orlando sites): **USA Clinics Group** (Millenia, Kissimmee, Altamonte), **AmSurg** (5 GI centres), **Surgery Partners** (Millenia, Park Place, Lake Mary, Downtown via NovaMed), **USPI** (Orlando Ortho Outpatient, Currency Circle), **Gastro Health** (51% CFAGI), **SCA Health** (Sand Lake SC, Celebration ASC), **Physician Partners of America** (Orlando Outpatient SC), **EyeSouth Partners** (Heathrow SC), **Prospira PainCare** (NSCOA Winter Park), **Solara/HealthNet** (8 Orlando Health JVs, left out), **Cardiovascular Associates of America** (PE-backed, Orlando HQ; possibly Lake Nona SC: now 3 FL areas). Not found: CVR, United Vein & Vascular, Azura, EyeCare Partners, Panoramic.
+- Hospital-owned left out: 17 ASCs (8 Orlando Health/Solara, 2 Orlando Health/USP, 4 AdventHealth JVs, 2 Surgicare likely HCA, 1 other).
+
+**From Miami-Dade & Broward verification (2026-12-11):**
+- chains.md corrections: **The Surgery Center at Doral** is **SCA Health (Optum)** (SCAI Holdings owner, managed since 2016), not Surgery Partners. **Coral Gables Surgery Center**: AHCA lists **USPI Holding Company** at 100% above National Surgery Center Holdings (74%, manager): same NSCH question as Tampa Bay and Jacksonville. **Miami Surgical Suites** is now **USPI** (USP Domestic Holdings owner, USP Orlando manages since 12/2022), not a SurgCenter Development tier-B site. **Gastro Health** Hialeah ASC = Westland Endoscopy Center (135 W 49th St).
+- New management groups: **Axis Health Care Partners** (Cypress Creek, Hallandale, Surgery Center of Weston; physician/Lehmann-owned, tier B); **CMA MSO, LLC** (manages MyCardiologist ASC since 8/2024; check if PE-backed); **Aran Eye Holdings** (two Coral Gables eye ASCs).
+
+**NSCH follow-up (2026-12-11):** Resolved by main 2026-12-11: NSCH stays under USPI; rows note "NSCH: parent to confirm". All 16 FL licences that name National Surgery Center Holdings (10 Tampa Bay, 4 Palm Beach, 2 Jacksonville, plus Currency Circle in Orlando and Coral Gables SC in Miami) show **USPI Holding Company, Inc. at 100% as the top owner of record**, with NSCH as intermediate owner (13–74%) and manager. USPI officer Collin LeMaistre sits on the boards. By the owner-of-record rule these are USPI, so the FL rows keep chain = USPI, with NSCH named in notes and each AHCA profile cited. Several are former SurgCenter Development sites (SurgCenter of Palm Beach Gardens, SurgCenter Pinellas), consistent with NSCH now sitting inside USPI. If main still wants them under Surgery Partners, say so and the FL chat will relabel. Surgery Partners' own FL centres carry different entities (Surgery Center Holdings, Inc.; SGRY SP Management Services; Ambulatory Resource Centres; NovaMed; Surgery Partners of Lake Worth).
