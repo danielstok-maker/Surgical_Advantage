@@ -8,8 +8,8 @@ Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync
 | NJ | 3 / 3 | 123 | — | — |
 | PA | 7 / 7 | 141 | — | — |
 | CT | 7 / 7 | 95 | — | — |
-| FL | 13 / 13 | 388 | — | — |
-| **Total** | **42 / 42** | **1008** | | |
+| FL | 13 / 13 | 385 | — | — |
+| **Total** | **42 / 42** | **1005** | | |
 
 Nothing has been sent in any area.
 
@@ -52,10 +52,10 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 | FL | Palm Beach | 36 (A 12, B 13, C 11), list only | [palm_beach_gpo_prospects.xlsx](../states/FL/palm-beach/palm_beach_gpo_prospects.xlsx) | [palm_beach_gpo_outreach.md](../states/FL/palm-beach/palm_beach_gpo_outreach.md) |
 | FL | Tampa Bay | 35 (A 12, B 13, C 10), list only | [tampa_bay_gpo_prospects.xlsx](../states/FL/tampa-bay/tampa_bay_gpo_prospects.xlsx) | [tampa_bay_gpo_outreach.md](../states/FL/tampa-bay/tampa_bay_gpo_outreach.md) |
 | FL | Orlando | 36 (A 13, B 11, C 12), list only | [orlando_gpo_prospects.xlsx](../states/FL/orlando/orlando_gpo_prospects.xlsx) | [orlando_gpo_outreach.md](../states/FL/orlando/orlando_gpo_outreach.md) |
-| FL | Jacksonville | 38 (A 13, B 13, C 12), list only | [jacksonville_gpo_prospects.xlsx](../states/FL/jacksonville/jacksonville_gpo_prospects.xlsx) | [jacksonville_gpo_outreach.md](../states/FL/jacksonville/jacksonville_gpo_outreach.md) |
+| FL | Jacksonville | 36 (A 12, B 13, C 11), list only | [jacksonville_gpo_prospects.xlsx](../states/FL/jacksonville/jacksonville_gpo_prospects.xlsx) | [jacksonville_gpo_outreach.md](../states/FL/jacksonville/jacksonville_gpo_outreach.md) |
 | FL | Fort Myers/Naples | 55 (A 13, B 21, C 21), list only | [fort_myers_naples_gpo_prospects.xlsx](../states/FL/fort-myers-naples/fort_myers_naples_gpo_prospects.xlsx) | [fort_myers_naples_gpo_outreach.md](../states/FL/fort-myers-naples/fort_myers_naples_gpo_outreach.md) |
 | FL | Sarasota/Bradenton | 32 (A 12, B 12, C 8), list only | [sarasota_bradenton_gpo_prospects.xlsx](../states/FL/sarasota-bradenton/sarasota_bradenton_gpo_prospects.xlsx) | [sarasota_bradenton_gpo_outreach.md](../states/FL/sarasota-bradenton/sarasota_bradenton_gpo_outreach.md) |
-| FL | Space Coast | 34 (A 13, B 14, C 7), list only | [space_coast_gpo_prospects.xlsx](../states/FL/space-coast/space_coast_gpo_prospects.xlsx) | [space_coast_gpo_outreach.md](../states/FL/space-coast/space_coast_gpo_outreach.md) |
+| FL | Space Coast | 33 (A 12, B 14, C 7), list only | [space_coast_gpo_prospects.xlsx](../states/FL/space-coast/space_coast_gpo_prospects.xlsx) | [space_coast_gpo_outreach.md](../states/FL/space-coast/space_coast_gpo_outreach.md) |
 | FL | Gainesville/Ocala | 36 (A 15, B 13, C 8), list only | [gainesville_ocala_gpo_prospects.xlsx](../states/FL/gainesville-ocala/gainesville_ocala_gpo_prospects.xlsx) | [gainesville_ocala_gpo_outreach.md](../states/FL/gainesville-ocala/gainesville_ocala_gpo_outreach.md) |
 | FL | Tallahassee | 13 (A 3, B 4, C 6), list only | [tallahassee_gpo_prospects.xlsx](../states/FL/tallahassee/tallahassee_gpo_prospects.xlsx) | [tallahassee_gpo_outreach.md](../states/FL/tallahassee/tallahassee_gpo_outreach.md) |
 | FL | Pensacola | 20 (A 6, B 8, C 6), list only | [pensacola_gpo_prospects.xlsx](../states/FL/pensacola/pensacola_gpo_prospects.xlsx) | [pensacola_gpo_outreach.md](../states/FL/pensacola/pensacola_gpo_outreach.md) |

@@ -14,7 +14,7 @@ Tier rules (see `playbook/targets.md` and `decisions.md`): a facility a chain, h
 | **Metro Vein Centers** | Metro Vein Centers | **16 areas, 4 states.** NY: all 7 NYC-metro areas (Staten Island: 1200 South Ave) and Buffalo (first upstate site) · NJ: all 3 · CT: all 3 · FL: Gainesville/Ocala (Lady Lake, first FL site; doubtful: Metro Vein's site shows no FL clinic) | Corporate procurement (not public) | Practice's own site claims IAC accreditation. None in PA. |
 | **VIP Medical Group** | Vein Treatment Clinic; likely NJ Vein & Cosmetic Surgery Center | **13 areas, 3 states.** NY: all 7 (flagships 290 Madison, 156 William; Staten Island: 4236 Hylan Blvd) · NJ: Central, North (6) · CT: all 3 | Corporate procurement (not public) | None in PA or FL. |
 | **United Vein & Vascular Centers** (Amulet Capital Partners) | United Vein & Vascular Centers | FL: Tampa Bay (~9, HQ), Palm Beach (4), Space Coast, Sarasota/Bradenton · NY: Queens (Rego Park, NPI 1265121693; first NY site); 7 other states | Central line (800) 991-6117; HQ Tampa | **4 FL areas: corporate pitch.** |
-| **Radiology Partners** | Miami Vascular Specialists; Coastal Vein & Vascular Institute / Mori Bean & Brooks (Jacksonville); Jefferson Radiology IR clinic, Farmington | FL: Miami-Dade & Broward, Jacksonville · CT: Hartford | Corporate | National radiology group. **2 states.** One report says Hartford HealthCare holds 49% of the CT site via Connecticut Imaging Partners. |
+| **Radiology Partners** | Miami Vascular Specialists; Mori Bean & Brooks (Jacksonville; Coastal Vein & Vascular Institute merged into Ponte Vedra Vein Institute, Radiology Partners tie to PVVI unconfirmed); Jefferson Radiology IR clinic, Farmington | FL: Miami-Dade & Broward, Jacksonville · CT: Hartford | Corporate | National radiology group. **2 states.** One report says Hartford HealthCare holds 49% of the CT site via Connecticut Imaging Partners. |
 | **Panoramic Health / Florida Kidney Physicians** | FKP Tampa ASC (Brandon), dialysis access | FL: Tampa Bay | Corporate | Opened 2024. |
 | **RMS Lifeline / Lifeline Vascular Access** | Manages Advanced Access Medical Care (1733 Eastchester Rd); Bronx Endovascular Center LLC at the same suite (NPI Apr 2026); Pittsburgh North Surgical Center (Cranberry, PA: tier C; Wallace / Integrated VIR may be affiliated) | NY: Bronx · PA: Pittsburgh | Not public | Dialysis access; parent unconfirmed (possibly DaVita). Azura's Bethlehem PA site also runs as "Lifeline": check whether they're linked. |
 | **VillageMD** (Walgreens-backed) | Starling Physicians Access Center, Newington (office dialysis access) | CT: Hartford | Corporate | VillageMD acquired Starling in 2023 → **tier C** (decision 2026-12-11), even though Starling still calls itself physician-owned. |
@@ -53,13 +53,13 @@ Tier rules (see `playbook/targets.md` and `decisions.md`): a facility a chain, h
 | Platform | Practices / centers | Areas seen | Notes |
 |---|---|---|---|
 | **The Vascular Care Group / Mangrove Management Partners** | Vascular Care Connecticut (Dr. Gagne) | CT: Fairfield; also MA, ME | Vascular MSO. Practice kept tier A; purchasing may sit with the MSO: pitch both. |
-| **Cardiovascular Associates of America (CVAUSA)** | The Heart House (NJ South, tier A, ownership verify; backed by Webster Equity); SurgiCath (Palm Beach, A); First Coast Heart & Vascular (Jacksonville, A, office cath lab) | NJ: South · FL: Palm Beach, Jacksonville, Orlando (HQ; possibly Lake Nona SC), Gainesville/Ocala (Cardiovascular Institute of Central Florida, partner practice, stays A; Citrus Cardiology Consultants also called a partner, verify) | PE cardiology MSO ("CVA USA Management"), Orlando HQ. **2 states, 4 areas.** |
+| **Cardiovascular Associates of America (CVAUSA)** | The Heart House (NJ South, tier A, ownership verify; backed by Webster Equity); SurgiCath (Palm Beach, A); First Coast Heart & Vascular (Jacksonville, A, office cath lab) | NJ: South · FL: Palm Beach, Jacksonville, Orlando (HQ; possibly Lake Nona SC), Gainesville/Ocala (Cardiovascular Institute of Central Florida and Citrus Cardiology Consultants / Lakewood ASC, Wildwood: partner practices, stay A; CVAUSA stake unknown) | PE cardiology MSO ("CVA USA Management"), Orlando HQ. **2 states, 4 areas.** |
 | **Cardiovascular Logistics** (Lee Equity) | Clearwater Cardiovascular Consultants (Tampa, A, owns its ASC); First Coast Cardiovascular Institute + ASC (Jacksonville, A); partner in Ambulatory Cardiovascular Center of PA (Wayne) | FL: Tampa Bay, Jacksonville · PA: Philadelphia | **2 states, 3 areas.** |
 | **Heart Beat Health / CCA OpCo** | Investor in Cardiovascular Surgery Center of the Palm Beaches (tier A); Cardio Solz ASC and Space Coast Heart & Vascular SC (tier A, opened 2026-04) | FL: Palm Beach, Space Coast | 2 FL areas. |
 | **ReFocus Eye Health** | ReFocus Eye Surgery Center Stamford (C); 40% of Waterbury eye ASC (B) | CT: Fairfield, New Haven | PE ophthalmology MSO, HQ Stamford. Also partnered with Solinsky EyeCare (no ASC). |
 | **Vision Innovation Partners** (PE) | Eyes of York; likely PA Eye Surgery Center, Harrisburg; Northeastern Eye Institute ASC (Scranton) | PA: Harrisburg/Lancaster/York, Scranton/Wilkes-Barre | |
 | **Spectrum Vision Partners / OCLI** | Valley Eye Surgical Center, Bethlehem; Associates Surgery Centers (West Mifflin, tier C); New Vision Cataract Center, Norwalk (confirmed on OCLI's site); Island Eye Surgicenter (Long Island) and The Mackool Eye Institute / "OCLI Vision Astoria" (Queens), both listed on OCLI's site, moved B→C | PA: Lehigh Valley, Pittsburgh · CT: Fairfield · NY: Long Island, Queens | PE eye-ASC group. **3 states.** |
-| **EyeCare Partners** | Largo ASC, St. Pete Eye SC | FL: Tampa Bay | Also seen: Medivision. |
+| **EyeCare Partners** | Largo ASC, St. Pete Eye SC; The Surgery Center of The Villages (manager since 2018; Mid Florida Eye) | FL: Tampa Bay, Gainesville/Ocala | Also seen: Medivision. |
 | **Eye Health America** | 70% of Eye Surgery Center of North Florida (Jacksonville); Tampa Bay site; possibly The Eye Associates SC (Sarasota/Bradenton, verify); St. Lucy's Eye Surgery Center (Charlotte) | FL: Tampa Bay, Jacksonville, Sarasota/Bradenton (possible), Charlotte | Majority owner → tier C. |
 | **Ascend Plastic Surgery Partners** | 100% of Ponte Vedra ASC | FL: Jacksonville | Tier C. |
 | **Borland Groover Clinic (BGC Holdings)** | Independent GI group co-owning 45–49% of five USPI-managed Jacksonville endoscopy centers | FL: Jacksonville | One pitch could cover all five. |
@@ -162,5 +162,28 @@ _Possible shared management, unconfirmed: Amanda Ricca is CEO of Pain Center of 
 | **LECOM Health** | PA: Erie | Owns LECOM ASC, which has a cath lab: benchmark contact for a corporate pitch. With UPMC Hamot and AHN Saint Vincent, employs nearly all Erie vascular/IR doctors. |
 | **St. Luke's University Health Network** | PA: Lehigh Valley | Twin Rivers Endoscopy. |
 | Other PA systems (noted only) | PA: Philadelphia | Wills Eye, ChristianaCare, Main Line Health, Holy Redeemer, Grand View. |
+| **Tallahassee Memorial HealthCare (TMH)** | FL: Tallahassee | Center for Cardiac & Vascular Intervention LLC (C); imaging JV partner of Radiology Associates of Tallahassee (practice stays A). |
 | FL systems (left out) | FL | Orlando Health (incl. 8 Solara/HealthNet JVs, 2 with USP), AdventHealth (4 JVs), Baptist (incl. Baptist–Compass Surgical Ventures, Baptist Health USP Surgery Centers), Ascension St. Vincent's (STV-HOPCO), Memorial, Cleveland Clinic, UHealth, BayCare, AdventHealth, Tampa General (now runs former Tenet Palm Beach network), Health First (Brevard; 29% of Ophthalmology Center of Brevard, kept tier B). Orlando Health also bought the former Steward hospitals in Brevard. Tallahassee Memorial (TMH): its "Center for Cardiac & Vascular Intervention LLC" registered as an ASC 2026-08, no licence yet (tier C, uncertain). |
 | **Rome Health** (Rome, NY) | NY: Syracuse | Co-brands the Griffiss Eye Surgery Center website (Griffiss EC, LLC); stake size unknown, centre kept tier B pending ownership check. |
+
+## 6. Parents seen once (so far)
+
+Single-area parents used in a facility's `chain`. Promote a row to the sections above when it shows up in a second area.
+
+| Parent | Sites | Area | Notes |
+|---|---|---|---|
+| **Advanced Urology Institute** | Grace Surgery Center; Advanced SC of Oxford | FL: Gainesville/Ocala | Physician-owned urology group; centres stay B. |
+| **Blue Cloud Ascension Holdings LLC** | Interventional Rehabilitation Center | FL: Pensacola | Owner (C); may belong to Blue Cloud Pediatric, verify. |
+| **Center for Vascular Medicine** (Maryland group) | Center for Vascular Medicine FL, PLLC | FL: Fort Myers/Naples | Independent multi-site group (A); FL site status uncertain. |
+| **GenesisCare** | Associates in General & Vascular Surgery | FL: Fort Myers/Naples | Owner (C). |
+| **Health First** | 29% of Ophthalmology Center of Brevard | FL: Space Coast | Minority hospital stake; centre stays B. |
+| **National Spine & Pain Centers** | National Spine & Ortho SC of Ft. Myers | FL: Fort Myers/Naples | Owner (C). |
+| **Newsom Eye** | Eye Surgicenter Gainesville | FL: Gainesville/Ocala | Physician-owned eye group; centre stays B. |
+| **Nexus Practice Partners** | Naples Premier SC | FL: Fort Myers/Naples | Partner; centre stays B. |
+| **Nova Development** | Advanced SC of Fort Myers | FL: Fort Myers/Naples | Developer; AHCA now names Advent Surgical Management as manager; stays B. |
+| **Prime Surgery Center Corporation** | Habana ASC | FL: Tampa Bay | Owner (C). |
+| **Riverchase Dermatology** | Vein centre, Naples | FL: Fort Myers/Naples | Owner (C). |
+| **SCFASC Holdco LLC** | Palm Beach Gardens Regional SC | FL: Palm Beach | Holding entity; stays B. |
+| **VBC Spine OpCo, LLC** | South Florida Same Day SC | FL: Miami-Dade & Broward | Stays B. |
+| **Vein911** | Vein911 Vein Treatment Centers | FL: Tampa Bay | Independent multi-site vein group (A), listed once. |
+
