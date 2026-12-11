@@ -3,6 +3,13 @@
 Kept by the **main chat**. Newest first.
 
 ## 2026-12-11
+- **User approved 7 more areas** (21 → 28): PA Harrisburg/Lancaster/York (`harrisburg-lancaster-york`), Scranton/Wilkes-Barre (`scranton-wilkes-barre`), Erie (`erie`); CT Middlesex (`middlesex`), New London (`new-london`), Litchfield (`litchfield`), Tolland/Windham (`tolland-windham`). The PA and CT chats add the rows to their STATE.md and run them in continuous mode. Thin areas are fine: fewer than 25, no padding.
+- **Starling, follow-up** (CT asked again: Starling says it's still physician-owned): stays **tier C**. VillageMD *acquired* Starling in 2023; an acquisition is ownership, unlike an MSO "partner practice" (The Heart House / CVAUSA, now tier A with "verify").
+- Renal Focus ASC is an Azura brand (NY found it through NPI records); its Long Island row moved to C. Fox Vein (Manhattan) is flagged to verify its independence.
+- Merged NY Bronx (25: A 7, B 11, C 7), CT Hartford County (22: A 3, B 6, C 13; **CT complete**, 79 total) and PA's McGuckin fix (PA now 86). Board: 17 / 21 areas, 500 prospects.
+- **Starling Physicians Access Center** (CT question): VillageMD owns it, so under the ownership rule it is **tier C**, with VillageMD in `chain`.
+- AmSurg reported as owned by Ascension since 2026 (CT chat); recorded with "verify".
+- (PA and CT extra areas: approved by the user, see above.)
 - **Merged 10 more areas** (NY Manhattan, Long Island; NJ North, South; PA Pittsburgh, Lehigh Valley; CT Fairfield, New Haven; FL Tampa Bay, Palm Beach). Board: 15 / 21 areas, 455 prospects. NJ and PA are complete.
 - **Ownership rule, generalized** (CT question on Vascular Care CT / Mangrove MSO; CT question on ReFocus's 40% of a Waterbury eye ASC; FL CVAUSA/Cardiovascular Logistics cases): a practice or ASC that physicians still own keeps its tier (A or B) even with an MSO, PE platform partner or minority investor. Record the partner in `chain` and log it in `chains.md` §3, since purchasing may sit with the platform and it is worth its own pitch. It is tier C only when the chain, hospital, PE platform or management company **owns** the facility (majority or outright). So Vascular Care CT stays A; the Waterbury eye ASC stays B. NJ to re-check The Heart House (CVAUSA) under this rule.
 - **National Surgery Center Holdings** (FL question) is a Surgery Partners subsidiary. Centers whose AHCA licence names NSCH go under Surgery Partners, not USPI; the licence owner of record decides.

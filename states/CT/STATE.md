@@ -8,12 +8,12 @@ Owned by the **CT state chat**. Only that chat edits this folder (helpers write 
 |---|---|---|---|
 | Fairfield County | `fairfield` | Done | 32: 7 A, 7 B, 18 C (2026-12-11). Prospect list only. |
 | New Haven County | `new-haven` | Done | 25: 6 A, 9 B, 10 C (2026-12-11). Prospect list only. |
-| Hartford County | `hartford` | Searching |  |
+| Hartford County | `hartford` | Done | 22: 3 A, 6 B, 13 C (2026-12-11). Prospect list only. Thin for tier A. |
 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search CT <folder>`.
 
-Next suggested: finish Hartford (under way).
+All three planned CT areas are done (79 facilities: 16 A, 22 B, 41 C). Possible next areas if wanted: Middlesex, New London, Litchfield, Tolland/Windham (small; expect few tier A).
 
 ## Where to look
 - NPI registry API (npiregistry.cms.hhs.gov) and data.cms.gov (CMS ASC list): reachable.
@@ -46,10 +46,19 @@ Doubtful: Modern Vascular PLLC (Ridgefield) may be the multi-state Modern Vascul
 
 Doubtful: Modern Vein Care of CT (Southbury) has almost no public footprint and may be a multi-state brand; Naugatuck Valley Surgical Center is STATUS UNCERTAIN (likely absorbed by Saint Mary's); Endoscopy Center of CT is listed by HHC as a partner practice, so verify ownership; ReFocus Waterbury (40% ReFocus) kept tier B. Left out: Yale Temple Surgical Center (hospital division).
 
+## Hartford County: top leads (2026-12-11)
+Almost all vascular/IR/interventional cardiology here is employed by Hartford HealthCare, Trinity (Saint Francis) or UConn Health; no cardiology office peripheral cath lab found.
+1. **Starling Physicians Access Center** (505 Willard Ave, Newington): office dialysis-access center (fistulagram, angioplasty, thrombectomy) plus vein program. Best device buyer in the county. Owned by VillageMD since 2023 (says still physician-led); kept A, flagged. Main line (860) 258-3470.
+2. **Connecticut Valley General & Vascular Surgical Associates** (115 Elm St, Enfield): Dr. Vasilios Karabinis, solo; NPI last updated 2019, so confirm active and in-office procedures.
+3. **Avon Cardiology / Avon Medical Wellness Center** (Avon, Simsbury): Dr. Ofer Sagiv, IR Dr. Gerard Buffo. Low confidence on in-office vascular work.
+
+Best B: Lighthouse Surgery Center, Hartford (~65% physician-owned, Saint Francis minority); Connecticut Surgery Center LP, Farmington (owner unknown).
+Doubtful: Orthopedic Associates Surgery Center licence expiry 09/30/2026 (confirm renewal); Rocky Hill Surgery Center (HOCC 51% sought; if not closed, → B); Central CT Endoscopy and Evergreen Endoscopy affiliations from websites only; several NPI phones are out-of-state billing lines. Left out: Glastonbury Vascular Associates and Canton Interventional Radiologist Group (look defunct), hospital-licensed HHC/UConn centers, fertility center.
+
 ## Handoff to main
 _Items for the main chat: new chains (name + parent company + areas), questions, decisions needed. The main chat clears them after `/sync-main`._
 
-> Handled by main on 2026-12-11: everything below, through New Haven County (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
+> Handled by main on 2026-12-11: everything below, through Hartford County (chains in `coordination/chains.md`, answers in `coordination/decisions.md`). Add new items below this line.
 
 **Fairfield County (2026-12-11), logged chains with CT sites (tier C):**
 - USA Clinics Group: Fairfield (1 Sasco Hill Rd); two Stamford registrations last updated 2020, may be stale.
@@ -84,3 +93,17 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - **New: Trinity Health Of New England (Saint Mary's):** Naugatuck Valley Surgical Center, Waterbury (status uncertain).
 
 **Question:** ReFocus holds 40% of the Waterbury eye ASC. Minority stake by an MSO: tier B (Frontier rule) or C? Kept B.
+
+**Hartford County (2026-12-11), logged chains with sites here (tier C):** Metro Vein (Avon, Glastonbury); CVR (Bloomfield, Glastonbury, South Windsor); VIP / Vein Treatment Clinic (Farmington); SCA Health (Bloomfield ASC); AmSurg (The Eye Surgery Center, Bloomfield). No USA Clinics or Azura site.
+- **Hartford HealthCare (now 3 areas):** HHC Hartford Surgery Center, Glastonbury Surgery Center, Rocky Hill Surgery Center; Hartford Hospital JVs at Connecticut GI Endoscopy (Bloomfield) and Glastonbury Endoscopy. **Statewide: about 10+ ASCs in all 3 CT areas. Worth one corporate pitch or a benchmark contact.**
+- **CSA (now 3 areas):** Orthopedic Associates Surgery Center (tier B), HHC Hartford, Glastonbury, Rocky Hill.
+- **SCA Health (now 3 areas)**, **Trinity Health Of New England (now 2 areas):** Saint Francis GI Endoscopy (Windsor), Enfield Surgery Center, minority in Lighthouse.
+- **AmSurg is now owned by Ascension** ($3.9B, FTC-cleared June 2026, closed). Please update the AmSurg row in chains.md.
+- **Radiology Partners (already logged, first CT site):** Jefferson Radiology, Farmington IR clinic (fibroid embolization, venous). One report says HHC holds 49% via Connecticut Imaging Partners.
+- **New: VillageMD (Walgreens-backed):** owns Starling Physicians (kept tier A, flagged).
+- **New: GI Alliance / Cardinal Health:** appears partnered with Connecticut GI (Bloomfield, Glastonbury endoscopy); deal date not found.
+- **New: SightMD (NY ophthalmology group):** probable affiliate of Laser and Vision Surgery Center, Manchester (tier B, verify).
+- **New: ECHN / Prospect Medical:** lists Evergreen Endoscopy Center (South Windsor) as a location; ownership not confirmed.
+
+**Question:** Starling Physicians (VillageMD-owned) access center: tier A or C? Kept A.
+**Note:** accreditor locators (QuadA/AAAHC/Care Compare) need a headless browser; my attempt to pass that tip to the helper was blocked by the permission check, so CT lists did not use them. A later verification pass could.

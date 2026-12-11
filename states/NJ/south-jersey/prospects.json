@@ -487,23 +487,26 @@
       ]
     },
     {
-      "tier": "C",
+      "tier": "A",
       "facility": "The Heart House (Cardiovascular Associates of the Delaware Valley, PA)",
-      "type": "Cardiology group with peripheral interventions – CVAUSA partner",
+      "type": "Cardiology group with peripheral interventions (CVAUSA partner practice)",
       "specialties": "Peripheral arterial intervention, peripheral angioplasty, cardiac catheterization",
       "address": "210 W Atlantic Ave, Haddon Heights, NJ 08035; Elmer office 525 State St, Suite 3, Elmer, NJ 08318",
       "phone": "(856) 546-3003; alt. (856) 547-0539 (NPI); Elmer (856) 358-2363",
       "website": "Not confirmed",
       "contact": "Kim Dawson – Director of Business Office (NPI); interventional cardiologists include Dr. Adam Levine, Dr. Douglas Rheam",
       "email": "Not public – call the office",
-      "notes": "New chain: partner of Cardiovascular Associates of America (CVAUSA), a private-equity-backed cardiology platform. If it runs an office peripheral lab it is A-tier work, but buying is likely through CVAUSA – pitch CVAUSA corporate.",
+      "notes": "Re-tiered C→A (2026-12-11, ownership rule in playbook/targets.md): joined Cardiovascular Associates of America (CVAUSA), a physician management services organization (MSO) run by Webster Equity Partners, as a 'partner practice'. Under the MSO model the clinical practice normally stays physician-owned; the deal terms are not public – verify ownership and whether purchasing runs through CVAUSA. Confirm it runs an office peripheral lab. Pitch the practice and CVAUSA corporate together. Formerly Cardiovascular Associates of the Delaware Valley.",
       "chain": "Cardiovascular Associates of America (CVAUSA)",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1366495632)",
         "employer.practicematch.com (The Heart House, a CVAUSA Partner)",
         "doctor.webmd.com (The Heart House Haddon Heights)",
-        "mapquest.com (The Heart House, Elmer)"
+        "mapquest.com (The Heart House, Elmer)",
+        "citybiz.co (CVAUSA announces The Heart House of NJ joins its network)",
+        "beckersasc.com / healthcaredive.com (CVAUSA is a Webster Equity-backed MSO)",
+        "patch.com (Heart House, formerly Cardiovascular Associates of the Delaware Valley)"
       ]
     },
     {
