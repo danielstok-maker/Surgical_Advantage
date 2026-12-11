@@ -33,6 +33,7 @@ playbook/file-format.md       the JSON a helper writes, and the output files
 states/<ST>/STATE.md          one state: areas, status, notes, handoff   (state chat)
 states/<ST>/<area>/           one area's files                           (helper)
 tools/build_area_files.py     turns an area's prospects.json into .xlsx + .md
+tools/status_board.py         rebuilds the STATUS.md tables (main chat, on /sync-main)
 .claude/agents/area-prospector.md   the search helper
 .claude/commands/             /area-search, /state-status, /sync-main
 ```

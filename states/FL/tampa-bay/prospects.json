@@ -1,0 +1,672 @@
+{
+  "state": "FL",
+  "area": "Tampa Bay",
+  "searched_on": "2026-12-11",
+  "notes": "Covers Hillsborough, Pinellas and Pasco (Manatee/Sarasota not needed). The ASC universe and ownership come from AHCA FloridaHealthFinder licence profiles, which list each owner and its percentage; practices come from the NPI registry. Practice websites could not be reached from this environment, so web details come from search snippets: verify phones before use. Hospital-owned ASCs left out, as in Miami-Dade & Broward: BayCare (Bardmoor, Trinity, Carillon/St. Anthony's), AdventHealth Wellswood (USPI JV), TGH (Brandon Healthplex, Morsani), HCA/Medical Care America 'Surgicare' centres (Brandon SC, Bayonet Point, NPR SC at Trinity, Countryside, likely C-Med). Florida Medical Clinic vascular surgeons are now Orlando Health and were left out. Center for Vein Restoration: no Tampa Bay site found (NPI shows only Pembroke Pines). Azura/American Access Care: no Tampa Bay site found. More independent physician-owned ASCs not listed (eye, plastics, hand, spine) are in the AHCA list: Citrus Park SC, North Habana SC, Tampa Bay Hand SC, Tampa SC, Seascape SC, Same Day SC (Zephyrhills), Comprehensive SC (Clearwater), Brandon Outpatient SC, Medical Development Corp of Pasco (Bonati), St. Michaels SC, Suncoast Eye Center, Holiday SC, SurgCenter Dunedin, Skyway SC (Compass).",
+  "facilities": [
+    {
+      "tier": "A",
+      "facility": "The Vein & Vascular Institute of Tampa Bay",
+      "type": "Vascular surgery practice – vein & arterial (office-based)",
+      "specialties": "PAD, venous insufficiency/ablation, varicose veins, IVUS; IAC-accredited vascular testing since 2000",
+      "address": "2809 W Waters Ave, Tampa, FL 33614 (main); Riverview office 3140 S Falkenburg Rd; directories also list Spring Hill and New Port Richey offices (verify)",
+      "phone": "(813) 348-9088 (NPI and directories agree)",
+      "website": "Not confirmed (practice site not reachable from this environment)",
+      "contact": "Dr. Thomas M. Kerr, MD – Partner, Vascular Surgeon (NPI authorized official); other surgeons listed: Dr. Adithya Suresh, Dr. Kenneth Wright, Dr. Brandt Jones, Dr. Michael Goldbach, Dr. Sean English (Riverview)",
+      "email": "Not public – use website contact form / call office",
+      "notes": "Largest independent vascular-surgery group found in the area; multi-site, so one agreement could cover all offices. No acquisition found in search, but confirm independence. Dr. Suresh is also listed at Vein & Vascular Experts PLLC in Lakeland (Polk – outside area).",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1790771970) – Thomas M. Kerr MD PA",
+        "npiregistry.cms.hhs.gov (individual vascular-surgeon NPIs at 2809 W Waters Ave and 3140 S Falkenburg Rd)",
+        "doctor.webmd.com/practice/the-vein-and-vascular-institute-of-tampa-bay-be5512c9-4703-e211-a42b-001f29e3eb44",
+        "intersocietal.org/vascular-milestone/ (IAC vascular testing since 2000)",
+        "veindirectory.org/doctor/the-vein-vascular-institute-of-tampa-bay-1056"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Vein911 Vein Treatment Centers (Chris Pittman MD PA)",
+      "type": "IR-led vein practice (office-based) – multi-site",
+      "specialties": "Vein ablation, sclerotherapy, venous/lymphatic disease; founder is board-certified in vascular & interventional radiology",
+      "address": "2815 W Virginia Ave, Suite A, Tampa, FL 33607 (main); Wesley Chapel 2020 Ashley Oaks Cir Ste 102; Largo (opened Aug 2024); Riverview listed; Palm Harbor (3830 Tampa Rd) listed as CLOSED",
+      "phone": "(855) 834-6911 (NPI + press release)",
+      "website": "vein911.com",
+      "contact": "Dr. Clinton (Chris) Pittman, MD, FACR – Owner/Founder, Interventional Radiologist",
+      "email": "Not public – use website contact form / call office",
+      "notes": "Independent, physician-owned multi-site vein group. Vein-heavy (ablation catheters, sclerosants, wires/sheaths) rather than PAD. Site list differs between directories – verify current offices. NPI record last updated 2016.",
+      "chain": "Vein911 (independent multi-site practice)",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1295039691)",
+        "npiregistry.cms.hhs.gov (NPI 1316938699) – Dr. Clinton Pittman (individual)",
+        "lakerlutznews.com/the-specialists-at-vein911-are-experts-in-vein-problems",
+        "mapquest.com listings (Tampa, Wesley Chapel, Palm Harbor-closed)",
+        "Vein911 Largo opening press release (Aug 25, 2024, via search snippet)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Clearwater Cardiovascular Consultants (with its own Cardiovascular ASC)",
+      "type": "Cardiology group with peripheral interventions + physician-owned cardiovascular ASC",
+      "specialties": "Peripheral angiography, angioplasty, stenting, rotational atherectomy; coronary/EP; 1-OR cardiovascular ASC licensed 2021",
+      "address": "Practice: 455 Pinellas St, Suite 400, Clearwater, FL 33756. ASC: 455 Pinellas St, Suite 260, Clearwater, FL 33756. Also Safety Harbor (1840 Mease Dr Ste 202) and Largo (8839 Bryan Dairy Rd) offices",
+      "phone": "Practice (727) 445-1911 (NPI); ASC (727) 449-9891 (AHCA + NPI)",
+      "website": "cccheart.com; cardiovascularasc.com",
+      "contact": "Kevin Mair – CEO (NPI authorized official; ASC board member); Elizabeth Belcher – ASC Administrator (AHCA); Ronald P. Dickerson – CFO (AHCA)",
+      "email": "Not public – use website contact form / call office",
+      "notes": "AHCA: Cardiovascular ASC LLC is 100% owned by Clearwater Cardiovascular and Interventional Consultants MD PA. One of Pinellas's largest cardiology groups. Joined Cardiovascular Logistics (CVL; Lee Equity Partners, majority physician-owned) in Oct 2023 and later absorbed Pasco Cardiology Center – check whether CVL contracts centrally. Strong fit for PAD devices.",
+      "chain": "Cardiovascular Logistics (CVL) – Lee Equity Partners",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1659396133)",
+        "npiregistry.cms.hhs.gov (NPI 1619643608) – Cardiovascular ASC LLC",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=452740 (AHCA ASC lic 1479, LICENSED, AAAHC Health Care)",
+        "cccheart.com/service/peripheral-angiography-intervention/",
+        "businesswire.com/news/home/20231010366564/en (CVL partnership)",
+        "beckersasc.com/cardiology/cardiovascular-logistics-partners-with-florida-cardiology-center/"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Bay Area Heart Center (with Bay Area Heart Surgery Center)",
+      "type": "Cardiology group with peripheral vascular & vein services + physician-owned cardiovascular ASC",
+      "specialties": "Cardiac cath, interventional cardiology, peripheral vascular, vein, pacemaker/EP; 2-OR ASC licensed 2022",
+      "address": "ASC and 'Cardiac, Vascular & Vein Center': 3600 66th St N, St. Petersburg, FL 33710. Main office 5398 Park St N, St. Petersburg, FL 33709; also 1201 7th Ave N (St. Pete) and 200 Clearwater Largo Rd N (Largo)",
+      "phone": "(727) 544-1441 (NPI + AHCA); ASC NPI line (727) 544-1443",
+      "website": "bahc.com",
+      "contact": "Sandra Collier – Administrator (NPI and AHCA). ASC board (AHCA) includes Drs. Amit Srivastava, Brian Moss, James Skorczewski, Malay Gandhi, Miguel Giannoni, Mina Ghobrial, Mohan Reddy, Ravi Kethireddy",
+      "email": "Not public – use website contact form / call office",
+      "notes": "AHCA: ASC 100% owned by BAHC Holdings PLLC (physicians). Verify independence: an NPI record for St. Anthony's Professional Buildings & Services (BayCare) uses the same Park St address and phone. Some physicians also appear on HCA directories.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1972595205)",
+        "npiregistry.cms.hhs.gov (NPI 1508531740) – Bay Area Heart Surgery Center",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=456802 (AHCA ASC lic 1487, LICENSED, AAAHC Health Care)",
+        "npiregistry.cms.hhs.gov (NPI 1003199555) – St. Anthony's Professional Buildings (same address)",
+        "doctor.webmd.com/practice/bay-area-heart-center-c5a1ed90-06fd-e511-a966-001f29e3eb44"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Pinellas Vascular, LLC",
+      "type": "Vascular surgery office (vein + arterial)",
+      "specialties": "PAD, carotid disease, varicose veins, venous disease",
+      "address": "5880 49th St N, Suite 206, St. Petersburg, FL 33709 (alt. listings: 6010 Park Blvd N, Pinellas Park; 3450 E Fletcher Ave Ste 330, Tampa – verify)",
+      "phone": "(727) 999-8346 (individual NPIs + directory); org NPI lists (813) 997-2099",
+      "website": "Not confirmed",
+      "contact": "Dr. Avianne Bunnell, MD – Owner, CEO & Medical Director, Vascular Surgeon; Dr. Alexander Lu also listed at the address",
+      "email": "Not public – use website contact form / call office",
+      "notes": "Small surgeon-owned practice. Dr. Bunnell is also on HCA and AdventHealth directories (privileges). Whether there is an in-office angio suite is not confirmed.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1174173421)",
+        "hcafloridahealthcare.com/physicians/profile/Dr-Avianne-Bunnell-MD",
+        "about.me/pinellasvascular",
+        "medifind.com/doctors/avianne-bunnell/8403655"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Bay Surgical Specialists",
+      "type": "Surgical group with vascular/endovascular surgery",
+      "specialties": "Endovascular treatment of arterial blockages and aneurysms, aortic disease; also GI cancer and bariatric surgery; IAC-accredited vascular testing",
+      "address": "960 7th Ave N, St. Petersburg, FL 33705",
+      "phone": "(727) 821-8101 (NPI + directories)",
+      "website": "Not confirmed",
+      "contact": "Jade Duncanson – Practice Administrator (NPI authorized official). Vascular surgeons: Dr. Brett Almond, Dr. Paul Collins, Dr. Mark Conant, Dr. Chun Yang, Dr. Benjamin Szpila",
+      "email": "Not public – use website contact form / call office",
+      "notes": "Independent LLC per NPI, but its surgeons have HCA Florida physician profiles: confirm it is not HCA-employed before pitching. Whether it has an office-based lab is not confirmed.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1457348237)",
+        "doctor.webmd.com/practice/bay-surgical-specialists-ccd7a3c8-4703-e211-a42b-001f29e3eb44",
+        "intersocietal.org/vascular-milestone/ (Bay Surgical Specialists listed)",
+        "hcafloridahealthcare.com/physicians/profile/Dr-Brett-A-Almond-MD"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Mackay Vein & Circulation Specialists (Edward G. Mackay, MD and Associates, LLC)",
+      "type": "Vascular surgeon's vein practice (office-based)",
+      "specialties": "Vein ablation, varicose veins, venous disease; RPVI",
+      "address": "2863 Alternate 19 N, Palm Harbor, FL 34683 (main); also 7601 Dr MLK Jr St N Ste C2, St. Petersburg and 2051 W Bay Dr, Largo (NPI practice locations)",
+      "phone": "(727) 781-5652 (NPI); alt. (727) 584-3669 (individual NPI)",
+      "website": "Not confirmed",
+      "contact": "Dr. Edward G. Mackay, MD, FACS, RPVI – Founder/Partner, Vascular Surgeon",
+      "email": "Not public – use website contact form / call office",
+      "notes": "Independent, three Pinellas offices. Vein-focused (lower device spend than PAD), still a good fit for ablation and sheath categories.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1043774003)",
+        "npiregistry.cms.hhs.gov (NPI 1730438730) – Edward G Mackay MD PA",
+        "mapquest.com/us/florida/edward-g-mackay-and-associates-llc-palm-harbor-431111789",
+        "care.healthline.com/find-care/provider/dr-edward-mackay-1770548505"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Tampa Heart & Vascular Associates",
+      "type": "Interventional cardiology practice with PAD interventions",
+      "specialties": "Peripheral arterial disease interventions, vein care, rhythm management, cardio-oncology",
+      "address": "2727 W Dr Martin Luther King Jr Blvd, Suite 800, Tampa, FL 33607 (2nd office listed: 6101 Webb Rd Ste 206, Tampa – verify)",
+      "phone": "(813) 873-0000 (directory); NPI lists (586) 350-3413",
+      "website": "Not confirmed",
+      "contact": "Dr. Konstantinos Marmagkiolis, MD – Owner, Interventional Cardiologist",
+      "email": "Not public – use website contact form / call office",
+      "notes": "Owner-run practice. Dr. Marmagkiolis also appears on AdventHealth and TGH directories (privileges). Whether there is an in-office lab is not confirmed.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1578260014)",
+        "doctor.webmd.com/practice/tampa-heart-and-vascular-associates-22721018-446a-438c-808a-5867cf029982",
+        "zocdoc.com/doctor/konstantinos-marmagkiolis-md-807702"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Premier Heart & Vascular Center",
+      "type": "Cardiology group with peripheral angioplasty/stenting – multi-site (owns a cardiac ASC in Lakeland)",
+      "specialties": "Coronary and peripheral angioplasty and stenting, devices",
+      "address": "38035 Medical Center Ave, Zephyrhills, FL 33539 (main); Wesley Chapel (2477 Bruce B Downs Blvd; 2615 Windguard Cir #110); Tampa (6646 Gunn Hwy); Lakeland sites (Polk)",
+      "phone": "(813) 788-1400 (NPI + directories)",
+      "website": "Not confirmed",
+      "contact": "Dr. Sunil Gupta, MD, FACC – Partner (NPI authorized official), Interventional Cardiologist; also Dr. Ketul Chauhan, Dr. Vikas Soma (2016 article)",
+      "email": "Not public – use website contact form / call office",
+      "notes": "Physician-owned. NPI shows a sister ASC, Premier Heart Surgery Center LLC (1470 N Florida Ave Ste 120, Lakeland; Polk County, outside this area). Pitch one agreement for both.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1417060229)",
+        "npiregistry.cms.hhs.gov (NPI 1497565972) – Premier Heart Surgery Center (Lakeland)",
+        "doctor.webmd.com/practice/premier-heart-and-vascular-center-ae8b9dc7-4703-e211-a42b-001f29e3eb44",
+        "neighborhoodnewsonline.net/premier-heart-vascular-center-choose-a-cardiologist-with-heart-to-care-for-yours/"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Heart, Vascular and Vein of Tampa Bay",
+      "type": "Cardiology practice with in-office vein clinic",
+      "specialties": "Vein ablation, varicose vein treatment, sclerotherapy; general and interventional cardiology",
+      "address": "621 W Lumsden Rd, Brandon, FL 33511 (alt. 625 W Lumsden Rd); also Riverview and Sun City Center offices",
+      "phone": "(813) 755-4500 (NPI); alt. (813) 755-3500 (practice announcement)",
+      "website": "ourheartdr.com",
+      "contact": "Dr. Hoshedar P. Tamboli, MD – President (NPI authorized official), Cardiologist",
+      "email": "Not public – use website contact form / call office",
+      "notes": "Independent cardiology practice in East Hillsborough with three offices. Vein volume confirmed, PAD lab not confirmed.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1518580307)",
+        "newswire.com/news/dr-hoshedar-p-tamboli-joins-heart-vascular-and-vein-of-tampa-bay-21204681",
+        "baycare.org/doctors/hoshedar-tamboli-1629030127"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Heart & Rhythm Institute of Trinity (Trinity Ambulatory Surgical Center)",
+      "type": "Cardiology-owned cardiac ASC (1 OR) – STATUS UNCERTAIN",
+      "specialties": "Cardiac catheterization, devices/EP",
+      "address": "11308 State Road 54, Trinity (New Port Richey), FL 34655",
+      "phone": "(727) 692-8882 (AHCA); NPI lists (727) 247-8754",
+      "website": "trinitycardiac.com",
+      "contact": "Sharon Capell – Administrator (AHCA); Dr. Luis Annoni-Suau – President (NPI). Owners (AHCA, 10% each): Drs. Carlos Bayron, Christos Pitarys, Equbal Kalani, Kenneth Yamamura, Luis Annoni-Suau, Najam Javeed, Raul Jimenez, Rias Ali, Robert Ledbetter, Sudhir Agarwal (Florida Cardiology Associates)",
+      "email": "Not public – use website contact form / call office",
+      "notes": "STATUS UNCERTAIN: AHCA licence shows LICENSED, but the AHCA ASC volume table reports no recent cases. Owned by about 10 local cardiologists, so one call could reach several Pasco cardiology practices.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=364153 (AHCA ASC lic 1386, LICENSED, AAAHC Health Care)",
+        "npiregistry.cms.hhs.gov (NPI 1598144909)",
+        "npiregistry.cms.hhs.gov (NPI 1104026467) – Florida Cardiology Associates",
+        "quality.healthfinder.fl.gov/Facility-Provider/ASC (volume table)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Tampa Cardiovascular Associates, P.A.",
+      "type": "Cardiology group with IAC-accredited vein center – address to verify",
+      "specialties": "Vein care (IAC Vein Center accreditation since 2014), cardiology",
+      "address": "3010 E 138th Ave, Suite 12, Tampa, FL 33613 (WebMD; verify – another listing uses 5115 N Armenia Ave)",
+      "phone": "Not confirmed – call to verify",
+      "website": "Not confirmed",
+      "contact": "Practice administrator (not public)",
+      "email": "Not public – call office",
+      "notes": "Lead came from the IAC continuous-accreditation list. No matching NPI organisation found under this exact name. Verify address, phone and independence before outreach.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "intersocietal.org/vein-center-recognition/",
+        "doctor.webmd.com/practice/tampa-cardiovascular-associates-d78fe6c7-4703-e211-a42b-001f29e3eb44",
+        "optum.com/en/care/facilities/fl/tampa-cardiovascular-associate-12025_18879.html"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "Legacy Surgery Center",
+      "type": "Multi-specialty ASC with endovascular/cardiovascular focus (3 ORs)",
+      "specialties": "Endovascular and vascular procedures (Dr. Peter Mikhail), orthopedics, spine",
+      "address": "6918 Gunn Hwy, Tampa, FL 33625-3802",
+      "phone": "(813) 852-2500 (AHCA)",
+      "website": "www.legacysurgerycenterfl.com",
+      "contact": "Lyanne Negron Caraballo – Administrator (AHCA); Richard Rambo – COO (NPI). Physician owners include Drs. Farhan Siddiqi, Johannes Wijnmaalen, John Soliman, Phillip Clifford, Peter Mikhail",
+      "email": "Not public – use website contact form / call office",
+      "notes": "Compass Surgical Partners set it up with physicians (bought the former Elite Surgery Center); stated goal is to become a regional endovascular/cardiovascular center. AHCA lists FastMD ASC LLC at 51%. Best tier-B device fit in the area.",
+      "chain": "Compass Surgical Partners (development/management partner)",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=341374 (AHCA ASC lic 1369, LICENSED, no accreditation listed)",
+        "npiregistry.cms.hhs.gov (NPI 1699256404)",
+        "beckersasc.com/new-asc-development/compass-surgical-partners-physicians-establish-cardiovascular-focused-asc-5-insights/"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "West Bay Surgery Center",
+      "type": "Multi-specialty ASC (4 ORs)",
+      "specialties": "",
+      "address": "1401 West Bay Dr, Largo, FL 33770",
+      "phone": "(727) 585-9500 (AHCA)",
+      "website": "www.westbaysurgerycenter.com",
+      "contact": "Margaret A. Geibler – Administrator (AHCA); Dr. Jatin Bidani – Board member, 43% owner (AHCA)",
+      "email": "Not public – use website contact form / call office",
+      "notes": "AHCA owners: TB Vascular ASC LLC 46%, Jatin Bidani 43%, plus individuals. The 'TB Vascular' owner suggests vascular cases – verify specialty mix.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5292 (AHCA ASC lic 781, LICENSED, AAAHC Health Care)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "Ambulatory Surgery Center (Tampa – Fletcher Ave)",
+      "type": "Multi-specialty ASC (7 ORs, AAAHC)",
+      "specialties": "",
+      "address": "4500 E Fletcher Ave, Tampa, FL 33613",
+      "phone": "(813) 743-9072 (AHCA)",
+      "website": "www.tampaambulatory.com",
+      "contact": "Tracey Doyle – Administrator (AHCA); Dr. Stuart J. Kaufman – 49% owner (AHCA)",
+      "email": "Not public – use website contact form / call office",
+      "notes": "AHCA owners: Tampa Surgi-Centre, Inc. 51%, Stuart J. Kaufman 49%. Large independent center, about 5,200 cases a year in AHCA data.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5543 (AHCA ASC lic 993, LICENSED, AAAHC Health Care)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "Bay Area Endoscopy and Surgery Center",
+      "type": "GI / endoscopy & surgery ASC (3 ORs)",
+      "specialties": "",
+      "address": "5771 49th St N, Saint Petersburg, FL 33709",
+      "phone": "(727) 528-2261 (AHCA)",
+      "website": "fldigestivespecialists.com",
+      "contact": "Iveliss Viera – Administrator (AHCA); owners Drs. Jayaprakash Kamath, Micaella Kantor, Nimal Patel (33% each)",
+      "email": "Not public – use website contact form / call office",
+      "notes": "Florida Digestive Specialists physicians own it outright.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5499 (AHCA ASC lic 850, LICENSED, AAAHC Health Care)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "North Pinellas Surgery Center",
+      "type": "GI / endoscopy ASC",
+      "specialties": "",
+      "address": "2323 Curlew Rd, Bldg 5, Dunedin, FL 34698",
+      "phone": "(727) 771-8333 (AHCA)",
+      "website": "npscfl.com",
+      "contact": "Linda Nelson – Administrator (AHCA); 11 physician owners at 8% each (incl. Drs. Anoop Goyal, Sanjiv Amin, Vikesh Khanijow)",
+      "email": "Not public – use website contact form / call office",
+      "notes": "About 8,100 cases a year in AHCA data; owned outright by 11 physicians.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5461 (AHCA ASC lic 1138, LICENSED, AAAHC Health Care)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "Clearwater Endoscopy Center",
+      "type": "GI / endoscopy ASC (2 ORs, Joint Commission)",
+      "specialties": "",
+      "address": "401 Corbett St, Ste 220, Clearwater, FL 33756",
+      "phone": "(727) 443-0100 (AHCA)",
+      "website": "clearwaterendoscopy.com",
+      "contact": "Louise M. McCarthy – Administrator (AHCA); owners Dr. Jody S. Berner 44%, Anmarie E. Moore 27%, Sarah Manitsas 27%",
+      "email": "Not public – use website contact form / call office",
+      "notes": "Physician-owned.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5475 (AHCA ASC lic 925, LICENSED, Joint Commission)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "South Tampa Surgery Center",
+      "type": "Multi-specialty ASC (4 ORs, Joint Commission)",
+      "specialties": "",
+      "address": "3600 W Kennedy Blvd, Tampa, FL 33609",
+      "phone": "(813) 873-8700 (AHCA)",
+      "website": "stscsurgery.com",
+      "contact": "Dr. Stanley R. Dennison – Administrator and 100% owner (AHCA)",
+      "email": "Not public – use website contact form / call office",
+      "notes": "Dr. Dennison also owns Advanced Vein Care, Inc. (NPI 1982141222, 1921 W Dr MLK Jr Blvd, Tampa; (813) 876-7600), a vein practice, so pitch both together.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=141995 (AHCA ASC lic 1180, LICENSED, Joint Commission)",
+        "npiregistry.cms.hhs.gov (NPI 1982141222) – Advanced Vein Care, Inc."
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "Suncoast Specialty Surgery Center",
+      "type": "Multi-specialty ASC (2 ORs)",
+      "specialties": "",
+      "address": "4519 US Hwy 19, New Port Richey, FL 34652",
+      "phone": "(727) 835-7260 (AHCA)",
+      "website": "suncoastspecialtysurgerycenter.com",
+      "contact": "Pamela Rowan – Administrator (AHCA); Carey Thomas Rowan – 70% owner",
+      "email": "Not public – use website contact form / call office",
+      "notes": "Carey Rowan also manages Rowan Vascular LLC (NPI 1104745967, 5305 Grand Blvd, New Port Richey) – possible vascular link, verify.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5639 (AHCA ASC lic 1014, LICENSED, AAAHC Health Care)",
+        "npiregistry.cms.hhs.gov (NPI 1104745967) – Rowan Vascular LLC"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "Seven Springs Surgery Center",
+      "type": "Multi-specialty ASC (2 ORs, Joint Commission)",
+      "specialties": "",
+      "address": "2024 Seven Springs Blvd, New Port Richey, FL 34655",
+      "phone": "(727) 376-7000 (AHCA)",
+      "website": "www.sevenspringssurgery.com",
+      "contact": "Larry Perich – Administrator, 50% owner; Barbara Perich – 50% owner (AHCA)",
+      "email": "Not public – use website contact form / call office",
+      "notes": "Family-owned since 1991. Larry Perich also holds 8% of Tampa Bay Surgery Center.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5327 (AHCA ASC lic 865, LICENSED, Joint Commission)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "Orthopaedic Medical Group Surgery Center",
+      "type": "Orthopedic ASC (4 ORs)",
+      "specialties": "",
+      "address": "13837 Circa Crossing Dr, Lithia, FL 33547",
+      "phone": "(813) 535-6626 (AHCA)",
+      "website": "www.omgsurgerycenter.com",
+      "contact": "Scott Goldsmith – Administrator (AHCA); ten physician/holding-company owners at 5–10% each",
+      "email": "Not public – use website contact form / call office",
+      "notes": "Physician-owned (Orthopaedic Medical Group of Tampa Bay). Ortho categories (implants, packs).",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=462405 (AHCA ASC lic 1483, LICENSED, AAAHC Health Care)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "St. Luke's Surgical Center (Tarpon Springs + Wesley Chapel)",
+      "type": "Ophthalmic ASC (6 ORs) – 2 sites",
+      "specialties": "",
+      "address": "43309 US Hwy 19 N, Tarpon Springs, FL 34689; second site St. Luke's Surgical at Wesley Chapel, 25232 SR 54, Wesley Chapel, FL 33559",
+      "phone": "(727) 943-3340 Tarpon Springs; (727) 943-3321 Wesley Chapel (AHCA)",
+      "website": "www.stlukeseye.com",
+      "contact": "Mark Lindberg – Administrator (AHCA, both sites); owner Dr. James Pitzer Gills (100%)",
+      "email": "Not public – use website contact form / call office",
+      "notes": "Highest-volume independent ASC in the area (about 13,000 cases a year at Tarpon Springs). St. Luke's Cataract & Laser Institute. Ophthalmic categories only.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5610 (AHCA ASC lic 852, LICENSED, AAAHC Health Care)",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=484768 (AHCA ASC lic 1513, LICENSED, AAAHC Health Care)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "Westchase Surgery Center",
+      "type": "Multi-specialty ASC (4 ORs)",
+      "specialties": "",
+      "address": "10901 Sheldon Rd, Tampa, FL 33626",
+      "phone": "(813) 343-3101 (AHCA)",
+      "website": "www.westchasesc.com",
+      "contact": "Sabrina Perry – Administrator (AHCA); physician owners include Dr. Scott Gargasz (21%), Drs. Aaron Smith, Frederick Moore, Guillermo Castellvi, Alfredo Fernandez",
+      "email": "Not public – use website contact form / call office",
+      "notes": "AHCA: Surgical Center Development 5 LLC holds 37%; physicians hold the majority. Partner-model centre, so tier B.",
+      "chain": "SurgCenter Development (development partner)",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=250489 (AHCA ASC lic 1323, LICENSED, AAAHC Health Care)"
+      ]
+    },
+    {
+      "tier": "B",
+      "facility": "Tampa Bay Surgery Center (and sister Center for Advanced Surgical Specialists)",
+      "type": "Multi-specialty ASC (3 ORs, Joint Commission) – licence IN REVIEW",
+      "specialties": "",
+      "address": "11811 N Dale Mabry Hwy, Tampa, FL 33618; sister ASC Center for Advanced Surgical Specialists, 11911 N Dale Mabry Hwy, Tampa, FL 33618 (5 ORs)",
+      "phone": "(813) 961-8500 (AHCA); sister centre (813) 265-5300",
+      "website": "www.tampabaysurgerycenter.com",
+      "contact": "Dr. Jay L. Rosen – Administrator (AHCA, both centres); owners incl. Frederick J. McClimans 16%, Jay L. Rosen 9%, Larry Perich 8%, Michael J. Buscemi 5%",
+      "email": "Not public – use website contact form / call office",
+      "notes": "AHCA licence status 'IN REVIEW'; the AHCA volume table reports no recent cases under this licence, so cases may now run through the sister centre. The sister centre lists Genesis Healthcare US LLC at 100% – verify ownership.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5339 (AHCA ASC lic 907, IN REVIEW, Joint Commission)",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=397070 (AHCA ASC lic 1419, LICENSED, Joint Commission)"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "United Vein & Vascular Centers (UVVC) – Tampa Bay sites",
+      "type": "PE-backed vein/vascular OBL chain (HQ Tampa)",
+      "specialties": "Vein, PAD (OBL), wound care",
+      "address": "HQ/Carrollwood clinic: 3657 Madaca Ln, Tampa, FL 33618 (corporate also listed at 3810/3820 Northdale Blvd); St. Petersburg 5858 Central Ave Ste 1010; New Port Richey 4619 Little Rd; Brandon 517 Eichenfeld Dr; Clearwater 18167 US Hwy 19 N; Sun City Center; South Tampa (opened Aug 2026)",
+      "phone": "(800) 991-6117 (central line on all NPI records)",
+      "website": "unitedveincenters.com",
+      "contact": "Corporate procurement. NPI officials: Kevin McGovern – CFO; Ali Wazni – Chief Administration/Medical Officer",
+      "email": "Not public – use website contact form / call office",
+      "notes": "New chain, not yet in chains.md. Owned by Amulet Capital Partners since Nov 2022. About 8–9 Tampa Bay clinics and 17 in Florida, plus AZ, CO, GA, IL, NJ, NY, TX (UVC Medical entities). Worth one corporate pitch.",
+      "chain": "United Vein & Vascular Centers (Amulet Capital Partners)",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1114353026) – Wazni PLLC",
+        "npiregistry.cms.hhs.gov (UVC Medical entities in AZ/CO/GA/IL/NJ/NY/TX, phone 800-991-6117)",
+        "businesswire.com/news/home/20221129005462/en/Amulet-Capital-Partners-Acquires-United-Vein-Vascular-Centers",
+        "tbbwmag.com/?p=92742",
+        "webull.com/news/15814961464029184 (Brandon opening)"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "USA Vein Clinics – Tampa Bay sites (USA Clinics Group)",
+      "type": "National OBL chain – vein (IAC vascular testing)",
+      "specialties": "Vein ablation, sclerotherapy",
+      "address": "Tampa: 4726 N Habana Ave, Suite 204, Tampa, FL 33614; Pinellas Park: 4900 95th Ave N, Pinellas Park, FL 33782",
+      "phone": "(813) 773-0988 (NPI + site)",
+      "website": "usaveinclinics.com",
+      "contact": "Corporate supply chain (USA Clinics Group); NPI owner Dr. Yan Katsnelson",
+      "email": "Not public – use website contact form / call office",
+      "notes": "Chain already logged. No USA Vascular Centers (PAD) or USA Fibroid Centers site found in Tampa Bay.",
+      "chain": "USA Clinics Group",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1356017727)",
+        "npiregistry.cms.hhs.gov (NPI 1437825866)",
+        "usaveinclinics.com/company/locations/florida/tampa",
+        "tampa.gov/node/146951"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "Habana Ambulatory Surgery Center",
+      "type": "ASC (2 ORs) – STATUS UNCERTAIN",
+      "specialties": "",
+      "address": "4726 N Habana Ave, Tampa, FL 33614-7144",
+      "phone": "(786) 873-8132 (AHCA)",
+      "website": "habanaasc.com",
+      "contact": "Rafael Comas – Administrator (AHCA); Aaron Michael Friedeberg – officer",
+      "email": "Not public – use website contact form / call office",
+      "notes": "AHCA: 100% Prime Surgery Center Corporation, with a Miami (786) phone. Same building as USA Vein Clinics Tampa (4726 N Habana), so it may be tied to USA Clinics Group – unconfirmed. Licensed, but the AHCA volume table shows no recent cases.",
+      "chain": "Prime Surgery Center Corporation (possible USA Clinics Group link – verify)",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=377337 (AHCA ASC lic 1390, LICENSED, AAAHC Health Care)"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "FKP Tampa Ambulatory Surgery Center",
+      "type": "Vascular / dialysis-access ASC (6 ORs, Joint Commission)",
+      "specialties": "",
+      "address": "514 Eichenfeld Dr, Brandon, FL 33511",
+      "phone": "(602) 638-3180 (AHCA); (813) 358-1568 (NPI)",
+      "website": "www.fkpasc.com",
+      "contact": "Arcandrice Brown – Administrator (AHCA); Lauren Ellenburg – Chief of Provider Group Operations (NPI); board: Drs. Rajiv Poduval, Tarek Elsawy, Nicholas Carlucci",
+      "email": "Not public – use website contact form / call office",
+      "notes": "JV of Panoramic Health and Florida Kidney Physicians (FKP Vascular Solutions 49%); Global Vascular Solutions LLC holds 51%. Opened 2024; vascular access work, so strong device fit. The AHCA volume table has no data yet. Corporate pitch via Panoramic Health.",
+      "chain": "Panoramic Health / Florida Kidney Physicians",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=173158 (AHCA ASC lic 1531, LICENSED, Joint Commission)",
+        "npiregistry.cms.hhs.gov (NPI 1205600806)",
+        "prnewswire.com/news-releases/panoramic-health-launches-state-of-the-art-ambulatory-surgery-center-in-tampa-florida-302141799.html"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "USPI-owned ASCs – Tampa Bay (incl. Surgery Partners/NSCH stakes)",
+      "type": "National ASC operator – multi-specialty, ortho, spine, pediatric",
+      "specialties": "Multi-specialty, orthopedics/spine, pediatric ENT",
+      "address": "Advanced Surgery Center of Tampa, 1881 W Kennedy Blvd; Safety Harbor Surgery Center, 3280 N McMullen Booth Rd, Clearwater; Longleaf Surgery Center, 3010 Starkey Blvd, New Port Richey; Pediatric Surgery Centers (Tampa 10080 Balaye Run Dr; Odessa 14111 SR 54); Comprehensive Outpatient Joint & Spine Institute, Odessa; West Florida Surgical Suites, 1715 N West Shore Blvd; Center for Special Surgery, St. Pete; Florida Orthopaedic Institute SCs (Temple Terrace, Citrus Park, Cypress); SurgCenter Pinellas, Largo; Tampa Bay Joint & Spine, Clearwater; St. Petersburg Endoscopy Center; Tampa Bay Regional Surgery Center, Largo; Select Physicians SC, Tampa",
+      "phone": "Corporate – e.g. Advanced Surgery Center of Tampa (813) 693-5000 (AHCA)",
+      "website": "uspi.com",
+      "contact": "Corporate supply chain (USPI). Collin LeMaistre is a board member/officer on most of these AHCA records",
+      "email": "Not public – corporate",
+      "notes": "AHCA lists USPI Holding / USP Domestic Holdings at 100% for most of these, with National Surgery Center Holdings (Surgery Partners, per chains.md) or OSM/USP Florida Holdings as intermediate owners. Chain already logged. 15+ centres here make this the biggest corporate ASC footprint in the area.",
+      "chain": "USPI (United Surgical Partners International)",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=354458 (AHCA ASC lic 1374, LICENSED, Joint Commission)",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=289802 (AHCA ASC lic 1342, LICENSED, AAAHC Health Care)",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=347345 (AHCA ASC lic 1365, LICENSED, Joint Commission)",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=475017 (AHCA ASC lic 1498, LICENSED, Joint Commission)",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=337978 (AHCA ASC lic 1359, LICENSED, Joint Commission)",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=295911 (AHCA ASC lic 1340, LICENSED, AAAHC Health Care)",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=197817 (AHCA ASC lic 1247, LICENSED, AAAHC Health Care)",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=149604 (AHCA ASC lic 1184, LICENSED, AAAHC Health Care)",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=362284 (AHCA ASC lic 1383, LICENSED, AAAHC Health Care)"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "Physician Partners of America ASCs – Tampa Bay",
+      "type": "Corporate ASC group (pain/spine, multi-specialty)",
+      "specialties": "Pain management, spine, multi-specialty",
+      "address": "Armenia Ambulatory Surgical Center, 4703 N Armenia Ave, Tampa, FL 33603; Sun City Center ASC, 916 Cypress Village Blvd, Ruskin, FL 33573; West Park Surgery Center, 6640 78th Ave N, Pinellas Park, FL 33781 (licence IN REVIEW)",
+      "phone": "Armenia (813) 514-0230; Sun City (813) 426-8263; West Park (727) 350-0459 (AHCA)",
+      "website": "physicianpartnersofamerica.com",
+      "contact": "Corporate (PPOA, Tampa HQ). Administrators: Gloria Gardner, Anna Brunelle, Cindy Levarn (AHCA)",
+      "email": "Not public – corporate",
+      "notes": "New chain for chains.md. AHCA: PPOA ASC Holdings owns 88–100%. Tampa-headquartered.",
+      "chain": "Physician Partners of America",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=425440 (AHCA ASC lic 1449, LICENSED, AAAHC Health Care)",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=420747 (AHCA ASC lic 1447, LICENSED, AAAHC Health Care)",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=179470 (AHCA ASC lic 1226, IN REVIEW, AAAHC Health Care)"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "Solara Surgical Partners / HealthNet ASCs – Pasco & North Tampa",
+      "type": "Corporate ASC group",
+      "specialties": "Multi-specialty",
+      "address": "New Tampa Surgery Center, 2407 Cypress Ridge Blvd, Wesley Chapel, FL 33544; Wiregrass Ranch Ambulatory Surgery Center, 14547 Bruce B Downs Blvd, Tampa, FL 33613; Wiregrass Ranch Special Procedures Center, 38135 Market Square #115, Zephyrhills, FL 33542",
+      "phone": "New Tampa (813) 991-7575; Wiregrass ASC (813) 978-1494; Wiregrass SPC (813) 780-8266 (AHCA)",
+      "website": "newtampasurgerycenter.com; wiregrassranchsurgerycenter.com",
+      "contact": "Corporate (Solara Surgical Partners). Administrators: Elizabeth A. Hoy; Amber Marshall (both Wiregrass sites)",
+      "email": "Not public – corporate",
+      "notes": "New chain for chains.md. AHCA: Solara 100% via HealthNet Services 51%. Wiregrass centres were tied to Florida Medical Clinic (now Orlando Health) – verify.",
+      "chain": "Solara Surgical Partners",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=191969 (AHCA ASC lic 1264, LICENSED, AAAHC Health Care)",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=155162 (AHCA ASC lic 1189, LICENSED, AAAHC Health Care)",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5534 (AHCA ASC lic 746, LICENSED, AAAHC Health Care)"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "SCA Health (Optum) ASCs – Tampa Bay",
+      "type": "National ASC operator",
+      "specialties": "Multi-specialty, GI",
+      "address": "Smart Care Surgical Center, 1325 Belcher Rd Ste B, Palm Harbor, FL 34683; Tampa Bay Surgery Center Midtown, 2727 Dr MLK Jr Blvd Ste 150, Tampa, FL 33607; West Coast Endoscopy Center, 616 E St, Clearwater, FL 33756",
+      "phone": "Smart Care (727) 855-4500; Midtown (813) 961-8500; West Coast Endoscopy (727) 447-0888 (AHCA)",
+      "website": "smartcareph.com; westcoastendoscopy.com",
+      "contact": "Corporate supply chain (SCA Health). Administrators: Stephany Smith; Mary Pat Gilligan; Kimberly Jiran",
+      "email": "Not public – corporate",
+      "notes": "New chain for chains.md. AHCA lists SCAI Holdings LLC at 100% for all three. SCA Health (Surgical Care Affiliates) is part of Optum.",
+      "chain": "SCA Health (Optum)",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=446934 (AHCA ASC lic 1485, LICENSED, AAAHC Health Care)",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=172477 (AHCA ASC lic 1211, LICENSED, Joint Commission)",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5472 (AHCA ASC lic 1145, LICENSED, AAAHC Health Care)"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "Tampa Bay Endoscopy Center (AmSurg)",
+      "type": "GI / endoscopy ASC",
+      "specialties": "",
+      "address": "4809 N Armenia Ave, Ste 100, Tampa, FL 33603",
+      "phone": "(615) 240-3820 (AHCA)",
+      "website": "www.tampaendocenter.com",
+      "contact": "Letitia Ann Elliott – Administrator (AHCA); physician partner Endoscopy Associates of Tampa Bay LLC (49%)",
+      "email": "Not public – use website contact form / call office",
+      "notes": "AHCA: AmSurg Holdings 51%. Chain already logged. About 11,400 cases a year in AHCA data.",
+      "chain": "AmSurg",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=165600 (AHCA ASC lic 1219, LICENSED, AAAHC Health Care)"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "EyeCare Partners ASCs – Pinellas (The Eye Institute / eyespecialist.com)",
+      "type": "PE-backed ophthalmology platform – ophthalmic ASCs",
+      "specialties": "Cataract, ophthalmic surgery",
+      "address": "Largo Ambulatory Surgery Center, 148 13th St SW, Largo, FL 33770; St. Petersburg Eye Surgery Center, 6133 Central Ave, St. Petersburg, FL 33710",
+      "phone": "Largo (727) 371-8416; St. Pete (727) 214-5724 (AHCA)",
+      "website": "eyespecialist.com",
+      "contact": "Corporate (EyeCare Partners). Administrators: Tina McCoy-Edmonds; Dr. Robert J. Weinstock (AHCA)",
+      "email": "Not public – corporate",
+      "notes": "New chain for chains.md. AHCA: EyeCare Partners / ECP ASC Holding 100%. Also seen: Eye Health America owns Tampa Bay Eye Surgery Center (St. Pete), and Medivision holds 50% of Tampa Eye & Specialty Surgery Center.",
+      "chain": "EyeCare Partners",
+      "status": "Not contacted",
+      "sources": [
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5470 (AHCA ASC lic 1162, LICENSED, AAAHC Health Care)",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=388965 (AHCA ASC lic 1491, LICENSED, AAAHC Health Care)",
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=147342 (AHCA ASC lic 1171, LICENSED, AAAHC Health Care)"
+      ]
+    }
+  ]
+}
