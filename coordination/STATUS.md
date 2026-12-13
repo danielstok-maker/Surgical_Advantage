@@ -1,6 +1,6 @@
 # Status board
 
-Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync-main`. Last updated: 2026-12-11.
+Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync-main`. Last updated: 2026-12-13.
 
 | State | Areas done / total | Prospects | In progress | Not started |
 |---|---|---|---|---|
@@ -65,5 +65,5 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 ## Open work (slow mode: one at a time, started by the main chat, in this order)
 
 1. **CRM step 5, dashboard** (CRM chat, `claude/crm`): step 4 (pipeline board) is built; waiting for the user's feedback.
-2. ~~State checks~~: done 2026-12-11 (FL, NY, NJ, CT). Leftover "verify" items are in each STATE.md; Dr. Qamar (FL) pitch-or-skip waits for the user.
+2. ~~State checks~~: done 2026-12-11 (FL, NY, NJ, CT). Leftover "verify" items are in each STATE.md; Dr. Qamar (FL) kept (user, 2026-12-13).
 3. ~~CRM clean-up list~~: reviewed 2026-12-11; no further research pass for now (see decisions.md). Remaining "verify" items are checked when a rep works the account.

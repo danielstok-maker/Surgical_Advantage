@@ -2,6 +2,10 @@
 
 Kept by the **main chat**. Newest first.
 
+## 2026-12-13
+
+- **Dr. Qamar (FL Gainesville/Ocala) stays on the list.** User decision. His 3-year exclusion from the 2016 DOJ settlement ended around 2019 and he billed Medicare in 2024. Check the live OIG/SAM exclusion lists before any agreement is signed.
+
 ## 2026-12-11
 
 - **CRM clean-up list reviewed (dashboard/review/cleanup-list.md on claude/crm).** Most items are expected, not errors: 10 of 34 duplicate groups are one chain's shared phone or building, and most of the other 23 are separate tenants in one medical building; most of the 26 chain-tier conflicts are documented minority/JV or management partners (kept A/B by the tier rules). Main added the missing single-area parents to chains.md. No further research pass for now: the remaining items are "call before pitching" checks, done when a rep works the account. `facility_id` in prospects.json deferred: the CRM's id_map.json already ties its SI-IDs to rows. Note for the CRM: two Syracuse rows renamed on the NY flags pass (SOS One-Day, Syracuse Endoscopy) show as "no longer listed" with new IDs; match renames by address/phone so IDs survive.
