@@ -4,7 +4,7 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-13
 
-- **CRM priorities renamed Tier 1 / Tier 2 / Tier 3 (were P1 / P2 / P3).** User: keep how they work (suggested from research tier A → Tier 1, B → Tier 2, C → Tier 3; chain corporate accounts Tier 2 with 5+ sites, else Tier 3; reps can change them). The research tier stays A/B/C; the CRM labels the two distinctly.
+- **CRM priorities stay P1 / P2 / P3.** User briefly asked to rename them Tier 1-3, then undid it. They keep working as built: suggested from research tier A → P1, B → P2, C → P3; chain corporate accounts P2 with 5+ sites, else P3; reps can change them. How priorities are set may be revisited later.
 - **Dr. Qamar (FL Gainesville/Ocala) stays on the list.** User decision. His 3-year exclusion from the 2016 DOJ settlement ended around 2019 and he billed Medicare in 2024. Check the live OIG/SAM exclusion lists before any agreement is signed.
 
 ## 2026-12-11
