@@ -77,10 +77,12 @@ SA.DEFAULT_ROLES = {
     run_import: false, resolve_quality: false, export: true, view_reports: false, manage_users: false,
   },
 };
+/* The team. Owner choices are exactly these three, plus unselected (the default for every account).
+   IDs are permanent (U-003 was a demo user and is retired, never reused). First names only; no sign-in yet. */
 SA.DEFAULT_USERS = [
-  { id: "U-001", name: "Daniel Stok", initials: "DS", role: "Admin", active: true, overrides: {} },
-  { id: "U-002", name: "Yaakov", initials: "YA", role: "Admin", active: true, overrides: {} },
-  { id: "U-003", name: "Demo Rep", initials: "DR", role: "Rep", active: true, overrides: {} },
+  { id: "U-002", name: "Yaakov", initials: "Y", role: "Admin", active: true, order: 1, overrides: {} },
+  { id: "U-001", name: "Daniel", initials: "D", role: "Admin", active: true, order: 2, overrides: {} },
+  { id: "U-004", name: "Avi", initials: "A", role: "Rep", active: true, order: 3, overrides: {} },
 ];
 
 SA.ISSUE_KINDS = {

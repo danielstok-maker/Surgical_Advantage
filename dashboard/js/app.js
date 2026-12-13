@@ -162,7 +162,7 @@ function Accounts() {
       <${Sel} k="sort" label="Sort" opts=${[["tier", "Tier, priority"], ["name", "Name"], ["area", "State, area"], ["stage", "Furthest stage"], ["days", "Days in stage"], ["next", "Next step date"], ["activity", "Latest activity"], ["issues", "Most flags"]]} all="Tier, priority" />
     </div>`}
     ${sel.size > 0 && html`<div class="bulk"><b>${sel.size} selected</b>
-      ${S.can("assign_owner") && html`<select id="bulk-owner" onChange=${(e) => e.target.value && bulk({ owner_id: e.target.value === "-" ? "" : e.target.value })}><option value="">Assign owner…</option><option value="-">Nobody</option>${users.map((u) => html`<option value=${u.id}>${u.name}</option>`)}</select>`}
+      ${S.can("assign_owner") && html`<select id="bulk-owner" onChange=${(e) => e.target.value && bulk({ owner_id: e.target.value === "-" ? "" : e.target.value })}><option value="">Assign owner…</option><option value="-">Unselected</option>${users.map((u) => html`<option value=${u.id}>${u.name}</option>`)}</select>`}
       <select id="bulk-pri" onChange=${(e) => e.target.value && bulk({ priority: e.target.value })}><option value="">Set priority…</option>${SA.PRIORITIES.map((p) => html`<option>${p}</option>`)}</select>
       <button class="link" onClick=${() => setSel(new Set())}>Clear selection</button></div>`}
     <div class="scroll table-wrap">
@@ -327,7 +327,7 @@ function AccountPage({ id }) {
         ${a.mentions.length > 0 && html`<p class="small note">The research also mentions ${a.mentions.join(", ")}: check whether they have sites there (it may only be an owner's or mailing address).</p>`}
       </div>
       <div class="keys">
-        <label class="fl"><span>Owner</span><select id="owner" disabled=${!S.can("assign_owner") || !editable} onChange=${(e) => set({ owner_id: e.target.value })}><option value="" selected=${!a.owner_id}>Nobody</option>${users.map((u) => html`<option value=${u.id} selected=${u.id === a.owner_id}>${u.name}</option>`)}</select></label>
+        <label class="fl"><span>Owner</span><select id="owner" disabled=${!S.can("assign_owner") || !editable} onChange=${(e) => set({ owner_id: e.target.value })}><option value="" selected=${!a.owner_id}>Unselected</option>${users.map((u) => html`<option value=${u.id} selected=${u.id === a.owner_id}>${u.name}</option>`)}</select></label>
         <label class="fl"><span>Priority${a.priority_is_suggested ? " (suggested)" : ""}</span><select id="priority" disabled=${!editable} onChange=${(e) => set({ priority: e.target.value })}>${SA.PRIORITIES.map((p) => html`<option value=${p} selected=${p === a.priority}>${p}</option>`)}</select></label>
         ${a.kind !== "corporate" && html`<label class="fl check"><span>New ASC build</span><input id="newbuild" type="checkbox" disabled=${!editable} checked=${a.new_build} onChange=${(e) => set({ new_build: e.target.checked })} /></label>`}
       </div>

@@ -4,7 +4,7 @@ The sales CRM: the first section of the app that will later also hold the catalo
 
 ## Open it
 - `dashboard/index.html` in a browser (Chrome/Edge/Firefox), or serve the folder: `cd dashboard && python3 -m http.server` → http://localhost:8000
-- No build step, no server, no logins yet. "Viewing as" (top right) switches between demo users to test roles.
+- No build step, no server, no logins yet. "Viewing as" (top right) switches between the team (Yaakov, Daniel, Avi) to test roles. Owner choices are exactly those three, or unselected (the default).
 - Where rep edits (stage, owner, notes, activity…) are saved:
   - **On the claude.ai link:** in the page's shared store, one document per record, live for the whole team. Moving to AWS or Google later means reading those same records.
   - **Opened from the repo:** in this browser only (Data & import → Export / Restore to move them).

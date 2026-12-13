@@ -26,7 +26,7 @@
   let D = blank();
 
   /* Defaults are derived, never written on load: the first real edit stores them. */
-  const users = () => { const u = Object.values(D.users); return u.length ? u.sort((a, b) => a.id.localeCompare(b.id)) : clone(SA.DEFAULT_USERS); };
+  const users = () => { const u = Object.values(D.users); return u.length ? u.sort((a, b) => (a.order || 99) - (b.order || 99) || a.id.localeCompare(b.id)) : clone(SA.DEFAULT_USERS); };
   const roles = () => (Object.keys(D.roles).length ? Object.fromEntries(Object.values(D.roles).map((r) => [r.name, r.perms])) : clone(SA.DEFAULT_ROLES));
   const settings = () => Object.assign({ stall: Object.fromEntries(SA.STAGES.map((s) => [s.key, s.stall])) }, (D.meta.settings || {}));
   const researchSeen = () => D.meta.research_seen || null;
