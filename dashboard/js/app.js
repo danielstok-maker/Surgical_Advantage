@@ -65,17 +65,50 @@ function Later({ view }) {
   return html`<section class="later"><h1>${view ? view[0].toUpperCase() + view.slice(1) : "Not found"}</h1><p>Coming in ${what || "a later step."}</p><p><a href="#accounts">Back to accounts</a></p></section>`;
 }
 
+/* ---------------------------------------------------------------- multi-select filters (empty = all) */
+const MULTI = ["state", "area", "tier", "category", "chain", "stage", "owner", "priority"];
+const asArr = (v) => (Array.isArray(v) ? v : v ? [v] : []);
+function migrate(f, keys) { keys.forEach((k) => (f[k] = asArr(f[k]))); return f; }   // older saved filters were single values
+const anyOf = (sel, v) => !sel.length || sel.includes(v);
+const ownerOk = (sel, a, meId) => !sel.length || sel.some((o) => (o === "@me" ? a.owner_id === meId : o === "@none" ? !a.owner_id : a.owner_id === o));
+function MultiSel({ id, label, opts, value, onChange, all = "All" }) {
+  const [open, setOpen] = useState(false);
+  const [q, setQ] = useState("");
+  const ref = window.htmPreact.useRef(null);
+  useEffect(() => {
+    if (!open) return;
+    const close = (e) => { if (ref.current && !ref.current.contains(e.target)) setOpen(false); };
+    const esc = (e) => { if (e.key === "Escape") setOpen(false); };
+    document.addEventListener("pointerdown", close); document.addEventListener("keydown", esc);
+    return () => { document.removeEventListener("pointerdown", close); document.removeEventListener("keydown", esc); };
+  }, [open]);
+  const list = opts.map((o) => (Array.isArray(o) ? o : [o, o]));
+  const lab = Object.fromEntries(list);
+  const sel = asArr(value);
+  const summary = !sel.length ? all : sel.length <= 2 ? sel.map((v) => lab[v] || v).join(", ") : sel.length + " selected";
+  const shown = q ? list.filter(([, l]) => l.toLowerCase().includes(q.toLowerCase())) : list;
+  const toggle = (v) => onChange(sel.includes(v) ? sel.filter((x) => x !== v) : sel.concat([v]));
+  return html`<div class="fl ms" ref=${ref}><span>${label}</span>
+    <button type="button" id=${id} class=${"ms-btn" + (sel.length ? " on" : "")} aria-haspopup="listbox" aria-expanded=${open} onClick=${() => setOpen(!open)}>${summary}<i aria-hidden="true">▾</i></button>
+    ${open && html`<div class="ms-pop" role="listbox" aria-multiselectable="true">
+      ${list.length > 12 && html`<input type="search" class="ms-q" placeholder="Find…" value=${q} onInput=${(e) => setQ(e.target.value)} />`}
+      <div class="ms-list">${shown.map(([v, l]) => html`<label class="ms-opt"><input type="checkbox" checked=${sel.includes(v)} onChange=${() => toggle(v)} /><span>${l}</span></label>`)}</div>
+      <div class="ms-foot"><button type="button" class="link" disabled=${!sel.length} onClick=${() => onChange([])}>Clear</button><button type="button" class="link" onClick=${() => setOpen(false)}>Done</button></div>
+    </div>`}
+  </div>`;
+}
+
 /* ---------------------------------------------------------------- accounts table */
 const FILTER_KEY = "sa_crm_filters";
-const blankFilters = { q: "", state: "", area: "", tier: "", category: "", chain: "", stage: "", owner: "", priority: "", flag: "", kind: "workable", sort: "tier" };
-function loadFilters() { try { return Object.assign({}, blankFilters, JSON.parse(localStorage.getItem(FILTER_KEY) || "{}")); } catch (e) { return Object.assign({}, blankFilters); } }
+const blankFilters = { q: "", state: [], area: [], tier: [], category: [], chain: [], stage: [], owner: [], priority: [], flag: "", kind: "workable", sort: "tier" };
+function loadFilters() { let f; try { f = JSON.parse(localStorage.getItem(FILTER_KEY) || "{}"); } catch (e) { f = {}; } return migrate(Object.assign({}, blankFilters, f), MULTI); }
 const VIEWS = [
   { name: "Workable accounts", f: { kind: "workable" } },
-  { name: "My accounts", f: { kind: "workable", owner: "@me" } },
-  { name: "Tier A", f: { kind: "workable", tier: "A" } },
+  { name: "My accounts", f: { kind: "workable", owner: ["@me"] } },
+  { name: "Tier A", f: { kind: "workable", tier: ["A"] } },
   { name: "Next step due", f: { kind: "workable", flag: "@due" } },
   { name: "Stalled", f: { kind: "workable", flag: "@stalled" } },
-  { name: "Unowned P1", f: { kind: "workable", priority: "P1", owner: "@none" } },
+  { name: "Unowned P1", f: { kind: "workable", priority: ["P1"], owner: ["@none"] } },
   { name: "Corporate pitches", f: { kind: "corporate" } },
   { name: "Everything", f: { kind: "" } },
 ];
@@ -89,7 +122,7 @@ function Accounts() {
   const upd = (patch) => { const n = Object.assign({}, f, patch); setF(n); setLimit(100); try { localStorage.setItem(FILTER_KEY, JSON.stringify(n)); } catch (e) {} };
   const R = S.R();
   const all = useMemo(() => R.accounts.map((a) => S.accountView(a.id)), [v]);
-  const areas = useMemo(() => [...new Set(R.sites.filter((s) => s.area && (!f.state || s.state === f.state)).map((s) => s.area))].sort(), [f.state]);
+  const areas = useMemo(() => [...new Set(R.sites.filter((s) => s.area && anyOf(f.state, s.state)).map((s) => s.area))].sort(), [f.state.join()]);
   const chains = useMemo(() => R.chains.filter((c) => c.site_ids.length > 1).map((c) => c.name).sort(), []);
   const cats = useMemo(() => [...new Set(R.accounts.map((a) => a.category))].sort(), []);
   const meId = S.me().id;
@@ -98,16 +131,11 @@ function Accounts() {
     if (f.kind === "workable" && (a.kind === "corporate" || a.pitch_via_chain || a.parent_account_id)) return false;
     if (f.kind === "corporate" && a.kind !== "corporate") return false;
     if (f.kind === "chainsites" && !a.pitch_via_chain) return false;
-    if (f.state && !a.states.includes(f.state)) return false;
-    if (f.area && !a.areas.includes(f.area)) return false;
-    if (f.tier && a.tier !== f.tier) return false;
-    if (f.category && a.category !== f.category) return false;
-    if (f.chain && (!a.chain || a.chain.name !== f.chain)) return false;
-    if (f.stage && a.stage !== f.stage) return false;
-    if (f.owner === "@me" && a.owner_id !== meId) return false;
-    if (f.owner === "@none" && a.owner_id) return false;
-    if (f.owner && f.owner[0] !== "@" && a.owner_id !== f.owner) return false;
-    if (f.priority && a.priority !== f.priority) return false;
+    if (f.state.length && !f.state.some((x) => a.states.includes(x))) return false;
+    if (f.area.length && !f.area.some((x) => a.areas.includes(x))) return false;
+    if (!anyOf(f.tier, a.tier) || !anyOf(f.category, a.category) || !anyOf(f.stage, a.stage) || !anyOf(f.priority, a.priority)) return false;
+    if (f.chain.length && !(a.chain && f.chain.includes(a.chain.name))) return false;
+    if (!ownerOk(f.owner, a, meId)) return false;
     if (f.flag === "@due" && !a.next_due) return false;
     if (f.flag === "@stalled" && !a.stalled) return false;
     if (f.flag === "@clean" && a.issues.length) return false;
@@ -133,12 +161,14 @@ function Accounts() {
     issues: (a, b) => b.issues.length - a.issues.length,
   };
   rows.sort(sorters[f.sort] || sorters.tier);
-  const nActive = ["state", "area", "tier", "category", "chain", "stage", "owner", "priority", "flag"].filter((k) => f[k]).length;
+  const nActive = MULTI.filter((k) => f[k].length).length + (f.flag ? 1 : 0);
   const tierCount = { A: 0, B: 0, C: 0 }; rows.forEach((a) => (tierCount[a.tier] = (tierCount[a.tier] || 0) + 1));
   const users = S.users().filter((u) => u.active);
   const bulk = (patch) => { sel.forEach((id) => { const a = S.accountView(id); if (S.canEditAccount(a)) S.setAccount(id, patch); }); setSel(new Set()); };
   const toggle = (id) => { const n = new Set(sel); n.has(id) ? n.delete(id) : n.add(id); setSel(n); };
-  const activeView = VIEWS.find((vw) => Object.entries(Object.assign({}, blankFilters, vw.f)).every(([k, val]) => k === "sort" || k === "q" || f[k] === val));
+  const activeView = VIEWS.find((vw) => Object.entries(Object.assign({}, blankFilters, vw.f)).every(([k, val]) => k === "sort" || k === "q" || JSON.stringify(f[k]) === JSON.stringify(val)));
+  const Ms = (k, label, opts, all) => html`<${MultiSel} id=${"f-" + k} label=${label} opts=${opts} all=${all} value=${f[k]}
+    onChange=${(v) => upd(k === "state" ? { state: v, area: f.area.filter((ar) => S.R().sites.some((s) => s.area === ar && anyOf(v, s.state))) } : { [k]: v })} />`;
   const Sel = ({ k, label, opts, all: allLabel }) => html`<label class="fl"><span>${label}</span><select id=${"f-" + k} onChange=${(e) => upd({ [k]: e.target.value, ...(k === "state" ? { area: "" } : {}) })}><option value="">${allLabel || "All"}</option>${opts.map((o) => { const [val, lab] = Array.isArray(o) ? o : [o, o]; return html`<option value=${val} selected=${f[k] === val}>${lab}</option>`; })}</select></label>`;
   return html`
     <div class="page-head">
@@ -149,14 +179,14 @@ function Accounts() {
       <button class=${"btn" + (showF ? " on" : "")} onClick=${() => setShowF(!showF)}>Filters${nActive ? " (" + nActive + ")" : ""}</button>
       ${nActive > 0 && html`<button class="link" onClick=${() => upd(Object.assign({}, blankFilters, { q: f.q }))}>Clear filters</button>`}</div>
     ${showF && html`<div class="filters">
-      <${Sel} k="state" label="State" opts=${["NY", "NJ", "PA", "CT", "FL"]} />
-      <${Sel} k="area" label="Area" opts=${areas.map((a) => [a, shortArea(a)])} />
-      <${Sel} k="tier" label="Tier" opts=${[["A", "A · independent vascular"], ["B", "B · independent ASC"], ["C", "C · chain / hospital"]]} />
-      <${Sel} k="category" label="Type" opts=${cats} />
-      <${Sel} k="chain" label="Chain" opts=${chains} />
-      <${Sel} k="stage" label="Stage" opts=${SA.STAGES.map((s) => [s.key, s.n + ". " + s.name]).concat(SA.CLOSED.map((s) => [s.key, s.name]))} />
-      <${Sel} k="owner" label="Owner" opts=${[["@me", "Me"], ["@none", "Unowned"]].concat(users.map((u) => [u.id, u.name]))} all="Anyone" />
-      <${Sel} k="priority" label="Priority" opts=${SA.PRIORITIES} all="Any" />
+      ${Ms("state", "State", ["NY", "NJ", "PA", "CT", "FL"])}
+      ${Ms("area", "Area", areas.map((a) => [a, shortArea(a)]))}
+      ${Ms("tier", "Tier", [["A", "A · independent vascular"], ["B", "B · independent ASC"], ["C", "C · chain / hospital"]])}
+      ${Ms("category", "Type", cats)}
+      ${Ms("chain", "Chain", chains)}
+      ${Ms("stage", "Stage", SA.STAGES.map((s) => [s.key, s.n + ". " + s.name]).concat(SA.CLOSED.map((s) => [s.key, s.name])))}
+      ${Ms("owner", "Owner", [["@me", "Me"], ["@none", "Unowned"]].concat(users.map((u) => [u.id, u.name])), "Anyone")}
+      ${Ms("priority", "Priority", SA.PRIORITIES, "Any")}
       <${Sel} k="flag" label="Flags" opts=${[["@due", "Next step due"], ["@stalled", "Stalled"], ["@multisite", "Several sites"], ["@multistate", "Sites in several states"], ["@mentions", "Mentions another state"], ["@clean", "No open flags"]].concat(Object.entries(SA.ISSUE_KINDS).map(([k, x]) => [k, x.name]))} all="Any" />
       <${Sel} k="kind" label="Show" opts=${[["workable", "Workable accounts"], ["corporate", "Corporate (chain) accounts"], ["chainsites", "Chain-owned sites"]]} all="Everything" />
       <${Sel} k="sort" label="Sort" opts=${[["tier", "Tier, priority"], ["name", "Name"], ["area", "State, area"], ["stage", "Furthest stage"], ["days", "Days in stage"], ["next", "Next step date"], ["activity", "Latest activity"], ["issues", "Most flags"]]} all="Tier, priority" />
@@ -212,10 +242,11 @@ function Flags({ a }) {
 /* ================================================================ pipeline board */
 const PB_KEY = "sa_crm_board";
 const DRAG = { id: null };    // the card being dragged (a plain variable: drop events fire before a re-render)
-const PB_BLANK = { q: "", owner: "", state: "", tier: "", priority: "", stalled: false, corporate: true, hideTargeted: false, path: "" };
+const PB_BLANK = { q: "", owner: [], state: [], tier: [], category: [], priority: [], stalled: false, corporate: true, hideTargeted: false, path: "" };
+const PB_MULTI = ["owner", "state", "tier", "category", "priority"];
 function Pipeline() {
   const v = useStore();
-  const [f, setF] = useState(() => { try { return Object.assign({}, PB_BLANK, JSON.parse(localStorage.getItem(PB_KEY) || "{}")); } catch (e) { return Object.assign({}, PB_BLANK); } });
+  const [f, setF] = useState(() => { let x; try { x = JSON.parse(localStorage.getItem(PB_KEY) || "{}"); } catch (e) { x = {}; } return migrate(Object.assign({}, PB_BLANK, x), PB_MULTI); });
   const upd = (patch) => { const n = Object.assign({}, f, patch); setF(n); try { localStorage.setItem(PB_KEY, JSON.stringify(n)); } catch (e) {} };
   const [lim, setLim] = useState({});
   const [drag, setDrag] = useState(null);
@@ -227,12 +258,9 @@ function Pipeline() {
   const q = f.q.trim().toLowerCase();
   const rows = all.filter((a) => {
     if (!f.corporate && a.kind === "corporate") return false;
-    if (f.owner === "@me" && a.owner_id !== meId) return false;
-    if (f.owner === "@none" && a.owner_id) return false;
-    if (f.owner && f.owner[0] !== "@" && a.owner_id !== f.owner) return false;
-    if (f.state && !a.states.includes(f.state)) return false;
-    if (f.tier && a.tier !== f.tier) return false;
-    if (f.priority && a.priority !== f.priority) return false;
+    if (!ownerOk(f.owner, a, meId)) return false;
+    if (f.state.length && !f.state.some((x) => a.states.includes(x))) return false;
+    if (!anyOf(f.tier, a.tier) || !anyOf(f.category, a.category) || !anyOf(f.priority, a.priority)) return false;
     if (f.stalled && !a.stalled) return false;
     if (f.path === "new_build" && !a.new_build) return false;
     if (q && !(a.name + " " + a.id + " " + a.area).toLowerCase().includes(q)) return false;
@@ -264,10 +292,11 @@ function Pipeline() {
     <div class="page-head"><div><h1>Pipeline</h1><p class="sub">${totals.open} open · ${totals.stalled} stalled · ${by.closed.length} lost / not now · tier C chain sites are pitched through their corporate account</p></div></div>
     <div class="filters board-f">
       <label class="fl grow"><span>Search</span><input id="pb-q" type="search" value=${f.q} placeholder="Account, ID, area" onInput=${(e) => upd({ q: e.target.value })} /></label>
-      <label class="fl"><span>Owner</span><select id="pb-owner" onChange=${(e) => upd({ owner: e.target.value })}><option value="">Anyone</option>${[["@me", "Me"], ["@none", "Unowned"]].concat(users.map((u) => [u.id, u.name])).map(([k, l]) => html`<option value=${k} selected=${f.owner === k}>${l}</option>`)}</select></label>
-      <label class="fl"><span>State</span><select id="pb-state" onChange=${(e) => upd({ state: e.target.value })}><option value="">All</option>${["NY", "NJ", "PA", "CT", "FL"].map((x) => html`<option selected=${f.state === x}>${x}</option>`)}</select></label>
-      <label class="fl"><span>Tier</span><select id="pb-tier" onChange=${(e) => upd({ tier: e.target.value })}><option value="">All</option>${["A", "B", "C"].map((x) => html`<option selected=${f.tier === x}>${x}</option>`)}</select></label>
-      <label class="fl"><span>Priority</span><select id="pb-pri" onChange=${(e) => upd({ priority: e.target.value })}><option value="">Any</option>${SA.PRIORITIES.map((x) => html`<option selected=${f.priority === x}>${x}</option>`)}</select></label>
+      <${MultiSel} id="pb-owner" label="Owner" all="Anyone" value=${f.owner} onChange=${(v) => upd({ owner: v })} opts=${[["@me", "Me"], ["@none", "Unowned"]].concat(users.map((u) => [u.id, u.name]))} />
+      <${MultiSel} id="pb-state" label="State" value=${f.state} onChange=${(v) => upd({ state: v })} opts=${["NY", "NJ", "PA", "CT", "FL"]} />
+      <${MultiSel} id="pb-tier" label="Tier" value=${f.tier} onChange=${(v) => upd({ tier: v })} opts=${[["A", "A · independent vascular"], ["B", "B · independent ASC"], ["C", "C · chain / hospital"]]} />
+      <${MultiSel} id="pb-type" label="Type" value=${f.category} onChange=${(v) => upd({ category: v })} opts=${[...new Set(S.R().accounts.map((x) => x.category))].sort()} />
+      <${MultiSel} id="pb-pri" label="Priority" all="Any" value=${f.priority} onChange=${(v) => upd({ priority: v })} opts=${SA.PRIORITIES} />
       <label class="fl check"><span>Stalled only</span><input type="checkbox" checked=${f.stalled} onChange=${(e) => upd({ stalled: e.target.checked })} /></label>
       <label class="fl check"><span>New builds only</span><input type="checkbox" checked=${f.path === "new_build"} onChange=${(e) => upd({ path: e.target.checked ? "new_build" : "" })} /></label>
       <label class="fl check"><span>Chains (corporate)</span><input type="checkbox" checked=${f.corporate} onChange=${(e) => upd({ corporate: e.target.checked })} /></label>
