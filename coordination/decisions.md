@@ -2,6 +2,11 @@
 
 Kept by the **main chat**. Newest first.
 
+## 2026-12-14
+
+- **Medicare billing-code seed lists merged (`coordination/medicare-seed/`, `tools/medicare_sites.py`).** Built after the user shared an AcuityMD OBL export (licensed; not committed) showing sites our web searches missed, because practice names don't say "vascular" (e.g. Sorin Medical, Brooklyn) or AcuityMD shows the billing name (Brooklyn Nuclear Spect Imaging = Quantum Cardiovascular Services). Source: CMS Physician & Other Practitioners by Provider and Service, 2024, office place of service only; codes PAD 37220–37235, vein ablation 36473–36483, dialysis access 36901–36909, embolization 37241–37244. Limits: traditional Medicare only, counts under 11 suppressed, volume sits at the doctor's registered address (read the `_groups.csv` view too). Volumes run about 1/3–2/3 of AcuityMD; use them as a ranking, not a count.
+- **Coverage check:** our lists already hold the sites behind about half the office volume in NY (8.7k of 24.0k services) and FL (16.2k of 35.5k), about 2/3 in NJ, and 3/4 or more in CT and PA. Most of the gap is **nephrology-run dialysis-access centers** and **vein practices**, which web searches under-found. Next step (pending user OK): a Medicare gap pass in each state chat, checking the unlisted, non-hospital sites with 100+ services.
+
 ## 2026-12-13
 
 - **CRM priorities stay P1 / P2 / P3.** User briefly asked to rename them Tier 1-3, then undid it. They keep working as built: suggested from research tier A → P1, B → P2, C → P3; chain corporate accounts P2 with 5+ sites, else P3; reps can change them. How priorities are set may be revisited later.
