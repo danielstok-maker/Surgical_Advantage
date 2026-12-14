@@ -37,12 +37,13 @@
       "website": "None found",
       "contact": "Dr. David M. Gilbert, DO – Owner, Interventional Cardiologist (NPI authorized official)",
       "email": "Not public – call the office or use the practice website",
-      "notes": "Strong OBL lead: 2024 Medicare office (place of service = office) billing by Dr. Gilbert includes 37225 (31), 37227 (21), 37238 (19), 36475 (42), 36482 (56), 36465 (76). Practice NPI created 2023-04 (he previously appears with UPMC Memorial/Hanover). One profile also lists a York location (717) 849-5576 (UPMC Memorial building) – verify whether he still works there too.",
+      "notes": "Strong OBL lead: 2024 Medicare office (place of service = office) billing by Dr. Gilbert includes 37225 (31), 37227 (21), 37238 (19), 36475 (42), 36482 (56), 36465 (76). Practice NPI created 2023-04 (he previously appears with UPMC Memorial/Hanover). One profile also lists a York location (717) 849-5576 (UPMC Memorial building) – verify whether he still works there too. Medicare gap pass 2026-12-14: VERIFY INDEPENDENCE. The 2026-12 reassignment file shows Dr. Gilbert billing through Pinnacle Health Medical Services and Pinnacle Health Regional Physicians (UPMC Central PA entities) as well as his own LLC; he may now work for UPMC part- or full-time. If the practice was absorbed, move to C/drop. 2024 office volume at Hanover: 150 (52 PAD, 98 vein).",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1972299725 practice; 1427024496 Dr. Gilbert)",
         "data.cms.gov Medicare Physician & Other Practitioners by Provider and Service 2024 (NPI 1427024496: 36475, 36482, 36465, 37225, 37227, 37238, office)",
         "care.healthline.com (Dr. David Gilbert)",
-        "findclarity.com (Dr. David Gilbert, Hanover)"
+        "findclarity.com (Dr. David Gilbert, Hanover)",
+        "data.cms.gov Revalidation Clinic Group Practice Reassignment, 2026-12-01 release (via coordination/medicare-seed/PA_groups.csv)"
       ],
       "status": "Not contacted",
       "chain": ""
