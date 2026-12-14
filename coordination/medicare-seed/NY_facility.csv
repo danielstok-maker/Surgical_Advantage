@@ -1,0 +1,125 @@
+area,county,npi,doctor,specialty,practice_address,city,zip,facility_services,svc_pad,svc_lith_ath_c,svc_vein,svc_dialysis,svc_embo,also_bills_office,medicare_billing_groups,data_year
+long-island,Nassau,1003575218,Renal Focus Asc Llc,Ambulatory Surgical Center,671 Old Country Rd,Plainview,11803,1002,0,0,0,1002,0,,,2024
+long-island,Suffolk,1447264304,Eugene Savransky,Critical Care (Intensivists),32 Central Ave,Hauppauge,11788,908,0,0,0,908,0,,American Access Care Physician Pllc; Montefiore Medical Center,2024
+manhattan,New York,1740879055,Ny Endovascular Center Llc,Ambulatory Surgical Center,505 E 116th St Ste 300,New York,10029,648,371,0,15,262,0,,,2024
+queens,Queens,1942277173,Manish Jotwani,Interventional Radiology,176-60 Union Turnpike,Flushing,11366,536,0,0,0,536,0,,Access Care Physicians Of Nj Llc; American Access Care Physician Pllc,2024
+manhattan,New York,1609894005,Noam Spinowitz,Interventional Radiology,505 E 116th St Ste 400,New York,10029,404,0,0,0,404,0,,Israel Schur Md Pllc; Noam Spinowitz Md Pllc,2024
+bronx,Bronx,1265452189,Birendra Walia,Interventional Radiology,1200 Waters Pl,Bronx,10461,328,0,0,0,328,0,yes,American Access Care Physician Pllc,2024
+manhattan,New York,1659301125,Joseph Shams,Interventional Radiology,505 E 116th St Ste 400,New York,10029,298,298,0,0,0,0,yes,Brookdale Hospital Medical Center; Israel Schur Md Pllc; Maimonides Faculty Practice Plan; Maimonides Medical Center - Mmc Radiology Fpp; Mott Haven Professional Medical Of New York Llc; New York Professional Medical Services Llc,2024
+syracuse,Onondaga,1659530343,Muhammad Khan,Vascular Surgery,104 Union Ave Ste 1005,Syracuse,13203,281,53,0,0,228,0,,St Joseph's Physician Health Pc; St Josephs Hospital Health Center; St Josephs Medical Pc; University Surgical Associates Llp,2024
+syracuse,Onondaga,1861561953,Lawrence Semel,Vascular Surgery,104 Union Ave,Syracuse,13203,220,17,0,0,203,0,,St Joseph's Physician Health Pc; St Josephs Hospital Health Center; St Josephs Medical Pc,2024
+manhattan,New York,1952729956,Ajit Rao,Vascular Surgery,1 Gustave L Levy Pl,New York,10029,167,121,0,24,22,0,,Icahn School Of Medicine At Mount Sinai; Metropolitan Medical Practice Plan Pc,2024
+manhattan,New York,1629462544,Justin George,Vascular Surgery,1 Gustave L Levy Pl,New York,10029,153,117,0,0,36,0,,Icahn School Of Medicine At Mount Sinai; Metropolitan Medical Practice Plan Pc,2024
+long-island,Suffolk,1295171429,Ayesha Hatch,Vascular Surgery,Stony Book Medicine,Stony Brook,11794,146,0,0,0,146,0,,Medstar Heart Institute Llc; Medstar Medical Group Ii Llc; Whc Physician Group Llc,2024
+long-island,Nassau,1295861045,Patrick Depippo,Vascular Surgery,2200 Northern Blvd Ste 126,Greenvale,11548,140,101,0,0,39,0,yes,"Patrick S Depippo,md,pc",2024
+brooklyn,Kings,1215914833,Sergio Narvaez,Interventional Radiology,577 Prospect Avenue,Brooklyn,11215,130,0,0,0,130,0,yes,"American Access Care Physician Pllc; Fresenius Vascular Care Cincinnati Llc; Healthqare Services, Llc",2024
+buffalo,Erie,1497796304,Henry Meltser,Cardiology,310 Sterling Dr,Orchard Park,14127,114,114,0,0,0,0,,Kenmore Mercy Hospital; Mercy Hospital Of Buffalo; Mount St. Marys Hospital Of Niagara Falls; Sisters Of Charity Hospital Of Buffalo New York; Trinity Medical Wny Pc,2024
+manhattan,New York,1699934844,Aaron Fischman,Diagnostic Radiology,1176 5th Ave,New York,10029,107,0,0,0,0,107,,Fpa Hospital Based; North Shore Medical Group Of The Mount Sinai School Of Medicine,2024
+albany,Albany,1508956400,Michael Gallichio,General Surgery,62 Hackett Blvd,Albany,12209,106,0,0,0,106,0,,"New York Nephrology And Dialysis Access Surgery, P.c.",2024
+manhattan,New York,1942294673,Anvar Babaev,Cardiology,550 1st Ave,New York,10016,101,101,0,0,0,0,,New York University,2024
+long-island,Nassau,1629167176,Richard Matano,Vascular Surgery,1010 Northern Blvd,Great Neck,11021,92,60,0,0,32,0,,"Richard A. Matano, Md, Pc",2024
+queens,Queens,1033539705,John Phair,General Surgery,25-20 30th Avenue,Long Island City,11102,89,58,0,0,31,0,,Icahn School Of Medicine At Mount Sinai; Metropolitan Medical Practice Plan Pc,2024
+hudson-valley,Dutchess,1396185328,Erion Qaja,Vascular Surgery,21 Reade Pl Ste 2200,Poughkeepsie,12601,88,61,0,0,27,0,,Nuvance Health Medical Practice Pc,2024
+hudson-valley,Orange,1619172871,John Fiorianti,Vascular Surgery,95 Crystal Run Rd,Middletown,10941,84,18,0,0,66,0,,Crystal Run Healthcare Physicians Llp,2024
+manhattan,New York,1629221338,Michael Dudkiewicz,General Practice,1090 Amsterdam Ave,New York,10025,76,28,0,0,48,0,,Icahn School Of Medicine At Mount Sinai,2024
+brooklyn,Kings,1760587430,Eugene Palchik,Vascular Surgery,2965 Ocean Pkwy # 200,Brooklyn,11235,75,0,0,0,75,0,,Astoria Medical Of New York Llc; Bushwick Medical Of New York Llc; Bushwick Professional Medical Services Of New York Llc; Corona Medical Of New York Llc; Fordham Medical Of New York Llc; Foxhurst Medical Of New York Llc,2024
+brooklyn,Kings,1508319815,Maziar Sighary,Interventional Radiology,450 Clarkson Ave,Brooklyn,11203,73,0,0,0,73,0,,"Diagnostic Imaging Services Inc; Mississippi Baptist Medical Center, Inc; Radiology Imaging Associates Llc",2024
+syracuse,Oneida,1053491936,Mario Carrillo,Vascular Surgery,1676 Sunset Ave,Utica,13502,71,71,0,0,0,0,,Mvhs Inc,2024
+hudson-valley,Orange,1679554224,Raghuram Gorti,Vascular Surgery,707 E Main St,Middletown,10940,71,0,0,0,71,0,,"Garnet Health Doctors Pc; Hudson Valley Thoracic & Vascular Assoc. Pllc; Rockland Thoracic & Vascular Associates, P.c.",2024
+manhattan,New York,1912160250,Sean Kalloo,Nephrology,622 W 168th St,New York,10032,66,0,0,0,66,0,,Columbia/newyork-presbyterian Advanced Imaging Inc.; Columbiadoctors/newyork-presbyterianimaging; The Westchester Medical Practice Pc; Trustees Of Columbia University In The City Of New York,2024
+manhattan,New York,1144488107,Rami Tadros,Vascular Surgery,1190 5th Ave,New York,10029,65,65,0,0,0,0,yes,Icahn School Of Medicine At Mount Sinai; Metropolitan Medical Practice Plan Pc,2024
+long-island,Nassau,1053375220,Stanley Cooper,Interventional Radiology,2800 Marcus Ave,Lake Success,11042,65,0,0,0,65,0,yes,"American Access Care Physician Pllc; New Jersey Interventional Associates, Llc; Optum Urgent Care Pllc",2024
+hudson-valley,Dutchess,1750370375,Andreas Spirig,Vascular Surgery,21 Reade Pl,Poughkeepsie,12601,63,17,0,0,46,0,,Nuvance Health Medical Practice Pc,2024
+manhattan,New York,1134562358,Raman Sharma,Interventional Cardiology,1 Gustave L Levy Pl,New York,10029,63,17,0,46,0,0,yes,"Icahn School Of Medicine At Mount Sinai; Washington Cardiovascular Institute, Llc",2024
+long-island,Nassau,1780902171,Georgios Spentzouris,Vascular Surgery,200 Old Country Rd Ste 120,Mineola,11501,63,38,0,25,0,0,yes,New York University,2024
+long-island,Nassau,1578724456,Greg Goldstein,Interventional Radiology,300 Community Dr,Manhasset,11030,62,0,0,0,0,62,,North Shore-lij Medical Pc; Southside Faculty Medical Affiliates University Faculty Practice Corp,2024
+rochester,Monroe,1396994109,Celso Dias,Vascular Surgery,30 Hagen Dr Suite 120,Rochester,14625,61,41,0,20,0,0,,Rochester General Hospital; The Unity Hospital Of Rochester; United Memorial Medical Center; Western New York Medical Practice Pc,2024
+queens,Queens,1598792632,Harry Tsou,Interventional Radiology,3030 Northern Blvd Ste 501,Long Island City,11101,60,60,0,0,0,0,,Main Street Radiology At Bayside Llc; Mark Medical Care Pllc; Metropolitan Medical Practice Plan Pc,2024
+long-island,Nassau,1023044831,Allen Wiesenfeld,Interventional Radiology,2800 Marcus Ave,Lake Success,11042,53,0,0,0,53,0,yes,,2024
+buffalo,Erie,1629464300,Brittany Montross,Vascular Surgery,100 High St,Buffalo,14203,53,0,0,0,53,0,,University At Buffalo Surgeons Inc,2024
+long-island,Suffolk,1619237195,Lisa Terrana,Vascular Surgery,101 Nicolls Rd,Stony Brook,11794,47,24,0,0,23,0,yes,"Chs Physician Partners Pc; Suffolk Vascular Associates, Pllc",2024
+manhattan,New York,1295773174,Robert Grossi,Vascular Surgery,1st Ave @ 16th St,New York,10003,46,46,0,0,0,0,,Icahn School Of Medicine At Mount Sinai,2024
+brooklyn,Kings,1881798486,Dinker Rai,General Surgery,"Suite 108,1545 Atlantic Avenue",Brooklyn,11213,46,0,0,0,46,0,,,2024
+queens,Queens,1457331613,Rajeev Dayal,General Surgery,56-45 Main Street,Flushing,11355,43,43,0,0,0,0,,"New York Queens Medicine And Surgery, P.c.; Newyork-presbyterian-queens",2024
+albany,Albany,1205826088,Yaron Sternbach,Vascular Surgery,319 S Manning Blvd Ste 110b,Albany,12208,42,42,0,0,0,0,,"Ellis Hospital; St Peters Hospital Of The City Of Albany; St. Peter's Health Partners Medical Associates, P.c.",2024
+queens,Queens,1285169490,Joseph Gotesman,Interventional Radiology,17660 Union Tpke Ste 130,Flushing,11366,42,0,0,0,42,0,yes,American Access Care Physician Pllc; Connecticut Image Guided Surgery Pc,2024
+rochester,Monroe,1336462670,Ankur Chandra,Vascular Surgery,601 Elmwood Ave,Rochester,14642,38,26,0,0,12,0,yes,Scripps Health,2024
+syracuse,Oneida,1295783280,Kenneth Murphy,Diagnostic Radiology,185 Genesee St,Utica,13501,37,0,0,0,37,0,,Cmi Professional Services; Mvhs Inc; Radiology Associates Of New Hartford Llp,2024
+manhattan,New York,1083765721,Alan Benvenisty,General Surgery,1090 Amsterdam Ave,New York,10025,37,0,0,0,37,0,,Icahn School Of Medicine At Mount Sinai,2024
+buffalo,Erie,1114219284,Sikandar Khan,Vascular Surgery,100 High St # D1-582,Buffalo,14203,37,0,0,0,37,0,,"Erie County Medical Center Corporation; Kaleida Health; University At Buffalo Surgeons Inc; Vascular-interventional Associates, Pc",2024
+hudson-valley,Orange,1649551607,Mohamed Elsagga,Vascular Surgery,19 Laurel Ave Ste 102,Cornwall,12518,36,13,0,0,23,0,yes,Cherokee Nation; New York Vascular Group Pllc; Westchester Medical Center Advanced Physician Services Pc,2024
+buffalo,Erie,1891958138,Raphael Blochle,Vascular Surgery,462 Grider St,Buffalo,14215,34,0,0,0,34,0,,Erie County Medical Center Corporation; Kaleida Health; University At Buffalo Surgeons Inc,2024
+long-island,Nassau,1932338514,Ardeshir Rastinehad,Urology,450 Lakeville Rd,New Hyde Park,11042,34,0,0,0,0,34,,Fpa Hospital Based; Icahn School Of Medicine At Mount Sinai; North Shore-lij Medical Pc,2024
+manhattan,New York,1992977342,Timothy Mcclure,Urology,525 East 68th Street,New York,10065,34,0,0,0,0,34,,Weill Cornell Imaging At New York Presbyterian; Weill Medical College Of Cornell,2024
+rochester,Monroe,1700035540,Ihab Akladious,Diagnostic Radiology,2263 Clinton Ave S,Rochester,14618,33,0,0,0,33,0,,Clifton Springs Sanitarium Co; Newark Wayne Community Hospital; Rochester General Hospital; The Unity Hospital Of Rochester; United Memorial Medical Center; Western New York Medical Practice Pc,2024
+long-island,Suffolk,1891701975,John Tomasula,Vascular Surgery,15 Park Ave,Bay Shore,11706,33,0,0,0,33,0,yes,"Flatlands Medical Associates, Pllc; Prine Health Medical Group, Pllc; University Physicians Of Brooklyn, Inc.",2024
+westchester,Westchester,1447253570,Arun Goyal,Vascular Surgery,19 Bradhurst Ave,Hawthorne,10532,32,0,0,32,0,0,,Westchester Medical Center Advanced Physician Services Pc,2024
+manhattan,New York,1104066356,Peter Connolly,General Surgery,525 E 68th St,New York,10065,30,30,0,0,0,0,,Weill Medical College Of Cornell,2024
+westchester,Westchester,1225329204,Aditya Rachakonda,Vascular Surgery,755 North Broadway,Sleepy Hollow,10591,30,30,0,0,0,0,yes,North Shore-lij Medical Group At Huntington Pc; North Shore-lij Medical Pc,2024
+long-island,Suffolk,1184668899,Shankar Iyer,General Surgery,300 Bay Shore Rd,North Babylon,11703,30,0,0,0,30,0,,,2024
+unassigned: Clinton,Clinton,1932191079,Claude Roland,Vascular Surgery,206 Cornelia St,Plattsburgh,12901,29,13,0,0,16,0,,Adirondack Medical Center; Albany Medical College,2024
+brooklyn,Kings,1871571679,Gary Gwertzman,Vascular Surgery,450 Clarkson Ave,Brooklyn,11203,29,29,0,0,0,0,,Icahn School Of Medicine At Mount Sinai,2024
+manhattan,New York,1821672957,5 East 98th Street Llc,Ambulatory Surgical Center,5 E 98th St Fl 14,New York,10029,28,0,0,28,0,0,,,2024
+syracuse,Onondaga,1730321761,Stuart Blackwood,Vascular Surgery,104 Union Ave Ste 1005,Syracuse,13203,28,0,0,0,28,0,,Arnot Medical Services Pllc; Arnot Ogden Medical Center; Berkshire Faculty Services Inc; Bushwick Medical Of New York Llc; Bushwick Professional Medical Services Of New York Llc; Fordham Medical Of New York Llc,2024
+brooklyn,Kings,1285612077,Dale Distant,General Surgery,450 Clarkson Ave,Brooklyn,11203,28,0,0,0,28,0,yes,"Flatlands Medical Associates, Pllc; University Physicians Of Brooklyn, Inc.",2024
+buffalo,Erie,1669472080,George Blessios,Vascular Surgery,100 College Pkwy Ste 120,Williamsville,14221,28,0,0,0,28,0,yes,Access Surgery Of Wny Pllc; Blessios Medical Llc,2024
+manhattan,New York,1851565543,Edward Kim,Diagnostic Radiology,1176 5th Ave,New York,10029,28,0,0,0,0,28,,Fpa Hospital Based,2024
+long-island,Nassau,1255643276,Charles Sticco,Vascular Surgery,1 Healthy Way,Oceanside,11572,27,27,0,0,0,0,,Mount Sinai School Of Medicine; North Shore Medical Group Of The Mount Sinai School Of Medicine,2024
+manhattan,New York,1962896019,Adam Korayem,Vascular Surgery,1425 Madison Ave,New York,10029,27,12,0,0,15,0,,Icahn School Of Medicine At Mount Sinai,2024
+syracuse,Oneida,1548571144,Aaron Himchak,Diagnostic Radiology,1656 Champlin Ave,Utica,13502,26,0,0,0,26,0,,Cmi Professional Services; Mvhs Inc; Radiology Associates Of New Hartford Llp,2024
+long-island,Suffolk,1225301534,Anthony Armetta,Interventional Radiology,270 Park Ave,Huntington,11743,25,0,0,0,0,25,,North Shore-lij Medical Pc; Southside Faculty Medical Affiliates University Faculty Practice Corp,2024
+long-island,Nassau,1255401394,Igor Lobko,Interventional Radiology,Lijmc-dept Of Radiology,New Hyde Park,11040,23,0,0,0,0,23,,North Shore-lij Medical Pc; Southside Faculty Medical Affiliates University Faculty Practice Corp,2024
+rochester,Monroe,1841464302,Donnette Dabydeen,Diagnostic Radiology,1425 Portland Ave,Rochester,14621,22,0,0,0,22,0,,Clifton Springs Sanitarium Co; Rochester General Hospital; The Unity Hospital Of Rochester; United Memorial Medical Center; Western New York Medical Practice Pc,2024
+manhattan,New York,1427442003,Brian Currie,Interventional Radiology,525 E 68th St,New York,10065,22,0,0,0,0,22,,Empire State Radiology P C; Geisinger Clinic; Geisinger-hm Joint Venture Llc; Kings Physician Services Pc; Radiology Affiliates Of Central New Jersey Pc; Weill Cornell Imaging At New York Presbyterian,2024
+buffalo,Erie,1730345513,Michael Petroziello,Diagnostic Radiology,Elm And Carlton St,Buffalo,14263,21,0,0,0,0,21,,Roswell Park Cancer Institute; Trinity Medical Wny Pc,2024
+albany,Saratoga,1477781011,David Hindson,Interventional Radiology,211 Church Street,Saratoga Springs,12866,20,0,0,0,20,0,,Millennium Medical Imaging Pc; Saratoga Hospital,2024
+rochester,Monroe,1194091801,"Unity Linden Oaks Surgery Center, Llc",Ambulatory Surgical Center,10 Hagen Dr,Rochester,14625,19,0,0,19,0,0,,,2024
+unassigned: Broome,Broome,1174523443,Mark Brennan,Vascular Surgery,30 Harrison St,Johnson City,13790,19,0,0,0,19,0,,"Chenango Memorial Hospital Inc; United Health Services Hospitals, Inc.",2024
+long-island,Nassau,1952698847,Yana Etkin,Vascular Surgery,1999 Marcus Ave Ste 106b,New Hyde Park,11042,19,0,0,0,19,0,,"North Shore Lij Medical Group At North Nassau, Pc; North Shore-lij Medical Group At Huntington Pc; North Shore-lij Medical Pc",2024
+manhattan,New York,1437289048,Joseph Erinjeri,Interventional Radiology,560 1st Ave,New York,10016,19,0,0,0,0,19,,Memorial Sloan Kettering Cancer Center At Basking Ridge New Jersey; Msk Monmouth; Mskcc Radiology Group,2024
+long-island,Nassau,1720473309,Scott Safir,Vascular Surgery,200 Old Country Rd Ste 120,Mineola,11501,18,18,0,0,0,0,yes,New York University,2024
+manhattan,New York,1932595840,Matthew Carpiniello,Vascular Surgery,425 W 59th St Fl 7,New York,10019,18,18,0,0,0,0,yes,"Hudson Valley Thoracic & Vascular Assoc. Pllc; Rockland Thoracic & Vascular Associates, P.c.; Westchester Medical Center Advanced Physician Services Pc",2024
+manhattan,New York,1386034072,Ken Zhao,Interventional Radiology,1275 York Ave,New York,10065,18,0,0,0,0,18,,Memorial Sloan Kettering Cancer Center At Basking Ridge New Jersey; Msk Bergen; Msk Monmouth; Mskcc Radiology Group,2024
+unassigned: Tompkins,Tompkins,1750539367,Mohammad Samih,Nephrology,201 Dates Dr Ste 310,Ithaca,14850,17,0,0,0,17,0,,Cayuga Medical Associates Pc,2024
+hudson-valley,Orange,1760407068,Adel Abadir,Interventional Radiology,707 E Main St,Middletown,10940,17,0,0,0,17,0,,Advanced Radiology Consultants Llc; Advanced Radiology Mri Centers Lp; Bridgeport Radiological Associates Llc; Cambria Somerset Radiology & Nuclear Medicine Group Inc; Capital Imaging Associates; Complete Express Medical Pc,2024
+manhattan,New York,1831480995,Daniel Han,Vascular Surgery,1190 5th Ave,New York,10029,16,16,0,0,0,0,,Icahn School Of Medicine At Mount Sinai; Metropolitan Medical Practice Plan Pc; Physician Affiliate Group Of New York Pc,2024
+long-island,Suffolk,1083907836,Justin Margolis,Vascular Surgery,Department Of Surgery,Stony Brook,11794,16,0,0,0,16,0,,Chs Physician Partners Pc; Multicare Health System,2024
+long-island,Nassau,1326068198,Manikyam Mutyala,Vascular Surgery,276 85th Ave,Floral Park,11001,16,0,0,0,16,0,,Flushing Hospital & Medical Center; Mani Vascular Surgery Pllc; Tjh Medical Services Pc,2024
+albany,Saratoga,1609100098,Haiyang Tao,Interventional Radiology,211 Church Street,Saratoga Springs,12866,16,0,0,0,16,0,,Millennium Medical Imaging Pc; Saratoga Hospital,2024
+brooklyn,Kings,1386999753,Meghan Lilly,Diagnostic Radiology,451 Clarkson Ave,Brooklyn,11203,16,0,0,0,0,16,,Emory Medical Care Foundation Inc; The Emory Clinic Inc,2024
+manhattan,New York,1730383308,Vishal Kapur,Cardiology,1 Gustave L Levy Pl,New York,10029,15,15,0,0,0,0,yes,Icahn School Of Medicine At Mount Sinai,2024
+westchester,Westchester,1265435119,Romeo Mateo,Vascular Surgery,19 Bradhurst Ave,Hawthorne,10532,15,15,0,0,0,0,,Westchester Medical Center Advanced Physician Services Pc,2024
+long-island,Suffolk,1356349716,Ezra Deutsch,Interventional Cardiology,260 Middle Country Rd,Smithtown,11787,15,15,0,0,0,0,,"Cardiac Ekg Interpretation, P. C.; Chs Physician Partners Pc; North Shore-lij Medical Pc",2024
+long-island,Suffolk,1316976988,Jason Schneider,General Surgery,1231 Deer Park Ave,North Babylon,11703,15,0,0,0,15,0,yes,Long Island Comprehensive Medical Care Pllc,2024
+rochester,Genesee,1790079903,Garrett Schneider,Diagnostic Radiology,127 North St,Batavia,14020,15,0,0,0,15,0,,Clifton Springs Sanitarium Co; Rochester General Hospital; The Unity Hospital Of Rochester; United Memorial Medical Center; Western New York Medical Practice Pc,2024
+manhattan,New York,1265496962,Virendra Patel,Vascular Surgery,"161 Fort Washington Avenue, Suite 532",New York,10032,15,0,0,0,0,15,,Columbia Doctors Of New Jersey P C; The Trustees Of Columbia University In The City Of New York; Trustees Of Columbia University In The City Of New York,2024
+long-island,Suffolk,1124448741,Christopher Shackles,Interventional Radiology,Stony Brook University Hospital,Stony Brook,11794,15,0,0,0,0,15,,"North Shore Hematology Oncology Associates Pc; Stony Brook Radiology, University Faculty Practice Corporation",2024
+bronx,Bronx,1972881035,Elliot Deyoung,Diagnostic Radiology,1400 Pelham Pkwy S,Bronx,10461,15,0,0,0,0,15,,"California Managed Imaging Medical Group Inc; Nisha Bunke, Md; Renaissance Imaging Medical Associates Inc; Sansum Clinic; Santa Barbara Radiology Medical Group, Inc.; Southern Mono Health Care District",2024
+buffalo,Erie,1679917751,Danielle Thesier,Vascular Surgery,502 Porter Ave,Buffalo,14201,14,14,0,0,0,0,,Mvhs Inc,2024
+long-island,Nassau,1245498385,Mitchell Weinberg,Interventional Cardiology,300 Community Dr,Manhasset,11030,14,14,0,0,0,0,,Advantagecare Physicians Pc; North Shore-lij Medical Pc,2024
+manhattan,New York,1558553313,Brian De Rubertis,Vascular Surgery,525 E 68th St # F835-a,New York,10065,14,14,0,0,0,0,,Weill Medical College Of Cornell,2024
+manhattan,New York,1720230287,Karan Garg,Vascular Surgery,530 1st Ave Ste 6f,New York,10016,14,14,0,0,0,0,,New York University,2024
+rochester,Monroe,1285131573,Stacey Chu,Diagnostic Radiology,601 Elmwood Ave,Rochester,14642,14,0,0,0,14,0,,Mass General Brigham Community Physicians Inc,2024
+albany,Albany,1538425319,William Raible,Vascular Surgery,319 S Manning Blvd,Albany,12208,13,13,0,0,0,0,yes,"Ellis Hospital; St. Peter's Health Partners Medical Associates, P.c.",2024
+manhattan,New York,1033123252,Peter Faries,Vascular Surgery,1190 5th Ave,New York,10029,13,13,0,0,0,0,,Icahn School Of Medicine At Mount Sinai,2024
+manhattan,New York,1366486441,Thomas Bernik,Vascular Surgery,20 W 13th St,New York,10011,13,13,0,0,0,0,,Medical Associates Of Englewood Pc,2024
+manhattan,New York,1346216124,Alfio Carroccio,Vascular Surgery,130 E 77th St Fl 13,New York,10075,13,0,0,0,0,13,,North Shore-lij Medical Group At Huntington Pc; North Shore-lij Medical Pc,2024
+manhattan,New York,1245526433,Vivian Bishay,Interventional Radiology,1 Gustave L Levy Pl,New York,10029,13,0,0,0,0,13,,Fpa Hospital Based; North Shore Medical Group Of The Mount Sinai School Of Medicine,2024
+long-island,Suffolk,1841513645,Valmore Suprenant,Interventional Radiology,100 Nicolls Road,Stony Brook,11794,13,0,0,0,0,13,,"Stony Brook Radiology, University Faculty Practice Corporation",2024
+albany,Albany,1700867629,Kathleen Ozsvath,Vascular Surgery,319 So Manning Blvd Suite 110b,Albany,12208,12,12,0,0,0,0,,"Ellis Hospital; St. Peter's Health Partners Medical Associates, P.c.",2024
+manhattan,New York,1841432945,Christopher Agrusa,Vascular Surgery,525 E 68th St,New York,10065,12,12,0,0,0,0,,Kings Physician Services Pc; Weill Medical College Of Cornell,2024
+manhattan,New York,1710371893,James Cornwall,Vascular Surgery,1 Gustave L Levy Pl,New York,10029,12,12,0,0,0,0,,Icahn School Of Medicine At Mount Sinai; Metropolitan Medical Practice Plan Pc; Physician Affiliate Group Of New York Pc,2024
+syracuse,Onondaga,1679523542,Michael Costanza,Vascular Surgery,750 E Adams St,Syracuse,13210,12,0,0,0,12,0,,River Hospital Inc; University Surgical Associates Llp,2024
+long-island,Suffolk,1366686255,Pallavi Manvar-Singh,Vascular Surgery,250 E Main St,Bay Shore,11706,12,0,0,0,12,0,,North Shore-lij Medical Group At Huntington Pc; North Shore-lij Medical Pc,2024
+albany,Warren,1467433797,Nishan Dadian,Vascular Surgery,102 Park St,Glens Falls,12801,12,0,0,0,12,0,,Our Lady Of Lourdes Memorial Hospital Inc,2024
+buffalo,Erie,1265782858,Christelle Chedrawy,Interventional Radiology,199 Park Club Ln Ste 300,Williamsville,14221,12,0,0,0,0,12,,Christiana Care Health Services Inc; Union Hospital Of Cecil County,2024
+albany,Albany,1467741116,Christopher Stark,Interventional Radiology,43 New Scotland Ave,Albany,12208,12,0,0,0,0,12,,"Albany Medical Center Hospital; Albany Medical College; Community Care Physicians Pllc; Ellis Hospital; Mary Imogene Bassett Hospital; University Radiology Associates, Llp",2024
+manhattan,New York,1477887768,Gajan Sivananthan,Interventional Radiology,303 E 83rd St,New York,10028,12,0,0,0,0,12,,"Medstar Medical Group Ii Llc; Medstar Medical Group Radiology, Llc",2024
+manhattan,New York,1104997444,James Mckinsey,General Practice,161 Fort Washington Ave,New York,10032,11,11,0,0,0,0,,Icahn School Of Medicine At Mount Sinai,2024
+queens,Queens,1396902730,Ahmed Khalil,Vascular Surgery,8906 135th St,Jamaica,11418,11,11,0,0,0,0,yes,Jamaica Hospital; Tjh Medical Services Pc,2024
+manhattan,New York,1477547206,Thomas Maldonado,Vascular Surgery,530 1st Ave,New York,10016,11,11,0,0,0,0,yes,New York University,2024
+bronx,Bronx,1578912887,Charles Decarlo,Vascular Surgery,3400 Bainbridge Ave Fl 4,Bronx,10467,11,0,0,0,11,0,,Montefiore Medical Center,2024
+rochester,Monroe,1912976093,Atul Gupta,Diagnostic Radiology,1425 Portland Ave,Rochester,14621,11,0,0,0,11,0,,Clifton Springs Sanitarium Co; Rochester General Hospital; The Unity Hospital Of Rochester; United Memorial Medical Center; Western New York Medical Practice Pc,2024
+albany,Albany,1891818233,Lawrence Keating,Interventional Radiology,47 New Scotland Ave,Albany,12208,11,0,0,0,11,0,,Albany Medical Center Hospital; Albany Medical College; Columbia Memorial Hospital; Community Care Physicians Pllc; Ellis Hospital,2024
+manhattan,New York,1003201146,Matthew Chiarello,Diagnostic Radiology,550 1st Ave,New York,10016,11,0,0,0,0,11,,Advanced Radiology Solutions; Coastal Imaging Llc; Empire State Radiology P C; Health Village Imaging Llc,2024
+albany,Albany,1629369657,Anuj Malhotra,Interventional Radiology,47 New Scotland Ave,Albany,12208,11,0,0,0,0,11,,Albany Medical Center Hospital; Columbia Memorial Hospital; Heart And Health Pllc; Kings Physician Services Pc; New York University; Weill Cornell Imaging At New York Presbyterian,2024
