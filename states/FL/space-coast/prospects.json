@@ -35,7 +35,7 @@
       "address": "ASC: 1305 S Apollo Blvd, Suite 100, Melbourne, FL 32901. Cardiology office: 2200 W Eau Gallie Blvd, Suite 200, Melbourne, FL 32935",
       "phone": "ASC (321) 952-9009 (AHCA); AHCA mailing line (727) 692-8882; Medical Associates of Brevard (321) 253-2900 / cardiology office (321) 255-1500 (NPI)",
       "contact": "Krishna Patel – ASC Administrator (AHCA; NPI lists Sheree Leppinen as administrator); physician officers Dr. Dinesh Patel, Dr. Gopal Gadodia, Dr. Rakesh Patel (AHCA board members/officers; interventional cardiologists)",
-      "notes": "AHCA: Cardio-Solz LLC 90%, CCA OpCo Holdco Melbourne LLC 10%; managed by CCA Management LLC (officers from Heart Beat Health Parent LLC). Physician-majority, so kept tier A with the partner in chain. Dr. Dinesh Patel billed office diagnostic caths (93458/93460, place of service O) in 2024. Medical Associates of Brevard is a large multi-specialty group with 10+ Brevard offices. Its ownership was not checked: verify. Its IR physician Dr. Akash Patel is listed separately (SCVIR row). CCA OpCo holds 10% and manages. ASC website per AHCA profile; cardiology group site is mabmd.com (Eau Gallie office page: https://www.mabmd.com/locations/melbourne.html).",
+      "notes": "AHCA: Cardio-Solz LLC 90%, CCA OpCo Holdco Melbourne LLC 10%; managed by CCA Management LLC (officers from Heart Beat Health Parent LLC). Physician-majority, so kept tier A with the partner in chain. Dr. Dinesh Patel billed office diagnostic caths (93458/93460, place of service O) in 2024. Medical Associates of Brevard is a large multi-specialty group with 10+ Brevard offices. Its ownership was not checked: verify. Its IR physician Dr. Akash Patel is listed separately (SCVIR row). CCA OpCo holds 10% and manages. ASC website per AHCA profile; cardiology group site is mabmd.com (Eau Gallie office page: https://www.mabmd.com/locations/melbourne.html). Gap pass 2026-12-14: Space Coast Vascular Inc (Dr. Peter Dovgan, vascular surgeon, 655 S Apollo Blvd, Melbourne; (321) 751-2707; NPI 1598938250) joined Medical Associates of Brevard in 2009 and bills through it: Medicare 2024 102 office services (42 PAD, 60 vein). Pitch with the MAB group, not separately.",
       "chain": "Heart Beat Health / CCA OpCo",
       "website": "www.cardiosolz.com",
       "sources": [
@@ -47,7 +47,8 @@
         "npiregistry.cms.hhs.gov (NPI 1720109598)",
         "data.cms.gov 2024 Medicare Physician & Other Practitioners by Provider and Service (NPI 1316160161)",
         "mabmd.com/type/cardiology/",
-        "reviews.rater8.com (Medical Associates of Brevard cardiology)"
+        "reviews.rater8.com (Medical Associates of Brevard cardiology)",
+        "spacecoastliving.com/peter-s-dovgan-m-d/"
       ],
       "status": "Not contacted",
       "email": "Not public – call the office"
@@ -617,15 +618,37 @@
       "address": "3755 7th Ter, Suite 202, Vero Beach, FL 32960 (practice location on Wazni, PLLC NPI)",
       "phone": "(800) 991-6117 (UVVC central line)",
       "contact": "Kevin McGovern – CFO (NPI authorized official); corporate procurement, HQ Tampa",
-      "notes": "Opening reported in a news item (\"United Vein & Vascular Centers Brings Specialized Vein Care to Vero Beach's Medical District\"). Chain already logged. Location page confirmed (3755 7th Ter, Suite 202; opened 10/26/2026 per PR Newswire, led by Dr. James Estes).",
+      "notes": "Opening reported in a news item (\"United Vein & Vascular Centers Brings Specialized Vein Care to Vero Beach's Medical District\"). Chain already logged. Location page confirmed (3755 7th Ter, Suite 202; opened 10/26/2026 per PR Newswire, led by Dr. James Estes). Gap pass 2026-12-14: also a Port St. Lucie site (St. Lucie County), 295 NW Peacock Blvd (WebMD lists United Vein Centers there): Medicare 2024 503 office vein ablations (Drs. Forrest Rubenstein, Rafael Quinones, Randall Orem, who bill through Wazni, PLLC; some also through USA Vascular Centers of Miami). Seed named it after Surgical Specialists of Central Florida Inc (Dr. Quinones' other group, Ocoee).",
       "chain": "United Vein & Vascular Centers",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1114353026)",
-        "webull.com/news/15815303566602240"
+        "webull.com/news/15815303566602240",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)"
       ],
       "website": "unitedveincenters.com/find-a-clinic/florida/vero-beach",
       "status": "Not contacted",
       "email": "Not public – call the office"
+    },
+    {
+      "tier": "C",
+      "facility": "AQUA Vein Center at Water's Edge Dermatology – Sebastian",
+      "type": "Dermatology chain vein centre",
+      "specialties": "Vein ablation, sclerotherapy",
+      "address": "7765 144th St, Suite 1, Sebastian, FL 32958 (Indian River edge)",
+      "phone": "(772) 388-3551 (NPI, Dr. Koziarski)",
+      "website": "wederm.com/Sebastian",
+      "contact": "Dr. John Koziarski, MD – vein surgeon (also listed at Water's Edge sites in Avon Park, Merritt Island, Vero Beach, Fort Pierce and Palm Bay); corporate procurement (not public)",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: 123 office vein ablations, billed through Aqua Dermatology of Florida, PA. Water's Edge Dermatology and Riverchase Dermatology rebranded their parent as AQUA Dermatology (owned by Gryphon Investors and GTCR, per press release). One corporate pitch covers this and the Palm Beach, Charlotte, Fort Myers/Naples and Sarasota/Bradenton sites. Added in the Medicare gap pass 2026-12-14.",
+      "chain": "Water's Edge Dermatology",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1710971155 – John Koziarski)",
+        "wederm.com/Sebastian",
+        "prnewswire.com/news-releases/waters-edge-dermatology-and-riverchase-dermatology-rebrand-as-aqua-dermatology-301517519.html",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)",
+        "data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)"
+      ]
     }
   ]
 }

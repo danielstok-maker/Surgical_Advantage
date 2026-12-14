@@ -6,15 +6,15 @@ Owned by the **FL state chat**. Only that chat edits this folder (helpers write 
 
 | Area | Folder | Status | Notes |
 |---|---|---|---|
-| Miami-Dade & Broward | `miami-dade-broward` | Done | 26 (A 9 · B 8 · C 9), verified 2026-12-11 against AHCA licence profiles + NPI (was 27: two Aran Eye ASCs merged; Miami Surgical Suites B→C). Websites checked 2026-12-11. |
-| Palm Beach | `palm-beach` | Done | 36 (A 12 · B 13 · C 11), 2026-12-11. All 46 licensed county ASCs reviewed via AHCA (ownership %); NPI + CMS ASC file cross-checks. Palm Vascular Centers and South Florida Vascular Associates skipped (in Miami-Dade & Broward). |
-| Tampa Bay | `tampa-bay` | Done | 35 (A 12 · B 13 · C 10), 2026-12-11. Hillsborough, Pinellas, Pasco. ASCs from AHCA licence profiles (ownership %), practices from NPI. Practice-site details marked "verify". |
-| Orlando | `orlando` | Done | 36 (A 13 · B 11 · C 12), 2026-12-11. Orange, Seminole, Osceola. All 50 licensed ASCs reviewed via AHCA ownership (17 hospital-owned left out); practices via NPI; QuadA checked (cosmetic suites only). Tier A thin past top 5. |
+| Miami-Dade & Broward | `miami-dade-broward` | Done | 32 (A 15 · B 8 · C 9) after the Medicare gap pass 2026-12-14 (+6 A). Was 26, verified 2026-12-11 against AHCA licence profiles + NPI (was 27: two Aran Eye ASCs merged; Miami Surgical Suites B→C). Websites checked 2026-12-11. |
+| Palm Beach | `palm-beach` | Done | 37 (A 13 · B 13 · C 11) after the Medicare gap pass 2026-12-14 (+1 A); 36 on 2026-12-11. All 46 licensed county ASCs reviewed via AHCA (ownership %); NPI + CMS ASC file cross-checks. Palm Vascular Centers and South Florida Vascular Associates skipped (in Miami-Dade & Broward). |
+| Tampa Bay | `tampa-bay` | Done | 42 (A 19 · B 13 · C 10) after the Medicare gap pass 2026-12-14 (+7 A, incl. 2 Polk and 1 Hernando edge rows); 35 on 2026-12-11. Hillsborough, Pinellas, Pasco. ASCs from AHCA licence profiles (ownership %), practices from NPI. Practice-site details marked "verify". |
+| Orlando | `orlando` | Done | 41 (A 18 · B 11 · C 12) after the Medicare gap pass 2026-12-14 (+5 A, incl. 2 Volusia edge rows); 36 on 2026-12-11. Orange, Seminole, Osceola. All 50 licensed ASCs reviewed via AHCA ownership (17 hospital-owned left out); practices via NPI; QuadA checked (cosmetic suites only). Tier A thin past top 5. |
 | Jacksonville | `jacksonville` | Done | 36 (A 12 · B 13 · C 11), 2026-12-11 (was 38: First Coast Vein and Coastal Vein & Vascular merged into Ponte Vedra Vein Institute in the flags pass). Duval, St. Johns, Clay, Nassau. All 42 licensed ASCs reviewed via AHCA ownership; practices via NPI. Nassau/Clay thin; hospital systems dominate. |
 | Fort Myers/Naples | `fort-myers-naples` | Done | 55 (A 13 · B 21 · C 21), 2026-12-11. Lee, Collier. All 51 licensed ASCs via AHCA ownership (independents listed rather than dropped); NPI; 2024 Medicare office billing sweep. Charlotte County not covered (leads noted below). |
-| Sarasota/Bradenton | `sarasota-bradenton` | Done | 32 (A 12 · B 12 · C 8), 2026-12-11. Sarasota, Manatee. All 26 licensed ASCs via AHCA ownership; NPI; 2024 Medicare office billing. No independent IR office lab confirmed. |
-| Space Coast | `space-coast` | Done | 33 (A 12 · B 14 · C 7), 2026-12-11 (was 34: Joseph Wasselle removed, Orlando Health-employed). Brevard + Indian River edge (rows labelled). All 28 licensed ASCs reviewed via AHCA ownership; NPI; 2024 Medicare billing for office procedures. |
-| Gainesville/Ocala | `gainesville-ocala` | Done | 36 (A 15 · B 13 · C 8), 2026-12-11. Alachua, Marion + Sumter (The Villages) and Citrus (Alachua thin). All 35 licensed ASCs via AHCA ownership; NPI; 2024 Medicare office billing. Tier A strong for ~8, rest small vein offices. |
+| Sarasota/Bradenton | `sarasota-bradenton` | Done | 33 (A 12 · B 12 · C 9) after the Medicare gap pass 2026-12-14 (+1 C); 32 on 2026-12-11. Sarasota, Manatee. All 26 licensed ASCs via AHCA ownership; NPI; 2024 Medicare office billing. No independent IR office lab confirmed. |
+| Space Coast | `space-coast` | Done | 34 (A 12 · B 14 · C 8) after the Medicare gap pass 2026-12-14 (+1 C; UVVC row now also covers Port St. Lucie); 33 on 2026-12-11 (was 34: Joseph Wasselle removed, Orlando Health-employed). Brevard + Indian River edge (rows labelled). All 28 licensed ASCs reviewed via AHCA ownership; NPI; 2024 Medicare billing for office procedures. |
+| Gainesville/Ocala | `gainesville-ocala` | Done | 39 (A 18 · B 13 · C 8) after the Medicare gap pass 2026-12-14 (+3 A, incl. Lady Lake); 36 on 2026-12-11. Alachua, Marion + Sumter (The Villages) and Citrus (Alachua thin). All 35 licensed ASCs via AHCA ownership; NPI; 2024 Medicare office billing. Tier A strong for ~8, rest small vein offices. |
 | Tallahassee | `tallahassee` | Done | 13 (A 3 · B 4 · C 6), 2026-12-11. Leon (Gadsden, Wakulla, Jefferson checked: no ASCs or relevant providers). All 11 licensed ASCs via AHCA ownership. Thin: TMH and HCA employ most vascular/cardiology physicians. |
 | Pensacola | `pensacola` | Done | 20 (A 6 · B 8 · C 6), 2026-12-11. Escambia, Santa Rosa, Okaloosa. All 18 licensed core-county ASCs via AHCA ownership; Walton has none. The 3 Bay County edge rows moved to Panama City 2026-12-11. |
 | Charlotte County | `charlotte` | Done | 18 (A 12 · B 1 · C 5), reviewed 2026-12-11. Charlotte + Englewood. All 6 licensed ASCs via AHCA ownership; NPI; 2024 Medicare office billing; CMS reassignment for independence. Thin: one independent ASC; 7 of 12 tier A are cardiology offices without an office lab. No practice websites found. |
@@ -23,7 +23,7 @@ Owned by the **FL state chat**. Only that chat edits this folder (helpers write 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search FL <folder>`.
 
-All 11 original FL areas done 2026-12-11: 364 prospects (A 124 · B 130 · C 110). Follow-ups done: Charlotte County (18), Panama City/Bay County (9; Pensacola down to 20). FL total 385 (A 135 · B 132 · C 118) after the flags pass (was 388).
+All 11 original FL areas done 2026-12-11: 364 prospects (A 124 · B 130 · C 110). Follow-ups done: Charlotte County (18), Panama City/Bay County (9; Pensacola down to 20). FL total 385 (A 135 · B 132 · C 118) after the flags pass (was 388). **After the Medicare gap pass (2026-12-14): 409 (A 157 · B 132 · C 120).**
 
 ### Panama City / Bay County: top leads
 1. Cardiovascular Surgical Institute of NW Florida / Econfina Cardiology Group (625 W Baldwin Rd): cardiology ASC with two cath labs, licensed 12/2025, Medicare 1/2026; Compass Surgical Partners development partner; only 36% ownership shown (check Compass stake).
@@ -323,3 +323,50 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
   - VBC Spine OpCo, LLC: South Florida Same Day SC (soflosameday.com). Miami-Dade & Broward, B.
   - Vein911 (independent multi-site vein group): Vein911 Vein Treatment Centers (vein911.com). Tampa Bay, A.
 - **Still "verify" before outreach:** Qamar's current OIG/SAM status; whether Amelia Island and Naples Vascular are open; when St Cloud opens; the CVICFL link for Comprehensive Vein Center; Durbin's owners; CVAUSA's stake in Citrus; whether Ponte Vedra Vein is tied to Radiology Partners. Not in this pass: Fort Myers Children's SC address, CVI Pensacola's move to 4451 Bayou Blvd, Metro Vein Lady Lake, the DISC/NSCOA/SurgiCath manager names.
+
+**Medicare gap pass 2026-12-14:** FL now **409 (A 157 · B 132 · C 120)**, was 385. Worked the 35 unlisted, non-hospital sites in `coordination/medicare-seed/FL.csv` with 100+ office services, plus the 51 matching billing groups in `FL_groups.csv`. Each site was checked against the NPI registry and web directories. Every new row's notes give its Medicare 2024 office volume and code mix. Practice websites were mostly not found ("None found"). Nothing was sent, and no emails were guessed.
+
+- **Added (24 rows: 22 A, 2 C):**
+  - **Miami-Dade & Broward +6 A:** Miami Vascular Center (Dr. Pablo Guala, Hialeah; it is the "Efrain Camara Medical Center" seed row, 802 PAD; bills through Sunlite Medical Associates); Wound Care & Limb Salvage Group of Miami (Dr. Manuel Gonzalez, 411); Elite Cardiovascular Surgeons of South Florida (178 vein); Vein & Vascular Center of South Florida (Pembroke Pines, 169 vein); Vascardio Heart & Vascular Institute + its new ASC (Hialeah, 148 PAD; check the ASC's AHCA licence); 4 Chambers Cardiology (112).
+  - **Tampa Bay +7 A:**
+    - Vascular Action LLC: dialysis access, Tampa 624 plus The Villages site 1,034.
+    - National Kidney Partners LLP: statewide physician-owned nephrology group with a vascular access center, HQ Hudson. 405 dialysis-access services at Clearwater.
+    - Heart & Vascular PLC / HeartnVascular: Dr. Oji Joseph, Lake Wales, **Polk**, 343 PAD.
+    - Vascular Intervention Partners: Dr. Manu Sehgal, Winter Haven, **Polk**, 343 dialysis access.
+    - Advanced Heart & Vascular Associates: Dr. Nader Chadda, Hudson, 203 PAD.
+    - Vein, Heart and Vascular Institute: Dr. Hesham Fakhri, 121 vein.
+    - St. Luke Heart Institute: Brooksville, **Hernando**, 134.
+  - **Orlando +5 A:** Florida Vein Care Specialists (Dr. Christopher Meyer; Winter Park/Davenport, 421 vein); Heart and Vascular Care PA (Dr. Pradip Baiju, outpatient cath lab, 107); Nephrology Associates of Central Florida (vascular access center, 218 dialysis); **Volusia edge:** Volusia-Flagler Vascular Center (Daytona, nephrology access center, 523 dialysis) and Suncoast Vein & Vascular Clinic (Port Orange, 134 vein).
+  - **Gainesville/Ocala +3 A:** Premier Vein Centers (Dr. Ravi Sharma, Homosassa, 409 vein); Lady Lake Family Medicine vein practice (Dr. John Burress, 150; Lake County, listed with the other Lady Lake sites); ICMD PA (Summerfield, 102; weak fit).
+  - **Palm Beach +1 A:** Dr. Robert L. Ullman PA (Boca Raton, 110 PAD), STATUS UNCERTAIN. He is registered in a Conviva (Humana) building, so check he is not Conviva-employed.
+  - **Space Coast +1 C:** AQUA Vein Center at Water's Edge Dermatology, Sebastian (123 vein).
+  - **Sarasota/Bradenton +1 C:** AQUA Dermatology vein service, Venice (Coast Dermatology address, 117 vein).
+- **Not added, already listed under another name (Medicare volume added to the existing row's notes):**
+  - Vein Specialists at Royal Palm Square (Magnant, Fort Myers, 731): missed because of 1500 vs 1510 Royal Palm Square.
+  - Florida Lakes Surgical, Sebring (760 vein; Highlands): it is the Florida Lakes Vein Center HQ already listed under Sarasota/Bradenton.
+  - Wazni PLLC sites are **United Vein & Vascular Centers**: Sun City Center (16553 S US 301, 328) and New Port Richey (4619 Little Rd, 258); Surgery Center of TBOplastics, Clearwater (Dr. Lilly, UVVC central phone, 111); Port St. Lucie 295 NW Peacock Blvd (503; seed named it Surgical Specialists of Central Florida; **St. Lucie** goes on the Space Coast UVVC row); Atlantic Kidney Center WPB (Dr. Georgeson; the address is a dialysis unit, so the volume is noted on the Palm Beach UVVC row).
+  - Musculoskeletal Institute, Clearwater (144): bills through Chris Pittman MD PA, so it is a Vein911 site.
+  - Warren Swee MD PA dba CLI Vascular Specialists (2580 Metrocentre, WPB, 329): the Palm Vascular Centers WPB site, already in the Palm Vascular row. Confirm Swee is still part of Palm Vascular.
+  - Space Coast Vascular (Dr. Dovgan, 102): part of Medical Associates of Brevard since 2009, noted on the Cardio Solz / MAB row.
+- **Dropped:**
+  - VDME LLC, Miramar (398 vein): a medical-equipment supplier address. The doctors (Mason Mandy, Zalekha Shair) are Metro Vein Centers surgeons in AZ/NY, and no Florida clinic was found.
+  - P3 Medical Services, Lake Mary: covered by the Nephrology Associates of Central Florida row (P3 may be its access-center or management entity; check).
+  - Pediatrix Medical Group (508 S Habana) and Conviva: co-tenant names only. The real practices (Fakhri, Ullman) were added.
+- **Group-file leads checked, not added:**
+  - Gracie Ventures (Dr. Mark Zuzga, 1840 Mease Dr): seed matches it to Clearwater Cardiovascular's Safety Harbor office. Check whether Zuzga is CCC.
+  - Vein & Vascular Experts PLLC, Lakeland (Polk, 169; hospital-flagged): the Dr. Suresh tie is already in the VVITB row's notes.
+  - Halifax, Steward Medical Group (Dr. Shalhoub, Vero; now Orlando Health), SMH Physician Services and Health First: hospital-employed.
+  - Mori Bean & Brooks, Northside Radiology and Florida Radiology Associates (Leesburg): radiology groups whose volume comes from radiologists shared across many groups.
+  - Certified Foot & Ankle: podiatry.
+  - Ocala Kidney Group, Melvin Seek and Tampa Bay Nephrology: Dr. Rogers' volume, covered by the Vascular Action row.
+  - Space Coast Cardiology Consultants, Ankem Ravindra MD PA (Lake City, Columbia County) and Shreeven LLC (Venice): the shared Aalok Patel / Qamar network, see the question below.
+  - Florida Kidney Physicians, Melbourne: Panoramic Health, a logged chain. Its Melbourne site isn't on a list yet; add it to the Panoramic row if wanted.
+- **Unassigned counties:** St. Lucie went to Space Coast (UVVC row), Hernando to Tampa Bay, Highlands was already listed (Florida Lakes), and Volusia went to Orlando as labelled edge rows. No new area folder was made. **Question:** Volusia/Flagler (Daytona, Port Orange, Palm Coast) was never searched for ASCs. Is it worth a small area later? The seed shows about 900 office services there. Polk (Lakeland/Winter Haven/Lake Wales) is also unsearched apart from these rows.
+- **Chains / chains.md:**
+  - **Water's Edge Dermatology** and **Riverchase Dermatology** are now one parent, **AQUA Dermatology** (Gryphon Investors + GTCR). Please merge the two rows (or rename to AQUA Dermatology and tell FL). New sites: Sebastian (Space Coast), Venice (Sarasota/Bradenton). Now 5 FL areas.
+  - **United Vein & Vascular Centers**: the Medicare billing entity is **Wazni, PLLC** (FL total 2,150 vein ablations, 16 doctors). Add Port St. Lucie, Sun City Center, New Port Richey and a Clearwater (2963 Gulf to Bay) site.
+  - **National Kidney Partners LLP**: physician-owned statewide nephrology group (Tampa Bay, Jacksonville, Broward, Treasure Coast). Listed once under Tampa Bay; worth a row in section 2 (independent multi-site groups).
+  - **Metro Vein Centers**: the FL billing trace (VDME, Miramar) leads to AZ/NY doctors. Still no real FL clinic, which supports the earlier doubt about the Lady Lake site.
+- **Questions:**
+  - Heart & Vascular PLC, Space Coast Cardiology Consultants, Marion Heart Associates, Ankem Ravindra MD PA and Shreeven LLC share the same ~10 cardiologists (Aalok Patel, Asad Qamar and others). This looks like one peripheral-lab network across Lake Wales, Brevard, Ocala, Lake City and Venice. Does main want it treated as one account? Only Lake Wales was added; the others are listed or tied to listed rows.
+  - Vascular Action LLC (CEO Kevin Pizzuti) owners are not public. It is tier A on the assumption that nephrologists own it; it becomes C if it turns out to be an Azura, DaVita or Panoramic JV.

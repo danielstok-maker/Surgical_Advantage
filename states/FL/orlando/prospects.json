@@ -670,6 +670,112 @@
       ],
       "status": "Not contacted",
       "email": "Not public – use website contact form / call office"
+    },
+    {
+      "tier": "A",
+      "facility": "Florida Vein Care Specialists, LLC (Dr. Christopher Meyer)",
+      "type": "Vein practice (office-based), multi-site",
+      "specialties": "Vein ablation (RF/laser/glue), phlebectomy",
+      "address": "201 N Lakemont Ave, Suite 700, Winter Park, FL 32792 (Orlando-area NPI); 40107 Highway 27, Davenport, FL 33837 (group NPI, Polk); 7450 Dr Phillips Blvd, Orlando (WellMed directory – verify)",
+      "phone": "(321) 252-0327 (Winter Park NPI); Davenport (863) 701-4808",
+      "website": "None found",
+      "contact": "Dr. Christopher G. Meyer, MD – Owner (NPI authorized official), surgeon",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: 421 office vein ablations at Winter Park (Dr. Meyer); billing group total 597 vein + 14 PAD allocated (913 unsplit, 5 doctors, one a radiologist shared with 8 groups). Multi-site: one agreement could cover all. NPIs last updated 2016; a MapQuest snapshot for Winter Park shows \"Closed\": confirm current offices. Not the same as Florida Vein Care and Cosmetic Center (Lake Mary). Added in the Medicare gap pass 2026-12-14.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1467795286 – Winter Park)",
+        "npiregistry.cms.hhs.gov (NPI 1689917445 – Davenport)",
+        "doctors.wellmedhealthcare.com/locations/details/15666",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)",
+        "data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Heart and Vascular Care, PA (Dr. Pradip Baiju)",
+      "type": "Interventional cardiology office with outpatient cath lab",
+      "specialties": "PAD angioplasty/atherectomy, vein ablation, cardiology",
+      "address": "1277 N Semoran Blvd, Suite 101, Orlando, FL 32807 (main); 908 W Magnolia St, Kissimmee (NPI); directories also list Lake Underhill Rd and Orange City",
+      "phone": "(407) 730-8970 (NPI + practice site)",
+      "website": "my.officite.com/0071251",
+      "contact": "Dr. Pradip B. Baiju, MD – Owner (NPI authorized official), interventional cardiologist; Robyn Kempf, PA",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: 107 office services (84 PAD, 23 vein). Practice site says Dr. Baiju owns and operates it and does procedures in an \"Outpatient Catheterization Lab\"; PAD is his main focus (Orlando Magazine 2023 spotlight). AdventHealth directory profile = privileges, probably. Added in the Medicare gap pass 2026-12-14.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1528349743)",
+        "my.officite.com/0071251/vascular-care",
+        "orlandomagazine.com/?p=267212",
+        "adventhealth.com/doctors/pradip-b-baiju-md-1831192186",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Nephrology Associates of Central Florida, P.A. (vascular access center)",
+      "type": "Nephrology group with vascular access center (office-based)",
+      "specialties": "Dialysis access (fistulagram, angioplasty), vascular labs; general nephrology",
+      "address": "NPI address 2180 W SR 434, Suite 1164, Longwood, FL 32779; Lake Mary office 766 N Sun Dr, Suite 3030, Lake Mary, FL 32746 (where Dr. Maya's access work is registered); job listing gives main office 807 S Orlando Ave, Suite C, Winter Park",
+      "phone": "(407) 894-4693 (NPI); Lake Mary (407) 444-2800",
+      "website": "None found",
+      "contact": "Uday Ranjit – Owner (NPI authorized official); Dr. Ivan Maya, MD, Dr. Paul Dreyer, MD, Dr. Robert Sullivan, MD – nephrologists",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: group 218 office dialysis-access services (3 nephrologists; 105 at Lake Mary). The group says it runs a Vascular Access Center and two vascular labs (site not stated). NPPES shows P3 Medical Services Inc / P3 Medical Inc at the Lake Mary address: possibly the access-center entity or a management company – check. 75 Medicare members. Confirm no Azura/Fresenius or Panoramic tie. Added in the Medicare gap pass 2026-12-14.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1346297173)",
+        "jobs.aapc.com/company/34237/nephrology-associates-of-central-fl/",
+        "nejmcareercenter.org/employer/391143/nephrology-associates-of-central-florida-p-a-/",
+        "doctor.webmd.com/practice/nephrology-associates-of-central-florida-pa-0d883fc9-4703-e211-a42b-001f29e3eb44",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)",
+        "data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Volusia-Flagler Vascular Center, LLC (Volusia edge – Daytona Beach)",
+      "type": "Dialysis-access center (nephrology, office-based)",
+      "specialties": "Dialysis access: fistulagram, angioplasty, stents",
+      "address": "1180 N Williamson Blvd, Suite 100, Daytona Beach, FL 32114 (NPI practice location); older NPI address 1873 N Clyde Morris Blvd, Suite 101B (MapQuest marks that one closed). Volusia County – outside our planned areas.",
+      "phone": "(386) 274-4244 (NPI)",
+      "website": "None found",
+      "contact": "Vinayak Purandare – Manager (NPI authorized official); Dr. Daniel Patel, MD – nephrologist; Nephrology Consultants PA (Dr. Vinod Patel, CEO; 544 Health Blvd, Daytona Beach; (386) 258-6522)",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: 523 office dialysis-access services (Dr. Daniel Patel, who bills through both Volusia-Flagler Vascular Center and Nephrology Consultants PA). Appears to be the access center of the local nephrology group: independent nephrology-owned, tier A. NPI updated 3/2025. Volusia/Flagler has no area of its own; added to Orlando as the nearest, labelled. Added in the Medicare gap pass 2026-12-14.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1700119724)",
+        "npiregistry.cms.hhs.gov (NPI 1669683769 – Daniel Patel)",
+        "npiregistry.cms.hhs.gov (NPI 1619900131 – Nephrology Consultants PA)",
+        "npifinder.com/1700119724/volusia-flagler-vascular-center-llc",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)",
+        "data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Suncoast Vein & Vascular Clinic (Dr. Sukhender Singireddy) (Volusia edge – Port Orange)",
+      "type": "Interventional radiology vein/PAD office",
+      "specialties": "Vein ablation (EVLT since 2002), PAD treatment",
+      "address": "1728 Dunlawton Ave, Suite 5, Port Orange, FL 32127 (main); 385 Palm Coast Pkwy SW, Unit 2, Palm Coast, FL 32137 (Flagler). Volusia County – outside our planned areas.",
+      "phone": "(386) 304-3404 (NPI + Doximity)",
+      "website": "None found",
+      "contact": "Dr. Sukhender R. Singireddy, MD – Founder & Director, interventional radiologist; Swapna Singireddy – Practice Manager (NPI authorized official)",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: 134 office vein ablations (one doctor). Independent; says it was the first outpatient EVLT clinic in Volusia/Flagler. One MapQuest snapshot shows \"Closed\": confirm. Not related to Suncoast Vein Care (St. Petersburg). Added to Orlando as the nearest area, labelled. Added in the Medicare gap pass 2026-12-14.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1750564696)",
+        "vitals.com/doctors/sukhender-singireddy-82f0g0",
+        "manta.com/mb_55_D0031CCG_3A0/vein_removal/port_orange_fl",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)"
+      ]
     }
   ]
 }

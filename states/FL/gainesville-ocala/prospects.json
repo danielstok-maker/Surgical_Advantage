@@ -714,6 +714,67 @@
       "status": "Not contacted",
       "website": "metroveincenters.com",
       "email": "Not public – call the office"
+    },
+    {
+      "tier": "A",
+      "facility": "Premier Vein Centers (Ravi Sharma MD PA) – Homosassa",
+      "type": "Vascular/vein surgery office (office-based)",
+      "specialties": "Vein ablation (EVLA, VenaSeal, Varithena), microphlebectomy, sclerotherapy",
+      "address": "7767 S Suncoast Blvd, Homosassa, FL 34446 (Citrus County, main); The Villages office (address not confirmed); MapQuest also lists 17820 SE 109th Ave, Suite 109, Summerfield – verify",
+      "phone": "(352) 621-0777 (NPI + directories)",
+      "website": "None found",
+      "contact": "Dr. Ravi Sharma, MD – Owner (NPI authorized official), cardiovascular surgeon / vein specialist",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: 409 office vein ablations (one doctor). Independent solo practice; HCA hospital privileges (Vitals). One MapQuest snapshot shows \"Closed\" (older \"Premiere Vein Center\" listing): confirm. Added in the Medicare gap pass 2026-12-14.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1457587438)",
+        "ifoundmydoctor.com/practices/premier-vein-centers-homosassa/",
+        "vitals.com/doctors/ravi-sharma-zdnomh",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Lady Lake Family Medicine – vein practice (Family Health Enterprises Inc, Dr. John Burress)",
+      "type": "Family medicine office with vein clinic (office-based)",
+      "specialties": "Vein ablation, phlebology",
+      "address": "607 Highway 466, Lady Lake, FL 32159 (Lake County, The Villages edge)",
+      "phone": "(352) 259-7994 (NPI + directories)",
+      "website": "None found",
+      "contact": "Dr. John D. Burress, DO – President (NPI authorized official), family medicine; board certified in venous & lymphatic medicine",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: 150 office vein ablations (one doctor). Small but buys its own ablation supplies. Also runs the Burress Center for Cellular & Regenerative Medicine (Joint Regeneration of Florida LLC). Lake County isn't a planned area; listed here with the other Lady Lake / Villages sites (the Medicare seed maps Lake to Orlando). Added in the Medicare gap pass 2026-12-14.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1538192075)",
+        "vitals.com/doctors/john-burress-q00vbm",
+        "doximity.com/pub/john-burress-do-3d3e0f5a",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)",
+        "data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "ICMD PA (Dr. Fariborz Delbakhsh)",
+      "type": "Internal medicine office with vein ablation",
+      "specialties": "Vein ablation",
+      "address": "10770 SE 173rd St, Summerfield, FL 34491 (main, Marion County); also 4767 County Road 466A, Wildwood and 33006 Professional Dr, Suite 102, Leesburg (NPI)",
+      "phone": "(352) 455-2026 (NPI)",
+      "website": "None found",
+      "contact": "Dr. Fariborz Delbakhsh, MD – Owner/President (NPI authorized official), internist",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: 102 office vein ablations (one doctor; also bills through Delcare PA). Weak fit: small internal-medicine practice; no website or press found. Verify the vein service is current. Added in the Medicare gap pass 2026-12-14.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1962091520)",
+        "npiregistry.cms.hhs.gov (NPI 1548299712 – Fariborz Delbakhsh)",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)",
+        "data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)"
+      ]
     }
   ]
 }

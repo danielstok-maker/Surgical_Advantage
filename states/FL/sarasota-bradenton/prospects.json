@@ -99,13 +99,14 @@
       "address": "9114 Town Center Pkwy, Suite 101, Lakewood Ranch, FL 34202; Venice office 1217 Jacaranda Blvd (alt. 19790 Wellen Park Blvd); HQ 4759 Lakeview Dr, Sebring, FL (Highlands County)",
       "phone": "(941) 866-8989 (sponsored articles, Lakewood Ranch/Venice) – Sebring HQ (863) 402-5600 (NPI)",
       "contact": "Dr. Thomas C. 'T.C.' Lackey II, DO – Founder/Owner, Surgeon",
-      "notes": "Very high office volume: 2024 Medicare (Sebring NPI address) 36465 989, 36466 183, 36482 689, 36483 71 (VenaSeal). HQ is Sebring, outside our planned FL areas, so listed here once with its two local offices. Lakewood Ranch office hours reportedly Tue/Thu only. Office addresses conflict across directories – verify. Lakewood Ranch location page; main site floridalakesveincenter.com (also Venice, Wellen Park, Sebring, Fort Myers).",
+      "notes": "Very high office volume: 2024 Medicare (Sebring NPI address) 36465 989, 36466 183, 36482 689, 36483 71 (VenaSeal). HQ is Sebring, outside our planned FL areas, so listed here once with its two local offices. Lakewood Ranch office hours reportedly Tue/Thu only. Office addresses conflict across directories – verify. Lakewood Ranch location page; main site floridalakesveincenter.com (also Venice, Wellen Park, Sebring, Fort Myers). Medicare 2024 (gap pass 2026-12-14): 760 office vein ablations registered at the Sebring HQ, 4759 Lakeview Dr (Dr. Thomas Lackey, Florida Lakes Surgical PLLC) – one of the busiest vein offices in FL.",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1114955598) – Thomas Lackey DO",
         "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1114955598, office vein codes)",
         "tebra.com/care/practice/florida-lakes-vein-center-408705",
         "yourobserver.com/news/2025/apr/24/bringing-old-school-care-to-modern-vein-treatments",
-        "mapquest.com/us/florida/florida-lakes-vein-center-429331852"
+        "mapquest.com/us/florida/florida-lakes-vein-center-429331852",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)"
       ],
       "website": "lakewoodranch.floridalakesveincenter.com",
       "email": "Not public – call office / use website contact form",
@@ -626,6 +627,26 @@
         "usaveinclinics.com/?p=24542"
       ],
       "status": "Not contacted"
+    },
+    {
+      "tier": "C",
+      "facility": "AQUA Dermatology vein service – Venice (Coast Dermatology and Skin Cancer Center)",
+      "type": "Dermatology chain vein service",
+      "specialties": "Vein ablation",
+      "address": "21550 Angela Ln, Venice, FL 34293",
+      "phone": "(941) 493-7400 (NPI, Dr. Youssef)",
+      "website": "None found",
+      "contact": "Dr. Gabriel Youssef, MD – family physician doing vein work; corporate procurement (not public)",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: 117 office vein ablations (36475), billed through Aqua Dermatology of Florida, PA. NPPES lists Coast Dermatology and Skin Cancer Center PA at the address; link to AQUA by billing only – verify the brand on site. Chain: Water's Edge / Riverchase rebranded as AQUA Dermatology (Gryphon Investors, GTCR). Added in the Medicare gap pass 2026-12-14.",
+      "chain": "Water's Edge Dermatology",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1174974950 – Gabriel Youssef)",
+        "prnewswire.com/news-releases/waters-edge-dermatology-and-riverchase-dermatology-rebrand-as-aqua-dermatology-301517519.html",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)",
+        "data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)"
+      ]
     }
   ]
 }
