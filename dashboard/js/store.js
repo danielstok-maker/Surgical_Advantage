@@ -297,12 +297,13 @@
                priority: v.priority, new_build: v.new_build, stage: v.stage, days_in_stage: v.days_in_stage,
                next_step: v.next_step, next_step_date: v.next_step_date, current_gpo: q.current_gpo || "", gpo_end_date: q.gpo_end || "",
                distributors: q.distributors || "", top_categories: q.categories || "", site_ids: a.site_ids.join(" "),
-               website: v.website, phone: v.phone, open_issue_count: v.issues.length };
+               website: v.website, phone: v.phone, referral_source: !!a.referral_source, medicare_2024_office_services: a.medicare_total || "", open_issue_count: v.issues.length };
     });
     const Site = R.sites.map((s) => ({ id: s.id, account_id: s.account_id, chain_id: s.chain_id, facility: s.facility, tier: s.tier,
       type: s.type, category: s.category, specialties: s.specialties, address: s.address, city: s.city, state: s.state, zip: s.zip,
       area: s.area, phone: s.phone, website: s.website, email: s.email, contact_text: s.contact_text, notes: s.notes,
-      chain_raw: s.chain_raw, research_status: s.research_status, size_signal: s.size_signal.join("; "),
+      chain_raw: s.chain_raw, research_status: s.research_status, website_status: s.website_status || "", referral_source: !!s.referral_source,
+      medicare_2024_office_services: s.medicare ? s.medicare.total : "", size_signal: s.size_signal.join("; "),
       sources: s.sources.join(" ; "), flags: s.flags.map((f) => f.kind + " (" + f.field + ")").join("; "), lat: s.lat, lng: s.lng,
       source_file: s.source_file }));
     const Chain = R.chains.map((c) => ({ id: c.id, name: c.name, account_id: c.account_id, site_count: c.site_ids.length,

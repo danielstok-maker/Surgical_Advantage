@@ -60,11 +60,14 @@ def street_norm(addr):
     return norm(a)
 
 def clean_website(w):
+    """(url, note, status): status is "found", "none_found" (researched: the practice has no site) or "unknown"."""
     w = (w or "").strip()
     low = w.lower()
-    if not w or low.startswith("none found") or low.startswith("not confirmed") or low.startswith("not public"):
-        return "", w
-    return w, ""
+    if low.startswith("none found"):
+        return "", w, "none_found"
+    if not w or low.startswith("not confirmed") or low.startswith("not public"):
+        return "", w, "unknown"
+    return w, "", "found"
 
 # ---------------------------------------------------------------- flags
 
@@ -388,6 +391,85 @@ def match_site(idm, st, name_n, zip5, phone10, street_n):
             return hits[0]
     return None
 
+def assign_ids(rows, idm, now):
+    """Permanent site IDs for every research row. Pass 1: exact name + ZIP. Pass 2 (rows still unmatched):
+    phone + ZIP, then street + ZIP, among IDs nobody has claimed. Pass 3: a row matched by name to a recently
+    created ID takes back an older, now-unclaimed ID with the same phone + ZIP (or street + ZIP and a shared name
+    word), i.e. a facility that was renamed in the research. The newer ID is retired ("merged_into")."""
+    keys = []
+    for f in rows:
+        st = f["_state"]; addr1 = first_address(f.get("address", ""))
+        keys.append({"st": st, "zip": parse_zip(addr1, st) or parse_zip(f.get("address", ""), st), "name_n": norm(f["facility"]),
+                     "phone10": first_phone(f.get("phone", "")), "street_n": street_norm(f.get("address", "")),
+                     "words": set(w for w in re.findall(r"[a-z]{4,}", f["facility"].lower()) if w not in ("center", "surgery", "surgical", "medical", "associates", "vascular", "group"))})
+    live = [e for e in idm["sites"] if not e.get("merged_into")]
+    claimed, hits = set(), [None] * len(rows)
+    def pick(cands):
+        cands = [e for e in cands if e["site_id"] not in claimed]
+        return cands[0] if len(cands) == 1 else None
+    for i, k in enumerate(keys):
+        e = pick([e for e in live if e["state"] == k["st"] and e["name_n"] == k["name_n"] and e["zip"] == k["zip"]])
+        if e: hits[i] = e; claimed.add(e["site_id"])
+    for test in (lambda e, k: k["phone10"] and e["phone10"] == k["phone10"] and e["zip"] == k["zip"],
+                 lambda e, k: k["street_n"] and e["street_n"] == k["street_n"] and e["zip"] == k["zip"],
+                 lambda e, k: k["phone10"] and e["phone10"] == k["phone10"] and e["name_n"] == k["name_n"]):   # moved: same name + phone, new address
+        for i, k in enumerate(keys):
+            if hits[i]: continue
+            e = pick([e for e in live if e["state"] == k["st"] and test(e, k)])
+            if e: hits[i] = e; claimed.add(e["site_id"])
+    for i, k in enumerate(keys):
+        e = hits[i]
+        if not e: continue
+        older = [o for o in live if o["site_id"] not in claimed and o["state"] == k["st"] and o["site_id"] < e["site_id"] and (
+                 (o["zip"] == k["zip"] and ((k["phone10"] and o["phone10"] == k["phone10"]) or (k["street_n"] and o["street_n"] == k["street_n"]
+                      and k["words"] & set(re.findall(r"[a-z]{4,}", o.get("facility", "").lower())))))
+                 or (k["phone10"] and o["phone10"] == k["phone10"] and o["name_n"] == k["name_n"]))]
+        if len(older) == 1 and e.get("first_seen", "") >= older[0].get("first_seen", ""):
+            o = older[0]
+            e["merged_into"] = o["site_id"]; claimed.discard(e["site_id"])
+            o.setdefault("renamed_from", []).append(o.get("facility", ""))
+            hits[i] = o; claimed.add(o["site_id"])
+    for i, (f, k) in enumerate(zip(rows, keys)):
+        e = hits[i]
+        if e:
+            e.update(name_n=k["name_n"], zip=k["zip"], phone10=k["phone10"], street_n=k["street_n"], facility=f["facility"], area=f["_area_slug"], last_seen=now)
+        else:
+            e = {"site_id": "SI-%05d" % idm["next_site"], "account_id": "SA-%05d" % idm["next_account"],
+                 "state": k["st"], "name_n": k["name_n"], "zip": k["zip"], "phone10": k["phone10"], "street_n": k["street_n"],
+                 "facility": f["facility"], "area": f["_area_slug"], "first_seen": now, "last_seen": now}
+            idm["next_site"] += 1; idm["next_account"] += 1
+            idm["sites"].append(e)
+        hits[i] = e; claimed.add(e["site_id"])
+    return hits, claimed
+
+# ---------------------------------------------------------------- Medicare office volume (coordination/medicare-seed, read-only)
+
+def load_medicare():
+    import csv
+    out = {}
+    for path in glob.glob(os.path.join(ROOT, "coordination", "medicare-seed", "[A-Z][A-Z].csv")):
+        for r in csv.DictReader(open(path, encoding="utf-8")):
+            k = street_norm(r.get("address", "")) + (r.get("zip") or "")[:5]
+            try:
+                rec = {"total": int(r.get("total_services") or 0), "pad": int(r.get("svc_pad") or 0), "vein": int(r.get("svc_vein") or 0),
+                       "dialysis": int(r.get("svc_dialysis") or 0), "embo": int(r.get("svc_embo") or 0),
+                       "doctors": int(r.get("n_doctors") or 0), "year": r.get("data_year", ""), "source": "CMS 2024 physician data (coordination/medicare-seed)"}
+            except ValueError:
+                continue
+            if k and (k not in out or rec["total"] > out[k]["total"]):
+                out[k] = rec
+    return out
+MEDICARE = {}
+
+def medicare_for(f, addr1, zip5):
+    m = MEDICARE.get(street_norm(addr1) + zip5)
+    if m:
+        return m
+    t = re.search(r"Medicare 2024:\s*([\d,]+)\s+office ([^.;]*)", f.get("notes", ""))
+    if t:
+        return {"total": int(t.group(1).replace(",", "")), "detail": t.group(2).strip(), "year": "2024", "source": "research notes"}
+    return None
+
 # ---------------------------------------------------------------- main
 
 def main():
@@ -399,23 +481,13 @@ def main():
     sites, accounts, contacts, issues = [], [], [], []
     chain_members = {}
 
-    for f in rows:
+    MEDICARE.update(load_medicare())
+    hits, claimed = assign_ids(rows, idm, now)
+    for f, hit in zip(rows, hits):
         st = f["_state"]
         addr1 = first_address(f.get("address", ""))
-        zip5 = parse_zip(addr1, st) or parse_zip(f.get("address", ""), st)
-        name_n, phone10, street_n = norm(f["facility"]), first_phone(f.get("phone", "")), street_norm(f.get("address", ""))
-        hit = match_site(idm, st, name_n, zip5, phone10, street_n)
-        if hit and hit["site_id"] in claimed:
-            hit = None  # two research rows matched one ID: the second gets its own (and is flagged as a duplicate below)
-        if hit:
-            hit.update(name_n=name_n, zip=zip5, phone10=phone10, street_n=street_n, facility=f["facility"], area=f["_area_slug"], last_seen=now)
-        else:
-            hit = {"site_id": "SI-%05d" % idm["next_site"], "account_id": "SA-%05d" % idm["next_account"],
-                   "state": st, "name_n": name_n, "zip": zip5, "phone10": phone10, "street_n": street_n,
-                   "facility": f["facility"], "area": f["_area_slug"], "first_seen": now, "last_seen": now}
-            idm["next_site"] += 1; idm["next_account"] += 1
-            idm["sites"].append(hit)
-        claimed.add(hit["site_id"])
+        zip5 = hit["zip"]
+        phone10 = hit["phone10"]
 
         parent, others, unsure, mapped = map_chain(f.get("chain", ""))
         chain_id = ""
@@ -423,7 +495,7 @@ def main():
             chain_id = "@" + parent       # real CH- ID assigned after all rows are read (so renames keep their ID)
             chain_members.setdefault(parent, []).append((hit["site_id"], f["tier"], unsure))  # primary sites only
 
-        website, website_note = clean_website(f.get("website", ""))
+        website, website_note, website_status = clean_website(f.get("website", ""))
         lat = lng = None
         if zipcodes and zip5:
             try:
@@ -438,14 +510,16 @@ def main():
             "specialties": f.get("specialties", ""), "address": f.get("address", ""), "address_primary": addr1,
             "city": parse_city(f.get("address", ""), st), "zip": zip5, "state": st,
             "area": f["_area"], "area_slug": f["_area_slug"],
-            "phone": f.get("phone", ""), "phone_primary": phone10, "website": website, "website_note": website_note,
+            "phone": f.get("phone", ""), "phone_primary": phone10, "website": website, "website_note": website_note, "website_status": website_status,
             "email": f.get("email", ""), "contact_text": f.get("contact", ""), "notes": f.get("notes", ""),
             "chain_raw": f.get("chain", ""), "chain_parent": parent, "chain_others": others, "chain_unsure": unsure,
             "research_status": f.get("status", ""), "sources": f.get("sources", []), "flags": flags,
             "size_signal": size_signal(f), "lat": lat, "lng": lng, "geo_precision": "zip" if lat else "",
             "source_file": f["_source_file"], "searched_on": f["_searched_on"],
             "first_seen": hit["first_seen"], "last_seen": now,
-            "kind": "primary", "mentioned_states": mentioned_states(f, st), "_extras": extra_addresses(f.get("address", "")),
+            "kind": "primary", "mentioned_states": mentioned_states(f, st),
+            "referral_source": (f.get("notes", "") or "").startswith("Referral source:"),
+            "medicare": medicare_for(f, addr1, zip5), "_extras": extra_addresses(f.get("address", "")),
         }
         sites.append(site)
 
@@ -455,8 +529,9 @@ def main():
             "id": hit["account_id"], "kind": "facility", "name": f["facility"], "tier": f["tier"],
             "category": site["category"], "state": st, "area": f["_area"], "area_slug": f["_area_slug"],
             "chain_id": chain_id, "site_ids": [hit["site_id"]],
-            "pitch_via_chain": bool(chain_id and f["tier"] == "C"),
-            "suggested_priority": {"A": "P1", "B": "P2"}.get(f["tier"], "P3"),
+            "pitch_via_chain": bool(chain_id and f["tier"] == "C") and not (f.get("notes", "") or "").startswith("Referral source:"),
+            "referral_source": (f.get("notes", "") or "").startswith("Referral source:"),
+            "suggested_priority": "P3" if (f.get("notes", "") or "").startswith("Referral source:") else {"A": "P1", "B": "P2"}.get(f["tier"], "P3"),
         })
 
         for i, c in enumerate(parse_contacts(f.get("contact", ""))):
@@ -470,7 +545,7 @@ def main():
             issues.append({"kind": "chain_unmapped", "site_id": hit["site_id"], "detail": f["chain"]})
         if f["chain"] and unsure:
             issues.append({"kind": "chain_unsure", "site_id": hit["site_id"], "detail": f["chain"]})
-        if not website:
+        if website_status == "unknown":
             issues.append({"kind": "website_missing", "site_id": hit["site_id"], "detail": website_note or "blank"})
         for fl in flags:
             issues.append({"kind": fl["kind"], "site_id": hit["site_id"], "detail": fl["field"] + ": " + fl["text"]})
@@ -517,6 +592,7 @@ def main():
                 "research_status": "", "sources": x["sources"], "flags": [{"kind": "verify", "field": "address", "text": "Extra site taken from the research address: verify"}],
                 "size_signal": [], "lat": lat, "lng": lng, "geo_precision": "zip" if lat else "",
                 "source_file": x["source_file"], "searched_on": x["searched_on"], "first_seen": now, "last_seen": now, "mentioned_states": [],
+                "website_status": "", "referral_source": False, "medicare": MEDICARE.get(street_norm(e["street"]) + e["zip"]),
             })
             acc_by_id[x["account_id"]]["site_ids"].append(sid)
     sites.extend(extra_sites)
@@ -528,6 +604,10 @@ def main():
         a["areas"] = sorted({x["area"] for x in ss if x["area"]})
         a["mentioned_states"] = sorted(set(ss[0].get("mentioned_states", [])) - set(a["states"]))
         a["multi_state"] = len(a["states"]) > 1 or bool(a["mentioned_states"])
+        med = [x["medicare"] for x in ss if x.get("medicare")]
+        if med:
+            a["medicare_total"] = sum(m["total"] for m in med)
+            a["medicare_mix"] = {k: sum(m.get(k, 0) for m in med) for k in ("pad", "vein", "dialysis", "embo")}
         if len(ss) > 1: a["extra_sites"] = len(ss) - 1
 
     # Permanent chain IDs. A parent seen before keeps its ID; a parent renamed in the research (same sites, new
@@ -610,7 +690,7 @@ def main():
     for i, iss in enumerate(issues):
         iss["id"] = "DQ-" + hashlib.sha1((iss["kind"] + iss["site_id"] + iss["detail"]).encode()).hexdigest()[:10]
 
-    removed = [s for s in idm["sites"] if s["site_id"] not in claimed]
+    removed = [s for s in idm["sites"] if s["site_id"] not in claimed and not s.get("merged_into")]
 
     snap = {
         "generated_on": now, "generated_at": datetime.datetime.now().isoformat(timespec="seconds"),

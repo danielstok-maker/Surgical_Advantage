@@ -36,6 +36,7 @@ function App() {
   else if (view === "accounts") body = html`<${Accounts} />`;
   else if (view === "data") body = html`<${DataPage} />`;
   else if (view === "pipeline") body = html`<${Pipeline} />`;
+  else if (view === "dashboard") body = html`<${Dashboard} />`;
   else body = html`<${Later} view=${view} />`;
   const mode = S.mode(), st = S.sharedStatus();
   return html`
@@ -142,6 +143,8 @@ function Accounts() {
     if (f.flag === "@multistate" && !a.multi_state) return false;
     if (f.flag === "@mentions" && !a.mentions.length) return false;
     if (f.flag === "@multisite" && a.all_sites.length < 2) return false;
+    if (f.flag === "@referral" && !a.referral_source) return false;
+    if (f.flag === "@medicare" && !a.medicare_total) return false;
     if (f.flag && f.flag[0] !== "@" && !a.flags.has(f.flag)) return false;
     if (q) {
       const hay = (a.id + " " + a.name + " " + a.all_sites.map((s) => s.address + " " + s.contact_text + " " + s.phone + " " + s.chain_raw + " " + s.specialties).join(" ")).toLowerCase();
@@ -159,6 +162,7 @@ function Accounts() {
     area: (a, b) => (a.state + a.area + a.name).localeCompare(b.state + b.area + b.name),
     activity: (a, b) => (b.last_activity || "").localeCompare(a.last_activity || ""),
     issues: (a, b) => b.issues.length - a.issues.length,
+    medicare: (a, b) => (b.medicare_total || 0) - (a.medicare_total || 0) || a.name.localeCompare(b.name),
   };
   rows.sort(sorters[f.sort] || sorters.tier);
   const nActive = MULTI.filter((k) => f[k].length).length + (f.flag ? 1 : 0);
@@ -187,9 +191,9 @@ function Accounts() {
       ${Ms("stage", "Stage", SA.STAGES.map((s) => [s.key, s.n + ". " + s.name]).concat(SA.CLOSED.map((s) => [s.key, s.name])))}
       ${Ms("owner", "Owner", [["@me", "Me"], ["@none", "Unowned"]].concat(users.map((u) => [u.id, u.name])), "Anyone")}
       ${Ms("priority", "Priority", SA.PRIORITIES, "Any")}
-      <${Sel} k="flag" label="Flags" opts=${[["@due", "Next step due"], ["@stalled", "Stalled"], ["@multisite", "Several sites"], ["@multistate", "Sites in several states"], ["@mentions", "Mentions another state"], ["@clean", "No open flags"]].concat(Object.entries(SA.ISSUE_KINDS).map(([k, x]) => [k, x.name]))} all="Any" />
+      <${Sel} k="flag" label="Flags" opts=${[["@due", "Next step due"], ["@stalled", "Stalled"], ["@referral", "Referral source"], ["@medicare", "Has Medicare office volume"], ["@multisite", "Several sites"], ["@multistate", "Sites in several states"], ["@mentions", "Mentions another state"], ["@clean", "No open flags"]].concat(Object.entries(SA.ISSUE_KINDS).map(([k, x]) => [k, x.name]))} all="Any" />
       <${Sel} k="kind" label="Show" opts=${[["workable", "Workable accounts"], ["corporate", "Corporate (chain) accounts"], ["chainsites", "Chain-owned sites"]]} all="Everything" />
-      <${Sel} k="sort" label="Sort" opts=${[["tier", "Tier, priority"], ["name", "Name"], ["area", "State, area"], ["stage", "Furthest stage"], ["days", "Days in stage"], ["next", "Next step date"], ["activity", "Latest activity"], ["issues", "Most flags"]]} all="Tier, priority" />
+      <${Sel} k="sort" label="Sort" opts=${[["tier", "Tier, priority"], ["name", "Name"], ["area", "State, area"], ["stage", "Furthest stage"], ["days", "Days in stage"], ["next", "Next step date"], ["activity", "Latest activity"], ["medicare", "Medicare office volume"], ["issues", "Most flags"]]} all="Tier, priority" />
     </div>`}
     ${sel.size > 0 && html`<div class="bulk"><b>${sel.size} selected</b>
       ${S.can("assign_owner") && html`<select id="bulk-owner" onChange=${(e) => e.target.value && bulk({ owner_id: e.target.value === "-" ? "" : e.target.value })}><option value="">Assign owner…</option><option value="-">Unselected</option>${users.map((u) => html`<option value=${u.id}>${u.name}</option>`)}</select>`}
@@ -218,7 +222,7 @@ function Row({ a, sel, toggle }) {
     <td class="cb"><input type="checkbox" aria-label="Select" checked=${sel} onChange=${() => toggle(a.id)} /></td>
     <td class="name"><a href=${"#account/" + a.id}>${a.name}</a>
       <div class="meta">${a.kind === "corporate" ? html`${a.site_ids.length} sites · ${(a.chain.states || []).join(", ")}` : html`${a.category}${s.city ? " · " + s.city : ""}${a.chain ? html` · <span class="chainref">${a.chain.name}</span>` : ""}`}
-        ${a.new_build ? html` · <b class="nb">New build</b>` : ""}${a.kind !== "corporate" && a.all_sites.length > 1 ? html` · ${a.all_sites.length} sites` : ""}${a.multi_state && a.kind !== "corporate" ? html` · <b>${a.states.join("/")}</b>` : ""}</div></td>
+        ${a.new_build ? html` · <b class="nb">New build</b>` : ""}${a.referral_source ? html` · <span class="flag light" title="Does the procedures but probably doesn't buy the devices">Referral source</span>` : ""}${a.medicare_total ? html` · <span title="Medicare 2024 office services">Mcare ${a.medicare_total.toLocaleString()}</span>` : ""}${a.kind !== "corporate" && a.all_sites.length > 1 ? html` · ${a.all_sites.length} sites` : ""}${a.multi_state && a.kind !== "corporate" ? html` · <b>${a.states.join("/")}</b>` : ""}</div></td>
     <td><span class=${tierClass(a.tier)}>${a.tier}</span></td>
     <td class="nowrap">${a.kind === "corporate" ? html`<span class="sub">${a.states.join(", ")} · ${a.chain.areas.length} areas</span>` : html`${a.state} · ${shortArea(a.area)}`}</td>
     <td><${StagePill} a=${a} /></td>
@@ -237,6 +241,130 @@ function Flags({ a }) {
   if (f.has("verify")) out.push(html`<span class="flag light" title=${a.issues.filter((i) => i.kind === "verify").length + " fields to verify"}>verify</span>`);
   if (a.stalled) out.push(html`<span class="flag red">stalled</span>`);
   return out.length ? out : html`<span class="sub">—</span>`;
+}
+
+/* ================================================================ dashboard */
+const DB_KEY = "sa_crm_dash";
+const addDays = (d, n) => { const x = new Date(d + "T12:00:00"); x.setDate(x.getDate() + n); return x.getFullYear() + "-" + String(x.getMonth() + 1).padStart(2, "0") + "-" + String(x.getDate()).padStart(2, "0"); };
+function Dashboard() {
+  const v = useStore();
+  const [scope, setScope] = useState(() => { try { return localStorage.getItem(DB_KEY) || "team"; } catch (e) { return "team"; } });
+  const [states, setStates] = useState([]);
+  const setSc = (x) => { setScope(x); try { localStorage.setItem(DB_KEY, x); } catch (e) {} };
+  const today = S.today(), wk = addDays(today, -6), mo = addDays(today, -29), soon = addDays(today, 7), rv = addDays(today, 30);
+  const users = S.users().filter((u) => u.active);
+  const meId = S.me().id;
+  const ownerOf = scope === "team" ? null : scope === "me" ? meId : scope;
+  const all = useMemo(() => S.R().accounts.map((a) => S.accountView(a.id)), [v]);
+  const inScope = (a) => (!ownerOf || a.owner_id === ownerOf) && (!states.length || states.some((x) => a.states.includes(x)));
+  const pipe = all.filter((a) => a.opp && inScope(a));                    // accounts carrying a pitch
+  const open = pipe.filter((a) => a.stage !== "lost" && a.stage !== "not_now");
+  const worked = open.filter((a) => a.stage !== "targeted");
+  const members = open.filter((a) => CLIENT_STAGES.has(a.stage));
+  const stalled = open.filter((a) => a.stalled).sort((x, y) => (y.days_in_stage - S.settings().stall[y.stage]) - (x.days_in_stage - S.settings().stall[x.stage]));
+  const facIds = new Set(all.filter(inScope).map((a) => a.id));
+  const acts = Object.values(S.D().activities).filter((x) => facIds.has(x.account_id) || (ownerOf && x.by === ownerOf)).sort((x, y) => (y.date + y.created).localeCompare(x.date + x.created));
+  const acts7 = acts.filter((x) => x.date >= wk);
+  const due = all.filter((a) => inScope(a) && a.next_step_date && a.next_step_date <= soon).sort((x, y) => x.next_step_date.localeCompare(y.next_step_date));
+  const overdue = due.filter((a) => a.next_step_date <= today);
+  const revisits = pipe.filter((a) => a.stage === "not_now" && a.opp.revisit_date && a.opp.revisit_date <= rv).sort((x, y) => x.opp.revisit_date.localeCompare(y.opp.revisit_date));
+  // best untouched leads: tier A, still Targeted, nothing logged, ranked by Medicare office volume
+  const leads = open.filter((a) => a.tier === "A" && a.stage === "targeted" && !a.last_activity && a.medicare_total && !a.referral_source).sort((x, y) => y.medicare_total - x.medicare_total);
+  // pipeline by stage (Targeted is shown as a number: it holds almost every account, so it isn't drawn to scale)
+  const byStage = SA.STAGES.map((st) => ({ st, list: open.filter((a) => a.stage === st.key) }));
+  const closed = pipe.filter((a) => a.stage === "lost" || a.stage === "not_now");
+  const maxBar = Math.max(1, ...byStage.slice(1).map((x) => x.list.length), closed.length);
+  // per rep
+  const reps = users.map((u) => ({ id: u.id, name: u.name })).concat([{ id: "", name: "Unowned" }]).map((r) => {
+    const mine = all.filter((a) => a.opp && a.owner_id === r.id && (!states.length || states.some((x) => a.states.includes(x))));
+    const o = mine.filter((a) => a.stage !== "lost" && a.stage !== "not_now");
+    const ra = Object.values(S.D().activities).filter((x) => x.by === r.id);
+    return { ...r, owned: mine.length, worked: o.filter((a) => a.stage !== "targeted").length, members: o.filter((a) => CLIENT_STAGES.has(a.stage)).length,
+             stalled: o.filter((a) => a.stalled).length, due: mine.filter((a) => a.next_step_date && a.next_step_date <= today).length,
+             a7: r.id ? ra.filter((x) => x.date >= wk).length : null, a30: r.id ? ra.filter((x) => x.date >= mo).length : null,
+             last: r.id ? ra.reduce((m, x) => (x.date > m ? x.date : m), "") : "" };
+  });
+  // coverage by state
+  const cov = ["NY", "NJ", "PA", "CT", "FL"].map((stt) => {
+    const l = all.filter((a) => a.opp && a.state === stt && (!ownerOf || a.owner_id === ownerOf));
+    const o = l.filter((a) => a.stage !== "lost" && a.stage !== "not_now");
+    return { st: stt, n: l.length, worked: o.filter((a) => a.stage !== "targeted").length, unowned: l.filter((a) => !a.owner_id).length, members: o.filter((a) => CLIENT_STAGES.has(a.stage)).length, a: l.filter((a) => a.tier === "A").length };
+  });
+  const Tile = ({ n, label, sub, href, warn }) => html`<a class=${"tile" + (warn && n ? " warn" : "")} href=${href || "#dashboard"}><b>${n.toLocaleString()}</b><span>${label}</span>${sub && html`<small>${sub}</small>`}</a>`;
+  const AccLink = ({ a }) => html`<a href=${"#account/" + a.id}>${a.name}</a> <span class=${tierClass(a.tier)}>${a.tier}</span>`;
+  const scopeName = scope === "team" ? "the team" : scope === "me" ? "you" : userName(scope);
+  return html`
+    <div class="page-head">
+      <div><h1>Dashboard</h1><p class="sub">${today === S.today() ? "Today, " + fmtDate(today) : ""} · showing ${scopeName}${states.length ? " in " + states.join(", ") : ""}</p></div>
+      <div class="row">
+        <div class="seg">${[["team", "Team"], ["me", "Mine"]].concat(users.map((u) => [u.id, u.name])).map(([k, l]) => html`<label class=${scope === k ? "on" : ""}><input type="radio" name="dscope" checked=${scope === k} onChange=${() => setSc(k)} />${l}</label>`)}</div>
+        <${MultiSel} id="d-state" label="State" value=${states} onChange=${setStates} opts=${["NY", "NJ", "PA", "CT", "FL"]} />
+      </div>
+    </div>
+    <div class="tiles">
+      <${Tile} n=${worked.length} label="Being worked" sub=${"past Targeted, of " + open.length.toLocaleString() + " open"} href="#pipeline" />
+      <${Tile} n=${acts7.length} label="Calls, visits & emails" sub="logged in the last 7 days" />
+      <${Tile} n=${overdue.length} label="Next steps due" sub="today or overdue" warn=${true} />
+      <${Tile} n=${stalled.length} label="Stalled" sub="over the stage's day limit" warn=${true} href="#pipeline" />
+      <${Tile} n=${revisits.length} label="Revisits" sub="Not now, due within 30 days" />
+      <${Tile} n=${members.length} label="Members" sub="Membership signed or later" />
+    </div>
+    <div class="dgrid">
+      <section class="panel">
+        <h2>Pipeline by stage</h2>
+        <p class="small"><b>${byStage[0].list.length.toLocaleString()}</b> ${byStage[0].list.length === 1 ? "account is" : "accounts are"} at <b>1. Targeted</b> (not drawn: it would dwarf the rest).</p>
+        <div class="bars" role="table" aria-label="Open accounts by stage">
+          ${byStage.slice(1).concat([{ st: { key: "closed", n: "", name: "Lost / Not now" }, list: closed }]).map(({ st, list }) => { const stl = list.filter((a) => a.stalled).length;
+            return html`<div class="bar" role="row" title=${list.length + " accounts" + (stl ? ", " + stl + " stalled" : "")}>
+              <span class="bl" role="cell">${st.n ? st.n + ". " : ""}${st.name}</span>
+              <span class="bt" role="cell"><i style=${"width:" + (list.length / maxBar * 100) + "%"}></i></span>
+              <span class="bn" role="cell">${list.length}${stl ? html` <small class="late">${stl} stalled</small>` : ""}</span></div>`; })}
+        </div>
+        ${!worked.length && !closed.length && html`<p class="sub small">Nothing has moved past Targeted yet: bars fill in as accounts are worked.</p>`}
+      </section>
+      <section class="panel">
+        <h2>Next steps</h2>
+        ${!due.length ? html`<p class="sub">No next steps due in the coming week.</p>` : html`<ul class="dl">${due.slice(0, 12).map((a) => html`<li>
+            <span class=${a.next_step_date <= today ? "late" : "sub"}>${a.next_step_date < today ? "Overdue " : ""}${fmtDate(a.next_step_date)}</span>
+            <div><${AccLink} a=${a} /><div class="meta">${a.next_step}${a.owner_id ? " · " + userName(a.owner_id) : " · unowned"}</div></div></li>`)}</ul>
+          ${due.length > 12 && html`<p class="sub small">${due.length - 12} more in the accounts list (Flags → Next step due).</p>`}`}
+      </section>
+      <section class="panel wide2">
+        <h2>By rep</h2>
+        <div class="scroll"><table class="kvt"><thead><tr><th>Owner</th><th>Accounts</th><th>Being worked</th><th>Members</th><th>Stalled</th><th>Due now</th><th>Logged 7 days</th><th>30 days</th><th>Last logged</th></tr></thead>
+          <tbody>${reps.map((r) => html`<tr><td><b>${r.name}</b></td><td>${r.owned}</td><td>${r.worked}</td><td>${r.members}</td><td class=${r.stalled ? "late" : ""}>${r.stalled}</td><td class=${r.due ? "late" : ""}>${r.due}</td>
+            <td>${r.a7 ?? "—"}</td><td>${r.a30 ?? "—"}</td><td>${r.last ? fmtDate(r.last) : "—"}</td></tr>`)}</tbody></table></div>
+        <p class="sub small">"Logged" counts calls, visits, emails and notes the person entered. Accounts are those carrying a pitch (chain sites count under their chain).</p>
+      </section>
+      <section class="panel">
+        <h2>Stalled</h2>
+        ${!stalled.length ? html`<p class="sub">Nothing stalled.</p>` : html`<ul class="dl">${stalled.slice(0, 10).map((a) => html`<li><span class="late">${a.days_in_stage}d</span>
+          <div><${AccLink} a=${a} /><div class="meta">${SA.stageName(a.stage, a.new_build)} (limit ${S.settings().stall[a.stage]}d)${a.owner_id ? " · " + userName(a.owner_id) : " · unowned"}</div></div></li>`)}</ul>`}
+      </section>
+      <section class="panel">
+        <h2>Revisits coming up</h2>
+        ${!revisits.length ? html`<p class="sub">No "Not now" accounts due for a revisit in the next 30 days.</p>` : html`<ul class="dl">${revisits.slice(0, 10).map((a) => html`<li>
+          <span class=${a.opp.revisit_date <= today ? "late" : "sub"}>${fmtDate(a.opp.revisit_date)}</span><div><${AccLink} a=${a} /><div class="meta">${a.opp.lost_reason}</div></div></li>`)}</ul>`}
+      </section>
+      <section class="panel">
+        <h2>Best untouched leads</h2>
+        <p class="sub small">Research tier A, still Targeted, nothing logged, ranked by Medicare 2024 office services (PAD, vein, dialysis access, embolization).</p>
+        ${!leads.length ? html`<p class="sub">None left with Medicare volume on file.</p>` : html`<ol class="dl num">${leads.slice(0, 10).map((a) => html`<li><span class="mi">${a.medicare_total.toLocaleString()}</span>
+          <div><${AccLink} a=${a} /><div class="meta">${a.state} · ${shortArea(a.area)}${a.owner_id ? " · " + userName(a.owner_id) : " · unowned"}</div></div></li>`)}</ol>
+          <p class="small"><a href="#accounts" onClick=${() => { try { localStorage.setItem("sa_crm_filters", JSON.stringify(Object.assign({}, blankFilters, { tier: ["A"], flag: "@medicare", sort: "medicare" }))); } catch (e) {} }}>See all ${leads.length} in the accounts list</a></p>`}
+      </section>
+      <section class="panel">
+        <h2>Recent activity</h2>
+        ${!acts.length ? html`<p class="sub">Nothing logged yet.</p>` : html`<ul class="dl">${acts.slice(0, 10).map((x) => { const a = S.accountView(x.account_id); return html`<li><span class="sub">${fmtDate(x.date)}</span>
+          <div><b>${(SA.ACTIVITY_TYPES.find((t) => t.key === x.type) || {}).name}</b> · ${a ? html`<a href=${"#account/" + a.id}>${a.name}</a>` : x.account_id}
+          <div class="meta">${userName(x.by)}${x.outcome ? " · " + x.outcome : ""}</div></div></li>`; })}</ul>`}
+      </section>
+      <section class="panel wide2">
+        <h2>Coverage by state</h2>
+        <div class="scroll"><table class="kvt"><thead><tr><th>State</th><th>Accounts</th><th>Research tier A</th><th>Being worked</th><th>Unowned</th><th>Members</th></tr></thead>
+          <tbody>${cov.map((c) => html`<tr><td><b>${c.st}</b></td><td>${c.n}</td><td>${c.a}</td><td>${c.worked} <small class="sub">${c.n ? Math.round(c.worked / c.n * 100) : 0}%</small></td><td>${c.unowned}</td><td>${c.members}</td></tr>`)}</tbody></table></div>
+      </section>
+    </div>`;
 }
 
 /* ================================================================ pipeline board */
@@ -315,7 +443,7 @@ function Pipeline() {
               <div class="ct"><a href=${"#account/" + a.id}>${a.name}</a></div>
               <div class="cm"><span class=${tierClass(a.tier)}>${a.tier}</span> <span class=${"pri" + (a.priority_is_suggested ? " sugg" : "")}>${a.priority}</span>
                 ${a.kind === "corporate" ? html`<span class="sub">${a.site_ids.length} sites</span>` : html`<span class="sub">${a.state} · ${shortArea(a.area)}</span>`}
-                ${a.new_build ? html`<b class="nb">New build</b>` : ""}</div>
+                ${a.new_build ? html`<b class="nb">New build</b>` : ""}${a.referral_source ? html`<span class="flag light">Referral source</span>` : ""}</div>
               <div class="cm">${a.owner_id ? html`<span class="av sm" title=${userName(a.owner_id)}>${userInit(a.owner_id)}</span>` : html`<span class="sub">Unowned</span>`}
                 ${c.key === "closed" ? html`<span class="sub">${SA.stageName(a.stage)}${a.opp.revisit_date ? " · revisit " + fmtDate(a.opp.revisit_date) : ""}</span>`
                   : html`<span class=${a.stalled ? "late" : "sub"}>${a.days_in_stage}d</span>`}
@@ -361,6 +489,7 @@ function AccountPage({ id }) {
         ${a.kind !== "corporate" && html`<label class="fl check"><span>New ASC build</span><input id="newbuild" type="checkbox" disabled=${!editable} checked=${a.new_build} onChange=${(e) => set({ new_build: e.target.checked })} /></label>`}
       </div>
     </div>
+    ${a.referral_source && html`<p class="note">Referral source: this practice does the procedures but probably doesn't buy the devices, so it's lowest priority. Worth knowing who it refers to.</p>`}
     ${!editable && html`<p class="note">You can view this account; your role can't edit accounts owned by ${userName(a.owner_id) || "others"}.</p>`}
     <div class="cols">
       <div class="colstack">
@@ -688,6 +817,11 @@ function Nearby({ a }) {
   </section>`;
 }
 
+function MedVol({ m }) {
+  const mix = [["pad", "PAD"], ["vein", "vein"], ["dialysis", "dialysis access"], ["embo", "embolization"]].filter(([k]) => m[k]).map(([k, l]) => m[k].toLocaleString() + " " + l);
+  return html`<span><b>${m.total.toLocaleString()}</b> services${mix.length ? " (" + mix.join(", ") + ")" : m.detail ? " (" + m.detail + ")" : ""}${m.doctors ? " · " + m.doctors + " doctor" + (m.doctors > 1 ? "s" : "") : ""}</span> <span class="sub small">${m.year || ""} · ${m.source}</span>`;
+}
+
 function AreaNotes({ a }) {
   const keys = [...new Set(a.all_sites.filter((s) => s.kind === "primary").map((s) => s.state + "/" + s.area_slug))];
   const notes = keys.map((k) => S.R().area_notes && S.R().area_notes[k]).filter((n) => n && n.notes);
@@ -703,9 +837,10 @@ function ResearchCard({ s, open }) {
     <dt>Specialties</dt><dd>${s.specialties || "—"}</dd>
     <dt>Address</dt><dd>${s.address}</dd>
     <dt>Phone</dt><dd>${s.phone}</dd>
-    <dt>Website</dt><dd>${web ? html`<a href=${web} target="_blank" rel="noopener">${s.website}</a>` : html`<span class="sub">${s.website_note || "None found"}</span>`}</dd>
+    <dt>Website</dt><dd>${web ? html`<a href=${web} target="_blank" rel="noopener">${s.website}</a>` : s.website_status === "none_found" ? html`<span>None found</span> <span class="sub">(researched: no website)</span>` : html`<span class="sub">${s.website_note || "Not confirmed"}</span>`}</dd>
     <dt>Email</dt><dd>${s.email}</dd>
     <dt>Contact (as researched)</dt><dd>${s.contact_text}</dd>
+    ${s.medicare ? html`<dt>Medicare office volume</dt><dd><${MedVol} m=${s.medicare} /></dd>` : ""}
     ${s.size_signal.length ? html`<dt>Size signal</dt><dd>${s.size_signal.join(" · ")}</dd>` : ""}
     <dt>Notes</dt><dd>${s.notes || "—"}</dd>
     ${s.chain_raw ? html`<dt>Chain (as researched)</dt><dd>${s.chain_raw}</dd>` : ""}
