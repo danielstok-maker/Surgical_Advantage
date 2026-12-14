@@ -180,6 +180,8 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - **Side note, not checked:** a search snippet of USA Vein Clinics' CT page showed only Fairfield ("coming soon") and North Haven, not Waterford. Waterford (New London, C) may need a recheck.
 
 
+> Handled by main on 2026-12-14: Medicare gap pass below (TVE chains row updated).
+
 **Medicare gap pass 2026-12-14:** CT stays **93 (A 17 · B 24 · C 52)**; no area counts change (added 0 in every area). Worked all 6 unlisted non-hospital sites in `coordination/medicare-seed/CT.csv` with 50+ office services and the 5 unlisted non-hospital groups with 50+ in `CT_groups.csv`, using the NPI registry API and web search. Fairfield files rebuilt. Nothing was sent, no emails guessed.
 - **Added:** none. Every site was a co-tenant or registration address for a practice we already list.
 - **Already listed (notes, sources and 2024 volumes added to the Fairfield rows):**
