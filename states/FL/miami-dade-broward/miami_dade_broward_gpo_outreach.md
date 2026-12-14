@@ -1,4 +1,4 @@
-# Miami-Dade & Broward, FL GPO outreach: 26 prospects
+# Miami-Dade & Broward, FL GPO outreach: 32 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -23,23 +23,29 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 | 7 | A | Florida Endovascular and Interventional | IR group practice – outpatient image-guided procedures (Miami Lakes & Plantation) | 15600 NW 67th Ave, Suite 101, Miami Lakes, FL 33014 (Plantation office also listed – address not confirmed) | (786) 534-2555 (Vitals); alt. (954) 805-3764 (NPI) | Practice administrator (not public). Physicians listed: Dr. Shaun L. Samuels, Dr. Curtis L. Anderson, Dr. Nicholas J. Hendricks, Dr. Vinayak Thakur and others (8 listed on WebMD) (NPI authorized official: Curtis Anderson) |
 | 8 | A | Vivid Vascular (Adam S. Gropper, MD) | Vein / vascular office practice (office-based) | 11760 Bird Rd (SW 40th St), Suite 506, Miami, FL 33175 (former Aventura site at 15400 Biscayne Blvd, Suite 103 listed as closed) | (305) 957-7277 (Dr. Gropper NPI, updated 6/2025, at the Aventura address) | Dr. Adam S. Gropper, MD – Founder |
 | 9 | A | Fox Vein & Laser Experts (Susan B. Fox, DO) | Vein / vascular medicine office practice – 2 sites | 2699 Stirling Rd, Suite 301-302, Hollywood (Fort Lauderdale), FL 33312; 603 N Flamingo Rd, Suite 365, Pembroke Pines, FL 33028 | (954) 965-4922 (alt. Miami New Times: Hollywood (954) 627-1045, Pembroke Pines (954) 737-5949); Dr. Fox NPI (updated 11/24/2026) lists (305) 595-6488 at 8501 SW 124th Ave Ste 211, Miami, FL 33183 | Dr. Susan B. Fox, DO – Founder; board certified in internal medicine, vascular medicine and phlebology |
-| 10 | B | The Palmetto Surgery Center (Digestive Medicine Associates) | GI / endoscopy ASC (physician-owned, AAAHC per AHCA licence) | 2140 W 68th St, Suite 102, Hialeah, FL 33016 | (305) 512-8220; DMA practice lines (305) 825-7181 (Kendall) / (305) 822-4107 (Hialeah) | Yariela Castro – Administrator (AHCA) |
-| 11 | B | Surgery Center of Miami, LLC (Hialeah) | GI-focused ASC | 2140 W 68th St, Suite 300, Hialeah, FL 33016 | (305) 822-4107 (AHCA + NPI); alt. (305) 330-1974 (AHCA mailing line) | Yariela Castro – Administrator (AHCA); owners Drs. Francisco Maderal, Jeff L. Gonzalez, Joel Kertznus-Schwarz, Jorge Castaneda, Jose Martinez, Victor Padilla (16% each, AHCA) |
-| 12 | B | Center for Eye Surgery, LLC | Ophthalmic ASC (Medicare-certified, 2 ORs) | 6660 SW 117th Ave, Miami, FL 33183 | (305) 661-8588 (NPI; fax (305) 661-4963); alt. (786) 475-3856 (WebMD) | Barbara Cabrera – Administrator (AHCA); Dr. Zachary Segal – 95% owner (AHCA) |
-| 13 | B | Aran Eye Holdings ASCs: Douglas Laser and Surgery Center + Surgery Center of Coral Gables | Ophthalmic / laser ASC | 2550 S Douglas Rd, Suite 100, Coral Gables, FL 33134; and 1097 S Le Jeune Rd, 2nd Floor, Coral Gables, FL 33134 (owner office 7600 Corporate Center Dr, Miami 33126) | Douglas Laser (786) 924-1745 (AHCA); Surgery Center of Coral Gables (305) 461-1300 (AHCA + NPI); Aran Eye office (305) 815-3556 (AHCA) | Lucelia Plaza – Administrator of both ASCs (AHCA); Dr. Alberto Aran – board member (AHCA) |
-| 14 | B | Cypress Creek Outpatient Surgical Center | Multispecialty ASC (AAAHC per AHCA licence) | 2122 W Cypress Creek Rd, Suite 120, Fort Lauderdale, FL 33309 | (954) 900-3382 (AHCA) | Liliana R. Lehmann – Administrator (AHCA) |
-| 15 | B | Hallandale Outpatient Surgical Center | Multispecialty ASC | 306 E Hallandale Beach Blvd, Hallandale Beach, FL 33009 | (954) 458-1689 | Maday L. Ramos – Administrator (AHCA) |
-| 16 | B | Rand Surgical Pavilion (Rand Eye Institute) | Ophthalmic ASC | 5 W Sample Rd, Pompano Beach (Deerfield Beach per NPI), FL 33064 | (954) 782-1700 (fax (954) 782-3432) | Deborah G. Rand – Administrator (AHCA); Dr. William J. Rand – owner (AHCA) |
-| 17 | B | South Florida Same Day Surgery Center | Multispecialty ASC | 150 SW 12th Ave, Suite 450, Pompano Beach, FL 33069 (owner mailing: 7171 N University Dr, Tamarac) | (954) 708-1184 (AHCA) | Jessica Schlembach – Administrator (AHCA) |
-| 18 | C | Miami Surgical Suites | Multispecialty ASC (2 ORs + 1 procedure room); SurgCenter Development partner | 9035 Sunset Dr (SW 72nd St), Suite 200, Miami, FL 33173 | (786) 615-6210 | Maria Isabel Fuego – Administrator (AHCA) |
-| 19 | C | USA Vein Clinics / USA Vascular Centers / USA Fibroid Centers – Miami-Dade & Broward sites (USA Clinics Group) | National OBL chain – vein, vascular, fibroid | Doral: 3399 NW 72nd Ave, Suite 101-103, Miami, FL 33122; North Miami: 13936 NW 7th Ave (opened Aug 2025); Southwest Miami (117th Ave, Peñate Medical Center – Kendall); Hialeah; Hallandale Beach: 1711 E Hallandale Beach Blvd, FL 33009 (incl. USA Fibroid Centers); Tamarac: 5409 N State Road 7, Suite A, FL | Doral (786) 698-8734; North Miami (305) 692-0108; SW Miami (305) 570-2676; Hallandale (954) 688-3928 / fibroid (754) 999-9451; Tamarac (754) 357-0369 | Corporate supply chain / procurement (USA Clinics Group) – not public |
-| 20 | C | Azura Vascular Care Miami (American Access Care of Miami) | Dialysis-access / vascular center – national network | 9200 S Dadeland Blvd, Suite 101, Miami, FL 33156 | (305) 670-1044 (NPI + provider disclosure) | Azura Vascular Care corporate supply chain (not public). Local physician: Dr. Philip G. Claire (IR) – one listing marks him closed at this site |
-| 21 | C | Miami Vascular Specialists (Radiology Partners) | IR / vascular radiology group – part of a national radiology platform | 8950 N Kendall Dr, Miami, FL 33176 (alt. listing 1120 NW 14th St, Miami, FL 33136) | (305) 274-2030 | Corporate procurement (Radiology Partners) – not public. Physicians listed: Dr. Italo Linfante, Dr. Abilio A. Coello |
-| 22 | C | Westland Endoscopy Center (Gastro Health) | GI / endoscopy ASC (Joint Commission) – PE-backed GI platform | 135 W 49th St, Hialeah, FL 33012 | (305) 825-1487 (AHCA) | Eduardo Soler – Administrator (AHCA) |
-| 23 | C | The Surgery Center at Doral (SCA Health) | Multispecialty ASC – management-company affiliated | 3650 NW 82nd Ave, Suite 101, Doral, FL 33166 | (305) 341-7280 (fax (305) 341-7290) | Daniel Navarro – Administrator (AHCA); Dr. Alejandro Badia – 24% owner (AHCA) |
-| 24 | C | Coral Gables Surgery Center (USPI / National Surgery Center Holdings) | Multispecialty ASC (AAAHC per AHCA licence, Medicare-certified, ~21 ORs per one listing) | 2645 Douglas Rd (SW 37th Ave), Suite 400, Miami (Coral Gables), FL 33133 | (305) 461-3229 (AHCA + NPI); alt. (305) 606-9252 (AHCA) | Liliana Cabal – Administrator (AHCA) |
-| 25 | C | Weston Outpatient Surgical Center (AmSurg affiliate) | Multispecialty ASC (AAAHC per AHCA licence, Medicare-certified) | 2229 N Commerce Pkwy, Weston, FL 33326 | (954) 703-3000 (AHCA); AmSurg corporate (615) 240-3820 | Ashley Manresa – Administrator (AHCA) |
-| 26 | C | The Surgery Center of Fort Lauderdale (USPI) | Multispecialty ASC (Medicare-certified, 8 ORs) | 4485 N State Road 7, Lauderdale Lakes, FL 33319 | (954) 735-0096 | Estella Castoreno – Administrator (AHCA) |
+| 10 | A | Miami Vascular Center (Sunlite Medical Associates – Dr. Pablo Guala) | Peripheral vascular / limb-salvage office (OBL) | 4811 W 4th Ave, Hialeah, FL 33012 | (305) 822-0068 (NPI, Sunlite + Dr. Guala); alt. (305) 836-9725 (Efrain Camara entities at the same address) | Dr. Pablo M. Guala, MD – President, interventional/peripheral vascular cardiologist (NPI authorized official, Sunlite Medical Associates Inc) |
+| 11 | A | Wound Care and Limb Salvage Group of Miami, PA (Dr. Manuel Gonzalez) | Peripheral vascular / limb-salvage office (OBL) | 815 NW 57th Ave, Suite 130, Miami, FL 33126 | (305) 266-2286 (directories; fax 305-266-7786 per NPI) | Dr. Manuel A. Gonzalez, MD – Owner (NPI authorized official), peripheral vascular / interventional cardiology |
+| 12 | A | Elite Cardiovascular Surgeons of South Florida (Dr. Ruben Ungaro) | Cardiovascular surgery office – vein (office-based) | 1880 E Commercial Blvd, Suite 6, Fort Lauderdale, FL 33308 | (954) 771-8495 | Dr. Ruben A. Ungaro, MD – Owner (NPI authorized official), cardiothoracic/vascular surgeon |
+| 13 | A | Vein & Vascular Center of South Florida (Dr. David Feldbaum) | Vascular surgery office – vein/endovascular (office-based) | 2205 N University Dr, Pembroke Pines, FL 33024 (main); also 4700 Sheridan St, Suite D, Hollywood (directory – verify) | (954) 964-6684 | Dr. David M. Feldbaum, MD, FACS – Owner/President (NPI authorized official); Dr. Rodrigo Fonseca, MD – vascular surgeon |
+| 14 | A | Vascardio Heart & Vascular Institute + Vascardio Ambulatory Surgical Center (Dr. Francisco Dieguez Jr.) | Interventional cardiology office lab + new ASC | 145 E 49th St (ASC Suite B), Hialeah, FL 33013 | (305) 575-1776 (NPI, both entities) | Dr. Francisco J. Dieguez Jr., MD – Founder/Director (NPI authorized official); Jorge Garcia – Credentialing Director (ASC NPI) |
+| 15 | A | 4 Chambers Cardiology (MV528 Corp – Dr. Marcos Valerio) | Interventional cardiology office (peripheral) | 4100 SW 57th Ave, Miami, FL 33155 (NPI); Medifind also lists 815 NW 57th Ave, Suite 100, Miami | (305) 856-1064 (NPI) | Dr. Marcos G. Valerio, MD – President, interventional cardiologist (NPI authorized official) |
+| 16 | B | The Palmetto Surgery Center (Digestive Medicine Associates) | GI / endoscopy ASC (physician-owned, AAAHC per AHCA licence) | 2140 W 68th St, Suite 102, Hialeah, FL 33016 | (305) 512-8220; DMA practice lines (305) 825-7181 (Kendall) / (305) 822-4107 (Hialeah) | Yariela Castro – Administrator (AHCA) |
+| 17 | B | Surgery Center of Miami, LLC (Hialeah) | GI-focused ASC | 2140 W 68th St, Suite 300, Hialeah, FL 33016 | (305) 822-4107 (AHCA + NPI); alt. (305) 330-1974 (AHCA mailing line) | Yariela Castro – Administrator (AHCA); owners Drs. Francisco Maderal, Jeff L. Gonzalez, Joel Kertznus-Schwarz, Jorge Castaneda, Jose Martinez, Victor Padilla (16% each, AHCA) |
+| 18 | B | Center for Eye Surgery, LLC | Ophthalmic ASC (Medicare-certified, 2 ORs) | 6660 SW 117th Ave, Miami, FL 33183 | (305) 661-8588 (NPI; fax (305) 661-4963); alt. (786) 475-3856 (WebMD) | Barbara Cabrera – Administrator (AHCA); Dr. Zachary Segal – 95% owner (AHCA) |
+| 19 | B | Aran Eye Holdings ASCs: Douglas Laser and Surgery Center + Surgery Center of Coral Gables | Ophthalmic / laser ASC | 2550 S Douglas Rd, Suite 100, Coral Gables, FL 33134; and 1097 S Le Jeune Rd, 2nd Floor, Coral Gables, FL 33134 (owner office 7600 Corporate Center Dr, Miami 33126) | Douglas Laser (786) 924-1745 (AHCA); Surgery Center of Coral Gables (305) 461-1300 (AHCA + NPI); Aran Eye office (305) 815-3556 (AHCA) | Lucelia Plaza – Administrator of both ASCs (AHCA); Dr. Alberto Aran – board member (AHCA) |
+| 20 | B | Cypress Creek Outpatient Surgical Center | Multispecialty ASC (AAAHC per AHCA licence) | 2122 W Cypress Creek Rd, Suite 120, Fort Lauderdale, FL 33309 | (954) 900-3382 (AHCA) | Liliana R. Lehmann – Administrator (AHCA) |
+| 21 | B | Hallandale Outpatient Surgical Center | Multispecialty ASC | 306 E Hallandale Beach Blvd, Hallandale Beach, FL 33009 | (954) 458-1689 | Maday L. Ramos – Administrator (AHCA) |
+| 22 | B | Rand Surgical Pavilion (Rand Eye Institute) | Ophthalmic ASC | 5 W Sample Rd, Pompano Beach (Deerfield Beach per NPI), FL 33064 | (954) 782-1700 (fax (954) 782-3432) | Deborah G. Rand – Administrator (AHCA); Dr. William J. Rand – owner (AHCA) |
+| 23 | B | South Florida Same Day Surgery Center | Multispecialty ASC | 150 SW 12th Ave, Suite 450, Pompano Beach, FL 33069 (owner mailing: 7171 N University Dr, Tamarac) | (954) 708-1184 (AHCA) | Jessica Schlembach – Administrator (AHCA) |
+| 24 | C | Miami Surgical Suites | Multispecialty ASC (2 ORs + 1 procedure room); SurgCenter Development partner | 9035 Sunset Dr (SW 72nd St), Suite 200, Miami, FL 33173 | (786) 615-6210 | Maria Isabel Fuego – Administrator (AHCA) |
+| 25 | C | USA Vein Clinics / USA Vascular Centers / USA Fibroid Centers – Miami-Dade & Broward sites (USA Clinics Group) | National OBL chain – vein, vascular, fibroid | Doral: 3399 NW 72nd Ave, Suite 101-103, Miami, FL 33122; North Miami: 13936 NW 7th Ave (opened Aug 2025); Southwest Miami (117th Ave, Peñate Medical Center – Kendall); Hialeah; Hallandale Beach: 1711 E Hallandale Beach Blvd, FL 33009 (incl. USA Fibroid Centers); Tamarac: 5409 N State Road 7, Suite A, FL | Doral (786) 698-8734; North Miami (305) 692-0108; SW Miami (305) 570-2676; Hallandale (954) 688-3928 / fibroid (754) 999-9451; Tamarac (754) 357-0369 | Corporate supply chain / procurement (USA Clinics Group) – not public |
+| 26 | C | Azura Vascular Care Miami (American Access Care of Miami) | Dialysis-access / vascular center – national network | 9200 S Dadeland Blvd, Suite 101, Miami, FL 33156 | (305) 670-1044 (NPI + provider disclosure) | Azura Vascular Care corporate supply chain (not public). Local physician: Dr. Philip G. Claire (IR) – one listing marks him closed at this site |
+| 27 | C | Miami Vascular Specialists (Radiology Partners) | IR / vascular radiology group – part of a national radiology platform | 8950 N Kendall Dr, Miami, FL 33176 (alt. listing 1120 NW 14th St, Miami, FL 33136) | (305) 274-2030 | Corporate procurement (Radiology Partners) – not public. Physicians listed: Dr. Italo Linfante, Dr. Abilio A. Coello |
+| 28 | C | Westland Endoscopy Center (Gastro Health) | GI / endoscopy ASC (Joint Commission) – PE-backed GI platform | 135 W 49th St, Hialeah, FL 33012 | (305) 825-1487 (AHCA) | Eduardo Soler – Administrator (AHCA) |
+| 29 | C | The Surgery Center at Doral (SCA Health) | Multispecialty ASC – management-company affiliated | 3650 NW 82nd Ave, Suite 101, Doral, FL 33166 | (305) 341-7280 (fax (305) 341-7290) | Daniel Navarro – Administrator (AHCA); Dr. Alejandro Badia – 24% owner (AHCA) |
+| 30 | C | Coral Gables Surgery Center (USPI / National Surgery Center Holdings) | Multispecialty ASC (AAAHC per AHCA licence, Medicare-certified, ~21 ORs per one listing) | 2645 Douglas Rd (SW 37th Ave), Suite 400, Miami (Coral Gables), FL 33133 | (305) 461-3229 (AHCA + NPI); alt. (305) 606-9252 (AHCA) | Liliana Cabal – Administrator (AHCA) |
+| 31 | C | Weston Outpatient Surgical Center (AmSurg affiliate) | Multispecialty ASC (AAAHC per AHCA licence, Medicare-certified) | 2229 N Commerce Pkwy, Weston, FL 33326 | (954) 703-3000 (AHCA); AmSurg corporate (615) 240-3820 | Ashley Manresa – Administrator (AHCA) |
+| 32 | C | The Surgery Center of Fort Lauderdale (USPI) | Multispecialty ASC (Medicare-certified, 8 ORs) | 4485 N State Road 7, Lauderdale Lakes, FL 33319 | (954) 735-0096 | Estella Castoreno – Administrator (AHCA) |
 
 ## Facility details
 
@@ -53,8 +59,8 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 - **Email:** Not public – use palmvascular.com contact form / call office
 - **Specialties:** PAD angioplasty, stenting, atherectomy; limb salvage; vein ablation (Miami Beach site also listed as Miami Beach Vein Institute)
 - **Chain:** Palm Vascular Centers
-- **Notes:** Verified 2026-12-11: NPI entities Palm Vascular Center of Coral Gables (AO Eric Rogers), of South Miami (AO Vinod Chainani, Ste 704B) and of Broward (3109 Stirling Rd). Palm Beach County sites: 2580 Metrocentre Blvd, WPB and 4800 Linton Blvd E-301, Delray. Began as a single PAD facility in Miami Beach in 2010; now several OBLs in Miami-Dade and Broward plus Palm Beach County sites (Delray etc. – those belong to the future Palm Beach area; don't pitch twice). Independent physician group, not a national chain – one agreement could cover all sites. Separate LLCs per site (Palm Vascular Center of Coral Gables, of South Miami, of Broward). Phones conflict – verify.
-- **Sources:** doctor.webmd.com/practice/palm-vascular-centers-f7a3c1f2-fc2b-e511-a966-001f29e3eb44; doctor.webmd.com/practice/miami-beach-vein-institute-1215a9fd-7f00-e311-a62b-001f29e3eb44-overview; npifinder.com/1164181533/palm-vascular-center-of-coral-gables; npifinder.com/1093499766/palm-vascular-center-of-south-miami-llc; doctor.webmd.com/practice/palm-vascular-center-broward-5adf99cc-b778-4009-a03c-48004ffaff80; hmpgloballearningnetwork.com/site/vdm/spotlight-interview/palm-vascular-centers (2022 OBL spotlight, via search snippet); hmpglobalevents.com/faculty/ISET/1396 (Dr. Beasley); superpages.com/miami-beach-fl/bpp/miami-beach-vein-institute-478408648; npiregistry.cms.hhs.gov (NPI 1164181533); npiregistry.cms.hhs.gov (NPI 1093499766); npiregistry.cms.hhs.gov (NPI 1588098669)
+- **Notes:** Verified 2026-12-11: NPI entities Palm Vascular Center of Coral Gables (AO Eric Rogers), of South Miami (AO Vinod Chainani, Ste 704B) and of Broward (3109 Stirling Rd). Palm Beach County sites: 2580 Metrocentre Blvd, WPB and 4800 Linton Blvd E-301, Delray. Began as a single PAD facility in Miami Beach in 2010; now several OBLs in Miami-Dade and Broward plus Palm Beach County sites (Delray etc. – those belong to the future Palm Beach area; don't pitch twice). Independent physician group, not a national chain – one agreement could cover all sites. Separate LLCs per site (Palm Vascular Center of Coral Gables, of South Miami, of Broward). Phones conflict – verify. Medicare 2024 (gap pass 2026-12-14): the Palm Beach site 2580 Metrocentre Blvd, WPB is billed by Warren Swee MD PA dba CLI Vascular Specialists (329 office services: 176 PAD, 153 vein; Drs. Warren Swee and Julio Sanguily, who also bill through Palm Access LLC). WebMD lists it as Palm Vascular Centers – West Palm Beach. Confirm Dr. Swee's CLI Vascular Specialists is still part of Palm Vascular, not a separate practice.
+- **Sources:** doctor.webmd.com/practice/palm-vascular-centers-f7a3c1f2-fc2b-e511-a966-001f29e3eb44; doctor.webmd.com/practice/miami-beach-vein-institute-1215a9fd-7f00-e311-a62b-001f29e3eb44-overview; npifinder.com/1164181533/palm-vascular-center-of-coral-gables; npifinder.com/1093499766/palm-vascular-center-of-south-miami-llc; doctor.webmd.com/practice/palm-vascular-center-broward-5adf99cc-b778-4009-a03c-48004ffaff80; hmpgloballearningnetwork.com/site/vdm/spotlight-interview/palm-vascular-centers (2022 OBL spotlight, via search snippet); hmpglobalevents.com/faculty/ISET/1396 (Dr. Beasley); superpages.com/miami-beach-fl/bpp/miami-beach-vein-institute-478408648; npiregistry.cms.hhs.gov (NPI 1164181533); npiregistry.cms.hhs.gov (NPI 1093499766); npiregistry.cms.hhs.gov (NPI 1588098669); npiregistry.cms.hhs.gov (NPI 1598172405 – Warren Swee MD PA dba CLI Vascular Specialists)
 
 ---
 
@@ -171,7 +177,91 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 
 ---
 
-### 10. The Palmetto Surgery Center (Digestive Medicine Associates)
+### 10. Miami Vascular Center (Sunlite Medical Associates – Dr. Pablo Guala)
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 4811 W 4th Ave, Hialeah, FL 33012
+- **Phone:** (305) 822-0068 (NPI, Sunlite + Dr. Guala); alt. (305) 836-9725 (Efrain Camara entities at the same address)
+- **Website:** None found
+- **Contact:** Dr. Pablo M. Guala, MD – President, interventional/peripheral vascular cardiologist (NPI authorized official, Sunlite Medical Associates Inc)
+- **Email:** Not public – call office
+- **Specialties:** PAD angioplasty/atherectomy, limb salvage, venous disease
+- **Notes:** Medicare 2024: 802 office services, all PAD (one doctor) – the largest unlisted office PAD site in FL. Medicare/NPPES name at the address is "Efrain Camara Medical Center Inc." (family medicine, Dr. Efrain Camara); Dr. Guala bills through Sunlite Medical Associates Inc. Directories (WebMD, Vitals) call the practice Miami Vascular Center and also list Drs. Clara Baccini and Darwin Esquivel. Limb-salvage focus. Sunlite NPI last updated 2016 and one MapQuest snapshot shows "Closed": confirm open and confirm Sunlite (not the Camara entity) runs the lab. Independent; no chain found. Added in the Medicare gap pass 2026-12-14.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1013014083 – Sunlite Medical Associates Inc); npiregistry.cms.hhs.gov (NPI 1407953482 – Pablo Guala); npiregistry.cms.hhs.gov (NPI 1407281389 – Efrain Camara Medical Center Inc); doctor.webmd.com/practice/miami-vascular-center-b8d530c8-4703-e211-a42b-001f29e3eb44; vitals.com/doctors/pablo-guala-cmfbeu; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)
+
+---
+
+### 11. Wound Care and Limb Salvage Group of Miami, PA (Dr. Manuel Gonzalez)
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 815 NW 57th Ave, Suite 130, Miami, FL 33126
+- **Phone:** (305) 266-2286 (directories; fax 305-266-7786 per NPI)
+- **Website:** None found
+- **Contact:** Dr. Manuel A. Gonzalez, MD – Owner (NPI authorized official), peripheral vascular / interventional cardiology
+- **Email:** Not public – call office
+- **Specialties:** PAD angioplasty/atherectomy, limb salvage, wound care, vein ablation
+- **Notes:** Medicare 2024: 411 office services (360 PAD, 51 vein ablation), one doctor. Dr. Gonzalez also bills through Stronghealth Network PLLC (same suite) and Nova Medical Services – Surgical Division LLC (8260 W Flagler St, Suite 1A): one owner, pitch once. A second entity, Wound Care & Limb Salvage Multidisciplinary Group of Miami PA (NPI 1538631163), exists. Same building as 4 Chambers Cardiology (Suite 100, listed separately). Directory phones conflict (941/561 numbers on some profiles): verify. Added in the Medicare gap pass 2026-12-14.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1285107664); npiscan.com/npi/1538631163; medifind.com/doctors/manuel-a-gonzalez/8014515; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv); data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)
+
+---
+
+### 12. Elite Cardiovascular Surgeons of South Florida (Dr. Ruben Ungaro)
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 1880 E Commercial Blvd, Suite 6, Fort Lauderdale, FL 33308
+- **Phone:** (954) 771-8495
+- **Website:** None found
+- **Contact:** Dr. Ruben A. Ungaro, MD – Owner (NPI authorized official), cardiothoracic/vascular surgeon
+- **Email:** Not public – call office
+- **Specialties:** Vein ablation, venous disease; cardiothoracic surgery (hospital)
+- **Notes:** Medicare 2024: 178 office vein ablations (one doctor). NPPES also shows Vascular Specialists of Broward at the same address; National Kidney Partners has an office in Suite 4 (listed under Tampa Bay). Dr. Ungaro has privileges at HCA Westside, Holy Cross and Broward Health: confirm the office practice is his own, not hospital-employed. Small solo practice. Added in the Medicare gap pass 2026-12-14.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1003026915); medifind.com/doctors/ruben-ungaro/8416054; browardhealth.org/doctor/profile/Ruben-Ungaro/268887; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)
+
+---
+
+### 13. Vein & Vascular Center of South Florida (Dr. David Feldbaum)
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 2205 N University Dr, Pembroke Pines, FL 33024 (main); also 4700 Sheridan St, Suite D, Hollywood (directory – verify)
+- **Phone:** (954) 964-6684
+- **Website:** None found
+- **Contact:** Dr. David M. Feldbaum, MD, FACS – Owner/President (NPI authorized official); Dr. Rodrigo Fonseca, MD – vascular surgeon
+- **Email:** Not public – call office
+- **Specialties:** Vein ablation, endovascular care, non-invasive vascular lab
+- **Notes:** Medicare 2024: 169 office vein ablations (two vascular surgeons). Two NPIs (David M Feldbaum MD PA dba Vein & Vascular Center of South Florida; Vein & Vascular Center of South Florida LLC). Dr. Fonseca also has a Memorial Healthcare System profile (mhs.net): check he is not Memorial-employed. One directory gives 2261 N University Dr, Suite 202: verify suite. Added in the Medicare gap pass 2026-12-14.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1851389480); npiregistry.cms.hhs.gov (NPI 1801134770); doximity.com/pub/david-feldbaum-md; mhs.net/providers/f/fonseca-rodrigo-b; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)
+
+---
+
+### 14. Vascardio Heart & Vascular Institute + Vascardio Ambulatory Surgical Center (Dr. Francisco Dieguez Jr.)
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 145 E 49th St (ASC Suite B), Hialeah, FL 33013
+- **Phone:** (305) 575-1776 (NPI, both entities)
+- **Website:** None found
+- **Contact:** Dr. Francisco J. Dieguez Jr., MD – Founder/Director (NPI authorized official); Jorge Garcia – Credentialing Director (ASC NPI)
+- **Email:** Not public – call office
+- **Specialties:** PAD angioplasty/atherectomy, varicose veins, cardiology
+- **Notes:** Medicare 2024: 148 office PAD services (one doctor; billed through Francisco Dieguez Jr MD PA). Institute opened 2018; Vascardio Ambulatory Surgical Center NPI created 5/2024 (ASC taxonomy): check its AHCA licence and owners before outreach. Physician-owned as far as found. Older Dieguez addresses at 1435/1475 W 49th Pl. Added in the Medicare gap pass 2026-12-14.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1619424637 – Vascardio Heart & Vascular Institute); npiregistry.cms.hhs.gov (NPI 1952150419 – Vascardio Ambulatory Surgical Center); wowlarevista.com/?p=21379 (2018 opening); data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)
+
+---
+
+### 15. 4 Chambers Cardiology (MV528 Corp – Dr. Marcos Valerio)
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 4100 SW 57th Ave, Miami, FL 33155 (NPI); Medifind also lists 815 NW 57th Ave, Suite 100, Miami
+- **Phone:** (305) 856-1064 (NPI)
+- **Website:** None found
+- **Contact:** Dr. Marcos G. Valerio, MD – President, interventional cardiologist (NPI authorized official)
+- **Email:** Not public – call office
+- **Specialties:** PAD angioplasty/atherectomy, vein ablation, cardiology
+- **Notes:** Medicare 2024: 112 office services (96 PAD, 16 vein), one doctor. Vitals says three office locations. Small independent practice. Added in the Medicare gap pass 2026-12-14.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1811522618); vitals.com/doctors/1txg86/marcos-valerio; doximity.com/pub/marcos-valerio-md; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)
+
+---
+
+### 16. The Palmetto Surgery Center (Digestive Medicine Associates)
 
 - **Tier:** B – Independent ASC
 - **Address:** 2140 W 68th St, Suite 102, Hialeah, FL 33016
@@ -185,7 +275,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 
 ---
 
-### 11. Surgery Center of Miami, LLC (Hialeah)
+### 17. Surgery Center of Miami, LLC (Hialeah)
 
 - **Tier:** B – Independent ASC
 - **Address:** 2140 W 68th St, Suite 300, Hialeah, FL 33016
@@ -199,7 +289,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 
 ---
 
-### 12. Center for Eye Surgery, LLC
+### 18. Center for Eye Surgery, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 6660 SW 117th Ave, Miami, FL 33183
@@ -213,7 +303,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 
 ---
 
-### 13. Aran Eye Holdings ASCs: Douglas Laser and Surgery Center + Surgery Center of Coral Gables
+### 19. Aran Eye Holdings ASCs: Douglas Laser and Surgery Center + Surgery Center of Coral Gables
 
 - **Tier:** B – Independent ASC
 - **Address:** 2550 S Douglas Rd, Suite 100, Coral Gables, FL 33134; and 1097 S Le Jeune Rd, 2nd Floor, Coral Gables, FL 33134 (owner office 7600 Corporate Center Dr, Miami 33126)
@@ -228,7 +318,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 
 ---
 
-### 14. Cypress Creek Outpatient Surgical Center
+### 20. Cypress Creek Outpatient Surgical Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 2122 W Cypress Creek Rd, Suite 120, Fort Lauderdale, FL 33309
@@ -243,7 +333,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 
 ---
 
-### 15. Hallandale Outpatient Surgical Center
+### 21. Hallandale Outpatient Surgical Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 306 E Hallandale Beach Blvd, Hallandale Beach, FL 33009
@@ -258,7 +348,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 
 ---
 
-### 16. Rand Surgical Pavilion (Rand Eye Institute)
+### 22. Rand Surgical Pavilion (Rand Eye Institute)
 
 - **Tier:** B – Independent ASC
 - **Address:** 5 W Sample Rd, Pompano Beach (Deerfield Beach per NPI), FL 33064
@@ -272,7 +362,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 
 ---
 
-### 17. South Florida Same Day Surgery Center
+### 23. South Florida Same Day Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 150 SW 12th Ave, Suite 450, Pompano Beach, FL 33069 (owner mailing: 7171 N University Dr, Tamarac)
@@ -287,7 +377,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 
 ---
 
-### 18. Miami Surgical Suites
+### 24. Miami Surgical Suites
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 9035 Sunset Dr (SW 72nd St), Suite 200, Miami, FL 33173
@@ -302,7 +392,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 
 ---
 
-### 19. USA Vein Clinics / USA Vascular Centers / USA Fibroid Centers – Miami-Dade & Broward sites (USA Clinics Group)
+### 25. USA Vein Clinics / USA Vascular Centers / USA Fibroid Centers – Miami-Dade & Broward sites (USA Clinics Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Doral: 3399 NW 72nd Ave, Suite 101-103, Miami, FL 33122; North Miami: 13936 NW 7th Ave (opened Aug 2025); Southwest Miami (117th Ave, Peñate Medical Center – Kendall); Hialeah; Hallandale Beach: 1711 E Hallandale Beach Blvd, FL 33009 (incl. USA Fibroid Centers); Tamarac: 5409 N State Road 7, Suite A, FL
@@ -317,7 +407,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 
 ---
 
-### 20. Azura Vascular Care Miami (American Access Care of Miami)
+### 26. Azura Vascular Care Miami (American Access Care of Miami)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 9200 S Dadeland Blvd, Suite 101, Miami, FL 33156
@@ -332,7 +422,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 
 ---
 
-### 21. Miami Vascular Specialists (Radiology Partners)
+### 27. Miami Vascular Specialists (Radiology Partners)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 8950 N Kendall Dr, Miami, FL 33176 (alt. listing 1120 NW 14th St, Miami, FL 33136)
@@ -347,7 +437,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 
 ---
 
-### 22. Westland Endoscopy Center (Gastro Health)
+### 28. Westland Endoscopy Center (Gastro Health)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 135 W 49th St, Hialeah, FL 33012
@@ -362,7 +452,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 
 ---
 
-### 23. The Surgery Center at Doral (SCA Health)
+### 29. The Surgery Center at Doral (SCA Health)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 3650 NW 82nd Ave, Suite 101, Doral, FL 33166
@@ -377,7 +467,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 
 ---
 
-### 24. Coral Gables Surgery Center (USPI / National Surgery Center Holdings)
+### 30. Coral Gables Surgery Center (USPI / National Surgery Center Holdings)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2645 Douglas Rd (SW 37th Ave), Suite 400, Miami (Coral Gables), FL 33133
@@ -392,7 +482,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 
 ---
 
-### 25. Weston Outpatient Surgical Center (AmSurg affiliate)
+### 31. Weston Outpatient Surgical Center (AmSurg affiliate)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2229 N Commerce Pkwy, Weston, FL 33326
@@ -407,7 +497,7 @@ Verified 2026-12-11 by the FL state chat against AHCA FloridaHealthFinder licenc
 
 ---
 
-### 26. The Surgery Center of Fort Lauderdale (USPI)
+### 32. The Surgery Center of Fort Lauderdale (USPI)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 4485 N State Road 7, Lauderdale Lakes, FL 33319

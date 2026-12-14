@@ -1,4 +1,4 @@
-# Palm Beach, FL GPO outreach: 36 prospects
+# Palm Beach, FL GPO outreach: 37 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -26,30 +26,31 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 | 10 | A | Manuel V. Mendez, MD, PA | Independent vascular surgery practice with vascular diagnostic lab | 1620 N Dixie Hwy, West Palm Beach, FL 33407 | (561) 833-0770 | Dr. Manuel V. Mendez, MD – Owner, Vascular Surgeon |
 | 11 | A | Janin Heart & Vascular Institute PA | Interventional cardiology practice (peripheral endovascular) | 4601 Military Trail, Suite 207, Jupiter, FL 33458 | (561) 694-6901 (fax (561) 694-6902) | Dr. Yves Janin, MD – Owner / President, Interventional Cardiologist |
 | 12 | A | Florida Premier Cardiology (Rodolfo Carrillo-Jimenez, MD, PA) | Interventional cardiology practice – 2 offices | 5210 Linton Blvd, Suite 301, Delray Beach, FL 33484; Boynton Beach office (NPI: 11195 S Jog Rd, Suite 6, 33437; Zocdoc: 10151 Enterprise Center Blvd – verify) | (561) 496-7900 (Delray, NPI); (561) 807-0500 (Boynton, NPI) | Dr. Rodolfo Carrillo-Jimenez, MD – Member / President, Interventional Cardiologist |
-| 13 | B | Aker Kasten Surgical Eye Center | Ophthalmic ASC (physician-owned) | 1445 NW Boca Raton Blvd, Boca Raton, FL 33432 | (561) 338-7722 | Kim Harrington – Administrator (AHCA); owners Dr. Alan Aker and Dr. Ann G. Kasten (50/50) |
-| 14 | B | Ambulatory Surgery Center of Boca Raton | ASC (physician-owned holding company) | 1905 Clint Moore Rd, Suite 300, Boca Raton, FL 33496 | (561) 544-5501 | Alexander Roytman – Administrator (AHCA); Dr. Manish Gupta – Medical Director (NPI, 2011) |
-| 15 | B | Advanced Surgery Center of Palm Beach County | ASC (physician/family-owned per AHCA) | 5065 S State Road 7, Suite 100–101, Lake Worth, FL 33449 | (561) 273-2340 (AHCA); alt. (561) 662-9942 (NPI) | Kimberly Rathfelder – Administrator (AHCA); owners Dr. Jesse H. Eisenman and Dr. Richard E. Eisenman (50/50) |
-| 16 | B | Central Palm Beach Surgery Center | ASC (single physician owner) | 2047 Palm Beach Lakes Blvd, Suite 200, West Palm Beach, FL 33409 | (561) 721-6880 | Jacqueline Walker – Administrator (AHCA); Dr. Jonathan Cutler – Owner (100%) |
-| 17 | B | Midtown Surgical Center (East Atlantic Specialty Management Group) | ASC (physician-owned) | 4600 Linton Blvd, Suite 100, Delray Beach, FL 33445 | (561) 581-0027 (AHCA); alt. (561) 791-1836 (NPI) | Amy Noe – Administrator (AHCA); owners Dr. Eugenio Rodriguez (Medical Director) and Nir Hus (50/50) |
-| 18 | B | Minimal Invasive Surgery Center (MIS Surgery Center) | ASC owned by one general/vascular surgeon | 224 Chimney Corner Ln, Suite 1022, Jupiter, FL 33458 | (561) 744-5793 (AHCA); practice (561) 743-7766 (NPI) | Dr. Bassam Sayegh, MD – Sole Owner & Administrator |
-| 19 | B | Minimally Invasive Surgicenter | ASC – ownership conflicting | 6646 W Atlantic Ave, Suite 200, Delray Beach, FL 33446 | (561) 774-2647 (AHCA); alt. (561) 638-9533 (NPI) | Victoria Jefferson Harper – Administrator (AHCA); Moshe Hirth – Owner 100% (AHCA) |
-| 20 | B | Palm Beach Outpatient Surgical Center (Lake Worth ASC LLC) | Ophthalmic ASC (physician-owned) | 2889 10th Ave N, Suite 203, Palm Springs (Lake Worth), FL 33461 | (561) 576-8436 (AHCA); alt. (561) 469-6208 (NPI) | Madonna W. Coffman – President / Administrator; Tom M. Coffman |
-| 21 | B | Seacrest Surgical Center | ASC (orthopedic/spine investor-physician owned) | 2314 S Seacrest Blvd, Suite 101–201, Boynton Beach, FL 33435 | (561) 735-7766 | Claude Guirguis – Administrator (AHCA); Dr. Ashish Sahai listed (AHCA); Kinga Styperek Grohmann – President/CEO (NPI, 2012) |
-| 22 | B | South Florida Surgical Suites | ASC (physician-owned) | 2767 S State Road 7, Suite 100–101, Wellington, FL 33414 | (561) 837-3550 (AHCA) | Mayra Jimenez – Administrator (AHCA); owners Dr. Jacob Boris Gitman and Victoriya Markman (42% each) |
-| 23 | B | Palm Beach Gardens Regional Surgery Center | ASC (investor/physician holding company) | 11030 RCA Center Dr, Suite 3001, Palm Beach Gardens, FL 33410 | (561) 530-6620 (AHCA); alt. (561) 392-3341 (older NPI) | Kenneth Edward Whalen – Administrator (AHCA); Feliks Kogan – Managing Partner (NPI) |
-| 24 | B | The Orthopedic Surgery Center of Loxahatchee Groves | Orthopedic ASC (physician-owned, many partners) | 15440 Tangerine Blvd, Suite 100–200, Loxahatchee Groves, FL 33470 (AHCA profile shows 1005 W Indiantown Rd, Jupiter as owner/mailing address) | (561) 630-6277 (AHCA list); alt. (561) 694-7776 | Dr. Gary Wexler, MD – CEO / Administrator |
-| 25 | B | Sanctuary Surgical Centre | Plastic surgery ASC (physician-owned) | 5503 N Federal Hwy, Boca Raton, FL 33487 | (561) 912-9888 | Dr. Arthur G. Handal, MD – CEO / Administrator; co-owner Christine Handal |
-| 26 | C | USPI (Tenet) – Palm Beach County ASCs | National ASC operator – 10 local centers | Delray Beach Surgery Center, 4800 Linton Blvd Bldg B, Delray Beach 33445; The Outpatient Center of Delray, 4675 Linton Blvd, Delray Beach 33445; South County Outpatient Surgery Center, 16244 S Military Trl Ste 670, Delray Beach 33484; The Outpatient Center of Boynton Beach, 2351 S Seacrest Blvd, Boynton Beach 33435; Laser & Surgery Center of the Palm Beaches, 3602 Kyoto Gardens Dr, Palm Beach Gardens 33410; SurgCenter of Palm Beach Gardens, 900 Village Square Crossing Ste 100, 33410; Palm Beach Surgical Suites, 4215 Burns Rd Ste 150, 33410; HSS Palm Beach ASC, 300 Palm Beach Lakes Blvd, West Palm Beach 33401 (with Hospital for Special Surgery); Palm Beach International Surgery Center at the Paley Institute, 5325 Greenwood Ave Ste 301, WPB 33407; Wellington Endoscopy Center, 1157 S State Road 7, Wellington 33414 (with Gastro Health) | Delray Beach SC (561) 495-9111; Outpatient Ctr of Delray (561) 499-9585; Outpatient Ctr of Boynton (561) 732-5900; SurgCenter of PBG (561) 429-6880; HSS Palm Beach (561) 725-4300 | Corporate supply chain (USPI, Dallas). Collin LeMaistre – officer/authorized official on each center's NPI/AHCA record |
-| 27 | C | HCA Healthcare Surgery Ventures – Palm Beach County ASCs | Hospital-system ASC operator – 3 centers | Atlantis Outpatient Center, 5645 S Military Trl, Lake Worth 33463; Palms West Surgicenter, 12961 Palms West Dr, Loxahatchee 33470; North County Surgicenter, 4000 Burns Rd, Palm Beach Gardens 33410 | Atlantis (561) 964-3966; Palms West (561) 793-0437; North County (561) 626-6446 | Corporate (HCA Surgery Ventures). David McKnight – VP/CFO on the NPI records |
-| 28 | C | SCA Health (Optum) – Palm Beach County ASCs | National ASC operator – 3 centers | Boca Raton Outpatient Surgery & Laser Center, 501 Glades Rd, Boca Raton 33432; Orthopedic Surgery Center of Palm Beach County, 10275 Hagen Ranch Rd Ste 100, Boynton Beach 33437; Specialized Outpatient Surgery Center for Children and Adults, 10150 Hagen Ranch Rd Ste 204, Boynton Beach 33437 | Boca (561) 362-4400; Ortho SC (561) 300-1400; Specialized Outpatient (561) 736-7792 | Administrators: Donna D. Holland (Boca); Heather Leigh Colon (both Boynton centers). Corporate SCA supply chain |
-| 29 | C | Lake Worth Surgical Center (Surgery Partners) | National ASC operator site | 7408 Lake Worth Rd, Suite 900, Lake Worth, FL 33467 | (561) 433-5700 | Ashley Carpenter – Administrator (AHCA); corporate Surgery Partners supply chain |
-| 30 | C | Outpatient Surgery Center of Boca (AmSurg) | Ophthalmic ASC – national operator | 950 NW 13th St, Boca Raton, FL 33486 | (561) 391-7642 (NPI); AHCA lists (561) 910-0782 | Seth Grosswald – Administrator (AHCA); Jeffrey Snodgrass – President (NPI) |
-| 31 | C | Boynton Beach ASC (EyeSouth Partners) | Ophthalmic ASC – PE-backed eye-care platform | 1717 W Woolbright Rd, Boynton Beach, FL 33426 | (561) 737-8031 | Denesha Cerome Burns – Administrator (AHCA); Dr. Lee Friedman – Medical Director (NPI, 2020) |
-| 32 | C | Delray Beach Surgical Suites (Legent) | ASC – management company majority-owned | 555 SE 5th Ave, Delray Beach, FL 33483 | (561) 332-3766 (AHCA); alt. (561) 319-0751 (NPI) | Virginia Snyder – Administrator (AHCA) |
-| 33 | C | Pain-management ASC chains – Palm Beach Outpatient Surgery Center; NSCOA Delray Beach; Disc Surgery Center at Palm Beach | Pain/spine ASCs owned by corporate groups | Palm Beach Outpatient Surgery Center, 6910 S Dixie Hwy Ste 101, West Palm Beach 33405; NSCOA Delray Beach, 5365 W Atlantic Ave Ste 501, Delray Beach 33484; Disc Surgery Center at Palm Beach, 5300 Village Blvd, West Palm Beach 33407 | (561) 374-5550; (561) 241-9300 (AHCA) / (561) 279-3500 (NPI); (561) 621-9420 | Corporate procurement. Administrators: Leslie A. Delderfield Vaughan RN; Windy Bowen-Horn; Lauren Juodvalkis (AHCA) |
-| 34 | C | United Vein & Vascular Centers – Palm Beach County sites | Vein/vascular clinic chain (PE-backed) | 1900 Glades Rd, Suite 100, Boca Raton 33431; 2290 10th Ave N, Suite 101, Lake Worth 33461; 4215 Burns Rd, Suite 260, Palm Beach Gardens 33410; 12953 Palms West Dr, Bldg 6, Suite 102, Loxahatchee 33470 (opened 2026) | (800) 991-6117 (central line on NPI records) | Corporate (UVC Management, LLC, Tampa). Dr. Domenic Zambuto – CMO (NPI). Local physicians: Dr. Stephen Leschak (IR, Lake Worth), Dr. Kyle Herron (PBG), Dr. Patrick Regan (Loxahatchee) |
-| 35 | C | USA Vein Clinics – West Palm Beach (USA Clinics Group) | National OBL/vein chain site | 4601 N Congress Ave, Suite 101, West Palm Beach, FL 33407 | (561) 728-1780 (alt. toll-free (888) 768-3467) | Corporate supply chain (USA Clinics Group) |
-| 36 | C | The Vein Center at Water's Edge Dermatology – Palm Beach County sites | Dermatology group vein centers | 2031 Palm Beach Lakes Blvd, Suite 101, West Palm Beach 33409 (Dr. Scott R. Meisel, DO); 1096 W Indiantown Rd, Suite 100, Jupiter 33458 (Dr. Keith Nichols; Dr. Juan Zapata listed); AQUA Vein Center, Glades Rd at NW 2nd Ave, Boca Raton (Dr. Lukasz 'Luke' Maj) | WPB (561) 296-7710 (NPI; alt. (561) 988-1022); Jupiter (561) 222-2200 (NPI) | Corporate (Water's Edge Dermatology). Physicians as listed |
+| 13 | A | Dr. Robert L. Ullman, PA (cardiology, Boca Raton) | Cardiology office with peripheral procedures | Medicare registration 2900 N Military Trl, Suite 244, Boca Raton, FL 33431 (Conviva Care Center building); PA address 660 Glades Rd, Suite 140, Boca Raton, FL 33431 | (561) 912-0260 (NPI, Military Trl); PA (561) 213-7525 | Dr. Robert L. Ullman, MD – Owner (NPI authorized official), cardiologist |
+| 14 | B | Aker Kasten Surgical Eye Center | Ophthalmic ASC (physician-owned) | 1445 NW Boca Raton Blvd, Boca Raton, FL 33432 | (561) 338-7722 | Kim Harrington – Administrator (AHCA); owners Dr. Alan Aker and Dr. Ann G. Kasten (50/50) |
+| 15 | B | Ambulatory Surgery Center of Boca Raton | ASC (physician-owned holding company) | 1905 Clint Moore Rd, Suite 300, Boca Raton, FL 33496 | (561) 544-5501 | Alexander Roytman – Administrator (AHCA); Dr. Manish Gupta – Medical Director (NPI, 2011) |
+| 16 | B | Advanced Surgery Center of Palm Beach County | ASC (physician/family-owned per AHCA) | 5065 S State Road 7, Suite 100–101, Lake Worth, FL 33449 | (561) 273-2340 (AHCA); alt. (561) 662-9942 (NPI) | Kimberly Rathfelder – Administrator (AHCA); owners Dr. Jesse H. Eisenman and Dr. Richard E. Eisenman (50/50) |
+| 17 | B | Central Palm Beach Surgery Center | ASC (single physician owner) | 2047 Palm Beach Lakes Blvd, Suite 200, West Palm Beach, FL 33409 | (561) 721-6880 | Jacqueline Walker – Administrator (AHCA); Dr. Jonathan Cutler – Owner (100%) |
+| 18 | B | Midtown Surgical Center (East Atlantic Specialty Management Group) | ASC (physician-owned) | 4600 Linton Blvd, Suite 100, Delray Beach, FL 33445 | (561) 581-0027 (AHCA); alt. (561) 791-1836 (NPI) | Amy Noe – Administrator (AHCA); owners Dr. Eugenio Rodriguez (Medical Director) and Nir Hus (50/50) |
+| 19 | B | Minimal Invasive Surgery Center (MIS Surgery Center) | ASC owned by one general/vascular surgeon | 224 Chimney Corner Ln, Suite 1022, Jupiter, FL 33458 | (561) 744-5793 (AHCA); practice (561) 743-7766 (NPI) | Dr. Bassam Sayegh, MD – Sole Owner & Administrator |
+| 20 | B | Minimally Invasive Surgicenter | ASC – ownership conflicting | 6646 W Atlantic Ave, Suite 200, Delray Beach, FL 33446 | (561) 774-2647 (AHCA); alt. (561) 638-9533 (NPI) | Victoria Jefferson Harper – Administrator (AHCA); Moshe Hirth – Owner 100% (AHCA) |
+| 21 | B | Palm Beach Outpatient Surgical Center (Lake Worth ASC LLC) | Ophthalmic ASC (physician-owned) | 2889 10th Ave N, Suite 203, Palm Springs (Lake Worth), FL 33461 | (561) 576-8436 (AHCA); alt. (561) 469-6208 (NPI) | Madonna W. Coffman – President / Administrator; Tom M. Coffman |
+| 22 | B | Seacrest Surgical Center | ASC (orthopedic/spine investor-physician owned) | 2314 S Seacrest Blvd, Suite 101–201, Boynton Beach, FL 33435 | (561) 735-7766 | Claude Guirguis – Administrator (AHCA); Dr. Ashish Sahai listed (AHCA); Kinga Styperek Grohmann – President/CEO (NPI, 2012) |
+| 23 | B | South Florida Surgical Suites | ASC (physician-owned) | 2767 S State Road 7, Suite 100–101, Wellington, FL 33414 | (561) 837-3550 (AHCA) | Mayra Jimenez – Administrator (AHCA); owners Dr. Jacob Boris Gitman and Victoriya Markman (42% each) |
+| 24 | B | Palm Beach Gardens Regional Surgery Center | ASC (investor/physician holding company) | 11030 RCA Center Dr, Suite 3001, Palm Beach Gardens, FL 33410 | (561) 530-6620 (AHCA); alt. (561) 392-3341 (older NPI) | Kenneth Edward Whalen – Administrator (AHCA); Feliks Kogan – Managing Partner (NPI) |
+| 25 | B | The Orthopedic Surgery Center of Loxahatchee Groves | Orthopedic ASC (physician-owned, many partners) | 15440 Tangerine Blvd, Suite 100–200, Loxahatchee Groves, FL 33470 (AHCA profile shows 1005 W Indiantown Rd, Jupiter as owner/mailing address) | (561) 630-6277 (AHCA list); alt. (561) 694-7776 | Dr. Gary Wexler, MD – CEO / Administrator |
+| 26 | B | Sanctuary Surgical Centre | Plastic surgery ASC (physician-owned) | 5503 N Federal Hwy, Boca Raton, FL 33487 | (561) 912-9888 | Dr. Arthur G. Handal, MD – CEO / Administrator; co-owner Christine Handal |
+| 27 | C | USPI (Tenet) – Palm Beach County ASCs | National ASC operator – 10 local centers | Delray Beach Surgery Center, 4800 Linton Blvd Bldg B, Delray Beach 33445; The Outpatient Center of Delray, 4675 Linton Blvd, Delray Beach 33445; South County Outpatient Surgery Center, 16244 S Military Trl Ste 670, Delray Beach 33484; The Outpatient Center of Boynton Beach, 2351 S Seacrest Blvd, Boynton Beach 33435; Laser & Surgery Center of the Palm Beaches, 3602 Kyoto Gardens Dr, Palm Beach Gardens 33410; SurgCenter of Palm Beach Gardens, 900 Village Square Crossing Ste 100, 33410; Palm Beach Surgical Suites, 4215 Burns Rd Ste 150, 33410; HSS Palm Beach ASC, 300 Palm Beach Lakes Blvd, West Palm Beach 33401 (with Hospital for Special Surgery); Palm Beach International Surgery Center at the Paley Institute, 5325 Greenwood Ave Ste 301, WPB 33407; Wellington Endoscopy Center, 1157 S State Road 7, Wellington 33414 (with Gastro Health) | Delray Beach SC (561) 495-9111; Outpatient Ctr of Delray (561) 499-9585; Outpatient Ctr of Boynton (561) 732-5900; SurgCenter of PBG (561) 429-6880; HSS Palm Beach (561) 725-4300 | Corporate supply chain (USPI, Dallas). Collin LeMaistre – officer/authorized official on each center's NPI/AHCA record |
+| 28 | C | HCA Healthcare Surgery Ventures – Palm Beach County ASCs | Hospital-system ASC operator – 3 centers | Atlantis Outpatient Center, 5645 S Military Trl, Lake Worth 33463; Palms West Surgicenter, 12961 Palms West Dr, Loxahatchee 33470; North County Surgicenter, 4000 Burns Rd, Palm Beach Gardens 33410 | Atlantis (561) 964-3966; Palms West (561) 793-0437; North County (561) 626-6446 | Corporate (HCA Surgery Ventures). David McKnight – VP/CFO on the NPI records |
+| 29 | C | SCA Health (Optum) – Palm Beach County ASCs | National ASC operator – 3 centers | Boca Raton Outpatient Surgery & Laser Center, 501 Glades Rd, Boca Raton 33432; Orthopedic Surgery Center of Palm Beach County, 10275 Hagen Ranch Rd Ste 100, Boynton Beach 33437; Specialized Outpatient Surgery Center for Children and Adults, 10150 Hagen Ranch Rd Ste 204, Boynton Beach 33437 | Boca (561) 362-4400; Ortho SC (561) 300-1400; Specialized Outpatient (561) 736-7792 | Administrators: Donna D. Holland (Boca); Heather Leigh Colon (both Boynton centers). Corporate SCA supply chain |
+| 30 | C | Lake Worth Surgical Center (Surgery Partners) | National ASC operator site | 7408 Lake Worth Rd, Suite 900, Lake Worth, FL 33467 | (561) 433-5700 | Ashley Carpenter – Administrator (AHCA); corporate Surgery Partners supply chain |
+| 31 | C | Outpatient Surgery Center of Boca (AmSurg) | Ophthalmic ASC – national operator | 950 NW 13th St, Boca Raton, FL 33486 | (561) 391-7642 (NPI); AHCA lists (561) 910-0782 | Seth Grosswald – Administrator (AHCA); Jeffrey Snodgrass – President (NPI) |
+| 32 | C | Boynton Beach ASC (EyeSouth Partners) | Ophthalmic ASC – PE-backed eye-care platform | 1717 W Woolbright Rd, Boynton Beach, FL 33426 | (561) 737-8031 | Denesha Cerome Burns – Administrator (AHCA); Dr. Lee Friedman – Medical Director (NPI, 2020) |
+| 33 | C | Delray Beach Surgical Suites (Legent) | ASC – management company majority-owned | 555 SE 5th Ave, Delray Beach, FL 33483 | (561) 332-3766 (AHCA); alt. (561) 319-0751 (NPI) | Virginia Snyder – Administrator (AHCA) |
+| 34 | C | Pain-management ASC chains – Palm Beach Outpatient Surgery Center; NSCOA Delray Beach; Disc Surgery Center at Palm Beach | Pain/spine ASCs owned by corporate groups | Palm Beach Outpatient Surgery Center, 6910 S Dixie Hwy Ste 101, West Palm Beach 33405; NSCOA Delray Beach, 5365 W Atlantic Ave Ste 501, Delray Beach 33484; Disc Surgery Center at Palm Beach, 5300 Village Blvd, West Palm Beach 33407 | (561) 374-5550; (561) 241-9300 (AHCA) / (561) 279-3500 (NPI); (561) 621-9420 | Corporate procurement. Administrators: Leslie A. Delderfield Vaughan RN; Windy Bowen-Horn; Lauren Juodvalkis (AHCA) |
+| 35 | C | United Vein & Vascular Centers – Palm Beach County sites | Vein/vascular clinic chain (PE-backed) | 1900 Glades Rd, Suite 100, Boca Raton 33431; 2290 10th Ave N, Suite 101, Lake Worth 33461; 4215 Burns Rd, Suite 260, Palm Beach Gardens 33410; 12953 Palms West Dr, Bldg 6, Suite 102, Loxahatchee 33470 (opened 2026) | (800) 991-6117 (central line on NPI records) | Corporate (UVC Management, LLC, Tampa). Dr. Domenic Zambuto – CMO (NPI). Local physicians: Dr. Stephen Leschak (IR, Lake Worth), Dr. Kyle Herron (PBG), Dr. Patrick Regan (Loxahatchee) |
+| 36 | C | USA Vein Clinics – West Palm Beach (USA Clinics Group) | National OBL/vein chain site | 4601 N Congress Ave, Suite 101, West Palm Beach, FL 33407 | (561) 728-1780 (alt. toll-free (888) 768-3467) | Corporate supply chain (USA Clinics Group) |
+| 37 | C | The Vein Center at Water's Edge Dermatology – Palm Beach County sites | Dermatology group vein centers | 2031 Palm Beach Lakes Blvd, Suite 101, West Palm Beach 33409 (Dr. Scott R. Meisel, DO); 1096 W Indiantown Rd, Suite 100, Jupiter 33458 (Dr. Keith Nichols; Dr. Juan Zapata listed); AQUA Vein Center, Glades Rd at NW 2nd Ave, Boca Raton (Dr. Lukasz 'Luke' Maj) | WPB (561) 296-7710 (NPI; alt. (561) 988-1022); Jupiter (561) 222-2200 (NPI) | Corporate (Water's Edge Dermatology). Physicians as listed |
 
 ## Facility details
 
@@ -223,7 +224,21 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 13. Aker Kasten Surgical Eye Center
+### 13. Dr. Robert L. Ullman, PA (cardiology, Boca Raton)
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** Medicare registration 2900 N Military Trl, Suite 244, Boca Raton, FL 33431 (Conviva Care Center building); PA address 660 Glades Rd, Suite 140, Boca Raton, FL 33431
+- **Phone:** (561) 912-0260 (NPI, Military Trl); PA (561) 213-7525
+- **Website:** None found
+- **Contact:** Dr. Robert L. Ullman, MD – Owner (NPI authorized official), cardiologist
+- **Email:** Not public – call office
+- **Specialties:** PAD angioplasty/atherectomy, cardiology
+- **Notes:** Medicare 2024: 110 office PAD services (one doctor), billed through Dr Robert L Ullman PA (also Delray EKG Readers LLC, ECG Consultants of Bethesda LLC). The Medicare/NPPES name at the address is Conviva Medical Center Management (Humana's primary-care chain), a co-tenant: confirm where the office lab is and that he is not Conviva/Humana-employed (drop if so). No web presence found; NPIs last updated 2009–2011. STATUS UNCERTAIN. Added in the Medicare gap pass 2026-12-14.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1023246014 – Dr Robert L Ullman PA); npiregistry.cms.hhs.gov (NPI 1548270739 – Robert Ullman); data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv); data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)
+
+---
+
+### 14. Aker Kasten Surgical Eye Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 1445 NW Boca Raton Blvd, Boca Raton, FL 33432
@@ -237,7 +252,7 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 14. Ambulatory Surgery Center of Boca Raton
+### 15. Ambulatory Surgery Center of Boca Raton
 
 - **Tier:** B – Independent ASC
 - **Address:** 1905 Clint Moore Rd, Suite 300, Boca Raton, FL 33496
@@ -251,7 +266,7 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 15. Advanced Surgery Center of Palm Beach County
+### 16. Advanced Surgery Center of Palm Beach County
 
 - **Tier:** B – Independent ASC
 - **Address:** 5065 S State Road 7, Suite 100–101, Lake Worth, FL 33449
@@ -265,7 +280,7 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 16. Central Palm Beach Surgery Center
+### 17. Central Palm Beach Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 2047 Palm Beach Lakes Blvd, Suite 200, West Palm Beach, FL 33409
@@ -279,7 +294,7 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 17. Midtown Surgical Center (East Atlantic Specialty Management Group)
+### 18. Midtown Surgical Center (East Atlantic Specialty Management Group)
 
 - **Tier:** B – Independent ASC
 - **Address:** 4600 Linton Blvd, Suite 100, Delray Beach, FL 33445
@@ -293,7 +308,7 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 18. Minimal Invasive Surgery Center (MIS Surgery Center)
+### 19. Minimal Invasive Surgery Center (MIS Surgery Center)
 
 - **Tier:** B – Independent ASC
 - **Address:** 224 Chimney Corner Ln, Suite 1022, Jupiter, FL 33458
@@ -307,7 +322,7 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 19. Minimally Invasive Surgicenter
+### 20. Minimally Invasive Surgicenter
 
 - **Tier:** B – Independent ASC
 - **Address:** 6646 W Atlantic Ave, Suite 200, Delray Beach, FL 33446
@@ -321,7 +336,7 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 20. Palm Beach Outpatient Surgical Center (Lake Worth ASC LLC)
+### 21. Palm Beach Outpatient Surgical Center (Lake Worth ASC LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 2889 10th Ave N, Suite 203, Palm Springs (Lake Worth), FL 33461
@@ -335,7 +350,7 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 21. Seacrest Surgical Center
+### 22. Seacrest Surgical Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 2314 S Seacrest Blvd, Suite 101–201, Boynton Beach, FL 33435
@@ -349,7 +364,7 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 22. South Florida Surgical Suites
+### 23. South Florida Surgical Suites
 
 - **Tier:** B – Independent ASC
 - **Address:** 2767 S State Road 7, Suite 100–101, Wellington, FL 33414
@@ -363,7 +378,7 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 23. Palm Beach Gardens Regional Surgery Center
+### 24. Palm Beach Gardens Regional Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 11030 RCA Center Dr, Suite 3001, Palm Beach Gardens, FL 33410
@@ -378,7 +393,7 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 24. The Orthopedic Surgery Center of Loxahatchee Groves
+### 25. The Orthopedic Surgery Center of Loxahatchee Groves
 
 - **Tier:** B – Independent ASC
 - **Address:** 15440 Tangerine Blvd, Suite 100–200, Loxahatchee Groves, FL 33470 (AHCA profile shows 1005 W Indiantown Rd, Jupiter as owner/mailing address)
@@ -392,7 +407,7 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 25. Sanctuary Surgical Centre
+### 26. Sanctuary Surgical Centre
 
 - **Tier:** B – Independent ASC
 - **Address:** 5503 N Federal Hwy, Boca Raton, FL 33487
@@ -406,7 +421,7 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 26. USPI (Tenet) – Palm Beach County ASCs
+### 27. USPI (Tenet) – Palm Beach County ASCs
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Delray Beach Surgery Center, 4800 Linton Blvd Bldg B, Delray Beach 33445; The Outpatient Center of Delray, 4675 Linton Blvd, Delray Beach 33445; South County Outpatient Surgery Center, 16244 S Military Trl Ste 670, Delray Beach 33484; The Outpatient Center of Boynton Beach, 2351 S Seacrest Blvd, Boynton Beach 33435; Laser & Surgery Center of the Palm Beaches, 3602 Kyoto Gardens Dr, Palm Beach Gardens 33410; SurgCenter of Palm Beach Gardens, 900 Village Square Crossing Ste 100, 33410; Palm Beach Surgical Suites, 4215 Burns Rd Ste 150, 33410; HSS Palm Beach ASC, 300 Palm Beach Lakes Blvd, West Palm Beach 33401 (with Hospital for Special Surgery); Palm Beach International Surgery Center at the Paley Institute, 5325 Greenwood Ave Ste 301, WPB 33407; Wellington Endoscopy Center, 1157 S State Road 7, Wellington 33414 (with Gastro Health)
@@ -421,7 +436,7 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 27. HCA Healthcare Surgery Ventures – Palm Beach County ASCs
+### 28. HCA Healthcare Surgery Ventures – Palm Beach County ASCs
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Atlantis Outpatient Center, 5645 S Military Trl, Lake Worth 33463; Palms West Surgicenter, 12961 Palms West Dr, Loxahatchee 33470; North County Surgicenter, 4000 Burns Rd, Palm Beach Gardens 33410
@@ -436,7 +451,7 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 28. SCA Health (Optum) – Palm Beach County ASCs
+### 29. SCA Health (Optum) – Palm Beach County ASCs
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Boca Raton Outpatient Surgery & Laser Center, 501 Glades Rd, Boca Raton 33432; Orthopedic Surgery Center of Palm Beach County, 10275 Hagen Ranch Rd Ste 100, Boynton Beach 33437; Specialized Outpatient Surgery Center for Children and Adults, 10150 Hagen Ranch Rd Ste 204, Boynton Beach 33437
@@ -451,7 +466,7 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 29. Lake Worth Surgical Center (Surgery Partners)
+### 30. Lake Worth Surgical Center (Surgery Partners)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 7408 Lake Worth Rd, Suite 900, Lake Worth, FL 33467
@@ -466,7 +481,7 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 30. Outpatient Surgery Center of Boca (AmSurg)
+### 31. Outpatient Surgery Center of Boca (AmSurg)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 950 NW 13th St, Boca Raton, FL 33486
@@ -481,7 +496,7 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 31. Boynton Beach ASC (EyeSouth Partners)
+### 32. Boynton Beach ASC (EyeSouth Partners)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1717 W Woolbright Rd, Boynton Beach, FL 33426
@@ -496,7 +511,7 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 32. Delray Beach Surgical Suites (Legent)
+### 33. Delray Beach Surgical Suites (Legent)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 555 SE 5th Ave, Delray Beach, FL 33483
@@ -511,7 +526,7 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 33. Pain-management ASC chains – Palm Beach Outpatient Surgery Center; NSCOA Delray Beach; Disc Surgery Center at Palm Beach
+### 34. Pain-management ASC chains – Palm Beach Outpatient Surgery Center; NSCOA Delray Beach; Disc Surgery Center at Palm Beach
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Palm Beach Outpatient Surgery Center, 6910 S Dixie Hwy Ste 101, West Palm Beach 33405; NSCOA Delray Beach, 5365 W Atlantic Ave Ste 501, Delray Beach 33484; Disc Surgery Center at Palm Beach, 5300 Village Blvd, West Palm Beach 33407
@@ -526,7 +541,7 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 34. United Vein & Vascular Centers – Palm Beach County sites
+### 35. United Vein & Vascular Centers – Palm Beach County sites
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1900 Glades Rd, Suite 100, Boca Raton 33431; 2290 10th Ave N, Suite 101, Lake Worth 33461; 4215 Burns Rd, Suite 260, Palm Beach Gardens 33410; 12953 Palms West Dr, Bldg 6, Suite 102, Loxahatchee 33470 (opened 2026)
@@ -536,12 +551,12 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 - **Email:** Not public – corporate procurement
 - **Specialties:** Vein ablation, vascular
 - **Chain:** United Vein & Vascular Centers
-- **Notes:** NEW CHAIN for coordination/chains.md. Billing entity West Palm UVC Medical PLLC. Company site claims IAC accreditation. FL-wide (Tampa HQ) – likely also in Tampa Bay and other FL areas. Owner entity: UVC Management, LLC.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1114894813); npiregistry.cms.hhs.gov (NPI 1760430029 – Dr. Stephen Leschak); unitedveincenters.com/find-a-clinic/florida/palm-beach (search snippet); mergr.com (United Vein & Vascular Centers ownership); unitedveincenters.com/press-release/loxahatchee-fl-vein-clinic-opening (search snippet)
+- **Notes:** NEW CHAIN for coordination/chains.md. Billing entity West Palm UVC Medical PLLC. Company site claims IAC accreditation. FL-wide (Tampa HQ) – likely also in Tampa Bay and other FL areas. Owner entity: UVC Management, LLC. Gap pass 2026-12-14: Dr. Andrew Georgeson (bills through Wazni, PLLC) is registered at Atlantic Kidney Center, 4700 N Congress Ave, WPB (a dialysis unit): 375 office vein ablations in 2024, probably done at a UVVC Palm Beach clinic. Not listed separately.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1114894813); npiregistry.cms.hhs.gov (NPI 1760430029 – Dr. Stephen Leschak); unitedveincenters.com/find-a-clinic/florida/palm-beach (search snippet); mergr.com (United Vein & Vascular Centers ownership); unitedveincenters.com/press-release/loxahatchee-fl-vein-clinic-opening (search snippet); data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)
 
 ---
 
-### 35. USA Vein Clinics – West Palm Beach (USA Clinics Group)
+### 36. USA Vein Clinics – West Palm Beach (USA Clinics Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 4601 N Congress Ave, Suite 101, West Palm Beach, FL 33407
@@ -556,7 +571,7 @@ Palm Beach County. ASC list built from the AHCA FloridaHealthFinder ASC export f
 
 ---
 
-### 36. The Vein Center at Water's Edge Dermatology – Palm Beach County sites
+### 37. The Vein Center at Water's Edge Dermatology – Palm Beach County sites
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2031 Palm Beach Lakes Blvd, Suite 101, West Palm Beach 33409 (Dr. Scott R. Meisel, DO); 1096 W Indiantown Rd, Suite 100, Jupiter 33458 (Dr. Keith Nichols; Dr. Juan Zapata listed); AQUA Vein Center, Glades Rd at NW 2nd Ave, Boca Raton (Dr. Lukasz 'Luke' Maj)

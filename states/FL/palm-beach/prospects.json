@@ -665,13 +665,14 @@
       "contact": "Corporate (UVC Management, LLC, Tampa). Dr. Domenic Zambuto – CMO (NPI). Local physicians: Dr. Stephen Leschak (IR, Lake Worth), Dr. Kyle Herron (PBG), Dr. Patrick Regan (Loxahatchee)",
       "email": "Not public – corporate procurement",
       "chain": "United Vein & Vascular Centers",
-      "notes": "NEW CHAIN for coordination/chains.md. Billing entity West Palm UVC Medical PLLC. Company site claims IAC accreditation. FL-wide (Tampa HQ) – likely also in Tampa Bay and other FL areas. Owner entity: UVC Management, LLC.",
+      "notes": "NEW CHAIN for coordination/chains.md. Billing entity West Palm UVC Medical PLLC. Company site claims IAC accreditation. FL-wide (Tampa HQ) – likely also in Tampa Bay and other FL areas. Owner entity: UVC Management, LLC. Gap pass 2026-12-14: Dr. Andrew Georgeson (bills through Wazni, PLLC) is registered at Atlantic Kidney Center, 4700 N Congress Ave, WPB (a dialysis unit): 375 office vein ablations in 2024, probably done at a UVVC Palm Beach clinic. Not listed separately.",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1114894813)",
         "npiregistry.cms.hhs.gov (NPI 1760430029 – Dr. Stephen Leschak)",
         "unitedveincenters.com/find-a-clinic/florida/palm-beach (search snippet)",
         "mergr.com (United Vein & Vascular Centers ownership)",
-        "unitedveincenters.com/press-release/loxahatchee-fl-vein-clinic-opening (search snippet)"
+        "unitedveincenters.com/press-release/loxahatchee-fl-vein-clinic-opening (search snippet)",
+        "data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)"
       ],
       "status": "Not contacted"
     },
@@ -713,6 +714,26 @@
         "superpages.com (The Vein Center at Water's Edge – Jupiter)"
       ],
       "status": "Not contacted"
+    },
+    {
+      "tier": "A",
+      "facility": "Dr. Robert L. Ullman, PA (cardiology, Boca Raton)",
+      "type": "Cardiology office with peripheral procedures",
+      "specialties": "PAD angioplasty/atherectomy, cardiology",
+      "address": "Medicare registration 2900 N Military Trl, Suite 244, Boca Raton, FL 33431 (Conviva Care Center building); PA address 660 Glades Rd, Suite 140, Boca Raton, FL 33431",
+      "phone": "(561) 912-0260 (NPI, Military Trl); PA (561) 213-7525",
+      "website": "None found",
+      "contact": "Dr. Robert L. Ullman, MD – Owner (NPI authorized official), cardiologist",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: 110 office PAD services (one doctor), billed through Dr Robert L Ullman PA (also Delray EKG Readers LLC, ECG Consultants of Bethesda LLC). The Medicare/NPPES name at the address is Conviva Medical Center Management (Humana's primary-care chain), a co-tenant: confirm where the office lab is and that he is not Conviva/Humana-employed (drop if so). No web presence found; NPIs last updated 2009–2011. STATUS UNCERTAIN. Added in the Medicare gap pass 2026-12-14.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1023246014 – Dr Robert L Ullman PA)",
+        "npiregistry.cms.hhs.gov (NPI 1548270739 – Robert Ullman)",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)",
+        "data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)"
+      ]
     }
   ]
 }
