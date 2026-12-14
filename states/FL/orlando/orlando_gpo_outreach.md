@@ -1,4 +1,4 @@
-# Orlando, FL GPO outreach: 36 prospects
+# Orlando, FL GPO outreach: 41 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -27,29 +27,34 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 | 11 | A | Vascular Health Institute, Inc. (Obinna Nwobi, MD) | Vascular office – multi-site (verify scope) | 4355 Bear Gully Rd, Winter Park, FL 32792; 1410 W Broadway St, Suite 105, Oviedo, FL 32765; 572 Ocoee Commerce Pkwy, Ocoee, FL 34761 (all NPI) | (877) 817-8346 (NPI, all three sites) | Dr. Obinna Nwobi, MD – Owner (NPI authorized official) |
 | 12 | A | Dominion Vascular Surgical Specialists (Olubunmi Esan, MD) | Vascular surgery practice | 917 Rinehart Rd, Suite 2041, Lake Mary, FL 32746 (NPI); alt. 1355 S International Pkwy, Suite 1491, Lake Mary (NPI/directories) | Conflicting: (407) 543-6411 (HCA directory); NPI records show non-local numbers – verify | Dr. Olubunmi Esan, MD – Vascular Surgeon (NPI authorized official) |
 | 13 | A | Vein Clinic of St Cloud, LLC (Jorge Larranaga, MD) – STATUS UNCERTAIN | IR-led vein clinic (office-based) | 27 E 13th St, Saint Cloud, FL 34769 | (321) 436-1783 (NPI) | Dr. Jorge Larranaga, MD – Owner (NPI authorized official), Interventional Radiologist |
-| 14 | B | Endo-Surgical Center of Florida (and sister Endo Surgical Center of Kissimmee) | GI / endoscopy ASCs – physician-owned (2 sites) | 100 N Dean Rd, Suite 102, Orlando, FL 32825; sister ASC 737 W Oak St, Suite 201, Kissimmee, FL 34741 | (407) 506-0006 (AHCA, both sites) | Dr. Srinivas Seela – Administrator & 50% owner (AHCA, Orlando); Dr. Harinath Sheela – 50% owner. Kissimmee: Dorota Smosny – Administrator; owners Drs. Seela, Sheela, Basher Atiquzzaman, Moin Kola (25% each) |
-| 15 | B | Advanced Joint and Spine Institute Orlando | Orthopedic / spine ASC (5 ORs, AAAHC per AHCA licence) | 7974 Lake Underhill Rd, Orlando, FL 32822 | (321) 710-9899 (AHCA) | Bryon R. Johnson – Administrator/CFO (AHCA). Owners: Max B. Medary 28%, Ronald V. Hudanich 28%, Brian Vickayrous 12%, Robert Meuret 12% |
-| 16 | B | Surgical Institute of Central Florida | Multi-specialty ASC (3 ORs, AAAHC per AHCA licence) | 12363 W Colonial Dr, Suite 100, Winter Garden, FL 34787 | (407) 347-4044 (AHCA) | Dr. Patrick Aaron Wik – Administrator & 50% owner (AHCA); Elizabeth Anne Dovec – 50% owner |
-| 17 | B | Advanced Surgery Center of Orlando | Multi-specialty ASC (2 ORs, AAAHC per AHCA licence) | 6900 Turkey Lake Rd, Suite 2-5, Orlando, FL 32819 | (407) 354-5401 (AHCA) | Antonia Collins – Administrator (AHCA). Owners: Nguyen Partnership LLLP 80%, Nam Dinh 10%, Sergio Martinez 10% |
-| 18 | B | Orlando Avenue Surgery Center | ASC (2 ORs, AAAHC per AHCA licence) | 1500 S Orlando Ave, Suite 100, Winter Park, FL 32789 | (407) 917-2601 (AHCA) | Randall Loy – Administrator & 50% owner (AHCA); Sharon Jaffe – 50% owner |
-| 19 | B | Advanced Ambulatory Surgery Center (spine) – sister: Aesthetic Surgery Center of Winter Park | Spine ASC (2 ORs, Joint Commission); sister plastic-surgery ASC | 652 Palm Springs Dr, Altamonte Springs, FL 32701; sister 4355 Bear Gully Rd, Winter Park, FL 32792 | (407) 332-9871 (AHCA); sister (321) 282-0561 | Jill Ricciardulli – Administrator of both (AHCA). AASC owners: Dr. Scott Katzman 90%, Tricoli Enterprises LLC 10%; sister: Tricoli Enterprises 75%, Jeffery Hartog 25% |
-| 20 | B | Florida Eye Clinic Ambulatory Surgical Center | Ophthalmic ASC (3 ORs, Joint Commission) | 160 Boston Ave, Altamonte Springs, FL 32701 | (407) 834-7776 (AHCA) | Brian Lee Bauer – Administrator (AHCA). Owners: Drs. Harry R. Pappas 29%, James M. Jochum 24%, Catherine Wang 20%, Ross A. Parks 15%, MyHanh Nguyen 12% |
-| 21 | B | Lake Mary Surgical Center (Filutowski Eye Institute) | Ophthalmic ASC (2 ORs, AAAHC per AHCA licence) | 1070 Greenwood Blvd, Lake Mary, FL 32746 | (407) 333-5111 (AHCA) | Sebastian Filutowski – Administrator (AHCA); Dr. Konrad W. Filutowski – 100% owner |
-| 22 | B | Lakeside Surgery Center (Magruder Eye Institute) | Ophthalmic ASC (4 ORs; no accreditation listed) | 1825 N Mills Ave, Orlando, FL 32803 | (407) 206-2375 (AHCA) | Jeileen M. Diaz Agrait – Administrator (AHCA); John Tagher Lehr – officer |
-| 23 | B | Global Microsurgical Center | ASC (2 ORs, AAAHC per AHCA licence) | 2712 Rew Cir, Ocoee, FL 34761 | (407) 347-8958 (AHCA) | Denise Masson – Administrator & 50% owner (AHCA); Robert Masson – 50% owner |
-| 24 | B | Doctors Surgery Center | ASC (2 ORs, AAAHC per AHCA licence) | 921 N Main St, Kissimmee, FL 34744 | (407) 933-7800 (AHCA) | Desiree Pearson – Administrator (AHCA); Dr. Mont J. Cartwright – 100% owner |
-| 25 | C | USA Vein Clinics – Orlando-area sites (USA Clinics Group) | National OBL chain – vein | 4978 Millenia Blvd, Suite D, Orlando, FL 32839; 1975 S John Young Pkwy, Suite 101, Kissimmee, FL 34741; 693 Douglas Ave, Suite 101, Altamonte Springs, FL 32714 | Orlando (321) 666-7620; Kissimmee (689) 202-1061 (NPI) | Corporate supply chain (USA Clinics Group); NPI official Dr. Yan Katsnelson – Owner/CEO |
-| 26 | C | AmSurg GI centres – Orlando area | GI / endoscopy ASCs (AmSurg 51% each) | Center for Digestive Endoscopy, 1817 N Mills Ave, Orlando 32803; Central Florida Surgical Center, 11140 W Colonial Dr Ste 3, Ocoee 34761; Citrus Ambulatory Surgery Center, 2861 S Delaney Ave Ste B, Orlando 32806; Palm Endoscopy Center, 623 Maitland Ave Ste 1100, Altamonte Springs 32701; Kissimmee Endoscopy Center, 715 Oak Commons Blvd, Kissimmee 34741 | (407) 241-3268; (407) 656-2700; (407) 472-5095; (407) 478-0871; (407) 931-2816 (AHCA) | AmSurg corporate supply chain; site administrators on AHCA (e.g. Leslie Cheney, Laura Morell, Robyn O'Keefe, Babette Pearce, Maria Calderon) |
-| 27 | C | Surgery Partners ASCs – Orlando area (incl. NovaMed) | ASCs managed/majority-owned by Surgery Partners | Millenia Surgery Center, 4901 S Vineland Rd Ste 150, Orlando 32811; Park Place Surgery Center, 2450 Maitland Center Pkwy Ste 100, Maitland 32751; Lake Mary Surgery Center, 460 St Charles Ct, Lake Mary 32746; Downtown Surgery Center (NovaMed), 801 N Orange Ave Ste 630, Orlando 32801 | (407) 370-3272; (407) 875-0296; (407) 585-0263; (407) 650-0051 (AHCA) | Surgery Partners corporate supply chain; administrators Matthew Solis, Ashton Felice, Heather S. Stelzer, Jasen Winters (AHCA) |
-| 28 | C | USPI ASCs – Orlando area (non-hospital) | ASCs owned by USPI | Orlando Orthopaedic Outpatient Surgery Center, 45 W Crystal Lake St Ste 300, Orlando 32806; Currency Circle Surgery Center, 835 Currency Cir Unit 1021, Lake Mary 32746 | (407) 254-2549; (407) 544-6643 (AHCA) | USPI corporate supply chain; administrators Tercia Collard, Julie A. Lewis (AHCA) |
-| 29 | C | SCA Health ASCs – Orlando area (non-hospital) | ASCs owned by SCA Health (Optum) | Sand Lake Surgery Center, 7477 Sand Lake Commons Blvd, Orlando 32819; Celebration Ambulatory Surgical Center, 2960 Mallory Cir, Celebration 34747 | (407) 264-9633; (407) 966-1777 (AHCA) | SCA Health corporate supply chain; administrators Abigail Lamm, Christy Anne Anderson (AHCA) |
-| 30 | C | CFAGI Surgery Center (Covenant Surgical Partners / Gastro Health) | GI ASC | 740 S Concourse Pkwy, Suite 100, Maitland, FL 32751 | (407) 644-4222 (AHCA) | Amanda Bennett – Administrator (AHCA); corporate: Covenant Surgical Partners |
-| 31 | C | Orlando Outpatient Surgery Center (Physician Partners of America) | Pain/spine ASC (2 ORs) | 1736 33rd St, Orlando, FL 32839 | (407) 385-1555 (AHCA) | Vivian Capo – Administrator (AHCA); corporate: Physician Partners of America |
-| 32 | C | BioSpine Orlando (Regent Surgical Health) | Spine ASC (3 ORs) | 3902 Millenia Blvd, Suite 100, Orlando, FL 32839 | (813) 443-2108 (AHCA) | Christian James Berlinquette – Administrator (AHCA); corporate: Regent Surgical Health |
-| 33 | C | NSCOA Winter Park (Prospira PainCare) | Pain ASC (1 OR) | 1693 Lee Rd, Suite A, Winter Park, FL 32789 | (407) 287-4300 (AHCA) | Windy Bowen-Horn – Administrator (AHCA); corporate: Prospira PainCare |
-| 34 | C | Orlando Children's Surgery Center (Blue Cloud Pediatric Surgery Centers) | Pediatric dental/surgery ASC (3 ORs) | 1000 Woodcock Rd, Suite 120, Orlando, FL 32803 | (407) 792-5153 (AHCA) | Kerena Rae Whitworth – Administrator (AHCA); corporate: Blue Cloud Pediatric Surgery Centers |
-| 35 | C | Heathrow Surgery Center (EyeSouth Partners) | Ophthalmic ASC (2 ORs) | 942 International Pkwy, Lake Mary, FL 32746 | (407) 794-9717 (AHCA) | Danielle Balo – Administrator (AHCA); corporate: EyeSouth Partners |
-| 36 | C | Upperline Healthcare – Orlando-area sites | Podiatry / limb-salvage group – many sites | Orlando sites incl. 2014 S Orange Ave Ste 100; 250 N Alafaya Trl Ste 115; 7148 Curry Ford Rd Ste 300; 7350 Sand Lake Commons Blvd; 10415 Moss Park Rd; Winter Park 2111 Glenwood Dr; Kissimmee 1111 Kevstin Dr & 819 E Oak St; Lake Mary 1307 S International Pkwy; Altamonte 247 Maitland Ave; Oviedo 8400 Red Bug Lake Rd; Ocoee; Winter Garden; Clermont; Apopka (all NPI) | Varies by site – e.g. (407) 649-1234 (S Orange Ave, NPI) | Corporate (Upperline Healthcare, Ponte Vedra Beach); NPI official Michael King – President |
+| 14 | A | Florida Vein Care Specialists, LLC (Dr. Christopher Meyer) | Vein practice (office-based), multi-site | 201 N Lakemont Ave, Suite 700, Winter Park, FL 32792 (Orlando-area NPI); 40107 Highway 27, Davenport, FL 33837 (group NPI, Polk); 7450 Dr Phillips Blvd, Orlando (WellMed directory – verify) | (321) 252-0327 (Winter Park NPI); Davenport (863) 701-4808 | Dr. Christopher G. Meyer, MD – Owner (NPI authorized official), surgeon |
+| 15 | A | Heart and Vascular Care, PA (Dr. Pradip Baiju) | Interventional cardiology office with outpatient cath lab | 1277 N Semoran Blvd, Suite 101, Orlando, FL 32807 (main); 908 W Magnolia St, Kissimmee (NPI); directories also list Lake Underhill Rd and Orange City | (407) 730-8970 (NPI + practice site) | Dr. Pradip B. Baiju, MD – Owner (NPI authorized official), interventional cardiologist; Robyn Kempf, PA |
+| 16 | A | Nephrology Associates of Central Florida, P.A. (vascular access center) | Nephrology group with vascular access center (office-based) | NPI address 2180 W SR 434, Suite 1164, Longwood, FL 32779; Lake Mary office 766 N Sun Dr, Suite 3030, Lake Mary, FL 32746 (where Dr. Maya's access work is registered); job listing gives main office 807 S Orlando Ave, Suite C, Winter Park | (407) 894-4693 (NPI); Lake Mary (407) 444-2800 | Uday Ranjit – Owner (NPI authorized official); Dr. Ivan Maya, MD, Dr. Paul Dreyer, MD, Dr. Robert Sullivan, MD – nephrologists |
+| 17 | A | Volusia-Flagler Vascular Center, LLC (Volusia edge – Daytona Beach) | Dialysis-access center (nephrology, office-based) | 1180 N Williamson Blvd, Suite 100, Daytona Beach, FL 32114 (NPI practice location); older NPI address 1873 N Clyde Morris Blvd, Suite 101B (MapQuest marks that one closed). Volusia County – outside our planned areas. | (386) 274-4244 (NPI) | Vinayak Purandare – Manager (NPI authorized official); Dr. Daniel Patel, MD – nephrologist; Nephrology Consultants PA (Dr. Vinod Patel, CEO; 544 Health Blvd, Daytona Beach; (386) 258-6522) |
+| 18 | A | Suncoast Vein & Vascular Clinic (Dr. Sukhender Singireddy) (Volusia edge – Port Orange) | Interventional radiology vein/PAD office | 1728 Dunlawton Ave, Suite 5, Port Orange, FL 32127 (main); 385 Palm Coast Pkwy SW, Unit 2, Palm Coast, FL 32137 (Flagler). Volusia County – outside our planned areas. | (386) 304-3404 (NPI + Doximity) | Dr. Sukhender R. Singireddy, MD – Founder & Director, interventional radiologist; Swapna Singireddy – Practice Manager (NPI authorized official) |
+| 19 | B | Endo-Surgical Center of Florida (and sister Endo Surgical Center of Kissimmee) | GI / endoscopy ASCs – physician-owned (2 sites) | 100 N Dean Rd, Suite 102, Orlando, FL 32825; sister ASC 737 W Oak St, Suite 201, Kissimmee, FL 34741 | (407) 506-0006 (AHCA, both sites) | Dr. Srinivas Seela – Administrator & 50% owner (AHCA, Orlando); Dr. Harinath Sheela – 50% owner. Kissimmee: Dorota Smosny – Administrator; owners Drs. Seela, Sheela, Basher Atiquzzaman, Moin Kola (25% each) |
+| 20 | B | Advanced Joint and Spine Institute Orlando | Orthopedic / spine ASC (5 ORs, AAAHC per AHCA licence) | 7974 Lake Underhill Rd, Orlando, FL 32822 | (321) 710-9899 (AHCA) | Bryon R. Johnson – Administrator/CFO (AHCA). Owners: Max B. Medary 28%, Ronald V. Hudanich 28%, Brian Vickayrous 12%, Robert Meuret 12% |
+| 21 | B | Surgical Institute of Central Florida | Multi-specialty ASC (3 ORs, AAAHC per AHCA licence) | 12363 W Colonial Dr, Suite 100, Winter Garden, FL 34787 | (407) 347-4044 (AHCA) | Dr. Patrick Aaron Wik – Administrator & 50% owner (AHCA); Elizabeth Anne Dovec – 50% owner |
+| 22 | B | Advanced Surgery Center of Orlando | Multi-specialty ASC (2 ORs, AAAHC per AHCA licence) | 6900 Turkey Lake Rd, Suite 2-5, Orlando, FL 32819 | (407) 354-5401 (AHCA) | Antonia Collins – Administrator (AHCA). Owners: Nguyen Partnership LLLP 80%, Nam Dinh 10%, Sergio Martinez 10% |
+| 23 | B | Orlando Avenue Surgery Center | ASC (2 ORs, AAAHC per AHCA licence) | 1500 S Orlando Ave, Suite 100, Winter Park, FL 32789 | (407) 917-2601 (AHCA) | Randall Loy – Administrator & 50% owner (AHCA); Sharon Jaffe – 50% owner |
+| 24 | B | Advanced Ambulatory Surgery Center (spine) – sister: Aesthetic Surgery Center of Winter Park | Spine ASC (2 ORs, Joint Commission); sister plastic-surgery ASC | 652 Palm Springs Dr, Altamonte Springs, FL 32701; sister 4355 Bear Gully Rd, Winter Park, FL 32792 | (407) 332-9871 (AHCA); sister (321) 282-0561 | Jill Ricciardulli – Administrator of both (AHCA). AASC owners: Dr. Scott Katzman 90%, Tricoli Enterprises LLC 10%; sister: Tricoli Enterprises 75%, Jeffery Hartog 25% |
+| 25 | B | Florida Eye Clinic Ambulatory Surgical Center | Ophthalmic ASC (3 ORs, Joint Commission) | 160 Boston Ave, Altamonte Springs, FL 32701 | (407) 834-7776 (AHCA) | Brian Lee Bauer – Administrator (AHCA). Owners: Drs. Harry R. Pappas 29%, James M. Jochum 24%, Catherine Wang 20%, Ross A. Parks 15%, MyHanh Nguyen 12% |
+| 26 | B | Lake Mary Surgical Center (Filutowski Eye Institute) | Ophthalmic ASC (2 ORs, AAAHC per AHCA licence) | 1070 Greenwood Blvd, Lake Mary, FL 32746 | (407) 333-5111 (AHCA) | Sebastian Filutowski – Administrator (AHCA); Dr. Konrad W. Filutowski – 100% owner |
+| 27 | B | Lakeside Surgery Center (Magruder Eye Institute) | Ophthalmic ASC (4 ORs; no accreditation listed) | 1825 N Mills Ave, Orlando, FL 32803 | (407) 206-2375 (AHCA) | Jeileen M. Diaz Agrait – Administrator (AHCA); John Tagher Lehr – officer |
+| 28 | B | Global Microsurgical Center | ASC (2 ORs, AAAHC per AHCA licence) | 2712 Rew Cir, Ocoee, FL 34761 | (407) 347-8958 (AHCA) | Denise Masson – Administrator & 50% owner (AHCA); Robert Masson – 50% owner |
+| 29 | B | Doctors Surgery Center | ASC (2 ORs, AAAHC per AHCA licence) | 921 N Main St, Kissimmee, FL 34744 | (407) 933-7800 (AHCA) | Desiree Pearson – Administrator (AHCA); Dr. Mont J. Cartwright – 100% owner |
+| 30 | C | USA Vein Clinics – Orlando-area sites (USA Clinics Group) | National OBL chain – vein | 4978 Millenia Blvd, Suite D, Orlando, FL 32839; 1975 S John Young Pkwy, Suite 101, Kissimmee, FL 34741; 693 Douglas Ave, Suite 101, Altamonte Springs, FL 32714 | Orlando (321) 666-7620; Kissimmee (689) 202-1061 (NPI) | Corporate supply chain (USA Clinics Group); NPI official Dr. Yan Katsnelson – Owner/CEO |
+| 31 | C | AmSurg GI centres – Orlando area | GI / endoscopy ASCs (AmSurg 51% each) | Center for Digestive Endoscopy, 1817 N Mills Ave, Orlando 32803; Central Florida Surgical Center, 11140 W Colonial Dr Ste 3, Ocoee 34761; Citrus Ambulatory Surgery Center, 2861 S Delaney Ave Ste B, Orlando 32806; Palm Endoscopy Center, 623 Maitland Ave Ste 1100, Altamonte Springs 32701; Kissimmee Endoscopy Center, 715 Oak Commons Blvd, Kissimmee 34741 | (407) 241-3268; (407) 656-2700; (407) 472-5095; (407) 478-0871; (407) 931-2816 (AHCA) | AmSurg corporate supply chain; site administrators on AHCA (e.g. Leslie Cheney, Laura Morell, Robyn O'Keefe, Babette Pearce, Maria Calderon) |
+| 32 | C | Surgery Partners ASCs – Orlando area (incl. NovaMed) | ASCs managed/majority-owned by Surgery Partners | Millenia Surgery Center, 4901 S Vineland Rd Ste 150, Orlando 32811; Park Place Surgery Center, 2450 Maitland Center Pkwy Ste 100, Maitland 32751; Lake Mary Surgery Center, 460 St Charles Ct, Lake Mary 32746; Downtown Surgery Center (NovaMed), 801 N Orange Ave Ste 630, Orlando 32801 | (407) 370-3272; (407) 875-0296; (407) 585-0263; (407) 650-0051 (AHCA) | Surgery Partners corporate supply chain; administrators Matthew Solis, Ashton Felice, Heather S. Stelzer, Jasen Winters (AHCA) |
+| 33 | C | USPI ASCs – Orlando area (non-hospital) | ASCs owned by USPI | Orlando Orthopaedic Outpatient Surgery Center, 45 W Crystal Lake St Ste 300, Orlando 32806; Currency Circle Surgery Center, 835 Currency Cir Unit 1021, Lake Mary 32746 | (407) 254-2549; (407) 544-6643 (AHCA) | USPI corporate supply chain; administrators Tercia Collard, Julie A. Lewis (AHCA) |
+| 34 | C | SCA Health ASCs – Orlando area (non-hospital) | ASCs owned by SCA Health (Optum) | Sand Lake Surgery Center, 7477 Sand Lake Commons Blvd, Orlando 32819; Celebration Ambulatory Surgical Center, 2960 Mallory Cir, Celebration 34747 | (407) 264-9633; (407) 966-1777 (AHCA) | SCA Health corporate supply chain; administrators Abigail Lamm, Christy Anne Anderson (AHCA) |
+| 35 | C | CFAGI Surgery Center (Covenant Surgical Partners / Gastro Health) | GI ASC | 740 S Concourse Pkwy, Suite 100, Maitland, FL 32751 | (407) 644-4222 (AHCA) | Amanda Bennett – Administrator (AHCA); corporate: Covenant Surgical Partners |
+| 36 | C | Orlando Outpatient Surgery Center (Physician Partners of America) | Pain/spine ASC (2 ORs) | 1736 33rd St, Orlando, FL 32839 | (407) 385-1555 (AHCA) | Vivian Capo – Administrator (AHCA); corporate: Physician Partners of America |
+| 37 | C | BioSpine Orlando (Regent Surgical Health) | Spine ASC (3 ORs) | 3902 Millenia Blvd, Suite 100, Orlando, FL 32839 | (813) 443-2108 (AHCA) | Christian James Berlinquette – Administrator (AHCA); corporate: Regent Surgical Health |
+| 38 | C | NSCOA Winter Park (Prospira PainCare) | Pain ASC (1 OR) | 1693 Lee Rd, Suite A, Winter Park, FL 32789 | (407) 287-4300 (AHCA) | Windy Bowen-Horn – Administrator (AHCA); corporate: Prospira PainCare |
+| 39 | C | Orlando Children's Surgery Center (Blue Cloud Pediatric Surgery Centers) | Pediatric dental/surgery ASC (3 ORs) | 1000 Woodcock Rd, Suite 120, Orlando, FL 32803 | (407) 792-5153 (AHCA) | Kerena Rae Whitworth – Administrator (AHCA); corporate: Blue Cloud Pediatric Surgery Centers |
+| 40 | C | Heathrow Surgery Center (EyeSouth Partners) | Ophthalmic ASC (2 ORs) | 942 International Pkwy, Lake Mary, FL 32746 | (407) 794-9717 (AHCA) | Danielle Balo – Administrator (AHCA); corporate: EyeSouth Partners |
+| 41 | C | Upperline Healthcare – Orlando-area sites | Podiatry / limb-salvage group – many sites | Orlando sites incl. 2014 S Orange Ave Ste 100; 250 N Alafaya Trl Ste 115; 7148 Curry Ford Rd Ste 300; 7350 Sand Lake Commons Blvd; 10415 Moss Park Rd; Winter Park 2111 Glenwood Dr; Kissimmee 1111 Kevstin Dr & 819 E Oak St; Lake Mary 1307 S International Pkwy; Altamonte 247 Maitland Ave; Oviedo 8400 Red Bug Lake Rd; Ocoee; Winter Garden; Clermont; Apopka (all NPI) | Varies by site – e.g. (407) 649-1234 (S Orange Ave, NPI) | Corporate (Upperline Healthcare, Ponte Vedra Beach); NPI official Michael King – President |
 
 ## Facility details
 
@@ -236,7 +241,77 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 14. Endo-Surgical Center of Florida (and sister Endo Surgical Center of Kissimmee)
+### 14. Florida Vein Care Specialists, LLC (Dr. Christopher Meyer)
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 201 N Lakemont Ave, Suite 700, Winter Park, FL 32792 (Orlando-area NPI); 40107 Highway 27, Davenport, FL 33837 (group NPI, Polk); 7450 Dr Phillips Blvd, Orlando (WellMed directory – verify)
+- **Phone:** (321) 252-0327 (Winter Park NPI); Davenport (863) 701-4808
+- **Website:** None found
+- **Contact:** Dr. Christopher G. Meyer, MD – Owner (NPI authorized official), surgeon
+- **Email:** Not public – call office
+- **Specialties:** Vein ablation (RF/laser/glue), phlebectomy
+- **Notes:** Medicare 2024: 421 office vein ablations at Winter Park (Dr. Meyer); billing group total 597 vein + 14 PAD allocated (913 unsplit, 5 doctors, one a radiologist shared with 8 groups). Multi-site: one agreement could cover all. NPIs last updated 2016; a MapQuest snapshot for Winter Park shows "Closed": confirm current offices. Not the same as Florida Vein Care and Cosmetic Center (Lake Mary). Added in the Medicare gap pass 2026-12-14.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1467795286 – Winter Park); npiregistry.cms.hhs.gov (NPI 1689917445 – Davenport); doctors.wellmedhealthcare.com/locations/details/15666; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv); data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)
+
+---
+
+### 15. Heart and Vascular Care, PA (Dr. Pradip Baiju)
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 1277 N Semoran Blvd, Suite 101, Orlando, FL 32807 (main); 908 W Magnolia St, Kissimmee (NPI); directories also list Lake Underhill Rd and Orange City
+- **Phone:** (407) 730-8970 (NPI + practice site)
+- **Website:** my.officite.com/0071251
+- **Contact:** Dr. Pradip B. Baiju, MD – Owner (NPI authorized official), interventional cardiologist; Robyn Kempf, PA
+- **Email:** Not public – call office
+- **Specialties:** PAD angioplasty/atherectomy, vein ablation, cardiology
+- **Notes:** Medicare 2024: 107 office services (84 PAD, 23 vein). Practice site says Dr. Baiju owns and operates it and does procedures in an "Outpatient Catheterization Lab"; PAD is his main focus (Orlando Magazine 2023 spotlight). AdventHealth directory profile = privileges, probably. Added in the Medicare gap pass 2026-12-14.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1528349743); my.officite.com/0071251/vascular-care; orlandomagazine.com/?p=267212; adventhealth.com/doctors/pradip-b-baiju-md-1831192186; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)
+
+---
+
+### 16. Nephrology Associates of Central Florida, P.A. (vascular access center)
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** NPI address 2180 W SR 434, Suite 1164, Longwood, FL 32779; Lake Mary office 766 N Sun Dr, Suite 3030, Lake Mary, FL 32746 (where Dr. Maya's access work is registered); job listing gives main office 807 S Orlando Ave, Suite C, Winter Park
+- **Phone:** (407) 894-4693 (NPI); Lake Mary (407) 444-2800
+- **Website:** None found
+- **Contact:** Uday Ranjit – Owner (NPI authorized official); Dr. Ivan Maya, MD, Dr. Paul Dreyer, MD, Dr. Robert Sullivan, MD – nephrologists
+- **Email:** Not public – call office
+- **Specialties:** Dialysis access (fistulagram, angioplasty), vascular labs; general nephrology
+- **Notes:** Medicare 2024: group 218 office dialysis-access services (3 nephrologists; 105 at Lake Mary). The group says it runs a Vascular Access Center and two vascular labs (site not stated). NPPES shows P3 Medical Services Inc / P3 Medical Inc at the Lake Mary address: possibly the access-center entity or a management company – check. 75 Medicare members. Confirm no Azura/Fresenius or Panoramic tie. Added in the Medicare gap pass 2026-12-14. Referral-source check 2026-12-14: stays tier A. It runs its own access center (office-setting billing, Lake Mary). Dr. Florin Gadalean, whose NPI mailing address is this group's Winter Park office, also owns Vascular Access Care LLC inside Vascular Action's Tampa suite (Tampa Bay list): possible link, ask.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1346297173); jobs.aapc.com/company/34237/nephrology-associates-of-central-fl/; nejmcareercenter.org/employer/391143/nephrology-associates-of-central-florida-p-a-/; doctor.webmd.com/practice/nephrology-associates-of-central-florida-pa-0d883fc9-4703-e211-a42b-001f29e3eb44; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv); data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)
+
+---
+
+### 17. Volusia-Flagler Vascular Center, LLC (Volusia edge – Daytona Beach)
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 1180 N Williamson Blvd, Suite 100, Daytona Beach, FL 32114 (NPI practice location); older NPI address 1873 N Clyde Morris Blvd, Suite 101B (MapQuest marks that one closed). Volusia County – outside our planned areas.
+- **Phone:** (386) 274-4244 (NPI)
+- **Website:** None found
+- **Contact:** Vinayak Purandare – Manager (NPI authorized official); Dr. Daniel Patel, MD – nephrologist; Nephrology Consultants PA (Dr. Vinod Patel, CEO; 544 Health Blvd, Daytona Beach; (386) 258-6522)
+- **Email:** Not public – call office
+- **Specialties:** Dialysis access: fistulagram, angioplasty, stents
+- **Notes:** Medicare 2024: 523 office dialysis-access services (Dr. Daniel Patel, who bills through both Volusia-Flagler Vascular Center and Nephrology Consultants PA). Appears to be the access center of the local nephrology group: independent nephrology-owned, tier A. NPI updated 3/2025. Volusia/Flagler has no area of its own; added to Orlando as the nearest, labelled. Added in the Medicare gap pass 2026-12-14. Referral-source check 2026-12-14: stays tier A. It is itself the access center (its own LLC and suite; office-setting billing), not a group sending cases elsewhere.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1700119724); npiregistry.cms.hhs.gov (NPI 1669683769 – Daniel Patel); npiregistry.cms.hhs.gov (NPI 1619900131 – Nephrology Consultants PA); npifinder.com/1700119724/volusia-flagler-vascular-center-llc; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv); data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)
+
+---
+
+### 18. Suncoast Vein & Vascular Clinic (Dr. Sukhender Singireddy) (Volusia edge – Port Orange)
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 1728 Dunlawton Ave, Suite 5, Port Orange, FL 32127 (main); 385 Palm Coast Pkwy SW, Unit 2, Palm Coast, FL 32137 (Flagler). Volusia County – outside our planned areas.
+- **Phone:** (386) 304-3404 (NPI + Doximity)
+- **Website:** None found
+- **Contact:** Dr. Sukhender R. Singireddy, MD – Founder & Director, interventional radiologist; Swapna Singireddy – Practice Manager (NPI authorized official)
+- **Email:** Not public – call office
+- **Specialties:** Vein ablation (EVLT since 2002), PAD treatment
+- **Notes:** Medicare 2024: 134 office vein ablations (one doctor). Independent; says it was the first outpatient EVLT clinic in Volusia/Flagler. One MapQuest snapshot shows "Closed": confirm. Not related to Suncoast Vein Care (St. Petersburg). Added to Orlando as the nearest area, labelled. Added in the Medicare gap pass 2026-12-14.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1750564696); vitals.com/doctors/sukhender-singireddy-82f0g0; manta.com/mb_55_D0031CCG_3A0/vein_removal/port_orange_fl; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)
+
+---
+
+### 19. Endo-Surgical Center of Florida (and sister Endo Surgical Center of Kissimmee)
 
 - **Tier:** B – Independent ASC
 - **Address:** 100 N Dean Rd, Suite 102, Orlando, FL 32825; sister ASC 737 W Oak St, Suite 201, Kissimmee, FL 34741
@@ -250,7 +325,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 15. Advanced Joint and Spine Institute Orlando
+### 20. Advanced Joint and Spine Institute Orlando
 
 - **Tier:** B – Independent ASC
 - **Address:** 7974 Lake Underhill Rd, Orlando, FL 32822
@@ -264,7 +339,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 16. Surgical Institute of Central Florida
+### 21. Surgical Institute of Central Florida
 
 - **Tier:** B – Independent ASC
 - **Address:** 12363 W Colonial Dr, Suite 100, Winter Garden, FL 34787
@@ -278,7 +353,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 17. Advanced Surgery Center of Orlando
+### 22. Advanced Surgery Center of Orlando
 
 - **Tier:** B – Independent ASC
 - **Address:** 6900 Turkey Lake Rd, Suite 2-5, Orlando, FL 32819
@@ -292,7 +367,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 18. Orlando Avenue Surgery Center
+### 23. Orlando Avenue Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 1500 S Orlando Ave, Suite 100, Winter Park, FL 32789
@@ -306,7 +381,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 19. Advanced Ambulatory Surgery Center (spine) – sister: Aesthetic Surgery Center of Winter Park
+### 24. Advanced Ambulatory Surgery Center (spine) – sister: Aesthetic Surgery Center of Winter Park
 
 - **Tier:** B – Independent ASC
 - **Address:** 652 Palm Springs Dr, Altamonte Springs, FL 32701; sister 4355 Bear Gully Rd, Winter Park, FL 32792
@@ -320,7 +395,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 20. Florida Eye Clinic Ambulatory Surgical Center
+### 25. Florida Eye Clinic Ambulatory Surgical Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 160 Boston Ave, Altamonte Springs, FL 32701
@@ -334,7 +409,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 21. Lake Mary Surgical Center (Filutowski Eye Institute)
+### 26. Lake Mary Surgical Center (Filutowski Eye Institute)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1070 Greenwood Blvd, Lake Mary, FL 32746
@@ -348,7 +423,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 22. Lakeside Surgery Center (Magruder Eye Institute)
+### 27. Lakeside Surgery Center (Magruder Eye Institute)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1825 N Mills Ave, Orlando, FL 32803
@@ -362,7 +437,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 23. Global Microsurgical Center
+### 28. Global Microsurgical Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 2712 Rew Cir, Ocoee, FL 34761
@@ -376,7 +451,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 24. Doctors Surgery Center
+### 29. Doctors Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 921 N Main St, Kissimmee, FL 34744
@@ -390,7 +465,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 25. USA Vein Clinics – Orlando-area sites (USA Clinics Group)
+### 30. USA Vein Clinics – Orlando-area sites (USA Clinics Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 4978 Millenia Blvd, Suite D, Orlando, FL 32839; 1975 S John Young Pkwy, Suite 101, Kissimmee, FL 34741; 693 Douglas Ave, Suite 101, Altamonte Springs, FL 32714
@@ -405,7 +480,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 26. AmSurg GI centres – Orlando area
+### 31. AmSurg GI centres – Orlando area
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Center for Digestive Endoscopy, 1817 N Mills Ave, Orlando 32803; Central Florida Surgical Center, 11140 W Colonial Dr Ste 3, Ocoee 34761; Citrus Ambulatory Surgery Center, 2861 S Delaney Ave Ste B, Orlando 32806; Palm Endoscopy Center, 623 Maitland Ave Ste 1100, Altamonte Springs 32701; Kissimmee Endoscopy Center, 715 Oak Commons Blvd, Kissimmee 34741
@@ -420,7 +495,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 27. Surgery Partners ASCs – Orlando area (incl. NovaMed)
+### 32. Surgery Partners ASCs – Orlando area (incl. NovaMed)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Millenia Surgery Center, 4901 S Vineland Rd Ste 150, Orlando 32811; Park Place Surgery Center, 2450 Maitland Center Pkwy Ste 100, Maitland 32751; Lake Mary Surgery Center, 460 St Charles Ct, Lake Mary 32746; Downtown Surgery Center (NovaMed), 801 N Orange Ave Ste 630, Orlando 32801
@@ -435,7 +510,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 28. USPI ASCs – Orlando area (non-hospital)
+### 33. USPI ASCs – Orlando area (non-hospital)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Orlando Orthopaedic Outpatient Surgery Center, 45 W Crystal Lake St Ste 300, Orlando 32806; Currency Circle Surgery Center, 835 Currency Cir Unit 1021, Lake Mary 32746
@@ -450,7 +525,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 29. SCA Health ASCs – Orlando area (non-hospital)
+### 34. SCA Health ASCs – Orlando area (non-hospital)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Sand Lake Surgery Center, 7477 Sand Lake Commons Blvd, Orlando 32819; Celebration Ambulatory Surgical Center, 2960 Mallory Cir, Celebration 34747
@@ -465,7 +540,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 30. CFAGI Surgery Center (Covenant Surgical Partners / Gastro Health)
+### 35. CFAGI Surgery Center (Covenant Surgical Partners / Gastro Health)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 740 S Concourse Pkwy, Suite 100, Maitland, FL 32751
@@ -480,7 +555,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 31. Orlando Outpatient Surgery Center (Physician Partners of America)
+### 36. Orlando Outpatient Surgery Center (Physician Partners of America)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1736 33rd St, Orlando, FL 32839
@@ -495,7 +570,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 32. BioSpine Orlando (Regent Surgical Health)
+### 37. BioSpine Orlando (Regent Surgical Health)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 3902 Millenia Blvd, Suite 100, Orlando, FL 32839
@@ -510,7 +585,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 33. NSCOA Winter Park (Prospira PainCare)
+### 38. NSCOA Winter Park (Prospira PainCare)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1693 Lee Rd, Suite A, Winter Park, FL 32789
@@ -525,7 +600,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 34. Orlando Children's Surgery Center (Blue Cloud Pediatric Surgery Centers)
+### 39. Orlando Children's Surgery Center (Blue Cloud Pediatric Surgery Centers)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1000 Woodcock Rd, Suite 120, Orlando, FL 32803
@@ -540,7 +615,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 35. Heathrow Surgery Center (EyeSouth Partners)
+### 40. Heathrow Surgery Center (EyeSouth Partners)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 942 International Pkwy, Lake Mary, FL 32746
@@ -555,7 +630,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 
 ---
 
-### 36. Upperline Healthcare – Orlando-area sites
+### 41. Upperline Healthcare – Orlando-area sites
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Orlando sites incl. 2014 S Orange Ave Ste 100; 250 N Alafaya Trl Ste 115; 7148 Curry Ford Rd Ste 300; 7350 Sand Lake Commons Blvd; 10415 Moss Park Rd; Winter Park 2111 Glenwood Dr; Kissimmee 1111 Kevstin Dr & 819 E Oak St; Lake Mary 1307 S International Pkwy; Altamonte 247 Maitland Ave; Oviedo 8400 Red Bug Lake Rd; Ocoee; Winter Garden; Clermont; Apopka (all NPI)

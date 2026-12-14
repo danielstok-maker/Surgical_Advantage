@@ -1,4 +1,4 @@
-# Bronx, NY GPO outreach: 24 prospects
+# Bronx, NY GPO outreach: 25 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -38,6 +38,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 | 22 | C | Center for Vein Restoration – Bronx (Grand Concourse & Pelham Bay) | Vein clinic chain – chain already logged | 1749 Grand Concourse, Bronx, NY 10453; Pelham Bay Professional Center, Pelham Bay/Middletown (directories: 3250 Westchester Ave, Ste 201, Bronx, NY 10461 – verify) | (855) 565-8346 (CVR NY line); CVR central (240) 249-8250 | Corporate supply chain (CVR, HQ Maryland) |
 | 23 | C | American Access Care Bronx (Azura Vascular Care) | Dialysis-access / vascular center – national network (chain already logged) | 3250 Westchester Ave, Room 102, Bronx, NY 10461 | (718) 794-9729 (YP listing) | Azura Vascular Care corporate supply chain; physicians listed: Dr. Salvatore Sclafani, Dr. Amit Shah |
 | 24 | C | Advanced Access Medical Care, PLLC / Bronx Endovascular Center, LLC | Dialysis-access / interventional nephrology center (Joint Commission) – managed network | 1733 Eastchester Rd, Suite 2, Bronx, NY 10461 | (718) 409-2007 (practice website / NYS lab record); alt. (347) 227-0790 (Bronx Endovascular Center NPI); (516) 551-6317 (Advanced Access NPI) | Dr. Zaher Hamadeh, MD – director (NYS Wadsworth lab record); Robert Lynn – shareholder (NPI); Deborah Helmer – manager (Bronx Endovascular Center NPI) |
+| 25 | C | Kidney Medical Associates PLLC | Nephrology group – referral source for dialysis access (cases done off-site) | 34 Marconi St, Ste 100, Bronx, NY 10461 (2nd site 2452 Bronx Park East) | (718) 794-1200 (NPI); alt. (718) 655-4956 | Jo Scarano – Practice Administrator (NPI authorized official); nephrologists incl. Dr. Alan S. Friedman, Dr. Gill Frei, Dr. Bernard Weiner |
 
 ## Facility details
 
@@ -382,5 +383,19 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Chain:** RMS Lifeline / Lifeline Vascular Access
 - **Notes:** The practice's own site says RMS Lifeline Inc. (Lifeline Vascular Access) manages it, so it is tier C. The NPI for 'Bronx Endovascular Center LLC' (nephrology + IR) at the same suite was issued in April 2026: possibly a new office lab or ASC entity. New chain for chains.md. Lifeline's parent is unclear: its press releases are on DaVita's newsroom. Chain detail: RMS Lifeline Inc. / Lifeline Vascular Access (manager; parent unconfirmed – DaVita-linked).
 - **Sources:** advanced-access.squarespace.com (practice site: managed by RMS Lifeline Inc., Joint Commission); npiregistry.cms.hhs.gov (Advanced Access Medical Care 1689014987; Bronx Endovascular Center LLC 1740124411, issued 2026-04-15); wadsworth.org/node/559689 (Bronx Endovascular, Zaher Hamadeh MD); mapquest.com (Zaher Hamadeh, MD)
+
+---
+
+### 25. Kidney Medical Associates PLLC
+
+- **Tier:** C – Chain / corporate (pitch corporate)
+- **Address:** 34 Marconi St, Ste 100, Bronx, NY 10461 (2nd site 2452 Bronx Park East)
+- **Phone:** (718) 794-1200 (NPI); alt. (718) 655-4956
+- **Website:** None found
+- **Contact:** Jo Scarano – Practice Administrator (NPI authorized official); nephrologists incl. Dr. Alan S. Friedman, Dr. Gill Frei, Dr. Bernard Weiner
+- **Email:** Not public – call the office
+- **Specialties:** Nephrology, dialysis access
+- **Notes:** Referral source: access cases likely done at Azura/American Access Care centers or hospital sites, not in a KMA office suite; Medicare 2024 group view 519 office dialysis-access services unsplit (216 allocated to KMA): Dr. Zaher Hamadeh 259 (36902 ×127; registered at a Manhattan home address; also bills through Israel Schur MD PLLC and Noam Spinowitz MD PLLC) and Dr. Alexander Parpas 260. Dr. Parpas's only NPI practice location is 160 N Midland Ave, Nyack – the Montefiore Nyack Hospital address – where the seed's 'Endion Medical Healthcare PC' row (his 260) sits; Endion is a hospitalist/primary-care billing entity there (NPI 1629257316, Tennessee mailing address), not an access practice, so it is not listed. Dr. Parpas also bills through Cogent Medical Care PC and University Physicians of Brooklyn. Would become a buyer if KMA opens its own access suite. Physicians are Montefiore-affiliated but the PLLC is private. Org NPI 1578933461 (updated 2026-03). Retagged as referral source 2026-12-14 (user decision).
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1578933461; Hamadeh 1043226251); doctor.webmd.com/practice/kidney-medical-associates-pllc-1fbf78c7-4703-e211-a42b-001f29e3eb44-physicians/alpha/all; montefioreeinstein.org/profiles/1598867285/alan-s-friedman; data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (via coordination/medicare-seed/NY.csv); CMS Revalidation Clinic Group Practice Reassignment, 2026-12 (via coordination/medicare-seed/NY_groups.csv); npiregistry.cms.hhs.gov (NPI 1356752448 Dr. Parpas – location 160 N Midland Ave, Nyack; 1629257316 Endion Medical Healthcare PC); doctor.webmd.com/hospital/montefiore-nyack-hospital-bcddd5cc-9902-4b48-ab8f-c244473e3af9 (160 N Midland Ave = Montefiore Nyack Hospital)
 
 ---

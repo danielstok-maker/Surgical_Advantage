@@ -1,4 +1,4 @@
-# Pittsburgh, PA GPO outreach: 32 prospects
+# Pittsburgh, PA GPO outreach: 34 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -23,29 +23,31 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 | 7 | A | Wallace Vascular, LLC / Integrated Vascular and Interventional Radiology Associates of Pittsburgh | Vascular surgery and IR practices (possible OBL) – co-located | 51 Dutilh Rd, Suite 100, Cranberry Township, PA 16066 | (724) 201-2399 (NPI, both entities); alt. (724) 278-3484 (directory – verify) | Dr. Justin Wallace, MD – Vascular Surgeon (Wallace Vascular); Dr. Ahmed Fadl – Physician Owner (Integrated VIR Associates) |
 | 8 | A | Vein Specialists of Pittsburgh (Interventional Solutions, Inc.) | IR-led vein practice – STATUS UNCERTAIN | 333 Allegheny Ave, Suite 200, Oakmont, PA 15139 | (412) 780-4034 (NPI); alt. (412) 794-4020 (MediFind) | Dr. Valerie Drnovsek, MD – Owner (NPI authorized official), Interventional Radiologist |
 | 9 | A | Pittsburgh Cardiac & Vascular Associates, PC | Independent cardiology/vascular practice (peripheral lab not confirmed) | 995 Beaver Grade Rd, Suite B2, Coraopolis, PA 15108 | (412) 264-9500 | Tamara Hall – Practice Manager (NPI authorized official) |
-| 10 | B | Gamma Surgery Center | Multi-specialty ASC (2 ORs, Medicare-certified, Joint Commission per CareListings) | 107 Gamma Dr, Suite 200, Pittsburgh, PA 15238 | (412) 963-7917 | Jonathan Bailey – Authorized Official (NPI; role/ownership unconfirmed) |
-| 11 | B | Three Rivers Endoscopy Center, Inc. | GI / endoscopy ASC (Medicare-certified) | 725 Cherrington Pkwy, Suite 101, Moon Township, PA 15108 | (412) 262-1000 | Dr. Lester Stine, MD – President and Medical Director (NPI) |
-| 12 | B | South Hills Endoscopy Center (South Hills Diagnostic & Treatment Center, LP) | GI / endoscopy ASC (Medicare-certified) | 2589 Boyce Plaza Rd, Pittsburgh, PA 15241 | (412) 838-0400 | Beth Garofalo – Administrator (NPI authorized official) |
-| 13 | B | Shadyside Surgi-Center, Inc. | ASC (Medicare-certified) | 5727 Centre Ave, Pittsburgh, PA 15206 | (412) 363-6626 | Dr. Raymond Capone, MD – Medical Director (NPI) |
-| 14 | B | Southwestern Ambulatory Surgery Center, LLC | Multi-specialty ASC (Medicare-certified) | 500 N Lewis Run Rd, Suite 202, West Mifflin, PA 15122 | (412) 469-6964 | Trevor Castaneda – Officer / Authorized Official (NPI) |
-| 15 | B | Pittsburgh Orthopaedic Surgical Suites, LLC | Orthopedic ASC (Medicare-certified) | 150 N Meadows Dr, Suite 120, Wexford, PA 15090 | (412) 748-1200 | Dr. Brian Jewell – Medical Director (NPI) |
-| 16 | B | Tri-State Surgery Center, LLC | Multi-specialty ASC (Medicare-certified) | 80 Landings Dr, Suite 101, Washington, PA 15301 (NPI; older listings show 95 Leonard Ave and 2545 Gribbel Rd – the Landings Dr site is the post-relocation address) | (724) 225-8800 | Administrator (not public); Kristen Spahn – Finance Manager (NPI) |
-| 17 | B | Delmont Surgery Center, LLC | Plastic-surgery ASC (Medicare-certified; Artisan Plastic Surgery per DOH-listed website) | 463 Brush Run Rd, Greensburg, PA 15601 | (724) 691-0354 (DOH list); alt. (724) 830-9305 (NPI) | Lauren Stewart – Nurse Administrator (NPI) |
-| 18 | B | Four Seasons Endoscopy Center, Inc. | GI / endoscopy ASC (Medicare-certified) | 100 Knowlson Ave, Beaver Falls, PA 15010 | (724) 891-2100 (NPI) | Dr. Sean Connelly, DO – Medical Director (NPI) |
-| 19 | B | The Surgery Center at Cranberry (SCAC, LLC) | ASC – physician-owned (NPI lists an owner/physician as official) | 105 Brandt Dr, Suite 101, Cranberry Township, PA 16066 | (724) 772-1766 (NPI) | Dr. William Christie – Owner/Physician (NPI authorized official) |
-| 20 | B | Western Pennsylvania Surgery Center (Wexford + Beaver County Branch, Aliquippa) | ASC – appears physician-owned (verify); 2 licensed sites | 6001 Stonewood Dr, Wexford, PA 15090 (branch: 103 Pleasant Dr, Aliquippa, PA 15001) | (724) 933-3800 Wexford (DOH, CMS, NPI); Aliquippa (724) 203-3340 (DOH, CMS), alt. (724) 933-3810 (NPI) | Dr. Glenn Buterbaugh – Medical Director (NPI authorized official, both LLCs) |
-| 21 | B | Radiance – A Private Outpatient Surgery Center, LLC | ASC – physician-led (NPI official is President/CEO Dr. Sudhir Rao); ownership not public | 701 Boyce Rd (at Washington Pike), Bridgeville, PA 15017 | (412) 220-2336 (DOH, CMS, NPI); alt. (412) 220-8181 (directories – verify) | Dr. Sudhir Rao – President/CEO (NPI authorized official) |
-| 22 | B | Spartan Health Surgicenter, LLC | ASC – physician/hospital joint venture (physicians with Monongahela Valley Hospital / Penn Highlands Mon Valley; shares not public – verify) | 100 Stoops Dr, Ground Floor, Monongahela, PA 15063 | (724) 483-2760 (DOH, CMS, NPI) | Patrick Garman – Administrator (NPI authorized official; NPI last updated 2014 – verify) |
-| 23 | B | Southwestern Pennsylvania Eye Surgery Center (E. Ronald Salvitti, M.D., Inc.) | ASC – ophthalmic, physician-owned (founder's professional corporation) | 750 E Beau St, Washington, PA 15301 | (724) 228-7477 (DOH, CMS); practice (724) 228-2982 (NPI) | Dr. E. Ronald Salvitti – Founder/Medical Director (NPI authorized official); Dr. Jennifer Salvitti-Davis – ophthalmologist |
-| 24 | B | 20/20 Surgery Center, LLC (Hartman Eye) | ASC – ophthalmic, physician-owned (NPI lists owner/physician as official) | 516 Pellis Rd, Greensburg, PA 15601 | (724) 836-1177 (DOH, CMS, NPI) | Dr. H. Hartman – Owner/Medical Doctor (NPI authorized official; first name not given in NPI – verify) |
-| 25 | C | Associates Surgery Centers, LLC (Associates in Ophthalmology) | Ophthalmic ASC (Medicare-certified) | 9970 Mountain View Dr, Suite 100, West Mifflin, PA 15122 | (412) 655-3046 | Dr. Lisa Cibik, MD – Medical Director (NPI); Michael Lutz – COO, Associates in Ophthalmology (NPI) |
-| 26 | C | Pittsburgh North Surgical Center (GPS Cranberry LLC) | Vascular / dialysis-access ASC (Medicare-certified) – operator-run | 51 Dutilh Rd, Suite 100, Cranberry Township, PA 16066 | (724) 201-2399 (DOH list and CMS); alt. (877) 658-6800 (NPI) | Jason Lohmeyer – Chief Financial Officer (NPI authorized official) |
-| 27 | C | USA Vein Clinics – Pittsburgh sites (USA Clinics Group) | National vein chain – 3 Pittsburgh-area clinics | 300 Chapel Harbor Dr, Suite 102, Pittsburgh, PA 15238 (Fox Chapel); 1000 Stonewood Dr, Suite 210, Wexford, PA 15090; South Hills office (address not captured) | (412) 356-0110 (NPI, Fox Chapel); alt. (412) 593-5650 (company page) | Corporate supply chain (USA Clinics Group); Dr. Yan Katsnelson – President/CEO (NPI authorized official) |
-| 28 | C | American Access Care of Pittsburgh (Azura Vascular Care) | Dialysis-access center – national network | 5910 Kirkwood St, Pittsburgh, PA 15206 | (412) 441-9729 | Azura Vascular Care corporate supply chain; Raymond Figueroa – CEO (NPI authorized official) |
-| 29 | C | Allegheny Health Network (Highmark Health) ASCs – incl. former Heritage Valley centers and McCandless / North Shore Endoscopy | Health-system-owned ASCs – 10 sites | Bethel Park Surgery Center, 990 Higbee Dr, Bethel Park 15102; AHN Monroeville Surgery Center, 4121 Monroeville Blvd, Monroeville 15146; Wexford Surgery Center (Allegheny Clinic), 12311 Perry Hwy, Wexford 15090; AHN Endoscopy Center Westmoreland, 118 Nature Park Rd Ste 200, Greensburg 15601; AHN Surgery Center at Waterfront (Waterfront Surgery Center LLC), 495 E Waterfront Dr Ste 110, Homestead 15120; Surgery Center at Edgeworth Commons, 301 Ohio River Blvd Ste 100, Sewickley 15143; Beaver Valley Ambulatory Surgery Center, 79 Wagner Rd Ste 101, Monaca 15061; AHN North Fayette Surgery Center (Allegheny Clinic), 200 Quinn Dr, Suite 140, Pittsburgh, PA 15275; McCandless Endoscopy Center LLC, 9335 McKnight Rd, Suite 200, Pittsburgh 15237; North Shore Endoscopy Center LLC, 1307 Federal St, Suite 101, Pittsburgh 15212 | Bethel Park (412) 854-7900 (DOH list; alt. (412) 854-7910); Monroeville (412) 380-5167 (DOH list; alt. (412) 544-0914); Wexford/Allegheny Clinic (878) 332-4321 (DOH list; alt. (412) 980-1620); Endoscopy Westmoreland (724) 689-1080 (DOH); Waterfront (412) 325-2174; Edgeworth (412) 741-1170; Beaver Valley (724) 624-9902 (DOH; alt. (724) 624-9901); North Fayette (412) 294-1270 (DOH); McCandless Endoscopy (412) 367-1064 (DOH and CMS); North Shore Endoscopy (412) 231-6550 | AHN / Highmark Health system supply chain |
-| 30 | C | UPMC ASCs – East Side Surgery Center, Digestive Health & Endoscopy Center and other licensed UPMC ASFs | Health-system-owned ASCs (East Side Medicare-certified) | UPMC East Side Surgery Center, 5800 Centre Ave, Pittsburgh, PA 15206; UPMC Digestive Health and Endoscopy Center, 1000 Integrity Dr, Suite 110, Pittsburgh (Penn Hills), PA 15235; UPMC South Surgery Center, 1300 Oxford Dr, Bethel Park 15102; UPMC West Mifflin Surgery Center, 275 Clairton Blvd, Pittsburgh 15236; UPMC St. Margaret Harmar Outpatient Center, 3 Mariner Ct, Harmarville 15238; UPMC Children's Hospital of Pittsburgh North, 2599 Wexford Bayne Rd, Sewickley 15143; UPMC Center for Reproductive Endocrinology and Infertility, 419 Rodi Rd, Pittsburgh 15235 | East Side (412) 924-0054 (NPI and DOH), alt. (412) 661-5500 (Centre Avenue Group LLC); Digestive Health & Endoscopy (412) 342-0036 (DOH and UPMC page) / (412) 621-7777 (NPI); South (412) 851-8600; West Mifflin (412) 650-2850; Harmar (412) 784-7500; Children's North (724) 933-3700; CREI (412) 731-8000 (all DOH list) | UPMC system supply chain; Ronald Deems – CFO (NPI authorized official) |
-| 31 | C | The Surgery Center at Benbrook (Butler Ambulatory Surgery Center) | Hospital–physician joint-venture ASC (6 ORs, Medicare-certified) | 102 Technology Dr, Suite 130, Butler, PA 16001 | (724) 431-0740 | Administrator (not public); Alex Byers – Executive Director (NPI, 2008 – may be dated) |
-| 32 | C | Southwestern Endoscopy Center, LLC (Southwestern Gastrointestinal Specialists – US Digestive Health) | ASC – GI/endoscopy, part of US Digestive Health network | 300 Spring Creek Ln, Lower Level, Uniontown, PA 15401 | (724) 439-8906 (DOH, CMS); alt. (724) 437-8840 (NPI); practice line (724) 437-7677 | Robert Stokes – Secretary (NPI authorized official); corporate: US Digestive Health supply chain (not public) |
+| 10 | A | Johnstown Heart and Vascular Center, Inc. / Johnstown Ambulatory Services PLLC (Dr. Samir Hadeed) [edge row: Cambria County] | Interventional cardiology practice with office-based peripheral lab (OBL) | 374 Theatre Dr, Ste B, Johnstown, PA 15904 (lab/office); registered office 1027 Broad St, Johnstown, PA 15906 | (814) 619-4587 (NPI, both entities) | Dr. Samir Hadeed, MD – Owner/President, Interventional Cardiologist (NPI authorized official) |
+| 11 | A | Central PA Cardiology, LLC (Dr. Ziad Khoury) [edge row: Blair County] | Cardiology practice with office-based peripheral and vein procedures (OBL) | 1915 Valley View Blvd, Altoona, PA 16602 (Dr. Khoury's registered office); practice NPI 914 S 12th St, Altoona, PA 16602 | (814) 201-2309 (NPI) | Dr. Ziad Khoury, MD – Interventional Cardiologist; Denise Baranik – Practice Manager (NPI authorized official) |
+| 12 | B | Gamma Surgery Center | Multi-specialty ASC (2 ORs, Medicare-certified, Joint Commission per CareListings) | 107 Gamma Dr, Suite 200, Pittsburgh, PA 15238 | (412) 963-7917 | Jonathan Bailey – Authorized Official (NPI; role/ownership unconfirmed) |
+| 13 | B | Three Rivers Endoscopy Center, Inc. | GI / endoscopy ASC (Medicare-certified) | 725 Cherrington Pkwy, Suite 101, Moon Township, PA 15108 | (412) 262-1000 | Dr. Lester Stine, MD – President and Medical Director (NPI) |
+| 14 | B | South Hills Endoscopy Center (South Hills Diagnostic & Treatment Center, LP) | GI / endoscopy ASC (Medicare-certified) | 2589 Boyce Plaza Rd, Pittsburgh, PA 15241 | (412) 838-0400 | Beth Garofalo – Administrator (NPI authorized official) |
+| 15 | B | Shadyside Surgi-Center, Inc. | ASC (Medicare-certified) | 5727 Centre Ave, Pittsburgh, PA 15206 | (412) 363-6626 | Dr. Raymond Capone, MD – Medical Director (NPI) |
+| 16 | B | Southwestern Ambulatory Surgery Center, LLC | Multi-specialty ASC (Medicare-certified) | 500 N Lewis Run Rd, Suite 202, West Mifflin, PA 15122 | (412) 469-6964 | Trevor Castaneda – Officer / Authorized Official (NPI) |
+| 17 | B | Pittsburgh Orthopaedic Surgical Suites, LLC | Orthopedic ASC (Medicare-certified) | 150 N Meadows Dr, Suite 120, Wexford, PA 15090 | (412) 748-1200 | Dr. Brian Jewell – Medical Director (NPI) |
+| 18 | B | Tri-State Surgery Center, LLC | Multi-specialty ASC (Medicare-certified) | 80 Landings Dr, Suite 101, Washington, PA 15301 (NPI; older listings show 95 Leonard Ave and 2545 Gribbel Rd – the Landings Dr site is the post-relocation address) | (724) 225-8800 | Administrator (not public); Kristen Spahn – Finance Manager (NPI) |
+| 19 | B | Delmont Surgery Center, LLC | Plastic-surgery ASC (Medicare-certified; Artisan Plastic Surgery per DOH-listed website) | 463 Brush Run Rd, Greensburg, PA 15601 | (724) 691-0354 (DOH list); alt. (724) 830-9305 (NPI) | Lauren Stewart – Nurse Administrator (NPI) |
+| 20 | B | Four Seasons Endoscopy Center, Inc. | GI / endoscopy ASC (Medicare-certified) | 100 Knowlson Ave, Beaver Falls, PA 15010 | (724) 891-2100 (NPI) | Dr. Sean Connelly, DO – Medical Director (NPI) |
+| 21 | B | The Surgery Center at Cranberry (SCAC, LLC) | ASC – physician-owned (NPI lists an owner/physician as official) | 105 Brandt Dr, Suite 101, Cranberry Township, PA 16066 | (724) 772-1766 (NPI) | Dr. William Christie – Owner/Physician (NPI authorized official) |
+| 22 | B | Western Pennsylvania Surgery Center (Wexford + Beaver County Branch, Aliquippa) | ASC – appears physician-owned (verify); 2 licensed sites | 6001 Stonewood Dr, Wexford, PA 15090 (branch: 103 Pleasant Dr, Aliquippa, PA 15001) | (724) 933-3800 Wexford (DOH, CMS, NPI); Aliquippa (724) 203-3340 (DOH, CMS), alt. (724) 933-3810 (NPI) | Dr. Glenn Buterbaugh – Medical Director (NPI authorized official, both LLCs) |
+| 23 | B | Radiance – A Private Outpatient Surgery Center, LLC | ASC – physician-led (NPI official is President/CEO Dr. Sudhir Rao); ownership not public | 701 Boyce Rd (at Washington Pike), Bridgeville, PA 15017 | (412) 220-2336 (DOH, CMS, NPI); alt. (412) 220-8181 (directories – verify) | Dr. Sudhir Rao – President/CEO (NPI authorized official) |
+| 24 | B | Spartan Health Surgicenter, LLC | ASC – physician/hospital joint venture (physicians with Monongahela Valley Hospital / Penn Highlands Mon Valley; shares not public – verify) | 100 Stoops Dr, Ground Floor, Monongahela, PA 15063 | (724) 483-2760 (DOH, CMS, NPI) | Patrick Garman – Administrator (NPI authorized official; NPI last updated 2014 – verify) |
+| 25 | B | Southwestern Pennsylvania Eye Surgery Center (E. Ronald Salvitti, M.D., Inc.) | ASC – ophthalmic, physician-owned (founder's professional corporation) | 750 E Beau St, Washington, PA 15301 | (724) 228-7477 (DOH, CMS); practice (724) 228-2982 (NPI) | Dr. E. Ronald Salvitti – Founder/Medical Director (NPI authorized official); Dr. Jennifer Salvitti-Davis – ophthalmologist |
+| 26 | B | 20/20 Surgery Center, LLC (Hartman Eye) | ASC – ophthalmic, physician-owned (NPI lists owner/physician as official) | 516 Pellis Rd, Greensburg, PA 15601 | (724) 836-1177 (DOH, CMS, NPI) | Dr. H. Hartman – Owner/Medical Doctor (NPI authorized official; first name not given in NPI – verify) |
+| 27 | C | Associates Surgery Centers, LLC (Associates in Ophthalmology) | Ophthalmic ASC (Medicare-certified) | 9970 Mountain View Dr, Suite 100, West Mifflin, PA 15122 | (412) 655-3046 | Dr. Lisa Cibik, MD – Medical Director (NPI); Michael Lutz – COO, Associates in Ophthalmology (NPI) |
+| 28 | C | Pittsburgh North Surgical Center (GPS Cranberry LLC) | Vascular / dialysis-access ASC (Medicare-certified) – operator-run | 51 Dutilh Rd, Suite 100, Cranberry Township, PA 16066 | (724) 201-2399 (DOH list and CMS); alt. (877) 658-6800 (NPI) | Jason Lohmeyer – Chief Financial Officer (NPI authorized official) |
+| 29 | C | USA Vein Clinics – Pittsburgh sites (USA Clinics Group) | National vein chain – 3 Pittsburgh-area clinics | 300 Chapel Harbor Dr, Suite 102, Pittsburgh, PA 15238 (Fox Chapel); 1000 Stonewood Dr, Suite 210, Wexford, PA 15090; South Hills office (address not captured) | (412) 356-0110 (NPI, Fox Chapel); alt. (412) 593-5650 (company page) | Corporate supply chain (USA Clinics Group); Dr. Yan Katsnelson – President/CEO (NPI authorized official) |
+| 30 | C | American Access Care of Pittsburgh (Azura Vascular Care) | Dialysis-access center – national network | 5910 Kirkwood St, Pittsburgh, PA 15206 | (412) 441-9729 | Azura Vascular Care corporate supply chain; Raymond Figueroa – CEO (NPI authorized official) |
+| 31 | C | Allegheny Health Network (Highmark Health) ASCs – incl. former Heritage Valley centers and McCandless / North Shore Endoscopy | Health-system-owned ASCs – 10 sites | Bethel Park Surgery Center, 990 Higbee Dr, Bethel Park 15102; AHN Monroeville Surgery Center, 4121 Monroeville Blvd, Monroeville 15146; Wexford Surgery Center (Allegheny Clinic), 12311 Perry Hwy, Wexford 15090; AHN Endoscopy Center Westmoreland, 118 Nature Park Rd Ste 200, Greensburg 15601; AHN Surgery Center at Waterfront (Waterfront Surgery Center LLC), 495 E Waterfront Dr Ste 110, Homestead 15120; Surgery Center at Edgeworth Commons, 301 Ohio River Blvd Ste 100, Sewickley 15143; Beaver Valley Ambulatory Surgery Center, 79 Wagner Rd Ste 101, Monaca 15061; AHN North Fayette Surgery Center (Allegheny Clinic), 200 Quinn Dr, Suite 140, Pittsburgh, PA 15275; McCandless Endoscopy Center LLC, 9335 McKnight Rd, Suite 200, Pittsburgh 15237; North Shore Endoscopy Center LLC, 1307 Federal St, Suite 101, Pittsburgh 15212 | Bethel Park (412) 854-7900 (DOH list; alt. (412) 854-7910); Monroeville (412) 380-5167 (DOH list; alt. (412) 544-0914); Wexford/Allegheny Clinic (878) 332-4321 (DOH list; alt. (412) 980-1620); Endoscopy Westmoreland (724) 689-1080 (DOH); Waterfront (412) 325-2174; Edgeworth (412) 741-1170; Beaver Valley (724) 624-9902 (DOH; alt. (724) 624-9901); North Fayette (412) 294-1270 (DOH); McCandless Endoscopy (412) 367-1064 (DOH and CMS); North Shore Endoscopy (412) 231-6550 | AHN / Highmark Health system supply chain |
+| 32 | C | UPMC ASCs – East Side Surgery Center, Digestive Health & Endoscopy Center and other licensed UPMC ASFs | Health-system-owned ASCs (East Side Medicare-certified) | UPMC East Side Surgery Center, 5800 Centre Ave, Pittsburgh, PA 15206; UPMC Digestive Health and Endoscopy Center, 1000 Integrity Dr, Suite 110, Pittsburgh (Penn Hills), PA 15235; UPMC South Surgery Center, 1300 Oxford Dr, Bethel Park 15102; UPMC West Mifflin Surgery Center, 275 Clairton Blvd, Pittsburgh 15236; UPMC St. Margaret Harmar Outpatient Center, 3 Mariner Ct, Harmarville 15238; UPMC Children's Hospital of Pittsburgh North, 2599 Wexford Bayne Rd, Sewickley 15143; UPMC Center for Reproductive Endocrinology and Infertility, 419 Rodi Rd, Pittsburgh 15235 | East Side (412) 924-0054 (NPI and DOH), alt. (412) 661-5500 (Centre Avenue Group LLC); Digestive Health & Endoscopy (412) 342-0036 (DOH and UPMC page) / (412) 621-7777 (NPI); South (412) 851-8600; West Mifflin (412) 650-2850; Harmar (412) 784-7500; Children's North (724) 933-3700; CREI (412) 731-8000 (all DOH list) | UPMC system supply chain; Ronald Deems – CFO (NPI authorized official) |
+| 33 | C | The Surgery Center at Benbrook (Butler Ambulatory Surgery Center) | Hospital–physician joint-venture ASC (6 ORs, Medicare-certified) | 102 Technology Dr, Suite 130, Butler, PA 16001 | (724) 431-0740 | Administrator (not public); Alex Byers – Executive Director (NPI, 2008 – may be dated) |
+| 34 | C | Southwestern Endoscopy Center, LLC (Southwestern Gastrointestinal Specialists – US Digestive Health) | ASC – GI/endoscopy, part of US Digestive Health network | 300 Spring Creek Ln, Lower Level, Uniontown, PA 15401 | (724) 439-8906 (DOH, CMS); alt. (724) 437-8840 (NPI); practice line (724) 437-7677 | Robert Stokes – Secretary (NPI authorized official); corporate: US Digestive Health supply chain (not public) |
 
 ## Facility details
 
@@ -175,7 +177,35 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 10. Gamma Surgery Center
+### 10. Johnstown Heart and Vascular Center, Inc. / Johnstown Ambulatory Services PLLC (Dr. Samir Hadeed) [edge row: Cambria County]
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 374 Theatre Dr, Ste B, Johnstown, PA 15904 (lab/office); registered office 1027 Broad St, Johnstown, PA 15906
+- **Phone:** (814) 619-4587 (NPI, both entities)
+- **Website:** None found
+- **Contact:** Dr. Samir Hadeed, MD – Owner/President, Interventional Cardiologist (NPI authorized official)
+- **Email:** Not public – call the office
+- **Specialties:** Office PAD revascularization (angioplasty, atherectomy, stent), cardiology
+- **Notes:** EDGE ROW: Johnstown (Cambria County) is outside every PA area; listed under Pittsburgh (nearest area, ~70 miles) until a Central PA area exists (see STATE.md handoff). Medicare gap pass 2026-12-14: 2024 Medicare office (POS O) billing by Dr. Hadeed at 374 Theatre Dr = 123 PAD services (37225 x38, 37229 x30, 37231 x29, 37227 x26: fem-pop and tibial atherectomy/stent), all billed through Johnstown Heart and Vascular Center, Inc. (his only Medicare group). Physician-owned: his own Inc. (NPI 2012) and a new PLLC, Johnstown Ambulatory Services, registered 2026-01-14 at the Theatre Dr suite (cardiology taxonomy, not ASC) – likely the office lab entity; ask whether it is an office lab or an ASC in development. No hospital billing group (not Conemaugh/Duke LifePoint-employed per reassignment data). The AcuityMD export the user shared also showed this practice with high volume. Busiest independent PAD office found in central/western PA: strong A. No website found; directories (WebMD, MediFind) list 374 Theatre Dr and accepting new patients.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1073858098 Johnstown Heart and Vascular Center Inc; 1245198514 Johnstown Ambulatory Services PLLC; 1023045523 Dr. Hadeed), checked 2026-12-14; data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024, via coordination/medicare-seed/PA.csv and PA_groups.csv (checked 2026-12-14); data.cms.gov Revalidation Clinic Group Practice Reassignment, 2026-12-01 release (via coordination/medicare-seed/PA_groups.csv); doctor.webmd.com (Johnstown Heart And Vascular Center, 374 Theatre Dr); medifind.com (Samir A. Hadeed)
+
+---
+
+### 11. Central PA Cardiology, LLC (Dr. Ziad Khoury) [edge row: Blair County]
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 1915 Valley View Blvd, Altoona, PA 16602 (Dr. Khoury's registered office); practice NPI 914 S 12th St, Altoona, PA 16602
+- **Phone:** (814) 201-2309 (NPI)
+- **Website:** centralpapg.com
+- **Contact:** Dr. Ziad Khoury, MD – Interventional Cardiologist; Denise Baranik – Practice Manager (NPI authorized official)
+- **Email:** Not public – call the office
+- **Specialties:** Office PAD atherectomy/stent, vein ablation, interventional cardiology
+- **Notes:** EDGE ROW: Altoona (Blair County) is outside every PA area; listed under Pittsburgh until a Central PA area exists (see STATE.md handoff). Medicare gap pass 2026-12-14: 2024 Medicare office billing by Dr. Khoury = 82 services (56 PAD: 37227 x22, 37229 x21, 37225 x13; 26 vein: 36478). Ownership check 2026-12-14: KEPT AS A (independent). The practice is his own group, Central PA Physicians Group (centralpapg.com; cardiology, vascular, podiatry, wound care, sleep; offices in Altoona, Roaring Spring, Patton, Everett), with its own NPIs (Central PA Cardiology LLC 1720316102, manager Denise Baranik); Dr. Khoury's NPI was updated 2026-08 and still lists only the practice's Altoona addresses. UPMC's ProviderMatch lists him in UPMC Altoona's Department of Cardiology (620 Howard Ave, (814) 942-2411) and as affiliated with UPMC Altoona and UPMC Bedford: hospital work and privileges on the side, which explains the UPMC Altoona billing. No sign UPMC owns the group. Still confirm on the first call that the office lab (PAD and vein) is the group's own. Practice website could not be opened from this session (network block); content is from search-result summaries. Directories also show sites in Roaring Spring (99 Nason Dr) and Everett.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1720316102 Central PA Cardiology LLC; 1457357295 Dr. Khoury), checked 2026-12-14; data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024, via coordination/medicare-seed/PA.csv and PA_groups.csv (checked 2026-12-14); data.cms.gov Revalidation Clinic Group Practice Reassignment, 2026-12-01 release (via coordination/medicare-seed/PA_groups.csv); doctor.webmd.com (Central Pennsylvania Cardiology, 1915 Valley View Blvd); medifind.com (Ziad Khoury); providers.upmc.com/provider/ziad-khoury/1326547 (UPMC Altoona Dept. of Cardiology; affiliated UPMC Altoona, UPMC Bedford), via search results 2026-12-14; centralpapg.com/khoury and centralpapg.com/cardiology (practice site), via search results 2026-12-14; npiregistry.cms.hhs.gov API (NPI 1457357295, updated 2026-08-07), checked 2026-12-14
+
+---
+
+### 12. Gamma Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 107 Gamma Dr, Suite 200, Pittsburgh, PA 15238
@@ -189,7 +219,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 11. Three Rivers Endoscopy Center, Inc.
+### 13. Three Rivers Endoscopy Center, Inc.
 
 - **Tier:** B – Independent ASC
 - **Address:** 725 Cherrington Pkwy, Suite 101, Moon Township, PA 15108
@@ -203,7 +233,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 12. South Hills Endoscopy Center (South Hills Diagnostic & Treatment Center, LP)
+### 14. South Hills Endoscopy Center (South Hills Diagnostic & Treatment Center, LP)
 
 - **Tier:** B – Independent ASC
 - **Address:** 2589 Boyce Plaza Rd, Pittsburgh, PA 15241
@@ -217,7 +247,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 13. Shadyside Surgi-Center, Inc.
+### 15. Shadyside Surgi-Center, Inc.
 
 - **Tier:** B – Independent ASC
 - **Address:** 5727 Centre Ave, Pittsburgh, PA 15206
@@ -231,7 +261,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 14. Southwestern Ambulatory Surgery Center, LLC
+### 16. Southwestern Ambulatory Surgery Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 500 N Lewis Run Rd, Suite 202, West Mifflin, PA 15122
@@ -245,7 +275,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 15. Pittsburgh Orthopaedic Surgical Suites, LLC
+### 17. Pittsburgh Orthopaedic Surgical Suites, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 150 N Meadows Dr, Suite 120, Wexford, PA 15090
@@ -259,7 +289,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 16. Tri-State Surgery Center, LLC
+### 18. Tri-State Surgery Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 80 Landings Dr, Suite 101, Washington, PA 15301 (NPI; older listings show 95 Leonard Ave and 2545 Gribbel Rd – the Landings Dr site is the post-relocation address)
@@ -273,7 +303,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 17. Delmont Surgery Center, LLC
+### 19. Delmont Surgery Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 463 Brush Run Rd, Greensburg, PA 15601
@@ -287,7 +317,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 18. Four Seasons Endoscopy Center, Inc.
+### 20. Four Seasons Endoscopy Center, Inc.
 
 - **Tier:** B – Independent ASC
 - **Address:** 100 Knowlson Ave, Beaver Falls, PA 15010
@@ -301,7 +331,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 19. The Surgery Center at Cranberry (SCAC, LLC)
+### 21. The Surgery Center at Cranberry (SCAC, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 105 Brandt Dr, Suite 101, Cranberry Township, PA 16066
@@ -315,7 +345,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 20. Western Pennsylvania Surgery Center (Wexford + Beaver County Branch, Aliquippa)
+### 22. Western Pennsylvania Surgery Center (Wexford + Beaver County Branch, Aliquippa)
 
 - **Tier:** B – Independent ASC
 - **Address:** 6001 Stonewood Dr, Wexford, PA 15090 (branch: 103 Pleasant Dr, Aliquippa, PA 15001)
@@ -329,7 +359,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 21. Radiance – A Private Outpatient Surgery Center, LLC
+### 23. Radiance – A Private Outpatient Surgery Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 701 Boyce Rd (at Washington Pike), Bridgeville, PA 15017
@@ -343,7 +373,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 22. Spartan Health Surgicenter, LLC
+### 24. Spartan Health Surgicenter, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 100 Stoops Dr, Ground Floor, Monongahela, PA 15063
@@ -358,7 +388,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 23. Southwestern Pennsylvania Eye Surgery Center (E. Ronald Salvitti, M.D., Inc.)
+### 25. Southwestern Pennsylvania Eye Surgery Center (E. Ronald Salvitti, M.D., Inc.)
 
 - **Tier:** B – Independent ASC
 - **Address:** 750 E Beau St, Washington, PA 15301
@@ -372,7 +402,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 24. 20/20 Surgery Center, LLC (Hartman Eye)
+### 26. 20/20 Surgery Center, LLC (Hartman Eye)
 
 - **Tier:** B – Independent ASC
 - **Address:** 516 Pellis Rd, Greensburg, PA 15601
@@ -386,7 +416,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 25. Associates Surgery Centers, LLC (Associates in Ophthalmology)
+### 27. Associates Surgery Centers, LLC (Associates in Ophthalmology)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 9970 Mountain View Dr, Suite 100, West Mifflin, PA 15122
@@ -401,7 +431,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 26. Pittsburgh North Surgical Center (GPS Cranberry LLC)
+### 28. Pittsburgh North Surgical Center (GPS Cranberry LLC)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 51 Dutilh Rd, Suite 100, Cranberry Township, PA 16066
@@ -416,7 +446,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 27. USA Vein Clinics – Pittsburgh sites (USA Clinics Group)
+### 29. USA Vein Clinics – Pittsburgh sites (USA Clinics Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 300 Chapel Harbor Dr, Suite 102, Pittsburgh, PA 15238 (Fox Chapel); 1000 Stonewood Dr, Suite 210, Wexford, PA 15090; South Hills office (address not captured)
@@ -431,7 +461,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 28. American Access Care of Pittsburgh (Azura Vascular Care)
+### 30. American Access Care of Pittsburgh (Azura Vascular Care)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 5910 Kirkwood St, Pittsburgh, PA 15206
@@ -446,7 +476,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 29. Allegheny Health Network (Highmark Health) ASCs – incl. former Heritage Valley centers and McCandless / North Shore Endoscopy
+### 31. Allegheny Health Network (Highmark Health) ASCs – incl. former Heritage Valley centers and McCandless / North Shore Endoscopy
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Bethel Park Surgery Center, 990 Higbee Dr, Bethel Park 15102; AHN Monroeville Surgery Center, 4121 Monroeville Blvd, Monroeville 15146; Wexford Surgery Center (Allegheny Clinic), 12311 Perry Hwy, Wexford 15090; AHN Endoscopy Center Westmoreland, 118 Nature Park Rd Ste 200, Greensburg 15601; AHN Surgery Center at Waterfront (Waterfront Surgery Center LLC), 495 E Waterfront Dr Ste 110, Homestead 15120; Surgery Center at Edgeworth Commons, 301 Ohio River Blvd Ste 100, Sewickley 15143; Beaver Valley Ambulatory Surgery Center, 79 Wagner Rd Ste 101, Monaca 15061; AHN North Fayette Surgery Center (Allegheny Clinic), 200 Quinn Dr, Suite 140, Pittsburgh, PA 15275; McCandless Endoscopy Center LLC, 9335 McKnight Rd, Suite 200, Pittsburgh 15237; North Shore Endoscopy Center LLC, 1307 Federal St, Suite 101, Pittsburgh 15212
@@ -461,7 +491,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 30. UPMC ASCs – East Side Surgery Center, Digestive Health & Endoscopy Center and other licensed UPMC ASFs
+### 32. UPMC ASCs – East Side Surgery Center, Digestive Health & Endoscopy Center and other licensed UPMC ASFs
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** UPMC East Side Surgery Center, 5800 Centre Ave, Pittsburgh, PA 15206; UPMC Digestive Health and Endoscopy Center, 1000 Integrity Dr, Suite 110, Pittsburgh (Penn Hills), PA 15235; UPMC South Surgery Center, 1300 Oxford Dr, Bethel Park 15102; UPMC West Mifflin Surgery Center, 275 Clairton Blvd, Pittsburgh 15236; UPMC St. Margaret Harmar Outpatient Center, 3 Mariner Ct, Harmarville 15238; UPMC Children's Hospital of Pittsburgh North, 2599 Wexford Bayne Rd, Sewickley 15143; UPMC Center for Reproductive Endocrinology and Infertility, 419 Rodi Rd, Pittsburgh 15235
@@ -476,7 +506,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 31. The Surgery Center at Benbrook (Butler Ambulatory Surgery Center)
+### 33. The Surgery Center at Benbrook (Butler Ambulatory Surgery Center)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 102 Technology Dr, Suite 130, Butler, PA 16001
@@ -491,7 +521,7 @@ Pittsburgh metro: Allegheny plus Butler (Cranberry/Butler), Washington, Westmore
 
 ---
 
-### 32. Southwestern Endoscopy Center, LLC (Southwestern Gastrointestinal Specialists – US Digestive Health)
+### 34. Southwestern Endoscopy Center, LLC (Southwestern Gastrointestinal Specialists – US Digestive Health)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 300 Spring Creek Ln, Lower Level, Uniontown, PA 15401

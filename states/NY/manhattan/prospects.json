@@ -739,6 +739,25 @@
         "npiregistry.cms.hhs.gov (NPI 1497244149, 1346792165, 1124905195)",
         "hss.edu/asc"
       ]
+    },
+    {
+      "tier": "A",
+      "facility": "Vascular Surgical Associates PLLC (Dr. Elizabeth Harrington)",
+      "type": "Vascular surgery office – office vein ablation (2024 Medicare billing)",
+      "specialties": "Varicose veins, venous insufficiency, PAD, ulcers",
+      "address": "1115 5th Ave, Ste 1C, New York, NY 10128",
+      "phone": "(212) 876-7400",
+      "website": "None found",
+      "contact": "Dr. Elizabeth Harrington, MD – Owner (NPI authorized official), vascular surgeon; Dr. Martin Harrington, MD (same suite)",
+      "email": "Not public – call the office",
+      "notes": "Medicare 2024: 139 office services (vein: RF and laser ablation 36473–36476). Independent two-surgeon practice. NPI 1427101815 last updated 2015.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1427101815, 1760585343)",
+        "zocdoc.com/doctor/elizabeth-harrington-md-645297",
+        "data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (via coordination/medicare-seed/NY.csv)"
+      ]
     }
   ]
 }

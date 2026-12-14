@@ -1,0 +1,129 @@
+area,county,npi,doctor,specialty,practice_address,city,zip,facility_services,svc_pad,svc_lith_ath_c,svc_vein,svc_dialysis,svc_embo,also_bills_office,medicare_billing_groups,data_year
+jacksonville,Duval,1578094462,American Access Care Of Jacksonville Asc Llc,Ambulatory Surgical Center,2416 Dunn Ave,Jacksonville,32218,660,0,0,0,660,0,,,2024
+tampa-bay,Hillsborough,1487090213,Mark Le,Diagnostic Radiology,7171 N Dale Mabry Hwy,Tampa,33614,581,581,0,0,0,0,yes,"Beacon Dowagiac Inc; Christiana Care Pennsylvania Inc; City Of Hope Medical Foundation; Covenant Medical Center, Inc.; Eastpointe Radiologists, P.c.; Florida Radiology Associates Llc",2024
+miami-dade-broward,Miami-Dade,1710420120,American Access Care Of Miami Asc Llc,Ambulatory Surgical Center,9200 S Dadeland Blvd,Miami,33156,549,0,0,0,549,0,,,2024
+miami-dade-broward,Broward,1528501939,American Access Care Of Florida Asc Llc,Ambulatory Surgical Center,6766 W Sunrise Blvd,Plantation,33313,528,0,0,0,528,0,,,2024
+jacksonville,Duval,1003026329,Rishi Razdan,Interventional Radiology,2416 Dunn Ave,Jacksonville,32218,461,0,0,0,461,0,,American Access Care Of Jacksonville Llc,2024
+miami-dade-broward,Miami-Dade,1285991182,Philip Claire,Interventional Radiology,9200 S Dadeland Blvd Ste 101,Miami,33156,431,0,0,0,431,0,,"American Access Care Of Miami, Llc; Lutheran Hospital Association Of The San Luis Valley",2024
+miami-dade-broward,Miami-Dade,1962436220,Sanford Altman,Interventional Radiology,16401 Nw 2nd Ave Ste 101,Miami,33169,428,0,0,0,428,0,,"Open Access Miami, Llc",2024
+miami-dade-broward,Broward,1508839135,Naveen Goel,Nephrology,6766 W Sunrise Blvd Ste 100,Plantation,33313,392,0,0,0,392,0,,"American Access Care Of Florida, Llc",2024
+pensacola,Escambia,1881131621,Fresenius Vascular Care Of Pensacola Asc Llc,Ambulatory Surgical Center,1619 Creighton Rd,Pensacola,32504,378,0,0,0,378,0,,,2024
+pensacola,Okaloosa,1295969947,Denise Smith,Vascular Surgery,332 Medcrest Dr,Crestview,32536,376,0,0,0,376,0,,Cardiothoracic & Vascular Surgical Associates Pa; Preferred Vascular Services Northeast; Premier Health Specialists Inc,2024
+miami-dade-broward,Miami-Dade,1629008677,"Open Access Vascular Access Center, Inc",Ambulatory Surgical Center,16401 Nw 2nd Ave Ste 101,Miami,33169,308,0,0,0,308,0,,,2024
+miami-dade-broward,Miami-Dade,1841239134,Jose Ramirez,General Surgery,9200 S Dadeland Blvd Ste 101,Miami,33156,237,0,0,0,237,0,,"American Access Care Of Florida, Llc; American Access Care Of Miami, Llc; Jose Ramirez Md Pa",2024
+jacksonville,Duval,1750347589,Samuel Mietling,Diagnostic Radiology,2416 Dunn Avenue,Jacksonville,32218,180,0,0,0,180,0,,American Access Care Of Atlanta Llc; American Access Care Of Jacksonville Llc; Au Medical Associates Inc; Snapfinger Vascular Access Center Llc,2024
+gainesville-ocala,Alachua,1205834207,Harold Locay,Nephrology,6520 Nw 9th Blvd,Gainesville,32605,166,0,0,0,166,0,yes,Ocala Kidney Group Inc,2024
+gainesville-ocala,Alachua,1891184826,"Surgical Center Of North Florida, Llc",Ambulatory Surgical Center,6520 Nw 9th Blvd,Gainesville,32605,149,0,0,0,149,0,,,2024
+fort-myers-naples,Lee,1053601229,David Johnson,Diagnostic Radiology,8791 Conference Dr,Fort Myers,33919,127,0,0,0,0,127,yes,"Caribou Medical Center, Inc; Florida Radiology Consultants P A; Florida Radiology Leasing Llc; Franklin County Medical Center; Lee Health System Inc; North Canyon Medical Center Inc",2024
+sarasota-bradenton,Sarasota,1295731396,Steven Silverman,Vascular Surgery,1215 S East Ave Ste 307,Sarasota,34239,119,119,0,0,0,0,yes,Halifax Healthcare Systems Inc,2024
+pensacola,Escambia,1841265253,Haitham Qader,Nephrology,1619 Creighton Rd,Pensacola,32504,114,0,0,0,114,0,,Fresenius Vascular Care Pensacola Llc; Pensacola Nephrology Pa,2024
+pensacola,Escambia,1407840440,Douglas Bunting,Nephrology,1619 Creighton Rd Ste 1,Pensacola,32504,95,0,0,0,95,0,,Fresenius Vascular Care Pensacola Llc; Pensacola Nephrology Pa,2024
+palm-beach,Palm Beach,1760640205,Reagan Ross,General Practice,9868 S State Road 7 Ste 310,Boynton Beach,33472,92,24,0,0,68,0,,Bocacare Inc,2024
+pensacola,Escambia,1336141555,Mark Vannorsdall,Nephrology,1619 Creighton Rd Ste 1,Pensacola,32504,86,0,0,0,86,0,,Fresenius Vascular Care Pensacola Llc; Mainegeneral Medical Center; Pensacola Nephrology Pa; Waldo County General Hospital,2024
+panama-city,Bay,1548392475,Patrick Tamim,Vascular Surgery,221 E 23rd St,Panama City,32405,84,53,0,0,31,0,,Nautilus Health Care Group Llc,2024
+sarasota-bradenton,Sarasota,1275864639,Wadi Gomero-Cure,General Surgery,200 Healthcare Way Ste 201,North Venice,34275,74,74,0,0,0,0,yes,Smh Physician Services Inc,2024
+palm-beach,Palm Beach,1407824097,Joseph Ricotta,Vascular Surgery,16215 S Jog Rd Ste 100,Delray Beach,33446,74,74,0,0,0,0,yes,Tenet Florida Physician Services Llc,2024
+fort-myers-naples,Collier,1194056010,Alvaro Zamora,Vascular Surgery,2450 Goodlette Rd N,Naples,34103,74,36,0,12,26,0,,Nchmd Inc,2024
+pensacola,Escambia,1376545566,Humam Humeda,Nephrology,1619 Creighton Rd,Pensacola,32504,74,0,0,0,74,0,,Fresenius Vascular Care Pensacola Llc; Pensacola Nephrology Pa,2024
+unassigned: Martin,Martin,1730108572,Robert Garrett,General Surgery,3801 S Kanner Hwy Ste 200,Stuart,34994,72,54,0,0,18,0,,Martin Memorial Medical Center Inc,2024
+pensacola,Escambia,1649273327,Edward Friedland,Nephrology,1619 Creighton Rd Ste 1,Pensacola,32504,70,0,0,0,70,0,,Fresenius Vascular Care Pensacola Llc; Pensacola Nephrology Pa,2024
+space-coast,Brevard,1033409354,Aashish Gupta,Vascular Surgery,699 W Cocoa Beach Cswy,Cocoa Beach,32931,68,68,0,0,0,0,yes,"Health First Medical Group, Llc",2024
+palm-beach,Palm Beach,1437543816,Nicholas Cortolillo,Vascular Surgery,2800 S Seacrest Blvd Ste 200,Boynton Beach,33435,66,30,0,0,36,0,,Bocacare Inc,2024
+jacksonville,Duval,1992294938,Christopher Gammarano,Interventional Radiology,8825 Perimeter Park Blvd Ste 402,Jacksonville,32216,65,0,0,0,65,0,,"Alaska Radiology Associates Inc; Angelina Diagnostic Radiology Associates; Clear View Radiology Pllc; Fayette Physician Network Inc; First Coast Tms, Pllc; Florida Hospital Physician Group Inc",2024
+sarasota-bradenton,Sarasota,1013232289,Ryan Suplee,Vascular Surgery,3333 Cattlemen Rd Ste 206,Sarasota,34232,61,61,0,0,0,0,yes,Intercoastal Medical Group Inc,2024
+unassigned: Highlands,Highlands,1164636783,Myron St. Louis,Vascular Surgery,4301 Sun N Lake Blvd,Sebring,33872,61,61,0,0,0,0,,Adventist Health System-sunbelt Inc,2024
+palm-beach,Palm Beach,1932134467,Manuel Mendez,Vascular Surgery,1620 N Dixie Hwy,West Palm Beach,33407,60,0,0,0,60,0,,Tenet Florida Physician Services Llc,2024
+jacksonville,Clay,1609147560,Ahmad Younes,Cardiology,1681 Eagle Harbor Pkwy Ste B,Fleming Island,32003,57,57,0,0,0,0,,Community Hospitalist Llc; Promedica Central Physicians; Promedica Northwest Ohio Cardiology Consultants; The Toledo Hospital; University Hospitals Medical Group Inc,2024
+charlotte,Charlotte,1699719468,Mamoon Jarrah,Vascular Surgery,2525 Harbor Blvd,Port Charlotte,33952,56,15,0,0,41,0,,,2024
+gainesville-ocala,Alachua,1427690775,"Cardiac And Vascular Institute Ambulatory Surgery Center, Llc",Ambulatory Surgical Center,4645 Nw 8th Ave Ste 10,Gainesville,32605,55,55,0,0,0,0,,,2024
+fort-myers-naples,Collier,1154428266,Argyrios Tzilinis,Vascular Surgery,6101 Pine Ridge Rd,Naples,34119,54,31,0,23,0,0,,Collier Hma Physician Management Llc,2024
+fort-myers-naples,Lee,1316396161,Joseph Anderson,Vascular Surgery,8380 Riverwalk Park Blvd Ste 100,Fort Myers,33919,53,53,0,0,0,0,,Lee Health System Inc; Lee Memorial Health System; Naples Vascular Specialists Llc,2024
+palm-beach,Palm Beach,1528151321,Shivank Bhatia,Diagnostic Radiology,13722 S Jog Rd Ste A,Delray Beach,33446,52,0,0,0,0,52,yes,"Florida Vascular Specialists, Llc; Medical Imaging & Therapeutics Llc; Universal Radiology Partners Of Florida Llc; Vascular Center Of Naples Inc; Women's Imaging Institute Llc",2024
+unassigned: St. Lucie,St. Lucie,1992777338,Purandath Lall,Vascular Surgery,10080 Sw Innovation Way Ste 201,Port St Lucie,34987,51,24,0,0,27,0,,Martin Memorial Medical Center Inc,2024
+tampa-bay,Hillsborough,1073549895,Alan Bennie,Diagnostic Radiology,14055 Riveredge Dr Ste 250,Tampa,33637,50,0,0,0,50,0,,Florida Hospital Physician Group Inc,2024
+unassigned: St. Lucie,St. Lucie,1356665251,Bo Wang,Vascular Surgery,2401 Frist Blvd Ste 4,Fort Pierce,34950,48,34,0,0,14,0,,Palm Beach General Surgery Llc,2024
+palm-beach,Palm Beach,1871810440,Christopher Boyes,Vascular Surgery,3401 Pga Blvd Ste 325,Palm Beach Gardens,33410,48,48,0,0,0,0,yes,"Coastal Vein And Vascular Specialists, Inc.",2024
+jacksonville,Duval,1922028026,Danny Vo,Vascular Surgery,14540 Old Saint Augustine Rd Ste 2593,Jacksonville,32258,48,48,0,0,0,0,yes,"Cardiothoracic & Vascular Surgical Associates Pa; University Of Florida Jacksonville Physicians, Inc.",2024
+tampa-bay,Pinellas,1013903244,Eugene Murphy,General Surgery,620 10th Street N.,St Petersburg,33705,47,27,0,0,20,0,,"Baycare Medical Group, Inc.",2024
+palm-beach,Palm Beach,1275976839,Aidan Hamm,Vascular Surgery,2800 S Seacrest Blvd Ste 200,Boynton Beach,33435,47,30,0,0,17,0,,Bocacare Inc,2024
+fort-myers-naples,Collier,1578753257,Rajesh Malik,Cardiology,2450 Goodlette Rd N,Naples,34103,47,47,0,0,0,0,,Kings Physician Services Pc; New York Heart And Vascular Specialists Pc; Wyckoff Professional Medical Services Pc,2024
+sarasota-bradenton,Manatee,1750661419,Iftekhar Baig,Internal Medicine,2010 59th St W Ste 4200,Bradenton,34209,46,46,0,0,0,0,,"West Florida Cardiology Network, Llc",2024
+orlando,Orange,1902844699,Irfan Imami,Vascular Surgery,1222 S Orange Ave,Orlando,32806,45,45,0,0,0,0,yes,Bsa Llc; Orlando Health Medical Group Inc,2024
+charlotte,Charlotte,1265451652,Thomas Kartis,Cardiac Surgery,2327 Aaron St,Port Charlotte,33952,44,44,0,0,0,0,yes,Thomas Kartis Jr Md Pa,2024
+sarasota-bradenton,Manatee,1568588127,Santhosh Mathews,Interventional Cardiology,316 Manatee Ave W,Bradenton,34205,43,43,0,0,0,0,,Manatee Cardiology Associates Llc; Manatee Memorial Hospital L P,2024
+miami-dade-broward,Miami-Dade,1477727360,Michele Taubman,Vascular Surgery,8950 N Kendall Dr Ste 504w,Miami,33176,43,0,0,0,43,0,,"American Access Care Of Miami, Llc; Baptist Health Medical Group Physicians Llc; Baptist Outpatient Services Inc; Mori Bean And Brooks Inc; Pvl Associates Inc; Surgical Group Of Miami Llc",2024
+tampa-bay,Hillsborough,1205151966,Nainesh Parikh,Interventional Radiology,12902 Usf Magnolia Dr,Tampa,33612,43,0,0,0,0,43,,H Lee Moffitt Cancer Ctr & Res Inst Life Time Cancer Scrn Ctr Inc,2024
+jacksonville,St. Johns,1245274505,Todd Lewis,Cardiology,300 Health Park Blvd,St Augustine,32086,41,41,0,0,0,0,,Drs Baker & Gilmour Md Pa; Good Samaritan Hospital Corvallis,2024
+sarasota-bradenton,Sarasota,1033373980,Scott Perrin,Interventional Radiology,1801 S Osprey Ave Ste 100,Sarasota,34239,39,0,0,0,0,39,,Intercoastal Medical Group Inc; Mori Bean And Brooks Inc; Smh Physician Services Inc; Tower Imaging Llc,2024
+unassigned: St. Lucie,St. Lucie,1922275866,Christopher Binette,General Surgery,2401 Frist Blvd Ste 4,Fort Pierce,34950,37,37,0,0,0,0,,Palm Beach General Surgery Llc,2024
+tampa-bay,Polk,1548548332,Zia Rab,Interventional Cardiology,1600 Lakeland Hills Blvd,Lakeland,33805,34,34,0,0,0,0,,Lakeland Regional Health Systems Inc; Watson Clinic Llp,2024
+palm-beach,Palm Beach,1932406956,"Minimal Invasive Surgery Center,llc",Ambulatory Surgical Center,224 Chimney Corner Ln,Jupiter,33458,34,34,0,0,0,0,,,2024
+unassigned: Volusia,Volusia,1073010674,Edwin Cheung,Vascular Surgery,999 N Stone St Ste B,Deland,32720,34,34,0,0,0,0,,"Florida Hospital Healthcare Partners, Inc",2024
+jacksonville,Duval,1326281742,Andrew Lewis,Interventional Radiology,4500 San Pablo Rd S,Jacksonville,32224,34,0,0,0,0,34,,Mayo Clinic Jacksonville,2024
+palm-beach,Palm Beach,1285643296,Bassam Sayegh,General Surgery,224 Chimney Corner Ln,Jupiter,33458,33,33,0,0,0,0,,Bassam Sayegh Md Pa,2024
+sarasota-bradenton,Manatee,1760517775,Kristian Ulloa,Vascular Surgery,6220 Manatee Ave W Ste 203,Bradenton,34209,33,33,0,0,0,0,,"Vascular Wellness Institute, Llc.",2024
+gainesville-ocala,Alachua,1255607859,Brandon Custer,Diagnostic Radiology,1600 Sw Archer Rd,Gainesville,32610,31,0,0,0,0,31,,Kansas University Physicians Inc,2024
+fort-myers-naples,Collier,1457565566,Santiago Chahwan,Vascular Surgery,2450 Goodlette Rd N,Naples,34103,30,12,0,0,18,0,,Nchmd Inc,2024
+pensacola,Escambia,1316139041,Rohit Amin,Interventional Cardiology,5151 N 9th Ave,Pensacola,32504,30,0,0,30,0,0,,Sacred Heart Health System Inc,2024
+tampa-bay,Hillsborough,1124257977,Bela Kis,Diagnostic Radiology,12902 Usf Magnolia Dr,Tampa,33612,30,0,0,0,0,30,,H Lee Moffitt Cancer Ctr & Res Inst Life Time Cancer Scrn Ctr Inc,2024
+space-coast,Brevard,1356761175,Umairullah Lodhi,Interventional Radiology,1350 Hickory St,Melbourne,32901,25,0,0,0,0,25,,"Brevard Physician Associates Pllc; Eastpointe Radiologists, P.c.; Florida Hospital Physician Group Inc; Great Lakes Radiology Services; Mclaren Bay Region; Mclaren Central Michigan",2024
+jacksonville,Clay,1144438482,Omer Zuberi,Peripheral Vascular Disease,1658 St Vincents Way Ste 300,Middleburg,32068,24,24,0,0,0,0,,Cardiology Interpreters Inc; St Vincent's Ambulatory Care Inc,2024
+palm-beach,Palm Beach,1871987057,Rennier Martinez,Vascular Surgery,2800 S Seacrest Blvd,Boynton Beach,33435,24,24,0,0,0,0,,Bocacare Inc,2024
+pensacola,Okaloosa,1215132246,Micheleanne Celigoj,Interventional Cardiology,1200 Henley Ln,Baker,32531,24,0,0,24,0,0,,Baptist Medical Group Llc,2024
+palm-beach,Palm Beach,1154316727,Arul Chidambaram,General Surgery,12955 Palms West Dr Ste 101,Loxahatchee,33470,24,0,0,0,24,0,,Lawnwood Cardiovascular Surgery Llc,2024
+orlando,Orange,1396826707,Charles Garnette,Vascular Surgery,7412 Docs Grove Cir,Orlando,32819,23,0,0,0,23,0,yes,Cardiothoracic & Vascular Surgical Associates Pa; Vascular & Endovascular Surgical Consultants Of Orlando Pa,2024
+palm-beach,Palm Beach,1619965928,John Motta,Vascular Surgery,670 Glades Rd Ste 100,Boca Raton,33431,22,0,0,0,22,0,,Bocacare Inc,2024
+tampa-bay,Hillsborough,1376632521,Clifford Davis,Interventional Radiology,1 Tampa General Cir,Tampa,33606,22,0,0,0,0,22,,Medical Technology Transfer Corporation; Mori Bean And Brooks Inc; Tower Imaging Llc,2024
+gainesville-ocala,Citrus,1467659599,Nishant Nerella,Cardiology,308 W Highland Blvd,Inverness,34452,21,0,0,21,0,0,,"Citrus Cardiology Consultants, Pllc",2024
+miami-dade-broward,Miami-Dade,1598007346,Saleh El Dassouki,Cardiology,1611 Nw 12th Ave,Miami,33136,21,0,0,21,0,0,,North Platte Nebraska Hospital Corporation,2024
+gainesville-ocala,Alachua,1760448765,Alexander Rim,General Surgery,1121 Nw 64th Terrace,Gainesville,32605,21,0,0,0,21,0,,The Cleveland Clinic Foundation; Wooster Clinic Llc,2024
+space-coast,Brevard,1184624041,Nowokere Esemuede,Vascular Surgery,240 N Wickham Rd,Melbourne,32935,20,0,0,0,20,0,,Steward Medical Group Inc,2024
+miami-dade-broward,Miami-Dade,1811906886,Stephen Unger,General Surgery,4302 Alton Rd,Miami Beach,33140,20,0,0,0,20,0,,Physician Practices Of Msmc Llc,2024
+tampa-bay,Polk,1104145366,Matthew Stemer,Interventional Radiology,1600 Lakeland Hills Blvd,Lakeland,33805,20,0,0,0,0,20,,Manatee Memorial Hospital L P; Radiology & Imaging Specialists Of Lakeland,2024
+palm-beach,Palm Beach,1437141272,Amarnath Vedere,Interventional Cardiology,3347 State Road 7,Wellington,33449,19,0,0,19,0,0,,"Cardiology Partners Pl; Hendry County Hospital Authority; Independent Ekg Consultant's, Inc.",2024
+gainesville-ocala,Sumter,1821565706,"Lakewood Asc, Llc",Ambulatory Surgical Center,5571 E Sr 44 Ste 501,Wildwood,34785,19,0,0,19,0,0,,,2024
+tampa-bay,Hillsborough,1982866133,Alexis Powell,Vascular Surgery,3003 W Dr Martin Luther King Jr Blvd Fl 2,Tampa,33607,19,0,0,0,19,0,,"Baycare Medical Group, Inc.",2024
+tampa-bay,Polk,1427493931,Tadeusz Ciszak,Diagnostic Radiology,1305 Lakeland Hills Blvd,Lakeland,33805,18,0,0,0,18,0,,"High Plains Radiological Association Llp; Medical X-ray Consultants Ltd; Open Air Imaging Center Llp; Radiology & Imaging Specialists Of Lakeland; Savannah Vascular Institute, Llc; Southwest Medical Imaging Pa",2024
+tampa-bay,Hillsborough,1023458635,Elias Salloum,Diagnostic Radiology,12902 Usf Magnolia Dr,Tampa,33612,18,0,0,0,0,18,,H Lee Moffitt Cancer Ctr & Res Inst Life Time Cancer Scrn Ctr Inc,2024
+sarasota-bradenton,Sarasota,1861566119,Issam Halaby,General Surgery,436 Nokomis Ave S,Venice,34285,17,17,0,0,0,0,yes,Surgical Associates Of Venice And Englewood Pa,2024
+tampa-bay,Hillsborough,1275820003,Mustafa Al-Roubaie,Diagnostic Radiology,12902 Usf Magnolia Dr,Tampa,33612,17,0,0,0,0,17,,H Lee Moffitt Cancer Ctr & Res Inst Life Time Cancer Scrn Ctr Inc; North Shore-lij Medical Pc; Southside Faculty Medical Affiliates University Faculty Practice Corp,2024
+miami-dade-broward,Miami-Dade,1417150764,Ripal Gandhi,Diagnostic Radiology,8900 N Kendall Dr,Miami,33176,17,0,0,0,0,17,,Baptist Health Medical Group Physicians Llc; Baptist Outpatient Services Inc; Mori Bean And Brooks Inc; Pvl Associates Inc; Radiology Associates Of South Florida Llc,2024
+pensacola,Escambia,1790760478,Fernando Kafie,Vascular Surgery,5147 N 9th Ave Ste G21,Pensacola,32504,16,16,0,0,0,0,yes,"American Access Care Of Florida, Llc; American Access Care Of Miami, Llc; Cardiothoracic & Vascular Surgical Associates Pa; County Of Monterey; Florida Hospital Medical Group Inc; University Of Florida Jacksonville Physicians, Inc.",2024
+palm-beach,Palm Beach,1457410920,Miguel Lopez-Viego,General Surgery,2800 S Seacrest Blvd,Boynton Beach,33435,16,0,0,0,16,0,,Bocacare Inc,2024
+orlando,Orange,1215317888,Andrew Wagner,Diagnostic Radiology,52 W Underwood St,Orlando,32806,16,0,0,0,0,16,,Ohri Llc; Orlando Health Medical Group Inc,2024
+gainesville-ocala,Marion,1346345550,Robert Feldman,Interventional Cardiology,125 Sw 11th St,Ocala,34471,15,15,0,0,0,0,,Florida Hospital Physician Group Inc; Ocala Heart Clinic Ii Llc,2024
+unassigned: Volusia,Volusia,1265828032,Willythssa Pierre-Louis,Vascular Surgery,305 Memorial Medical Pkwy Ste 308,Daytona Beach,32117,15,15,0,0,0,0,,"Florida Hospital Healthcare Partners, Inc",2024
+gainesville-ocala,Alachua,1063447977,Arthur Lee,Interventional Cardiology,4645 Nw 8th Ave,Gainesville,32605,15,15,0,0,0,0,yes,"Interventional Cardiologists Of Gainesville, Pa",2024
+space-coast,Brevard,1942577465,Stacey Joyner,Nurse Practitioner,1223 Gateway Dr Ste 2c,Melbourne,32901,15,15,0,0,0,0,,"Health First Medical Group, Llc",2024
+tampa-bay,Polk,1366994675,"Surgical Center Of Central Florida, Llc",Ambulatory Surgical Center,3221 S Florida Ave Ste A,Lakeland,33803,15,0,0,0,15,0,,,2024
+miami-dade-broward,Miami-Dade,1831238864,Libby Watch,Vascular Surgery,8950 N Kendall Dr,Miami,33176,15,0,0,0,15,0,,Mori Bean And Brooks Inc; Pvl Associates Inc; Radiology Associates Of South Florida Llc; Surgical Group Of Miami Llc,2024
+miami-dade-broward,Miami-Dade,1992092258,Keith Pereira,Interventional Radiology,1611 Nw 12th Ave # Ww279,Miami,33136,15,0,0,0,0,15,,Ssm Cardinal Glennon Children's Hospital; Ssm Health Care Group; Ssm Health Care St Louis,2024
+space-coast,Indian River,1083970909,Raymond Sutkowski,Interventional Radiology,1000 36th St,Vero Beach,32960,14,14,0,0,0,0,,Danville Physician Practices Llc; Dlp Twin County Physician Practices Llc; East Cooper Physician Group Llc; Indian River Health Services Inc; Inverness Medical Imaging Llc; Medical Imaging Center Of Ocala Llp,2024
+tampa-bay,Hillsborough,1548445752,Luis Chavarriaga,Vascular Surgery,3003 W Dr Martin Luther King Jr Blvd Fl 2,Tampa,33607,14,14,0,0,0,0,,"Baycare Medical Group, Inc.; Eugenio Rodriguez Md Pa",2024
+tampa-bay,Pinellas,1821241324,Parag Patel,Interventional Cardiology,1840 Mease Dr,Safety Harbor,34695,14,14,0,0,0,0,,"Baycare Medical Group, Inc.; Morton Plant Health Services Inc; Morton Plant Mease Diagnostic Cardiology Llc",2024
+miami-dade-broward,Broward,1740269711,Gregory Kloehn,Cardiology,2964 N State Road 7 Ste 110,Margate,33063,14,14,0,0,0,0,,Holzer Clinic Llc; Steward Medical Group Inc,2024
+palm-beach,Palm Beach,1013360320,Surgicath Llc,Ambulatory Surgical Center,3345 Burns Rd,Palm Beach Gardens,33410,14,0,0,14,0,0,,,2024
+orlando,Orange,1437314598,Kevin Claudeanos,Vascular Surgery,1222 S Orange Ave,Orlando,32806,14,0,0,14,0,0,,"Orlando Health Medical Group Inc; Vascular Specialists Of Central Florida, Inc.",2024
+miami-dade-broward,Miami-Dade,1578942991,Mark Barton,Diagnostic Radiology,1475 Nw 12th Ave,Miami,33136,14,0,0,0,14,0,,Adventist Health Physicians Network; Radiology Associates Of San Luis Obispo A Medical Group Inc,2024
+tampa-bay,Hillsborough,1184069411,Altan Ahmed,Interventional Radiology,12902 Usf Magnolia Dr,Tampa,33612,14,0,0,0,0,14,,H Lee Moffitt Cancer Ctr & Res Inst Life Time Cancer Scrn Ctr Inc,2024
+jacksonville,Duval,1326225343,Gregory Frey,Interventional Radiology,4500 San Pablo Rd S,Jacksonville,32224,14,0,0,0,0,14,,Mayo Clinic Jacksonville,2024
+sarasota-bradenton,Sarasota,1912252404,Juan Camacho-Vasquez,Diagnostic Radiology,1801 S Osprey Ave Unit 101,Sarasota,34239,14,0,0,0,0,14,,Carle Health Medical Group; Decatur County Memorial Hospital; Intercoastal Medical Group Inc; Mori Bean And Brooks Inc; Radiology Of Indiana P C; Tower Imaging Llc,2024
+gainesville-ocala,Alachua,1972847671,Michael Yacoub,Vascular Surgery,1600 Sw Archer Rd,Gainesville,32610,13,13,0,0,0,0,,Florida Clinical Practice Association Inc,2024
+unassigned: Highlands,Highlands,1477879229,Paul Michael,Interventional Cardiology,4240 Sun N Lake Blvd Ste 202,Sebring,33872,13,13,0,0,0,0,,"Adventist Health System-sunbelt Inc; Jfk Internal Medicine Faculty Practice, Llc",2024
+tampa-bay,Polk,1508286329,Michael Nagib,Diagnostic Radiology,1305 Lakeland Hills Blvd,Lakeland,33805,13,13,0,0,0,0,,Baycare Outpatient Imaging Llc; Lakeland Regional Health Systems Inc; Manatee Memorial Hospital L P; Radiology & Imaging Specialists Of Lakeland,2024
+jacksonville,Duval,1013113224,Beau Toskich,Interventional Radiology,4500 San Pablo Rd S,Jacksonville,32224,13,0,0,0,0,13,,Mayo Clinic Jacksonville,2024
+orlando,Orange,1265686547,Grant Webber,Diagnostic Radiology,601 E Rollins St,Orlando,32803,13,0,0,0,0,13,,Florida Hospital Medical Group Inc; Florida Radiology Imaging At Lake Mary Llc,2024
+miami-dade-broward,Miami-Dade,1588079693,Aaron Heligman,Diagnostic Radiology,1611 Nw 12th Ave,Miami,33136,13,0,0,0,0,13,,"Caribou Medical Center, Inc; Florida Radiology Consultants P A; Florida Radiology Leasing Llc; Franklin County Medical Center; Lee Health System Inc; North Canyon Medical Center Inc",2024
+miami-dade-broward,Miami-Dade,1831456813,Jamil Shaikh,Diagnostic Radiology,1611 Nw 12th Ave,Miami,33136,13,0,0,0,0,13,,"Baptist Outpatient Services Inc; Diagnostic Centers Of America, Llp; Diagnostic Radiology & Imaging Llc; Fair Oaks Imaging Center Pc; Florida Cancer Specialists & Research Institute, Llc; Gastro Health, Llc",2024
+unassigned: Volusia,Volusia,1962934182,Kyle Burton,Diagnostic Radiology,1055 Saxon Blvd,Orange City,32763,13,0,0,0,0,13,,Florida Hospital Medical Group Inc; Florida Radiology Imaging At Lake Mary Llc,2024
+miami-dade-broward,Broward,1942468368,Handel Robinson,Vascular Surgery,4701 N Federal Hwy,Fort Lauderdale,33308,12,12,0,0,0,0,,Albany Medical College; Holy Cross Hospital Inc; Robinson Clinic Llc; University Of Miami,2024
+orlando,Orange,1396724571,Charles Thompson,Vascular Surgery,80 W Michigan St,Orlando,32806,12,12,0,0,0,0,yes,"Florida Hospital Medical Group Inc; Vascular Specialists Of Central Florida, Inc.",2024
+unassigned: Volusia,Volusia,1518913292,Jeremy Steinbaum,General Surgery,2864 Wellness Ave,Orange City,32763,12,12,0,0,0,0,,"North Orlando Surgical Group, Inc",2024
+tallahassee,Leon,1619959673,Robert Heidepriem,Vascular Surgery,1401 Centerville Rd Ste 504,Tallahassee,32308,12,12,0,0,0,0,yes,"Columbus Ambulatory Healthcare Services, Inc.; Piedmont Cardiology Of Atlanta, Llc; Piedmont Professional Services Llc",2024
+tampa-bay,Hillsborough,1386986958,Chad Engel,Diagnostic Radiology,13330 Usf Laurel Dr,Tampa,33612,12,0,0,0,12,0,,"Baptist Outpatient Services Inc; Coastal Radiology Associates Pllc; Diagnostic Centers Of America, Llp; Diagnostic Radiology & Imaging Llc; Florida Cancer Specialists & Research Institute, Llc; Gastro Health, Llc",2024
+tallahassee,Leon,1073540282,Lawrence Kaelin,Vascular Surgery,2631 Centennial Blvd,Tallahassee,32308,12,0,0,0,12,0,,Cardiothoracic & Vascular Surgical Associates Pa,2024
+gainesville-ocala,Alachua,1285990739,Robert Heithaus,Diagnostic Radiology,1600 Sw Archer Rd,Gainesville,32610,12,0,0,0,0,12,,Coastal Radiology Associates Pllc; Florida Clinical Practice Association Inc; Greensboro Radiology Pa; Intercoastal Medical Group Inc; Mori Bean And Brooks Inc; Ohri Llc,2024
+sarasota-bradenton,Sarasota,1679516124,Charles Gordon,Diagnostic Radiology,512 Nokomis Ave S,Venice,34285,12,0,0,0,0,12,,"Florida Cancer Specialists & Research Institute, Llc; Mori Bean And Brooks Inc; Smh Physician Services Inc; Tower Imaging Llc",2024
+pensacola,Escambia,1821483140,Jay Webb,Diagnostic Radiology,5151 N 9th Ave,Pensacola,32504,12,0,0,0,0,12,,Mori Bean And Brooks Inc; Tower Imaging Llc,2024
+orlando,Orange,1720375900,Nishith Patel,Diagnostic Radiology,52 W Underwood St,Orlando,32806,11,0,0,0,0,11,,Ohri Llc; Orlando Health Medical Group Inc,2024
+miami-dade-broward,Miami-Dade,1639583974,Tin Mai,Diagnostic Radiology,1611 Nw 12th Ave,Miami,33136,11,0,0,0,0,11,,Sonoran Radiology Ltd; Southwest Diagnostic Imaging Llc,2024

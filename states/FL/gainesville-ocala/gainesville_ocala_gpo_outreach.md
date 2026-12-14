@@ -1,4 +1,4 @@
-# Gainesville/Ocala, FL GPO outreach: 36 prospects
+# Gainesville/Ocala, FL GPO outreach: 39 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -29,27 +29,30 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 | 13 | A | Marion Heart Center, PA (Ram Vasudevan, MD) | Cardiology office with vein ablation | 1040 SW 2nd Ave, Ocala, FL 34471 | (352) 732-3005 | Ram Vasudevan, MD – President |
 | 14 | A | Julie J. Ramos, MD PA | Cardiology office with vein ablation | 1805 SE Lake Weir Ave, Suite 3, Ocala, FL 34471 | (352) 306-6390 | Julie Ramos, MD – Owner |
 | 15 | A | Ocala Heart Clinic II, LLC (Joseph Alonso, MD) | Cardiology office with vein procedures | 3310 SW 34th St, Ocala, FL 34474 | (352) 873-0707 (alt. (352) 861-9811) | Joseph Alonso, MD – President |
-| 16 | B | Ocala Eye Surgery Center (Ocala + Wildwood) | Ophthalmic ASC – 2 licences | 3330 SW 33rd Rd, Ocala, FL 34474; second ASC 3102 County Road 507, Wildwood, FL 34785 (licensed 4/2024) | (352) 873-9311 (Wildwood (352) 622-8673) | Ann Therese Hotaling – Administrator (AHCA) |
-| 17 | B | Central Florida Eye Institute | Ophthalmic ASC | 3133 SW 32nd Ave, Ocala, FL 34474 | (352) 237-8400 | Thomas Croley, MD – Administrator / Medical director, 100% owner |
-| 18 | B | Eye Surgicenter (Newsom Eye – Gainesville) | Ophthalmic ASC | 2521 NW 41st St, Gainesville, FL 32606 | (352) 377-7733 | Dana Golden Cowart – Administrator (AHCA); Thomas Hunter Newsom, MD – officer; Roderick Gonzalez – Administrator (NPI) |
-| 19 | B | Central Florida Endoscopy & Surgical Institute of Ocala | GI/endoscopy ASC | 3256 S Pine Ave, Ocala, FL 34471 | (352) 401-1919 | Vishnu P. Reddy, MD – Medical director, 100% owner; Candy Paquette – Administrator (AHCA) |
-| 20 | B | Surgery Center of Mid Florida (Mid-Florida Endoscopy & Surgery Center) | GI/endoscopy and multispecialty ASC | 1950 SW 18th Ct, Suite 102, Ocala, FL 34471 | (352) 789-6575 (alt. (352) 861-8555) | Thimmiah Kumar, MD – CEO, 30% owner; Migdalia Sanes – Administrator (AHCA) |
-| 21 | B | Paddock Park Surgery Center | Plastic/multispecialty ASC | 3320 SW 34th Cir, Ocala, FL 34474 | (352) 629-8154 | James Rogers, MD – Administrator, 50% owner; Navinderdeep S. Nijher, MD – 50% owner |
-| 22 | B | Ocala Surgical Center (Specialty Surgery of Ocala) | Multispecialty ASC (urology-led) | 3201 SW 34th St, Ocala, FL 34474 | (352) 237-1385 | Noemi Madera – Administrator (AHCA); Ira Klimberg, MD – President (NPI, Specialty Surgery of Ocala); Perinchery Narayan, MD – Medical director (NPI) |
-| 23 | B | Advanced Surgical Care of Ocala | Multispecialty ASC (new, 2024) | 1609 SW 17th St, Suite 300, Ocala, FL 34471 | (352) 342-9100 (alt. (352) 615-8035) | Emily Sleeper – Administrator (AHCA) |
-| 24 | B | Grace Surgery Center (Urology Care of Central Florida / Advanced Urology Institute) | Urology ASC | 2301 SE 3rd Ave, Bldg 200, Ocala, FL 34471 | (352) 351-0029 | Paul Jo, MD – President, 100% owner (AHCA) |
-| 25 | B | Advanced Surgery Center of Oxford | Urology/multispecialty ASC | 12117 County Road 103, Oxford, FL 34484 | (352) 626-8989 | Harvey Taub, MD – Administrator / Director (Advanced Urology Institute market president) |
-| 26 | B | Endosurg Outpatient Center | GI/endoscopy ASC | 13838 N US Hwy 441, Lady Lake (The Villages), FL 32159 | (352) 753-0526 (alt. (352) 753-1612) | Lily Tran, MD – Administrator, 65% owner |
-| 27 | B | Nwaubani Urogynecology & Women's Academy (NUWA) | Urogynecology ASC | 9580 N US Hwy 301, Wildwood, FL 34785 | (973) 204-4631 (AHCA); alt. (352) 633-0703 (NPI) | Uzoma Nwaubani, MD – Owner, 100% |
-| 28 | B | Lecanto Surgery Center (Citrus Urology Center) | Urology/multispecialty ASC | 3075 W Gulf to Lake Hwy, Lecanto, FL 34461 | (352) 527-0102 | Shannon Bryant – Administrator (AHCA); Layne Lowrey – Administrator (NPI) |
-| 29 | C | AmSurg centres – Gainesville/Ocala/Citrus (Endoscopy Center of Ocala; Orthopaedic Surgery Center, Gainesville; Orthopaedic Surgery Center of Ocala; Citrus Endoscopy & Surgery Center; Suncoast Endoscopy Center) | Chain ASCs (GI, orthopaedics) | Endoscopy Center of Ocala, 1160 SE 18th Pl, Ocala 34471; Orthopaedic Surgery Center, 4600 Newberry Rd, Gainesville 32607; Orthopaedic SC of Ocala, 1600 SE 17th St, Ocala 34471; Citrus Endoscopy & SC, 6412 W Gulf to Lake Hwy, Crystal River 34429; Suncoast Endoscopy, 3621 E Forest Dr, Inverness 34453 | (352) 732-8905; (352) 367-2310; (352) 512-9210; (352) 563-0223; (352) 637-2787; corporate (615) 240-3820 | Corporate supply chain (AmSurg, 1A Burton Hills Blvd, Nashville); site administrators Melissa Gilbert, Vickie Sullivan, Laura Smith, Samantha Ramos, Allison Greenman (AHCA) |
-| 30 | C | USPI centres – Ocala/The Villages (Marion Surgery Center; Lake Endoscopy Center; Villages Endoscopy Center) | Chain ASCs | Marion Surgery Center, 2207 SW 1st Ave, Ocala 34471; Lake Endoscopy Center, 17355 SE 109th Ter Rd, Summerfield 34491; Villages Endoscopy Center, 10900 SE 174th Pl, Summerfield 34491 | (352) 732-4020; (352) 245-0846; (352) 245-7427 | Corporate supply chain (USPI); administrators Nicole Miller, Stephen Yokum, Jennifer Taylor (AHCA) |
-| 31 | C | Surgery Partners centres – Laser and Outpatient Surgery Center (NovaMed, Gainesville); Advanced Surgery Center at Brownwood (The Villages) | Chain ASCs | Laser & Outpatient SC, 6925 NW 11th Pl, Gainesville 32605; Advanced SC at Brownwood, 2955 Brownwood Blvd, Suite 208, The Villages 32163 | (352) 331-1590; (352) 775-1734 | Corporate supply chain (Surgery Partners); administrators Kristin A. Herfurth, Alden Joseph Morange III (AHCA) |
-| 32 | C | Santa Fe Surgery Center (Center for Sight / US Eye) | Ophthalmic ASC – PE platform | 8564 County Road 466, Suite 101, Lady Lake (The Villages), FL 32162 | (352) 561-4950 | David W. Shoemaker – Administrator (AHCA); corporate procurement at Center for Sight Management LLC (University Park, FL) |
-| 33 | C | NSCOA The Villages (Prospira PainCare) | Pain-management ASC chain | 13945 N US Hwy 441, The Villages, FL 32159 | (352) 561-2900 | Windy Bowen-Horn – Administrator (AHCA); corporate Delray Beach (561) 241-9300 |
-| 34 | C | The Surgery Center of The Villages (EyeCare Partners) | Multispecialty ASC – corporate holding owner | 17560 SE 109th Ter Rd, Summerfield, FL 34491 (mailing 17560 US Hwy 441, Mount Dora) | (352) 735-2020 | Stephanie McKee – Administrator (AHCA); George Neal – President (NPI) |
-| 35 | C | USA Vein Clinics / USA Vascular Centers – Lady Lake (USA Clinics Group) | Vein/vascular chain clinic | 13940 N US Hwy 441, Suite 500/500A, Lady Lake, FL 32159 | (352) 218-8638 | Corporate procurement (USA Clinics Group); Yan Katsnelson – Owner (NPI) |
-| 36 | C | Metro Vein Centers – Lady Lake (MVC FL) – verify | Vein chain clinic | 8550 NE 138th Ln, Suite 2000D, Lady Lake, FL 32159 | (866) 607-2308 (NPI – verify) | Corporate procurement; Matt Kirk – Authorized official (NPI; a Matt Kirk is listed as Metro Vein Centers CRO) |
+| 16 | A | Premier Vein Centers (Ravi Sharma MD PA) – Homosassa | Vascular/vein surgery office (office-based) | 7767 S Suncoast Blvd, Homosassa, FL 34446 (Citrus County, main); The Villages office (address not confirmed); MapQuest also lists 17820 SE 109th Ave, Suite 109, Summerfield – verify | (352) 621-0777 (NPI + directories) | Dr. Ravi Sharma, MD – Owner (NPI authorized official), cardiovascular surgeon / vein specialist |
+| 17 | A | Lady Lake Family Medicine – vein practice (Family Health Enterprises Inc, Dr. John Burress) | Family medicine office with vein clinic (office-based) | 607 Highway 466, Lady Lake, FL 32159 (Lake County, The Villages edge) | (352) 259-7994 (NPI + directories) | Dr. John D. Burress, DO – President (NPI authorized official), family medicine; board certified in venous & lymphatic medicine |
+| 18 | A | ICMD PA (Dr. Fariborz Delbakhsh) | Internal medicine office with vein ablation | 10770 SE 173rd St, Summerfield, FL 34491 (main, Marion County); also 4767 County Road 466A, Wildwood and 33006 Professional Dr, Suite 102, Leesburg (NPI) | (352) 455-2026 (NPI) | Dr. Fariborz Delbakhsh, MD – Owner/President (NPI authorized official), internist |
+| 19 | B | Ocala Eye Surgery Center (Ocala + Wildwood) | Ophthalmic ASC – 2 licences | 3330 SW 33rd Rd, Ocala, FL 34474; second ASC 3102 County Road 507, Wildwood, FL 34785 (licensed 4/2024) | (352) 873-9311 (Wildwood (352) 622-8673) | Ann Therese Hotaling – Administrator (AHCA) |
+| 20 | B | Central Florida Eye Institute | Ophthalmic ASC | 3133 SW 32nd Ave, Ocala, FL 34474 | (352) 237-8400 | Thomas Croley, MD – Administrator / Medical director, 100% owner |
+| 21 | B | Eye Surgicenter (Newsom Eye – Gainesville) | Ophthalmic ASC | 2521 NW 41st St, Gainesville, FL 32606 | (352) 377-7733 | Dana Golden Cowart – Administrator (AHCA); Thomas Hunter Newsom, MD – officer; Roderick Gonzalez – Administrator (NPI) |
+| 22 | B | Central Florida Endoscopy & Surgical Institute of Ocala | GI/endoscopy ASC | 3256 S Pine Ave, Ocala, FL 34471 | (352) 401-1919 | Vishnu P. Reddy, MD – Medical director, 100% owner; Candy Paquette – Administrator (AHCA) |
+| 23 | B | Surgery Center of Mid Florida (Mid-Florida Endoscopy & Surgery Center) | GI/endoscopy and multispecialty ASC | 1950 SW 18th Ct, Suite 102, Ocala, FL 34471 | (352) 789-6575 (alt. (352) 861-8555) | Thimmiah Kumar, MD – CEO, 30% owner; Migdalia Sanes – Administrator (AHCA) |
+| 24 | B | Paddock Park Surgery Center | Plastic/multispecialty ASC | 3320 SW 34th Cir, Ocala, FL 34474 | (352) 629-8154 | James Rogers, MD – Administrator, 50% owner; Navinderdeep S. Nijher, MD – 50% owner |
+| 25 | B | Ocala Surgical Center (Specialty Surgery of Ocala) | Multispecialty ASC (urology-led) | 3201 SW 34th St, Ocala, FL 34474 | (352) 237-1385 | Noemi Madera – Administrator (AHCA); Ira Klimberg, MD – President (NPI, Specialty Surgery of Ocala); Perinchery Narayan, MD – Medical director (NPI) |
+| 26 | B | Advanced Surgical Care of Ocala | Multispecialty ASC (new, 2024) | 1609 SW 17th St, Suite 300, Ocala, FL 34471 | (352) 342-9100 (alt. (352) 615-8035) | Emily Sleeper – Administrator (AHCA) |
+| 27 | B | Grace Surgery Center (Urology Care of Central Florida / Advanced Urology Institute) | Urology ASC | 2301 SE 3rd Ave, Bldg 200, Ocala, FL 34471 | (352) 351-0029 | Paul Jo, MD – President, 100% owner (AHCA) |
+| 28 | B | Advanced Surgery Center of Oxford | Urology/multispecialty ASC | 12117 County Road 103, Oxford, FL 34484 | (352) 626-8989 | Harvey Taub, MD – Administrator / Director (Advanced Urology Institute market president) |
+| 29 | B | Endosurg Outpatient Center | GI/endoscopy ASC | 13838 N US Hwy 441, Lady Lake (The Villages), FL 32159 | (352) 753-0526 (alt. (352) 753-1612) | Lily Tran, MD – Administrator, 65% owner |
+| 30 | B | Nwaubani Urogynecology & Women's Academy (NUWA) | Urogynecology ASC | 9580 N US Hwy 301, Wildwood, FL 34785 | (973) 204-4631 (AHCA); alt. (352) 633-0703 (NPI) | Uzoma Nwaubani, MD – Owner, 100% |
+| 31 | B | Lecanto Surgery Center (Citrus Urology Center) | Urology/multispecialty ASC | 3075 W Gulf to Lake Hwy, Lecanto, FL 34461 | (352) 527-0102 | Shannon Bryant – Administrator (AHCA); Layne Lowrey – Administrator (NPI) |
+| 32 | C | AmSurg centres – Gainesville/Ocala/Citrus (Endoscopy Center of Ocala; Orthopaedic Surgery Center, Gainesville; Orthopaedic Surgery Center of Ocala; Citrus Endoscopy & Surgery Center; Suncoast Endoscopy Center) | Chain ASCs (GI, orthopaedics) | Endoscopy Center of Ocala, 1160 SE 18th Pl, Ocala 34471; Orthopaedic Surgery Center, 4600 Newberry Rd, Gainesville 32607; Orthopaedic SC of Ocala, 1600 SE 17th St, Ocala 34471; Citrus Endoscopy & SC, 6412 W Gulf to Lake Hwy, Crystal River 34429; Suncoast Endoscopy, 3621 E Forest Dr, Inverness 34453 | (352) 732-8905; (352) 367-2310; (352) 512-9210; (352) 563-0223; (352) 637-2787; corporate (615) 240-3820 | Corporate supply chain (AmSurg, 1A Burton Hills Blvd, Nashville); site administrators Melissa Gilbert, Vickie Sullivan, Laura Smith, Samantha Ramos, Allison Greenman (AHCA) |
+| 33 | C | USPI centres – Ocala/The Villages (Marion Surgery Center; Lake Endoscopy Center; Villages Endoscopy Center) | Chain ASCs | Marion Surgery Center, 2207 SW 1st Ave, Ocala 34471; Lake Endoscopy Center, 17355 SE 109th Ter Rd, Summerfield 34491; Villages Endoscopy Center, 10900 SE 174th Pl, Summerfield 34491 | (352) 732-4020; (352) 245-0846; (352) 245-7427 | Corporate supply chain (USPI); administrators Nicole Miller, Stephen Yokum, Jennifer Taylor (AHCA) |
+| 34 | C | Surgery Partners centres – Laser and Outpatient Surgery Center (NovaMed, Gainesville); Advanced Surgery Center at Brownwood (The Villages) | Chain ASCs | Laser & Outpatient SC, 6925 NW 11th Pl, Gainesville 32605; Advanced SC at Brownwood, 2955 Brownwood Blvd, Suite 208, The Villages 32163 | (352) 331-1590; (352) 775-1734 | Corporate supply chain (Surgery Partners); administrators Kristin A. Herfurth, Alden Joseph Morange III (AHCA) |
+| 35 | C | Santa Fe Surgery Center (Center for Sight / US Eye) | Ophthalmic ASC – PE platform | 8564 County Road 466, Suite 101, Lady Lake (The Villages), FL 32162 | (352) 561-4950 | David W. Shoemaker – Administrator (AHCA); corporate procurement at Center for Sight Management LLC (University Park, FL) |
+| 36 | C | NSCOA The Villages (Prospira PainCare) | Pain-management ASC chain | 13945 N US Hwy 441, The Villages, FL 32159 | (352) 561-2900 | Windy Bowen-Horn – Administrator (AHCA); corporate Delray Beach (561) 241-9300 |
+| 37 | C | The Surgery Center of The Villages (EyeCare Partners) | Multispecialty ASC – corporate holding owner | 17560 SE 109th Ter Rd, Summerfield, FL 34491 (mailing 17560 US Hwy 441, Mount Dora) | (352) 735-2020 | Stephanie McKee – Administrator (AHCA); George Neal – President (NPI) |
+| 38 | C | USA Vein Clinics / USA Vascular Centers – Lady Lake (USA Clinics Group) | Vein/vascular chain clinic | 13940 N US Hwy 441, Suite 500/500A, Lady Lake, FL 32159 | (352) 218-8638 | Corporate procurement (USA Clinics Group); Yan Katsnelson – Owner (NPI) |
+| 39 | C | Metro Vein Centers – Lady Lake (MVC FL) – verify | Vein chain clinic | 8550 NE 138th Ln, Suite 2000D, Lady Lake, FL 32159 | (866) 607-2308 (NPI – verify) | Corporate procurement; Matt Kirk – Authorized official (NPI; a Matt Kirk is listed as Metro Vein Centers CRO) |
 
 ## Facility details
 
@@ -266,7 +269,49 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 
 ---
 
-### 16. Ocala Eye Surgery Center (Ocala + Wildwood)
+### 16. Premier Vein Centers (Ravi Sharma MD PA) – Homosassa
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 7767 S Suncoast Blvd, Homosassa, FL 34446 (Citrus County, main); The Villages office (address not confirmed); MapQuest also lists 17820 SE 109th Ave, Suite 109, Summerfield – verify
+- **Phone:** (352) 621-0777 (NPI + directories)
+- **Website:** None found
+- **Contact:** Dr. Ravi Sharma, MD – Owner (NPI authorized official), cardiovascular surgeon / vein specialist
+- **Email:** Not public – call office
+- **Specialties:** Vein ablation (EVLA, VenaSeal, Varithena), microphlebectomy, sclerotherapy
+- **Notes:** Medicare 2024: 409 office vein ablations (one doctor). Independent solo practice; HCA hospital privileges (Vitals). One MapQuest snapshot shows "Closed" (older "Premiere Vein Center" listing): confirm. Added in the Medicare gap pass 2026-12-14.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1457587438); ifoundmydoctor.com/practices/premier-vein-centers-homosassa/; vitals.com/doctors/ravi-sharma-zdnomh; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)
+
+---
+
+### 17. Lady Lake Family Medicine – vein practice (Family Health Enterprises Inc, Dr. John Burress)
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 607 Highway 466, Lady Lake, FL 32159 (Lake County, The Villages edge)
+- **Phone:** (352) 259-7994 (NPI + directories)
+- **Website:** None found
+- **Contact:** Dr. John D. Burress, DO – President (NPI authorized official), family medicine; board certified in venous & lymphatic medicine
+- **Email:** Not public – call office
+- **Specialties:** Vein ablation, phlebology
+- **Notes:** Medicare 2024: 150 office vein ablations (one doctor). Small but buys its own ablation supplies. Also runs the Burress Center for Cellular & Regenerative Medicine (Joint Regeneration of Florida LLC). Lake County isn't a planned area; listed here with the other Lady Lake / Villages sites (the Medicare seed maps Lake to Orlando). Added in the Medicare gap pass 2026-12-14.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1538192075); vitals.com/doctors/john-burress-q00vbm; doximity.com/pub/john-burress-do-3d3e0f5a; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv); data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)
+
+---
+
+### 18. ICMD PA (Dr. Fariborz Delbakhsh)
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 10770 SE 173rd St, Summerfield, FL 34491 (main, Marion County); also 4767 County Road 466A, Wildwood and 33006 Professional Dr, Suite 102, Leesburg (NPI)
+- **Phone:** (352) 455-2026 (NPI)
+- **Website:** None found
+- **Contact:** Dr. Fariborz Delbakhsh, MD – Owner/President (NPI authorized official), internist
+- **Email:** Not public – call office
+- **Specialties:** Vein ablation
+- **Notes:** Medicare 2024: 102 office vein ablations (one doctor; also bills through Delcare PA). Weak fit: small internal-medicine practice; no website or press found. Verify the vein service is current. Added in the Medicare gap pass 2026-12-14.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1962091520); npiregistry.cms.hhs.gov (NPI 1548299712 – Fariborz Delbakhsh); data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv); data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)
+
+---
+
+### 19. Ocala Eye Surgery Center (Ocala + Wildwood)
 
 - **Tier:** B – Independent ASC
 - **Address:** 3330 SW 33rd Rd, Ocala, FL 34474; second ASC 3102 County Road 507, Wildwood, FL 34785 (licensed 4/2024)
@@ -280,7 +325,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 
 ---
 
-### 17. Central Florida Eye Institute
+### 20. Central Florida Eye Institute
 
 - **Tier:** B – Independent ASC
 - **Address:** 3133 SW 32nd Ave, Ocala, FL 34474
@@ -294,7 +339,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 
 ---
 
-### 18. Eye Surgicenter (Newsom Eye – Gainesville)
+### 21. Eye Surgicenter (Newsom Eye – Gainesville)
 
 - **Tier:** B – Independent ASC
 - **Address:** 2521 NW 41st St, Gainesville, FL 32606
@@ -309,7 +354,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 
 ---
 
-### 19. Central Florida Endoscopy & Surgical Institute of Ocala
+### 22. Central Florida Endoscopy & Surgical Institute of Ocala
 
 - **Tier:** B – Independent ASC
 - **Address:** 3256 S Pine Ave, Ocala, FL 34471
@@ -323,7 +368,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 
 ---
 
-### 20. Surgery Center of Mid Florida (Mid-Florida Endoscopy & Surgery Center)
+### 23. Surgery Center of Mid Florida (Mid-Florida Endoscopy & Surgery Center)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1950 SW 18th Ct, Suite 102, Ocala, FL 34471
@@ -337,7 +382,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 
 ---
 
-### 21. Paddock Park Surgery Center
+### 24. Paddock Park Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 3320 SW 34th Cir, Ocala, FL 34474
@@ -351,7 +396,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 
 ---
 
-### 22. Ocala Surgical Center (Specialty Surgery of Ocala)
+### 25. Ocala Surgical Center (Specialty Surgery of Ocala)
 
 - **Tier:** B – Independent ASC
 - **Address:** 3201 SW 34th St, Ocala, FL 34474
@@ -365,7 +410,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 
 ---
 
-### 23. Advanced Surgical Care of Ocala
+### 26. Advanced Surgical Care of Ocala
 
 - **Tier:** B – Independent ASC
 - **Address:** 1609 SW 17th St, Suite 300, Ocala, FL 34471
@@ -380,7 +425,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 
 ---
 
-### 24. Grace Surgery Center (Urology Care of Central Florida / Advanced Urology Institute)
+### 27. Grace Surgery Center (Urology Care of Central Florida / Advanced Urology Institute)
 
 - **Tier:** B – Independent ASC
 - **Address:** 2301 SE 3rd Ave, Bldg 200, Ocala, FL 34471
@@ -395,7 +440,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 
 ---
 
-### 25. Advanced Surgery Center of Oxford
+### 28. Advanced Surgery Center of Oxford
 
 - **Tier:** B – Independent ASC
 - **Address:** 12117 County Road 103, Oxford, FL 34484
@@ -410,7 +455,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 
 ---
 
-### 26. Endosurg Outpatient Center
+### 29. Endosurg Outpatient Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 13838 N US Hwy 441, Lady Lake (The Villages), FL 32159
@@ -424,7 +469,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 
 ---
 
-### 27. Nwaubani Urogynecology & Women's Academy (NUWA)
+### 30. Nwaubani Urogynecology & Women's Academy (NUWA)
 
 - **Tier:** B – Independent ASC
 - **Address:** 9580 N US Hwy 301, Wildwood, FL 34785
@@ -438,7 +483,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 
 ---
 
-### 28. Lecanto Surgery Center (Citrus Urology Center)
+### 31. Lecanto Surgery Center (Citrus Urology Center)
 
 - **Tier:** B – Independent ASC
 - **Address:** 3075 W Gulf to Lake Hwy, Lecanto, FL 34461
@@ -452,7 +497,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 
 ---
 
-### 29. AmSurg centres – Gainesville/Ocala/Citrus (Endoscopy Center of Ocala; Orthopaedic Surgery Center, Gainesville; Orthopaedic Surgery Center of Ocala; Citrus Endoscopy & Surgery Center; Suncoast Endoscopy Center)
+### 32. AmSurg centres – Gainesville/Ocala/Citrus (Endoscopy Center of Ocala; Orthopaedic Surgery Center, Gainesville; Orthopaedic Surgery Center of Ocala; Citrus Endoscopy & Surgery Center; Suncoast Endoscopy Center)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Endoscopy Center of Ocala, 1160 SE 18th Pl, Ocala 34471; Orthopaedic Surgery Center, 4600 Newberry Rd, Gainesville 32607; Orthopaedic SC of Ocala, 1600 SE 17th St, Ocala 34471; Citrus Endoscopy & SC, 6412 W Gulf to Lake Hwy, Crystal River 34429; Suncoast Endoscopy, 3621 E Forest Dr, Inverness 34453
@@ -467,7 +512,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 
 ---
 
-### 30. USPI centres – Ocala/The Villages (Marion Surgery Center; Lake Endoscopy Center; Villages Endoscopy Center)
+### 33. USPI centres – Ocala/The Villages (Marion Surgery Center; Lake Endoscopy Center; Villages Endoscopy Center)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Marion Surgery Center, 2207 SW 1st Ave, Ocala 34471; Lake Endoscopy Center, 17355 SE 109th Ter Rd, Summerfield 34491; Villages Endoscopy Center, 10900 SE 174th Pl, Summerfield 34491
@@ -482,7 +527,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 
 ---
 
-### 31. Surgery Partners centres – Laser and Outpatient Surgery Center (NovaMed, Gainesville); Advanced Surgery Center at Brownwood (The Villages)
+### 34. Surgery Partners centres – Laser and Outpatient Surgery Center (NovaMed, Gainesville); Advanced Surgery Center at Brownwood (The Villages)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Laser & Outpatient SC, 6925 NW 11th Pl, Gainesville 32605; Advanced SC at Brownwood, 2955 Brownwood Blvd, Suite 208, The Villages 32163
@@ -497,7 +542,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 
 ---
 
-### 32. Santa Fe Surgery Center (Center for Sight / US Eye)
+### 35. Santa Fe Surgery Center (Center for Sight / US Eye)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 8564 County Road 466, Suite 101, Lady Lake (The Villages), FL 32162
@@ -512,7 +557,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 
 ---
 
-### 33. NSCOA The Villages (Prospira PainCare)
+### 36. NSCOA The Villages (Prospira PainCare)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 13945 N US Hwy 441, The Villages, FL 32159
@@ -527,7 +572,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 
 ---
 
-### 34. The Surgery Center of The Villages (EyeCare Partners)
+### 37. The Surgery Center of The Villages (EyeCare Partners)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 17560 SE 109th Ter Rd, Summerfield, FL 34491 (mailing 17560 US Hwy 441, Mount Dora)
@@ -542,7 +587,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 
 ---
 
-### 35. USA Vein Clinics / USA Vascular Centers – Lady Lake (USA Clinics Group)
+### 38. USA Vein Clinics / USA Vascular Centers – Lady Lake (USA Clinics Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 13940 N US Hwy 441, Suite 500/500A, Lady Lake, FL 32159
@@ -557,7 +602,7 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 
 ---
 
-### 36. Metro Vein Centers – Lady Lake (MVC FL) – verify
+### 39. Metro Vein Centers – Lady Lake (MVC FL) – verify
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 8550 NE 138th Ln, Suite 2000D, Lady Lake, FL 32159

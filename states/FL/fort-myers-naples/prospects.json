@@ -108,7 +108,7 @@
       "address": "1500 Royal Palm Square Blvd, Suite 105, Fort Myers, FL 33919 (NPI: 1510 Royal Palm Square Blvd, Suite 101); 3359 Woods Edge Cir, Suite 102, Bonita Springs, FL 34134",
       "phone": "(239) 694-8346 (alt. (239) 204-2630 in one directory)",
       "contact": "Dr. Joseph G. Magnant, MD, FACS, RPVI – Founder, vascular surgeon (NPI authorized official)",
-      "notes": "Highest-volume vein office found in the two counties: 2024 Medicare shows ~530 laser/RF ablations (36475), ~196 Varithena (36465) and ~60 more (36478), all in the office. Founded 2006; Bonita Springs office since 2014. The practice's own site says both offices hold IAC vein accreditation (2018). Two NPIs (Fort Myers 2008, Bonita 2013). Fort Myers page: weknowveins.com/locations/vein-specialists-fort-myers/.",
+      "notes": "Highest-volume vein office found in the two counties: 2024 Medicare shows ~530 laser/RF ablations (36475), ~196 Varithena (36465) and ~60 more (36478), all in the office. Founded 2006; Bonita Springs office since 2014. The practice's own site says both offices hold IAC vein accreditation (2018). Two NPIs (Fort Myers 2008, Bonita 2013). Fort Myers page: weknowveins.com/locations/vein-specialists-fort-myers/. Medicare 2024 (gap pass 2026-12-14): 731 office vein ablations at 1510 Royal Palm Square Blvd (Dr. Magnant) plus 34 dialysis-access (Dr. Thad Kammerlocher); the Medicare seed missed this row because of the 1500/1510 address difference.",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1124205349)",
         "npiregistry.cms.hhs.gov (NPI 1285062935)",
@@ -116,7 +116,8 @@
         "data.cms.gov (2024 Medicare Physician & Other Practitioners by Provider and Service, NPI 1588682728: 36475/36478/36465/37252 in office)",
         "bonitasprings.jimdoweb.com (practice site, team page)",
         "veindirectory.org/doctor/vein-specialists-8570",
-        "fortmyers.org (IAC accreditation news, 2018)"
+        "fortmyers.org (IAC accreditation news, 2018)",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)"
       ],
       "status": "Not contacted",
       "chain": "",

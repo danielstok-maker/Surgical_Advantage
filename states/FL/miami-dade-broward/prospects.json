@@ -14,7 +14,7 @@
       "website": "palmvascular.com",
       "contact": "Practice administrator (not public). Physicians named in public sources: Dr. Robert E. Beasley, MD (IR, Medical Director of Research); Dr. Warren Swee, MD, MPH and Dr. Timothy Yates (Broward); Dr. Hilario Martinez and Dr. Peter N. Swischuk listed under Palm Vascular Centers of Broward LLC",
       "email": "Not public – use palmvascular.com contact form / call office",
-      "notes": "Verified 2026-12-11: NPI entities Palm Vascular Center of Coral Gables (AO Eric Rogers), of South Miami (AO Vinod Chainani, Ste 704B) and of Broward (3109 Stirling Rd). Palm Beach County sites: 2580 Metrocentre Blvd, WPB and 4800 Linton Blvd E-301, Delray. Began as a single PAD facility in Miami Beach in 2010; now several OBLs in Miami-Dade and Broward plus Palm Beach County sites (Delray etc. – those belong to the future Palm Beach area; don't pitch twice). Independent physician group, not a national chain – one agreement could cover all sites. Separate LLCs per site (Palm Vascular Center of Coral Gables, of South Miami, of Broward). Phones conflict – verify.",
+      "notes": "Verified 2026-12-11: NPI entities Palm Vascular Center of Coral Gables (AO Eric Rogers), of South Miami (AO Vinod Chainani, Ste 704B) and of Broward (3109 Stirling Rd). Palm Beach County sites: 2580 Metrocentre Blvd, WPB and 4800 Linton Blvd E-301, Delray. Began as a single PAD facility in Miami Beach in 2010; now several OBLs in Miami-Dade and Broward plus Palm Beach County sites (Delray etc. – those belong to the future Palm Beach area; don't pitch twice). Independent physician group, not a national chain – one agreement could cover all sites. Separate LLCs per site (Palm Vascular Center of Coral Gables, of South Miami, of Broward). Phones conflict – verify. Medicare 2024 (gap pass 2026-12-14): the Palm Beach site 2580 Metrocentre Blvd, WPB is billed by Warren Swee MD PA dba CLI Vascular Specialists (329 office services: 176 PAD, 153 vein; Drs. Warren Swee and Julio Sanguily, who also bill through Palm Access LLC). WebMD lists it as Palm Vascular Centers – West Palm Beach. Confirm Dr. Swee's CLI Vascular Specialists is still part of Palm Vascular, not a separate practice.",
       "chain": "Palm Vascular Centers",
       "sources": [
         "doctor.webmd.com/practice/palm-vascular-centers-f7a3c1f2-fc2b-e511-a966-001f29e3eb44",
@@ -27,7 +27,8 @@
         "superpages.com/miami-beach-fl/bpp/miami-beach-vein-institute-478408648",
         "npiregistry.cms.hhs.gov (NPI 1164181533)",
         "npiregistry.cms.hhs.gov (NPI 1093499766)",
-        "npiregistry.cms.hhs.gov (NPI 1588098669)"
+        "npiregistry.cms.hhs.gov (NPI 1588098669)",
+        "npiregistry.cms.hhs.gov (NPI 1598172405 – Warren Swee MD PA dba CLI Vascular Specialists)"
       ],
       "status": "Not contacted"
     },
@@ -571,6 +572,130 @@
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5379"
       ],
       "status": "Not contacted"
+    },
+    {
+      "tier": "A",
+      "facility": "Miami Vascular Center (Sunlite Medical Associates – Dr. Pablo Guala)",
+      "type": "Peripheral vascular / limb-salvage office (OBL)",
+      "specialties": "PAD angioplasty/atherectomy, limb salvage, venous disease",
+      "address": "4811 W 4th Ave, Hialeah, FL 33012",
+      "phone": "(305) 822-0068 (NPI, Sunlite + Dr. Guala); alt. (305) 836-9725 (Efrain Camara entities at the same address)",
+      "website": "None found",
+      "contact": "Dr. Pablo M. Guala, MD – President, interventional/peripheral vascular cardiologist (NPI authorized official, Sunlite Medical Associates Inc)",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: 802 office services, all PAD (one doctor) – the largest unlisted office PAD site in FL. Medicare/NPPES name at the address is \"Efrain Camara Medical Center Inc.\" (family medicine, Dr. Efrain Camara); Dr. Guala bills through Sunlite Medical Associates Inc. Directories (WebMD, Vitals) call the practice Miami Vascular Center and also list Drs. Clara Baccini and Darwin Esquivel. Limb-salvage focus. Sunlite NPI last updated 2016 and one MapQuest snapshot shows \"Closed\": confirm open and confirm Sunlite (not the Camara entity) runs the lab. Independent; no chain found. Added in the Medicare gap pass 2026-12-14.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1013014083 – Sunlite Medical Associates Inc)",
+        "npiregistry.cms.hhs.gov (NPI 1407953482 – Pablo Guala)",
+        "npiregistry.cms.hhs.gov (NPI 1407281389 – Efrain Camara Medical Center Inc)",
+        "doctor.webmd.com/practice/miami-vascular-center-b8d530c8-4703-e211-a42b-001f29e3eb44",
+        "vitals.com/doctors/pablo-guala-cmfbeu",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Wound Care and Limb Salvage Group of Miami, PA (Dr. Manuel Gonzalez)",
+      "type": "Peripheral vascular / limb-salvage office (OBL)",
+      "specialties": "PAD angioplasty/atherectomy, limb salvage, wound care, vein ablation",
+      "address": "815 NW 57th Ave, Suite 130, Miami, FL 33126",
+      "phone": "(305) 266-2286 (directories; fax 305-266-7786 per NPI)",
+      "website": "None found",
+      "contact": "Dr. Manuel A. Gonzalez, MD – Owner (NPI authorized official), peripheral vascular / interventional cardiology",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: 411 office services (360 PAD, 51 vein ablation), one doctor. Dr. Gonzalez also bills through Stronghealth Network PLLC (same suite) and Nova Medical Services – Surgical Division LLC (8260 W Flagler St, Suite 1A): one owner, pitch once. A second entity, Wound Care & Limb Salvage Multidisciplinary Group of Miami PA (NPI 1538631163), exists. Same building as 4 Chambers Cardiology (Suite 100, listed separately). Directory phones conflict (941/561 numbers on some profiles): verify. Added in the Medicare gap pass 2026-12-14.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1285107664)",
+        "npiscan.com/npi/1538631163",
+        "medifind.com/doctors/manuel-a-gonzalez/8014515",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)",
+        "data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Elite Cardiovascular Surgeons of South Florida (Dr. Ruben Ungaro)",
+      "type": "Cardiovascular surgery office – vein (office-based)",
+      "specialties": "Vein ablation, venous disease; cardiothoracic surgery (hospital)",
+      "address": "1880 E Commercial Blvd, Suite 6, Fort Lauderdale, FL 33308",
+      "phone": "(954) 771-8495",
+      "website": "None found",
+      "contact": "Dr. Ruben A. Ungaro, MD – Owner (NPI authorized official), cardiothoracic/vascular surgeon",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: 178 office vein ablations (one doctor). NPPES also shows Vascular Specialists of Broward at the same address; National Kidney Partners has an office in Suite 4 (listed under Tampa Bay). Dr. Ungaro has privileges at HCA Westside, Holy Cross and Broward Health: confirm the office practice is his own, not hospital-employed. Small solo practice. Added in the Medicare gap pass 2026-12-14.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1003026915)",
+        "medifind.com/doctors/ruben-ungaro/8416054",
+        "browardhealth.org/doctor/profile/Ruben-Ungaro/268887",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Vein & Vascular Center of South Florida (Dr. David Feldbaum)",
+      "type": "Vascular surgery office – vein/endovascular (office-based)",
+      "specialties": "Vein ablation, endovascular care, non-invasive vascular lab",
+      "address": "2205 N University Dr, Pembroke Pines, FL 33024 (main); also 4700 Sheridan St, Suite D, Hollywood (directory – verify)",
+      "phone": "(954) 964-6684",
+      "website": "None found",
+      "contact": "Dr. David M. Feldbaum, MD, FACS – Owner/President (NPI authorized official); Dr. Rodrigo Fonseca, MD – vascular surgeon",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: 169 office vein ablations (two vascular surgeons). Two NPIs (David M Feldbaum MD PA dba Vein & Vascular Center of South Florida; Vein & Vascular Center of South Florida LLC). Dr. Fonseca also has a Memorial Healthcare System profile (mhs.net): check he is not Memorial-employed. One directory gives 2261 N University Dr, Suite 202: verify suite. Added in the Medicare gap pass 2026-12-14.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1851389480)",
+        "npiregistry.cms.hhs.gov (NPI 1801134770)",
+        "doximity.com/pub/david-feldbaum-md",
+        "mhs.net/providers/f/fonseca-rodrigo-b",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Vascardio Heart & Vascular Institute + Vascardio Ambulatory Surgical Center (Dr. Francisco Dieguez Jr.)",
+      "type": "Interventional cardiology office lab + new ASC",
+      "specialties": "PAD angioplasty/atherectomy, varicose veins, cardiology",
+      "address": "145 E 49th St (ASC Suite B), Hialeah, FL 33013",
+      "phone": "(305) 575-1776 (NPI, both entities)",
+      "website": "None found",
+      "contact": "Dr. Francisco J. Dieguez Jr., MD – Founder/Director (NPI authorized official); Jorge Garcia – Credentialing Director (ASC NPI)",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: 148 office PAD services (one doctor; billed through Francisco Dieguez Jr MD PA). Institute opened 2018; Vascardio Ambulatory Surgical Center NPI created 5/2024 (ASC taxonomy): check its AHCA licence and owners before outreach. Physician-owned as far as found. Older Dieguez addresses at 1435/1475 W 49th Pl. Added in the Medicare gap pass 2026-12-14.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1619424637 – Vascardio Heart & Vascular Institute)",
+        "npiregistry.cms.hhs.gov (NPI 1952150419 – Vascardio Ambulatory Surgical Center)",
+        "wowlarevista.com/?p=21379 (2018 opening)",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "4 Chambers Cardiology (MV528 Corp – Dr. Marcos Valerio)",
+      "type": "Interventional cardiology office (peripheral)",
+      "specialties": "PAD angioplasty/atherectomy, vein ablation, cardiology",
+      "address": "4100 SW 57th Ave, Miami, FL 33155 (NPI); Medifind also lists 815 NW 57th Ave, Suite 100, Miami",
+      "phone": "(305) 856-1064 (NPI)",
+      "website": "None found",
+      "contact": "Dr. Marcos G. Valerio, MD – President, interventional cardiologist (NPI authorized official)",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: 112 office services (96 PAD, 16 vein), one doctor. Vitals says three office locations. Small independent practice. Added in the Medicare gap pass 2026-12-14.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1811522618)",
+        "vitals.com/doctors/1txg86/marcos-valerio",
+        "doximity.com/pub/marcos-valerio-md",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)"
+      ]
     }
   ]
 }

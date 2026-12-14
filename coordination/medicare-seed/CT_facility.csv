@@ -1,0 +1,10 @@
+area,county,npi,doctor,specialty,practice_address,city,zip,facility_services,svc_pad,svc_lith_ath_c,svc_vein,svc_dialysis,svc_embo,also_bills_office,medicare_billing_groups,data_year
+new-haven,New Haven,1568452969,John Aruny,Interventional Radiology,20 York St,New Haven,06510,83,0,0,0,83,0,,Musc Community Physicians; The Regional Medical Center Of Orangeburg And Calhoun Counties; University Medical Associates Of The Medical University Of South Carol,2024
+new-haven,New Haven,1104191444,Sameer Ahmed,Interventional Radiology,20 York St,New Haven,06510,77,77,0,0,0,0,,"David P Ellent Pllc; Friedell Clinic, S. C.; Insight Chicago Inc; Jawad A Shah Md Pc; Pain & Vascular Institute Pllc",2024
+fairfield,Fairfield,1801090964,Javairiah Fatima,Vascular Surgery,41 Germantown Rd Ste 101,Danbury,06810,43,27,0,0,0,16,,"Nuvance Health Medical Practice Ct Inc; Washington Cardiovascular Institute, Llc",2024
+new-haven,New Haven,1205800273,Carlos Mena-Hurtado,Interventional Cardiology,333 Cedar St,New Haven,06510,41,41,0,0,0,0,,"Northeast Medical Group Inc; Northeast Medical Group, Pllc; Yale University",2024
+new-haven,New Haven,1659462323,David Madoff,Interventional Radiology,20 York Street,New Haven,06520,27,0,0,0,0,27,,Yale University,2024
+hartford,Hartford,1851686158,Adeel Shahid,Diagnostic Radiology,263 Farmington Ave,Farmington,06032,19,0,0,0,0,19,,"David P Ellent Pllc; Houston Radiology Associated; Sinai Hospital Of Baltimore, Inc",2024
+new-haven,New Haven,1669600698,Cassius Iyad Ochoa Chaar,Vascular Surgery,330 Cedar St,New Haven,06510,16,16,0,0,0,0,,Northeast Medical Group Inc; Yale University,2024
+new-haven,New Haven,1396130126,Fabian Laage Gaupp,Interventional Radiology,20 York St,New Haven,06510,12,0,0,0,0,12,,Yale University,2024
+hartford,Hartford,1891794087,Anne Lally,General Surgery,85 Seymour St,Hartford,06106,11,0,0,0,11,0,yes,"Hartford Healthcare Medical Group Inc; Starling Physicians, Pllc",2024

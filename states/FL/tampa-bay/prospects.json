@@ -34,7 +34,7 @@
       "website": "vein911.com",
       "contact": "Dr. Clinton (Chris) Pittman, MD, FACR – Owner/Founder, Interventional Radiologist",
       "email": "Not public – use website contact form / call office",
-      "notes": "Independent, physician-owned multi-site vein group. Vein-heavy (ablation catheters, sclerosants, wires/sheaths) rather than PAD. Site list differs between directories – verify current offices. NPI record last updated 2016. Vein911 is an independent multi-site practice.",
+      "notes": "Independent, physician-owned multi-site vein group. Vein-heavy (ablation catheters, sclerosants, wires/sheaths) rather than PAD. Site list differs between directories – verify current offices. NPI record last updated 2016. Vein911 is an independent multi-site practice. Gap pass 2026-12-14: a Clearwater site at 3131 N McMullen Booth Rd (Florida Orthopaedic Institute building) bills through Chris Pittman MD PA: 144 office vein ablations in 2024 (Brian Pink, DO). Confirm it is a current Vein911 office.",
       "chain": "Vein911",
       "status": "Not contacted",
       "sources": [
@@ -42,7 +42,8 @@
         "npiregistry.cms.hhs.gov (NPI 1316938699) – Dr. Clinton Pittman (individual)",
         "lakerlutznews.com/the-specialists-at-vein911-are-experts-in-vein-problems",
         "mapquest.com listings (Tampa, Wesley Chapel, Palm Harbor-closed)",
-        "Vein911 Largo opening press release (Aug 25, 2024, via search snippet)"
+        "Vein911 Largo opening press release (Aug 25, 2024, via search snippet)",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)"
       ]
     },
     {
@@ -480,7 +481,7 @@
       "website": "unitedveincenters.com",
       "contact": "Corporate procurement. NPI officials: Kevin McGovern – CFO; Ali Wazni – Chief Administration/Medical Officer",
       "email": "Not public – use website contact form / call office",
-      "notes": "New chain, not yet in chains.md. Owned by Amulet Capital Partners since Nov 2022. About 8–9 Tampa Bay clinics and 17 in Florida, plus AZ, CO, GA, IL, NJ, NY, TX (UVC Medical entities). Worth one corporate pitch.",
+      "notes": "New chain, not yet in chains.md. Owned by Amulet Capital Partners since Nov 2022. About 8–9 Tampa Bay clinics and 17 in Florida, plus AZ, CO, GA, IL, NJ, NY, TX (UVC Medical entities). Worth one corporate pitch. Gap pass 2026-12-14: Medicare 2024 shows UVVC (billing entity Wazni, PLLC) volume at Sun City Center 16553 S US Hwy 301 (328 vein, Dr. James Kemmerling), New Port Richey 4619 Little Rd (258 vein, Dr. Robert Worthington-Kirsch) and a Clearwater site 2963 Gulf to Bay Blvd, Suite 270 (111 vein, Dr. Stephanie Allen Lilly; NPI phone is the UVVC central line). Wazni PLLC group total in FL: 2,150 vein ablations (16 doctors).",
       "chain": "United Vein & Vascular Centers",
       "status": "Not contacted",
       "sources": [
@@ -488,7 +489,8 @@
         "npiregistry.cms.hhs.gov (UVC Medical entities in AZ/CO/GA/IL/NJ/NY/TX, phone 800-991-6117)",
         "businesswire.com/news/home/20221129005462/en/Amulet-Capital-Partners-Acquires-United-Vein-Vascular-Centers",
         "tbbwmag.com/?p=92742",
-        "webull.com/news/15814961464029184 (Brandon opening)"
+        "webull.com/news/15814961464029184 (Brandon opening)",
+        "data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)"
       ]
     },
     {
@@ -672,6 +674,157 @@
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5470 (AHCA ASC lic 1162, LICENSED, AAAHC Health Care)",
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=388965 (AHCA ASC lic 1491, LICENSED, AAAHC Health Care)",
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=147342 (AHCA ASC lic 1171, LICENSED, AAAHC Health Care)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Vascular Action, LLC (dialysis access centers – Tampa and The Villages)",
+      "type": "Dialysis-access center (nephrology, office-based)",
+      "specialties": "Dialysis access: fistulagram, angioplasty, stents, declot; vein mapping",
+      "address": "2810 W Saint Isabel St, Suite 102, Tampa, FL 33607 (main); second site 2955 Brownwood Blvd, Suite 208, The Villages, FL 32163 (Dr. Rogers' registered address – verify it is a Vascular Action site)",
+      "phone": "(813) 872-8480 (NPI + Vitals)",
+      "website": "None found",
+      "contact": "Kevin Pizzuti – CEO (NPI authorized official); Dr. Baudouin Leclercq, MD (nephrology); Dr. Timothy Rogers, MD (nephrology); Dr. Florin Gadalean, MD – owner of Vascular Access Care, LLC (same suite)",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: 624 office dialysis-access services at Tampa (Dr. Leclercq) and 1,034 at The Villages (Dr. Rogers, who also bills through Ocala Kidney Group, Melvin M. Seek MD PA and Tampa Bay Nephrology Associates) – about 1,650 combined, the biggest unlisted dialysis-access operator in FL. The Villages suite shares a building with Surgery Partners' Advanced Surgery Center at Brownwood (Gainesville/Ocala list); the seed file matched it to that row by address, but it is a separate suite and practice. Ownership check 2026-12-14: no Azura/Fresenius, DaVita (Lifeline) or Panoramic tie found, so it stays tier A as a nephrologist-run access center with its own suites. Evidence: NPI registered as a nephrology single-specialty group (2013), CEO Kevin W. Pizzuti, mailing address 230 NE 25th Ave Ste 300, Ocala (352-789-1816), not a corporate HQ. Its doctors are Ocala-area private nephrologists (Dr. Rogers also bills through Ocala Kidney Group). The Medicare volume is billed in the office setting at its own suites, so it buys its own supplies. Azura's Tampa center is a different site (12666 Telecom Dr, Temple Terrace; formerly Vascular Interventions of Tampa). Dr. Florin Gadalean (owner of Vascular Access Care LLC in the same Tampa suite) has his NPI mailing address at Nephrology Associates of Central Florida (Orlando list), so the two may be linked; ask on the first call. Owners of record still not confirmed: Sunbiz could not be reached from here, so check the Florida Division of Corporations filing before contract. Added in the Medicare gap pass 2026-12-14.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1871921163 – Vascular Action LLC)",
+        "npiregistry.cms.hhs.gov (NPI 1598190308 – Vascular Access Care LLC)",
+        "vitals.com/doctors/baudouin-leclercq-0q6ysu",
+        "doctor.webmd.com/practice/vascular-action-llc-57f3b5ab-2e91-41c4-b365-4d8cee587642",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)",
+        "data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)",
+        "npiregistry.cms.hhs.gov (NPI 1073511952 – Timothy Rogers; 1922007764 – Baudouin Leclercq; 1447243514 – Florin Gadalean)",
+        "npino.org/npi/fresenius-vascular-care-of-tampa-llc-1235526971.html (Azura Tampa, Temple Terrace)",
+        "biospace.com/vascular-interventions-of-tampa-acquires-new-name-and-logo"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "National Kidney Partners, LLP (statewide nephrology group; Clearwater Renal Hypertension Center office)",
+      "type": "Nephrology group with vascular access center (office-based)",
+      "specialties": "Dialysis access (fistulagram, angioplasty), some vein ablation; general nephrology",
+      "address": "HQ 14134 Nephron Ln, Hudson, FL 34667; Clearwater office (Renal Hypertension Center) 1055 S Fort Harrison Ave, Clearwater, FL 33756; other offices Tampa (6323 Memorial Hwy, Ste 121), Riverview (6901 Simmons Loop), Orange Park (2140 Kingsley Ave, Ste 10), Fort Lauderdale (1880 E Commercial Blvd, Ste 4)",
+      "phone": "HQ (727) 863-5418 (NPI); Clearwater (727) 442-6245; Tampa/Riverview (813) 600-3401",
+      "website": "None found",
+      "contact": "Shawn Barnett – Credentialing & Compliance Manager (NPI authorized official); Todd Hoopingarner – Chief Strategy Officer (2022 press release); Dr. Tushar Sharma, MD – nephrologist (Clearwater)",
+      "email": "Not public – call office",
+      "notes": "Physician-owned merger (Feb 2022) of six FL nephrology practices, 50+ providers; DBAs on the NPI include Renal Hypertension Center, Jacksonville Kidney Center, Kidney Care of the Treasure Coast, Kidney Group of South Florida, South Florida Hypertension & Kidney Care, Kidney Institute of Florida. Job ads list a Vascular Access Center (site not stated). Medicare 2024: 405 office dialysis-access services by Dr. Sharma at Clearwater; group total 443 dialysis + 25 vein allocated (493 unsplit). One statewide agreement could cover Tampa Bay, Jacksonville, Broward and Treasure Coast offices – listed once here (HQ Hudson). Confirm no Panoramic/ARA/Azura stake. Added in the Medicare gap pass 2026-12-14. Referral-source check 2026-12-14: stays tier A. Its access work is billed in the office setting at its own Clearwater office (an in-house access center), not at an Azura or hospital center.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1780684795)",
+        "pr.com/press-release/854141",
+        "careers.asn-online.org/job/private-practice-nephrology-in-florida/81286968",
+        "medifind.com/doctors/tushar-sharma/12023912",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)",
+        "data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Heart & Vascular PLC (Polk Cardiovascular Services) / HeartnVascular – Dr. Oji Joseph, Lake Wales",
+      "type": "Cardiology office with peripheral lab (Polk County)",
+      "specialties": "PAD angioplasty/atherectomy/stents, cardiology",
+      "address": "1136 Bryn Mawr Ave, Lake Wales, FL 33853 (Polk County, outside the three core counties)",
+      "phone": "(863) 676-6296 (NPI + directories); HeartnVascular NPI (407) 929-7656 (Orlando practice location 8314 Tivoli Dr)",
+      "website": "None found",
+      "contact": "Dr. Oji Joseph, MD – President (NPI authorized official, both entities), cardiologist",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: 343 office PAD services (Dr. Joseph). Heart & Vascular PLC is also a billing group for ~10 cardiologists who share several groups – Dr. Aalok Patel (Orlando Heart & Vascular, Orlando list), Dr. Asad Qamar (Gainesville/Ocala list), Space Coast Cardiology Consultants, Marion Heart Associates, Ankem Ravindra MD PA (Lake City), Shreeven LLC (Venice): looks like a shared peripheral-lab network; ask who owns the lab. AdventHealth's directory lists Dr. Joseph at this address under \"Heart and Vascular Care\" (Lake Wales affiliation): confirm he is not AdventHealth-employed. Polk is not one of our planned areas; listed here (the Medicare seed maps Polk to Tampa Bay). Added in the Medicare gap pass 2026-12-14.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1669554283 – Heart & Vascular PLC)",
+        "npiregistry.cms.hhs.gov (NPI 1952002693 – HeartnVascular)",
+        "adventhealth.com/doctors/oji-joseph-md-1720080096",
+        "doctor.webmd.com/practice/heart-and-vascular-1704cac5-4703-e211-a42b-001f29e3eb44",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)",
+        "data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Vascular Intervention Partners, LLC (Dr. Manu Sehgal) – Winter Haven",
+      "type": "Interventional radiology dialysis-access office (Polk County)",
+      "specialties": "Dialysis access: fistula/graft angioplasty, declot, central venous stenosis",
+      "address": "1015 6th St NW, Winter Haven, FL 33881 (NPI; Polk County). Dr. Sehgal's Medicare registration is 155 S Court Ave, Orlando.",
+      "phone": "(863) 299-3081 (directory); NPI (407) 496-7611",
+      "website": "None found",
+      "contact": "Dr. Manu M. Sehgal, MD – interventional radiologist (owner, not confirmed); Sabrina Stephens – credentialing manager (NPI authorized official)",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: 343 office dialysis-access services (one IR). Single-doctor group; NPI last updated 2015 – confirm open and who owns it. Polk County (Medicare seed maps it to Tampa Bay). Added in the Medicare gap pass 2026-12-14.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1992117188)",
+        "medifind.com/doctors/manu-sehgal/8846143",
+        "everydayhealth.care/providers/643846/dr-manu-m-sehgal-md",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)",
+        "data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Advanced Heart & Vascular Associates (Nader H. Chadda MD LLC)",
+      "type": "Cardiology office with peripheral lab",
+      "specialties": "PAD angioplasty/atherectomy, venous disease, cardiology",
+      "address": "14100 Fivay Rd, Suite 330, Hudson, FL 34667 (main); Brooksville office (directory)",
+      "phone": "(727) 859-7670 (NPI + directories)",
+      "website": "None found",
+      "contact": "Dr. Nader H. Chadda, MD – Owner (NPI authorized official), cardiologist",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: 203 office PAD services (one doctor), also billed through SMS DO PA. Has a BayCare physician-finder profile (likely privileges): confirm independent. One MapQuest snapshot shows \"Closed\"; other directories current. Added in the Medicare gap pass 2026-12-14.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1578806774)",
+        "baycare.org/doctors/nader-chadda-1225215064",
+        "tebra.com/care/provider/nader-chadda-md-1225215064",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)",
+        "data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Vein, Heart and Vascular Institute (Hesham Fakhri, MD PLLC)",
+      "type": "Interventional cardiology / vein office",
+      "specialties": "Vein ablation, peripheral and cardiac intervention",
+      "address": "508 S Habana Ave, Suite 160, Tampa, FL 33609 (Medicare address); NPI org address 2605 W Swann Ave, Suite 100, Tampa 33609; Sun City Center (1901 Haverford Ave, Ste 111) and Wesley Chapel offices (directories)",
+      "phone": "(813) 708-8346 (NPI + directories)",
+      "website": "None found",
+      "contact": "Dr. Hesham Fakhri, MD – President (NPI authorized official), interventional cardiologist",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: 121 office vein ablations (one doctor). Medicare/NPPES name at 508 S Habana is Pediatrix Medical Group (a co-tenant), not his practice. Dr. Fakhri also bills through West Florida Cardiovascular Co-management Associates and KND Development 59 LLC (likely hospital co-management): confirm the office is his own. Not the same as The Vein & Vascular Institute of Tampa Bay (listed). Added in the Medicare gap pass 2026-12-14.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1174047674)",
+        "tampamagazines.com/directory-top_doctors/listing/hesham-fakhri-m-d/",
+        "providers.sharecare.com/find-a-doctor/group-profile/fl-florida/tampa/vein-heart-and-vascular-institute-u3ychgl",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "St. Luke Heart Institute (Dr. Thomas Mathews) – Brooksville",
+      "type": "Interventional cardiology office (Hernando County)",
+      "specialties": "PAD angioplasty/atherectomy, vein ablation, cardiology",
+      "address": "14533 Cortez Blvd, Brooksville, FL 34613 (Hernando County, outside the three core counties)",
+      "phone": "(352) 597-2008 (NPI + directories)",
+      "website": "None found",
+      "contact": "Dr. Thomas Mathews, MD – President (NPI authorized official), interventional cardiologist; Dr. Adithya Mathews, MD",
+      "email": "Not public – call office",
+      "notes": "Medicare 2024: 134 office services (113 PAD, 21 vein), one doctor; also bills through ATM Health LLC. Hospital privileges at HCA Oak Hill and TGH Brooksville/Spring Hill (HCA directory profile): confirm independent. Not related to St. Luke's Cataract & Laser (eye group). Hernando is not one of our planned areas; added to Tampa Bay as the nearest. Added in the Medicare gap pass 2026-12-14.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1528196847)",
+        "hcafloridahealthcare.com/physicians/profile/Dr-Thomas-Mathews-MD",
+        "medifind.com/doctors/thomas-mathews/10525194",
+        "data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)"
       ]
     }
   ]

@@ -1,4 +1,4 @@
-# Space Coast, FL GPO outreach: 33 prospects
+# Space Coast, FL GPO outreach: 34 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -47,6 +47,7 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 | 31 | C | Merritt Island Outpatient Surgery Center (Physician Partners of America) | ASC, pain/spine (2 ORs) | 450 E Merritt Island Cswy, Suite 400, Merritt Island, FL 32952 | (321) 735-6221 (AHCA); PPOA Tampa (813) 549-2134 | Stephanie Smith – Administrator (AHCA); Physician Partners of America corporate |
 | 32 | C | Upperline Healthcare – Melbourne | Podiatry / limb-salvage chain site | 1601 S Apollo Blvd, Melbourne, FL 32901 | (321) 952-1234 (NPI) | Michael King – President (NPI authorized official); corporate |
 | 33 | C | United Vein & Vascular Centers – Vero Beach | Vein / vascular chain site – Indian River edge | 3755 7th Ter, Suite 202, Vero Beach, FL 32960 (practice location on Wazni, PLLC NPI) | (800) 991-6117 (UVVC central line) | Kevin McGovern – CFO (NPI authorized official); corporate procurement, HQ Tampa |
+| 34 | C | AQUA Vein Center at Water's Edge Dermatology – Sebastian | Dermatology chain vein centre | 7765 144th St, Suite 1, Sebastian, FL 32958 (Indian River edge) | (772) 388-3551 (NPI, Dr. Koziarski) | Dr. John Koziarski, MD – vein surgeon (also listed at Water's Edge sites in Avon Park, Merritt Island, Vero Beach, Fort Pierce and Palm Bay); corporate procurement (not public) |
 
 ## Facility details
 
@@ -74,8 +75,8 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 - **Email:** Not public – call the office
 - **Specialties:** Coronary and peripheral cath (ASC); office diagnostic heart caths; PCI, pacemakers, TAVR at hospital
 - **Chain:** Heart Beat Health / CCA OpCo
-- **Notes:** AHCA: Cardio-Solz LLC 90%, CCA OpCo Holdco Melbourne LLC 10%; managed by CCA Management LLC (officers from Heart Beat Health Parent LLC). Physician-majority, so kept tier A with the partner in chain. Dr. Dinesh Patel billed office diagnostic caths (93458/93460, place of service O) in 2024. Medical Associates of Brevard is a large multi-specialty group with 10+ Brevard offices. Its ownership was not checked: verify. Its IR physician Dr. Akash Patel is listed separately (SCVIR row). CCA OpCo holds 10% and manages. ASC website per AHCA profile; cardiology group site is mabmd.com (Eau Gallie office page: https://www.mabmd.com/locations/melbourne.html).
-- **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=510003; npiregistry.cms.hhs.gov (NPI 1407680804); npiregistry.cms.hhs.gov (NPI 1861400103); npiregistry.cms.hhs.gov (NPI 1316160161); npiregistry.cms.hhs.gov (NPI 1306842984); npiregistry.cms.hhs.gov (NPI 1720109598); data.cms.gov 2024 Medicare Physician & Other Practitioners by Provider and Service (NPI 1316160161); mabmd.com/type/cardiology/; reviews.rater8.com (Medical Associates of Brevard cardiology)
+- **Notes:** AHCA: Cardio-Solz LLC 90%, CCA OpCo Holdco Melbourne LLC 10%; managed by CCA Management LLC (officers from Heart Beat Health Parent LLC). Physician-majority, so kept tier A with the partner in chain. Dr. Dinesh Patel billed office diagnostic caths (93458/93460, place of service O) in 2024. Medical Associates of Brevard is a large multi-specialty group with 10+ Brevard offices. Its ownership was not checked: verify. Its IR physician Dr. Akash Patel is listed separately (SCVIR row). CCA OpCo holds 10% and manages. ASC website per AHCA profile; cardiology group site is mabmd.com (Eau Gallie office page: https://www.mabmd.com/locations/melbourne.html). Gap pass 2026-12-14: Space Coast Vascular Inc (Dr. Peter Dovgan, vascular surgeon, 655 S Apollo Blvd, Melbourne; (321) 751-2707; NPI 1598938250) joined Medical Associates of Brevard in 2009 and bills through it: Medicare 2024 102 office services (42 PAD, 60 vein). Pitch with the MAB group, not separately.
+- **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=510003; npiregistry.cms.hhs.gov (NPI 1407680804); npiregistry.cms.hhs.gov (NPI 1861400103); npiregistry.cms.hhs.gov (NPI 1316160161); npiregistry.cms.hhs.gov (NPI 1306842984); npiregistry.cms.hhs.gov (NPI 1720109598); data.cms.gov 2024 Medicare Physician & Other Practitioners by Provider and Service (NPI 1316160161); mabmd.com/type/cardiology/; reviews.rater8.com (Medical Associates of Brevard cardiology); spacecoastliving.com/peter-s-dovgan-m-d/
 
 ---
 
@@ -519,7 +520,22 @@ Brevard County, plus Indian River County as an edge because Brevard tier A was t
 - **Email:** Not public – call the office
 - **Specialties:** Vein ablation, vascular
 - **Chain:** United Vein & Vascular Centers
-- **Notes:** Opening reported in a news item ("United Vein & Vascular Centers Brings Specialized Vein Care to Vero Beach's Medical District"). Chain already logged. Location page confirmed (3755 7th Ter, Suite 202; opened 10/26/2026 per PR Newswire, led by Dr. James Estes).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1114353026); webull.com/news/15815303566602240
+- **Notes:** Opening reported in a news item ("United Vein & Vascular Centers Brings Specialized Vein Care to Vero Beach's Medical District"). Chain already logged. Location page confirmed (3755 7th Ter, Suite 202; opened 10/26/2026 per PR Newswire, led by Dr. James Estes). Gap pass 2026-12-14: also a Port St. Lucie site (St. Lucie County), 295 NW Peacock Blvd (WebMD lists United Vein Centers there): Medicare 2024 503 office vein ablations (Drs. Forrest Rubenstein, Rafael Quinones, Randall Orem, who bill through Wazni, PLLC; some also through USA Vascular Centers of Miami). Seed named it after Surgical Specialists of Central Florida Inc (Dr. Quinones' other group, Ocoee).
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1114353026); webull.com/news/15815303566602240; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)
+
+---
+
+### 34. AQUA Vein Center at Water's Edge Dermatology – Sebastian
+
+- **Tier:** C – Chain / corporate (pitch corporate)
+- **Address:** 7765 144th St, Suite 1, Sebastian, FL 32958 (Indian River edge)
+- **Phone:** (772) 388-3551 (NPI, Dr. Koziarski)
+- **Website:** wederm.com/Sebastian
+- **Contact:** Dr. John Koziarski, MD – vein surgeon (also listed at Water's Edge sites in Avon Park, Merritt Island, Vero Beach, Fort Pierce and Palm Bay); corporate procurement (not public)
+- **Email:** Not public – call office
+- **Specialties:** Vein ablation, sclerotherapy
+- **Chain:** Water's Edge Dermatology
+- **Notes:** Medicare 2024: 123 office vein ablations, billed through Aqua Dermatology of Florida, PA. Water's Edge Dermatology and Riverchase Dermatology rebranded their parent as AQUA Dermatology (owned by Gryphon Investors and GTCR, per press release). One corporate pitch covers this and the Palm Beach, Charlotte, Fort Myers/Naples and Sarasota/Bradenton sites. Added in the Medicare gap pass 2026-12-14.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1710971155 – John Koziarski); wederm.com/Sebastian; prnewswire.com/news-releases/waters-edge-dermatology-and-riverchase-dermatology-rebrand-as-aqua-dermatology-301517519.html; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv); data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)
 
 ---

@@ -1,4 +1,4 @@
-# Staten Island, NY GPO outreach: 16 prospects
+# Staten Island, NY GPO outreach: 17 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -30,6 +30,7 @@ Small area: 17 facilities (A 4, B 8, C 5); not padded. CMS lists only 3 Medicare
 | 14 | C | Metro Vein Centers – Staten Island | Vein clinic chain ([accreditation detail removed]) | 1200 South Ave, Suite 302, Staten Island, NY 10314 | Use website scheduling / corporate line | Corporate procurement. Local physicians: Dr. Anthony Forestine, Dr. Patrick McGovern |
 | 15 | C | Vein Treatment Clinic – Staten Island (VIP Medical Group) | Vein clinic chain | 4236 Hylan Blvd, Staten Island, NY 10312 | Use website scheduling / corporate line | Corporate procurement. Local physician: Dr. Kyle Mele, MD |
 | 16 | C | NYU Langone Cardiovascular Associates – Staten Island (Trinity Cardiovascular Services PLLC) | Health-system cardiology practice (Trinity Cardiovascular Services PLLC – NPI Ambulatory Surgical taxonomy) | 5091 Amboy Rd, Staten Island, NY 10312 | (718) 984-2100 | Dr. Ayman Farid, MD – Medical Director (owner/AO of Trinity Cardiovascular Services PLLC per NPI); NYU Langone supply chain |
+| 17 | C | Island Nephrology Services, PC | Nephrology group – referral source for dialysis access (cases likely done at Azura/AAC centers) | 470 Seaview Ave, Staten Island, NY 10305; also 1550 Richmond Ave, Ste 205, Staten Island, NY 10314 and 120-46 Queens Blvd, Kew Gardens, NY 11415 | (718) 987-5940 (NPI); alt. (718) 997-1813 (WebMD) | Margaret Alvarez – Authorized Official (NPI); Dr. Norbert Shtaynberg, DO – Interventional Nephrologist |
 
 ## Facility details
 
@@ -260,5 +261,19 @@ Small area: 17 facilities (A 4, B 8, C 5); not padded. CMS lists only 3 Medicare
 - **Chain:** NYU Langone Health
 - **Notes:** Trinity Cardiovascular's NPI carries an ASC taxonomy, but the practice now runs under the NYU Langone name (nyulangone.org doctor profile – verify; Wadsworth/NYS DOH). NYU Langone Health is **not yet in chains.md**: new health-system row.
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1598036402); wadsworth.org (NYS DOH lab listing naming Dr. Farid director); healthgrades.com/physician/dr-ayman-farid-yjj4y
+
+---
+
+### 17. Island Nephrology Services, PC
+
+- **Tier:** C – Chain / corporate (pitch corporate)
+- **Address:** 470 Seaview Ave, Staten Island, NY 10305; also 1550 Richmond Ave, Ste 205, Staten Island, NY 10314 and 120-46 Queens Blvd, Kew Gardens, NY 11415
+- **Phone:** (718) 987-5940 (NPI); alt. (718) 997-1813 (WebMD)
+- **Website:** None found
+- **Contact:** Margaret Alvarez – Authorized Official (NPI); Dr. Norbert Shtaynberg, DO – Interventional Nephrologist
+- **Email:** Not public – call the office
+- **Specialties:** Nephrology, dialysis access (fistulagram, angioplasty, stent, declot)
+- **Notes:** Referral source: access cases likely done at Azura/American Access Care centers (Dr. Shtaynberg bills through American Access Care Physician PLLC and his NPI lists six NY AAC centers); Medicare 2024 1,015 office dialysis-access services at 470 Seaview Ave (36902 ×435, 36907 ×260, 36903 ×98, 36905 ×91), all Dr. Shtaynberg; billing-group view splits 508 to Island Nephrology. Would become a buyer if it runs or opens its own access suite (470 Seaview Ave also houses a dialysis unit and rehab facility) – then move to tier A. Independent physician group (13 Medicare members). Org NPI 1598753253 (updated 2025-06). Retagged as referral source 2026-12-14 (user decision).
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1598753253 org; 1871748103 Dr. Shtaynberg); doctor.webmd.com/practice/island-nephrology-services-pc-7e4029c9-4703-e211-a42b-001f29e3eb44; healthgrades.com/group-directory/ny-new-york/staten-island/island-nephrology-services-pc-x2h9x5a; data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (via coordination/medicare-seed/NY.csv); CMS Revalidation Clinic Group Practice Reassignment, 2026-12 (via coordination/medicare-seed/NY_groups.csv)
 
 ---

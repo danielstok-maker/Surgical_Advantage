@@ -34,15 +34,19 @@
       "specialties": "Office PAD atherectomy/angioplasty (fem-pop), vein ablation (RF, VenaSeal, Varithena), coronary/venous interventions",
       "address": "195 Stock St, Suite 305, Hanover, PA 17331 (some listings say Suite 307)",
       "phone": "(717) 814-5052 (NPI); mailing line (717) 870-8282; older listings (717) 637-1738 – that number now belongs to a UPMC cardiology office, don't use it",
-      "website": "None found",
+      "website": "cardiovasculardoc.com",
       "contact": "Dr. David M. Gilbert, DO – Owner, Interventional Cardiologist (NPI authorized official)",
       "email": "Not public – call the office or use the practice website",
-      "notes": "Strong OBL lead: 2024 Medicare office (place of service = office) billing by Dr. Gilbert includes 37225 (31), 37227 (21), 37238 (19), 36475 (42), 36482 (56), 36465 (76). Practice NPI created 2023-04 (he previously appears with UPMC Memorial/Hanover). One profile also lists a York location (717) 849-5576 (UPMC Memorial building) – verify whether he still works there too.",
+      "notes": "Strong OBL lead: 2024 Medicare office (place of service = office) billing by Dr. Gilbert includes 37225 (31), 37227 (21), 37238 (19), 36475 (42), 36482 (56), 36465 (76). Practice NPI created 2023-04 (he previously appears with UPMC Memorial/Hanover). One profile also lists a York location (717) 849-5576 (UPMC Memorial building) – verify whether he still works there too. Medicare gap pass 2026-12-14: the 2026-12 reassignment file shows Dr. Gilbert billing through Pinnacle Health Medical Services and Pinnacle Health Regional Physicians (UPMC Central PA entities) as well as his own LLC. Follow-up check 2026-12-14: KEPT AS A, INDEPENDENCE NOT FULLY CONFIRMED. For independence: the practice NPI (1972299725) is still active with Dr. Gilbert as owner and lists Hanover (195 Stock St Ste 305/307) and York (1600 6th Ave Ste 101) offices; the practice's own site (cardiovasculardoc.com) still describes it as his private practice; no news of a UPMC acquisition found. Against: UPMC's ProviderMatch directory lists him as a UPMC interventional cardiologist at the UPMC Heart and Vascular Institute office on Stock St, Hanover ((717) 637-1738) and at 1703 Innovation Dr, Ste 4120, York ((717) 849-5576). Most likely he works part-time for UPMC (hospital cases) while keeping his own office lab, but he may be moving to UPMC. On the first call, ask whether the Hanover office lab is still his and who buys its devices; if it is now UPMC's, move to C (chain UPMC) or drop. Practice website pages could not be opened from this session (network block); content is from search-result summaries. 2024 office volume at Hanover: 150 (52 PAD, 98 vein).",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1972299725 practice; 1427024496 Dr. Gilbert)",
         "data.cms.gov Medicare Physician & Other Practitioners by Provider and Service 2024 (NPI 1427024496: 36475, 36482, 36465, 37225, 37227, 37238, office)",
         "care.healthline.com (Dr. David Gilbert)",
-        "findclarity.com (Dr. David Gilbert, Hanover)"
+        "findclarity.com (Dr. David Gilbert, Hanover)",
+        "data.cms.gov Revalidation Clinic Group Practice Reassignment, 2026-12-01 release (via coordination/medicare-seed/PA_groups.csv)",
+        "providers.upmc.com ProviderMatch (David Mark Gilbert, DO: UPMC HVI Stock St Hanover; 1703 Innovation Dr York), via search results 2026-12-14",
+        "cardiovasculardoc.com (practice site: 'returned to private practice in the newly formed Cardiovascular Specialists of York and Hanover'), via search results 2026-12-14",
+        "npiregistry.cms.hhs.gov API (NPI 1972299725, 1427024496), checked 2026-12-14"
       ],
       "status": "Not contacted",
       "chain": ""

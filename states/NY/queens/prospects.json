@@ -104,7 +104,7 @@
       "website": "None found",
       "contact": "Dr. Ankur Shah, MD – Interventional Cardiologist, CEO of Complete Heart and Vascular Care PC (NPI)",
       "email": "Not public – call office",
-      "notes": "NPI 1144411745 (individual, interventional cardiology, updated 2024-07-03) at Ozone Park; group NPI 1679148464 'Complete Heart and Vascular Care PC' (2021) at 2051 Flatbush Ave, Brooklyn – not on the Brooklyn list, so kept here. Office lab supported by CMS data: Dr. Shah's 2024 Medicare billing at 100-12 101st Ave, Ozone Park shows office lower-extremity atherectomy (CPT 37225, 12; 37229, 15), RF vein ablation (36475, 69) and sclerotherapy, plus arterial/venous duplex; coronary caths are billed in facilities. Snippet gave no phone.",
+      "notes": "NPI 1144411745 (individual, interventional cardiology, updated 2024-07-03) at Ozone Park; group NPI 1679148464 'Complete Heart and Vascular Care PC' (2021) at 2051 Flatbush Ave, Brooklyn – not on the Brooklyn list, so kept here. Office lab supported by CMS data: Dr. Shah's 2024 Medicare billing at 100-12 101st Ave, Ozone Park shows office lower-extremity atherectomy (CPT 37225, 12; 37229, 15), RF vein ablation (36475, 69) and sclerotherapy, plus arterial/venous duplex; coronary caths are billed in facilities. Snippet gave no phone. Medicare gap pass 2026-12-14: the Brooklyn site (2051 Flatbush Ave, shared with Goldberg & Pellegrini) is where AcuityMD counted ~107; Medicare billing group Complete Heart and Vascular Care PC shows 307 office services (unsplit) from Drs. Fox and Shah. Kept as one row here; not added to Brooklyn.",
       "sources": [
         "everydayhealth.care/providers/561859/ankur-raju-shah-md",
         "npiregistry.cms.hhs.gov (NPI 1144411745; group NPI 1679148464)",
@@ -455,6 +455,27 @@
         "data.cms.gov ASC Quality Measures (4jcv-atw7, 2025 data)"
       ],
       "status": "Verified"
+    },
+    {
+      "tier": "C",
+      "facility": "Radiology Associates of Main Street PC",
+      "type": "Private radiology PC (hospital-contracted) – referral source for dialysis access",
+      "specialties": "Diagnostic and interventional radiology; dialysis-circuit angiography/angioplasty",
+      "address": "56-45 Main St, Flushing, NY 11355 (NewYork-Presbyterian Queens building); mailing 32-11 Francis Lewis Blvd, Flushing, NY 11358",
+      "phone": "(718) 670-1050 (NPI); mailing line (718) 352-9850",
+      "website": "None found",
+      "contact": "Dr. Ari Jonisch – Authorized Official (NPI); Dr. Wales Shao, MD – Interventional/Diagnostic Radiologist",
+      "email": "Not public – call (718) 670-1050",
+      "notes": "Referral source: access cases likely done at NewYork-Presbyterian Queens – 56-45 Main St is the hospital's own address (an NYP building) and NYP lists Dr. Shao there; no separate office access suite found. Medicare 2024 150 office dialysis-access services (36901 ×94, 36902 ×56), all Dr. Wales Shao (also bills through Main Street Radiology at Bayside LLC and Sunset Park Radiology PC); group view 198 unsplit across 3 doctors. Treated as independent (user, 2026-12-14): a private PC, not NYP-employed as far as public records show. Would move to tier A if it runs its own office suite. Org NPI 1265529101 (updated 2025-09); Dr. Shao NPI 1619930732. Added 2026-12-14.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1265529101 org; 1619930732 Dr. Shao)",
+        "doctors.nyp.org/wales-r-shao-md/56-45-main-street",
+        "nyp.org/queens/radiology/interventional-radiology",
+        "data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (via coordination/medicare-seed/NY.csv)",
+        "CMS Revalidation Clinic Group Practice Reassignment, 2026-12 (via coordination/medicare-seed/NY_groups.csv)"
+      ]
     }
   ]
 }

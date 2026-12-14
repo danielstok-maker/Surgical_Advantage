@@ -1,4 +1,4 @@
-# Sarasota/Bradenton, FL GPO outreach: 32 prospects
+# Sarasota/Bradenton, FL GPO outreach: 33 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -46,6 +46,7 @@ Covers Sarasota and Manatee counties: Sarasota, Bradenton, Venice, North Port, L
 | 30 | C | EHA Surgery Center Sarasota (Eye Health America) | Ophthalmic ASC | 4947 Clark Rd, Sarasota, FL 34233 | (941) 792-2020 (AHCA, shared with The Eye Associates) | Dianne Lynn Burdick – Administrator (AHCA); Kevin Becker – CFO (NPI) |
 | 31 | C | United Vein & Vascular Centers – Venice and University Park (Sarasota) | Vein/vascular chain (OBL) | 8029 Cooper Creek Blvd, Unit 104, University Park, FL 34201; 1314 E Venice Ave, Suite B, Venice, FL 34285 | (800) 991-6117 (UVVC central line, on the NPI records) | Corporate supply chain (UVVC, HQ Tampa). Local physicians on NPI: Dr. Adam Phillips, DO; Dr. Deepak Nair, MD; Dr. James Hubert, DO (University Park); Dr. Patricia Fletcher, MD (Venice) |
 | 32 | C | USA Vein Clinics – Sarasota (USA Clinics Group) | Vein/vascular chain (OBL) | Fruitville Rd near N Lime Ave, downtown Sarasota, FL (exact street number not confirmed) | Use usaveinclinics.com scheduling / corporate line | Corporate supply chain (USA Clinics Group) |
+| 33 | C | AQUA Dermatology vein service – Venice (Coast Dermatology and Skin Cancer Center) | Dermatology chain vein service | 21550 Angela Ln, Venice, FL 34293 | (941) 493-7400 (NPI, Dr. Youssef) | Dr. Gabriel Youssef, MD – family physician doing vein work; corporate procurement (not public) |
 
 ## Facility details
 
@@ -114,8 +115,8 @@ Covers Sarasota and Manatee counties: Sarasota, Bradenton, Venice, North Port, L
 - **Contact:** Dr. Thomas C. 'T.C.' Lackey II, DO – Founder/Owner, Surgeon
 - **Email:** Not public – call office / use website contact form
 - **Specialties:** VenaSeal, Varithena, radiofrequency ablation, sclerotherapy
-- **Notes:** Very high office volume: 2024 Medicare (Sebring NPI address) 36465 989, 36466 183, 36482 689, 36483 71 (VenaSeal). HQ is Sebring, outside our planned FL areas, so listed here once with its two local offices. Lakewood Ranch office hours reportedly Tue/Thu only. Office addresses conflict across directories – verify. Lakewood Ranch location page; main site floridalakesveincenter.com (also Venice, Wellen Park, Sebring, Fort Myers).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1114955598) – Thomas Lackey DO; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1114955598, office vein codes); tebra.com/care/practice/florida-lakes-vein-center-408705; yourobserver.com/news/2025/apr/24/bringing-old-school-care-to-modern-vein-treatments; mapquest.com/us/florida/florida-lakes-vein-center-429331852
+- **Notes:** Very high office volume: 2024 Medicare (Sebring NPI address) 36465 989, 36466 183, 36482 689, 36483 71 (VenaSeal). HQ is Sebring, outside our planned FL areas, so listed here once with its two local offices. Lakewood Ranch office hours reportedly Tue/Thu only. Office addresses conflict across directories – verify. Lakewood Ranch location page; main site floridalakesveincenter.com (also Venice, Wellen Park, Sebring, Fort Myers). Medicare 2024 (gap pass 2026-12-14): 760 office vein ablations registered at the Sebring HQ, 4759 Lakeview Dr (Dr. Thomas Lackey, Florida Lakes Surgical PLLC) – one of the busiest vein offices in FL.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1114955598) – Thomas Lackey DO; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (NPI 1114955598, office vein codes); tebra.com/care/practice/florida-lakes-vein-center-408705; yourobserver.com/news/2025/apr/24/bringing-old-school-care-to-modern-vein-treatments; mapquest.com/us/florida/florida-lakes-vein-center-429331852; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv)
 
 ---
 
@@ -504,5 +505,20 @@ Covers Sarasota and Manatee counties: Sarasota, Bradenton, Venice, North Port, L
 - **Chain:** USA Clinics Group
 - **Notes:** Chain already logged. The address comes from the clinic's own page, which gives only Fruitville Road near the N Lime Ave bus stop. No NPI found for the Sarasota site.
 - **Sources:** usaveinclinics.com/?p=24542
+
+---
+
+### 33. AQUA Dermatology vein service – Venice (Coast Dermatology and Skin Cancer Center)
+
+- **Tier:** C – Chain / corporate (pitch corporate)
+- **Address:** 21550 Angela Ln, Venice, FL 34293
+- **Phone:** (941) 493-7400 (NPI, Dr. Youssef)
+- **Website:** None found
+- **Contact:** Dr. Gabriel Youssef, MD – family physician doing vein work; corporate procurement (not public)
+- **Email:** Not public – call office
+- **Specialties:** Vein ablation
+- **Chain:** Water's Edge Dermatology
+- **Notes:** Medicare 2024: 117 office vein ablations (36475), billed through Aqua Dermatology of Florida, PA. NPPES lists Coast Dermatology and Skin Cancer Center PA at the address; link to AQUA by billing only – verify the brand on site. Chain: Water's Edge / Riverchase rebranded as AQUA Dermatology (Gryphon Investors, GTCR). Added in the Medicare gap pass 2026-12-14.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1174974950 – Gabriel Youssef); prnewswire.com/news-releases/waters-edge-dermatology-and-riverchase-dermatology-rebrand-as-aqua-dermatology-301517519.html; data.cms.gov – Medicare Physician & Other Practitioners by Provider and Service, 2024 (coordination/medicare-seed/FL.csv); data.cms.gov – Medicare reassignment file, 2026-12 (coordination/medicare-seed/FL_groups.csv)
 
 ---

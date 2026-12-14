@@ -502,7 +502,7 @@
     },
     {
       "tier": "C",
-      "facility": "Metro Vein Centers – Marlboro and Princeton",
+      "facility": "Metro Vein Centers – Marlboro, Princeton, Brick, Warren and Edison",
       "type": "Vein clinic chain",
       "specialties": "Vein treatment",
       "address": "Marlboro and Princeton, NJ (street addresses not confirmed – verify)",
@@ -510,12 +510,17 @@
       "website": "metroveincenters.com",
       "contact": "Corporate procurement; Princeton physician Dr. Deepika Garg, MD",
       "email": "Not public – call the office or use the website contact form",
-      "notes": "Chain already logged.",
+      "notes": "Chain already logged. Medicare gap pass 2026-12-14: Medicare traces to Metro Vein's billing entity (New Jersey Medical Services Group LLC): Dr. Anthony Squillaro leads the Brick clinic (525 Jack Martin Blvd, Suite 200; 175 vein, registered at his old Jersey Shore Cardiothoracic office in Ocean); Dr. Marwan Hammoud (Florham Park/Warren, 34 Mountain Blvd; 227 vein, registered at a Green Brook family-practice address). Marlboro is 475 County Rd 520, Suite 104. Edison has a Metro Vein page too.",
       "chain": "Metro Vein Centers",
       "status": "Not contacted",
       "sources": [
         "metroveincenters.com/locations/new-jersey/marlboro",
-        "metroveincenters.com/locations/new-jersey-princeton"
+        "metroveincenters.com/locations/new-jersey-princeton",
+        "metroveincenters.com/locations/new-jersey/brick",
+        "metroveincenters.com/vein-doctors/dr-anthony-squillaro",
+        "metroveincenters.com/location/warren-nj-07059",
+        "metroveincenters.com/vein-doctors/dr-marwan-hammoud",
+        "coordination/medicare-seed/NJ.csv"
       ]
     },
     {
@@ -1158,6 +1163,150 @@
         "npiregistry.cms.hhs.gov (NPI 1952478885)",
         "medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001223, 2025 data)"
       ]
+    },
+    {
+      "tier": "A",
+      "facility": "Princeton Surgical Associates, PA",
+      "type": "Surgical practice with in-office vein ablation",
+      "specialties": "Vein ablation (RF), varicose veins, venous insufficiency; general and vascular surgery",
+      "address": "5 Plainsboro Rd, Suite 400, Plainsboro, NJ 08536",
+      "phone": "(609) 936-9100",
+      "website": "None found",
+      "contact": "Dr. Kenneth Goldman, MD – President (NPI authorized official), vascular surgeon; Dr. Elliot Sambol, MD",
+      "email": "Not public – call the office",
+      "notes": "Medicare gap pass 2026-12-14: Medicare 2024 office volume 475 services, all vein ablation (36475 455, 36476 20); Goldman ~350, Sambol ~125. Penn Medicine's directory lists Dr. Goldman as an independent provider, not Penn-employed. Seed row also shows co-tenants (Clinical Healthcare Associates of NJ, OrthoNJ) at 5 Plainsboro Rd. Confirm it still runs its own vein service.",
+      "sources": [
+        "coordination/medicare-seed/NJ.csv (CMS Physician & Other Practitioners 2024)",
+        "npiregistry.cms.hhs.gov (NPI 1386617728)",
+        "pennmedicine.org/providers/kenneth-goldman",
+        "doctor.webmd.com/practice/princeton-surgical-associates-022afbf2-fd52-e311-befc-001f29e3eb44"
+      ],
+      "status": "Not contacted",
+      "chain": ""
+    },
+    {
+      "tier": "A",
+      "facility": "Somerset Surgical Specialists LLC (Somerset Surgical Associates)",
+      "type": "Surgical practice with in-office PAD and vein procedures",
+      "specialties": "PAD angioplasty/atherectomy, vein ablation; general and robotic surgery",
+      "address": "30 Rehill Ave, Suite 3400, Somerville, NJ 08876",
+      "phone": "(908) 725-2400 (NPI) (alt. (908) 927-8994 on WebMD)",
+      "website": "None found",
+      "contact": "Dr. Sarah Bryczkowski – Surgeon (NPI authorized official); Dr. Obi Imegwu, MD (does the vascular work)",
+      "email": "Not public – call the office",
+      "notes": "Medicare gap pass 2026-12-14: Medicare 2024 office volume 426 (144 PAD + 282 vein; 36475 141, 37229 71, 36478 54, 37225 50), all Dr. Imegwu. Office atherectomy and stenting: a strong device buyer if independent. New LLC (NPI 2025); the older Somerset Surgical Associates LLC is at the same suite, which directories place in the Steeplechase Cancer Center at RWJ University Hospital Somerset. Verify independence: if RWJBarnabas Health Medical Group employs the surgeons, move to C or drop.",
+      "sources": [
+        "coordination/medicare-seed/NJ.csv",
+        "coordination/medicare-seed/NJ_groups.csv",
+        "npiregistry.cms.hhs.gov (NPI 1912888256)",
+        "doctor.webmd.com/practice/somerset-surgical-associates-llc-24996ac9-4703-e211-a42b-001f29e3eb44-overview",
+        "medifind.com/doctors/obi-j-imegwu/11321427"
+      ],
+      "status": "Not contacted",
+      "chain": ""
+    },
+    {
+      "tier": "A",
+      "facility": "Advanced Heart & Vascular of Central Jersey",
+      "type": "Cardiology practice with office peripheral lab",
+      "specialties": "PAD angioplasty/atherectomy/stenting, interventional cardiology",
+      "address": "340 Route 34, Suite 201, Colts Neck, NJ 07722 (2nd office 99 Old Matawan Rd, Suite 201, Old Bridge – verify)",
+      "phone": "(732) 487-3636",
+      "website": "None found",
+      "contact": "Dr. Peter Farrugia, MD – CEO, interventional cardiologist (NPI authorized official)",
+      "email": "Not public – call the office",
+      "notes": "Medicare gap pass 2026-12-14: Medicare 2024 office volume 124, all PAD (Dr. Farrugia). Was a QuadA-only lead dropped 2026-12-11; now sourced from NPI and Medicare billing instead. Farrugia also directs the cath lab at Monmouth Medical Center (RWJBH); practice appears independent – verify.",
+      "sources": [
+        "coordination/medicare-seed/NJ_groups.csv",
+        "npiregistry.cms.hhs.gov (NPI 1588277503)",
+        "getcare.hackensackmeridianhealth.org/provider/peter-m-farrugia/1593183",
+        "mapquest.com/us/new-jersey/advanced-heart-vascular-of-central-jersey-427681361"
+      ],
+      "status": "Not contacted",
+      "chain": ""
+    },
+    {
+      "tier": "C",
+      "facility": "Northeast Kidney Care LLC (incl. Regional Nephrology Associates, Haddon Renal Medical Specialists)",
+      "type": "Nephrology group doing in-office dialysis-access procedures",
+      "specialties": "Dialysis access: fistulagram, angioplasty, stent (36901–36907)",
+      "address": "210 Jack Martin Blvd, Suite D1, Brick, NJ 08724 (NPI); other offices Toms River, Manahawkin, Voorhees, Northfield (510 Jackson Ave)",
+      "phone": "(732) 458-5854",
+      "website": "None found",
+      "contact": "Dr. Ankit Shah – Authorized Official (NPI); Dr. Karandeep Jagpal, DO (interventional nephrology)",
+      "email": "Not public – call the office",
+      "notes": "Referral source: access cases likely done at Azura/Virtua or hospital access centers (no own access suite found in a 2026-12-14 search; one shared radiologist is registered at the Virtua/Azura South Jersey Vascular Surgery Center). Medicare 2024: ~170 dialysis-access services clearly theirs (Dr. Jagpal: 36902 78, 36907 42, 36903 34); group totals include two shared radiologists (Svigals; Daniels, in 11 groups). Would become a buyer if it opens its own access suite: move back to A then. Covers seed rows Haddon Renal Medical Specialists (401 Kings Hwy S, Cherry Hill; stale 2016 NPI address for Jagpal, who now practises with Regional Nephrology Associates, Northfield/Manahawkin) and the Northeast Kidney Care / Regional Nephrology Associates billing groups. Five NJ nephrology practices combined as Northeast Kidney Care in 2024 (26 locations, calls itself the largest independent nephrology group in NJ); funding unknown, verify. Also a Vineland office (1206 W Sherman Ave, Suite 3).",
+      "sources": [
+        "coordination/medicare-seed/NJ.csv",
+        "coordination/medicare-seed/NJ_groups.csv",
+        "npiregistry.cms.hhs.gov (NPI 1023889565; 1982613113; 1275563595)",
+        "jdsupra.com/legalnews/dialysis-nephrology-digest-march-2024-2412652",
+        "getcare.hackensackmeridianhealth.org/provider/karandeep-s-jagpal/4825873",
+        "medifind.com/doctors/ankit-p-shah/9503595"
+      ],
+      "status": "Not contacted",
+      "chain": ""
+    },
+    {
+      "tier": "A",
+      "facility": "The Vein Institute of Hunterdon / Hunterdon Cardiovascular Associates (Hunterdon edge)",
+      "type": "Cardiology and vein practice (office vein ablation)",
+      "specialties": "Vein ablation (RF/laser, VenaSeal), sclerotherapy, phlebectomy; cardiology",
+      "address": "1738 Route 31, Suite 110, Clinton, NJ 08809 (Hunterdon County); vein office also 1121 Route 22 W, Suite 201, Bridgewater; cardiology office 1100 Wescott Dr, Suite G3, Flemington",
+      "phone": "(908) 788-0066 (alt. cardiology (908) 788-1710)",
+      "website": "None found",
+      "contact": "Dr. Glen Tonnessen, MD – Managing Physician / Managing Director (NPI authorized official)",
+      "email": "Not public – call the office",
+      "notes": "Medicare gap pass 2026-12-14: Hunterdon County edge row (not in an NJ area; nearest is Central). Medicare 2024 office volume 101 vein ablation (Dr. Tonnessen; seed registers it at Hunterdon Medical Center). Hunterdon Health's profile calls him founder of the HMC cath lab, managing physician of Hunterdon Cardiovascular Associates and managing director of the Vein Institute: looks physician-owned, verify it isn't a Hunterdon Health practice. Only a development copy of the practice site was found (theveininstituteofhunterdon-dev.10web.site), so website is 'None found'.",
+      "sources": [
+        "coordination/medicare-seed/NJ.csv",
+        "coordination/medicare-seed/NJ_groups.csv",
+        "npiregistry.cms.hhs.gov (NPI 1053334276)",
+        "hunterdonhealth.org/doctors/glen-tonnessen-md-facc-fscai-mmm-abvlm",
+        "vitals.com/practice/the-vein-institute-of-hunterdon-6ccca559-89ca-44ae-8929-a84133efa4a3"
+      ],
+      "status": "Not contacted",
+      "chain": ""
+    },
+    {
+      "tier": "A",
+      "facility": "Advanced Heart and Vascular Institute of Hunterdon (Hunterdon edge)",
+      "type": "Cardiology practice with office peripheral work",
+      "specialties": "PAD angioplasty/atherectomy, interventional cardiology",
+      "address": "200 Route 31, Suite 101, Flemington, NJ 08822 (Hunterdon County)",
+      "phone": "(908) 237-3405",
+      "website": "None found",
+      "contact": "Dr. Andrey Espinoza, MD – President (NPI authorized official), interventional cardiologist",
+      "email": "Not public – call the office",
+      "notes": "Medicare gap pass 2026-12-14: Hunterdon County edge row. Medicare 2024 office volume 51 PAD (below the 100 cut-off; added because it is the only independent office lab found in the Hunterdon/Warren cluster). Small; confirm office lab and independence.",
+      "sources": [
+        "coordination/medicare-seed/NJ.csv",
+        "npiregistry.cms.hhs.gov (NPI 1255884417)"
+      ],
+      "status": "Not contacted",
+      "chain": ""
+    },
+    {
+      "tier": "C",
+      "facility": "United Vein & Vascular Centers – Vascular Health (Freehold, Parsippany)",
+      "type": "Vein/vascular chain (office-based lab)",
+      "specialties": "PAD angioplasty/atherectomy, dialysis access, vein",
+      "address": "77 Schanck Rd, Suite B-3, Freehold, NJ 07728; 299 Cherry Hill Rd, Suite 104, Parsippany, NJ; NJ UVC Medical LLC registered at 1 Harmon Plaza, Suite 210, Secaucus",
+      "phone": "(732) 952-5353 (UVVC central (800) 991-6117)",
+      "website": "unitedveincenters.com/vascularhealth.html",
+      "contact": "Corporate procurement (UVVC, Tampa); Kevin McGovern – CFO (NPI authorized official, NJ UVC Medical LLC); Dr. Mir Ahmad, MD – physician lead (Vascular Health LLC NPI official)",
+      "email": "Not public – use website contact form",
+      "notes": "Medicare gap pass 2026-12-14: Vascular Health (Dr. Mir Ahmad, interventional nephrologist) joined UVVC on 2025-10-06. Medicare 2024: Vascular Health LLC billing group 563 allocated (427 PAD + 136 dialysis access; 1,536 unsplit across Simon, O'Connor, Khan, Ahmad, Hollander, several shared with other groups). NJ UVC Medical LLC (dba United Vein & Vascular Centers, NPI 2023) adds 143 vein (Dr. Jordan Garrison, Jersey City seed row 17 Nardone Pl, 121). Vascular Care Centers LLC (Voorhees, NPI 2026, Dr. Ahmad, 111 dialysis access) is probably a new South Jersey site – verify. First UVVC sites in NJ.",
+      "chain": "United Vein & Vascular Centers",
+      "sources": [
+        "coordination/medicare-seed/NJ.csv",
+        "coordination/medicare-seed/NJ_groups.csv",
+        "npiregistry.cms.hhs.gov (NPI 1053977801; 1740968742; 1326985474)",
+        "unitedveincenters.com/vascularhealth.html",
+        "unitedveincenters.com/?p=33909",
+        "job-boards.greenhouse.io/unitedveincenters/jobs/5374614008"
+      ],
+      "status": "Not contacted"
     }
   ]
 }
