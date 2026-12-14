@@ -23,6 +23,8 @@ Owned by the **NY state chat**. Only that chat edits this folder (helpers write 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search NY <folder>`.
 
+> Handled by main on 2026-12-14: follow-ups below merged.
+
 All NY areas done (NYC area 2026-12-11; upstate 2026-12-11). Medicare gap pass 2026-12-14: +14 (Brooklyn additions 8, Long Island 3, Manhattan 1, Staten Island 1, Bronx 1); NY total now 249 in the 12 areas with prospects.json, plus Brooklyn 25 = 274. Gap-pass follow-ups 2026-12-14: +1 (Queens referral source) → **250 + Brooklyn 25 = 275**; Island Nephrology and Kidney Medical Associates moved A → C (referral sources).
 
 ## Where to look
