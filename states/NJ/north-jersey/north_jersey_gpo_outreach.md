@@ -1,4 +1,4 @@
-# North Jersey (Bergen, Essex, Hudson, Passaic, Morris, Union), NJ GPO outreach: 35 prospects
+# North Jersey (Bergen, Essex, Hudson, Passaic, Morris, Union), NJ GPO outreach: 40 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -28,27 +28,32 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 | 12 | A | NJ Vein Specialists | Vein / vascular surgery practice (office-based) – multi-site | 208 Harristown Rd, Level 1, Glen Rock, NJ 07452 (NPI, main); 630 E Palisade Ave, Englewood Cliffs, NJ 07632; 4 Progress St, Suite 6B, Edison, NJ 08820 (Central Jersey site) | (201) 371-3932 (NPI) (alt. (551) 356-8504 on Superpages) | Jennifer Jennaco – Administrator (NPI authorized official). Physician listed: Dr. Richard Daniels, MD |
 | 13 | A | North Jersey Vein Laser Center, PA | Vein laser practice (office-based) – STATUS UNCERTAIN | 8901 Kennedy Blvd, North Bergen, NJ 07047 | (201) 453-8900 (NPI, 2011) | Dr. Ziad Hadaya – Owner (NPI authorized official) |
 | 14 | A | Vein Specialist Centers | Vein practice group (multi-site, NJ and NY) | 22 Old Short Hills Rd, Suite 111, Livingston, NJ 07039 (Superpages main listing; HQ not confirmed – verify). Other NJ offices (Zocdoc): 342 Hamburg Tpke, Suite 203, Wayne, NJ 07470; 2 Sears Dr, Suite 101, Paramus, NJ 07652; 10 Forrestal Rd S, Princeton, NJ 08540. Vitals also lists Iselin/Woodbridge (08830) and Manalapan. | (973) 200-7330 (Livingston, Superpages – verify); alt. (973) 870-0777 (Dr. Siddiqi, MediFind – verify) | Physicians named publicly: Dr. Faisal Siddiqi, MD; Dr. Simon Smith; Dr. Claudia Rios; Dr. Ankur Aggarwal. Owner/administrator not public. |
-| 15 | B | Wayne Surgical Center | Multi-specialty ASC (3 ORs + procedure room; Medicare-certified; AAAASF) | 1176 Hamburg Tpke, Wayne, NJ 07470 | (973) 709-1900 (NPI) | Dennis Simmons – COO (NPI authorized official) |
-| 16 | B | Morris County Surgical Center | Multi-specialty ASC (2 ORs, Medicare-certified) | 3695 Hill Rd, Parsippany, NJ 07054 | (973) 627-4055 (NPI) | Yahaira Bradish – CEO (NPI authorized official) |
-| 17 | B | Gastro-Surgi Center of New Jersey | GI / endoscopy ASC (2 ORs, Medicare-certified, AAAASF) | 1132 Spruce Dr, Mountainside, NJ 07092 | (908) 317-9434 (NPI) (alt. (908) 317-0071 on Carelistings) | Sharon Gelardi, RN – Executive Director (NPI authorized official) |
-| 18 | B | Bergen Gastroenterology PC (endoscopy ASC) | GI / endoscopy ASC (1 OR, Medicare-certified) | 466 Old Hook Rd, Suite 1, Emerson, NJ 07630 | (201) 967-8221 (NPI) | Administrator (not public). NPI lists Barbara Eckert – billing manager (2009 record) |
-| 19 | B | Teaneck Gastroenterology & Endoscopy Center | GI / endoscopy ASC (Medicare-certified) | 1086 Teaneck Rd, Suite 3B, Teaneck, NJ 07666 | (201) 837-7728 (NPI) | Administrator (not public). NPI lists Linda Dixon – billing manager (2008 record) |
-| 20 | B | First GI Endoscopy and Surgery Center | GI / endoscopy ASC (Medicare-certified) | 44 State Rt 23, Suite 1, Riverdale, NJ 07457 | (973) 248-1550 (NPI) | Dr. Bharat Dasani, MD – President (NPI authorized official) |
-| 21 | B | Ironbound Endo-Surgical Center | GI / endoscopy ASC (1 OR, Medicare-certified) | 24-28 Merchant St, Newark, NJ 07105 | (973) 344-4787 (NPI) (alt. (973) 344-5883 on Carelistings) | Dr. Domenica Barritta, MD – Owner (NPI authorized official) |
-| 22 | B | Pleasantdale Ambulatory Care | Multi-specialty ASC (Medicare-certified) | 61 Main St, West Orange, NJ 07052 | (973) 324-2280 (NPI) | Nick Rentas – Administrator (NPI authorized official, 2019 record) |
-| 23 | B | Linden Surgical Center | Multi-specialty ASC (1 OR, Medicare-certified) | 210 W Saint Georges Ave, Suite 101, Linden, NJ 07036 | (908) 587-1888 (NPI) | Jeff Brown – Practice Administrator (NPI authorized official, 2019 record). Physician listed at center: Dr. Carole A. Wischusen |
-| 24 | B | New Jersey Eye Center | Ophthalmic ASC (Medicare-certified) | 1 N Washington Ave, Bergenfield, NJ 07621 | (201) 384-7333 (NPI) | Dr. Joseph Dello Russo – Medical Director (NPI authorized official) |
-| 25 | B | Northern New Jersey Eye Institute | Ophthalmic ASC (Medicare-certified) | 71 2nd St, South Orange, NJ 07079 | (973) 763-2203 (NPI) | Dr. Bernard Spier, MD – Owner (NPI authorized official) |
-| 26 | C | Bergen-Passaic Cataract Laser and Surgery Center (Bergen-Passaic Eye Surgery Center) | Ophthalmic ASC (Medicare-certified) | 18-01 Pollitt Dr, Suite 4, Fair Lawn, NJ 07410 | (201) 414-5649 (NPI) | Caroline Hauser – Administrator (NPI authorized official, 2017 record) |
-| 27 | C | USA Vascular Centers / USA Vein Clinics – North Jersey sites (USA Clinics Group) | National OBL chain – PAD, vein, fibroid | 272 Main St, Suite A, Orange, NJ 07050 (USA Vascular Center of New Jersey LLC – NPI); 4201 Bergenline Ave, Union City, NJ (verify); 700 Main Ave, Passaic, NJ (verify); a Paramus page also exists (verify) | (847) 593-8460 (NPI – corporate line); use website scheduling | Corporate supply chain (USA Clinics Group). NPI authorized official: Ami Almeda |
-| 28 | C | Center for Vein Restoration – North Jersey sites | Vein clinic chain | 211 Essex St, Suite 403, Hackensack, NJ 07601; 8901 Kennedy Blvd, Suite 3E, North Bergen, NJ 07047; 206 Bergen Ave, Suite 206, Kearny, NJ 07032; 205 Browertown Rd, Suite 2, Woodland Park, NJ 07424; 25 Lindsley Dr, Suite 310, Morristown, NJ 07960; also a Union site (address not confirmed) | (855) 830-8346 (NPI, all sites); CVR central (240) 249-8250 | Corporate supply chain (CVR, HQ Maryland). NPI authorized officials: Dr. Sanjiv Lakhanpal; Lorena Thomas |
-| 29 | C | Vein Treatment Clinic – North Jersey sites (VIP Medical Group) | Vein clinic chain | 1117 US-46, Suite 205, Clifton, NJ 07013 (Vein Treatment NJ LLC – NPI); 342 Hamburg Tpke, Suite 203, Wayne, NJ 07470 (VIP Medical Group of NJ – NPI); 140 NJ-17, Paramus, NJ 07652 (suite 269 or 103 – verify); 405 Northfield Ave, Suite 204, West Orange, NJ 07052; Woodland Park (address not confirmed); 310 Madison Ave, Fl 3, Morristown, NJ 07960 (NJ Vein Medical LLC – NPI 1851169841, same CEO and phone as Vein Treatment NJ) | Clifton (973) 435-0533; Paramus (551) 258-2628; central (844) 690-1788 (all from website snippets – verify); NPI Clifton (973) 500-6768 | Corporate procurement (VIP Medical Group). NPI authorized official: Dr. Michael Nguyen. West Orange physician: Dr. Kyle Mele (vascular surgeon) |
-| 30 | C | Metro Vein Centers – Florham Park (and Wayne) | Vein clinic chain | 83 Hanover Rd, Suite 260, Florham Park, NJ 07932 (MVC Clinical Practice – NJ PC, NPI); Wayne clinic listed on metroveincenters.com (address not confirmed) | (248) 855-5355 (NPI – Michigan corporate line); use website scheduling | Corporate procurement. NPI authorized official: Jordan Garrison |
-| 31 | C | Azura Vascular Care – Woodland Park and Union (Access Care Physicians of NJ / New Jersey Interventional Associates) | Dialysis-access / vascular ASCs (Medicare-certified) – national network | 1225 McBride Ave, Suites 116–117, Woodland Park, NJ 07424 (Azura Surgery Center Woodland Park); 1050 Galloping Hill Rd, Suites 101–102, Union, NJ 07083 (Azura Vascular Care Union); also 2401 Morris Ave, Suite W-111, Union | Woodland Park (973) 837-1018; Union (908) 686-0014 / (908) 686-1382 (NPI) | Azura corporate supply chain. NPI authorized official: Dr. Gregg Miller |
-| 32 | C | AmSurg-managed ASCs in North Jersey (many co-branded with RWJBarnabas Health) | GI and multi-specialty ASCs – management-company owned/managed | North Jersey Gastroenterology & Endoscopy Center, 1825 Route 23, Wayne 07470; Northfield Surgical Center, 741 Northfield Ave, Suite 102, West Orange 07052; Ambulatory Surgical Center of Morris County (Ridgedale Surgery Center), 14 Ridgedale Ave, Suite 120, Cedar Knolls 07927; Gastroenterology Diagnostics of Northern NJ, 205 Browertown Rd, Suite 102, Woodland Park 07424; Affiliated Endoscopy Services of Clifton, 925 Clifton Ave, Suite 100, Clifton 07013; Premier Endoscopy, 164 Brighton Rd, Clifton 07012; Essex Endoscopy Center, 275 Chestnut St, Newark 07105; Endo-Surgi Center (Union), 1201 Morris Ave, Union 07083; Center for Ambulatory Surgery, 1450 Route 22 W, Mountainside 07092; Short Hills Surgery Center, 187 Millburn Ave, Millburn 07041; Hanover Endoscopy, 91 S Jefferson Rd, Whippany 07981; Florham Park Endoscopy Center, 195 Columbia Tpke, Florham Park 07932 | Per site (see NPI). AmSurg corporate (615) 665-1283 (NPI authorized-official line) | AmSurg corporate supply chain. NPI authorized official for most sites: Jeffrey Snodgrass – President |
-| 33 | C | USPI / Hackensack Meridian Health JV endoscopy centers (Endoscopy Center of Bergen County, Hackensack Endoscopy Center) | GI / endoscopy ASCs – hospital + USPI joint venture | Endoscopy Center of Bergen County (Paramus Endoscopy LLC), 80 Eisenhower Dr, Paramus, NJ 07652; Hackensack Endoscopy Center, 170 Prospect Ave, Suite 10, Hackensack, NJ 07601. Probably also: Metropolitan Surgery Center, 433 Hackensack Ave, Hackensack 07601; Suburban Endoscopy Center, 799 Bloomfield Ave, Suite 101, Verona 07044 (same authorized official as Hackensack Endoscopy – verify) | Paramus (201) 336-1100; Hackensack (201) 489-0030; Metropolitan (201) 527-6800; Suburban (973) 571-1600 (NPI) | Corporate supply chain (USPI / Hackensack Meridian). NPI authorized officials: Kristen O'Connor (Paramus); Jonathan Bailey (Hackensack, Metropolitan, Suburban) |
-| 34 | C | PE GI Solutions (SCA Health) partner endoscopy centers – North Bergen, Englewood Cliffs, Mountainside | GI / endoscopy ASCs – management company with hospital JV partners | Ambulatory Center for Endoscopy (ACE), 7600 River Rd, 4th Fl, North Bergen 07047; Hudson Bergen Endo-Surgical Center (with Holy Name Medical Center), 9226 Kennedy Blvd, Unit A, North Bergen 07047; Northern New Jersey Center for Advanced Endoscopy (Gastroenterology Group of Northern NJ + Englewood Health), 270 Sylvan Ave, Suite 100, Englewood Cliffs 07632; Garden State Endoscopy & Surgery Center (with RWJBarnabas), 200 Sheffield St, Suite 101, Mountainside 07092 | ACE (201) 705-1080; Hudson Bergen (201) 295-0900; Englewood Cliffs (201) 408-5505; Garden State (908) 241-8900 (NPI) | Corporate (PE GI Solutions / SCA Health). Administrators named in NPI: Carmen Ragusa (ACE / Hudson Bergen); Elaina Haase (Englewood Cliffs) |
-| 35 | C | Atlantic Health System JV surgery centers (Atlantic Surgery Centers) | Multi-specialty ASCs – hospital joint ventures | Atlantic Surgery Center at Paramus, 3025 Paramus Park, Paramus 07652; Atlantic North Surgical Center, 111 Wanaque Ave, Pompton Lakes 07442; Atlantic Surgery Center at Union (Union Surgery Center LLC), 1000 Galloping Hill Rd, Union 07083; Summit Atlantic Surgery Center, 140 Park Ave, Florham Park 07932 | Paramus (201) 267-6889; Pompton Lakes (973) 970-8655; Union (908) 258-7666; Florham Park (908) 273-4300 (NPI) | Atlantic Health System supply chain. Union administrator (NPI): Linda Baratta |
+| 15 | A | Comprehensive Cardiovascular Consultants of NJ (Dr. Anjum Tanwir) | Cardiology practice with office peripheral lab | 700 Rahway Ave, Fl 1, Union, NJ 07083 (NPI and HMH directory; alt. 1620 US Hwy 22 E, Suite 102, Union – doctor's registered address) | (908) 451-3544 | Dr. Anjum Tanwir, MD, FACC – Owner (NPI authorized official), interventional cardiologist |
+| 16 | A | Apex Heart and Vascular Care (Shah Anuj MD PC) | Cardiology/vein practice with office peripheral lab | 293 Passaic St, Passaic, NJ 07055 (also 591 Franklin Ave, Nutley; listings show Jersey City, Newark (717 Broadway) and more vein offices – verify) | (973) 916-0002 | Dr. Anuj Shah, MD – Founder and Director (NPI authorized official); Dr. Kunal Brahmbhatt, Dr. Sarina Sachdev |
+| 17 | A | DMAC Vascular Lab LLC | Interventional radiology / vascular office lab (OBL) | 946 Bloomfield Ave, Lower Level, Glen Ridge, NJ 07028 | (973) 743-1121 | Dr. Joseph DeGregorio, MD – President (NPI authorized official) |
+| 18 | A | Bergen Surgical Specialists, PA | Vascular/general surgery practice (office endovascular – verify) | 211 Essex St, Suite 102, Hackensack, NJ 07601 | (201) 487-8882 (alt. (201) 820-0050 on Englewood Health's listing) | Dr. Gregory Simonian, MD – President (NPI authorized official); Dr. Michael Wilderman (Chief of Endovascular Surgery, HUMC), Dr. Jinny Lu, Dr. James Geuder |
+| 19 | A | Alliance Orthopedics (All Be Healthy LLC; F & D Medical LLC site) | Orthopedic/pain practice billing in-office vein ablation (weak fit) | 1455 Broad St, Suite 250, Bloomfield, NJ 07003 (NPI); vein billing at 2-22 Banta Pl, Fair Lawn and 385 Sylvan Ave, Englewood Cliffs; other sites Union, Randolph, Red Bank, Freehold, East Brunswick, Old Bridge, Toms River | (877) 532-7837 | Dr. John Cho – Owner / Medical Director (NPI authorized official) |
+| 20 | B | Wayne Surgical Center | Multi-specialty ASC (3 ORs + procedure room; Medicare-certified; AAAASF) | 1176 Hamburg Tpke, Wayne, NJ 07470 | (973) 709-1900 (NPI) | Dennis Simmons – COO (NPI authorized official) |
+| 21 | B | Morris County Surgical Center | Multi-specialty ASC (2 ORs, Medicare-certified) | 3695 Hill Rd, Parsippany, NJ 07054 | (973) 627-4055 (NPI) | Yahaira Bradish – CEO (NPI authorized official) |
+| 22 | B | Gastro-Surgi Center of New Jersey | GI / endoscopy ASC (2 ORs, Medicare-certified, AAAASF) | 1132 Spruce Dr, Mountainside, NJ 07092 | (908) 317-9434 (NPI) (alt. (908) 317-0071 on Carelistings) | Sharon Gelardi, RN – Executive Director (NPI authorized official) |
+| 23 | B | Bergen Gastroenterology PC (endoscopy ASC) | GI / endoscopy ASC (1 OR, Medicare-certified) | 466 Old Hook Rd, Suite 1, Emerson, NJ 07630 | (201) 967-8221 (NPI) | Administrator (not public). NPI lists Barbara Eckert – billing manager (2009 record) |
+| 24 | B | Teaneck Gastroenterology & Endoscopy Center | GI / endoscopy ASC (Medicare-certified) | 1086 Teaneck Rd, Suite 3B, Teaneck, NJ 07666 | (201) 837-7728 (NPI) | Administrator (not public). NPI lists Linda Dixon – billing manager (2008 record) |
+| 25 | B | First GI Endoscopy and Surgery Center | GI / endoscopy ASC (Medicare-certified) | 44 State Rt 23, Suite 1, Riverdale, NJ 07457 | (973) 248-1550 (NPI) | Dr. Bharat Dasani, MD – President (NPI authorized official) |
+| 26 | B | Ironbound Endo-Surgical Center | GI / endoscopy ASC (1 OR, Medicare-certified) | 24-28 Merchant St, Newark, NJ 07105 | (973) 344-4787 (NPI) (alt. (973) 344-5883 on Carelistings) | Dr. Domenica Barritta, MD – Owner (NPI authorized official) |
+| 27 | B | Pleasantdale Ambulatory Care | Multi-specialty ASC (Medicare-certified) | 61 Main St, West Orange, NJ 07052 | (973) 324-2280 (NPI) | Nick Rentas – Administrator (NPI authorized official, 2019 record) |
+| 28 | B | Linden Surgical Center | Multi-specialty ASC (1 OR, Medicare-certified) | 210 W Saint Georges Ave, Suite 101, Linden, NJ 07036 | (908) 587-1888 (NPI) | Jeff Brown – Practice Administrator (NPI authorized official, 2019 record). Physician listed at center: Dr. Carole A. Wischusen |
+| 29 | B | New Jersey Eye Center | Ophthalmic ASC (Medicare-certified) | 1 N Washington Ave, Bergenfield, NJ 07621 | (201) 384-7333 (NPI) | Dr. Joseph Dello Russo – Medical Director (NPI authorized official) |
+| 30 | B | Northern New Jersey Eye Institute | Ophthalmic ASC (Medicare-certified) | 71 2nd St, South Orange, NJ 07079 | (973) 763-2203 (NPI) | Dr. Bernard Spier, MD – Owner (NPI authorized official) |
+| 31 | C | Bergen-Passaic Cataract Laser and Surgery Center (Bergen-Passaic Eye Surgery Center) | Ophthalmic ASC (Medicare-certified) | 18-01 Pollitt Dr, Suite 4, Fair Lawn, NJ 07410 | (201) 414-5649 (NPI) | Caroline Hauser – Administrator (NPI authorized official, 2017 record) |
+| 32 | C | USA Vascular Centers / USA Vein Clinics – North Jersey sites (USA Clinics Group) | National OBL chain – PAD, vein, fibroid | 272 Main St, Suite A, Orange, NJ 07050 (USA Vascular Center of New Jersey LLC – NPI); 4201 Bergenline Ave, Union City, NJ (verify); 700 Main Ave, Passaic, NJ (verify); a Paramus page also exists (verify) | (847) 593-8460 (NPI – corporate line); use website scheduling | Corporate supply chain (USA Clinics Group). NPI authorized official: Ami Almeda |
+| 33 | C | Center for Vein Restoration – North Jersey sites | Vein clinic chain | 211 Essex St, Suite 403, Hackensack, NJ 07601; 8901 Kennedy Blvd, Suite 3E, North Bergen, NJ 07047; 206 Bergen Ave, Suite 206, Kearny, NJ 07032; 205 Browertown Rd, Suite 2, Woodland Park, NJ 07424; 25 Lindsley Dr, Suite 310, Morristown, NJ 07960; also a Union site (address not confirmed) | (855) 830-8346 (NPI, all sites); CVR central (240) 249-8250 | Corporate supply chain (CVR, HQ Maryland). NPI authorized officials: Dr. Sanjiv Lakhanpal; Lorena Thomas |
+| 34 | C | Vein Treatment Clinic – North Jersey sites (VIP Medical Group) | Vein clinic chain | 1117 US-46, Suite 205, Clifton, NJ 07013 (Vein Treatment NJ LLC – NPI); 342 Hamburg Tpke, Suite 203, Wayne, NJ 07470 (VIP Medical Group of NJ – NPI); 140 NJ-17, Paramus, NJ 07652 (suite 269 or 103 – verify); 405 Northfield Ave, Suite 204, West Orange, NJ 07052; Woodland Park (address not confirmed); 310 Madison Ave, Fl 3, Morristown, NJ 07960 (NJ Vein Medical LLC – NPI 1851169841, same CEO and phone as Vein Treatment NJ) | Clifton (973) 435-0533; Paramus (551) 258-2628; central (844) 690-1788 (all from website snippets – verify); NPI Clifton (973) 500-6768 | Corporate procurement (VIP Medical Group). NPI authorized official: Dr. Michael Nguyen. West Orange physician: Dr. Kyle Mele (vascular surgeon) |
+| 35 | C | Metro Vein Centers – Florham Park (and Wayne) | Vein clinic chain | 83 Hanover Rd, Suite 260, Florham Park, NJ 07932 (MVC Clinical Practice – NJ PC, NPI); Wayne clinic listed on metroveincenters.com (address not confirmed) | (248) 855-5355 (NPI – Michigan corporate line); use website scheduling | Corporate procurement. NPI authorized official: Jordan Garrison |
+| 36 | C | Azura Vascular Care – Woodland Park and Union (Access Care Physicians of NJ / New Jersey Interventional Associates) | Dialysis-access / vascular ASCs (Medicare-certified) – national network | 1225 McBride Ave, Suites 116–117, Woodland Park, NJ 07424 (Azura Surgery Center Woodland Park); 1050 Galloping Hill Rd, Suites 101–102, Union, NJ 07083 (Azura Vascular Care Union); also 2401 Morris Ave, Suite W-111, Union | Woodland Park (973) 837-1018; Union (908) 686-0014 / (908) 686-1382 (NPI) | Azura corporate supply chain. NPI authorized official: Dr. Gregg Miller |
+| 37 | C | AmSurg-managed ASCs in North Jersey (many co-branded with RWJBarnabas Health) | GI and multi-specialty ASCs – management-company owned/managed | North Jersey Gastroenterology & Endoscopy Center, 1825 Route 23, Wayne 07470; Northfield Surgical Center, 741 Northfield Ave, Suite 102, West Orange 07052; Ambulatory Surgical Center of Morris County (Ridgedale Surgery Center), 14 Ridgedale Ave, Suite 120, Cedar Knolls 07927; Gastroenterology Diagnostics of Northern NJ, 205 Browertown Rd, Suite 102, Woodland Park 07424; Affiliated Endoscopy Services of Clifton, 925 Clifton Ave, Suite 100, Clifton 07013; Premier Endoscopy, 164 Brighton Rd, Clifton 07012; Essex Endoscopy Center, 275 Chestnut St, Newark 07105; Endo-Surgi Center (Union), 1201 Morris Ave, Union 07083; Center for Ambulatory Surgery, 1450 Route 22 W, Mountainside 07092; Short Hills Surgery Center, 187 Millburn Ave, Millburn 07041; Hanover Endoscopy, 91 S Jefferson Rd, Whippany 07981; Florham Park Endoscopy Center, 195 Columbia Tpke, Florham Park 07932 | Per site (see NPI). AmSurg corporate (615) 665-1283 (NPI authorized-official line) | AmSurg corporate supply chain. NPI authorized official for most sites: Jeffrey Snodgrass – President |
+| 38 | C | USPI / Hackensack Meridian Health JV endoscopy centers (Endoscopy Center of Bergen County, Hackensack Endoscopy Center) | GI / endoscopy ASCs – hospital + USPI joint venture | Endoscopy Center of Bergen County (Paramus Endoscopy LLC), 80 Eisenhower Dr, Paramus, NJ 07652; Hackensack Endoscopy Center, 170 Prospect Ave, Suite 10, Hackensack, NJ 07601. Probably also: Metropolitan Surgery Center, 433 Hackensack Ave, Hackensack 07601; Suburban Endoscopy Center, 799 Bloomfield Ave, Suite 101, Verona 07044 (same authorized official as Hackensack Endoscopy – verify) | Paramus (201) 336-1100; Hackensack (201) 489-0030; Metropolitan (201) 527-6800; Suburban (973) 571-1600 (NPI) | Corporate supply chain (USPI / Hackensack Meridian). NPI authorized officials: Kristen O'Connor (Paramus); Jonathan Bailey (Hackensack, Metropolitan, Suburban) |
+| 39 | C | PE GI Solutions (SCA Health) partner endoscopy centers – North Bergen, Englewood Cliffs, Mountainside | GI / endoscopy ASCs – management company with hospital JV partners | Ambulatory Center for Endoscopy (ACE), 7600 River Rd, 4th Fl, North Bergen 07047; Hudson Bergen Endo-Surgical Center (with Holy Name Medical Center), 9226 Kennedy Blvd, Unit A, North Bergen 07047; Northern New Jersey Center for Advanced Endoscopy (Gastroenterology Group of Northern NJ + Englewood Health), 270 Sylvan Ave, Suite 100, Englewood Cliffs 07632; Garden State Endoscopy & Surgery Center (with RWJBarnabas), 200 Sheffield St, Suite 101, Mountainside 07092 | ACE (201) 705-1080; Hudson Bergen (201) 295-0900; Englewood Cliffs (201) 408-5505; Garden State (908) 241-8900 (NPI) | Corporate (PE GI Solutions / SCA Health). Administrators named in NPI: Carmen Ragusa (ACE / Hudson Bergen); Elaina Haase (Englewood Cliffs) |
+| 40 | C | Atlantic Health System JV surgery centers (Atlantic Surgery Centers) | Multi-specialty ASCs – hospital joint ventures | Atlantic Surgery Center at Paramus, 3025 Paramus Park, Paramus 07652; Atlantic North Surgical Center, 111 Wanaque Ave, Pompton Lakes 07442; Atlantic Surgery Center at Union (Union Surgery Center LLC), 1000 Galloping Hill Rd, Union 07083; Summit Atlantic Surgery Center, 140 Park Ave, Florham Park 07932 | Paramus (201) 267-6889; Pompton Lakes (973) 970-8655; Union (908) 258-7666; Florham Park (908) 273-4300 (NPI) | Atlantic Health System supply chain. Union administrator (NPI): Linda Baratta |
 
 ## Facility details
 
@@ -104,8 +109,8 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 - **Contact:** Dr. Amit Patel, MD – Vascular Surgeon (NPI authorized official). Other surgeons listed: Dr. Thomas Lee, Dr. Brian Wernick, Dr. Omer Riaz, Dr. Kevin James
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** PAD balloon angioplasty and stenting, IVUS and iliac vein stenting, endovenous laser ablation, ambulatory phlebectomy
-- **Notes:** Says it prefers minimally invasive treatment. Vascular Research Institute, Inc. (NPI 1821366295, 131 Madison Ave) shares the phone number. Hospital privileges at Atlantic Health/Englewood – appears independent but verify. Confirm which procedures are done in the office. Website is the practice's hosted site (officite.com); couldn't be opened here – verify.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1497743819); my.officite.com/0047770/our-approach; my.officite.com/0047770/peripheral-artery-disease; my.officite.com/0047770/blog/314671-intravascular-ultrasound-and-iliac-vein-stenting; englewoodhealth.org/providers/amit-patel; zocdoc.com/doctor/amit-patel-md-293622
+- **Notes:** Says it prefers minimally invasive treatment. Vascular Research Institute, Inc. (NPI 1821366295, 131 Madison Ave) shares the phone number. Hospital privileges at Atlantic Health/Englewood – appears independent but verify. Confirm which procedures are done in the office. Website is the practice's hosted site (officite.com); couldn't be opened here – verify. Medicare gap pass 2026-12-14: Its surgeons (Lee, Wernick, Riaz, James, Resnikoff, Cavallo) now bill Medicare through Practice Associates Medical Group (= Atlantic Medical Group, Atlantic Health System) and Cardiovascular Health Consultants PA (~974 office services, mostly dialysis access). Likely now Atlantic-employed: verify, and move to C or drop if so.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1497743819); my.officite.com/0047770/our-approach; my.officite.com/0047770/peripheral-artery-disease; my.officite.com/0047770/blog/314671-intravascular-ultrasound-and-iliac-vein-stenting; englewoodhealth.org/providers/amit-patel; zocdoc.com/doctor/amit-patel-md-293622; coordination/medicare-seed/NJ_groups.csv
 
 ---
 
@@ -250,7 +255,77 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 
 ---
 
-### 15. Wayne Surgical Center
+### 15. Comprehensive Cardiovascular Consultants of NJ (Dr. Anjum Tanwir)
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 700 Rahway Ave, Fl 1, Union, NJ 07083 (NPI and HMH directory; alt. 1620 US Hwy 22 E, Suite 102, Union – doctor's registered address)
+- **Phone:** (908) 451-3544
+- **Website:** None found
+- **Contact:** Dr. Anjum Tanwir, MD, FACC – Owner (NPI authorized official), interventional cardiologist
+- **Email:** Not public – call the office
+- **Specialties:** PAD angioplasty/atherectomy/stenting, interventional cardiology
+- **Notes:** Medicare gap pass 2026-12-14: Medicare 2024 office volume 586 PAD (Dr. Tanwir alone), split between this group and Access Medicine NJ (228 Lafayette St, Newark; internal medicine group, owner Uzma Chatha, also lists 90 Washington St, East Orange). One of the largest unlisted PAD offices in NJ. A second NPI (mobile radiology clinic, 2026) is registered to the same owner. Independent as far as found; verify which address holds the lab.
+- **Sources:** coordination/medicare-seed/NJ_groups.csv; npiregistry.cms.hhs.gov (NPI 1558994566; 1053257469; 1457670739); getcare.hackensackmeridianhealth.org/provider/anjum-tanwir/1592901; doximity.com/pub/anjum-tanwir-md
+
+---
+
+### 16. Apex Heart and Vascular Care (Shah Anuj MD PC)
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 293 Passaic St, Passaic, NJ 07055 (also 591 Franklin Ave, Nutley; listings show Jersey City, Newark (717 Broadway) and more vein offices – verify)
+- **Phone:** (973) 916-0002
+- **Website:** None found
+- **Contact:** Dr. Anuj Shah, MD – Founder and Director (NPI authorized official); Dr. Kunal Brahmbhatt, Dr. Sarina Sachdev
+- **Email:** Not public – call the office
+- **Specialties:** PAD angioplasty/atherectomy, vein ablation, interventional cardiology
+- **Notes:** Medicare gap pass 2026-12-14: Medicare 2024: billing group 120 allocated (74 PAD + 46 vein; 182 unsplit, 3 doctors). Dr. Shah also bills through Garden State Healthcare Associates. A 2022 press release calls it a leading private PAD practice in NJ; Zocdoc shows a vein-clinic network of ~25 North Jersey offices (unverified). Shah also directs the cath lab at Hudson Regional Hospital. Physician-owned as far as found.
+- **Sources:** coordination/medicare-seed/NJ_groups.csv; npiregistry.cms.hhs.gov (NPI 1215445127); getcare.hackensackmeridianhealth.org/provider/anuj-r-shah/1592813; prweb.com/releases/Founder_Director_of_Apex_Heart_and_Vascular_Care_Dr_Anuj_Shah_Named_NJ_Top_Doc/prweb19092090.htm; zocdoc.com/practice/apex-heart-and-vascular-care-vein-clinic-125815
+
+---
+
+### 17. DMAC Vascular Lab LLC
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 946 Bloomfield Ave, Lower Level, Glen Ridge, NJ 07028
+- **Phone:** (973) 743-1121
+- **Website:** None found
+- **Contact:** Dr. Joseph DeGregorio, MD – President (NPI authorized official)
+- **Email:** Not public – call the office
+- **Specialties:** PAD angioplasty/atherectomy/stenting
+- **Notes:** Medicare gap pass 2026-12-14: Medicare 2024: 120 PAD allocated (Dr. Michael Wilderman, vascular surgeon, 240 split with Bergen Surgical Specialists). NPI 2021, taxonomy vascular & interventional radiology; a cardiologist's directory profile also lists the building. No website or owner details found: confirm who runs the lab and that it is independent.
+- **Sources:** coordination/medicare-seed/NJ_groups.csv; npiregistry.cms.hhs.gov (NPI 1023774031); npifinder.com/1023774031/dmac-vascular-lab-llc
+
+---
+
+### 18. Bergen Surgical Specialists, PA
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 211 Essex St, Suite 102, Hackensack, NJ 07601
+- **Phone:** (201) 487-8882 (alt. (201) 820-0050 on Englewood Health's listing)
+- **Website:** None found
+- **Contact:** Dr. Gregory Simonian, MD – President (NPI authorized official); Dr. Michael Wilderman (Chief of Endovascular Surgery, HUMC), Dr. Jinny Lu, Dr. James Geuder
+- **Email:** Not public – call the office
+- **Specialties:** PAD angioplasty/atherectomy, vein; vascular and general surgery
+- **Notes:** Medicare gap pass 2026-12-14: Medicare 2024: billing group 188 allocated (170 PAD + 18 vein; 674 unsplit). Volume is shared: Wilderman also bills via DMAC Vascular Lab, and Dr. David O'Connor (398) bills through 8 groups incl. UVVC's Vascular Health, so the office lab may be elsewhere. Also appears as Byer & Keys PA / Hackensack Vascular Specialists LLC. Private group with HMH and Englewood privileges; verify independence and where office cases are done. Same building as CVR Hackensack (Suite 403), unrelated.
+- **Sources:** coordination/medicare-seed/NJ_groups.csv; npiregistry.cms.hhs.gov (NPI 1003963158); getcare.hackensackmeridianhealth.org/provider/gregory-t-simonian/1593214; englewoodhealth.org/providers/michael-wilderman; doctor.webmd.com/practice/bergen-surgical-specialists-118f9dc7-4703-e211-a42b-001f29e3eb44-overview
+
+---
+
+### 19. Alliance Orthopedics (All Be Healthy LLC; F & D Medical LLC site)
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 1455 Broad St, Suite 250, Bloomfield, NJ 07003 (NPI); vein billing at 2-22 Banta Pl, Fair Lawn and 385 Sylvan Ave, Englewood Cliffs; other sites Union, Randolph, Red Bank, Freehold, East Brunswick, Old Bridge, Toms River
+- **Phone:** (877) 532-7837
+- **Website:** None found
+- **Contact:** Dr. John Cho – Owner / Medical Director (NPI authorized official)
+- **Email:** Not public – call the office
+- **Specialties:** Vein ablation (RF, 36475); orthopedics, interventional pain
+- **Notes:** Medicare gap pass 2026-12-14: Medicare 2024: 300 vein ablations by pain physicians (Dr. John Cho 187 at 385 Sylvan Ave, Englewood Cliffs, where F & D Medical LLC is the co-tenant; Dr. Andrew Sim 113 at Fair Lawn). Formerly NJ Spine and Wellness. Weak fit and unusual billing for a pain practice: confirm a vein service exists before pitching. A 'Senior Director of Credentialing' on a 2026 NPI hints at outside investors – verify ownership.
+- **Sources:** coordination/medicare-seed/NJ.csv; npiregistry.cms.hhs.gov (NPI 1275286148; 1891737227); zocdoc.com/practice/alliance-orthopedics-45441; citybiz.co/?p=914846
+
+---
+
+### 20. Wayne Surgical Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 1176 Hamburg Tpke, Wayne, NJ 07470
@@ -264,7 +339,7 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 
 ---
 
-### 16. Morris County Surgical Center
+### 21. Morris County Surgical Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 3695 Hill Rd, Parsippany, NJ 07054
@@ -278,7 +353,7 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 
 ---
 
-### 17. Gastro-Surgi Center of New Jersey
+### 22. Gastro-Surgi Center of New Jersey
 
 - **Tier:** B – Independent ASC
 - **Address:** 1132 Spruce Dr, Mountainside, NJ 07092
@@ -292,7 +367,7 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 
 ---
 
-### 18. Bergen Gastroenterology PC (endoscopy ASC)
+### 23. Bergen Gastroenterology PC (endoscopy ASC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 466 Old Hook Rd, Suite 1, Emerson, NJ 07630
@@ -306,7 +381,7 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 
 ---
 
-### 19. Teaneck Gastroenterology & Endoscopy Center
+### 24. Teaneck Gastroenterology & Endoscopy Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 1086 Teaneck Rd, Suite 3B, Teaneck, NJ 07666
@@ -321,7 +396,7 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 
 ---
 
-### 20. First GI Endoscopy and Surgery Center
+### 25. First GI Endoscopy and Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 44 State Rt 23, Suite 1, Riverdale, NJ 07457
@@ -335,7 +410,7 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 
 ---
 
-### 21. Ironbound Endo-Surgical Center
+### 26. Ironbound Endo-Surgical Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 24-28 Merchant St, Newark, NJ 07105
@@ -349,7 +424,7 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 
 ---
 
-### 22. Pleasantdale Ambulatory Care
+### 27. Pleasantdale Ambulatory Care
 
 - **Tier:** B – Independent ASC
 - **Address:** 61 Main St, West Orange, NJ 07052
@@ -363,7 +438,7 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 
 ---
 
-### 23. Linden Surgical Center
+### 28. Linden Surgical Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 210 W Saint Georges Ave, Suite 101, Linden, NJ 07036
@@ -377,7 +452,7 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 
 ---
 
-### 24. New Jersey Eye Center
+### 29. New Jersey Eye Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 1 N Washington Ave, Bergenfield, NJ 07621
@@ -391,7 +466,7 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 
 ---
 
-### 25. Northern New Jersey Eye Institute
+### 30. Northern New Jersey Eye Institute
 
 - **Tier:** B – Independent ASC
 - **Address:** 71 2nd St, South Orange, NJ 07079
@@ -405,7 +480,7 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 
 ---
 
-### 26. Bergen-Passaic Cataract Laser and Surgery Center (Bergen-Passaic Eye Surgery Center)
+### 31. Bergen-Passaic Cataract Laser and Surgery Center (Bergen-Passaic Eye Surgery Center)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 18-01 Pollitt Dr, Suite 4, Fair Lawn, NJ 07410
@@ -420,7 +495,7 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 
 ---
 
-### 27. USA Vascular Centers / USA Vein Clinics – North Jersey sites (USA Clinics Group)
+### 32. USA Vascular Centers / USA Vein Clinics – North Jersey sites (USA Clinics Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 272 Main St, Suite A, Orange, NJ 07050 (USA Vascular Center of New Jersey LLC – NPI); 4201 Bergenline Ave, Union City, NJ (verify); 700 Main Ave, Passaic, NJ (verify); a Paramus page also exists (verify)
@@ -435,7 +510,7 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 
 ---
 
-### 28. Center for Vein Restoration – North Jersey sites
+### 33. Center for Vein Restoration – North Jersey sites
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 211 Essex St, Suite 403, Hackensack, NJ 07601; 8901 Kennedy Blvd, Suite 3E, North Bergen, NJ 07047; 206 Bergen Ave, Suite 206, Kearny, NJ 07032; 205 Browertown Rd, Suite 2, Woodland Park, NJ 07424; 25 Lindsley Dr, Suite 310, Morristown, NJ 07960; also a Union site (address not confirmed)
@@ -450,7 +525,7 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 
 ---
 
-### 29. Vein Treatment Clinic – North Jersey sites (VIP Medical Group)
+### 34. Vein Treatment Clinic – North Jersey sites (VIP Medical Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1117 US-46, Suite 205, Clifton, NJ 07013 (Vein Treatment NJ LLC – NPI); 342 Hamburg Tpke, Suite 203, Wayne, NJ 07470 (VIP Medical Group of NJ – NPI); 140 NJ-17, Paramus, NJ 07652 (suite 269 or 103 – verify); 405 Northfield Ave, Suite 204, West Orange, NJ 07052; Woodland Park (address not confirmed); 310 Madison Ave, Fl 3, Morristown, NJ 07960 (NJ Vein Medical LLC – NPI 1851169841, same CEO and phone as Vein Treatment NJ)
@@ -465,7 +540,7 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 
 ---
 
-### 30. Metro Vein Centers – Florham Park (and Wayne)
+### 35. Metro Vein Centers – Florham Park (and Wayne)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 83 Hanover Rd, Suite 260, Florham Park, NJ 07932 (MVC Clinical Practice – NJ PC, NPI); Wayne clinic listed on metroveincenters.com (address not confirmed)
@@ -480,7 +555,7 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 
 ---
 
-### 31. Azura Vascular Care – Woodland Park and Union (Access Care Physicians of NJ / New Jersey Interventional Associates)
+### 36. Azura Vascular Care – Woodland Park and Union (Access Care Physicians of NJ / New Jersey Interventional Associates)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1225 McBride Ave, Suites 116–117, Woodland Park, NJ 07424 (Azura Surgery Center Woodland Park); 1050 Galloping Hill Rd, Suites 101–102, Union, NJ 07083 (Azura Vascular Care Union); also 2401 Morris Ave, Suite W-111, Union
@@ -495,7 +570,7 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 
 ---
 
-### 32. AmSurg-managed ASCs in North Jersey (many co-branded with RWJBarnabas Health)
+### 37. AmSurg-managed ASCs in North Jersey (many co-branded with RWJBarnabas Health)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** North Jersey Gastroenterology & Endoscopy Center, 1825 Route 23, Wayne 07470; Northfield Surgical Center, 741 Northfield Ave, Suite 102, West Orange 07052; Ambulatory Surgical Center of Morris County (Ridgedale Surgery Center), 14 Ridgedale Ave, Suite 120, Cedar Knolls 07927; Gastroenterology Diagnostics of Northern NJ, 205 Browertown Rd, Suite 102, Woodland Park 07424; Affiliated Endoscopy Services of Clifton, 925 Clifton Ave, Suite 100, Clifton 07013; Premier Endoscopy, 164 Brighton Rd, Clifton 07012; Essex Endoscopy Center, 275 Chestnut St, Newark 07105; Endo-Surgi Center (Union), 1201 Morris Ave, Union 07083; Center for Ambulatory Surgery, 1450 Route 22 W, Mountainside 07092; Short Hills Surgery Center, 187 Millburn Ave, Millburn 07041; Hanover Endoscopy, 91 S Jefferson Rd, Whippany 07981; Florham Park Endoscopy Center, 195 Columbia Tpke, Florham Park 07932
@@ -510,7 +585,7 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 
 ---
 
-### 33. USPI / Hackensack Meridian Health JV endoscopy centers (Endoscopy Center of Bergen County, Hackensack Endoscopy Center)
+### 38. USPI / Hackensack Meridian Health JV endoscopy centers (Endoscopy Center of Bergen County, Hackensack Endoscopy Center)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Endoscopy Center of Bergen County (Paramus Endoscopy LLC), 80 Eisenhower Dr, Paramus, NJ 07652; Hackensack Endoscopy Center, 170 Prospect Ave, Suite 10, Hackensack, NJ 07601. Probably also: Metropolitan Surgery Center, 433 Hackensack Ave, Hackensack 07601; Suburban Endoscopy Center, 799 Bloomfield Ave, Suite 101, Verona 07044 (same authorized official as Hackensack Endoscopy – verify)
@@ -525,7 +600,7 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 
 ---
 
-### 34. PE GI Solutions (SCA Health) partner endoscopy centers – North Bergen, Englewood Cliffs, Mountainside
+### 39. PE GI Solutions (SCA Health) partner endoscopy centers – North Bergen, Englewood Cliffs, Mountainside
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Ambulatory Center for Endoscopy (ACE), 7600 River Rd, 4th Fl, North Bergen 07047; Hudson Bergen Endo-Surgical Center (with Holy Name Medical Center), 9226 Kennedy Blvd, Unit A, North Bergen 07047; Northern New Jersey Center for Advanced Endoscopy (Gastroenterology Group of Northern NJ + Englewood Health), 270 Sylvan Ave, Suite 100, Englewood Cliffs 07632; Garden State Endoscopy & Surgery Center (with RWJBarnabas), 200 Sheffield St, Suite 101, Mountainside 07092
@@ -540,7 +615,7 @@ NPI numbers, addresses and phones were checked in the NPI registry API (npiregis
 
 ---
 
-### 35. Atlantic Health System JV surgery centers (Atlantic Surgery Centers)
+### 40. Atlantic Health System JV surgery centers (Atlantic Surgery Centers)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Atlantic Surgery Center at Paramus, 3025 Paramus Park, Paramus 07652; Atlantic North Surgical Center, 111 Wanaque Ave, Pompton Lakes 07442; Atlantic Surgery Center at Union (Union Surgery Center LLC), 1000 Galloping Hill Rd, Union 07083; Summit Atlantic Surgery Center, 140 Park Ave, Florham Park 07932
