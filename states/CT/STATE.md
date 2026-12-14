@@ -17,7 +17,7 @@ Owned by the **CT state chat**. Only that chat edits this folder (helpers write 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search CT <folder>`.
 
-First three CT areas done (79 facilities: 15 A, 22 B, 42 C). All 7 CT areas done (2026-12-11): 93 facilities, 17 A, 24 B, 52 C (after the flags pass). No further CT areas planned.
+First three CT areas done (79 facilities: 15 A, 22 B, 42 C). All 7 CT areas done (2026-12-11): 93 facilities, 17 A, 24 B, 52 C (after the flags pass). Medicare gap pass (2026-12-14): no new rows, still 93; Fairfield notes updated. No further CT areas planned.
 
 ## Where to look
 - NPI registry API (npiregistry.cms.hhs.gov) and data.cms.gov (CMS ASC list): reachable.
@@ -179,3 +179,15 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - **chains.md updates:** drop the probable K&H Medical CT (Cromwell) site from USA Clinics Group, and the Greenwich ortho/neuro JV from Yale New Haven Health. The Danbury-affiliated Surgical Center of Ridgefield and Norwalk Surgery Center now carry Northwell Health in `chain`.
 - **Side note, not checked:** a search snippet of USA Vein Clinics' CT page showed only Fairfield ("coming soon") and North Haven, not Waterford. Waterford (New London, C) may need a recheck.
 
+
+**Medicare gap pass 2026-12-14:** CT stays **93 (A 17 · B 24 · C 52)**; no area counts change (added 0 in every area). Worked all 6 unlisted non-hospital sites in `coordination/medicare-seed/CT.csv` with 50+ office services and the 5 unlisted non-hospital groups with 50+ in `CT_groups.csv`, using the NPI registry API and web search. Fairfield files rebuilt. Nothing was sent, no emails guessed.
+- **Added:** none. Every site was a co-tenant or registration address for a practice we already list.
+- **Already listed (notes, sources and 2024 volumes added to the Fairfield rows):**
+  - **The Vascular Experts** (Fairfield, A), via Southern Connecticut Vascular Center LLC's NPI practice locations and each doctor's NPI: Old Saybrook 599 Middlesex Tpke (Muhs, 142: 131 vein); Stamford 215 Stillwater Ave Ste A (Bauer, 141 dialysis access; "Heart Center PLLC", Unit B, is a co-tenant cardiology entity); Manchester 360 Tolland Tpke Ste 1A (Ranaudo, Litzendorf, 112; "Sports Medicine and Orthopedic Surgery PC" is a co-tenant); Middletown (Shue, 91: registered at Middlesex Hospital's 540 Saybrook Rd building, but her NPI is TVE's 400 Saybrook Rd and she bills via TVE, so **not** hospital-employed; covered, not dropped); Danbury 7 Germantown Rd Ste 2B (Chandler, 68: 46 PAD incl. atherectomy; "Quest Diagnostics" is a co-tenant); New London 2 Shaws Cove Ste 203 (Ma, 53).
+  - **Rhode Island Vascular Center, LLC** (group, 168 allocated / 336 unsplit) = **The Vascular Experts - Rhode Island** (NPI 1427607332 DBA; mailing = TVE Shelton office). Westerly, Warwick, Wakefield RI plus New London CT. Noted on the TVE row, not a separate row.
+  - **Vascular CT PLLC** (group, 183 vein) = Vascular Care Connecticut (Fairfield, A; Drs. Gagne, Li). Note added. A Dr. Benjamin Chandler is now at TVE Danbury (2025 NPI), so the old "Chandler at VCC Ridgefield" note is marked verify.
+  - **Vein Institute, Inc.** (group, 58 allocated / 117 unsplit) = Vein Institute of Connecticut (Fairfield, A). Dr. Pappas (Shelton, 39) also bills via CVR; noted.
+  - **Starling Physicians PLLC** (group, 575, almost all dialysis access) = Starling Physicians Access Center (Hartford, C, VillageMD). No change.
+- **Dropped:** Griffin Faculty Physicians Inc (group, 67 vein, Dr. Michael Sergi): Griffin Hospital's employed physician group (griffinhealth.org: he joined Griffin Faculty Physicians, Ivy Brook Rd, Shelton; Chief of Vascular Surgery at Griffin per Zocdoc). Hospital-employed.
+- **Chains (for chains.md section 2):** **The Vascular Experts** is now **3 states**: add RI (Rhode Island Vascular Center, LLC dba The Vascular Experts - Rhode Island, NPI 1427607332: Westerly, Warwick, Wakefield; RI is outside our states, so note only). Its 2024 Medicare office billing (vein, PAD incl. atherectomy, dialysis access) at Watertown, Old Saybrook, Stamford, Manchester, Middletown, Danbury and New London confirms office procedure work across CT, so "office suite not confirmed" can be dropped from its chains note.
+- **Questions:** none.
