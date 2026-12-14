@@ -613,6 +613,68 @@
         "npiregistry.cms.hhs.gov (NPI 1679732531, 1427500891)",
         "doctor.webmd.com/practice/american-access-care-a7cbf8c7-4703-e211-a42b-001f29e3eb44"
       ]
+    },
+    {
+      "tier": "A",
+      "facility": "PRINE Health – PRINE Vascular & PRINE Vascular Access (PRINE Health Medical Group, PLLC)",
+      "type": "Nephrology group with outpatient vascular lab and dialysis-access center (office work confirmed by 2024 Medicare billing)",
+      "specialties": "Dialysis access (fistulagram, angioplasty, declot, AV fistula), PAD angioplasty/atherectomy, embolization",
+      "address": "HQ 1129 Northern Blvd, Ste 101, Manhasset, NY 11030; PRINE Vascular Access 77 N Centre Ave, Ste 300, Rockville Centre, NY 11570 (PRINE site, search snippet); Dr. Panetta 600 Northern Blvd, Ste 115, Great Neck, NY 11021; group NPI address 314 Demott Ave, Rockville Centre, NY 11570",
+      "phone": "(516) 365-5570 (HQ, NPI); Great Neck (516) 482-8220",
+      "website": "prinehealth.com",
+      "contact": "Dr. Simon Prince – CEO (press release; NPI official); Dr. Thomas Panetta, MD, FACS – Chief, PRINE Vascular Access; Dr. Dan Simon – Chief, PRINE Vascular (2020 release)",
+      "email": "Not public – call the office",
+      "notes": "Medicare 2024 (billing group 'Prine Health Medical Group, PLLC'): 648 dialysis-access services allocated, 871 unsplit, across 4 sites the seed listed separately: Great Neck 600 Northern Blvd (Panetta, 424 – seed named it 'Mjg Spine Surgery PC', a co-tenant); Massapequa Park 450 Sunrise Hwy (Dr. Amit Shah, 302: 232 PAD, 37 dialysis, 33 embo; his NPI lists PRINE's Great Neck/Bellmore/New Hyde Park offices – likely PRINE Vascular, confirm); Brooklyn 1915 Ocean Ave, Midwood (Dr. Rafik Moufid, 259 dialysis; PRINE lists him; also bills via Health Shared Physicians PLLC); Bay Shore 15 Park Ave (Dr. John Tomasula, 188; also Flatlands Medical Associates, Brooklyn additions). Physician-led nephrology group (CEO is a nephrologist); ownership/investors not confirmed – tier C if a PE platform or dialysis chain owns it. Launched PRINE Vascular (outpatient lab) Oct 2020. Not the Azura site at 900 Northern Blvd (already a tier-C row).",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "prinehealth.com/prine-health-locations (search result)",
+        "prinehealth.com/blog/prine-vascular-press-release (search result)",
+        "npiregistry.cms.hhs.gov (NPI 1144790163, 1053267369; Panetta 1184601072; Shah 1396067682; Moufid 1184887101; Tomasula 1891701975)",
+        "zocdoc.com/doctor/thomas-panetta-md-facs-601055",
+        "data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (via coordination/medicare-seed/NY.csv)",
+        "CMS Revalidation Clinic Group Practice Reassignment, 2026-12 (via coordination/medicare-seed/NY_groups.csv)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "Vitale Vein & Vascular Center (Dr. Gerard F. Vitale)",
+      "type": "Vascular surgery / vein office (office ablation confirmed by 2024 Medicare billing)",
+      "specialties": "Varicose and spider veins, RF ablation, vein mapping, lymphedema",
+      "address": "1 School St, Ste 205, Glen Cove, NY 11542 (2nd office 25 Central Park Rd, Plainview, NY 11803 per Medifind – verify)",
+      "phone": "(516) 759-5559 (NPI); alt. (516) 234-5989 (Superpages)",
+      "website": "None found",
+      "contact": "Dr. Gerard F. Vitale, MD – Vascular Surgeon, owner",
+      "email": "Not public – call the office",
+      "notes": "Medicare 2024: 202 office services (vein: 36475 ×202, RF ablation). The seed named the site 'Charles Evans Center, Inc', a co-tenant at the same building. Independent solo practice; affiliations Glen Cove, Syosset, Huntington, Plainview hospitals (Northwell) – confirm not employed. NPI 1396801759.",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1396801759)",
+        "mapquest.com/us/new-york/gerard-f-vitale-md-vitale-vein-vascular-center-1501135",
+        "superpages.com/glen-cove-ny/bpp/vitale-vein-vascular-center-572988030",
+        "medifind.com/doctors/gerard-f-vitale/9298481",
+        "data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (via coordination/medicare-seed/NY.csv)"
+      ]
+    },
+    {
+      "tier": "A",
+      "facility": "The Huntington Heart Center (Rajeswara Rao Patcha, MD, PC)",
+      "type": "Interventional cardiology practice – office vein and PAD work (2024 Medicare billing)",
+      "specialties": "Interventional cardiology, vein ablation, PAD",
+      "address": "172 E Main St, Huntington, NY 11743",
+      "phone": "(631) 385-0022",
+      "website": "None found",
+      "contact": "Dr. Rajeswara Patcha, MD – President (NPI authorized official); Dr. Sotir Polena, MD – Interventional Cardiologist",
+      "email": "Not public – call the office",
+      "notes": "Medicare 2024: 108 office services (95 vein RF ablation, 13 PAD) by Dr. Polena. Weak fit: Polena also bills through North Shore-LIJ Medical Group at North Nassau (Northwell) – confirm the practice is still independent. Healthgrades shows an older Farmingdale address (206 Fallwood Pkwy).",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1609851807, 1023206505)",
+        "doctor.webmd.com/practice/huntington-heart-center-b1c3afc7-4703-e211-a42b-001f29e3eb44",
+        "data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (via coordination/medicare-seed/NY.csv)"
+      ]
     }
   ]
 }

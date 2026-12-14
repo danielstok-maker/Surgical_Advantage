@@ -488,6 +488,27 @@
         "wadsworth.org/node/559689 (Bronx Endovascular, Zaher Hamadeh MD)",
         "mapquest.com (Zaher Hamadeh, MD)"
       ]
+    },
+    {
+      "tier": "A",
+      "facility": "Kidney Medical Associates PLLC",
+      "type": "Nephrology group – dialysis-access work billed through the group (2024 Medicare; site to confirm)",
+      "specialties": "Nephrology, dialysis access",
+      "address": "34 Marconi St, Ste 100, Bronx, NY 10461 (2nd site 2452 Bronx Park East)",
+      "phone": "(718) 794-1200 (NPI); alt. (718) 655-4956",
+      "website": "None found",
+      "contact": "Jo Scarano – Practice Administrator (NPI authorized official); nephrologists incl. Dr. Alan S. Friedman, Dr. Gill Frei, Dr. Bernard Weiner",
+      "email": "Not public – call the office",
+      "notes": "Medicare 2024: Dr. Zaher Hamadeh billed 259 office dialysis-access services (36902 ×127) registered at a Manhattan home address; his billing groups are Kidney Medical Associates PLLC, Israel Schur MD PLLC and Noam Spinowitz MD PLLC. Dr. Alexander Parpas (Nyack, 260 dialysis) also bills through this group. Where the procedures are done is not public – confirm KMA runs an office access suite. Physicians are Montefiore-affiliated but the PLLC is private. Org NPI 1578933461 (updated 2026-03).",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1578933461; Hamadeh 1043226251)",
+        "doctor.webmd.com/practice/kidney-medical-associates-pllc-1fbf78c7-4703-e211-a42b-001f29e3eb44-physicians/alpha/all",
+        "montefioreeinstein.org/profiles/1598867285/alan-s-friedman",
+        "data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (via coordination/medicare-seed/NY.csv)",
+        "CMS Revalidation Clinic Group Practice Reassignment, 2026-12 (via coordination/medicare-seed/NY_groups.csv)"
+      ]
     }
   ]
 }

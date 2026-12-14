@@ -7,11 +7,12 @@ Owned by the **NY state chat**. Only that chat edits this folder (helpers write 
 | Area | Folder | Status | Notes |
 |---|---|---|---|
 | Brooklyn | `brooklyn` | Done | 25 prospects (A 8, B 12, C 5). Searched 2026-12-10. #8 Vascular Institute of NY may be closed. Chains already logged in coordination/chains.md. |
+| Brooklyn (additions) | `brooklyn-additions` | Done | 8 prospects (A 8), list only. Medicare gap pass 2026-12-14: new Brooklyn rows kept apart from the original 25 (which stay as is). Office dialysis-access, PAD and vein sites found in 2024 Medicare billing: Vascular Access Associates (Gelbfish, 904 dialysis), Sorin Medical, NY Vascular Medicine (Pukin), NY Vein Treatment Center (Khitin), Flatlands Medical Associates, Park Slope Cardiology, Sinai Diagnostics & IR, A & E Medical (ownership unclear). |
 | Queens | `queens` | Done | 21 prospects (A 5, B 10, C 6), list only. Searched 2026-12-11; registry-verified 2026-12-11 (NPI, CMS POS Q3 2026, CMS ASC quality, 2024 Medicare billing); 14 rows "Verified". Added Mackool Eye Institute (Astoria) and EMU Surgical Center (Glendale), both B. Queens Surgical Center confirmed open; Mason Eye Surgery Center renamed APEX Eye Surgery Center (same owner); Medex is a CMS-certified ASC. Office labs confirmed by 2024 billing: Heart Vein NYC, Ankur Shah. Flushing Vascular Center removed 2026-12-11 (Dr. Majlessi's second site; listed once in Westchester). Uncertain: Hillside DTC (Medicare terminated 2017), NY Surgery Center Queens. Weak: Lucio Flores (may be hospital-employed), NY Heart & Vascular (office lab unconfirmed). |
-| Manhattan | `manhattan` | Done | 37 prospects (A 12, B 14, C 11), list only. Searched 2026-12-11. ~30 Medicare ASCs; hospital JV ASCs share tier-C rows. Office labs confirmed by 2024 billing: OMNY Medical Group and Dr. Sartawi's Empire Vascular (shared suite at 1041 3rd Ave — pitch once). Other top A: Gotham Vascular Surgery (Dr. Pamoukian), Fox Vein & Vascular (its extra addresses are Azura sites — verify independence), The Vein Treatment Center, Vein & Knee Pain Vascular Group. B: Gramercy Surgery Center, Fifth Avenue SC, West Side GI (Frontier). Uncertain: MetroVascular LLC, Elite Veins NY. |
-| Bronx | `bronx` | Done | 24 prospects (A 6, B 11, C 7), list only. Searched 2026-12-11. Independent OBLs thin. Top A: East Tremont Vascular Health Care (Dr. Mayank Patel; office atherectomy and dialysis access confirmed by 2024 billing), Swift Vein and Vascular (Dr. Goyal; office lab unconfirmed, also a Scarsdale office), Interboro Heart & Vascular, NYVC & Co (status uncertain). NY Cardiac and Vascular Medical removed (Dr. Gujja's site; listed under Long Island). B: all Bronx ASCs from CMS POS. |
-| Staten Island | `staten-island` | Done | 16 prospects (A 3, B 8, C 5), list only. Searched 2026-12-11. Small area: 3 Medicare ASCs (pain ASC removed). Top A: NY Cardiac & Vascular PLLC (office atherectomy/stenting confirmed by 2024 billing); Dr. Dossa (1101 Victory Blvd; office dialysis-access angioplasty and vein ablation in 2024 billing — confirm not Northwell-employed). B: Empire Center for Special Surgery, Staten Island Endoscopy Center (Triborough GI). Vein Specialist Centers is a note (listed under NJ North Jersey). Dropped in clean-up: BG Medical (no office procedures billed), Victory Endoscopy and DLD Endoscopy (inactive). |
-| Long Island (Nassau & Suffolk) | `long-island` | Done | 31 prospects (A 9, B 12, C 10), list only. Searched 2026-12-11. ~30 Medicare ASCs; hospital/Optum JV ASCs grouped into tier-C rows. Office labs confirmed by 2024 billing: Suffolk Vascular Associates (Dr. Pollina), LI Heart & Vascular Specialists (Dr. Gujja; also a Bronx site), Vascular Surgery Associates of Suffolk (Dr. Pulipati). Renal Focus ASC moved to C (Azura). Dropped: Ainsworth (pain-only), LI Vein Care & Surgery (inactive), Heart and Health Medical (no office procedures billed). |
+| Manhattan | `manhattan` | Done | 38 prospects (A 13, B 14, C 11), list only (+1 A in the Medicare gap pass 2026-12-14). Searched 2026-12-11. ~30 Medicare ASCs; hospital JV ASCs share tier-C rows. Office labs confirmed by 2024 billing: OMNY Medical Group and Dr. Sartawi's Empire Vascular (shared suite at 1041 3rd Ave — pitch once). Other top A: Gotham Vascular Surgery (Dr. Pamoukian), Fox Vein & Vascular (its extra addresses are Azura sites — verify independence), The Vein Treatment Center, Vein & Knee Pain Vascular Group. B: Gramercy Surgery Center, Fifth Avenue SC, West Side GI (Frontier). Uncertain: MetroVascular LLC, Elite Veins NY. |
+| Bronx | `bronx` | Done | 25 prospects (A 7, B 11, C 7), list only (+1 A in the Medicare gap pass 2026-12-14). Searched 2026-12-11. Independent OBLs thin. Top A: East Tremont Vascular Health Care (Dr. Mayank Patel; office atherectomy and dialysis access confirmed by 2024 billing), Swift Vein and Vascular (Dr. Goyal; office lab unconfirmed, also a Scarsdale office), Interboro Heart & Vascular, NYVC & Co (status uncertain). NY Cardiac and Vascular Medical removed (Dr. Gujja's site; listed under Long Island). B: all Bronx ASCs from CMS POS. |
+| Staten Island | `staten-island` | Done | 17 prospects (A 4, B 8, C 5), list only (+1 A in the Medicare gap pass 2026-12-14). Searched 2026-12-11. Small area: 3 Medicare ASCs (pain ASC removed). Top A: NY Cardiac & Vascular PLLC (office atherectomy/stenting confirmed by 2024 billing); Dr. Dossa (1101 Victory Blvd; office dialysis-access angioplasty and vein ablation in 2024 billing — confirm not Northwell-employed). B: Empire Center for Special Surgery, Staten Island Endoscopy Center (Triborough GI). Vein Specialist Centers is a note (listed under NJ North Jersey). Dropped in clean-up: BG Medical (no office procedures billed), Victory Endoscopy and DLD Endoscopy (inactive). |
+| Long Island (Nassau & Suffolk) | `long-island` | Done | 34 prospects (A 12, B 12, C 10), list only (+3 A in the Medicare gap pass 2026-12-14). Searched 2026-12-11. ~30 Medicare ASCs; hospital/Optum JV ASCs grouped into tier-C rows. Office labs confirmed by 2024 billing: Suffolk Vascular Associates (Dr. Pollina), LI Heart & Vascular Specialists (Dr. Gujja; also a Bronx site), Vascular Surgery Associates of Suffolk (Dr. Pulipati). Renal Focus ASC moved to C (Azura). Dropped: Ainsworth (pain-only), LI Vein Care & Surgery (inactive), Heart and Health Medical (no office procedures billed). |
 | Westchester | `westchester` | Done | 21 prospects (A 8, B 5, C 8), list only. Searched 2026-12-11. Very consolidated; CMS shows 7 active Medicare ASCs. Office work confirmed by 2024 billing: Jain Cardiovascular (Yonkers), MAJ Surgery / Rye Vein Laser Center (Dr. Majlessi, active; also covers his Flushing site), Special Procedures Physicians (Dr. Katz, Mount Kisco — ~820 office dialysis-access procedures), Westchester Vascular (Dobbs Ferry, active). Also Vein Institute of Westchester (Dr. Gioscia). B: Surgical Specialty Center of Westchester (20% Northwell). Dropped: 2 pain-only practices, Rye Eye Surgery and Northeast Surgery (inactive). |
 | Hudson Valley (Orange, Rockland, Dutchess, Ulster, Putnam) | `hudson-valley` | Done | 16 prospects (A 3, B 9, C 4), list only. Searched 2026-12-11. Thin, mostly hospital-owned. Tier A from 2024 office Medicare billing (PAD, vein, dialysis-access codes) — only 3 independents qualify: Epic Heart and Vascular Care (Dr. Rishi Bajaj, Suffern + 5 Orange/Sullivan sites; busy office lab), Rockland Thoracic & Vascular / Palisades Vein Center (Pomona; office dialysis access + vein; confirm independent of Columbia), Cardiovascular & Medical Assoc. of the Hudson Valley (Fishkill; vein only). All 11 Medicare ASCs listed (9 B; Crystal Run and Central NY Eye Center C, Optum). Top B: Bridgeview Endoscopy, Dutchess Ambulatory Surgical Center, Putnam GI. Uncertain: Grand Street GI (may be WMCHealth), Hudson Valley Ambulatory Surgery (Garnet stake?). Dutchess ASC now at 325 Founders Way (Eastdale Village). |
 | Albany / Capital Region | `albany` | Done | 15 prospects (A 2, B 10, C 3), list only. Searched 2026-12-11. Albany Med (incl. Saratoga, Glens Falls, Columbia Memorial and the former Vascular Group), St. Peter's/Trinity and Ellis employ nearly all vascular/IR/interventional cardiology. One real independent office lab: Vascular Health Partners of Community Care Physicians (Latham; Dr. Mehta, office atherectomy/stents/IVUS in 2024 billing; CCP is physician-owned, one deal could cover its vein and endoscopy suites). Weak A: Capital Cardiology Associates (imaging + little vein work; Dr. DeLago also an Albany Med director). B: OrthoNY ASCs (4 sites, 52% of Everett Road SC), Saratoga-Schenectady Endoscopy, eye ASCs. Uncertain: St. Peter's Surgery & Endoscopy Center (C if hospital majority), Malta Center (B if Bone & Joint majority), new OrthoNY Saratoga site. NY Nephrology & Dialysis Access Surgery dropped (hospital-setting only). |
@@ -22,7 +23,7 @@ Owned by the **NY state chat**. Only that chat edits this folder (helpers write 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search NY <folder>`.
 
-All NY areas done (NYC area 2026-12-11; upstate 2026-12-11).
+All NY areas done (NYC area 2026-12-11; upstate 2026-12-11). Medicare gap pass 2026-12-14: +14 (Brooklyn additions 8, Long Island 3, Manhattan 1, Staten Island 1, Bronx 1); NY total now 249 in the 12 areas with prospects.json, plus Brooklyn 25 = 274.
 
 ## Where to look
 NYS DOH facility listings (profiles.health.ny.gov), NPI registry, CMS ASC list.
@@ -200,3 +201,65 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - **New NY counts:** Queens 21 (A 5, B 10, C 6); Hudson Valley 16 (A 3, B 9, C 4). All others unchanged. NY total: 235 in the 11 areas with prospects.json, plus Brooklyn 25 = 260.
 - **Still "verify":** Central NY Eye Center ownership (DOH); Dr. Dossa not Northwell-employed; Manhattan Surgery Center (check whether Mount Sinai West still holds equity; C if majority); Kips Bay–Covenant tie (directory only); Frontier's current role at Flushing Endoscopy.
 
+**Medicare gap pass 2026-12-14:** NY +14 rows, all tier A. NY total is now **249** in the 12 areas with prospects.json, plus Brooklyn 25 = **274** (was 260).
+
+Scope:
+- the 18 unlisted, non-hospital `NY.csv` sites with 100+ office services;
+- the 24 matching `NY_groups.csv` groups;
+- the 7 Brooklyn AcuityMD sites.
+
+Checks: every candidate was checked against the NPI registry API and web directories. Page fetching is blocked here (prinehealth.com too), so site facts come from search results. Each new row's notes give its Medicare 2024 office volume and code mix. Nothing was sent, and no emails were guessed.
+
+- **Added (14 A):**
+  - **Brooklyn (additions), new folder `brooklyn-additions`, +8:**
+    - Vascular Access Associates PC: Dr. Gary Gelbfish, 2502 Avenue I, 904 dialysis access.
+    - Sorin Medical PC: 8718 Bay Pkwy + 1110 Pennsylvania Ave. Group view 853 unsplit / 216 allocated, mostly PAD.
+    - New York Vascular Medicine: Dr. Lev Pukin, 3049 Ocean Pkwy, 459 (353 PAD). Dr. Bezuevsky's vein office is in the same building.
+    - New York Vein Treatment Center: Dr. Lev Khitin, 406 15th St / 44 Court St, 366 vein. 15th St may be closed.
+    - Flatlands Medical Associates PLLC: Dr. Moro Salifu, 3839 Flatlands Ave, 474 dialysis access (group view). Confirm it isn't the SUNY Downstate faculty practice.
+    - Park Slope Cardiology PC: Dr. Vinod Patel, 53 PAD.
+    - Sinai Diagnostics & IR: Dr. Kolesnikov, 34 vein. Weak fit.
+    - A & E Medical: 2174 Flatbush Ave, 91 PAD + 29 vein. Ownership unclear; see chains.
+  - **Long Island +3:**
+    - PRINE Health (PRINE Vascular + PRINE Vascular Access), one row for 4 seed sites:
+      - Great Neck: the "Mjg Spine Surgery PC" row, Dr. Panetta, 424.
+      - Massapequa Park: Dr. Amit Shah, 302 incl. 232 PAD.
+      - Brooklyn Midwood, 1915 Ocean Ave: Dr. Moufid, 259.
+      - Bay Shore: Dr. Tomasula, 188.
+      - Group: 648 allocated, 871 unsplit.
+    - Vitale Vein & Vascular Center: Glen Cove, 202 vein. This is the "Charles Evans Center" seed row, a co-tenant.
+    - The Huntington Heart Center: Dr. Patcha / Dr. Polena, 108. Polena also bills through Northwell, so confirm independence.
+  - **Manhattan +1:** Vascular Surgical Associates PLLC: Dr. Elizabeth Harrington, 1115 5th Ave, 139 vein.
+  - **Staten Island +1:** Island Nephrology Services PC: 470 Seaview Ave, 1,015 dialysis access (Dr. Shtaynberg). **Caution:** his NPI lists six NY American Access Care (Azura) centers and he bills through AAC, so much of this volume may be done at Azura sites. Confirm the group has its own access suite. If not, it is a referral source, not a buyer.
+  - **Bronx +1:** Kidney Medical Associates PLLC (34 Marconi St), for Dr. Hamadeh (259 dialysis access, registered at a home address) and Dr. Parpas (Nyack, 260). It is not known where the procedures are done; verify.
+- **Already listed (volume added to the existing row's notes):**
+  - Raisa Katz, Mt. Kisco (848): Westchester Special Procedures Physicians.
+  - Complete Heart & Vascular Care, 2051 Flatbush (Goldberg & Pellegrini address): Queens row Ankur Shah / Complete Heart and Vascular Care.
+  - Hudson Valley Thoracic & Vascular Assoc. PLLC (Goshen, group 566 unsplit): the Orange County arm of Rockland Thoracic & Vascular (same president). Noted on the Hudson Valley row.
+  - AMP of NY (Syracuse): already listed.
+  - Daniel Novick (2361 Nostrand Ave, Brooklyn, 779 mostly PAD, not on the work list because of hospital billing ties): 2361 Nostrand is Dr. Sartawi's Brooklyn site on the Manhattan Empire Vascular row. Novick's tie to Sartawi is not confirmed. He also bills SimonMed, Jamaica Hospital (TJH) and Florida groups, so he may be a travelling radiologist.
+- **Dropped:**
+  - Daniel Bodmer (615 E 14th St, 514 embolization): an apartment address. He bills through Anne Arundel Urology (MD) and Medical Center Radiologists (VA), so he is a travelling prostate-embolization IR with no NY office.
+  - American Access Care, 403 E 91st St (462): Dr. Shurin is an AAC physician at all NY AAC sites, and this is not a center address. AAC Manhattan is already listed.
+  - Kidney Care of Brooklyn & Queens / AAC, 577 Prospect Ave (109): Azura. The old listing says permanently closed, and AAC Brooklyn is already Brooklyn #25.
+  - Nassau Health Care Corp (NUMC, 184): a hospital. Its doctors bill through USA Clinics entities.
+  - Valley Stream Medical of New York LLC, 2511 Ocean Ave (109): this is the **USA Vein Clinics** Sheepshead Bay site (Brooklyn #21 chain row).
+  - Radiology Associates of Main Street PC (Flushing, 150 dialysis access): 56-45 Main St is NewYork-Presbyterian Queens' medical-group building, and Dr. Shao is listed by NYP. Likely hospital-based; see questions.
+  - Quantum Cardiovascular / Brooklyn Nuclear Spect Imaging (81 Willoughby St): a nuclear-cardiology imaging network (~15 NPIs, Dr. Robert Vaccarino). No peripheral billing or lab found.
+  - Group-file leads, not added:
+    - Empire State Radiology, Simonmed, Victory Medical, Howard John Simon MD PC, Florida Radiology Imaging, Ahava Medical: shared-radiologist inflation (Ahmad, Novick, Berkowitz).
+    - Middletown Medical PC: a 310-doctor multispecialty group. Its volume comes from Sorin and Epic doctors.
+    - North Shore-LIJ and TJH Medical Services: hospital.
+    - Cogent Medical Care: large hospitalist-type group (679 members). Its volume is Dr. Parpas / Dr. Elsheshtawy.
+    - Kings Highway Best Medical PC: Sorin doctors, noted on the Sorin row.
+    - Health Shared Physicians PLLC: Dr. Moufid, covered by PRINE.
+- **Chains / chains.md:**
+  - **USA Clinics Group:** new Brooklyn site 2511 Ocean Ave, Ste 102 (USA Vein Clinics; billing entity Valley Stream Medical of New York LLC). Billing entities seen in NY: Starrett City Medical, Bushwick Medical, Corona Medical, Valley Stream Professional Medical Services, New York Professional Medical Services (Brooklyn 2444 86th St), K & H Medical PLLC.
+  - **Metro Vein Centers:** Medicare billing entity is **New Jersey Medical Services Group LLC** (NY 295 vein: Drs. Justin Ha, Derrick Eng, Jason Cumbers, Miguel Oquendo Guerra). All its NY sites are already listed.
+  - **Azura / American Access Care:** interventional nephrologists Dr. Norbert Shtaynberg and Dr. Sergiy Shurin each list the same 6 NY AAC centers on their NPIs (Brooklyn, Bronx, Great Neck, East Patchogue, Manhattan, Queens Village). A 100 Hospital Rd Ste 203, East Patchogue site appears on their NPIs; the LI row lists Hauppauge instead (verify).
+  - **PRINE Health** (Long Island nephrology group, CEO Dr. Simon Prince): runs PRINE Vascular (outpatient lab, 2020) and PRINE Vascular Access. Its doctors work in Nassau, Suffolk and Brooklyn. Worth a row in the independent multi-site groups section. It is tier A on the assumption that physicians own it.
+- **Questions:**
+  - Island Nephrology and Kidney Medical Associates: both are tier A on volume billed through the group. If their nephrologists do the work at Azura centers, should they stay as referral-source rows or be dropped?
+  - Radiology Associates of Main Street (NYP Queens' radiology group, 150 office dialysis-access services at an NYP building): left out as hospital-based. Add it if main treats a hospital-contracted private radiology PC as independent.
+  - A & E Medical: tier A, or C (USA Clinics Group) if Dr. Esses' K&H Medical link means USA Clinics runs it?
+  - Not on the work list but seen in the seed: Endion Medical Healthcare PC, 160 N Midland Ave, Nyack (Dr. Parpas, 260 dialysis access; hospital-flagged via University Physicians of Brooklyn). Hudson Valley may want a look; it could belong to Kidney Medical Associates.

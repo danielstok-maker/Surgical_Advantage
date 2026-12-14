@@ -1,4 +1,4 @@
-# Manhattan, NY GPO outreach: 37 prospects
+# Manhattan, NY GPO outreach: 38 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -26,31 +26,32 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 | 10 | A | OMNY Medical Group (formerly OMNY Vein & Cardiovascular; OMNI Medical of NY, PC) | Cardiology + vein practice with office peripheral/vein procedures (per 2024 Medicare billing) – multi-site; possible affiliated ASC | 1041 3rd Ave, Suite 201, New York, NY 10065 (Vitals); OMNI Medical of NY, PC: 115 E 57th St, Suite 1240, New York, NY 10022 (NPI). Also Bronx and Washington Heights sites (addresses not confirmed) | (833) 666-9834 (Vitals); (212) 319-3977 (OMNI Medical of NY NPI) | Dr. Ali Aboufares – Owner, cardiologist (NPI authorized official for OMNI Medical of NY, PC). Administrator not public |
 | 11 | A | Empire Vascular / Empire State Interventional & Endovascular Medicine / Integra Vascular (Dr. Rami Sartawi) | Interventional radiology vascular practice (OBL – office atherectomy per 2024 Medicare billing) – multi-site | Manhattan: 1041 3rd Ave, Suite 201, New York, NY 10065 (Sartawi NPI location, updated 2026-03; same suite as OMNY Medical Group); alt. 635 Madison Ave, New York, NY 10022 (directory). Long Island: 377 Pearsall Ave, Ste B, Cedarhurst, NY 11516 (company NPIs) and 14 Franklin Pl, Woodmere (Integra Vascular – verify). Brooklyn: 2361 Nostrand Ave, Brooklyn, NY 11210. Bronx: 3620 E Tremont Ave | (212) 319-3977 (Sartawi NPI, Manhattan); (516) 862-4900 (Cedarhurst company NPIs) | Dr. Rami Sartawi, MD, RPVI – President (company NPIs); Medical Director, Integra Vascular since 2021; diagnostic and interventional radiologist |
 | 12 | A | Elite Veins NY (with NY Center for the Prevention of Heart Disease) | Cardiology + vein office | 136 E 57th St, Suite 1001, New York, NY 10022 | Not confirmed – see Zocdoc/Doximity listing | Dr. Bradley Radwaner, MD, FACC – Founder & Medical Director (cardiologist; Lenox Hill privileges per press release) |
-| 13 | B | Gramercy Surgery Center, Inc. | Multi-specialty ASC (4 ORs, Medicare-certified; accredited by AAAHC per CMS POS) – multi-site | 380 2nd Ave, 10th Fl, Suite 1000, New York, NY 10010 | (212) 254-3570 (NPI); alt. (212) 254-5350 (CMS) | Austin Cheng – CEO (NPI authorized official) |
-| 14 | B | Fifth Avenue Surgery Center, LLC (with 305 E 47th St extension clinic) | Multi-specialty ASC – 2 sites (Medicare-certified; main site accredited by AAAHC per CMS POS, extension clinic no accreditor named) | 1049 5th Ave, New York, NY 10028; extension clinic 305 E 47th St, New York, NY 10017 | (212) 772-6667 (NPI/CMS); extension clinic (631) 495-5262 (CMS) | Anthony DeGradi – Managing Partner (NPI authorized official, updated 2026-12-10) |
-| 15 | B | New York Center for Ambulatory Surgery / Midtown Surgery Center | Multi-specialty ASC (4 ORs, Medicare-certified; accredited by AAAHC per CMS POS) | 1210 2nd Ave, New York, NY 10065 | (646) 928-5900 (NPI/CMS); alt. (212) 751-2100 (Midtown Surgery Center NPI) | Ashley Poulos – Administrator (NPI authorized official for both entities) |
-| 16 | B | Kips Bay Endoscopy Center, LLC | GI / endoscopy ASC (4 ORs, Medicare-certified; accredited by AAAHC per CMS POS) | 535 2nd Ave, New York, NY 10016 | (212) 889-5477 (NPI/CMS) | Elizabeth Yuen – Administrator (NPI, updated 2026-09); Dr. Alex Sherman – Medical Director (older NPI listing) |
-| 17 | B | Midtown Endoscopy and Surgical Center, LLC | GI / endoscopy ASC (4 ORs, Medicare-certified) | 147 E 26th St, New York, NY 10010 | (646) 351-0911 (NPI); alt. (516) 313-8642 (CMS) | Dr. Shawn Khodadadian, MD – Owner (NPI authorized official); Manhattan Gastroenterology |
-| 18 | B | West Side GI, LLC | GI / endoscopy ASC (5 ORs, Medicare-certified) | 619 W 54th St, 8th Fl, New York, NY 10019 | (212) 874-3384 (NPI); alt. (646) 878-2350 (CMS) | Administrator (not public). Christine Frasco – Director, HR (NPI authorized official) |
-| 19 | B | The Endoscopy Center of New York (Yorkville Endoscopy, LLC) | GI / endoscopy ASC (5 ORs, Medicare-certified; accredited by AAAHC per CMS POS) | 201 E 93rd St, 2nd Fl, New York, NY 10128 | (212) 897-1006 (NPI); alt. (917) 281-0100 (CMS) | Maria Rodriguez – Administrator (NPI authorized official) |
-| 20 | B | Manhattan Endoscopy Center & Liberty Endoscopy Center (Gotham Gastroenterology-affiliated) | GI / endoscopy ASCs – 2 sites (Medicare-certified) | Manhattan Endoscopy Center: 535 5th Ave, 5th Fl, New York, NY 10017; Liberty Endoscopy Center: 156 William St, 4th Fl, New York, NY 10038 | Manhattan Endoscopy (212) 682-2828; Liberty (646) 215-2244 (NPI/CMS) | Jeffrey Singerman – Administrator (Manhattan Endoscopy, NPI); Juliana De Campos – Administrator (Liberty, NPI) |
-| 21 | B | SurgiCare of Manhattan, LLC | Multi-specialty ASC (6 ORs, Medicare-certified; accredited by The Joint Commission per CMS POS) | 800 2nd Ave, 7th Fl, New York, NY 10017 | (212) 867-0609 (NPI/CMS) | Maureen Karabin – Manager, Business Office Operations (NPI authorized official); Administrator not public |
-| 22 | B | SurgiCare of Westside, LLC | Multi-specialty ASC (4 ORs, Medicare-certified; accredited by The Joint Commission per CMS POS) | 438 W 51st St, 5th Fl, New York, NY 10019 | (212) 584-9526 (NPI); alt. (212) 584-3526 (CMS) | Aaron Kessler – Chief Operating Officer (NPI authorized official) |
-| 23 | B | Hudson Surgery Center, LLC | Multi-specialty ASC (3 ORs, Medicare-certified; accredited by AAAASF per CMS POS) | 234-238 E 23rd St, New York, NY 10010 | (203) 917-0793 (NPI/CMS; CT number) | Valentyna Mino – Administrator (NPI authorized official) |
-| 24 | B | Hudson Yards Surgery Center, LLC (dba Hudson Specialty Surgery Center; also Westside ASC, LLC) | Ophthalmic ASC (3 ORs, Medicare-certified) | 450 W 31st St, Unit 2S, New York, NY 10001 | (212) 604-9800 (NPI); alt. (646) 422-7571 (Westside ASC, CMS) | Dr. John J. Khadem, MD, MPH – Owner / Director (retina surgeon) |
-| 25 | B | Retinal Ambulatory Surgery Center of New York, Inc. | Ophthalmic (retina) ASC (2 ORs, Medicare-certified; accredited by The Joint Commission per CMS POS) | 138-140 E 80th St, New York, NY 10075 | (212) 772-6830 (NPI); alt. (212) 772-0600 (CMS) | Ben Cohen – Owner (NPI authorized official) |
-| 26 | B | Manhattan Surgery Center (Roosevelt Surgery Center, LLC) | Multi-specialty ASC (4 ORs, Medicare-certified) | 619 W 54th St, Suite 602, New York, NY 10019 | (212) 231-7778 (NPI; CMS shows the same number with an extra leading 1) | Jacqueline Jones – President (NPI authorized official) |
-| 27 | C | USA Vein Clinics / USA Vascular Centers – Manhattan sites (USA Clinics Group) | National OBL chain – vein, vascular | 1153 1st Ave, New York, NY 10065 (Lenox Hill); 262 W 145th St, 10039 (Harlem); 314 W 23rd St, 10011 (Chelsea); 155 Dyckman St, 10040 (Inwood); 122 Fulton St, Fl 5, 10038 (Lower Manhattan); Washington Heights 1264 St Nicholas Ave, 10033 and East Harlem 1974 1st Ave (both verify) | (888) 768-3467 (central scheduling) | Corporate supply chain (not public) |
-| 28 | C | Metro Vein Centers – Manhattan (Midtown & SoHo) | Vein clinic chain ([accreditation detail removed]) | 111 E 57th St, Suite 202, New York, NY 10022 (Midtown flagship); 100 Crosby St, Room 406, New York, NY 10012 (SoHo) | Not confirmed – use metroveincenters.com | Corporate procurement (not public) |
-| 29 | C | Vein Treatment Clinic – Manhattan (Midtown & FiDi) (VIP Medical Group) | Vein clinic chain | 290 Madison Ave, Fl 2, New York, NY 10017 (Midtown); 156 William St, 3rd Fl, New York, NY 10038 (FiDi) | Not confirmed – use veintreatmentclinic.com | Corporate procurement (not public) |
-| 30 | C | American Access Care Manhattan (Azura Vascular Care) | Dialysis-access / vascular center (Joint Commission) – national network | 35 E 110th St, 3rd Fl, New York, NY 10029 | (212) 427-9895 | Corporate supply chain (not public) |
-| 31 | C | Gramercy Park Digestive Disease Center (GPDDC, LLC) – Surgery Partners | GI ASC (4 ORs, Medicare-certified; accredited by AAAHC per CMS POS) – national operator | 36 E 31st St, 10th Fl, New York, NY 10016 (CMS); NPI location 250 Park Ave S, 8th Fl, New York, NY 10003 – verify | (212) 979-3237 (NPI/CMS) | Corporate (Surgery Partners). NPI authorized official: Jennifer Baldock, Surgery Partners EVP |
-| 32 | C | East Side Endoscopy (Mount Sinai Beth Israel JV; Physicians Endoscopy) | GI endoscopy & pain ASC (5 ORs, Medicare-certified) | 380 2nd Ave, Concourse A, New York, NY 10010 | (212) 375-1065 (NPI/CMS) | Helen Lowenwirth – Administrator (NPI authorized official) |
-| 33 | C | Carnegie Hill Endoscopy & Upper West Side Endoscopy (Mount Sinai Ventures-linked) | GI endoscopy ASCs – 2 sites (Medicare-certified) | Carnegie Hill: 1516 Lexington Ave, New York, NY 10029; Upper West Side Endoscopy: 280 W 74th St, New York, NY 10023 (CMS; NPI says 230 W 74th St – verify) | Carnegie Hill (212) 860-6300 (NPI), alt. (215) 589-9000 (CMS, PA number); UWS Endoscopy (914) 677-0179 (CMS), alt. (203) 894-2162 (NPI) | Carnegie Hill: Scott Williams – Administrator (NPI). UWS Endoscopy: Brent Stackhouse – President (Managing Director, Mount Sinai Ventures) |
-| 34 | C | Peakpoint Midtown West & Peakpoint Flatiron Surgery Centers (Mount Sinai / Merritt Healthcare JV) | Hospital-JV multi-specialty ASCs – 2 sites | 787 11th Ave, Fl 6, New York, NY 10019; 16 W 25th St, New York, NY 10010 | Midtown West (212) 516-8204; Flatiron (212) 516-8211 (CMS) | Sarah Sanford – Member Manager (NPI authorized official, both entities) |
-| 35 | C | The Derfner Foundation Ambulatory Surgery Center (Mount Sinai) | Hospital-owned ASC | 5 E 98th St, 14th Fl, New York, NY 10029 | (212) 241-3364 (NPI/CMS) | Maurice Carper – Administrator (NPI authorized official) |
-| 36 | C | Greenwich Village Ambulatory Surgery Center (Northwell / Lenox Health) | Hospital-owned ASC (6 ORs, Medicare-certified) | 200 W 13th St, New York, NY 10011 | (929) 292-3700 (NPI/CMS) | Susan Fitzpatrick – Director (NPI authorized official) |
-| 37 | C | HSS West Side ASC & HSS ASC of Manhattan (Hospital for Special Surgery) | Hospital-owned orthopedic ASCs – 2 sites | 610 W 58th St, New York, NY 10019; 1233 2nd Ave, New York, NY 10065 | West Side (212) 774-7026 (CMS); Manhattan (212) 606-1236 (NPI) | Marc Gould – Assistant Treasurer (NPI authorized official, both) |
+| 13 | A | Vascular Surgical Associates PLLC (Dr. Elizabeth Harrington) | Vascular surgery office – office vein ablation (2024 Medicare billing) | 1115 5th Ave, Ste 1C, New York, NY 10128 | (212) 876-7400 | Dr. Elizabeth Harrington, MD – Owner (NPI authorized official), vascular surgeon; Dr. Martin Harrington, MD (same suite) |
+| 14 | B | Gramercy Surgery Center, Inc. | Multi-specialty ASC (4 ORs, Medicare-certified; accredited by AAAHC per CMS POS) – multi-site | 380 2nd Ave, 10th Fl, Suite 1000, New York, NY 10010 | (212) 254-3570 (NPI); alt. (212) 254-5350 (CMS) | Austin Cheng – CEO (NPI authorized official) |
+| 15 | B | Fifth Avenue Surgery Center, LLC (with 305 E 47th St extension clinic) | Multi-specialty ASC – 2 sites (Medicare-certified; main site accredited by AAAHC per CMS POS, extension clinic no accreditor named) | 1049 5th Ave, New York, NY 10028; extension clinic 305 E 47th St, New York, NY 10017 | (212) 772-6667 (NPI/CMS); extension clinic (631) 495-5262 (CMS) | Anthony DeGradi – Managing Partner (NPI authorized official, updated 2026-12-10) |
+| 16 | B | New York Center for Ambulatory Surgery / Midtown Surgery Center | Multi-specialty ASC (4 ORs, Medicare-certified; accredited by AAAHC per CMS POS) | 1210 2nd Ave, New York, NY 10065 | (646) 928-5900 (NPI/CMS); alt. (212) 751-2100 (Midtown Surgery Center NPI) | Ashley Poulos – Administrator (NPI authorized official for both entities) |
+| 17 | B | Kips Bay Endoscopy Center, LLC | GI / endoscopy ASC (4 ORs, Medicare-certified; accredited by AAAHC per CMS POS) | 535 2nd Ave, New York, NY 10016 | (212) 889-5477 (NPI/CMS) | Elizabeth Yuen – Administrator (NPI, updated 2026-09); Dr. Alex Sherman – Medical Director (older NPI listing) |
+| 18 | B | Midtown Endoscopy and Surgical Center, LLC | GI / endoscopy ASC (4 ORs, Medicare-certified) | 147 E 26th St, New York, NY 10010 | (646) 351-0911 (NPI); alt. (516) 313-8642 (CMS) | Dr. Shawn Khodadadian, MD – Owner (NPI authorized official); Manhattan Gastroenterology |
+| 19 | B | West Side GI, LLC | GI / endoscopy ASC (5 ORs, Medicare-certified) | 619 W 54th St, 8th Fl, New York, NY 10019 | (212) 874-3384 (NPI); alt. (646) 878-2350 (CMS) | Administrator (not public). Christine Frasco – Director, HR (NPI authorized official) |
+| 20 | B | The Endoscopy Center of New York (Yorkville Endoscopy, LLC) | GI / endoscopy ASC (5 ORs, Medicare-certified; accredited by AAAHC per CMS POS) | 201 E 93rd St, 2nd Fl, New York, NY 10128 | (212) 897-1006 (NPI); alt. (917) 281-0100 (CMS) | Maria Rodriguez – Administrator (NPI authorized official) |
+| 21 | B | Manhattan Endoscopy Center & Liberty Endoscopy Center (Gotham Gastroenterology-affiliated) | GI / endoscopy ASCs – 2 sites (Medicare-certified) | Manhattan Endoscopy Center: 535 5th Ave, 5th Fl, New York, NY 10017; Liberty Endoscopy Center: 156 William St, 4th Fl, New York, NY 10038 | Manhattan Endoscopy (212) 682-2828; Liberty (646) 215-2244 (NPI/CMS) | Jeffrey Singerman – Administrator (Manhattan Endoscopy, NPI); Juliana De Campos – Administrator (Liberty, NPI) |
+| 22 | B | SurgiCare of Manhattan, LLC | Multi-specialty ASC (6 ORs, Medicare-certified; accredited by The Joint Commission per CMS POS) | 800 2nd Ave, 7th Fl, New York, NY 10017 | (212) 867-0609 (NPI/CMS) | Maureen Karabin – Manager, Business Office Operations (NPI authorized official); Administrator not public |
+| 23 | B | SurgiCare of Westside, LLC | Multi-specialty ASC (4 ORs, Medicare-certified; accredited by The Joint Commission per CMS POS) | 438 W 51st St, 5th Fl, New York, NY 10019 | (212) 584-9526 (NPI); alt. (212) 584-3526 (CMS) | Aaron Kessler – Chief Operating Officer (NPI authorized official) |
+| 24 | B | Hudson Surgery Center, LLC | Multi-specialty ASC (3 ORs, Medicare-certified; accredited by AAAASF per CMS POS) | 234-238 E 23rd St, New York, NY 10010 | (203) 917-0793 (NPI/CMS; CT number) | Valentyna Mino – Administrator (NPI authorized official) |
+| 25 | B | Hudson Yards Surgery Center, LLC (dba Hudson Specialty Surgery Center; also Westside ASC, LLC) | Ophthalmic ASC (3 ORs, Medicare-certified) | 450 W 31st St, Unit 2S, New York, NY 10001 | (212) 604-9800 (NPI); alt. (646) 422-7571 (Westside ASC, CMS) | Dr. John J. Khadem, MD, MPH – Owner / Director (retina surgeon) |
+| 26 | B | Retinal Ambulatory Surgery Center of New York, Inc. | Ophthalmic (retina) ASC (2 ORs, Medicare-certified; accredited by The Joint Commission per CMS POS) | 138-140 E 80th St, New York, NY 10075 | (212) 772-6830 (NPI); alt. (212) 772-0600 (CMS) | Ben Cohen – Owner (NPI authorized official) |
+| 27 | B | Manhattan Surgery Center (Roosevelt Surgery Center, LLC) | Multi-specialty ASC (4 ORs, Medicare-certified) | 619 W 54th St, Suite 602, New York, NY 10019 | (212) 231-7778 (NPI; CMS shows the same number with an extra leading 1) | Jacqueline Jones – President (NPI authorized official) |
+| 28 | C | USA Vein Clinics / USA Vascular Centers – Manhattan sites (USA Clinics Group) | National OBL chain – vein, vascular | 1153 1st Ave, New York, NY 10065 (Lenox Hill); 262 W 145th St, 10039 (Harlem); 314 W 23rd St, 10011 (Chelsea); 155 Dyckman St, 10040 (Inwood); 122 Fulton St, Fl 5, 10038 (Lower Manhattan); Washington Heights 1264 St Nicholas Ave, 10033 and East Harlem 1974 1st Ave (both verify) | (888) 768-3467 (central scheduling) | Corporate supply chain (not public) |
+| 29 | C | Metro Vein Centers – Manhattan (Midtown & SoHo) | Vein clinic chain ([accreditation detail removed]) | 111 E 57th St, Suite 202, New York, NY 10022 (Midtown flagship); 100 Crosby St, Room 406, New York, NY 10012 (SoHo) | Not confirmed – use metroveincenters.com | Corporate procurement (not public) |
+| 30 | C | Vein Treatment Clinic – Manhattan (Midtown & FiDi) (VIP Medical Group) | Vein clinic chain | 290 Madison Ave, Fl 2, New York, NY 10017 (Midtown); 156 William St, 3rd Fl, New York, NY 10038 (FiDi) | Not confirmed – use veintreatmentclinic.com | Corporate procurement (not public) |
+| 31 | C | American Access Care Manhattan (Azura Vascular Care) | Dialysis-access / vascular center (Joint Commission) – national network | 35 E 110th St, 3rd Fl, New York, NY 10029 | (212) 427-9895 | Corporate supply chain (not public) |
+| 32 | C | Gramercy Park Digestive Disease Center (GPDDC, LLC) – Surgery Partners | GI ASC (4 ORs, Medicare-certified; accredited by AAAHC per CMS POS) – national operator | 36 E 31st St, 10th Fl, New York, NY 10016 (CMS); NPI location 250 Park Ave S, 8th Fl, New York, NY 10003 – verify | (212) 979-3237 (NPI/CMS) | Corporate (Surgery Partners). NPI authorized official: Jennifer Baldock, Surgery Partners EVP |
+| 33 | C | East Side Endoscopy (Mount Sinai Beth Israel JV; Physicians Endoscopy) | GI endoscopy & pain ASC (5 ORs, Medicare-certified) | 380 2nd Ave, Concourse A, New York, NY 10010 | (212) 375-1065 (NPI/CMS) | Helen Lowenwirth – Administrator (NPI authorized official) |
+| 34 | C | Carnegie Hill Endoscopy & Upper West Side Endoscopy (Mount Sinai Ventures-linked) | GI endoscopy ASCs – 2 sites (Medicare-certified) | Carnegie Hill: 1516 Lexington Ave, New York, NY 10029; Upper West Side Endoscopy: 280 W 74th St, New York, NY 10023 (CMS; NPI says 230 W 74th St – verify) | Carnegie Hill (212) 860-6300 (NPI), alt. (215) 589-9000 (CMS, PA number); UWS Endoscopy (914) 677-0179 (CMS), alt. (203) 894-2162 (NPI) | Carnegie Hill: Scott Williams – Administrator (NPI). UWS Endoscopy: Brent Stackhouse – President (Managing Director, Mount Sinai Ventures) |
+| 35 | C | Peakpoint Midtown West & Peakpoint Flatiron Surgery Centers (Mount Sinai / Merritt Healthcare JV) | Hospital-JV multi-specialty ASCs – 2 sites | 787 11th Ave, Fl 6, New York, NY 10019; 16 W 25th St, New York, NY 10010 | Midtown West (212) 516-8204; Flatiron (212) 516-8211 (CMS) | Sarah Sanford – Member Manager (NPI authorized official, both entities) |
+| 36 | C | The Derfner Foundation Ambulatory Surgery Center (Mount Sinai) | Hospital-owned ASC | 5 E 98th St, 14th Fl, New York, NY 10029 | (212) 241-3364 (NPI/CMS) | Maurice Carper – Administrator (NPI authorized official) |
+| 37 | C | Greenwich Village Ambulatory Surgery Center (Northwell / Lenox Health) | Hospital-owned ASC (6 ORs, Medicare-certified) | 200 W 13th St, New York, NY 10011 | (929) 292-3700 (NPI/CMS) | Susan Fitzpatrick – Director (NPI authorized official) |
+| 38 | C | HSS West Side ASC & HSS ASC of Manhattan (Hospital for Special Surgery) | Hospital-owned orthopedic ASCs – 2 sites | 610 W 58th St, New York, NY 10019; 1233 2nd Ave, New York, NY 10065 | West Side (212) 774-7026 (CMS); Manhattan (212) 606-1236 (NPI) | Marc Gould – Assistant Treasurer (NPI authorized official, both) |
 
 ## Facility details
 
@@ -222,7 +223,21 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 13. Gramercy Surgery Center, Inc.
+### 13. Vascular Surgical Associates PLLC (Dr. Elizabeth Harrington)
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 1115 5th Ave, Ste 1C, New York, NY 10128
+- **Phone:** (212) 876-7400
+- **Website:** None found
+- **Contact:** Dr. Elizabeth Harrington, MD – Owner (NPI authorized official), vascular surgeon; Dr. Martin Harrington, MD (same suite)
+- **Email:** Not public – call the office
+- **Specialties:** Varicose veins, venous insufficiency, PAD, ulcers
+- **Notes:** Medicare 2024: 139 office services (vein: RF and laser ablation 36473–36476). Independent two-surgeon practice. NPI 1427101815 last updated 2015.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1427101815, 1760585343); zocdoc.com/doctor/elizabeth-harrington-md-645297; data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (via coordination/medicare-seed/NY.csv)
+
+---
+
+### 14. Gramercy Surgery Center, Inc.
 
 - **Tier:** B – Independent ASC
 - **Address:** 380 2nd Ave, 10th Fl, Suite 1000, New York, NY 10010
@@ -236,7 +251,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 14. Fifth Avenue Surgery Center, LLC (with 305 E 47th St extension clinic)
+### 15. Fifth Avenue Surgery Center, LLC (with 305 E 47th St extension clinic)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1049 5th Ave, New York, NY 10028; extension clinic 305 E 47th St, New York, NY 10017
@@ -250,7 +265,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 15. New York Center for Ambulatory Surgery / Midtown Surgery Center
+### 16. New York Center for Ambulatory Surgery / Midtown Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 1210 2nd Ave, New York, NY 10065
@@ -264,7 +279,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 16. Kips Bay Endoscopy Center, LLC
+### 17. Kips Bay Endoscopy Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 535 2nd Ave, New York, NY 10016
@@ -279,7 +294,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 17. Midtown Endoscopy and Surgical Center, LLC
+### 18. Midtown Endoscopy and Surgical Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 147 E 26th St, New York, NY 10010
@@ -293,7 +308,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 18. West Side GI, LLC
+### 19. West Side GI, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 619 W 54th St, 8th Fl, New York, NY 10019
@@ -308,7 +323,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 19. The Endoscopy Center of New York (Yorkville Endoscopy, LLC)
+### 20. The Endoscopy Center of New York (Yorkville Endoscopy, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 201 E 93rd St, 2nd Fl, New York, NY 10128
@@ -322,7 +337,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 20. Manhattan Endoscopy Center & Liberty Endoscopy Center (Gotham Gastroenterology-affiliated)
+### 21. Manhattan Endoscopy Center & Liberty Endoscopy Center (Gotham Gastroenterology-affiliated)
 
 - **Tier:** B – Independent ASC
 - **Address:** Manhattan Endoscopy Center: 535 5th Ave, 5th Fl, New York, NY 10017; Liberty Endoscopy Center: 156 William St, 4th Fl, New York, NY 10038
@@ -337,7 +352,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 21. SurgiCare of Manhattan, LLC
+### 22. SurgiCare of Manhattan, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 800 2nd Ave, 7th Fl, New York, NY 10017
@@ -351,7 +366,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 22. SurgiCare of Westside, LLC
+### 23. SurgiCare of Westside, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 438 W 51st St, 5th Fl, New York, NY 10019
@@ -365,7 +380,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 23. Hudson Surgery Center, LLC
+### 24. Hudson Surgery Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 234-238 E 23rd St, New York, NY 10010
@@ -379,7 +394,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 24. Hudson Yards Surgery Center, LLC (dba Hudson Specialty Surgery Center; also Westside ASC, LLC)
+### 25. Hudson Yards Surgery Center, LLC (dba Hudson Specialty Surgery Center; also Westside ASC, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 450 W 31st St, Unit 2S, New York, NY 10001
@@ -393,7 +408,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 25. Retinal Ambulatory Surgery Center of New York, Inc.
+### 26. Retinal Ambulatory Surgery Center of New York, Inc.
 
 - **Tier:** B – Independent ASC
 - **Address:** 138-140 E 80th St, New York, NY 10075
@@ -407,7 +422,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 26. Manhattan Surgery Center (Roosevelt Surgery Center, LLC)
+### 27. Manhattan Surgery Center (Roosevelt Surgery Center, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 619 W 54th St, Suite 602, New York, NY 10019
@@ -421,7 +436,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 27. USA Vein Clinics / USA Vascular Centers – Manhattan sites (USA Clinics Group)
+### 28. USA Vein Clinics / USA Vascular Centers – Manhattan sites (USA Clinics Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1153 1st Ave, New York, NY 10065 (Lenox Hill); 262 W 145th St, 10039 (Harlem); 314 W 23rd St, 10011 (Chelsea); 155 Dyckman St, 10040 (Inwood); 122 Fulton St, Fl 5, 10038 (Lower Manhattan); Washington Heights 1264 St Nicholas Ave, 10033 and East Harlem 1974 1st Ave (both verify)
@@ -436,7 +451,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 28. Metro Vein Centers – Manhattan (Midtown & SoHo)
+### 29. Metro Vein Centers – Manhattan (Midtown & SoHo)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 111 E 57th St, Suite 202, New York, NY 10022 (Midtown flagship); 100 Crosby St, Room 406, New York, NY 10012 (SoHo)
@@ -451,7 +466,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 29. Vein Treatment Clinic – Manhattan (Midtown & FiDi) (VIP Medical Group)
+### 30. Vein Treatment Clinic – Manhattan (Midtown & FiDi) (VIP Medical Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 290 Madison Ave, Fl 2, New York, NY 10017 (Midtown); 156 William St, 3rd Fl, New York, NY 10038 (FiDi)
@@ -466,7 +481,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 30. American Access Care Manhattan (Azura Vascular Care)
+### 31. American Access Care Manhattan (Azura Vascular Care)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 35 E 110th St, 3rd Fl, New York, NY 10029
@@ -481,7 +496,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 31. Gramercy Park Digestive Disease Center (GPDDC, LLC) – Surgery Partners
+### 32. Gramercy Park Digestive Disease Center (GPDDC, LLC) – Surgery Partners
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 36 E 31st St, 10th Fl, New York, NY 10016 (CMS); NPI location 250 Park Ave S, 8th Fl, New York, NY 10003 – verify
@@ -496,7 +511,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 32. East Side Endoscopy (Mount Sinai Beth Israel JV; Physicians Endoscopy)
+### 33. East Side Endoscopy (Mount Sinai Beth Israel JV; Physicians Endoscopy)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 380 2nd Ave, Concourse A, New York, NY 10010
@@ -511,7 +526,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 33. Carnegie Hill Endoscopy & Upper West Side Endoscopy (Mount Sinai Ventures-linked)
+### 34. Carnegie Hill Endoscopy & Upper West Side Endoscopy (Mount Sinai Ventures-linked)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Carnegie Hill: 1516 Lexington Ave, New York, NY 10029; Upper West Side Endoscopy: 280 W 74th St, New York, NY 10023 (CMS; NPI says 230 W 74th St – verify)
@@ -526,7 +541,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 34. Peakpoint Midtown West & Peakpoint Flatiron Surgery Centers (Mount Sinai / Merritt Healthcare JV)
+### 35. Peakpoint Midtown West & Peakpoint Flatiron Surgery Centers (Mount Sinai / Merritt Healthcare JV)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 787 11th Ave, Fl 6, New York, NY 10019; 16 W 25th St, New York, NY 10010
@@ -541,7 +556,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 35. The Derfner Foundation Ambulatory Surgery Center (Mount Sinai)
+### 36. The Derfner Foundation Ambulatory Surgery Center (Mount Sinai)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 5 E 98th St, 14th Fl, New York, NY 10029
@@ -556,7 +571,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 36. Greenwich Village Ambulatory Surgery Center (Northwell / Lenox Health)
+### 37. Greenwich Village Ambulatory Surgery Center (Northwell / Lenox Health)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 200 W 13th St, New York, NY 10011
@@ -571,7 +586,7 @@ Manhattan has many Medicare-certified ASCs (the CMS Q3 2026 file lists about 30)
 
 ---
 
-### 37. HSS West Side ASC & HSS ASC of Manhattan (Hospital for Special Surgery)
+### 38. HSS West Side ASC & HSS ASC of Manhattan (Hospital for Special Surgery)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 610 W 58th St, New York, NY 10019; 1233 2nd Ave, New York, NY 10065
