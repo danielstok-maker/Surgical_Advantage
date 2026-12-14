@@ -131,6 +131,8 @@ Sources: search results only (virtua.org, rwjbh.org, pennmedicine.org and becker
   - Alliance Orthopedics: keep as a weak tier A, or drop as non-fit (pain practice)?
   - Hunterdon/Warren/Sussex have no area. Two Hunterdon rows sit in Central as edge rows; is a small Hunterdon/Somerset-west area worth doing later? (The seed shows little independent volume there.)
 
+> Handled by main on 2026-12-14: follow-ups below merged (chains.md Atlantic note updated).
+
 **Gap-pass follow-ups 2026-12-14:** NJ still **135, now A 43 · B 55 · C 37** (was A 46 · C 34). No rows added or dropped. North and Central rebuilt.
 - **Referral sources (tier C, chain empty, notes start "Referral source:"):** Northeast Kidney Care (Central; no own access suite found; ~170 dialysis-access services clearly theirs, cases likely at Azura/Virtua or hospital centers) and Alliance Orthopedics (North; pain practice, 300 vein ablations, no advertised vein service).
 - **Advanced Vascular Associates → C, `chain` "Atlantic Health System":** renamed "Atlantic Vascular (Atlantic Medical Group; formerly Advanced Vascular Associates)". Atlantic Health's own pages list Atlantic Vascular at both AVA addresses (65 and 131 Madison Ave, Morristown), a directory gives the same phone, and Atlantic's directory lists Drs. Patel and Riaz under Atlantic Medical Group. Kept as a row because the practice still runs under a new name. **For chains.md:** the Atlantic Health note can change from "verify" to "confirmed: AVA is now Atlantic Vascular (Atlantic Medical Group), NJ North, C".
