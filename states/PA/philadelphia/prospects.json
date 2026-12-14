@@ -761,7 +761,7 @@
       "website": "None found",
       "contact": "Dr. David Buckwalter, MD – Owner, vein specialist (NPI authorized official)",
       "email": "Not public – call the office",
-      "notes": "Medicare gap pass 2026-12-14: 2024 Medicare office billing at this address = 99 vein ablations (36482 x59 VenaSeal, 36475 x40 RF). Own LLC registered 2025-03 (co-tenant Upper Bucks Wellness). Dr. Buckwalter also bills Medicare through Center for Vein Restoration PA PLLC and New Jersey Medical Services Group LLC (Metro Vein's billing entity), and Metro Vein lists him (Trevose PA / Mount Laurel NJ); older listings tie him to St. Luke's Vascular Center (1532 Park Ave, Quakertown). So the 2024 volume may be partly CVR/Metro Vein work; ask how much he does in his own office and whether he buys his own devices. Weak-to-medium A, verify. Not a chain site: the LLC is his own.",
+      "notes": "Medicare gap pass 2026-12-14: 2024 Medicare office billing at this address = 99 vein ablations (36482 x59 VenaSeal, 36475 x40 RF). Own LLC registered 2025-03 (co-tenant Upper Bucks Wellness). Dr. Buckwalter also bills Medicare through Center for Vein Restoration PA PLLC and New Jersey Medical Services Group LLC (Metro Vein's billing entity), and Metro Vein lists him (Trevose PA / Mount Laurel NJ); older listings tie him to St. Luke's Vascular Center (1532 Park Ave, Quakertown). So the 2024 volume may be partly CVR/Metro Vein work; ask how much he does in his own office and whether he buys his own devices. Weak-to-medium A, verify. Not a chain site: the LLC is his own. Follow-up check 2026-12-14: no change. Not a CVR or Metro Vein site: CVR's PA clinics are Bensalem, Horsham, King of Prussia, Wayne (Philadelphia row) and central PA; Metro Vein's only PA clinic is Trevose (6 Neshaminy Interplex, see the Metro Vein row). One directory (Medical News Today) lists Metro Vein's Dr. Cooper at this Quakertown suite, so ask whether Metro Vein doctors also see patients here.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
@@ -769,7 +769,28 @@
         "data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024, via coordination/medicare-seed/PA.csv and PA_groups.csv (checked 2026-12-14)",
         "data.cms.gov Revalidation Clinic Group Practice Reassignment, 2026-12-01 release (via coordination/medicare-seed/PA_groups.csv)",
         "metroveincenters.com/vein-doctors/dr-david-buckwalter",
-        "npiscan.com/npi/1689474900"
+        "npiscan.com/npi/1689474900",
+        "metroveincenters.com/locations/pennsylvania (Trevose only), via search results 2026-12-14"
+      ]
+    },
+    {
+      "tier": "C",
+      "facility": "Metro Vein Centers – Trevose",
+      "type": "Vein clinic chain",
+      "specialties": "Vein treatment (ablation, sclerotherapy), vascular ultrasound",
+      "address": "6 Neshaminy Interplex, Ste 113, Trevose, PA 19053",
+      "phone": "(267) 710-9490 (directory); scheduling line in 2024 press release (860) 362-3831; verify",
+      "website": "metroveincenters.com",
+      "contact": "Metro Vein Centers corporate procurement (not public); clinic lead listed as Dr. Cooper, DO; Dr. David Buckwalter also listed",
+      "email": "Not public – call the office or use the website form",
+      "notes": "Chain site. Metro Vein's first PA clinic, opened 2024 (press release May/July 2024). Added on the gap-pass follow-ups 2026-12-14; chains.md says Metro Vein has no PA site, so the main chat should add PA: Philadelphia (Trevose). Dr. David Buckwalter (Bucks Vein & Body, Quakertown, own row) also bills through Metro Vein's entity (New Jersey Medical Services Group LLC).",
+      "chain": "Metro Vein Centers",
+      "status": "Not contacted",
+      "sources": [
+        "metroveincenters.com/locations/pennsylvania/trevose, via search results 2026-12-14",
+        "prweb.com: 'Metro Vein Centers Brings State-of-the-Art Vein Treatments to Pennsylvania' (2024)",
+        "businesswire.com 2024-07-24: Metro Vein Centers national expansion incl. Pennsylvania",
+        "care.healthline.com (Dr. David Buckwalter, NPI 1821042151: Metro Vein, Trevose office)"
       ]
     }
   ]

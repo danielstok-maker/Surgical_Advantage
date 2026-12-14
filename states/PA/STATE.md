@@ -6,7 +6,7 @@ Owned by the **PA state chat**. Only that chat edits this folder (helpers write 
 
 | Area | Folder | Status | Notes |
 |---|---|---|---|
-| Philadelphia & suburbs | `philadelphia` | Done | 34 (A 14, B 12, C 8); +1 Medicare gap pass 2026-12-14. Verified 2026-12-11: CMS POS, DOH licensed-ASC list (PASDA) + surveys, 2024 Medicare billing, NPI. Philadelphia + Bucks, Montgomery, Delaware, Chester. |
+| Philadelphia & suburbs | `philadelphia` | Done | 35 (A 14, B 12, C 9); +1 Medicare gap pass 2026-12-14; +1 Metro Vein Trevose (C) on gap-pass follow-ups 2026-12-14. Verified 2026-12-11: CMS POS, DOH licensed-ASC list (PASDA) + surveys, 2024 Medicare billing, NPI. Philadelphia + Bucks, Montgomery, Delaware, Chester. |
 | Pittsburgh | `pittsburgh` | Done | 34 (A 11, B 15, C 8); +6 DOH-licensed ASCs 2026-12-11; +2 Central PA edge rows (Johnstown, Altoona) 2026-12-14. Verified 2026-12-11: CMS POS, DOH licensed-ASC list + surveys, 2024 Medicare billing, NPI. Allegheny + Butler, Washington, Westmoreland, Beaver. Independent vascular thin. |
 | Lehigh Valley | `lehigh-valley` | Done | 15 (A 1, B 8, C 6). Verified 2026-12-11: 8 tier A dropped (no office vascular billing / retired / absorbed), 3 B dropped (closed). LVHN/Jefferson and St. Luke's employ all office vein/vascular doctors; the one A is weak. |
 | Harrisburg/Lancaster/York | `harrisburg-lancaster-york` | Done | 30 (A 7, B 15, C 8), ASCs checked against PA DOH licensed-ASC list (PASDA, Sep 2025). Dauphin, Cumberland, Lancaster, York. Small independent pool: UPMC, Penn State Health, WellSpan and LGH employ most vascular/IR. 2026-12-11 |
@@ -17,7 +17,7 @@ Owned by the **PA state chat**. Only that chat edits this folder (helpers write 
 Status values: Not started · Searching · Done · Verifying (calls under way) · Paused.
 To add an area: add a row here, then `/area-search PA <folder>`.
 
-Original three areas done (2026-12-11); verification passes running. All six PA areas searched and verified (2026-12-11): 141 facilities (A 37, B 61, C 43) across 7 areas incl. Venango/Mercer. After the Medicare gap pass (2026-12-14): 144 (A 40, B 61, C 43). Next: verification calls, or Venango/Mercer if the main chat wants more.
+Original three areas done (2026-12-11); verification passes running. All six PA areas searched and verified (2026-12-11): 141 facilities (A 37, B 61, C 43) across 7 areas incl. Venango/Mercer. After the Medicare gap pass (2026-12-14): 144 (A 40, B 61, C 43). After the gap-pass follow-ups (2026-12-14): 145 (A 40, B 61, C 44). Next: verification calls, or Venango/Mercer if the main chat wants more.
 
 ## Where to look
 PA DOH ambulatory surgical facility list, NPI registry, CMS ASC list.
@@ -204,3 +204,11 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - **Lycoming/Columbia:** Susquehanna Valley Vein Center, Williamsport (Dr. Suzan McGary, own LLC, 1140 Sheridan St, (570) 326-1100) is independent but small (31 vein, under threshold). No row yet; add it if a Central PA area is opened. Columbia (Berwick, 107 vein) is NEPA Vascular, already listed in Scranton/Wilkes-Barre.
 - **Chains (for chains.md):** **USA Clinics Group**: Medicare billing via Broad Street Professional Medical Services / USA Vein Clinics of Philadelphia and Pittsburgh LLC at 313 Logan Ave, State College (27 vein) and through a Windber surgeon (24 vein). New central-PA footprint, not listed. **Center for Vein Restoration / Metro Vein**: Dr. David Buckwalter (Quakertown) bills through both, as well as his own Bucks Vein & Body.
 - **Questions for main:** (1) OK to keep the Johnstown/Altoona edge rows in Pittsburgh, or open `central-pa` now? (2) Dr. David Gilbert (Cardiovascular Specialists of York, A, 150 office services) now also reassigns to UPMC Pinnacle entities (2026-12 file). He may have joined UPMC; marked "verify independence" in the row. Move to C if confirmed.
+
+**Gap-pass follow-ups 2026-12-14** (user answers: no `central-pa` area for now; Johnstown and Altoona edge rows stay in Pittsburgh)
+- **Cardiovascular Specialists of York (Dr. David Gilbert), Harrisburg/Lancaster/York: kept A, independence not fully confirmed.** For: practice NPI still active with him as owner (Hanover and York offices); the practice site still calls it his private practice; no acquisition news. Against: UPMC's ProviderMatch lists him at UPMC Heart and Vascular Institute offices (Stock St, Hanover; Innovation Dr, York), and the 2026-12 file adds UPMC Pinnacle reassignments. Most likely part-time UPMC hospital work alongside his own lab. Row says to ask on the first call; move to C (UPMC) if the lab is now UPMC's.
+- **Central PA Cardiology (Dr. Ziad Khoury), Pittsburgh edge row: kept A (independent).** It is his own multi-specialty group (Central PA Physicians Group, centralpapg.com, 4 offices); NPI updated 2026-08 lists only practice addresses. The UPMC Altoona billing is hospital work: UPMC lists him in its Altoona cardiology department and as affiliated with UPMC Altoona and Bedford. No sign UPMC owns the group.
+- **Bucks Vein & Body, Philadelphia: no change.** Not a CVR or Metro Vein site (one directory lists a Metro Vein doctor at the same Quakertown suite; noted as a question for the first call).
+- **Added: Metro Vein Centers – Trevose** (Philadelphia, C, chain Metro Vein Centers): 6 Neshaminy Interplex Ste 113, Trevose, Metro Vein's first PA clinic (2024). **For chains.md:** Metro Vein's row says "None in PA"; it should now list PA: Philadelphia (Trevose).
+- Caveat: the practice websites and UPMC's directory are blocked from this session's network, so these checks used search-result summaries, the NPI registry API and the Medicare seed files.
+- Rebuilt: philadelphia, pittsburgh, harrisburg-lancaster-york. PA now 145 (A 40, B 61, C 44).
