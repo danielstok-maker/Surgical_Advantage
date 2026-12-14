@@ -76,7 +76,7 @@
       "website": "my.officite.com/0047770",
       "contact": "Dr. Amit Patel, MD – Vascular Surgeon (NPI authorized official). Other surgeons listed: Dr. Thomas Lee, Dr. Brian Wernick, Dr. Omer Riaz, Dr. Kevin James",
       "email": "Not public – use website contact form / call office",
-      "notes": "Says it prefers minimally invasive treatment. Vascular Research Institute, Inc. (NPI 1821366295, 131 Madison Ave) shares the phone number. Hospital privileges at Atlantic Health/Englewood – appears independent but verify. Confirm which procedures are done in the office. Website is the practice's hosted site (officite.com); couldn't be opened here – verify.",
+      "notes": "Says it prefers minimally invasive treatment. Vascular Research Institute, Inc. (NPI 1821366295, 131 Madison Ave) shares the phone number. Hospital privileges at Atlantic Health/Englewood – appears independent but verify. Confirm which procedures are done in the office. Website is the practice's hosted site (officite.com); couldn't be opened here – verify. Medicare gap pass 2026-12-14: Its surgeons (Lee, Wernick, Riaz, James, Resnikoff, Cavallo) now bill Medicare through Practice Associates Medical Group (= Atlantic Medical Group, Atlantic Health System) and Cardiovascular Health Consultants PA (~974 office services, mostly dialysis access). Likely now Atlantic-employed: verify, and move to C or drop if so.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
@@ -85,7 +85,8 @@
         "my.officite.com/0047770/peripheral-artery-disease",
         "my.officite.com/0047770/blog/314671-intravascular-ultrasound-and-iliac-vein-stenting",
         "englewoodhealth.org/providers/amit-patel",
-        "zocdoc.com/doctor/amit-patel-md-293622"
+        "zocdoc.com/doctor/amit-patel-md-293622",
+        "coordination/medicare-seed/NJ_groups.csv"
       ]
     },
     {
@@ -693,6 +694,107 @@
         "mapquest.com/us/new-york/vein-specialist-centers-484634397 (NY listing)",
         "npiregistry.cms.hhs.gov (NPI 1861676678 Faisal Siddiqi; VIP Medical Group of NJ at the same Wayne suite)"
       ]
+    },
+    {
+      "tier": "A",
+      "facility": "Comprehensive Cardiovascular Consultants of NJ (Dr. Anjum Tanwir)",
+      "type": "Cardiology practice with office peripheral lab",
+      "specialties": "PAD angioplasty/atherectomy/stenting, interventional cardiology",
+      "address": "700 Rahway Ave, Fl 1, Union, NJ 07083 (NPI and HMH directory; alt. 1620 US Hwy 22 E, Suite 102, Union – doctor's registered address)",
+      "phone": "(908) 451-3544",
+      "website": "None found",
+      "contact": "Dr. Anjum Tanwir, MD, FACC – Owner (NPI authorized official), interventional cardiologist",
+      "email": "Not public – call the office",
+      "notes": "Medicare gap pass 2026-12-14: Medicare 2024 office volume 586 PAD (Dr. Tanwir alone), split between this group and Access Medicine NJ (228 Lafayette St, Newark; internal medicine group, owner Uzma Chatha, also lists 90 Washington St, East Orange). One of the largest unlisted PAD offices in NJ. A second NPI (mobile radiology clinic, 2026) is registered to the same owner. Independent as far as found; verify which address holds the lab.",
+      "sources": [
+        "coordination/medicare-seed/NJ_groups.csv",
+        "npiregistry.cms.hhs.gov (NPI 1558994566; 1053257469; 1457670739)",
+        "getcare.hackensackmeridianhealth.org/provider/anjum-tanwir/1592901",
+        "doximity.com/pub/anjum-tanwir-md"
+      ],
+      "status": "Not contacted",
+      "chain": ""
+    },
+    {
+      "tier": "A",
+      "facility": "Apex Heart and Vascular Care (Shah Anuj MD PC)",
+      "type": "Cardiology/vein practice with office peripheral lab",
+      "specialties": "PAD angioplasty/atherectomy, vein ablation, interventional cardiology",
+      "address": "293 Passaic St, Passaic, NJ 07055 (also 591 Franklin Ave, Nutley; listings show Jersey City, Newark (717 Broadway) and more vein offices – verify)",
+      "phone": "(973) 916-0002",
+      "website": "None found",
+      "contact": "Dr. Anuj Shah, MD – Founder and Director (NPI authorized official); Dr. Kunal Brahmbhatt, Dr. Sarina Sachdev",
+      "email": "Not public – call the office",
+      "notes": "Medicare gap pass 2026-12-14: Medicare 2024: billing group 120 allocated (74 PAD + 46 vein; 182 unsplit, 3 doctors). Dr. Shah also bills through Garden State Healthcare Associates. A 2022 press release calls it a leading private PAD practice in NJ; Zocdoc shows a vein-clinic network of ~25 North Jersey offices (unverified). Shah also directs the cath lab at Hudson Regional Hospital. Physician-owned as far as found.",
+      "sources": [
+        "coordination/medicare-seed/NJ_groups.csv",
+        "npiregistry.cms.hhs.gov (NPI 1215445127)",
+        "getcare.hackensackmeridianhealth.org/provider/anuj-r-shah/1592813",
+        "prweb.com/releases/Founder_Director_of_Apex_Heart_and_Vascular_Care_Dr_Anuj_Shah_Named_NJ_Top_Doc/prweb19092090.htm",
+        "zocdoc.com/practice/apex-heart-and-vascular-care-vein-clinic-125815"
+      ],
+      "status": "Not contacted",
+      "chain": ""
+    },
+    {
+      "tier": "A",
+      "facility": "DMAC Vascular Lab LLC",
+      "type": "Interventional radiology / vascular office lab (OBL)",
+      "specialties": "PAD angioplasty/atherectomy/stenting",
+      "address": "946 Bloomfield Ave, Lower Level, Glen Ridge, NJ 07028",
+      "phone": "(973) 743-1121",
+      "website": "None found",
+      "contact": "Dr. Joseph DeGregorio, MD – President (NPI authorized official)",
+      "email": "Not public – call the office",
+      "notes": "Medicare gap pass 2026-12-14: Medicare 2024: 120 PAD allocated (Dr. Michael Wilderman, vascular surgeon, 240 split with Bergen Surgical Specialists). NPI 2021, taxonomy vascular & interventional radiology; a cardiologist's directory profile also lists the building. No website or owner details found: confirm who runs the lab and that it is independent.",
+      "sources": [
+        "coordination/medicare-seed/NJ_groups.csv",
+        "npiregistry.cms.hhs.gov (NPI 1023774031)",
+        "npifinder.com/1023774031/dmac-vascular-lab-llc"
+      ],
+      "status": "Not contacted",
+      "chain": ""
+    },
+    {
+      "tier": "A",
+      "facility": "Bergen Surgical Specialists, PA",
+      "type": "Vascular/general surgery practice (office endovascular – verify)",
+      "specialties": "PAD angioplasty/atherectomy, vein; vascular and general surgery",
+      "address": "211 Essex St, Suite 102, Hackensack, NJ 07601",
+      "phone": "(201) 487-8882 (alt. (201) 820-0050 on Englewood Health's listing)",
+      "website": "None found",
+      "contact": "Dr. Gregory Simonian, MD – President (NPI authorized official); Dr. Michael Wilderman (Chief of Endovascular Surgery, HUMC), Dr. Jinny Lu, Dr. James Geuder",
+      "email": "Not public – call the office",
+      "notes": "Medicare gap pass 2026-12-14: Medicare 2024: billing group 188 allocated (170 PAD + 18 vein; 674 unsplit). Volume is shared: Wilderman also bills via DMAC Vascular Lab, and Dr. David O'Connor (398) bills through 8 groups incl. UVVC's Vascular Health, so the office lab may be elsewhere. Also appears as Byer & Keys PA / Hackensack Vascular Specialists LLC. Private group with HMH and Englewood privileges; verify independence and where office cases are done. Same building as CVR Hackensack (Suite 403), unrelated.",
+      "sources": [
+        "coordination/medicare-seed/NJ_groups.csv",
+        "npiregistry.cms.hhs.gov (NPI 1003963158)",
+        "getcare.hackensackmeridianhealth.org/provider/gregory-t-simonian/1593214",
+        "englewoodhealth.org/providers/michael-wilderman",
+        "doctor.webmd.com/practice/bergen-surgical-specialists-118f9dc7-4703-e211-a42b-001f29e3eb44-overview"
+      ],
+      "status": "Not contacted",
+      "chain": ""
+    },
+    {
+      "tier": "A",
+      "facility": "Alliance Orthopedics (All Be Healthy LLC; F & D Medical LLC site)",
+      "type": "Orthopedic/pain practice billing in-office vein ablation (weak fit)",
+      "specialties": "Vein ablation (RF, 36475); orthopedics, interventional pain",
+      "address": "1455 Broad St, Suite 250, Bloomfield, NJ 07003 (NPI); vein billing at 2-22 Banta Pl, Fair Lawn and 385 Sylvan Ave, Englewood Cliffs; other sites Union, Randolph, Red Bank, Freehold, East Brunswick, Old Bridge, Toms River",
+      "phone": "(877) 532-7837",
+      "website": "None found",
+      "contact": "Dr. John Cho – Owner / Medical Director (NPI authorized official)",
+      "email": "Not public – call the office",
+      "notes": "Medicare gap pass 2026-12-14: Medicare 2024: 300 vein ablations by pain physicians (Dr. John Cho 187 at 385 Sylvan Ave, Englewood Cliffs, where F & D Medical LLC is the co-tenant; Dr. Andrew Sim 113 at Fair Lawn). Formerly NJ Spine and Wellness. Weak fit and unusual billing for a pain practice: confirm a vein service exists before pitching. A 'Senior Director of Credentialing' on a 2026 NPI hints at outside investors – verify ownership.",
+      "sources": [
+        "coordination/medicare-seed/NJ.csv",
+        "npiregistry.cms.hhs.gov (NPI 1275286148; 1891737227)",
+        "zocdoc.com/practice/alliance-orthopedics-45441",
+        "citybiz.co/?p=914846"
+      ],
+      "status": "Not contacted",
+      "chain": ""
     }
   ]
 }
