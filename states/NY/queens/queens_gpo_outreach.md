@@ -1,4 +1,4 @@
-# Queens, NY GPO outreach: 21 prospects
+# Queens, NY GPO outreach: 22 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -35,6 +35,7 @@ Registry-verified on 2026-12-11: every facility was re-checked against the NPI r
 | 19 | C | Vein Treatment Clinic – Astoria (VIP Medical Group) | Vein clinic chain | 23-25 31st St, Suite 410, Astoria, NY 11105 | (917) 768-7275 | Dr. Shaun Cole – lead physician (QNS); corporate procurement |
 | 20 | C | American Access Care Queens (Azura Vascular Care) | Dialysis-access / vascular center – national network | 206-06 Hillside Ave, Queens Village, NY 11427 (Azura); alt. 176-60 Union Tpke Ste 130, Flushing 11366 (older directory) | (718) 820-9729 | Azura corporate supply chain; physicians listed: Dr. Saqib Chaudhry, Dr. Kamran Karimi, Dr. Shurin (interventional nephrology) |
 | 21 | C | North Queens Surgical Center (NYEEQASC, LLC) | Hospital-affiliated multi-specialty/ophthalmic ASC (4 ORs, Medicare-certified CMS 33C0001146) | 45-64 Francis Lewis Blvd, Suite 200, Bayside, NY 11361 | (929) 258-7720 | Anthony DeGradi – Managing Partner (NPI authorized official); supply chain via New York Eye and Ear Infirmary of Mount Sinai (not public) |
+| 22 | C | Radiology Associates of Main Street PC | Private radiology PC (hospital-contracted) – referral source for dialysis access | 56-45 Main St, Flushing, NY 11355 (NewYork-Presbyterian Queens building); mailing 32-11 Francis Lewis Blvd, Flushing, NY 11358 | (718) 670-1050 (NPI); mailing line (718) 352-9850 | Dr. Ari Jonisch – Authorized Official (NPI); Dr. Wales Shao, MD – Interventional/Diagnostic Radiologist |
 
 ## Facility details
 
@@ -338,5 +339,19 @@ Registry-verified on 2026-12-11: every facility was re-checked against the NPI r
 - **Chain:** Mount Sinai Health System / NYEE
 - **Notes:** NEW group for chains.md: opened by NYEE of Mount Sinai (2014 report); likely on Mount Sinai contracts. Benchmark pitch only. NPI 1851717383 updated 2026-12-10. CMS: certified 2015-05-07, active; CMS POS names The Joint Commission as accreditor (snippet and a Becker's item said AAAHC). CMS phone (781) 812-4465. Current Mount Sinai stake not confirmed by a registry – verify. Website: parent Mount Sinai Health System (New York Eye and Ear Infirmary); no location page found for the Bayside ASC. Chain detail: Mount Sinai Health System (New York Eye and Ear Infirmary).
 - **Sources:** carelistings.com/surgical-centers/bayside-ny/north-queens-surgical-center/5ace88a293efd2372f9883d4; npiregistry.cms.hhs.gov (NPI 1851717383); qns.com/2014/11/mount-sinai-medical-center-opening-in-new-bayside-office-and-retail-building/; beckersasc.com – AAAHC accredits North Queens Surgical Center; data.cms.gov POS iQIES file Q3 2026 (dataset 086e48c4) – CCN 33C0001146; data.cms.gov ASC Quality Measures (4jcv-atw7, 2025 data)
+
+---
+
+### 22. Radiology Associates of Main Street PC
+
+- **Tier:** C – Chain / corporate (pitch corporate)
+- **Address:** 56-45 Main St, Flushing, NY 11355 (NewYork-Presbyterian Queens building); mailing 32-11 Francis Lewis Blvd, Flushing, NY 11358
+- **Phone:** (718) 670-1050 (NPI); mailing line (718) 352-9850
+- **Website:** None found
+- **Contact:** Dr. Ari Jonisch – Authorized Official (NPI); Dr. Wales Shao, MD – Interventional/Diagnostic Radiologist
+- **Email:** Not public – call (718) 670-1050
+- **Specialties:** Diagnostic and interventional radiology; dialysis-circuit angiography/angioplasty
+- **Notes:** Referral source: access cases likely done at NewYork-Presbyterian Queens – 56-45 Main St is the hospital's own address (an NYP building) and NYP lists Dr. Shao there; no separate office access suite found. Medicare 2024 150 office dialysis-access services (36901 ×94, 36902 ×56), all Dr. Wales Shao (also bills through Main Street Radiology at Bayside LLC and Sunset Park Radiology PC); group view 198 unsplit across 3 doctors. Treated as independent (user, 2026-12-14): a private PC, not NYP-employed as far as public records show. Would move to tier A if it runs its own office suite. Org NPI 1265529101 (updated 2025-09); Dr. Shao NPI 1619930732. Added 2026-12-14.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1265529101 org; 1619930732 Dr. Shao); doctors.nyp.org/wales-r-shao-md/56-45-main-street; nyp.org/queens/radiology/interventional-radiology; data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (via coordination/medicare-seed/NY.csv); CMS Revalidation Clinic Group Practice Reassignment, 2026-12 (via coordination/medicare-seed/NY_groups.csv)
 
 ---

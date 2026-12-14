@@ -490,16 +490,16 @@
       ]
     },
     {
-      "tier": "A",
+      "tier": "C",
       "facility": "Kidney Medical Associates PLLC",
-      "type": "Nephrology group – dialysis-access work billed through the group (2024 Medicare; site to confirm)",
+      "type": "Nephrology group – referral source for dialysis access (cases done off-site)",
       "specialties": "Nephrology, dialysis access",
       "address": "34 Marconi St, Ste 100, Bronx, NY 10461 (2nd site 2452 Bronx Park East)",
       "phone": "(718) 794-1200 (NPI); alt. (718) 655-4956",
       "website": "None found",
       "contact": "Jo Scarano – Practice Administrator (NPI authorized official); nephrologists incl. Dr. Alan S. Friedman, Dr. Gill Frei, Dr. Bernard Weiner",
       "email": "Not public – call the office",
-      "notes": "Medicare 2024: Dr. Zaher Hamadeh billed 259 office dialysis-access services (36902 ×127) registered at a Manhattan home address; his billing groups are Kidney Medical Associates PLLC, Israel Schur MD PLLC and Noam Spinowitz MD PLLC. Dr. Alexander Parpas (Nyack, 260 dialysis) also bills through this group. Where the procedures are done is not public – confirm KMA runs an office access suite. Physicians are Montefiore-affiliated but the PLLC is private. Org NPI 1578933461 (updated 2026-03).",
+      "notes": "Referral source: access cases likely done at Azura/American Access Care centers or hospital sites, not in a KMA office suite; Medicare 2024 group view 519 office dialysis-access services unsplit (216 allocated to KMA): Dr. Zaher Hamadeh 259 (36902 ×127; registered at a Manhattan home address; also bills through Israel Schur MD PLLC and Noam Spinowitz MD PLLC) and Dr. Alexander Parpas 260. Dr. Parpas's only NPI practice location is 160 N Midland Ave, Nyack – the Montefiore Nyack Hospital address – where the seed's 'Endion Medical Healthcare PC' row (his 260) sits; Endion is a hospitalist/primary-care billing entity there (NPI 1629257316, Tennessee mailing address), not an access practice, so it is not listed. Dr. Parpas also bills through Cogent Medical Care PC and University Physicians of Brooklyn. Would become a buyer if KMA opens its own access suite. Physicians are Montefiore-affiliated but the PLLC is private. Org NPI 1578933461 (updated 2026-03). Retagged as referral source 2026-12-14 (user decision).",
       "chain": "",
       "status": "Not contacted",
       "sources": [
@@ -507,7 +507,9 @@
         "doctor.webmd.com/practice/kidney-medical-associates-pllc-1fbf78c7-4703-e211-a42b-001f29e3eb44-physicians/alpha/all",
         "montefioreeinstein.org/profiles/1598867285/alan-s-friedman",
         "data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (via coordination/medicare-seed/NY.csv)",
-        "CMS Revalidation Clinic Group Practice Reassignment, 2026-12 (via coordination/medicare-seed/NY_groups.csv)"
+        "CMS Revalidation Clinic Group Practice Reassignment, 2026-12 (via coordination/medicare-seed/NY_groups.csv)",
+        "npiregistry.cms.hhs.gov (NPI 1356752448 Dr. Parpas – location 160 N Midland Ave, Nyack; 1629257316 Endion Medical Healthcare PC)",
+        "doctor.webmd.com/hospital/montefiore-nyack-hospital-bcddd5cc-9902-4b48-ab8f-c244473e3af9 (160 N Midland Ave = Montefiore Nyack Hospital)"
       ]
     }
   ]

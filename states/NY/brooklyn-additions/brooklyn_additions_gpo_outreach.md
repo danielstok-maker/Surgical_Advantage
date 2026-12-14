@@ -132,7 +132,7 @@ Medicare gap pass 2026-12-14. New Brooklyn rows only; the original 25 in states/
 - **Contact:** Dr. Abraham Knoll – Medical Director (NPI authorized official); Dr. Edward Esses – Interventional Radiologist
 - **Email:** Not public – call the office
 - **Specialties:** PAD atherectomy/angioplasty, vein ablation
-- **Notes:** Medicare 2024: 120 office services (91 PAD: 37229 ×48, 37225 ×43; 29 vein). STATUS UNCERTAIN / possible chain: Dr. Esses also bills through K&H Medical PLLC (a USA Clinics Group entity), Florida and Pennsylvania radiology groups, and has NJ/FL practice locations – this may be a USA Clinics-linked or travelling-IR site. Confirm ownership before outreach; becomes tier C (USA Clinics Group) if so. Org NPI 1528674611 (2020).
+- **Notes:** Medicare 2024: 120 office services (91 PAD: 37229 ×48, 37225 ×43; 29 vein). STATUS UNCERTAIN / possible chain: Dr. Esses also bills through K&H Medical PLLC (a USA Clinics Group entity), Florida and Pennsylvania radiology groups, and has NJ/FL practice locations – this may be a USA Clinics-linked or travelling-IR site. Confirm ownership before outreach. Stays tier A (user, 2026-12-14). Org NPI 1528674611 (2020).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1528674611 org; 1205213071 Dr. Esses); data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (via coordination/medicare-seed/NY.csv)
 
 ---

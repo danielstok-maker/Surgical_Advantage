@@ -37,7 +37,7 @@
       "website": "None found",
       "contact": "Dr. Mark Ginsburg, MD – President (NPI authorized official). Vascular surgeons: Dr. Sean Wengerter, Dr. Hung (Michael) Choi, Dr. Michael Schwartz",
       "email": "Not public – call (845) 362-0075",
-      "notes": "2024 Medicare billing in the office setting at 5A Medical Park Dr: Dr. Choi (NPI 1265439848) dialysis-circuit angiography/angioplasty/stent (36901 35, 36902 195, 36903 33, 36907 51); Dr. Wengerter (NPI 1003259532) 36901/36902/36907; Dr. Schwartz (NPI 1013915784) RF vein ablation (36475, 28). A review names Dr. Schwartz at the New City vein center (formerly 'The Rockland Vein Center', renamed Palisades Vein Center & Medical Spa; claims ~6 NY/NJ sites). CHECK INDEPENDENCE: Dr. Ginsburg and Dr. Sonett are Columbia cardiothoracic surgeons (Ginsburg's NPI also lists 161 Fort Washington Ave); surgeons hold privileges at Montefiore Nyack. Billing under the practice suggests the office lab is the practice's own. Org NPIs 1740235068, 1174073183, 1568895654. Medicare gap pass 2026-12-14: its doctors (Wengerter, Choi, Carpiniello, Schwartz) also bill through Hudson Valley Thoracic & Vascular Assoc. PLLC, 70 Hatfield Ln, Ste 202, Goshen (NPI 1326093972, same president Dr. Mark Ginsburg) – the Orange County arm; Medicare 2024 group view 566 office services unsplit (mostly dialysis access). Not listed separately.",
+      "notes": "2024 Medicare billing in the office setting at 5A Medical Park Dr: Dr. Choi (NPI 1265439848) dialysis-circuit angiography/angioplasty/stent (36901 35, 36902 195, 36903 33, 36907 51); Dr. Wengerter (NPI 1003259532) 36901/36902/36907; Dr. Schwartz (NPI 1013915784) RF vein ablation (36475, 28). A review names Dr. Schwartz at the New City vein center (formerly 'The Rockland Vein Center', renamed Palisades Vein Center & Medical Spa; claims ~6 NY/NJ sites). CHECK INDEPENDENCE: Dr. Ginsburg and Dr. Sonett are Columbia cardiothoracic surgeons (Ginsburg's NPI also lists 161 Fort Washington Ave); surgeons hold privileges at Montefiore Nyack. Billing under the practice suggests the office lab is the practice's own. Org NPIs 1740235068, 1174073183, 1568895654. Medicare gap pass 2026-12-14: its doctors (Wengerter, Choi, Carpiniello, Schwartz) also bill through Hudson Valley Thoracic & Vascular Assoc. PLLC, 70 Hatfield Ln, Ste 202, Goshen (NPI 1326093972, same president Dr. Mark Ginsburg) – the Orange County arm; Medicare 2024 group view 566 office services unsplit (mostly dialysis access). Not listed separately. NJ arm: Bergen Thoracic & Vascular Associates PC, 25 Rockwood Pl, Ste 330, Englewood, NJ 07631 (NPI 1154742872; NPI location 350 Engle St c/o Englewood Hospital; mailing address is Rockland T&V's 5A Medical Park Dr and Dr. Michael Schwartz is an officer) – Dr. Kurt Wengerter, Medicare 2024 183 office dialysis-access services. Not listed separately in NJ; one agreement could cover NY and NJ.",
       "chain": "",
       "status": "Not contacted",
       "sources": [
@@ -46,7 +46,9 @@
         "bestprosintown.com/ny/new-city/palisades-vein-center-and-medical-spa-",
         "doctor.webmd.com/practice/palisades-vein-center-30dfa90b-8221-4fa6-bc6a-4b6c24d85653",
         "montefiorenyack.org/staff/ginsburg (search snippet)",
-        "care.healthline.com/find-care/provider/dr-sean-wengerter-1003259532"
+        "care.healthline.com/find-care/provider/dr-sean-wengerter-1003259532",
+        "npiregistry.cms.hhs.gov (NPI 1154742872 Bergen Thoracic and Vascular Associates PC)",
+        "CMS Revalidation Clinic Group Practice Reassignment, 2026-12 (via coordination/medicare-seed/NJ_groups.csv – Bergen Thoracic And Vascular Associates Pc, 183)"
       ]
     },
     {

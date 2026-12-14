@@ -20,25 +20,25 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 | 4 | A | Interboro Heart & Vascular, PLLC | Interventional cardiology practice – multi-site; office peripheral lab unconfirmed | 2825 3rd Ave, Suite 201, Bronx, NY 10455 (also 2510 Westchester Ave, Ste 104, Bronx, NY 10461; 91-73 111th St, Richmond Hill/Jamaica, NY 11418 per Sharecare) | (718) 887-7171 (NPI) | Dr. Srinivas Kesanakurthy, MD – President (NPI authorized official) |
 | 5 | A | Cardiovascular Medicine of New York, PLLC | Interventional cardiology practice – office lab unconfirmed | 571 E 138th St, Bronx, NY 10454 | (929) 800-5539 (NPI) | Dr. Tawseef Dar, MD – Owner (NPI authorized official); primary taxonomy Interventional Cardiology |
 | 6 | A | Heart of NY Cardiology, PC | Interventional cardiology practice – office lab unconfirmed | 1262 Boston Rd, Bronx, NY 10456 | (917) 991-7563 (NPI) | Dr. Dayana Eslava, MD – President (NPI authorized official); primary taxonomy Interventional Cardiology |
-| 7 | A | Kidney Medical Associates PLLC | Nephrology group – dialysis-access work billed through the group (2024 Medicare; site to confirm) | 34 Marconi St, Ste 100, Bronx, NY 10461 (2nd site 2452 Bronx Park East) | (718) 794-1200 (NPI); alt. (718) 655-4956 | Jo Scarano – Practice Administrator (NPI authorized official); nephrologists incl. Dr. Alan S. Friedman, Dr. Gill Frei, Dr. Bernard Weiner |
-| 8 | B | Crotona Parkway Ambulatory Surgery Center (Crotona Parkway ASC, LLC) | Multi-specialty ASC (6 ORs, Medicare-certified 2023; CMS POS names no accreditor – state-surveyed) | 1976 Crotona Pkwy, Suite 2A, Bronx, NY 10460 | (718) 307-5700 (CMS POS); alt. (203) 917-0793 (NPI) | Valentyna Mino – Administrator (NPI authorized official); Dr. Boleslav Kosharsky, MD – lab director (NYS Wadsworth record) |
-| 9 | B | Empire State Ambulatory Surgery Center (Bronx SC, LLC) | Multi-specialty ASC (4 ORs, Medicare-certified; accredited by The Joint Commission per CMS POS) | 3170 Webster Ave, Suite A, Bronx, NY 10467 | (718) 708-5777 (NPI / NYS); CMS POS shows (781) 820-3788 (likely management-company line) | Anthony DeGradi – Managing Partner (NPI authorized official) |
-| 10 | B | Avicenna ASC, Inc. (Avicenna Surgery Center) | Multi-specialty ASC (4 ORs, Medicare-certified; accredited by AAAHC per CMS POS) | 2522 Hughes Ave, Bronx, NY 10458 | (718) 933-1900 (NPI); alt. (718) 933-1938 (CMS / NYS) | Shahriar Daneshvar, CASC – CEO/Administrator (NPI; Becker's); Dr. Suzanne G. Yu, MD – lab director (NYS Wadsworth) |
-| 11 | B | Downtown Bronx ASC (AMSC, LLC) | Multi-specialty ASC (5 ORs, Medicare-certified) | 951 Brook Ave, Bronx, NY 10451 | (914) 629-0989 (NPI / CMS) | Dr. Louis Rose, MD – Medical Director (NPI authorized official); Dr. Paul H. Tallaj, MD – lab director (NYS Wadsworth) |
-| 12 | B | Triborough Ambulatory Surgery Center (Triborough ASC, LLC) | ASC (2 ORs, Medicare-certified 2025; accredited by AAAHC per CMS POS) | 550 E 180th St, Bronx, NY 10457 | (718) 253-0000 (CMS POS / directories); alt. (718) 382-7900 (NPI) | Dr. Mark Gladstein, MD – Owner (NPI authorized official) and lab director (NYS Wadsworth) |
-| 13 | B | East Tremont Ambulatory Surgery Center (Uptown Healthcare Management, Inc. / East Tremont Medical Center) | Multi-specialty ASC (3 ORs + 2 minor rooms, Medicare-certified; CMS POS names no accreditor – Becker's reported AAAHC accreditation for East Tremont Medical Center, date unknown) | 930 E Tremont Ave, Bronx, NY 10460 | (718) 620-6068 (CMS POS); alt. (718) 764-1633 (NPI); (718) 860-1111 (WebMD) | Hisham Ahmed – Director of Administration (NPI authorized official, 2008 – verify current) |
-| 14 | B | Ambulatory Surgery Center of Greater New York (New York Eye Surgery Center) | Ophthalmic ASC (2 ORs, Medicare-certified; accredited by AAAHC per CMS POS) | 1101 Pelham Pkwy N, Bronx, NY 10469 | (718) 515-3500 (NPI / CMS); alt. (718) 519-1000 (New York Eye Surgery Center listings) | Erin Duffy – Administrator (NPI, 2013 – verify current); Dr. Jerome H. Levy, MD – director (NYS record) |
-| 15 | B | Eye Surgery Center of New York (Mark Fromer, LLC) | Ophthalmic ASC (3 ORs, Medicare-certified; accredited by AAAHC per CMS POS) | 3130 Grand Concourse, Suite B5, Bronx, NY 10458 | (917) 693-5738 (NPI / CMS); alt. (718) 502-3937 (NYS record) | Dr. Mark D. Fromer, MD – Medical Director (NPI authorized official) |
-| 16 | B | Advanced Endoscopy Center, LLC | GI / endoscopy ASC (5 rooms per CMS, Medicare-certified; [accreditation detail removed] – CMS POS names no accreditor) | 5500 Broadway, Suite A, Bronx, NY 10463 | (718) 548-7900 (NPI / CMS) | Steven Housberg – CEO (NPI authorized official) |
-| 17 | B | New York GI Center, LLC | GI / endoscopy ASC (7 rooms per CMS, Medicare-certified; accredited by AAAHC per CMS POS) | 1200 Waters Pl, Suite M-117, Bronx, NY 10461 | (718) 863-0575 (NPI / CMS) | Dr. James C. DiLorenzo, MD – Director (NPI authorized official) |
-| 18 | B | Pelham Parkway SC, LLC | ASC (licensed entity; not yet Medicare-certified) | 1000 Pelham Pkwy S, Bronx, NY 10461 | (201) 693-2233 (NPI); authorized official line (917) 414-7333 | Soloman Rutenberg – Manager and Member (NPI authorized official) |
-| 19 | C | Mid-Bronx Endoscopy Center, LLC | GI / endoscopy ASC (4 rooms, Medicare-certified) – hospital JV | 51 W Burnside Ave, Bronx, NY 10453 (CMS lists 10457) | (917) 791-6004 (NPI / Becker's); CMS POS shows (215) 589-9024 (manager line) | Celine Vasquez – Administrator (NPI authorized official); Dr. Prospere Remy, MD – Medical Director (Becker's) |
-| 20 | C | USA Vein Clinics / USA Vascular Centers – Bronx sites (USA Clinics Group) | National OBL chain – vein, PAD (chain already logged) | 11 E Fordham Rd, Ste A/B, 10468; 947 Southern Blvd, Ste A/B, 10459 (Foxhurst); 5199 Broadway, 10463 (NPI entity Marble Hill Medical of NY LLC at 5221 Broadway); 384 E 149th St, Ste 201, 10455 (Mott Haven); 3485-91 Jerome Ave, 10467 (Norwood); 1949 Westchester Ave, Ste B, 10462; 2157 White Plains Rd, 10462 (Pelham Pkwy); possibly 4770 White Plains Rd, 10470 (Vascular Radiology Medical Care P.C. – verify) (all Bronx, NY) | (718) 301-1100 (NPI, several entities); Vascular Radiology Medical Care P.C. (888) 885-8346 (NPI; USA Clinics marketing line – verify) | Corporate supply chain / procurement (USA Clinics Group; NPI owner Yan Katsnelson) |
-| 21 | C | Metro Vein Centers – Bronx (Morris Park & Third Avenue) | Vein clinic chain ([accreditation detail removed]) – chain already logged | 34 Marconi St, Suite 260, Bronx, NY 10461 (Morris Park); 522 Courtlandt Ave, 2nd Fl, Bronx, NY 10451 ('Third Avenue' location) | Use website scheduling / corporate line (Bronx numbers not confirmed) | Corporate procurement (Metro Vein Centers); Dr. Daniel Ahn listed on a Bronx page |
-| 22 | C | Vein Treatment Clinic – Bronx (VIP Medical Group) | Vein clinic chain – chain already logged | 2100 Bartow Ave, Suite 400, Bronx, NY 10475 (Co-op City / Bay Plaza) | Use website scheduling (number not confirmed) | Corporate procurement (VIP Medical Group) |
-| 23 | C | Center for Vein Restoration – Bronx (Grand Concourse & Pelham Bay) | Vein clinic chain – chain already logged | 1749 Grand Concourse, Bronx, NY 10453; Pelham Bay Professional Center, Pelham Bay/Middletown (directories: 3250 Westchester Ave, Ste 201, Bronx, NY 10461 – verify) | (855) 565-8346 (CVR NY line); CVR central (240) 249-8250 | Corporate supply chain (CVR, HQ Maryland) |
-| 24 | C | American Access Care Bronx (Azura Vascular Care) | Dialysis-access / vascular center – national network (chain already logged) | 3250 Westchester Ave, Room 102, Bronx, NY 10461 | (718) 794-9729 (YP listing) | Azura Vascular Care corporate supply chain; physicians listed: Dr. Salvatore Sclafani, Dr. Amit Shah |
-| 25 | C | Advanced Access Medical Care, PLLC / Bronx Endovascular Center, LLC | Dialysis-access / interventional nephrology center (Joint Commission) – managed network | 1733 Eastchester Rd, Suite 2, Bronx, NY 10461 | (718) 409-2007 (practice website / NYS lab record); alt. (347) 227-0790 (Bronx Endovascular Center NPI); (516) 551-6317 (Advanced Access NPI) | Dr. Zaher Hamadeh, MD – director (NYS Wadsworth lab record); Robert Lynn – shareholder (NPI); Deborah Helmer – manager (Bronx Endovascular Center NPI) |
+| 7 | B | Crotona Parkway Ambulatory Surgery Center (Crotona Parkway ASC, LLC) | Multi-specialty ASC (6 ORs, Medicare-certified 2023; CMS POS names no accreditor – state-surveyed) | 1976 Crotona Pkwy, Suite 2A, Bronx, NY 10460 | (718) 307-5700 (CMS POS); alt. (203) 917-0793 (NPI) | Valentyna Mino – Administrator (NPI authorized official); Dr. Boleslav Kosharsky, MD – lab director (NYS Wadsworth record) |
+| 8 | B | Empire State Ambulatory Surgery Center (Bronx SC, LLC) | Multi-specialty ASC (4 ORs, Medicare-certified; accredited by The Joint Commission per CMS POS) | 3170 Webster Ave, Suite A, Bronx, NY 10467 | (718) 708-5777 (NPI / NYS); CMS POS shows (781) 820-3788 (likely management-company line) | Anthony DeGradi – Managing Partner (NPI authorized official) |
+| 9 | B | Avicenna ASC, Inc. (Avicenna Surgery Center) | Multi-specialty ASC (4 ORs, Medicare-certified; accredited by AAAHC per CMS POS) | 2522 Hughes Ave, Bronx, NY 10458 | (718) 933-1900 (NPI); alt. (718) 933-1938 (CMS / NYS) | Shahriar Daneshvar, CASC – CEO/Administrator (NPI; Becker's); Dr. Suzanne G. Yu, MD – lab director (NYS Wadsworth) |
+| 10 | B | Downtown Bronx ASC (AMSC, LLC) | Multi-specialty ASC (5 ORs, Medicare-certified) | 951 Brook Ave, Bronx, NY 10451 | (914) 629-0989 (NPI / CMS) | Dr. Louis Rose, MD – Medical Director (NPI authorized official); Dr. Paul H. Tallaj, MD – lab director (NYS Wadsworth) |
+| 11 | B | Triborough Ambulatory Surgery Center (Triborough ASC, LLC) | ASC (2 ORs, Medicare-certified 2025; accredited by AAAHC per CMS POS) | 550 E 180th St, Bronx, NY 10457 | (718) 253-0000 (CMS POS / directories); alt. (718) 382-7900 (NPI) | Dr. Mark Gladstein, MD – Owner (NPI authorized official) and lab director (NYS Wadsworth) |
+| 12 | B | East Tremont Ambulatory Surgery Center (Uptown Healthcare Management, Inc. / East Tremont Medical Center) | Multi-specialty ASC (3 ORs + 2 minor rooms, Medicare-certified; CMS POS names no accreditor – Becker's reported AAAHC accreditation for East Tremont Medical Center, date unknown) | 930 E Tremont Ave, Bronx, NY 10460 | (718) 620-6068 (CMS POS); alt. (718) 764-1633 (NPI); (718) 860-1111 (WebMD) | Hisham Ahmed – Director of Administration (NPI authorized official, 2008 – verify current) |
+| 13 | B | Ambulatory Surgery Center of Greater New York (New York Eye Surgery Center) | Ophthalmic ASC (2 ORs, Medicare-certified; accredited by AAAHC per CMS POS) | 1101 Pelham Pkwy N, Bronx, NY 10469 | (718) 515-3500 (NPI / CMS); alt. (718) 519-1000 (New York Eye Surgery Center listings) | Erin Duffy – Administrator (NPI, 2013 – verify current); Dr. Jerome H. Levy, MD – director (NYS record) |
+| 14 | B | Eye Surgery Center of New York (Mark Fromer, LLC) | Ophthalmic ASC (3 ORs, Medicare-certified; accredited by AAAHC per CMS POS) | 3130 Grand Concourse, Suite B5, Bronx, NY 10458 | (917) 693-5738 (NPI / CMS); alt. (718) 502-3937 (NYS record) | Dr. Mark D. Fromer, MD – Medical Director (NPI authorized official) |
+| 15 | B | Advanced Endoscopy Center, LLC | GI / endoscopy ASC (5 rooms per CMS, Medicare-certified; [accreditation detail removed] – CMS POS names no accreditor) | 5500 Broadway, Suite A, Bronx, NY 10463 | (718) 548-7900 (NPI / CMS) | Steven Housberg – CEO (NPI authorized official) |
+| 16 | B | New York GI Center, LLC | GI / endoscopy ASC (7 rooms per CMS, Medicare-certified; accredited by AAAHC per CMS POS) | 1200 Waters Pl, Suite M-117, Bronx, NY 10461 | (718) 863-0575 (NPI / CMS) | Dr. James C. DiLorenzo, MD – Director (NPI authorized official) |
+| 17 | B | Pelham Parkway SC, LLC | ASC (licensed entity; not yet Medicare-certified) | 1000 Pelham Pkwy S, Bronx, NY 10461 | (201) 693-2233 (NPI); authorized official line (917) 414-7333 | Soloman Rutenberg – Manager and Member (NPI authorized official) |
+| 18 | C | Mid-Bronx Endoscopy Center, LLC | GI / endoscopy ASC (4 rooms, Medicare-certified) – hospital JV | 51 W Burnside Ave, Bronx, NY 10453 (CMS lists 10457) | (917) 791-6004 (NPI / Becker's); CMS POS shows (215) 589-9024 (manager line) | Celine Vasquez – Administrator (NPI authorized official); Dr. Prospere Remy, MD – Medical Director (Becker's) |
+| 19 | C | USA Vein Clinics / USA Vascular Centers – Bronx sites (USA Clinics Group) | National OBL chain – vein, PAD (chain already logged) | 11 E Fordham Rd, Ste A/B, 10468; 947 Southern Blvd, Ste A/B, 10459 (Foxhurst); 5199 Broadway, 10463 (NPI entity Marble Hill Medical of NY LLC at 5221 Broadway); 384 E 149th St, Ste 201, 10455 (Mott Haven); 3485-91 Jerome Ave, 10467 (Norwood); 1949 Westchester Ave, Ste B, 10462; 2157 White Plains Rd, 10462 (Pelham Pkwy); possibly 4770 White Plains Rd, 10470 (Vascular Radiology Medical Care P.C. – verify) (all Bronx, NY) | (718) 301-1100 (NPI, several entities); Vascular Radiology Medical Care P.C. (888) 885-8346 (NPI; USA Clinics marketing line – verify) | Corporate supply chain / procurement (USA Clinics Group; NPI owner Yan Katsnelson) |
+| 20 | C | Metro Vein Centers – Bronx (Morris Park & Third Avenue) | Vein clinic chain ([accreditation detail removed]) – chain already logged | 34 Marconi St, Suite 260, Bronx, NY 10461 (Morris Park); 522 Courtlandt Ave, 2nd Fl, Bronx, NY 10451 ('Third Avenue' location) | Use website scheduling / corporate line (Bronx numbers not confirmed) | Corporate procurement (Metro Vein Centers); Dr. Daniel Ahn listed on a Bronx page |
+| 21 | C | Vein Treatment Clinic – Bronx (VIP Medical Group) | Vein clinic chain – chain already logged | 2100 Bartow Ave, Suite 400, Bronx, NY 10475 (Co-op City / Bay Plaza) | Use website scheduling (number not confirmed) | Corporate procurement (VIP Medical Group) |
+| 22 | C | Center for Vein Restoration – Bronx (Grand Concourse & Pelham Bay) | Vein clinic chain – chain already logged | 1749 Grand Concourse, Bronx, NY 10453; Pelham Bay Professional Center, Pelham Bay/Middletown (directories: 3250 Westchester Ave, Ste 201, Bronx, NY 10461 – verify) | (855) 565-8346 (CVR NY line); CVR central (240) 249-8250 | Corporate supply chain (CVR, HQ Maryland) |
+| 23 | C | American Access Care Bronx (Azura Vascular Care) | Dialysis-access / vascular center – national network (chain already logged) | 3250 Westchester Ave, Room 102, Bronx, NY 10461 | (718) 794-9729 (YP listing) | Azura Vascular Care corporate supply chain; physicians listed: Dr. Salvatore Sclafani, Dr. Amit Shah |
+| 24 | C | Advanced Access Medical Care, PLLC / Bronx Endovascular Center, LLC | Dialysis-access / interventional nephrology center (Joint Commission) – managed network | 1733 Eastchester Rd, Suite 2, Bronx, NY 10461 | (718) 409-2007 (practice website / NYS lab record); alt. (347) 227-0790 (Bronx Endovascular Center NPI); (516) 551-6317 (Advanced Access NPI) | Dr. Zaher Hamadeh, MD – director (NYS Wadsworth lab record); Robert Lynn – shareholder (NPI); Deborah Helmer – manager (Bronx Endovascular Center NPI) |
+| 25 | C | Kidney Medical Associates PLLC | Nephrology group – referral source for dialysis access (cases done off-site) | 34 Marconi St, Ste 100, Bronx, NY 10461 (2nd site 2452 Bronx Park East) | (718) 794-1200 (NPI); alt. (718) 655-4956 | Jo Scarano – Practice Administrator (NPI authorized official); nephrologists incl. Dr. Alan S. Friedman, Dr. Gill Frei, Dr. Bernard Weiner |
 
 ## Facility details
 
@@ -126,21 +126,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 
 ---
 
-### 7. Kidney Medical Associates PLLC
-
-- **Tier:** A – Independent vascular / IR / OBL (best fit)
-- **Address:** 34 Marconi St, Ste 100, Bronx, NY 10461 (2nd site 2452 Bronx Park East)
-- **Phone:** (718) 794-1200 (NPI); alt. (718) 655-4956
-- **Website:** None found
-- **Contact:** Jo Scarano – Practice Administrator (NPI authorized official); nephrologists incl. Dr. Alan S. Friedman, Dr. Gill Frei, Dr. Bernard Weiner
-- **Email:** Not public – call the office
-- **Specialties:** Nephrology, dialysis access
-- **Notes:** Medicare 2024: Dr. Zaher Hamadeh billed 259 office dialysis-access services (36902 ×127) registered at a Manhattan home address; his billing groups are Kidney Medical Associates PLLC, Israel Schur MD PLLC and Noam Spinowitz MD PLLC. Dr. Alexander Parpas (Nyack, 260 dialysis) also bills through this group. Where the procedures are done is not public – confirm KMA runs an office access suite. Physicians are Montefiore-affiliated but the PLLC is private. Org NPI 1578933461 (updated 2026-03).
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1578933461; Hamadeh 1043226251); doctor.webmd.com/practice/kidney-medical-associates-pllc-1fbf78c7-4703-e211-a42b-001f29e3eb44-physicians/alpha/all; montefioreeinstein.org/profiles/1598867285/alan-s-friedman; data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (via coordination/medicare-seed/NY.csv); CMS Revalidation Clinic Group Practice Reassignment, 2026-12 (via coordination/medicare-seed/NY_groups.csv)
-
----
-
-### 8. Crotona Parkway Ambulatory Surgery Center (Crotona Parkway ASC, LLC)
+### 7. Crotona Parkway Ambulatory Surgery Center (Crotona Parkway ASC, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1976 Crotona Pkwy, Suite 2A, Bronx, NY 10460
@@ -154,7 +140,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 
 ---
 
-### 9. Empire State Ambulatory Surgery Center (Bronx SC, LLC)
+### 8. Empire State Ambulatory Surgery Center (Bronx SC, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 3170 Webster Ave, Suite A, Bronx, NY 10467
@@ -169,7 +155,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 
 ---
 
-### 10. Avicenna ASC, Inc. (Avicenna Surgery Center)
+### 9. Avicenna ASC, Inc. (Avicenna Surgery Center)
 
 - **Tier:** B – Independent ASC
 - **Address:** 2522 Hughes Ave, Bronx, NY 10458
@@ -183,7 +169,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 
 ---
 
-### 11. Downtown Bronx ASC (AMSC, LLC)
+### 10. Downtown Bronx ASC (AMSC, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 951 Brook Ave, Bronx, NY 10451
@@ -197,7 +183,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 
 ---
 
-### 12. Triborough Ambulatory Surgery Center (Triborough ASC, LLC)
+### 11. Triborough Ambulatory Surgery Center (Triborough ASC, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 550 E 180th St, Bronx, NY 10457
@@ -211,7 +197,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 
 ---
 
-### 13. East Tremont Ambulatory Surgery Center (Uptown Healthcare Management, Inc. / East Tremont Medical Center)
+### 12. East Tremont Ambulatory Surgery Center (Uptown Healthcare Management, Inc. / East Tremont Medical Center)
 
 - **Tier:** B – Independent ASC
 - **Address:** 930 E Tremont Ave, Bronx, NY 10460
@@ -225,7 +211,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 
 ---
 
-### 14. Ambulatory Surgery Center of Greater New York (New York Eye Surgery Center)
+### 13. Ambulatory Surgery Center of Greater New York (New York Eye Surgery Center)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1101 Pelham Pkwy N, Bronx, NY 10469
@@ -239,7 +225,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 
 ---
 
-### 15. Eye Surgery Center of New York (Mark Fromer, LLC)
+### 14. Eye Surgery Center of New York (Mark Fromer, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 3130 Grand Concourse, Suite B5, Bronx, NY 10458
@@ -253,7 +239,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 
 ---
 
-### 16. Advanced Endoscopy Center, LLC
+### 15. Advanced Endoscopy Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 5500 Broadway, Suite A, Bronx, NY 10463
@@ -267,7 +253,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 
 ---
 
-### 17. New York GI Center, LLC
+### 16. New York GI Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 1200 Waters Pl, Suite M-117, Bronx, NY 10461
@@ -281,7 +267,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 
 ---
 
-### 18. Pelham Parkway SC, LLC
+### 17. Pelham Parkway SC, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 1000 Pelham Pkwy S, Bronx, NY 10461
@@ -295,7 +281,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 
 ---
 
-### 19. Mid-Bronx Endoscopy Center, LLC
+### 18. Mid-Bronx Endoscopy Center, LLC
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 51 W Burnside Ave, Bronx, NY 10453 (CMS lists 10457)
@@ -310,7 +296,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 
 ---
 
-### 20. USA Vein Clinics / USA Vascular Centers – Bronx sites (USA Clinics Group)
+### 19. USA Vein Clinics / USA Vascular Centers – Bronx sites (USA Clinics Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 11 E Fordham Rd, Ste A/B, 10468; 947 Southern Blvd, Ste A/B, 10459 (Foxhurst); 5199 Broadway, 10463 (NPI entity Marble Hill Medical of NY LLC at 5221 Broadway); 384 E 149th St, Ste 201, 10455 (Mott Haven); 3485-91 Jerome Ave, 10467 (Norwood); 1949 Westchester Ave, Ste B, 10462; 2157 White Plains Rd, 10462 (Pelham Pkwy); possibly 4770 White Plains Rd, 10470 (Vascular Radiology Medical Care P.C. – verify) (all Bronx, NY)
@@ -325,7 +311,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 
 ---
 
-### 21. Metro Vein Centers – Bronx (Morris Park & Third Avenue)
+### 20. Metro Vein Centers – Bronx (Morris Park & Third Avenue)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 34 Marconi St, Suite 260, Bronx, NY 10461 (Morris Park); 522 Courtlandt Ave, 2nd Fl, Bronx, NY 10451 ('Third Avenue' location)
@@ -340,7 +326,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 
 ---
 
-### 22. Vein Treatment Clinic – Bronx (VIP Medical Group)
+### 21. Vein Treatment Clinic – Bronx (VIP Medical Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 2100 Bartow Ave, Suite 400, Bronx, NY 10475 (Co-op City / Bay Plaza)
@@ -355,7 +341,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 
 ---
 
-### 23. Center for Vein Restoration – Bronx (Grand Concourse & Pelham Bay)
+### 22. Center for Vein Restoration – Bronx (Grand Concourse & Pelham Bay)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1749 Grand Concourse, Bronx, NY 10453; Pelham Bay Professional Center, Pelham Bay/Middletown (directories: 3250 Westchester Ave, Ste 201, Bronx, NY 10461 – verify)
@@ -370,7 +356,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 
 ---
 
-### 24. American Access Care Bronx (Azura Vascular Care)
+### 23. American Access Care Bronx (Azura Vascular Care)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 3250 Westchester Ave, Room 102, Bronx, NY 10461
@@ -385,7 +371,7 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 
 ---
 
-### 25. Advanced Access Medical Care, PLLC / Bronx Endovascular Center, LLC
+### 24. Advanced Access Medical Care, PLLC / Bronx Endovascular Center, LLC
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1733 Eastchester Rd, Suite 2, Bronx, NY 10461
@@ -397,5 +383,19 @@ Email drafts paused – list only. Thin area: most Bronx vascular/IR work is in 
 - **Chain:** RMS Lifeline / Lifeline Vascular Access
 - **Notes:** The practice's own site says RMS Lifeline Inc. (Lifeline Vascular Access) manages it, so it is tier C. The NPI for 'Bronx Endovascular Center LLC' (nephrology + IR) at the same suite was issued in April 2026: possibly a new office lab or ASC entity. New chain for chains.md. Lifeline's parent is unclear: its press releases are on DaVita's newsroom. Chain detail: RMS Lifeline Inc. / Lifeline Vascular Access (manager; parent unconfirmed – DaVita-linked).
 - **Sources:** advanced-access.squarespace.com (practice site: managed by RMS Lifeline Inc., Joint Commission); npiregistry.cms.hhs.gov (Advanced Access Medical Care 1689014987; Bronx Endovascular Center LLC 1740124411, issued 2026-04-15); wadsworth.org/node/559689 (Bronx Endovascular, Zaher Hamadeh MD); mapquest.com (Zaher Hamadeh, MD)
+
+---
+
+### 25. Kidney Medical Associates PLLC
+
+- **Tier:** C – Chain / corporate (pitch corporate)
+- **Address:** 34 Marconi St, Ste 100, Bronx, NY 10461 (2nd site 2452 Bronx Park East)
+- **Phone:** (718) 794-1200 (NPI); alt. (718) 655-4956
+- **Website:** None found
+- **Contact:** Jo Scarano – Practice Administrator (NPI authorized official); nephrologists incl. Dr. Alan S. Friedman, Dr. Gill Frei, Dr. Bernard Weiner
+- **Email:** Not public – call the office
+- **Specialties:** Nephrology, dialysis access
+- **Notes:** Referral source: access cases likely done at Azura/American Access Care centers or hospital sites, not in a KMA office suite; Medicare 2024 group view 519 office dialysis-access services unsplit (216 allocated to KMA): Dr. Zaher Hamadeh 259 (36902 ×127; registered at a Manhattan home address; also bills through Israel Schur MD PLLC and Noam Spinowitz MD PLLC) and Dr. Alexander Parpas 260. Dr. Parpas's only NPI practice location is 160 N Midland Ave, Nyack – the Montefiore Nyack Hospital address – where the seed's 'Endion Medical Healthcare PC' row (his 260) sits; Endion is a hospitalist/primary-care billing entity there (NPI 1629257316, Tennessee mailing address), not an access practice, so it is not listed. Dr. Parpas also bills through Cogent Medical Care PC and University Physicians of Brooklyn. Would become a buyer if KMA opens its own access suite. Physicians are Montefiore-affiliated but the PLLC is private. Org NPI 1578933461 (updated 2026-03). Retagged as referral source 2026-12-14 (user decision).
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1578933461; Hamadeh 1043226251); doctor.webmd.com/practice/kidney-medical-associates-pllc-1fbf78c7-4703-e211-a42b-001f29e3eb44-physicians/alpha/all; montefioreeinstein.org/profiles/1598867285/alan-s-friedman; data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (via coordination/medicare-seed/NY.csv); CMS Revalidation Clinic Group Practice Reassignment, 2026-12 (via coordination/medicare-seed/NY_groups.csv); npiregistry.cms.hhs.gov (NPI 1356752448 Dr. Parpas – location 160 N Midland Ave, Nyack; 1629257316 Endion Medical Healthcare PC); doctor.webmd.com/hospital/montefiore-nyack-hospital-bcddd5cc-9902-4b48-ab8f-c244473e3af9 (160 N Midland Ave = Montefiore Nyack Hospital)
 
 ---
