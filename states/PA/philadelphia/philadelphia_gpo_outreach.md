@@ -1,4 +1,4 @@
-# Philadelphia & suburbs, PA GPO outreach: 33 prospects
+# Philadelphia & suburbs, PA GPO outreach: 34 prospects
 
 **Status: prospect list only. No emails drafted or sent.**
 
@@ -27,26 +27,27 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 | 11 | A | Precision Vein Care, PLLC | Vascular surgeon-owned vein practice (OBL) – multi-site | 1000 Walnut St, Suite 116, Lansdale, PA 19446 (second office reported at 5325 Northgate Dr, Bethlehem, PA 18017 – verify) | (267) 627-1500 (NPI; also the Bethlehem listing) | Dr. James L. Guzzo, MD – Owner (NPI authorized official), Vascular Surgeon |
 | 12 | A | Wolf Vascular Institute PLLC (Dr. Joel Wolf) | IR-led office-based lab (PAD / vein) | 2 Bala Plaza, Suite PL33, Bala Cynwyd, PA 19004 (Medicare billing address: 127 Maple Ave, Bala Cynwyd) | (786) 303-7860 (NPI – Florida number); (347) 543-9068 (Dr. Wolf's individual NPI) | Dr. Joel Wolf – CEO, Interventional Radiologist (NPI) |
 | 13 | A | The IR Center – Chesterbrook | Interventional radiology ASC (PA-licensed; not Medicare-certified) | Chesterbrook, PA 19087 – reported at 945 Chesterbrook Blvd, Suite 101 (review site; verify) | Not found – verify | Not public. A review site names Dr. Douglas Tsai, interventional radiologist (his NPI lists Cooper University Health Care, Camden NJ) – verify |
-| 14 | B | Liberty Eye Surgical Center | Ophthalmic ASC (3 ORs, Medicare-certified) | 9122 Blue Grass Rd, Philadelphia, PA 19114 | (215) 673-9231 (NPI); alt. (215) 331-4441 (CareListings) | Edward Quinn – Administrator (NPI); Dr. Dennis Slochower – Medical Director (older NPI record) |
-| 15 | B | The Pennsylvania Surgery and Laser Center | Ophthalmic / refractive ASC (2 ORs, Medicare-certified, Joint Commission) | 601 Franklin Mills Cir, Philadelphia, PA 19154 | (215) 821-3131 (NPI); alt. (215) 941-6724 (directory) | Heather Rauch – Executive Director (NPI authorized official) |
-| 16 | B | Bucks County GI Endoscopic Surgical Center | GI / endoscopy ASC (2 ORs, Medicare-certified) | 1339 Woodbourne Rd, Suite B101, Levittown, PA 19057 | (215) 547-3441 (NPI) | Dr. Robert C. Goldstein, MD – Owner (NPI authorized official); Dr. Elliott B. Frank also listed |
-| 17 | B | Trevose Specialty Care Surgical Center | Pain / spine ASC (Medicare-certified; Delaware Valley Pain & Spine per DOH-listed website) | 4979 Old Street Rd, Trevose, PA 19053 | (267) 684-6047 (NPI); alt. (215) 355-7027 (Street Road Surgery Center, same address) | Dr. Steven Rosen, MD – Managing Partner (NPI authorized official) |
-| 18 | B | The Surgery Center at Fort Washington (Fort Washington Surgery Center, LLC) | Pain / spine ASC (Medicare-certified) | 467 Pennsylvania Ave, Suite 108, Fort Washington, PA 19034 | (215) 628-4300 (NPI) | Amanda Lynn Ricca – Administrator (NPI authorized official) |
-| 19 | B | Vincera Surgery Center | Multi-specialty / orthopedic ASC (4 ORs, Medicare-certified) – Navy Yard | 1200 Constitution Ave, Suite 100, Philadelphia, PA 19112 | (215) 755-2340 (NPI) | Dr. William C. Meyers, MD – Medical Director (NPI authorized official) |
-| 20 | B | The Surgery Center of Chester County (Arusha LLC) | Multi-specialty / orthopedic ASC (Medicare-certified) | 460 Creamery Way, Suite 100, Exton, PA 19341 | (610) 594-8900 (NPI and DOH list); CMS lists (215) 594-8900 – typo | Administrator (not public). The NPI lists only a provider-enrollment contact (Debbie Brewer) |
-| 21 | B | Turks Head Surgery Center | Multi-specialty ASC (surgeon–hospital joint venture) | 915 Old Fern Hill Rd, Bldg B, Suite 100, West Chester, PA 19380 | (484) 723-0100 (NPI) | Joyce Baldassarre – Business Office Manager (NPI, 2008; verify) |
-| 22 | B | East Norriton Surgical Center, LLC | ASC (Medicare-certified) | 317 W Germantown Pike, Suite 102, East Norriton, PA 19403 | (267) 392-2402 (CMS and DOH list); alt. (215) 499-4659 (NPI) | Jennifer Berndlmaier – Business Manager (NPI authorized official) |
-| 23 | B | Philadelphia Surgi Center, Inc. | ASC – cosmetic / plastic and ENT | 9500 Roosevelt Blvd, Philadelphia, PA 19115 | (215) 969-5650 (NPI) | Margaret Ehrhardt – Administrator (NPI, 2009; verify) |
-| 24 | B | Abington Surgical Center | Multi-specialty ASC (7 ORs, Medicare-certified) | 2701 Blair Mill Rd, Suite 35, Willow Grove, PA 19090 | (215) 443-8505 (NPI and CMS) | Stan Grissinger – Executive Director (NPI authorized official) |
-| 25 | B | Advanced Surgical Ambulatory Partners of Havertown | ASC (Medicare-certified 2026) | 700 E Township Line Rd, Floor 2, Havertown, PA 19083 | (484) 434-7500 (NPI and CMS) | Amanda Ricca – CEO (NPI authorized official; also administrator of Fort Washington Surgery Center) |
-| 26 | C | Azura Vascular Care – Philadelphia-area sites (American Access Care) | Dialysis-access / vascular ASCs – national network | 7959 Bustleton Ave, Philadelphia, PA 19152 (Azura Surgery Center NE Philadelphia); 2412 W Passyunk Ave, Ste 14, Philadelphia, PA 19145 (American Access Care of SP ASC) | (215) 742-5662 (NE Phila); (215) 462-2100 (South Phila) | Azura Vascular Care corporate supply chain; NPI authorized official Gregg Miller (Phila ASCs) |
-| 27 | C | USA Vein Clinics – Philadelphia (USA Clinics Group) | National vein / vascular OBL chain | 8352 Bustleton Ave, Philadelphia, PA 19152; Broad Street Professional Medical Services LLC, 2033 S Broad St, Ste A, Philadelphia, PA 19148 | (215) 809-1445 (NPI) | Corporate supply chain (USA Clinics Group); NPI lists Flora Katsnelson as owner of the local entity |
-| 28 | C | Center for Vein Restoration – PA suburbs (4 sites) | Vein clinic chain | 1338 Bristol Pike, Ste 205, Bensalem, PA 19020; 300 Welsh Rd, Ste 102, Horsham, PA 19044; 170 N Henderson Rd, Ste 302, King of Prussia, PA 19406; 744 Lancaster Ave, Ste 225, Wayne, PA 19087 | (855) 830-8346 (NPI, all sites); CVR central (240) 249-8250 | CVR corporate supply chain (HQ Maryland) |
-| 29 | C | The Ambulatory Cardiovascular Center of Pennsylvania | Cardiovascular ASC (joint venture) | 676 E Swedesford Rd, Suite 100, Wayne, PA 19087 | (281) 505-5231 (NPI); admin (484) 477-3948; ASC line (833) 955-6660 (CMS) | Brian Buchy – Chief Administrative Officer (NPI authorized official) |
-| 30 | C | ReVaMP Heart & Vascular Surgery Center (Revamp – Encardia, LLC) | Cardiovascular ASC – Center City | 510 N Broad St, Suite 201, Philadelphia, PA 19130 | (267) 908-9520 (NPI) | Jennifer Baldock – Officer/Authorized Official (NPI; Tennessee number, same official as other Surgery Partners centers) |
-| 31 | C | MUVE West Chester ASC and Restore Orthopaedic Surgical Institute (Chadds Ford) | Multi-specialty ASCs | 1230 American Blvd, Ste 101, West Chester, PA 19380; 100 Wilmington-West Chester Pike, Ste 100, Chadds Ford, PA 19317 | (484) 473-6050 (West Chester, DOH list; NPI (913) 387-0510); (610) 672-4900 (Chadds Ford, NPI and DOH) | Corporate; NPI authorized official Jennifer Baldock (same as ReVaMP) |
-| 32 | C | USPI site – Premier at Exton Surgery Center | Multi-specialty / GI-pain ASC | 491 John Young Way, Ste 100, Exton, PA 19341 | (484) 872-8404 (DOH list); alt. (484) 872-8408 (NPI); CMS lists (610) 960-0149 | USPI corporate supply chain; NPI authorized official Jonathan Bailey (both) |
-| 33 | C | SCA Health / US Digestive Health sites – Huntingdon Valley Surgery Center, GI-ASC (Bensalem), Main Line Endoscopy Centers, USDH colonoscopy/endoscopy centers | ASCs – multi-specialty and GI | 1800 Byberry Rd, Bldg 10, Huntingdon Valley, PA 19006; GI-ASC: 1311 Bristol Pike, Suite 130, Bensalem, PA 19020; Main Line Endoscopy Center Malvern (formerly 'West'), 700 Steel Ln, Suite 100, Malvern 19355; Main Line Endoscopy Center Broomall (formerly 'South'), 1991 Sproul Rd, Suite 240, Broomall 19008; Main Line Endoscopy Center East, 2 Bala Plaza, Suite IL-30, Bala Cynwyd 19004; USDH (DOH-listed): Colonoscopy Center Sellersville, 817 Lawn Ave, Sellersville 18960; Colonoscopy Center Lansdale, 815 Sumneytown Pike, Suite 110, Lansdale 19446; Central Chester County Endoscopy, 150 E Pennsylvania Ave, Suite 320, Downingtown 19335; Pottstown Ambulatory Center, 20 Sunnybrook Rd, Suite 2, Pottstown 19464 | (215) 914-4600 (Huntingdon Valley); (215) 632-3500 (GI-ASC); (610) 644-7274 (Malvern); (610) 572-4740 (Broomall, DOH; CMS (610) 229-9373); (610) 229-9373 (East, DOH); Sellersville (215) 453-3050; Lansdale (215) 257-5071; Downingtown (610) 269-5440; Pottstown (484) 374-2600 | SCA Health corporate supply chain; Ashley Verbitsky – CEO, Huntingdon Valley (NPI) |
+| 14 | A | Bucks Vein & Body, LLC (Dr. David Buckwalter) | Office vein practice (phlebology) | 515 S West End Blvd, Ste 104, Quakertown, PA 18951 | (215) 799-8346 (Dr. Buckwalter's NPI); (717) 269-8657 (practice NPI) | Dr. David Buckwalter, MD – Owner, vein specialist (NPI authorized official) |
+| 15 | B | Liberty Eye Surgical Center | Ophthalmic ASC (3 ORs, Medicare-certified) | 9122 Blue Grass Rd, Philadelphia, PA 19114 | (215) 673-9231 (NPI); alt. (215) 331-4441 (CareListings) | Edward Quinn – Administrator (NPI); Dr. Dennis Slochower – Medical Director (older NPI record) |
+| 16 | B | The Pennsylvania Surgery and Laser Center | Ophthalmic / refractive ASC (2 ORs, Medicare-certified, Joint Commission) | 601 Franklin Mills Cir, Philadelphia, PA 19154 | (215) 821-3131 (NPI); alt. (215) 941-6724 (directory) | Heather Rauch – Executive Director (NPI authorized official) |
+| 17 | B | Bucks County GI Endoscopic Surgical Center | GI / endoscopy ASC (2 ORs, Medicare-certified) | 1339 Woodbourne Rd, Suite B101, Levittown, PA 19057 | (215) 547-3441 (NPI) | Dr. Robert C. Goldstein, MD – Owner (NPI authorized official); Dr. Elliott B. Frank also listed |
+| 18 | B | Trevose Specialty Care Surgical Center | Pain / spine ASC (Medicare-certified; Delaware Valley Pain & Spine per DOH-listed website) | 4979 Old Street Rd, Trevose, PA 19053 | (267) 684-6047 (NPI); alt. (215) 355-7027 (Street Road Surgery Center, same address) | Dr. Steven Rosen, MD – Managing Partner (NPI authorized official) |
+| 19 | B | The Surgery Center at Fort Washington (Fort Washington Surgery Center, LLC) | Pain / spine ASC (Medicare-certified) | 467 Pennsylvania Ave, Suite 108, Fort Washington, PA 19034 | (215) 628-4300 (NPI) | Amanda Lynn Ricca – Administrator (NPI authorized official) |
+| 20 | B | Vincera Surgery Center | Multi-specialty / orthopedic ASC (4 ORs, Medicare-certified) – Navy Yard | 1200 Constitution Ave, Suite 100, Philadelphia, PA 19112 | (215) 755-2340 (NPI) | Dr. William C. Meyers, MD – Medical Director (NPI authorized official) |
+| 21 | B | The Surgery Center of Chester County (Arusha LLC) | Multi-specialty / orthopedic ASC (Medicare-certified) | 460 Creamery Way, Suite 100, Exton, PA 19341 | (610) 594-8900 (NPI and DOH list); CMS lists (215) 594-8900 – typo | Administrator (not public). The NPI lists only a provider-enrollment contact (Debbie Brewer) |
+| 22 | B | Turks Head Surgery Center | Multi-specialty ASC (surgeon–hospital joint venture) | 915 Old Fern Hill Rd, Bldg B, Suite 100, West Chester, PA 19380 | (484) 723-0100 (NPI) | Joyce Baldassarre – Business Office Manager (NPI, 2008; verify) |
+| 23 | B | East Norriton Surgical Center, LLC | ASC (Medicare-certified) | 317 W Germantown Pike, Suite 102, East Norriton, PA 19403 | (267) 392-2402 (CMS and DOH list); alt. (215) 499-4659 (NPI) | Jennifer Berndlmaier – Business Manager (NPI authorized official) |
+| 24 | B | Philadelphia Surgi Center, Inc. | ASC – cosmetic / plastic and ENT | 9500 Roosevelt Blvd, Philadelphia, PA 19115 | (215) 969-5650 (NPI) | Margaret Ehrhardt – Administrator (NPI, 2009; verify) |
+| 25 | B | Abington Surgical Center | Multi-specialty ASC (7 ORs, Medicare-certified) | 2701 Blair Mill Rd, Suite 35, Willow Grove, PA 19090 | (215) 443-8505 (NPI and CMS) | Stan Grissinger – Executive Director (NPI authorized official) |
+| 26 | B | Advanced Surgical Ambulatory Partners of Havertown | ASC (Medicare-certified 2026) | 700 E Township Line Rd, Floor 2, Havertown, PA 19083 | (484) 434-7500 (NPI and CMS) | Amanda Ricca – CEO (NPI authorized official; also administrator of Fort Washington Surgery Center) |
+| 27 | C | Azura Vascular Care – Philadelphia-area sites (American Access Care) | Dialysis-access / vascular ASCs – national network | 7959 Bustleton Ave, Philadelphia, PA 19152 (Azura Surgery Center NE Philadelphia); 2412 W Passyunk Ave, Ste 14, Philadelphia, PA 19145 (American Access Care of SP ASC) | (215) 742-5662 (NE Phila); (215) 462-2100 (South Phila) | Azura Vascular Care corporate supply chain; NPI authorized official Gregg Miller (Phila ASCs) |
+| 28 | C | USA Vein Clinics – Philadelphia (USA Clinics Group) | National vein / vascular OBL chain | 8352 Bustleton Ave, Philadelphia, PA 19152; Broad Street Professional Medical Services LLC, 2033 S Broad St, Ste A, Philadelphia, PA 19148 | (215) 809-1445 (NPI) | Corporate supply chain (USA Clinics Group); NPI lists Flora Katsnelson as owner of the local entity |
+| 29 | C | Center for Vein Restoration – PA suburbs (4 sites) | Vein clinic chain | 1338 Bristol Pike, Ste 205, Bensalem, PA 19020; 300 Welsh Rd, Ste 102, Horsham, PA 19044; 170 N Henderson Rd, Ste 302, King of Prussia, PA 19406; 744 Lancaster Ave, Ste 225, Wayne, PA 19087 | (855) 830-8346 (NPI, all sites); CVR central (240) 249-8250 | CVR corporate supply chain (HQ Maryland) |
+| 30 | C | The Ambulatory Cardiovascular Center of Pennsylvania | Cardiovascular ASC (joint venture) | 676 E Swedesford Rd, Suite 100, Wayne, PA 19087 | (281) 505-5231 (NPI); admin (484) 477-3948; ASC line (833) 955-6660 (CMS) | Brian Buchy – Chief Administrative Officer (NPI authorized official) |
+| 31 | C | ReVaMP Heart & Vascular Surgery Center (Revamp – Encardia, LLC) | Cardiovascular ASC – Center City | 510 N Broad St, Suite 201, Philadelphia, PA 19130 | (267) 908-9520 (NPI) | Jennifer Baldock – Officer/Authorized Official (NPI; Tennessee number, same official as other Surgery Partners centers) |
+| 32 | C | MUVE West Chester ASC and Restore Orthopaedic Surgical Institute (Chadds Ford) | Multi-specialty ASCs | 1230 American Blvd, Ste 101, West Chester, PA 19380; 100 Wilmington-West Chester Pike, Ste 100, Chadds Ford, PA 19317 | (484) 473-6050 (West Chester, DOH list; NPI (913) 387-0510); (610) 672-4900 (Chadds Ford, NPI and DOH) | Corporate; NPI authorized official Jennifer Baldock (same as ReVaMP) |
+| 33 | C | USPI site – Premier at Exton Surgery Center | Multi-specialty / GI-pain ASC | 491 John Young Way, Ste 100, Exton, PA 19341 | (484) 872-8404 (DOH list); alt. (484) 872-8408 (NPI); CMS lists (610) 960-0149 | USPI corporate supply chain; NPI authorized official Jonathan Bailey (both) |
+| 34 | C | SCA Health / US Digestive Health sites – Huntingdon Valley Surgery Center, GI-ASC (Bensalem), Main Line Endoscopy Centers, USDH colonoscopy/endoscopy centers | ASCs – multi-specialty and GI | 1800 Byberry Rd, Bldg 10, Huntingdon Valley, PA 19006; GI-ASC: 1311 Bristol Pike, Suite 130, Bensalem, PA 19020; Main Line Endoscopy Center Malvern (formerly 'West'), 700 Steel Ln, Suite 100, Malvern 19355; Main Line Endoscopy Center Broomall (formerly 'South'), 1991 Sproul Rd, Suite 240, Broomall 19008; Main Line Endoscopy Center East, 2 Bala Plaza, Suite IL-30, Bala Cynwyd 19004; USDH (DOH-listed): Colonoscopy Center Sellersville, 817 Lawn Ave, Sellersville 18960; Colonoscopy Center Lansdale, 815 Sumneytown Pike, Suite 110, Lansdale 19446; Central Chester County Endoscopy, 150 E Pennsylvania Ave, Suite 320, Downingtown 19335; Pottstown Ambulatory Center, 20 Sunnybrook Rd, Suite 2, Pottstown 19464 | (215) 914-4600 (Huntingdon Valley); (215) 632-3500 (GI-ASC); (610) 644-7274 (Malvern); (610) 572-4740 (Broomall, DOH; CMS (610) 229-9373); (610) 229-9373 (East, DOH); Sellersville (215) 453-3050; Lansdale (215) 257-5071; Downingtown (610) 269-5440; Pottstown (484) 374-2600 | SCA Health corporate supply chain; Ashley Verbitsky – CEO, Huntingdon Valley (NPI) |
 
 ## Facility details
 
@@ -74,8 +75,8 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Email:** Not public – call the office
 - **Specialties:** PAD angioplasty/stenting/atherectomy, dialysis access, vein; non-invasive vascular lab (KoP)
 - **Chain:** Vascular Access Centers (McGuckin network; physician-led, multi-state – new, verify)
-- **Notes:** Several registered names: Minimally Invasive Care Institute of Philadelphia and of Main Line, Main Line Vascular Institute, US Vascular Access Center of Philadelphia, and Delaware Vascular Institute (at 5600 Chestnut St). Suburban Life calls it the largest PAD practice in the region. McGuckin's Vascular Access Centers network reportedly has about 21 sites nationally, HQ in Philadelphia. It is physician-led rather than a corporate chain, so one agreement could cover every site. Pitch the physician owner. Most press is from 2019 or earlier: verify current names and sites. OTHER PA SITES (notes, not separate rows): Vascular Access Center of Pittsburgh, 51 Dutilh Rd Ste 100, Cranberry Twp 16066, (412) 683-4504 (NPI 1447204128; shares the suite with Wallace Vascular and GPS Cranberry ASC); Pittsbrugh Vascular Institute LLC (sic), 128 N Craig St, Ste 100, Pittsburgh 15213 (NPI 1710218128): active – per the Pittsburgh search, a nephrologist billed 141 office and 85 ASC dialysis-access angioplasties there in 2024 (Medicare Physician & Other Practitioners data). Lehigh Valley: 3450 High Point Blvd Ste F, Bethlehem 18017, (484) 896-9880, and 505 Independence Rd Ste E, East Stroudsburg 18301, (570) 421-5997 (NPIs 1861857906, 1477083335, 1841691169, 1326310806; activity unconfirmed). Corporate (215) 382-3680; HQ mailing 2929 Arch St Ste 1705, Philadelphia. Verification 2026-12-11: CMS Provider of Services shows the ASC 'Peripheral Vascular Institute of Philadelphia LLC' (CCN 39C0001372, 4220 Market St) as certified 2021-12 and TERMINATED 2023-01-07 (termination code 07). The office-based work may continue, but there is no current Medicare-certified ASC at Market St: ask. No PE or corporate owner found. Dr. McGuckin's individual NPI was updated 2026-11-24 and lists practice locations at King of Prussia (700 S Henderson Rd), Bethlehem (3450 High Point Blvd) and 2929 Arch St, so the group is active. Medicare 2024: a physician at 5600 Chestnut St (shared with Mid-Atlantic Vein) billed office atherectomy; see that row. Scranton/Wilkes-Barre: Vascular Access Center of Kingston, 517 Pierce St, Kingston 18704 (NPI 1851474431; official Kimberly Parkinson, 215 number); in-office dialysis-access angioplasty billed there in 2024, so likely active. DOH licence check 2026-12-11: none of the McGuckin sites in this area (4220 Market St; King of Prussia) is on the Sep 2025 DOH licensed ASC list; PVI of Philadelphia LLC's CMS ASC certification (CCN 39C0001372) ended 2023-01-07 (code 07). Office-based only. Lehigh Valley Vascular Institute LLC (Bethlehem; McGuckin, CMS CCN 39C0001370 active) was DOH-surveyed to Jul 2024 but is not on the Sep 2025 list.
-- **Sources:** PA DOH licensed ASC list, Sep 2025 (imagery.pasda.psu.edu DepHealth layer 'DOH Ambulatory Surgery Centers 202509'; not listed); npiregistry.cms.hhs.gov (NPI 1083144943) – MICI of Philadelphia; npiregistry.cms.hhs.gov (NPI 1568992295) – MICI of Main Line; npiregistry.cms.hhs.gov (NPI 1194112573) – Main Line Vascular Institute; npiregistry.cms.hhs.gov (NPI 1255536496) – US Vascular Access Center of Philadelphia (ASC taxonomy); npiregistry.cms.hhs.gov (NPI 1558074195) – Delaware Vascular Institute; suburbanlifemagazine.com/article/1710/Saving-One-Limb-at-a-Time; suburbanlifemagazine.com/article/202/Taking-Strides; npiregistry.cms.hhs.gov (NPI 1447204128); npiregistry.cms.hhs.gov (NPI 1710218128); ibegin.com directory (Vascular Access Centers, Cranberry); npichecker.com (Vascular Access Center of Pittsburgh LLC); npiregistry.cms.hhs.gov (NPI 1861857906, 1477083335, 1841691169, 1326310806); web search snippet (Pennsylvania Vascular Institute, Bethlehem, 800-296-9294); data.cms.gov Provider of Services file, iQIES ASC extract, Oct 2026 processing (checked 2026-12-11); npiregistry.cms.hhs.gov (NPI 1760441760, James McGuckin, updated 2026-11-24); Pittsburgh area search: data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (checked 2026-12-11) – NPI 1710218128 site; npiregistry.cms.hhs.gov (NPI 1851474431, Vascular Access Center of Kingston)
+- **Notes:** Several registered names: Minimally Invasive Care Institute of Philadelphia and of Main Line, Main Line Vascular Institute, US Vascular Access Center of Philadelphia, and Delaware Vascular Institute (at 5600 Chestnut St). Suburban Life calls it the largest PAD practice in the region. McGuckin's Vascular Access Centers network reportedly has about 21 sites nationally, HQ in Philadelphia. It is physician-led rather than a corporate chain, so one agreement could cover every site. Pitch the physician owner. Most press is from 2019 or earlier: verify current names and sites. OTHER PA SITES (notes, not separate rows): Vascular Access Center of Pittsburgh, 51 Dutilh Rd Ste 100, Cranberry Twp 16066, (412) 683-4504 (NPI 1447204128; shares the suite with Wallace Vascular and GPS Cranberry ASC); Pittsbrugh Vascular Institute LLC (sic), 128 N Craig St, Ste 100, Pittsburgh 15213 (NPI 1710218128): active – per the Pittsburgh search, a nephrologist billed 141 office and 85 ASC dialysis-access angioplasties there in 2024 (Medicare Physician & Other Practitioners data). Lehigh Valley: 3450 High Point Blvd Ste F, Bethlehem 18017, (484) 896-9880, and 505 Independence Rd Ste E, East Stroudsburg 18301, (570) 421-5997 (NPIs 1861857906, 1477083335, 1841691169, 1326310806; activity unconfirmed). Corporate (215) 382-3680; HQ mailing 2929 Arch St Ste 1705, Philadelphia. Verification 2026-12-11: CMS Provider of Services shows the ASC 'Peripheral Vascular Institute of Philadelphia LLC' (CCN 39C0001372, 4220 Market St) as certified 2021-12 and TERMINATED 2023-01-07 (termination code 07). The office-based work may continue, but there is no current Medicare-certified ASC at Market St: ask. No PE or corporate owner found. Dr. McGuckin's individual NPI was updated 2026-11-24 and lists practice locations at King of Prussia (700 S Henderson Rd), Bethlehem (3450 High Point Blvd) and 2929 Arch St, so the group is active. Medicare 2024: a physician at 5600 Chestnut St (shared with Mid-Atlantic Vein) billed office atherectomy; see that row. Scranton/Wilkes-Barre: Vascular Access Center of Kingston, 517 Pierce St, Kingston 18704 (NPI 1851474431; official Kimberly Parkinson, 215 number); in-office dialysis-access angioplasty billed there in 2024, so likely active. DOH licence check 2026-12-11: none of the McGuckin sites in this area (4220 Market St; King of Prussia) is on the Sep 2025 DOH licensed ASC list; PVI of Philadelphia LLC's CMS ASC certification (CCN 39C0001372) ended 2023-01-07 (code 07). Office-based only. Lehigh Valley Vascular Institute LLC (Bethlehem; McGuckin, CMS CCN 39C0001370 active) was DOH-surveyed to Jul 2024 but is not on the Sep 2025 list. Medicare gap pass 2026-12-14: Kingston (517 Pierce St) volume is 140 office dialysis-access services in 2024, billed by radiologist Dr. John Dawsey through Vision Imaging of Kingston LLC and Imaging Associates of Hazleton PC (split 70/70 in the group view; not a separate prospect).
+- **Sources:** PA DOH licensed ASC list, Sep 2025 (imagery.pasda.psu.edu DepHealth layer 'DOH Ambulatory Surgery Centers 202509'; not listed); npiregistry.cms.hhs.gov (NPI 1083144943) – MICI of Philadelphia; npiregistry.cms.hhs.gov (NPI 1568992295) – MICI of Main Line; npiregistry.cms.hhs.gov (NPI 1194112573) – Main Line Vascular Institute; npiregistry.cms.hhs.gov (NPI 1255536496) – US Vascular Access Center of Philadelphia (ASC taxonomy); npiregistry.cms.hhs.gov (NPI 1558074195) – Delaware Vascular Institute; suburbanlifemagazine.com/article/1710/Saving-One-Limb-at-a-Time; suburbanlifemagazine.com/article/202/Taking-Strides; npiregistry.cms.hhs.gov (NPI 1447204128); npiregistry.cms.hhs.gov (NPI 1710218128); ibegin.com directory (Vascular Access Centers, Cranberry); npichecker.com (Vascular Access Center of Pittsburgh LLC); npiregistry.cms.hhs.gov (NPI 1861857906, 1477083335, 1841691169, 1326310806); web search snippet (Pennsylvania Vascular Institute, Bethlehem, 800-296-9294); data.cms.gov Provider of Services file, iQIES ASC extract, Oct 2026 processing (checked 2026-12-11); npiregistry.cms.hhs.gov (NPI 1760441760, James McGuckin, updated 2026-11-24); Pittsburgh area search: data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (checked 2026-12-11) – NPI 1710218128 site; npiregistry.cms.hhs.gov (NPI 1851474431, Vascular Access Center of Kingston); data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024, via coordination/medicare-seed/PA.csv and PA_groups.csv (checked 2026-12-14)
 
 ---
 
@@ -117,8 +118,8 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 - **Contact:** Joe DeSilva – CEO, Bryn Mawr Medical Specialists Association (NPI authorized official)
 - **Email:** Not public – call the office
 - **Specialties:** Cardiac EP/ablation, cardiology procedures; peripheral vascular work not confirmed
-- **Notes:** Bryn Mawr Medical Specialists Association is independent. It opened this center in late 2022, the first of its kind in the region, and it is now doing ablations. It is Medicare-certified (in the CMS ASC list). Device categories: EP catheters, sheaths, wires, contrast, and peripheral devices if they do PAD. Ask whether they do peripheral work. Verification 2026-12-11: CMS certified (initial 2022-06-29). CMS records AAAHC deemed status. PERIPHERAL WORK CONFIRMED: in Medicare 2024 data the center itself billed lower-extremity atherectomy/stent codes (37227 x36, 37229 x19) and BMMSA cardiologist Dr. Sarang Mangalmurti billed facility-setting peripheral interventions (37225/37227/37228/37229) plus office vein ablation. BMMSA also has a second certified ASC, 'Bryn Mawr Medical Specialists' (CCN 39C0001169, 933 Haverford Rd, 3 procedure rooms; DOH lists it as an endoscopy centre). DOH licence check 2026-12-11: on the Sep 2025 DOH list as "Bryn Mawr Medical Specialists Association Heart and Vascular Center of the Main Line", phone (484) 449-3115, website bmmsa.com (confirms BMMSA ownership). The DOH list also has BMMSA's endoscopy ASC, "Bryn Mawr Medical Specialist Endoscopy Associates" (ID 17101501), at 825 Old Lancaster Rd, Bryn Mawr, (610) 527-3800, website bmmsa.com – DOH address differs from the 933 Haverford Rd above (verify).
-- **Sources:** PA DOH licensed ASC list, Sep 2025 (imagery.pasda.psu.edu DepHealth layer 'DOH Ambulatory Surgery Centers 202509'; ID 50811501; phone (484) 449-3115; website bmmsa.com); npiregistry.cms.hhs.gov (NPI 1578222758); data.cms.gov ASC Quality Measures – Facility (CCN 39C0001376); bmmsa.com/outpatient-centers/heart-vascular-center/; periopleader.com (BMMSA HVC tag; search snippet); data.cms.gov Provider of Services file, iQIES ASC extract, Oct 2026 processing (checked 2026-12-11); data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (checked 2026-12-11) – NPI 1578222758 (center) and 1790984003 (Mangalmurti); PA DOH Surveys Posted (surveyed Mar 2026), checked 2026-12-11; not a formal licence lookup
+- **Notes:** Bryn Mawr Medical Specialists Association is independent. It opened this center in late 2022, the first of its kind in the region, and it is now doing ablations. It is Medicare-certified (in the CMS ASC list). Device categories: EP catheters, sheaths, wires, contrast, and peripheral devices if they do PAD. Ask whether they do peripheral work. Verification 2026-12-11: CMS certified (initial 2022-06-29). CMS records AAAHC deemed status. PERIPHERAL WORK CONFIRMED: in Medicare 2024 data the center itself billed lower-extremity atherectomy/stent codes (37227 x36, 37229 x19) and BMMSA cardiologist Dr. Sarang Mangalmurti billed facility-setting peripheral interventions (37225/37227/37228/37229) plus office vein ablation. BMMSA also has a second certified ASC, 'Bryn Mawr Medical Specialists' (CCN 39C0001169, 933 Haverford Rd, 3 procedure rooms; DOH lists it as an endoscopy centre). DOH licence check 2026-12-11: on the Sep 2025 DOH list as "Bryn Mawr Medical Specialists Association Heart and Vascular Center of the Main Line", phone (484) 449-3115, website bmmsa.com (confirms BMMSA ownership). The DOH list also has BMMSA's endoscopy ASC, "Bryn Mawr Medical Specialist Endoscopy Associates" (ID 17101501), at 825 Old Lancaster Rd, Bryn Mawr, (610) 527-3800, website bmmsa.com – DOH address differs from the 933 Haverford Rd above (verify). Medicare gap pass 2026-12-14: the BMMSA practice itself (825 Old Lancaster Rd) billed 79 office vein ablations (36475, Dr. Sarang Mangalmurti, cardiology) in 2024, all through BMMSA (no Main Line Health billing group), which supports independence; Penn Medicine's directory also calls BMMSA an independent office.
+- **Sources:** PA DOH licensed ASC list, Sep 2025 (imagery.pasda.psu.edu DepHealth layer 'DOH Ambulatory Surgery Centers 202509'; ID 50811501; phone (484) 449-3115; website bmmsa.com); npiregistry.cms.hhs.gov (NPI 1578222758); data.cms.gov ASC Quality Measures – Facility (CCN 39C0001376); bmmsa.com/outpatient-centers/heart-vascular-center/; periopleader.com (BMMSA HVC tag; search snippet); data.cms.gov Provider of Services file, iQIES ASC extract, Oct 2026 processing (checked 2026-12-11); data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (checked 2026-12-11) – NPI 1578222758 (center) and 1790984003 (Mangalmurti); PA DOH Surveys Posted (surveyed Mar 2026), checked 2026-12-11; not a formal licence lookup; data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024, via coordination/medicare-seed/PA.csv and PA_groups.csv (checked 2026-12-14)
 
 ---
 
@@ -234,7 +235,21 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 
 ---
 
-### 14. Liberty Eye Surgical Center
+### 14. Bucks Vein & Body, LLC (Dr. David Buckwalter)
+
+- **Tier:** A – Independent vascular / IR / OBL (best fit)
+- **Address:** 515 S West End Blvd, Ste 104, Quakertown, PA 18951
+- **Phone:** (215) 799-8346 (Dr. Buckwalter's NPI); (717) 269-8657 (practice NPI)
+- **Website:** None found
+- **Contact:** Dr. David Buckwalter, MD – Owner, vein specialist (NPI authorized official)
+- **Email:** Not public – call the office
+- **Specialties:** Vein ablation (VenaSeal, RF), varicose vein treatment
+- **Notes:** Medicare gap pass 2026-12-14: 2024 Medicare office billing at this address = 99 vein ablations (36482 x59 VenaSeal, 36475 x40 RF). Own LLC registered 2025-03 (co-tenant Upper Bucks Wellness). Dr. Buckwalter also bills Medicare through Center for Vein Restoration PA PLLC and New Jersey Medical Services Group LLC (Metro Vein's billing entity), and Metro Vein lists him (Trevose PA / Mount Laurel NJ); older listings tie him to St. Luke's Vascular Center (1532 Park Ave, Quakertown). So the 2024 volume may be partly CVR/Metro Vein work; ask how much he does in his own office and whether he buys his own devices. Weak-to-medium A, verify. Not a chain site: the LLC is his own.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1689474900 Bucks Vein & Body LLC; 1821042151 Dr. Buckwalter), checked 2026-12-14; data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024, via coordination/medicare-seed/PA.csv and PA_groups.csv (checked 2026-12-14); data.cms.gov Revalidation Clinic Group Practice Reassignment, 2026-12-01 release (via coordination/medicare-seed/PA_groups.csv); metroveincenters.com/vein-doctors/dr-david-buckwalter; npiscan.com/npi/1689474900
+
+---
+
+### 15. Liberty Eye Surgical Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 9122 Blue Grass Rd, Philadelphia, PA 19114
@@ -248,7 +263,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 
 ---
 
-### 15. The Pennsylvania Surgery and Laser Center
+### 16. The Pennsylvania Surgery and Laser Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 601 Franklin Mills Cir, Philadelphia, PA 19154
@@ -262,7 +277,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 
 ---
 
-### 16. Bucks County GI Endoscopic Surgical Center
+### 17. Bucks County GI Endoscopic Surgical Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 1339 Woodbourne Rd, Suite B101, Levittown, PA 19057
@@ -276,7 +291,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 
 ---
 
-### 17. Trevose Specialty Care Surgical Center
+### 18. Trevose Specialty Care Surgical Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 4979 Old Street Rd, Trevose, PA 19053
@@ -291,7 +306,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 
 ---
 
-### 18. The Surgery Center at Fort Washington (Fort Washington Surgery Center, LLC)
+### 19. The Surgery Center at Fort Washington (Fort Washington Surgery Center, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 467 Pennsylvania Ave, Suite 108, Fort Washington, PA 19034
@@ -305,7 +320,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 
 ---
 
-### 19. Vincera Surgery Center
+### 20. Vincera Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 1200 Constitution Ave, Suite 100, Philadelphia, PA 19112
@@ -320,7 +335,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 
 ---
 
-### 20. The Surgery Center of Chester County (Arusha LLC)
+### 21. The Surgery Center of Chester County (Arusha LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 460 Creamery Way, Suite 100, Exton, PA 19341
@@ -334,7 +349,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 
 ---
 
-### 21. Turks Head Surgery Center
+### 22. Turks Head Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 915 Old Fern Hill Rd, Bldg B, Suite 100, West Chester, PA 19380
@@ -349,7 +364,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 
 ---
 
-### 22. East Norriton Surgical Center, LLC
+### 23. East Norriton Surgical Center, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 317 W Germantown Pike, Suite 102, East Norriton, PA 19403
@@ -363,7 +378,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 
 ---
 
-### 23. Philadelphia Surgi Center, Inc.
+### 24. Philadelphia Surgi Center, Inc.
 
 - **Tier:** B – Independent ASC
 - **Address:** 9500 Roosevelt Blvd, Philadelphia, PA 19115
@@ -377,7 +392,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 
 ---
 
-### 24. Abington Surgical Center
+### 25. Abington Surgical Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 2701 Blair Mill Rd, Suite 35, Willow Grove, PA 19090
@@ -391,7 +406,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 
 ---
 
-### 25. Advanced Surgical Ambulatory Partners of Havertown
+### 26. Advanced Surgical Ambulatory Partners of Havertown
 
 - **Tier:** B – Independent ASC
 - **Address:** 700 E Township Line Rd, Floor 2, Havertown, PA 19083
@@ -405,7 +420,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 
 ---
 
-### 26. Azura Vascular Care – Philadelphia-area sites (American Access Care)
+### 27. Azura Vascular Care – Philadelphia-area sites (American Access Care)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 7959 Bustleton Ave, Philadelphia, PA 19152 (Azura Surgery Center NE Philadelphia); 2412 W Passyunk Ave, Ste 14, Philadelphia, PA 19145 (American Access Care of SP ASC)
@@ -420,7 +435,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 
 ---
 
-### 27. USA Vein Clinics – Philadelphia (USA Clinics Group)
+### 28. USA Vein Clinics – Philadelphia (USA Clinics Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 8352 Bustleton Ave, Philadelphia, PA 19152; Broad Street Professional Medical Services LLC, 2033 S Broad St, Ste A, Philadelphia, PA 19148
@@ -435,7 +450,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 
 ---
 
-### 28. Center for Vein Restoration – PA suburbs (4 sites)
+### 29. Center for Vein Restoration – PA suburbs (4 sites)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1338 Bristol Pike, Ste 205, Bensalem, PA 19020; 300 Welsh Rd, Ste 102, Horsham, PA 19044; 170 N Henderson Rd, Ste 302, King of Prussia, PA 19406; 744 Lancaster Ave, Ste 225, Wayne, PA 19087
@@ -450,7 +465,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 
 ---
 
-### 29. The Ambulatory Cardiovascular Center of Pennsylvania
+### 30. The Ambulatory Cardiovascular Center of Pennsylvania
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 676 E Swedesford Rd, Suite 100, Wayne, PA 19087
@@ -465,7 +480,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 
 ---
 
-### 30. ReVaMP Heart & Vascular Surgery Center (Revamp – Encardia, LLC)
+### 31. ReVaMP Heart & Vascular Surgery Center (Revamp – Encardia, LLC)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 510 N Broad St, Suite 201, Philadelphia, PA 19130
@@ -480,7 +495,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 
 ---
 
-### 31. MUVE West Chester ASC and Restore Orthopaedic Surgical Institute (Chadds Ford)
+### 32. MUVE West Chester ASC and Restore Orthopaedic Surgical Institute (Chadds Ford)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1230 American Blvd, Ste 101, West Chester, PA 19380; 100 Wilmington-West Chester Pike, Ste 100, Chadds Ford, PA 19317
@@ -495,7 +510,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 
 ---
 
-### 32. USPI site – Premier at Exton Surgery Center
+### 33. USPI site – Premier at Exton Surgery Center
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 491 John Young Way, Ste 100, Exton, PA 19341
@@ -510,7 +525,7 @@ Philadelphia city plus Bucks, Montgomery, Delaware and Chester counties (PA side
 
 ---
 
-### 33. SCA Health / US Digestive Health sites – Huntingdon Valley Surgery Center, GI-ASC (Bensalem), Main Line Endoscopy Centers, USDH colonoscopy/endoscopy centers
+### 34. SCA Health / US Digestive Health sites – Huntingdon Valley Surgery Center, GI-ASC (Bensalem), Main Line Endoscopy Centers, USDH colonoscopy/endoscopy centers
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1800 Byberry Rd, Bldg 10, Huntingdon Valley, PA 19006; GI-ASC: 1311 Bristol Pike, Suite 130, Bensalem, PA 19020; Main Line Endoscopy Center Malvern (formerly 'West'), 700 Steel Ln, Suite 100, Malvern 19355; Main Line Endoscopy Center Broomall (formerly 'South'), 1991 Sproul Rd, Suite 240, Broomall 19008; Main Line Endoscopy Center East, 2 Bala Plaza, Suite IL-30, Bala Cynwyd 19004; USDH (DOH-listed): Colonoscopy Center Sellersville, 817 Lawn Ave, Sellersville 18960; Colonoscopy Center Lansdale, 815 Sumneytown Pike, Suite 110, Lansdale 19446; Central Chester County Endoscopy, 150 E Pennsylvania Ave, Suite 320, Downingtown 19335; Pottstown Ambulatory Center, 20 Sunnybrook Rd, Suite 2, Pottstown 19464
