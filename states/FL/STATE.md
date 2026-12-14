@@ -373,6 +373,8 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
   - Heart & Vascular PLC, Space Coast Cardiology Consultants, Marion Heart Associates, Ankem Ravindra MD PA and Shreeven LLC share the same ~10 cardiologists (Aalok Patel, Asad Qamar and others). This looks like one peripheral-lab network across Lake Wales, Brevard, Ocala, Lake City and Venice. Does main want it treated as one account? Only Lake Wales was added; the others are listed or tied to listed rows.
   - Vascular Action LLC (CEO Kevin Pizzuti) owners are not public. It is tier A on the assumption that nephrologists own it; it becomes C if it turns out to be an Azura, DaVita or Panoramic JV.
 
+> Handled by main on 2026-12-14: follow-ups below merged.
+
 **Gap-pass follow-ups 2026-12-14:** no row moved and no tier changed. FL stays **409 (A 157 · B 132 · C 120)**; Tampa Bay 42 and Orlando 41 were rebuilt with updated notes only.
 - **Vascular Action LLC (Tampa Bay): stays tier A.** We found no Azura/Fresenius, DaVita (Lifeline) or Panoramic tie. Evidence:
   - The NPI is registered as a nephrology single-specialty group, with an Ocala mailing address (230 NE 25th Ave Ste 300) rather than a corporate HQ.
