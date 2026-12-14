@@ -201,6 +201,8 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - **New NY counts:** Queens 21 (A 5, B 10, C 6); Hudson Valley 16 (A 3, B 9, C 4). All others unchanged. NY total: 235 in the 11 areas with prospects.json, plus Brooklyn 25 = 260.
 - **Still "verify":** Central NY Eye Center ownership (DOH); Dr. Dossa not Northwell-employed; Manhattan Surgery Center (check whether Mount Sinai West still holds equity; C if majority); Kips Bay–Covenant tie (directory only); Frontier's current role at Flushing Endoscopy.
 
+> Handled by main on 2026-12-14: Medicare gap pass below (chains.md updated; questions passed to the user in decisions.md).
+
 **Medicare gap pass 2026-12-14:** NY +14 rows, all tier A. NY total is now **249** in the 12 areas with prospects.json, plus Brooklyn 25 = **274** (was 260).
 
 Scope:

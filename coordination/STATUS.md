@@ -4,12 +4,12 @@ Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync
 
 | State | Areas done / total | Prospects | In progress | Not started |
 |---|---|---|---|---|
-| NY | 12 / 12 | 260 | — | — |
+| NY | 13 / 13 | 274 | — | — |
 | NJ | 3 / 3 | 123 | — | — |
 | PA | 7 / 7 | 141 | — | — |
 | CT | 7 / 7 | 93 | — | — |
 | FL | 13 / 13 | 409 | — | — |
-| **Total** | **42 / 42** | **1026** | | |
+| **Total** | **43 / 43** | **1040** | | |
 
 Nothing has been sent in any area.
 
@@ -20,11 +20,12 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 | State | Area | Prospects | Spreadsheet | Readable copy |
 |---|---|---|---|---|
 | NY | Brooklyn | 25 (A 8, B 12, C 5) | [brooklyn_gpo_prospects.xlsx](../states/NY/brooklyn/brooklyn_gpo_prospects.xlsx) | [brooklyn_gpo_outreach.md](../states/NY/brooklyn/brooklyn_gpo_outreach.md) |
+| NY | Brooklyn (additions) | 8 (A 8, B 0, C 0), list only | [brooklyn_additions_gpo_prospects.xlsx](../states/NY/brooklyn-additions/brooklyn_additions_gpo_prospects.xlsx) | [brooklyn_additions_gpo_outreach.md](../states/NY/brooklyn-additions/brooklyn_additions_gpo_outreach.md) |
 | NY | Queens | 21 (A 5, B 10, C 6), list only | [queens_gpo_prospects.xlsx](../states/NY/queens/queens_gpo_prospects.xlsx) | [queens_gpo_outreach.md](../states/NY/queens/queens_gpo_outreach.md) |
-| NY | Manhattan | 37 (A 12, B 14, C 11), list only | [manhattan_gpo_prospects.xlsx](../states/NY/manhattan/manhattan_gpo_prospects.xlsx) | [manhattan_gpo_outreach.md](../states/NY/manhattan/manhattan_gpo_outreach.md) |
-| NY | Bronx | 24 (A 6, B 11, C 7), list only | [bronx_gpo_prospects.xlsx](../states/NY/bronx/bronx_gpo_prospects.xlsx) | [bronx_gpo_outreach.md](../states/NY/bronx/bronx_gpo_outreach.md) |
-| NY | Staten Island | 16 (A 3, B 8, C 5), list only | [staten_island_gpo_prospects.xlsx](../states/NY/staten-island/staten_island_gpo_prospects.xlsx) | [staten_island_gpo_outreach.md](../states/NY/staten-island/staten_island_gpo_outreach.md) |
-| NY | Long Island | 31 (A 9, B 12, C 10), list only | [long_island_gpo_prospects.xlsx](../states/NY/long-island/long_island_gpo_prospects.xlsx) | [long_island_gpo_outreach.md](../states/NY/long-island/long_island_gpo_outreach.md) |
+| NY | Manhattan | 38 (A 13, B 14, C 11), list only | [manhattan_gpo_prospects.xlsx](../states/NY/manhattan/manhattan_gpo_prospects.xlsx) | [manhattan_gpo_outreach.md](../states/NY/manhattan/manhattan_gpo_outreach.md) |
+| NY | Bronx | 25 (A 7, B 11, C 7), list only | [bronx_gpo_prospects.xlsx](../states/NY/bronx/bronx_gpo_prospects.xlsx) | [bronx_gpo_outreach.md](../states/NY/bronx/bronx_gpo_outreach.md) |
+| NY | Staten Island | 17 (A 4, B 8, C 5), list only | [staten_island_gpo_prospects.xlsx](../states/NY/staten-island/staten_island_gpo_prospects.xlsx) | [staten_island_gpo_outreach.md](../states/NY/staten-island/staten_island_gpo_outreach.md) |
+| NY | Long Island | 34 (A 12, B 12, C 10), list only | [long_island_gpo_prospects.xlsx](../states/NY/long-island/long_island_gpo_prospects.xlsx) | [long_island_gpo_outreach.md](../states/NY/long-island/long_island_gpo_outreach.md) |
 | NY | Westchester | 21 (A 8, B 5, C 8), list only | [westchester_gpo_prospects.xlsx](../states/NY/westchester/westchester_gpo_prospects.xlsx) | [westchester_gpo_outreach.md](../states/NY/westchester/westchester_gpo_outreach.md) |
 | NY | Hudson Valley | 16 (A 3, B 9, C 4), list only | [hudson_valley_gpo_prospects.xlsx](../states/NY/hudson-valley/hudson_valley_gpo_prospects.xlsx) | [hudson_valley_gpo_outreach.md](../states/NY/hudson-valley/hudson_valley_gpo_outreach.md) |
 | NY | Albany / Capital Region | 15 (A 2, B 10, C 3), list only | [albany_gpo_prospects.xlsx](../states/NY/albany/albany_gpo_prospects.xlsx) | [albany_gpo_outreach.md](../states/NY/albany/albany_gpo_outreach.md) |
@@ -67,4 +68,4 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 1. **CRM step 5, dashboard** (CRM chat, `claude/crm`): step 4 (pipeline board) is built; waiting for the user's feedback.
 2. ~~State checks~~: done 2026-12-11 (FL, NY, NJ, CT). Leftover "verify" items are in each STATE.md; Dr. Qamar (FL) kept (user, 2026-12-13).
 3. ~~CRM clean-up list~~: reviewed 2026-12-11; no further research pass for now (see decisions.md). Remaining "verify" items are checked when a rep works the account.
-4. **Medicare gap pass** (user OK 2026-12-14; FL done (409), NY running now, then NJ, CT, PA): each state chat checks the unlisted, non-hospital sites with 100+ Medicare services in `coordination/medicare-seed/<ST>.csv` (`already_listed` and `hospital_flag` empty) and adds the ones that fit. Largest gaps: FL (18 sites with 200+ services) and NY (11).
+4. **Medicare gap pass** (user OK 2026-12-14; FL done (409), NY done (274), NJ next, then CT, PA): each state chat checks the unlisted, non-hospital sites with 100+ Medicare services in `coordination/medicare-seed/<ST>.csv` (`already_listed` and `hospital_flag` empty) and adds the ones that fit. Largest gaps: FL (18 sites with 200+ services) and NY (11).
