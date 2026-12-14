@@ -324,6 +324,8 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
   - Vein911 (independent multi-site vein group): Vein911 Vein Treatment Centers (vein911.com). Tampa Bay, A.
 - **Still "verify" before outreach:** Qamar's current OIG/SAM status; whether Amelia Island and Naples Vascular are open; when St Cloud opens; the CVICFL link for Comprehensive Vein Center; Durbin's owners; CVAUSA's stake in Citrus; whether Ponte Vedra Vein is tied to Radiology Partners. Not in this pass: Fort Myers Children's SC address, CVI Pensacola's move to 4451 Bayou Blvd, Metro Vein Lady Lake, the DISC/NSCOA/SurgiCath manager names.
 
+> Handled by main on 2026-12-14: Medicare gap pass below (chains.md updated; questions passed to the user in decisions.md).
+
 **Medicare gap pass 2026-12-14:** FL now **409 (A 157 · B 132 · C 120)**, was 385. Worked the 35 unlisted, non-hospital sites in `coordination/medicare-seed/FL.csv` with 100+ office services, plus the 51 matching billing groups in `FL_groups.csv`. Each site was checked against the NPI registry and web directories. Every new row's notes give its Medicare 2024 office volume and code mix. Practice websites were mostly not found ("None found"). Nothing was sent, and no emails were guessed.
 
 - **Added (24 rows: 22 A, 2 C):**

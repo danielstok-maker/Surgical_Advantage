@@ -8,8 +8,8 @@ Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync
 | NJ | 3 / 3 | 123 | — | — |
 | PA | 7 / 7 | 141 | — | — |
 | CT | 7 / 7 | 93 | — | — |
-| FL | 13 / 13 | 385 | — | — |
-| **Total** | **42 / 42** | **1002** | | |
+| FL | 13 / 13 | 409 | — | — |
+| **Total** | **42 / 42** | **1026** | | |
 
 Nothing has been sent in any area.
 
@@ -48,15 +48,15 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 | CT | New London County | 7 (A 1, B 1, C 5), list only | [new_london_gpo_prospects.xlsx](../states/CT/new-london/new_london_gpo_prospects.xlsx) | [new_london_gpo_outreach.md](../states/CT/new-london/new_london_gpo_outreach.md) |
 | CT | Litchfield County | 2 (A 0, B 0, C 2), list only | [litchfield_gpo_prospects.xlsx](../states/CT/litchfield/litchfield_gpo_prospects.xlsx) | [litchfield_gpo_outreach.md](../states/CT/litchfield/litchfield_gpo_outreach.md) |
 | CT | Tolland/Windham Counties | 2 (A 1, B 1, C 0), list only | [tolland_windham_gpo_prospects.xlsx](../states/CT/tolland-windham/tolland_windham_gpo_prospects.xlsx) | [tolland_windham_gpo_outreach.md](../states/CT/tolland-windham/tolland_windham_gpo_outreach.md) |
-| FL | Miami-Dade & Broward | 26 (A 9, B 8, C 9), list only | [miami_dade_broward_gpo_prospects.xlsx](../states/FL/miami-dade-broward/miami_dade_broward_gpo_prospects.xlsx) | [miami_dade_broward_gpo_outreach.md](../states/FL/miami-dade-broward/miami_dade_broward_gpo_outreach.md) |
-| FL | Palm Beach | 36 (A 12, B 13, C 11), list only | [palm_beach_gpo_prospects.xlsx](../states/FL/palm-beach/palm_beach_gpo_prospects.xlsx) | [palm_beach_gpo_outreach.md](../states/FL/palm-beach/palm_beach_gpo_outreach.md) |
-| FL | Tampa Bay | 35 (A 12, B 13, C 10), list only | [tampa_bay_gpo_prospects.xlsx](../states/FL/tampa-bay/tampa_bay_gpo_prospects.xlsx) | [tampa_bay_gpo_outreach.md](../states/FL/tampa-bay/tampa_bay_gpo_outreach.md) |
-| FL | Orlando | 36 (A 13, B 11, C 12), list only | [orlando_gpo_prospects.xlsx](../states/FL/orlando/orlando_gpo_prospects.xlsx) | [orlando_gpo_outreach.md](../states/FL/orlando/orlando_gpo_outreach.md) |
+| FL | Miami-Dade & Broward | 32 (A 15, B 8, C 9), list only | [miami_dade_broward_gpo_prospects.xlsx](../states/FL/miami-dade-broward/miami_dade_broward_gpo_prospects.xlsx) | [miami_dade_broward_gpo_outreach.md](../states/FL/miami-dade-broward/miami_dade_broward_gpo_outreach.md) |
+| FL | Palm Beach | 37 (A 13, B 13, C 11), list only | [palm_beach_gpo_prospects.xlsx](../states/FL/palm-beach/palm_beach_gpo_prospects.xlsx) | [palm_beach_gpo_outreach.md](../states/FL/palm-beach/palm_beach_gpo_outreach.md) |
+| FL | Tampa Bay | 42 (A 19, B 13, C 10), list only | [tampa_bay_gpo_prospects.xlsx](../states/FL/tampa-bay/tampa_bay_gpo_prospects.xlsx) | [tampa_bay_gpo_outreach.md](../states/FL/tampa-bay/tampa_bay_gpo_outreach.md) |
+| FL | Orlando | 41 (A 18, B 11, C 12), list only | [orlando_gpo_prospects.xlsx](../states/FL/orlando/orlando_gpo_prospects.xlsx) | [orlando_gpo_outreach.md](../states/FL/orlando/orlando_gpo_outreach.md) |
 | FL | Jacksonville | 36 (A 12, B 13, C 11), list only | [jacksonville_gpo_prospects.xlsx](../states/FL/jacksonville/jacksonville_gpo_prospects.xlsx) | [jacksonville_gpo_outreach.md](../states/FL/jacksonville/jacksonville_gpo_outreach.md) |
 | FL | Fort Myers/Naples | 55 (A 13, B 21, C 21), list only | [fort_myers_naples_gpo_prospects.xlsx](../states/FL/fort-myers-naples/fort_myers_naples_gpo_prospects.xlsx) | [fort_myers_naples_gpo_outreach.md](../states/FL/fort-myers-naples/fort_myers_naples_gpo_outreach.md) |
-| FL | Sarasota/Bradenton | 32 (A 12, B 12, C 8), list only | [sarasota_bradenton_gpo_prospects.xlsx](../states/FL/sarasota-bradenton/sarasota_bradenton_gpo_prospects.xlsx) | [sarasota_bradenton_gpo_outreach.md](../states/FL/sarasota-bradenton/sarasota_bradenton_gpo_outreach.md) |
-| FL | Space Coast | 33 (A 12, B 14, C 7), list only | [space_coast_gpo_prospects.xlsx](../states/FL/space-coast/space_coast_gpo_prospects.xlsx) | [space_coast_gpo_outreach.md](../states/FL/space-coast/space_coast_gpo_outreach.md) |
-| FL | Gainesville/Ocala | 36 (A 15, B 13, C 8), list only | [gainesville_ocala_gpo_prospects.xlsx](../states/FL/gainesville-ocala/gainesville_ocala_gpo_prospects.xlsx) | [gainesville_ocala_gpo_outreach.md](../states/FL/gainesville-ocala/gainesville_ocala_gpo_outreach.md) |
+| FL | Sarasota/Bradenton | 33 (A 12, B 12, C 9), list only | [sarasota_bradenton_gpo_prospects.xlsx](../states/FL/sarasota-bradenton/sarasota_bradenton_gpo_prospects.xlsx) | [sarasota_bradenton_gpo_outreach.md](../states/FL/sarasota-bradenton/sarasota_bradenton_gpo_outreach.md) |
+| FL | Space Coast | 34 (A 12, B 14, C 8), list only | [space_coast_gpo_prospects.xlsx](../states/FL/space-coast/space_coast_gpo_prospects.xlsx) | [space_coast_gpo_outreach.md](../states/FL/space-coast/space_coast_gpo_outreach.md) |
+| FL | Gainesville/Ocala | 39 (A 18, B 13, C 8), list only | [gainesville_ocala_gpo_prospects.xlsx](../states/FL/gainesville-ocala/gainesville_ocala_gpo_prospects.xlsx) | [gainesville_ocala_gpo_outreach.md](../states/FL/gainesville-ocala/gainesville_ocala_gpo_outreach.md) |
 | FL | Tallahassee | 13 (A 3, B 4, C 6), list only | [tallahassee_gpo_prospects.xlsx](../states/FL/tallahassee/tallahassee_gpo_prospects.xlsx) | [tallahassee_gpo_outreach.md](../states/FL/tallahassee/tallahassee_gpo_outreach.md) |
 | FL | Pensacola | 20 (A 6, B 8, C 6), list only | [pensacola_gpo_prospects.xlsx](../states/FL/pensacola/pensacola_gpo_prospects.xlsx) | [pensacola_gpo_outreach.md](../states/FL/pensacola/pensacola_gpo_outreach.md) |
 | FL | Charlotte County | 18 (A 12, B 1, C 5), list only | [charlotte_gpo_prospects.xlsx](../states/FL/charlotte/charlotte_gpo_prospects.xlsx) | [charlotte_gpo_outreach.md](../states/FL/charlotte/charlotte_gpo_outreach.md) |
@@ -67,4 +67,4 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 1. **CRM step 5, dashboard** (CRM chat, `claude/crm`): step 4 (pipeline board) is built; waiting for the user's feedback.
 2. ~~State checks~~: done 2026-12-11 (FL, NY, NJ, CT). Leftover "verify" items are in each STATE.md; Dr. Qamar (FL) kept (user, 2026-12-13).
 3. ~~CRM clean-up list~~: reviewed 2026-12-11; no further research pass for now (see decisions.md). Remaining "verify" items are checked when a rep works the account.
-4. **Medicare gap pass** (user OK 2026-12-14; FL running now, then NY, NJ, CT, PA): each state chat checks the unlisted, non-hospital sites with 100+ Medicare services in `coordination/medicare-seed/<ST>.csv` (`already_listed` and `hospital_flag` empty) and adds the ones that fit. Largest gaps: FL (18 sites with 200+ services) and NY (11).
+4. **Medicare gap pass** (user OK 2026-12-14; FL done (409), NY next, then NJ, CT, PA): each state chat checks the unlisted, non-hospital sites with 100+ Medicare services in `coordination/medicare-seed/<ST>.csv` (`already_listed` and `hospital_flag` empty) and adds the ones that fit. Largest gaps: FL (18 sites with 200+ services) and NY (11).
