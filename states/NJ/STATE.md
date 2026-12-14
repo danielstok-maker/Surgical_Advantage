@@ -101,6 +101,8 @@ Sources: search results only (virtua.org, rwjbh.org, pennmedicine.org and becker
   - Add to rows: Allied Digestive Health (Teaneck Gastroenterology, NJ North). SCA Health (Bergen-Passaic, with Virtua, NJ North). Virtua (Campus Eye and Old Bridge confirmed as listed; drop "pending NJ review"). Penn Medicine (NASPAC is an independent directory listing, not Penn: remove the "check"). Covenant (the Teaneck tie is weak; mark it "unconfirmed, likely Allied").
   - Suggestion: split the combined "AtlantiCare, Inspira, Hunterdon, …" row (and maybe "North American Spine & Pain / Relievus / Wills Eye") into separate rows, so each `chain` value names one parent.
 
+> Handled by main on 2026-12-14: Medicare gap pass below (chains.md updated; questions passed to the user in decisions.md; Rockland T&V item queued for the NY chat).
+
 **Medicare gap pass 2026-12-14:** NJ now **135 (A 46 · B 55 · C 34)**, was 123. Worked the 8 unlisted non-hospital sites with 100+ office services in `coordination/medicare-seed/NJ.csv`, the unlisted non-hospital groups with 100+ in `NJ_groups.csv`, and the Hunterdon/Warren cluster. Checked against the NPI registry API and web search (practice sites mostly not fetchable; search results only). Each new row's notes give its Medicare 2024 office volume and code mix. Nothing was sent, no emails guessed.
 
 - **Added (12 rows: 11 A, 1 C):**

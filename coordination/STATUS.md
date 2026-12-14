@@ -5,11 +5,11 @@ Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync
 | State | Areas done / total | Prospects | In progress | Not started |
 |---|---|---|---|---|
 | NY | 13 / 13 | 274 | — | — |
-| NJ | 3 / 3 | 123 | — | — |
+| NJ | 3 / 3 | 135 | — | — |
 | PA | 7 / 7 | 141 | — | — |
 | CT | 7 / 7 | 93 | — | — |
 | FL | 13 / 13 | 409 | — | — |
-| **Total** | **43 / 43** | **1040** | | |
+| **Total** | **43 / 43** | **1052** | | |
 
 Nothing has been sent in any area.
 
@@ -32,8 +32,8 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 | NY | Rochester | 13 (A 0, B 6, C 7), list only | [rochester_gpo_prospects.xlsx](../states/NY/rochester/rochester_gpo_prospects.xlsx) | [rochester_gpo_outreach.md](../states/NY/rochester/rochester_gpo_outreach.md) |
 | NY | Buffalo | 24 (A 7, B 9, C 8), list only | [buffalo_gpo_prospects.xlsx](../states/NY/buffalo/buffalo_gpo_prospects.xlsx) | [buffalo_gpo_outreach.md](../states/NY/buffalo/buffalo_gpo_outreach.md) |
 | NY | Syracuse / Central NY | 17 (A 3, B 12, C 2), list only | [syracuse_gpo_prospects.xlsx](../states/NY/syracuse/syracuse_gpo_prospects.xlsx) | [syracuse_gpo_outreach.md](../states/NY/syracuse/syracuse_gpo_outreach.md) |
-| NJ | North Jersey | 35 (A 14, B 11, C 10), list only | [north_jersey_gpo_prospects.xlsx](../states/NJ/north-jersey/north_jersey_gpo_prospects.xlsx) | [north_jersey_gpo_outreach.md](../states/NJ/north-jersey/north_jersey_gpo_outreach.md) |
-| NJ | Central Jersey | 58 (A 12, B 32, C 14), list only | [central_jersey_gpo_prospects.xlsx](../states/NJ/central-jersey/central_jersey_gpo_prospects.xlsx) | [central_jersey_gpo_outreach.md](../states/NJ/central-jersey/central_jersey_gpo_outreach.md) |
+| NJ | North Jersey | 40 (A 19, B 11, C 10), list only | [north_jersey_gpo_prospects.xlsx](../states/NJ/north-jersey/north_jersey_gpo_prospects.xlsx) | [north_jersey_gpo_outreach.md](../states/NJ/north-jersey/north_jersey_gpo_outreach.md) |
+| NJ | Central Jersey | 65 (A 18, B 32, C 15), list only | [central_jersey_gpo_prospects.xlsx](../states/NJ/central-jersey/central_jersey_gpo_prospects.xlsx) | [central_jersey_gpo_outreach.md](../states/NJ/central-jersey/central_jersey_gpo_outreach.md) |
 | NJ | South Jersey | 30 (A 9, B 12, C 9), list only | [south_jersey_gpo_prospects.xlsx](../states/NJ/south-jersey/south_jersey_gpo_prospects.xlsx) | [south_jersey_gpo_outreach.md](../states/NJ/south-jersey/south_jersey_gpo_outreach.md) |
 | PA | Philadelphia & suburbs | 33 (A 13, B 12, C 8), list only | [philadelphia_gpo_prospects.xlsx](../states/PA/philadelphia/philadelphia_gpo_prospects.xlsx) | [philadelphia_gpo_outreach.md](../states/PA/philadelphia/philadelphia_gpo_outreach.md) |
 | PA | Pittsburgh | 32 (A 9, B 15, C 8), list only | [pittsburgh_gpo_prospects.xlsx](../states/PA/pittsburgh/pittsburgh_gpo_prospects.xlsx) | [pittsburgh_gpo_outreach.md](../states/PA/pittsburgh/pittsburgh_gpo_outreach.md) |
@@ -68,4 +68,4 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 1. **CRM step 5, dashboard** (CRM chat, `claude/crm`): step 4 (pipeline board) is built; waiting for the user's feedback.
 2. ~~State checks~~: done 2026-12-11 (FL, NY, NJ, CT). Leftover "verify" items are in each STATE.md; Dr. Qamar (FL) kept (user, 2026-12-13).
 3. ~~CRM clean-up list~~: reviewed 2026-12-11; no further research pass for now (see decisions.md). Remaining "verify" items are checked when a rep works the account.
-4. **Medicare gap pass** (user OK 2026-12-14; FL done (409), NY done (274), NJ running now, then CT, PA): each state chat checks the unlisted, non-hospital sites with 100+ Medicare services in `coordination/medicare-seed/<ST>.csv` (`already_listed` and `hospital_flag` empty) and adds the ones that fit. Largest gaps: FL (18 sites with 200+ services) and NY (11).
+4. **Medicare gap pass** (user OK 2026-12-14; FL done (409), NY done (274), NJ done (135), CT next, then PA): each state chat checks the unlisted, non-hospital sites with 100+ Medicare services in `coordination/medicare-seed/<ST>.csv` (`already_listed` and `hospital_flag` empty) and adds the ones that fit. Largest gaps: FL (18 sites with 200+ services) and NY (11).
