@@ -41,6 +41,7 @@ That writes `<area>_gpo_prospects.xlsx` and `<area>_gpo_outreach.md` next to it,
 
 - `tier`: `A`, `B` or `C` (see `playbook/targets.md`). The tool sorts by tier and numbers the rows.
 - `chain`: the parent company for tier C (and any A/B that belongs to a group); empty otherwise. **Write the parent's name exactly as it appears in bold in `coordination/chains.md`** (e.g. `SCA Health (Optum / UnitedHealth)`, `USPI (Tenet)`); put qualifiers such as "JV", "51%", "likely" or the local site name in `notes`, not in `chain`. If the parent isn't in chains.md yet, use its plain legal name and flag it in the handoff.
+- **Referral sources** (`playbook/targets.md`): tier `C`, and `notes` starts with exactly `Referral source:` so the CRM and the board can find them.
 - `status`: starts as `Not contacted`. Later values: `Verified`, `Sent`, `Replied`, `Meeting`, `Member`, `Not interested`, `Closed`.
 - Required: `tier`, `facility`, `type`, `address`, `phone`, `website`, `contact`, `email`, `sources`.
 - `website`: the facility's own official site; for a chain or hospital site, the page for that location if there is one, else the parent's site. Write exactly "None found" if there is none; doubts go in `notes`, never in this field (the build tool refuses anything else). Never a directory listing (Zocdoc, Healthgrades, Yelp) or a guessed address. The tool stops and lists anything missing. (`email` is the public address or "Not public – …"; still never guessed.)
