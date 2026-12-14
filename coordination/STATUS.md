@@ -65,7 +65,7 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 
 ## Open work (slow mode: one at a time, started by the main chat, in this order)
 
-1. **CRM step 5, dashboard** (CRM chat, `claude/crm`): **built 2026-12-14, waiting for the user's feedback** (also open: Yaakov/Daniel as Admin, Avi as Rep). Told about today's data changes: 1,057 rows, brooklyn-additions folder, Medicare volume in notes, "Referral source:" rows (label + lowest priority), Atlantic Vascular rename.
+1. **CRM step 5, dashboard** (CRM chat, `claude/crm`): **built 2026-12-14, waiting for the user's feedback** (roles set 2026-12-14: Yaakov, Daniel, Avi = Admin; no Reps yet). Told about today's data changes: 1,057 rows, brooklyn-additions folder, Medicare volume in notes, "Referral source:" rows (label + lowest priority), Atlantic Vascular rename.
 2. ~~State checks~~: done 2026-12-11 (FL, NY, NJ, CT). Leftover "verify" items are in each STATE.md; Dr. Qamar (FL) kept (user, 2026-12-13).
 3. ~~CRM clean-up list~~: reviewed 2026-12-11; no further research pass for now (see decisions.md). Remaining "verify" items are checked when a rep works the account.
 4. ~~Medicare gap pass~~ (user OK 2026-12-14; FL done (409), NY done (274), NJ done (135), CT done (93, no new rows), PA done (144). **Complete: 1,002 → 1,055.**): each state chat checks the unlisted, non-hospital sites with 100+ Medicare services in `coordination/medicare-seed/<ST>.csv` (`already_listed` and `hospital_flag` empty) and adds the ones that fit. Largest gaps: FL (18 sites with 200+ services) and NY (11).
