@@ -275,7 +275,7 @@ function Dashboard() {
   const closed = pipe.filter((a) => a.stage === "lost" || a.stage === "not_now");
   const maxBar = Math.max(1, ...byStage.slice(1).map((x) => x.list.length), closed.length);
   // per rep
-  const reps = users.map((u) => ({ id: u.id, name: u.name })).concat([{ id: "", name: "Unowned" }]).map((r) => {
+  const reps = users.map((u) => ({ id: u.id, name: u.name, role: u.role })).concat([{ id: "", name: "Unowned" }]).map((r) => {
     const mine = all.filter((a) => a.opp && a.owner_id === r.id && (!states.length || states.some((x) => a.states.includes(x))));
     const o = mine.filter((a) => a.stage !== "lost" && a.stage !== "not_now");
     const ra = Object.values(S.D().activities).filter((x) => x.by === r.id);
@@ -330,11 +330,12 @@ function Dashboard() {
           ${due.length > 12 && html`<p class="sub small">${due.length - 12} more in the accounts list (Flags → Next step due).</p>`}`}
       </section>
       <section class="panel wide2">
-        <h2>By rep</h2>
-        <div class="scroll"><table class="kvt"><thead><tr><th>Owner</th><th>Accounts</th><th>Being worked</th><th>Members</th><th>Stalled</th><th>Due now</th><th>Logged 7 days</th><th>30 days</th><th>Last logged</th></tr></thead>
-          <tbody>${reps.map((r) => html`<tr><td><b>${r.name}</b></td><td>${r.owned}</td><td>${r.worked}</td><td>${r.members}</td><td class=${r.stalled ? "late" : ""}>${r.stalled}</td><td class=${r.due ? "late" : ""}>${r.due}</td>
+        <h2>By person</h2>
+        ${!users.some((u) => u.role === "Rep") && html`<p class="small">No reps yet: ${users.length > 1 ? users.slice(0, -1).map((u) => u.name).join(", ") + " and " + users[users.length - 1].name : users.map((u) => u.name).join("")} ${users.length === 1 ? "is an admin" : "are admins"}. Reps you add later appear here too.</p>`}
+        <div class="scroll"><table class="kvt"><thead><tr><th>Owner</th><th>Role</th><th>Accounts</th><th>Being worked</th><th>Members</th><th>Stalled</th><th>Due now</th><th>Logged 7 days</th><th>30 days</th><th>Last logged</th></tr></thead>
+          <tbody>${reps.map((r) => html`<tr><td><b>${r.name}</b></td><td class="sub">${r.role || "—"}</td><td>${r.owned}</td><td>${r.worked}</td><td>${r.members}</td><td class=${r.stalled ? "late" : ""}>${r.stalled}</td><td class=${r.due ? "late" : ""}>${r.due}</td>
             <td>${r.a7 ?? "—"}</td><td>${r.a30 ?? "—"}</td><td>${r.last ? fmtDate(r.last) : "—"}</td></tr>`)}</tbody></table></div>
-        <p class="sub small">"Logged" counts calls, visits, emails and notes the person entered. Accounts are those carrying a pitch (chain sites count under their chain).</p>
+        <p class="sub small">One row per person who can own accounts (admins and reps). "Logged" counts calls, visits, emails and notes the person entered. Accounts are those carrying a pitch (chain sites count under their chain).</p>
       </section>
       <section class="panel">
         <h2>Stalled</h2>
