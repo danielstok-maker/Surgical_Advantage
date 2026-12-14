@@ -300,6 +300,27 @@
         "wadsworth.org (NYS DOH lab listing naming Dr. Farid director)",
         "healthgrades.com/physician/dr-ayman-farid-yjj4y"
       ]
+    },
+    {
+      "tier": "A",
+      "facility": "Island Nephrology Services, PC",
+      "type": "Nephrology group – interventional nephrology / dialysis access (2024 Medicare billing; office suite to confirm)",
+      "specialties": "Nephrology, dialysis access (fistulagram, angioplasty, stent, declot)",
+      "address": "470 Seaview Ave, Staten Island, NY 10305; also 1550 Richmond Ave, Ste 205, Staten Island, NY 10314 and 120-46 Queens Blvd, Kew Gardens, NY 11415",
+      "phone": "(718) 987-5940 (NPI); alt. (718) 997-1813 (WebMD)",
+      "website": "None found",
+      "contact": "Margaret Alvarez – Authorized Official (NPI); Dr. Norbert Shtaynberg, DO – Interventional Nephrologist",
+      "email": "Not public – call the office",
+      "notes": "Medicare 2024: 1,015 office services at 470 Seaview Ave (dialysis access: 36902 ×435, 36907 ×260, 36903 ×98, 36905 ×91), all Dr. Shtaynberg – the biggest unlisted office site in the seed. Caution: Dr. Shtaynberg also bills through American Access Care Physician PLLC (Azura) and his NPI lists six NY AAC centers as practice locations, so much of this volume may be done at Azura sites. Billing-group view splits it 508 to Island Nephrology. Confirm whether Island Nephrology runs its own access suite (470 Seaview Ave also houses a dialysis unit and rehab facility); if the work is all at AAC, this becomes a referral source, not a buyer. Independent physician group (13 Medicare members). Org NPI 1598753253 (updated 2025-06).",
+      "chain": "",
+      "status": "Not contacted",
+      "sources": [
+        "npiregistry.cms.hhs.gov (NPI 1598753253 org; 1871748103 Dr. Shtaynberg)",
+        "doctor.webmd.com/practice/island-nephrology-services-pc-7e4029c9-4703-e211-a42b-001f29e3eb44",
+        "healthgrades.com/group-directory/ny-new-york/staten-island/island-nephrology-services-pc-x2h9x5a",
+        "data.cms.gov Medicare Physician & Other Practitioners by Provider and Service, 2024 (via coordination/medicare-seed/NY.csv)",
+        "CMS Revalidation Clinic Group Practice Reassignment, 2026-12 (via coordination/medicare-seed/NY_groups.csv)"
+      ]
     }
   ]
 }
