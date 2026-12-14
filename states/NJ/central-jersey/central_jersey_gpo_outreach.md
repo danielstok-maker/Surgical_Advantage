@@ -29,55 +29,55 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 | 13 | A | Princeton Surgical Associates, PA | Surgical practice with in-office vein ablation | 5 Plainsboro Rd, Suite 400, Plainsboro, NJ 08536 | (609) 936-9100 | Dr. Kenneth Goldman, MD – President (NPI authorized official), vascular surgeon; Dr. Elliot Sambol, MD |
 | 14 | A | Somerset Surgical Specialists LLC (Somerset Surgical Associates) | Surgical practice with in-office PAD and vein procedures | 30 Rehill Ave, Suite 3400, Somerville, NJ 08876 | (908) 725-2400 (NPI) (alt. (908) 927-8994 on WebMD) | Dr. Sarah Bryczkowski – Surgeon (NPI authorized official); Dr. Obi Imegwu, MD (does the vascular work) |
 | 15 | A | Advanced Heart & Vascular of Central Jersey | Cardiology practice with office peripheral lab | 340 Route 34, Suite 201, Colts Neck, NJ 07722 (2nd office 99 Old Matawan Rd, Suite 201, Old Bridge – verify) | (732) 487-3636 | Dr. Peter Farrugia, MD – CEO, interventional cardiologist (NPI authorized official) |
-| 16 | A | Northeast Kidney Care LLC (incl. Regional Nephrology Associates, Haddon Renal Medical Specialists) | Nephrology group doing in-office dialysis-access procedures | 210 Jack Martin Blvd, Suite D1, Brick, NJ 08724 (NPI); other offices Toms River, Manahawkin, Voorhees, Northfield (510 Jackson Ave) | (732) 458-5854 | Dr. Ankit Shah – Authorized Official (NPI); Dr. Karandeep Jagpal, DO (interventional nephrology) |
-| 17 | A | The Vein Institute of Hunterdon / Hunterdon Cardiovascular Associates (Hunterdon edge) | Cardiology and vein practice (office vein ablation) | 1738 Route 31, Suite 110, Clinton, NJ 08809 (Hunterdon County); vein office also 1121 Route 22 W, Suite 201, Bridgewater; cardiology office 1100 Wescott Dr, Suite G3, Flemington | (908) 788-0066 (alt. cardiology (908) 788-1710) | Dr. Glen Tonnessen, MD – Managing Physician / Managing Director (NPI authorized official) |
-| 18 | A | Advanced Heart and Vascular Institute of Hunterdon (Hunterdon edge) | Cardiology practice with office peripheral work | 200 Route 31, Suite 101, Flemington, NJ 08822 (Hunterdon County) | (908) 237-3405 | Dr. Andrey Espinoza, MD – President (NPI authorized official), interventional cardiologist |
-| 19 | B | Monmouth Surgi Center | Single-specialty ASC (Medicare-certified, 1 OR) | 370 State Hwy 35, Red Bank, NJ 07701 | (732) 530-1599 | Dr. Anthony DeGennaro – Medical Director (NPI authorized official) |
-| 20 | B | Specialty Surgery of Middletown | Orthopedic/multi-specialty ASC (Medicare-certified, 2 ORs) | 1270 Route 35, Suite 3, Middletown, NJ 07748 | (732) 671-5555 | Dr. Ajay Varma – Managing Member |
-| 21 | B | Manalapan Surgery Center | Orthopedic/multi-specialty ASC (Medicare-certified, 2 ORs) | 50 Franklin Ln, Suite 101, Manalapan, NJ 07726 | (732) 617-5990 | Feliks Kogan – President (NPI authorized official) |
-| 22 | B | Two Rivers Surgery Center | ASC (Medicare-certified, 1 OR) | 194 Route 35 S, Red Bank, NJ 07701 | (732) 242-4000 | John Taylor – Owner (NPI authorized official) |
-| 23 | B | Hamilton Endoscopy and Surgery Center | GI / endoscopy ASC (Medicare-certified, 1 OR + 2 procedure rooms) | 1235 Whitehorse-Mercerville Rd, Hamilton, NJ 08619 | (609) 581-6610 | Dr. Zafar Zamir – Medical Director |
-| 24 | B | The Surgery Center at Hamilton (Hamilton Surgery Center LLC) | Multi-specialty ASC (Medicare-certified, 4 ORs) | 1445 Whitehorse-Mercerville Rd, Hamilton, NJ 08619 | (609) 689-4820 | Chris S. Wetzel – Administrator/CEO |
-| 25 | B | Mercer County Surgery Center | Multi-specialty ASC (Medicare-certified, 2 ORs) | 2A Princess Rd, Suite 100, Lawrenceville, NJ 08648 | (609) 895-0290 | Dr. Fredric Kleinbart – Medical Director |
-| 26 | B | Metropolitan Surgical Institute | Orthopedic/multi-specialty ASC (Medicare-certified, 3 ORs) | 540 Bordentown Ave, South Amboy, NJ 08879 | (732) 525-2227 | Kathryne Anderson – Administrator |
-| 27 | B | Surgical Institute, LLC | Multi-specialty ASC (Medicare-certified, 4 ORs) | 3613 Route 33, Neptune, NJ 07753 | (732) 918-0061 | Charles Conzentino – Managing Partner |
-| 28 | B | Princeton Endoscopy Center | GI / endoscopy ASC (Medicare-certified, 2 ORs) | 731 Alexander Rd, Suite 104, Princeton, NJ 08540 | (609) 452-1111 | Gina Molloy – Administrator |
-| 29 | B | The Center for Outpatient Surgery (The Woods O.R., Inc.) | Multi-specialty ASC (Medicare-certified, 2 ORs) | 1 Executive Dr, Suite 10, Tinton Falls, NJ 07701 | (732) 741-0970 (NPI; alt. (732) 212-1991) | Administrator (not public); NPI contact Kristina Cruz – Credentialing Manager |
-| 30 | B | Menlo Park Surgery Center | Multi-specialty ASC (Medicare-certified) | 10 Parsonage Rd, Suite 204, Edison, NJ 08837 | (732) 243-9500 | Dr. Matthew Garfinkel – Medical Director (NPI official) |
-| 31 | B | Edison Surgery Center | Multi-specialty ASC (Medicare-certified) | 10 Parsonage Rd, Suite 206, Edison, NJ 08837 | (732) 243-9798 | Eric Freeman – Director/Member (NPI official) |
-| 32 | B | Middlesex Surgery Center | Multi-specialty ASC (Medicare-certified) | 1921 Oak Tree Rd, Edison, NJ 08820 | (732) 494-8800 | Lawrence Chiu – Manager (NPI official) |
-| 33 | B | East Brunswick Surgery Center | Multi-specialty ASC (Medicare-certified) | 561 Cranbury Rd, East Brunswick, NJ 08816 | (732) 390-4300 (alt. (732) 651-1300 – Jersey Ambulatory Surgical Center at same address) | Christine Reilly – Administrator (NPI, 2008 – verify) |
-| 34 | B | Franklin Surgical Center | Multi-specialty ASC (Medicare-certified) | 175 Morristown Rd, Basking Ridge, NJ 07920 | (908) 652-1290 | Dr. Michael Rudman – Medical Director (NPI official) |
-| 35 | B | Hamilton Surgical Services, PA | Surgical practice ASC (Medicare-certified) | 994 White Horse Ave, Hamilton, NJ 08610 | (609) 585-3073 | Dr. Z. Hadaya – Owner (NPI official) |
-| 36 | B | Reliant Surgical Center | Orthopedic / pain ASC (Medicare-certified, 1 OR) | 300B Princeton-Hightstown Rd, Suite 101, East Windsor, NJ 08520 | (609) 426-9696 | Dr. Jamie R. Wisser – Medical Director (NPI official) |
-| 37 | B | Princeton Surgiplex | Multi-specialty ASC (Medicare-certified, 1 OR) | 932 State Rd, Suite H, Princeton, NJ 08540 | (609) 921-3440 (NPI; alt. (609) 454-5047) | Cheryl Baldino – Administrator (NPI official) |
-| 38 | B | The Surgicenter (Surgicenter, LLC) | Multi-specialty ASC (Medicare-certified) | 500 Lakehurst Rd, Toms River, NJ 08755 | (732) 914-2233 | Dr. Wayne Foster – Owner (NPI official); Kelly Weber – Administrator (NJ DOH 2022 order) |
-| 39 | B | Jasper Ambulatory Surgical Center | Single-practice ASC (Medicare-certified) | 74 Brick Blvd, Bldg 3, Suite 121, Brick, NJ 08723 | (732) 262-0700 | Gabriele Jasper – Managing Member (NPI official) |
-| 40 | B | Northeast Surgi-Care / Shore Surgical Pavilion | Multi-specialty ASCs (two Medicare-certified centers, same building) | 475 Route 70, Suites 202–203, Lakewood, NJ 08701 | Northeast Surgi-Care (732) 714-0070; Shore Surgical Pavilion (732) 730-3939 | Dr. Dimitrios Lambrou – Co-Owner (Northeast Surgicare NPI); Dr. Douglas Manganelli – Medical Director (Shore Surgical Pavilion NPI) |
-| 41 | B | AAA Surgery Center (Manchester Surgery Center) | Multi-specialty ASC (Medicare-certified) | 1100 Route 70 W, Whiting, NJ 08759 | (732) 716-8116 | Dr. Dharam Mann – Medical Director (NPI official) |
-| 42 | B | Physicians' Surgicenter | Multi-specialty ASC (Medicare-certified, 3 ORs) | 1 Plaza Dr, Units 2–4, Toms River, NJ 08757 | (732) 818-0059 | Administrator (not public); NPI contact Alex Sturzebecher – Corporate Compliance Officer |
-| 43 | B | Toms River Ambulatory Surgical Center (Bey Lea ASC) | Multi-specialty ASC (Medicare-certified, 1 OR) | 54 Bey Lea Rd, Bldg 2, Toms River, NJ 08753 | (732) 281-1020 | Deborah Bannon – Business Administrator (NPI official) |
-| 44 | B | Coastal Surgery Center | Single-OR ASC (Medicare-certified) | 3700 Route 33, Suite LL-01, Neptune, NJ 07753 | (732) 280-7855 | Lisa Hanson – Director of Finance (NPI official) |
-| 45 | B | Physicians of Monmouth (Ophthalmic Physicians of Monmouth) | Ophthalmic ASC (Medicare-certified) | 733 N Beers St, Suite L4, Holmdel, NJ 07733 | (732) 739-0707 | Mark Engel – President (NPI official) |
-| 46 | B | Ocean County Eye Associates | Ophthalmic ASC (Medicare-certified) | 18 Mule Rd, Toms River, NJ 08755 | (732) 818-1200 | Dr. Jeffrey Martin – Vice President (NPI official) |
-| 47 | B | Retina Consultants Surgery Center | Ophthalmic (retina) ASC (Medicare-certified) | 39 Sycamore Ave, Little Silver, NJ 07739 | (732) 530-7730 | Dr. Martin Uram – Owner (NPI official) |
-| 48 | B | Performance Surgical Associates (Trinity Surgical and Pain Management Center) | Pain / surgical ASC (Medicare-certified) | 1081 US Hwy 22, Suite 201, Bridgewater, NJ 08807 | (908) 756-2424 | Ashley Finer – Administrator (NPI official) |
-| 49 | B | Joint Replacement & Spine Surgical Institute / Ambulatory Surgical Center of Somerset | Orthopedic ASC (Medicare-certified) | 1081 US Hwy 22, Suite 200, Bridgewater, NJ 08807 | (908) 809-1000 | Joan McKibben – Administrator (NPI official) |
-| 50 | B | University Center for Ambulatory Surgery / Surgicare of Freehold | Multi-specialty ASCs (two Medicare-certified centers, same CEO) | University Center: 2 Worlds Fair Dr, 3rd Fl, Somerset, NJ 08873; Surgicare of Freehold: 901 W Main St, Freehold, NJ 07728 | University Center (732) 748-1117; Surgicare of Freehold (786) 251-5741 (NPI – out-of-state number, verify) | Dr. John H. Hajjar, MD – President/CEO (NPI official for both); Susan Gurwitz – Administrator, University Center (NJ DOH notice) |
-| 51 | C | Campus Eye Group Ambulatory Surgical Center | Ophthalmic ASC (Medicare-certified, 3 ORs) | 1700 Whitehorse-Hamilton Square Rd, Hamilton Square, NJ 08690 | (609) 587-2020 | Frank Schatz – CEO (NPI authorized official) |
-| 52 | C | Seashore Surgical Institute | Multi-specialty ASC (Medicare-certified, 3 ORs) | 495 Jack Martin Blvd, Brick, NJ 08724 | (732) 836-9800 | Michael Pecoraro – President (NPI authorized official) |
-| 53 | C | Endo Surgi Center of Old Bridge | GI / endoscopy ASC (Medicare-certified, 1 OR) | 42 Throckmorton Ln, Old Bridge, NJ 08857 | (732) 679-8808 | Dr. Samiappan Muthusamy – Medical Director |
-| 54 | C | USA Vein Clinics / USA Vascular Centers – Toms River, Monroe, Tinton Falls, Trenton (USA Clinics Group) | National vein/vascular OBL chain | 1600 Perrineville Rd, Monroe, NJ 08831; Toms River site (address verify); Tinton Falls site near Shrewsbury Ave & Sycamore Ave (verify) | Monroe (732) 333-6953 (NPI); otherwise corporate scheduling line | Corporate supply chain (USA Clinics Group, Northbrook IL) – not public |
-| 55 | C | Center for Vein Restoration – Hamilton (also Freehold, Howell, East Brunswick) | Vein clinic chain | 3840 Quakerbridge Rd, Suite 220, Hamilton, NJ 08619; Freehold: 303 W Main St; Howell and East Brunswick sites (verify addresses) | (855) 830-8346 (NPI); CVR central (240) 249-8250 | Corporate supply chain (CVR, HQ Maryland) |
-| 56 | C | Metro Vein Centers – Marlboro, Princeton, Brick, Warren and Edison | Vein clinic chain | Marlboro and Princeton, NJ (street addresses not confirmed – verify) | Use website scheduling | Corporate procurement; Princeton physician Dr. Deepika Garg, MD |
-| 57 | C | Vein Treatment Clinic – Princeton and Iselin (VIP Medical Group) | Vein clinic chain | 8 Forrestal Rd, Suite 203, Princeton, NJ 08540; 517 US Route 1, Suite 1100, Iselin, NJ 08830 (from Zocdoc – verify) | Use website scheduling | Corporate procurement; physician listed Dr. Sahil Patel, DO |
-| 58 | C | Piscataway Endovascular Center (likely Azura Vascular Care) | Dialysis-access / endovascular ASC | 1 Wills Way, Piscataway, NJ 08854 | (732) 564-6351 | Corporate supply chain; NPI official Raymond Figueroa – CEO (same official as on American Access Care / Access Care Physicians NPIs) |
-| 59 | C | USPI ASCs in Central Jersey (Central Jersey Surgery Center, Toms River Surgery Center, Shrewsbury Surgery Center, Northern Monmouth Regional, Lakewood Surgery Center, Coastal Endoscopy Center, Same Day SC of Central NJ, ASC of Somerville, Surgical Specialists at Princeton) | Management-company ASCs (several with hospital partners) | 97 Corbett Way, Eatontown 07724; 1430 Hooper Ave, Toms River 08753; 655 Shrewsbury Ave, Shrewsbury 07702; 195 Route 9 S, Manalapan 07726; also likely: 1215 Route 70 Lakewood, 360 Route 70 Lakewood, 136 Main St Princeton, 1 US Hwy 206 Somerville, 121 James St Edison, 225 May St Edison, 27 S Cooks Bridge Rd Jackson; Coastal Endoscopy Center, 175 Gunning River Rd, Bldg A, Unit 4, Barnegat 08005 | Central Jersey Surgery Center (732) 460-2777; Toms River (732) 240-2277; Shrewsbury (732) 450-6000 | USPI corporate supply chain |
-| 60 | C | RWJBarnabas Health JV ASCs (Advanced Endoscopy & Surgical Center, New Jersey Surgery Center, Central Jersey Ambulatory Surgical Center, Toms River West ASC, RWJ Endosurgical Center, Endoscopy Center of Red Bank, Ocean Surgical Pavilion, May Street Surgi Center, Oak Tree Surgery Center, Toms River endoscopy centers) | Hospital-system JV ASCs | 142 Route 35, Eatontown 07724; 1225 Whitehorse-Mercerville Rd, Mercerville 08619; 511 Courtyard Dr, Hillsborough 08844; 1251 Hwy 37 W, Toms River 08755; 800 Ryders Ln, East Brunswick 08816; likely also 1907 Hwy 35 Oakhurst, 473/477 Lakehurst Rd and 129 Route 37 W Toms River, 205 May St and 1931 Oak Tree Rd Edison, 1520 US-130 North Brunswick; also Endoscopy Center of Red Bank, 365 Broad St, Suite 2E, Red Bank 07701 | Advanced Endoscopy (732) 935-0031; NJ Surgery Center (609) 581-6200 | RWJBarnabas Health ASC / supply chain |
-| 61 | C | Virtua and Hunterdon/Atlantic JV ASCs (CAMIS Eatontown; Endoscopy Center of Monmouth County, Freehold; Surgicare of Central Jersey, Watchung; Bridgewater Ambulatory Surgery Center) | Hospital-system JV ASCs | CAMIS: 234 Industrial Way W, Bldg B, Suite 101, Eatontown, NJ 07724; Bridgewater ASC: 1121 US Hwy 22 W, Suite 301, Bridgewater, NJ 08807; Endoscopy Center of Monmouth County (Freehold Endoscopy Associates LLC): 222 Schanck Rd, Suite 100, Freehold, NJ 07728; Surgicare of Central Jersey: 40 Stirling Rd, Watchung, NJ 07069 | CAMIS (732) 440-4900; Bridgewater (908) 237-4146 (NPI; alt. 908-237-4016); Endoscopy Center of Monmouth County (732) 845-0990 (NPI; alt. (732) 577-1999); Surgicare of Central Jersey (908) 769-0912 | Health-system supply chain (Virtua; Hunterdon Health/Atlantic Health) |
-| 62 | C | Raritan Valley Surgery Center (Somerset Outpatient Surgery, LLC) – SCA Health partner | Management-company partnered ASC (Medicare-certified) | 100 Franklin Square Dr, Suite 100, Somerset, NJ 08873 | (732) 560-1000 | SCA Health corporate supply chain; NPI contact Marcy Sasso – Administrator |
-| 63 | C | Freehold Surgical Center (Millennium Eye Care) – Prism Vision Group | Ophthalmic ASC owned by an eye-care management platform (Medicare-certified) | 500 W Main St, Freehold, NJ 07728 | (732) 462-8707 | Prism Vision Group corporate; NPI contact Lauren Magnifico – VP ASC Operations |
-| 64 | C | AtlantiCare Surgery Center – Ocean County | Hospital-system ASC (Medicare-certified) | 798 Route 539, Bldg A, Suite 1, Little Egg Harbor Twp, NJ 08087 | (609) 296-1122 | AtlantiCare (Geisinger) health-system supply chain |
+| 16 | A | The Vein Institute of Hunterdon / Hunterdon Cardiovascular Associates (Hunterdon edge) | Cardiology and vein practice (office vein ablation) | 1738 Route 31, Suite 110, Clinton, NJ 08809 (Hunterdon County); vein office also 1121 Route 22 W, Suite 201, Bridgewater; cardiology office 1100 Wescott Dr, Suite G3, Flemington | (908) 788-0066 (alt. cardiology (908) 788-1710) | Dr. Glen Tonnessen, MD – Managing Physician / Managing Director (NPI authorized official) |
+| 17 | A | Advanced Heart and Vascular Institute of Hunterdon (Hunterdon edge) | Cardiology practice with office peripheral work | 200 Route 31, Suite 101, Flemington, NJ 08822 (Hunterdon County) | (908) 237-3405 | Dr. Andrey Espinoza, MD – President (NPI authorized official), interventional cardiologist |
+| 18 | B | Monmouth Surgi Center | Single-specialty ASC (Medicare-certified, 1 OR) | 370 State Hwy 35, Red Bank, NJ 07701 | (732) 530-1599 | Dr. Anthony DeGennaro – Medical Director (NPI authorized official) |
+| 19 | B | Specialty Surgery of Middletown | Orthopedic/multi-specialty ASC (Medicare-certified, 2 ORs) | 1270 Route 35, Suite 3, Middletown, NJ 07748 | (732) 671-5555 | Dr. Ajay Varma – Managing Member |
+| 20 | B | Manalapan Surgery Center | Orthopedic/multi-specialty ASC (Medicare-certified, 2 ORs) | 50 Franklin Ln, Suite 101, Manalapan, NJ 07726 | (732) 617-5990 | Feliks Kogan – President (NPI authorized official) |
+| 21 | B | Two Rivers Surgery Center | ASC (Medicare-certified, 1 OR) | 194 Route 35 S, Red Bank, NJ 07701 | (732) 242-4000 | John Taylor – Owner (NPI authorized official) |
+| 22 | B | Hamilton Endoscopy and Surgery Center | GI / endoscopy ASC (Medicare-certified, 1 OR + 2 procedure rooms) | 1235 Whitehorse-Mercerville Rd, Hamilton, NJ 08619 | (609) 581-6610 | Dr. Zafar Zamir – Medical Director |
+| 23 | B | The Surgery Center at Hamilton (Hamilton Surgery Center LLC) | Multi-specialty ASC (Medicare-certified, 4 ORs) | 1445 Whitehorse-Mercerville Rd, Hamilton, NJ 08619 | (609) 689-4820 | Chris S. Wetzel – Administrator/CEO |
+| 24 | B | Mercer County Surgery Center | Multi-specialty ASC (Medicare-certified, 2 ORs) | 2A Princess Rd, Suite 100, Lawrenceville, NJ 08648 | (609) 895-0290 | Dr. Fredric Kleinbart – Medical Director |
+| 25 | B | Metropolitan Surgical Institute | Orthopedic/multi-specialty ASC (Medicare-certified, 3 ORs) | 540 Bordentown Ave, South Amboy, NJ 08879 | (732) 525-2227 | Kathryne Anderson – Administrator |
+| 26 | B | Surgical Institute, LLC | Multi-specialty ASC (Medicare-certified, 4 ORs) | 3613 Route 33, Neptune, NJ 07753 | (732) 918-0061 | Charles Conzentino – Managing Partner |
+| 27 | B | Princeton Endoscopy Center | GI / endoscopy ASC (Medicare-certified, 2 ORs) | 731 Alexander Rd, Suite 104, Princeton, NJ 08540 | (609) 452-1111 | Gina Molloy – Administrator |
+| 28 | B | The Center for Outpatient Surgery (The Woods O.R., Inc.) | Multi-specialty ASC (Medicare-certified, 2 ORs) | 1 Executive Dr, Suite 10, Tinton Falls, NJ 07701 | (732) 741-0970 (NPI; alt. (732) 212-1991) | Administrator (not public); NPI contact Kristina Cruz – Credentialing Manager |
+| 29 | B | Menlo Park Surgery Center | Multi-specialty ASC (Medicare-certified) | 10 Parsonage Rd, Suite 204, Edison, NJ 08837 | (732) 243-9500 | Dr. Matthew Garfinkel – Medical Director (NPI official) |
+| 30 | B | Edison Surgery Center | Multi-specialty ASC (Medicare-certified) | 10 Parsonage Rd, Suite 206, Edison, NJ 08837 | (732) 243-9798 | Eric Freeman – Director/Member (NPI official) |
+| 31 | B | Middlesex Surgery Center | Multi-specialty ASC (Medicare-certified) | 1921 Oak Tree Rd, Edison, NJ 08820 | (732) 494-8800 | Lawrence Chiu – Manager (NPI official) |
+| 32 | B | East Brunswick Surgery Center | Multi-specialty ASC (Medicare-certified) | 561 Cranbury Rd, East Brunswick, NJ 08816 | (732) 390-4300 (alt. (732) 651-1300 – Jersey Ambulatory Surgical Center at same address) | Christine Reilly – Administrator (NPI, 2008 – verify) |
+| 33 | B | Franklin Surgical Center | Multi-specialty ASC (Medicare-certified) | 175 Morristown Rd, Basking Ridge, NJ 07920 | (908) 652-1290 | Dr. Michael Rudman – Medical Director (NPI official) |
+| 34 | B | Hamilton Surgical Services, PA | Surgical practice ASC (Medicare-certified) | 994 White Horse Ave, Hamilton, NJ 08610 | (609) 585-3073 | Dr. Z. Hadaya – Owner (NPI official) |
+| 35 | B | Reliant Surgical Center | Orthopedic / pain ASC (Medicare-certified, 1 OR) | 300B Princeton-Hightstown Rd, Suite 101, East Windsor, NJ 08520 | (609) 426-9696 | Dr. Jamie R. Wisser – Medical Director (NPI official) |
+| 36 | B | Princeton Surgiplex | Multi-specialty ASC (Medicare-certified, 1 OR) | 932 State Rd, Suite H, Princeton, NJ 08540 | (609) 921-3440 (NPI; alt. (609) 454-5047) | Cheryl Baldino – Administrator (NPI official) |
+| 37 | B | The Surgicenter (Surgicenter, LLC) | Multi-specialty ASC (Medicare-certified) | 500 Lakehurst Rd, Toms River, NJ 08755 | (732) 914-2233 | Dr. Wayne Foster – Owner (NPI official); Kelly Weber – Administrator (NJ DOH 2022 order) |
+| 38 | B | Jasper Ambulatory Surgical Center | Single-practice ASC (Medicare-certified) | 74 Brick Blvd, Bldg 3, Suite 121, Brick, NJ 08723 | (732) 262-0700 | Gabriele Jasper – Managing Member (NPI official) |
+| 39 | B | Northeast Surgi-Care / Shore Surgical Pavilion | Multi-specialty ASCs (two Medicare-certified centers, same building) | 475 Route 70, Suites 202–203, Lakewood, NJ 08701 | Northeast Surgi-Care (732) 714-0070; Shore Surgical Pavilion (732) 730-3939 | Dr. Dimitrios Lambrou – Co-Owner (Northeast Surgicare NPI); Dr. Douglas Manganelli – Medical Director (Shore Surgical Pavilion NPI) |
+| 40 | B | AAA Surgery Center (Manchester Surgery Center) | Multi-specialty ASC (Medicare-certified) | 1100 Route 70 W, Whiting, NJ 08759 | (732) 716-8116 | Dr. Dharam Mann – Medical Director (NPI official) |
+| 41 | B | Physicians' Surgicenter | Multi-specialty ASC (Medicare-certified, 3 ORs) | 1 Plaza Dr, Units 2–4, Toms River, NJ 08757 | (732) 818-0059 | Administrator (not public); NPI contact Alex Sturzebecher – Corporate Compliance Officer |
+| 42 | B | Toms River Ambulatory Surgical Center (Bey Lea ASC) | Multi-specialty ASC (Medicare-certified, 1 OR) | 54 Bey Lea Rd, Bldg 2, Toms River, NJ 08753 | (732) 281-1020 | Deborah Bannon – Business Administrator (NPI official) |
+| 43 | B | Coastal Surgery Center | Single-OR ASC (Medicare-certified) | 3700 Route 33, Suite LL-01, Neptune, NJ 07753 | (732) 280-7855 | Lisa Hanson – Director of Finance (NPI official) |
+| 44 | B | Physicians of Monmouth (Ophthalmic Physicians of Monmouth) | Ophthalmic ASC (Medicare-certified) | 733 N Beers St, Suite L4, Holmdel, NJ 07733 | (732) 739-0707 | Mark Engel – President (NPI official) |
+| 45 | B | Ocean County Eye Associates | Ophthalmic ASC (Medicare-certified) | 18 Mule Rd, Toms River, NJ 08755 | (732) 818-1200 | Dr. Jeffrey Martin – Vice President (NPI official) |
+| 46 | B | Retina Consultants Surgery Center | Ophthalmic (retina) ASC (Medicare-certified) | 39 Sycamore Ave, Little Silver, NJ 07739 | (732) 530-7730 | Dr. Martin Uram – Owner (NPI official) |
+| 47 | B | Performance Surgical Associates (Trinity Surgical and Pain Management Center) | Pain / surgical ASC (Medicare-certified) | 1081 US Hwy 22, Suite 201, Bridgewater, NJ 08807 | (908) 756-2424 | Ashley Finer – Administrator (NPI official) |
+| 48 | B | Joint Replacement & Spine Surgical Institute / Ambulatory Surgical Center of Somerset | Orthopedic ASC (Medicare-certified) | 1081 US Hwy 22, Suite 200, Bridgewater, NJ 08807 | (908) 809-1000 | Joan McKibben – Administrator (NPI official) |
+| 49 | B | University Center for Ambulatory Surgery / Surgicare of Freehold | Multi-specialty ASCs (two Medicare-certified centers, same CEO) | University Center: 2 Worlds Fair Dr, 3rd Fl, Somerset, NJ 08873; Surgicare of Freehold: 901 W Main St, Freehold, NJ 07728 | University Center (732) 748-1117; Surgicare of Freehold (786) 251-5741 (NPI – out-of-state number, verify) | Dr. John H. Hajjar, MD – President/CEO (NPI official for both); Susan Gurwitz – Administrator, University Center (NJ DOH notice) |
+| 50 | C | Campus Eye Group Ambulatory Surgical Center | Ophthalmic ASC (Medicare-certified, 3 ORs) | 1700 Whitehorse-Hamilton Square Rd, Hamilton Square, NJ 08690 | (609) 587-2020 | Frank Schatz – CEO (NPI authorized official) |
+| 51 | C | Seashore Surgical Institute | Multi-specialty ASC (Medicare-certified, 3 ORs) | 495 Jack Martin Blvd, Brick, NJ 08724 | (732) 836-9800 | Michael Pecoraro – President (NPI authorized official) |
+| 52 | C | Endo Surgi Center of Old Bridge | GI / endoscopy ASC (Medicare-certified, 1 OR) | 42 Throckmorton Ln, Old Bridge, NJ 08857 | (732) 679-8808 | Dr. Samiappan Muthusamy – Medical Director |
+| 53 | C | USA Vein Clinics / USA Vascular Centers – Toms River, Monroe, Tinton Falls, Trenton (USA Clinics Group) | National vein/vascular OBL chain | 1600 Perrineville Rd, Monroe, NJ 08831; Toms River site (address verify); Tinton Falls site near Shrewsbury Ave & Sycamore Ave (verify) | Monroe (732) 333-6953 (NPI); otherwise corporate scheduling line | Corporate supply chain (USA Clinics Group, Northbrook IL) – not public |
+| 54 | C | Center for Vein Restoration – Hamilton (also Freehold, Howell, East Brunswick) | Vein clinic chain | 3840 Quakerbridge Rd, Suite 220, Hamilton, NJ 08619; Freehold: 303 W Main St; Howell and East Brunswick sites (verify addresses) | (855) 830-8346 (NPI); CVR central (240) 249-8250 | Corporate supply chain (CVR, HQ Maryland) |
+| 55 | C | Metro Vein Centers – Marlboro, Princeton, Brick, Warren and Edison | Vein clinic chain | Marlboro and Princeton, NJ (street addresses not confirmed – verify) | Use website scheduling | Corporate procurement; Princeton physician Dr. Deepika Garg, MD |
+| 56 | C | Vein Treatment Clinic – Princeton and Iselin (VIP Medical Group) | Vein clinic chain | 8 Forrestal Rd, Suite 203, Princeton, NJ 08540; 517 US Route 1, Suite 1100, Iselin, NJ 08830 (from Zocdoc – verify) | Use website scheduling | Corporate procurement; physician listed Dr. Sahil Patel, DO |
+| 57 | C | Piscataway Endovascular Center (likely Azura Vascular Care) | Dialysis-access / endovascular ASC | 1 Wills Way, Piscataway, NJ 08854 | (732) 564-6351 | Corporate supply chain; NPI official Raymond Figueroa – CEO (same official as on American Access Care / Access Care Physicians NPIs) |
+| 58 | C | USPI ASCs in Central Jersey (Central Jersey Surgery Center, Toms River Surgery Center, Shrewsbury Surgery Center, Northern Monmouth Regional, Lakewood Surgery Center, Coastal Endoscopy Center, Same Day SC of Central NJ, ASC of Somerville, Surgical Specialists at Princeton) | Management-company ASCs (several with hospital partners) | 97 Corbett Way, Eatontown 07724; 1430 Hooper Ave, Toms River 08753; 655 Shrewsbury Ave, Shrewsbury 07702; 195 Route 9 S, Manalapan 07726; also likely: 1215 Route 70 Lakewood, 360 Route 70 Lakewood, 136 Main St Princeton, 1 US Hwy 206 Somerville, 121 James St Edison, 225 May St Edison, 27 S Cooks Bridge Rd Jackson; Coastal Endoscopy Center, 175 Gunning River Rd, Bldg A, Unit 4, Barnegat 08005 | Central Jersey Surgery Center (732) 460-2777; Toms River (732) 240-2277; Shrewsbury (732) 450-6000 | USPI corporate supply chain |
+| 59 | C | RWJBarnabas Health JV ASCs (Advanced Endoscopy & Surgical Center, New Jersey Surgery Center, Central Jersey Ambulatory Surgical Center, Toms River West ASC, RWJ Endosurgical Center, Endoscopy Center of Red Bank, Ocean Surgical Pavilion, May Street Surgi Center, Oak Tree Surgery Center, Toms River endoscopy centers) | Hospital-system JV ASCs | 142 Route 35, Eatontown 07724; 1225 Whitehorse-Mercerville Rd, Mercerville 08619; 511 Courtyard Dr, Hillsborough 08844; 1251 Hwy 37 W, Toms River 08755; 800 Ryders Ln, East Brunswick 08816; likely also 1907 Hwy 35 Oakhurst, 473/477 Lakehurst Rd and 129 Route 37 W Toms River, 205 May St and 1931 Oak Tree Rd Edison, 1520 US-130 North Brunswick; also Endoscopy Center of Red Bank, 365 Broad St, Suite 2E, Red Bank 07701 | Advanced Endoscopy (732) 935-0031; NJ Surgery Center (609) 581-6200 | RWJBarnabas Health ASC / supply chain |
+| 60 | C | Virtua and Hunterdon/Atlantic JV ASCs (CAMIS Eatontown; Endoscopy Center of Monmouth County, Freehold; Surgicare of Central Jersey, Watchung; Bridgewater Ambulatory Surgery Center) | Hospital-system JV ASCs | CAMIS: 234 Industrial Way W, Bldg B, Suite 101, Eatontown, NJ 07724; Bridgewater ASC: 1121 US Hwy 22 W, Suite 301, Bridgewater, NJ 08807; Endoscopy Center of Monmouth County (Freehold Endoscopy Associates LLC): 222 Schanck Rd, Suite 100, Freehold, NJ 07728; Surgicare of Central Jersey: 40 Stirling Rd, Watchung, NJ 07069 | CAMIS (732) 440-4900; Bridgewater (908) 237-4146 (NPI; alt. 908-237-4016); Endoscopy Center of Monmouth County (732) 845-0990 (NPI; alt. (732) 577-1999); Surgicare of Central Jersey (908) 769-0912 | Health-system supply chain (Virtua; Hunterdon Health/Atlantic Health) |
+| 61 | C | Raritan Valley Surgery Center (Somerset Outpatient Surgery, LLC) – SCA Health partner | Management-company partnered ASC (Medicare-certified) | 100 Franklin Square Dr, Suite 100, Somerset, NJ 08873 | (732) 560-1000 | SCA Health corporate supply chain; NPI contact Marcy Sasso – Administrator |
+| 62 | C | Freehold Surgical Center (Millennium Eye Care) – Prism Vision Group | Ophthalmic ASC owned by an eye-care management platform (Medicare-certified) | 500 W Main St, Freehold, NJ 07728 | (732) 462-8707 | Prism Vision Group corporate; NPI contact Lauren Magnifico – VP ASC Operations |
+| 63 | C | AtlantiCare Surgery Center – Ocean County | Hospital-system ASC (Medicare-certified) | 798 Route 539, Bldg A, Suite 1, Little Egg Harbor Twp, NJ 08087 | (609) 296-1122 | AtlantiCare (Geisinger) health-system supply chain |
+| 64 | C | Northeast Kidney Care LLC (incl. Regional Nephrology Associates, Haddon Renal Medical Specialists) | Nephrology group doing in-office dialysis-access procedures | 210 Jack Martin Blvd, Suite D1, Brick, NJ 08724 (NPI); other offices Toms River, Manahawkin, Voorhees, Northfield (510 Jackson Ave) | (732) 458-5854 | Dr. Ankit Shah – Authorized Official (NPI); Dr. Karandeep Jagpal, DO (interventional nephrology) |
 | 65 | C | United Vein & Vascular Centers – Vascular Health (Freehold, Parsippany) | Vein/vascular chain (office-based lab) | 77 Schanck Rd, Suite B-3, Freehold, NJ 07728; 299 Cherry Hill Rd, Suite 104, Parsippany, NJ; NJ UVC Medical LLC registered at 1 Harmon Plaza, Suite 210, Secaucus | (732) 952-5353 (UVVC central (800) 991-6117) | Corporate procurement (UVVC, Tampa); Kevin McGovern – CFO (NPI authorized official, NJ UVC Medical LLC); Dr. Mir Ahmad, MD – physician lead (Vascular Health LLC NPI official) |
 
 ## Facility details
@@ -292,21 +292,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 16. Northeast Kidney Care LLC (incl. Regional Nephrology Associates, Haddon Renal Medical Specialists)
-
-- **Tier:** A – Independent vascular / IR / OBL (best fit)
-- **Address:** 210 Jack Martin Blvd, Suite D1, Brick, NJ 08724 (NPI); other offices Toms River, Manahawkin, Voorhees, Northfield (510 Jackson Ave)
-- **Phone:** (732) 458-5854
-- **Website:** None found
-- **Contact:** Dr. Ankit Shah – Authorized Official (NPI); Dr. Karandeep Jagpal, DO (interventional nephrology)
-- **Email:** Not public – call the office
-- **Specialties:** Dialysis access: fistulagram, angioplasty, stent (36901–36907)
-- **Notes:** Medicare gap pass 2026-12-14: Covers seed rows Haddon Renal Medical Specialists (401 Kings Hwy S, Cherry Hill, 170 dialysis access: 36902 78, 36907 42, 36903 34) and the Northeast Kidney Care / Regional Nephrology Associates billing groups. Dr. Jagpal's Cherry Hill address is a stale 2016 NPI record; he now practises with Regional Nephrology Associates (Northfield/Manahawkin), part of Northeast Kidney Care. Five NJ nephrology practices combined as Northeast Kidney Care in 2024 (26 locations, calls itself the largest independent nephrology group in NJ). Group totals include two shared radiologists (Svigals, registered at the Virtua/Azura South Jersey Vascular Surgery Center; Daniels, in 11 groups), so only Jagpal's ~170 are clearly theirs. Verify where the access procedures are done (own access suite vs an Azura/Virtua center) and who funds the group; drops to C if a dialysis chain or PE platform owns it.
-- **Sources:** coordination/medicare-seed/NJ.csv; coordination/medicare-seed/NJ_groups.csv; npiregistry.cms.hhs.gov (NPI 1023889565; 1982613113; 1275563595); jdsupra.com/legalnews/dialysis-nephrology-digest-march-2024-2412652; getcare.hackensackmeridianhealth.org/provider/karandeep-s-jagpal/4825873; medifind.com/doctors/ankit-p-shah/9503595
-
----
-
-### 17. The Vein Institute of Hunterdon / Hunterdon Cardiovascular Associates (Hunterdon edge)
+### 16. The Vein Institute of Hunterdon / Hunterdon Cardiovascular Associates (Hunterdon edge)
 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 1738 Route 31, Suite 110, Clinton, NJ 08809 (Hunterdon County); vein office also 1121 Route 22 W, Suite 201, Bridgewater; cardiology office 1100 Wescott Dr, Suite G3, Flemington
@@ -320,7 +306,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 18. Advanced Heart and Vascular Institute of Hunterdon (Hunterdon edge)
+### 17. Advanced Heart and Vascular Institute of Hunterdon (Hunterdon edge)
 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
 - **Address:** 200 Route 31, Suite 101, Flemington, NJ 08822 (Hunterdon County)
@@ -334,7 +320,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 19. Monmouth Surgi Center
+### 18. Monmouth Surgi Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 370 State Hwy 35, Red Bank, NJ 07701
@@ -348,7 +334,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 20. Specialty Surgery of Middletown
+### 19. Specialty Surgery of Middletown
 
 - **Tier:** B – Independent ASC
 - **Address:** 1270 Route 35, Suite 3, Middletown, NJ 07748
@@ -362,7 +348,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 21. Manalapan Surgery Center
+### 20. Manalapan Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 50 Franklin Ln, Suite 101, Manalapan, NJ 07726
@@ -376,7 +362,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 22. Two Rivers Surgery Center
+### 21. Two Rivers Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 194 Route 35 S, Red Bank, NJ 07701
@@ -390,7 +376,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 23. Hamilton Endoscopy and Surgery Center
+### 22. Hamilton Endoscopy and Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 1235 Whitehorse-Mercerville Rd, Hamilton, NJ 08619
@@ -405,7 +391,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 24. The Surgery Center at Hamilton (Hamilton Surgery Center LLC)
+### 23. The Surgery Center at Hamilton (Hamilton Surgery Center LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1445 Whitehorse-Mercerville Rd, Hamilton, NJ 08619
@@ -419,7 +405,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 25. Mercer County Surgery Center
+### 24. Mercer County Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 2A Princess Rd, Suite 100, Lawrenceville, NJ 08648
@@ -433,7 +419,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 26. Metropolitan Surgical Institute
+### 25. Metropolitan Surgical Institute
 
 - **Tier:** B – Independent ASC
 - **Address:** 540 Bordentown Ave, South Amboy, NJ 08879
@@ -447,7 +433,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 27. Surgical Institute, LLC
+### 26. Surgical Institute, LLC
 
 - **Tier:** B – Independent ASC
 - **Address:** 3613 Route 33, Neptune, NJ 07753
@@ -461,7 +447,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 28. Princeton Endoscopy Center
+### 27. Princeton Endoscopy Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 731 Alexander Rd, Suite 104, Princeton, NJ 08540
@@ -475,7 +461,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 29. The Center for Outpatient Surgery (The Woods O.R., Inc.)
+### 28. The Center for Outpatient Surgery (The Woods O.R., Inc.)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1 Executive Dr, Suite 10, Tinton Falls, NJ 07701
@@ -489,7 +475,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 30. Menlo Park Surgery Center
+### 29. Menlo Park Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 10 Parsonage Rd, Suite 204, Edison, NJ 08837
@@ -503,7 +489,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 31. Edison Surgery Center
+### 30. Edison Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 10 Parsonage Rd, Suite 206, Edison, NJ 08837
@@ -517,7 +503,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 32. Middlesex Surgery Center
+### 31. Middlesex Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 1921 Oak Tree Rd, Edison, NJ 08820
@@ -531,7 +517,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 33. East Brunswick Surgery Center
+### 32. East Brunswick Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 561 Cranbury Rd, East Brunswick, NJ 08816
@@ -545,7 +531,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 34. Franklin Surgical Center
+### 33. Franklin Surgical Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 175 Morristown Rd, Basking Ridge, NJ 07920
@@ -559,7 +545,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 35. Hamilton Surgical Services, PA
+### 34. Hamilton Surgical Services, PA
 
 - **Tier:** B – Independent ASC
 - **Address:** 994 White Horse Ave, Hamilton, NJ 08610
@@ -573,7 +559,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 36. Reliant Surgical Center
+### 35. Reliant Surgical Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 300B Princeton-Hightstown Rd, Suite 101, East Windsor, NJ 08520
@@ -587,7 +573,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 37. Princeton Surgiplex
+### 36. Princeton Surgiplex
 
 - **Tier:** B – Independent ASC
 - **Address:** 932 State Rd, Suite H, Princeton, NJ 08540
@@ -601,7 +587,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 38. The Surgicenter (Surgicenter, LLC)
+### 37. The Surgicenter (Surgicenter, LLC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 500 Lakehurst Rd, Toms River, NJ 08755
@@ -615,7 +601,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 39. Jasper Ambulatory Surgical Center
+### 38. Jasper Ambulatory Surgical Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 74 Brick Blvd, Bldg 3, Suite 121, Brick, NJ 08723
@@ -629,7 +615,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 40. Northeast Surgi-Care / Shore Surgical Pavilion
+### 39. Northeast Surgi-Care / Shore Surgical Pavilion
 
 - **Tier:** B – Independent ASC
 - **Address:** 475 Route 70, Suites 202–203, Lakewood, NJ 08701
@@ -643,7 +629,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 41. AAA Surgery Center (Manchester Surgery Center)
+### 40. AAA Surgery Center (Manchester Surgery Center)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1100 Route 70 W, Whiting, NJ 08759
@@ -657,7 +643,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 42. Physicians' Surgicenter
+### 41. Physicians' Surgicenter
 
 - **Tier:** B – Independent ASC
 - **Address:** 1 Plaza Dr, Units 2–4, Toms River, NJ 08757
@@ -671,7 +657,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 43. Toms River Ambulatory Surgical Center (Bey Lea ASC)
+### 42. Toms River Ambulatory Surgical Center (Bey Lea ASC)
 
 - **Tier:** B – Independent ASC
 - **Address:** 54 Bey Lea Rd, Bldg 2, Toms River, NJ 08753
@@ -685,7 +671,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 44. Coastal Surgery Center
+### 43. Coastal Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 3700 Route 33, Suite LL-01, Neptune, NJ 07753
@@ -699,7 +685,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 45. Physicians of Monmouth (Ophthalmic Physicians of Monmouth)
+### 44. Physicians of Monmouth (Ophthalmic Physicians of Monmouth)
 
 - **Tier:** B – Independent ASC
 - **Address:** 733 N Beers St, Suite L4, Holmdel, NJ 07733
@@ -713,7 +699,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 46. Ocean County Eye Associates
+### 45. Ocean County Eye Associates
 
 - **Tier:** B – Independent ASC
 - **Address:** 18 Mule Rd, Toms River, NJ 08755
@@ -727,7 +713,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 47. Retina Consultants Surgery Center
+### 46. Retina Consultants Surgery Center
 
 - **Tier:** B – Independent ASC
 - **Address:** 39 Sycamore Ave, Little Silver, NJ 07739
@@ -741,7 +727,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 48. Performance Surgical Associates (Trinity Surgical and Pain Management Center)
+### 47. Performance Surgical Associates (Trinity Surgical and Pain Management Center)
 
 - **Tier:** B – Independent ASC
 - **Address:** 1081 US Hwy 22, Suite 201, Bridgewater, NJ 08807
@@ -755,7 +741,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 49. Joint Replacement & Spine Surgical Institute / Ambulatory Surgical Center of Somerset
+### 48. Joint Replacement & Spine Surgical Institute / Ambulatory Surgical Center of Somerset
 
 - **Tier:** B – Independent ASC
 - **Address:** 1081 US Hwy 22, Suite 200, Bridgewater, NJ 08807
@@ -769,7 +755,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 50. University Center for Ambulatory Surgery / Surgicare of Freehold
+### 49. University Center for Ambulatory Surgery / Surgicare of Freehold
 
 - **Tier:** B – Independent ASC
 - **Address:** University Center: 2 Worlds Fair Dr, 3rd Fl, Somerset, NJ 08873; Surgicare of Freehold: 901 W Main St, Freehold, NJ 07728
@@ -783,7 +769,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 51. Campus Eye Group Ambulatory Surgical Center
+### 50. Campus Eye Group Ambulatory Surgical Center
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1700 Whitehorse-Hamilton Square Rd, Hamilton Square, NJ 08690
@@ -798,7 +784,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 52. Seashore Surgical Institute
+### 51. Seashore Surgical Institute
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 495 Jack Martin Blvd, Brick, NJ 08724
@@ -813,7 +799,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 53. Endo Surgi Center of Old Bridge
+### 52. Endo Surgi Center of Old Bridge
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 42 Throckmorton Ln, Old Bridge, NJ 08857
@@ -828,7 +814,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 54. USA Vein Clinics / USA Vascular Centers – Toms River, Monroe, Tinton Falls, Trenton (USA Clinics Group)
+### 53. USA Vein Clinics / USA Vascular Centers – Toms River, Monroe, Tinton Falls, Trenton (USA Clinics Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1600 Perrineville Rd, Monroe, NJ 08831; Toms River site (address verify); Tinton Falls site near Shrewsbury Ave & Sycamore Ave (verify)
@@ -843,7 +829,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 55. Center for Vein Restoration – Hamilton (also Freehold, Howell, East Brunswick)
+### 54. Center for Vein Restoration – Hamilton (also Freehold, Howell, East Brunswick)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 3840 Quakerbridge Rd, Suite 220, Hamilton, NJ 08619; Freehold: 303 W Main St; Howell and East Brunswick sites (verify addresses)
@@ -858,7 +844,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 56. Metro Vein Centers – Marlboro, Princeton, Brick, Warren and Edison
+### 55. Metro Vein Centers – Marlboro, Princeton, Brick, Warren and Edison
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** Marlboro and Princeton, NJ (street addresses not confirmed – verify)
@@ -873,7 +859,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 57. Vein Treatment Clinic – Princeton and Iselin (VIP Medical Group)
+### 56. Vein Treatment Clinic – Princeton and Iselin (VIP Medical Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 8 Forrestal Rd, Suite 203, Princeton, NJ 08540; 517 US Route 1, Suite 1100, Iselin, NJ 08830 (from Zocdoc – verify)
@@ -888,7 +874,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 58. Piscataway Endovascular Center (likely Azura Vascular Care)
+### 57. Piscataway Endovascular Center (likely Azura Vascular Care)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 1 Wills Way, Piscataway, NJ 08854
@@ -903,7 +889,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 59. USPI ASCs in Central Jersey (Central Jersey Surgery Center, Toms River Surgery Center, Shrewsbury Surgery Center, Northern Monmouth Regional, Lakewood Surgery Center, Coastal Endoscopy Center, Same Day SC of Central NJ, ASC of Somerville, Surgical Specialists at Princeton)
+### 58. USPI ASCs in Central Jersey (Central Jersey Surgery Center, Toms River Surgery Center, Shrewsbury Surgery Center, Northern Monmouth Regional, Lakewood Surgery Center, Coastal Endoscopy Center, Same Day SC of Central NJ, ASC of Somerville, Surgical Specialists at Princeton)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 97 Corbett Way, Eatontown 07724; 1430 Hooper Ave, Toms River 08753; 655 Shrewsbury Ave, Shrewsbury 07702; 195 Route 9 S, Manalapan 07726; also likely: 1215 Route 70 Lakewood, 360 Route 70 Lakewood, 136 Main St Princeton, 1 US Hwy 206 Somerville, 121 James St Edison, 225 May St Edison, 27 S Cooks Bridge Rd Jackson; Coastal Endoscopy Center, 175 Gunning River Rd, Bldg A, Unit 4, Barnegat 08005
@@ -918,7 +904,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 60. RWJBarnabas Health JV ASCs (Advanced Endoscopy & Surgical Center, New Jersey Surgery Center, Central Jersey Ambulatory Surgical Center, Toms River West ASC, RWJ Endosurgical Center, Endoscopy Center of Red Bank, Ocean Surgical Pavilion, May Street Surgi Center, Oak Tree Surgery Center, Toms River endoscopy centers)
+### 59. RWJBarnabas Health JV ASCs (Advanced Endoscopy & Surgical Center, New Jersey Surgery Center, Central Jersey Ambulatory Surgical Center, Toms River West ASC, RWJ Endosurgical Center, Endoscopy Center of Red Bank, Ocean Surgical Pavilion, May Street Surgi Center, Oak Tree Surgery Center, Toms River endoscopy centers)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 142 Route 35, Eatontown 07724; 1225 Whitehorse-Mercerville Rd, Mercerville 08619; 511 Courtyard Dr, Hillsborough 08844; 1251 Hwy 37 W, Toms River 08755; 800 Ryders Ln, East Brunswick 08816; likely also 1907 Hwy 35 Oakhurst, 473/477 Lakehurst Rd and 129 Route 37 W Toms River, 205 May St and 1931 Oak Tree Rd Edison, 1520 US-130 North Brunswick; also Endoscopy Center of Red Bank, 365 Broad St, Suite 2E, Red Bank 07701
@@ -933,7 +919,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 61. Virtua and Hunterdon/Atlantic JV ASCs (CAMIS Eatontown; Endoscopy Center of Monmouth County, Freehold; Surgicare of Central Jersey, Watchung; Bridgewater Ambulatory Surgery Center)
+### 60. Virtua and Hunterdon/Atlantic JV ASCs (CAMIS Eatontown; Endoscopy Center of Monmouth County, Freehold; Surgicare of Central Jersey, Watchung; Bridgewater Ambulatory Surgery Center)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** CAMIS: 234 Industrial Way W, Bldg B, Suite 101, Eatontown, NJ 07724; Bridgewater ASC: 1121 US Hwy 22 W, Suite 301, Bridgewater, NJ 08807; Endoscopy Center of Monmouth County (Freehold Endoscopy Associates LLC): 222 Schanck Rd, Suite 100, Freehold, NJ 07728; Surgicare of Central Jersey: 40 Stirling Rd, Watchung, NJ 07069
@@ -948,7 +934,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 62. Raritan Valley Surgery Center (Somerset Outpatient Surgery, LLC) – SCA Health partner
+### 61. Raritan Valley Surgery Center (Somerset Outpatient Surgery, LLC) – SCA Health partner
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 100 Franklin Square Dr, Suite 100, Somerset, NJ 08873
@@ -963,7 +949,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 63. Freehold Surgical Center (Millennium Eye Care) – Prism Vision Group
+### 62. Freehold Surgical Center (Millennium Eye Care) – Prism Vision Group
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 500 W Main St, Freehold, NJ 07728
@@ -978,7 +964,7 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 
 ---
 
-### 64. AtlantiCare Surgery Center – Ocean County
+### 63. AtlantiCare Surgery Center – Ocean County
 
 - **Tier:** C – Chain / corporate (pitch corporate)
 - **Address:** 798 Route 539, Bldg A, Suite 1, Little Egg Harbor Twp, NJ 08087
@@ -990,6 +976,20 @@ Covers Middlesex, Monmouth, Somerset, Mercer and Ocean counties. NPI and CMS Pro
 - **Chain:** AtlantiCare, Inspira, Hunterdon, Holy Name, Englewood Health, Hudson Regional
 - **Notes:** Hospital-system ASC; [accreditation detail removed]. AtlantiCare's main footprint is South Jersey (Atlantic County). Website is the parent's site; no location page for this center was found. chain: AtlantiCare (in the combined NJ smaller-systems row of chains.md).
 - **Sources:** npiregistry.cms.hhs.gov (NPI 1952478885); medicare.gov/care-compare via data.cms.gov provider-data 4jcv-atw7 (Medicare ASC, CCN 31C0001223, 2025 data)
+
+---
+
+### 64. Northeast Kidney Care LLC (incl. Regional Nephrology Associates, Haddon Renal Medical Specialists)
+
+- **Tier:** C – Chain / corporate (pitch corporate)
+- **Address:** 210 Jack Martin Blvd, Suite D1, Brick, NJ 08724 (NPI); other offices Toms River, Manahawkin, Voorhees, Northfield (510 Jackson Ave)
+- **Phone:** (732) 458-5854
+- **Website:** None found
+- **Contact:** Dr. Ankit Shah – Authorized Official (NPI); Dr. Karandeep Jagpal, DO (interventional nephrology)
+- **Email:** Not public – call the office
+- **Specialties:** Dialysis access: fistulagram, angioplasty, stent (36901–36907)
+- **Notes:** Referral source: access cases likely done at Azura/Virtua or hospital access centers (no own access suite found in a 2026-12-14 search; one shared radiologist is registered at the Virtua/Azura South Jersey Vascular Surgery Center). Medicare 2024: ~170 dialysis-access services clearly theirs (Dr. Jagpal: 36902 78, 36907 42, 36903 34); group totals include two shared radiologists (Svigals; Daniels, in 11 groups). Would become a buyer if it opens its own access suite: move back to A then. Covers seed rows Haddon Renal Medical Specialists (401 Kings Hwy S, Cherry Hill; stale 2016 NPI address for Jagpal, who now practises with Regional Nephrology Associates, Northfield/Manahawkin) and the Northeast Kidney Care / Regional Nephrology Associates billing groups. Five NJ nephrology practices combined as Northeast Kidney Care in 2024 (26 locations, calls itself the largest independent nephrology group in NJ); funding unknown, verify. Also a Vineland office (1206 W Sherman Ave, Suite 3).
+- **Sources:** coordination/medicare-seed/NJ.csv; coordination/medicare-seed/NJ_groups.csv; npiregistry.cms.hhs.gov (NPI 1023889565; 1982613113; 1275563595); jdsupra.com/legalnews/dialysis-nephrology-digest-march-2024-2412652; getcare.hackensackmeridianhealth.org/provider/karandeep-s-jagpal/4825873; medifind.com/doctors/ankit-p-shah/9503595
 
 ---
 

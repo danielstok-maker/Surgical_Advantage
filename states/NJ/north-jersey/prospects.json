@@ -67,17 +67,17 @@
       ]
     },
     {
-      "tier": "A",
-      "facility": "Advanced Vascular Associates",
-      "type": "Vascular surgery practice (office-based vein and endovascular procedures)",
+      "tier": "C",
+      "facility": "Atlantic Vascular (Atlantic Medical Group; formerly Advanced Vascular Associates)",
+      "type": "Hospital-system employed vascular surgery practice (Atlantic Health System)",
       "specialties": "PAD balloon angioplasty and stenting, IVUS and iliac vein stenting, endovenous laser ablation, ambulatory phlebectomy",
       "address": "131 Madison Ave, 2nd Fl, Morristown, NJ 07960 (practice site) – NPI lists 65 Madison Ave, Fl 5, Morristown; also offices in Teaneck and Pompton Plains",
       "phone": "(973) 540-9700 (NPI and practice site) (alt. (973) 520-6907 on a Healthline listing)",
-      "website": "my.officite.com/0047770",
+      "website": "atlantichealth.org/locations/atlantic-medical-group/atlantic-vascular.html",
       "contact": "Dr. Amit Patel, MD – Vascular Surgeon (NPI authorized official). Other surgeons listed: Dr. Thomas Lee, Dr. Brian Wernick, Dr. Omer Riaz, Dr. Kevin James",
       "email": "Not public – use website contact form / call office",
-      "notes": "Says it prefers minimally invasive treatment. Vascular Research Institute, Inc. (NPI 1821366295, 131 Madison Ave) shares the phone number. Hospital privileges at Atlantic Health/Englewood – appears independent but verify. Confirm which procedures are done in the office. Website is the practice's hosted site (officite.com); couldn't be opened here – verify. Medicare gap pass 2026-12-14: Its surgeons (Lee, Wernick, Riaz, James, Resnikoff, Cavallo) now bill Medicare through Practice Associates Medical Group (= Atlantic Medical Group, Atlantic Health System) and Cardiovascular Health Consultants PA (~974 office services, mostly dialysis access). Likely now Atlantic-employed: verify, and move to C or drop if so.",
-      "chain": "",
+      "notes": "Gap-pass follow-up 2026-12-14: now Atlantic-employed. Atlantic Health's own site lists 'Atlantic Vascular' (Atlantic Medical Group) at both former AVA addresses (65 Madison Ave 5th Fl and 131 Madison Ave 2nd Fl, Morristown), a directory gives the same phone (973) 540-9700, and Atlantic's find-a-doctor pages list Drs. Amit Patel and Omer Riaz with Atlantic Medical Group. Its surgeons (Lee, Wernick, Riaz, James, Resnikoff, Cavallo) bill Medicare through Practice Associates Medical Group (= Atlantic Medical Group) and Cardiovascular Health Consultants PA (~974 office services, mostly dialysis access). Purchasing likely runs through Atlantic Health: tier C, pitch at system level only. Formerly tier A as independent Advanced Vascular Associates (Vascular Research Institute, Inc., NPI 1821366295, shares the phone). Teaneck and Pompton Plains offices on old listings: verify whether still open.",
+      "chain": "Atlantic Health System",
       "status": "Not contacted",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1497743819)",
@@ -86,7 +86,12 @@
         "my.officite.com/0047770/blog/314671-intravascular-ultrasound-and-iliac-vein-stenting",
         "englewoodhealth.org/providers/amit-patel",
         "zocdoc.com/doctor/amit-patel-md-293622",
-        "coordination/medicare-seed/NJ_groups.csv"
+        "coordination/medicare-seed/NJ_groups.csv",
+        "atlantichealth.org/locations/atlantic-medical-group/atlantic-vascular.html",
+        "espanol.atlantichealth.org/locations/65-madison-avenue-morristown/vascular-physician-practice-morristown",
+        "atlantichealth.org/find-a-doctor/amit-patel-1255357257",
+        "espanol.atlantichealth.org/find-a-doctor/omer-riaz-1801006838",
+        "superpages.com (Atlantic Vascular, Morristown)"
       ]
     },
     {
@@ -777,7 +782,7 @@
       "chain": ""
     },
     {
-      "tier": "A",
+      "tier": "C",
       "facility": "Alliance Orthopedics (All Be Healthy LLC; F & D Medical LLC site)",
       "type": "Orthopedic/pain practice billing in-office vein ablation (weak fit)",
       "specialties": "Vein ablation (RF, 36475); orthopedics, interventional pain",
@@ -786,7 +791,7 @@
       "website": "None found",
       "contact": "Dr. John Cho – Owner / Medical Director (NPI authorized official)",
       "email": "Not public – call the office",
-      "notes": "Medicare gap pass 2026-12-14: Medicare 2024: 300 vein ablations by pain physicians (Dr. John Cho 187 at 385 Sylvan Ave, Englewood Cliffs, where F & D Medical LLC is the co-tenant; Dr. Andrew Sim 113 at Fair Lawn). Formerly NJ Spine and Wellness. Weak fit and unusual billing for a pain practice: confirm a vein service exists before pitching. A 'Senior Director of Credentialing' on a 2026 NPI hints at outside investors – verify ownership.",
+      "notes": "Referral source: pain practice whose physicians billed in-office vein ablations; unlikely to buy vascular devices in volume, and no vein service is advertised. Medicare 2024: 300 vein ablations (Dr. John Cho 187 at 385 Sylvan Ave, Englewood Cliffs, where F & D Medical LLC is the co-tenant; Dr. Andrew Sim 113 at Fair Lawn). Would become a buyer if it runs a real vein service: confirm first. Formerly NJ Spine and Wellness. A 'Senior Director of Credentialing' on a 2026 NPI hints at outside investors: verify ownership. (Was tier A, weak fit; retagged 2026-12-14 per main-chat decision.)",
       "sources": [
         "coordination/medicare-seed/NJ.csv",
         "npiregistry.cms.hhs.gov (NPI 1275286148; 1891737227)",

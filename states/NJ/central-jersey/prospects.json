@@ -1226,7 +1226,7 @@
       "chain": ""
     },
     {
-      "tier": "A",
+      "tier": "C",
       "facility": "Northeast Kidney Care LLC (incl. Regional Nephrology Associates, Haddon Renal Medical Specialists)",
       "type": "Nephrology group doing in-office dialysis-access procedures",
       "specialties": "Dialysis access: fistulagram, angioplasty, stent (36901–36907)",
@@ -1235,7 +1235,7 @@
       "website": "None found",
       "contact": "Dr. Ankit Shah – Authorized Official (NPI); Dr. Karandeep Jagpal, DO (interventional nephrology)",
       "email": "Not public – call the office",
-      "notes": "Medicare gap pass 2026-12-14: Covers seed rows Haddon Renal Medical Specialists (401 Kings Hwy S, Cherry Hill, 170 dialysis access: 36902 78, 36907 42, 36903 34) and the Northeast Kidney Care / Regional Nephrology Associates billing groups. Dr. Jagpal's Cherry Hill address is a stale 2016 NPI record; he now practises with Regional Nephrology Associates (Northfield/Manahawkin), part of Northeast Kidney Care. Five NJ nephrology practices combined as Northeast Kidney Care in 2024 (26 locations, calls itself the largest independent nephrology group in NJ). Group totals include two shared radiologists (Svigals, registered at the Virtua/Azura South Jersey Vascular Surgery Center; Daniels, in 11 groups), so only Jagpal's ~170 are clearly theirs. Verify where the access procedures are done (own access suite vs an Azura/Virtua center) and who funds the group; drops to C if a dialysis chain or PE platform owns it.",
+      "notes": "Referral source: access cases likely done at Azura/Virtua or hospital access centers (no own access suite found in a 2026-12-14 search; one shared radiologist is registered at the Virtua/Azura South Jersey Vascular Surgery Center). Medicare 2024: ~170 dialysis-access services clearly theirs (Dr. Jagpal: 36902 78, 36907 42, 36903 34); group totals include two shared radiologists (Svigals; Daniels, in 11 groups). Would become a buyer if it opens its own access suite: move back to A then. Covers seed rows Haddon Renal Medical Specialists (401 Kings Hwy S, Cherry Hill; stale 2016 NPI address for Jagpal, who now practises with Regional Nephrology Associates, Northfield/Manahawkin) and the Northeast Kidney Care / Regional Nephrology Associates billing groups. Five NJ nephrology practices combined as Northeast Kidney Care in 2024 (26 locations, calls itself the largest independent nephrology group in NJ); funding unknown, verify. Also a Vineland office (1206 W Sherman Ave, Suite 3).",
       "sources": [
         "coordination/medicare-seed/NJ.csv",
         "coordination/medicare-seed/NJ_groups.csv",
