@@ -372,3 +372,14 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - **Questions:**
   - Heart & Vascular PLC, Space Coast Cardiology Consultants, Marion Heart Associates, Ankem Ravindra MD PA and Shreeven LLC share the same ~10 cardiologists (Aalok Patel, Asad Qamar and others). This looks like one peripheral-lab network across Lake Wales, Brevard, Ocala, Lake City and Venice. Does main want it treated as one account? Only Lake Wales was added; the others are listed or tied to listed rows.
   - Vascular Action LLC (CEO Kevin Pizzuti) owners are not public. It is tier A on the assumption that nephrologists own it; it becomes C if it turns out to be an Azura, DaVita or Panoramic JV.
+
+**Gap-pass follow-ups 2026-12-14:** no row moved and no tier changed. FL stays **409 (A 157 · B 132 · C 120)**; Tampa Bay 42 and Orlando 41 were rebuilt with updated notes only.
+- **Vascular Action LLC (Tampa Bay): stays tier A.** We found no Azura/Fresenius, DaVita (Lifeline) or Panoramic tie. Evidence:
+  - The NPI is registered as a nephrology single-specialty group, with an Ocala mailing address (230 NE 25th Ave Ste 300) rather than a corporate HQ.
+  - Its doctors are private Ocala-area nephrologists. Dr. Rogers also bills through Ocala Kidney Group.
+  - The Medicare volume is billed in the office setting at its own suites.
+  - Azura's Tampa center is a different site (12666 Telecom Dr, Temple Terrace).
+  - New link: Dr. Florin Gadalean owns Vascular Access Care LLC, which is in the same Tampa suite. His NPI mailing address is the Winter Park office of Nephrology Associates of Central Florida, so the two rows may be connected. This is noted on both rows; they stay separate accounts.
+  - Owners of record are still unconfirmed: Sunbiz is blocked from this container, so the filing needs checking before contract.
+- **Referral-source sweep:** all three nephrology rows stay tier A. National Kidney Partners (Clearwater), Nephrology Associates of Central Florida (Lake Mary) and Volusia-Flagler Vascular Center (Daytona) each bill their access cases in the office setting at their own access center or suite, so none of them is a referral source. A dated note was added to each row.
+- Per the user: no new areas (the Volusia/Flagler and Polk edge rows stay where they are). The Patel / Qamar cardiology practices stay separate accounts.
