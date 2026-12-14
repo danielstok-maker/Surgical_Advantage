@@ -6,10 +6,10 @@ Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync
 |---|---|---|---|---|
 | NY | 13 / 13 | 274 | — | — |
 | NJ | 3 / 3 | 135 | — | — |
-| PA | 7 / 7 | 141 | — | — |
+| PA | 7 / 7 | 144 | — | — |
 | CT | 7 / 7 | 93 | — | — |
 | FL | 13 / 13 | 409 | — | — |
-| **Total** | **43 / 43** | **1052** | | |
+| **Total** | **43 / 43** | **1055** | | |
 
 Nothing has been sent in any area.
 
@@ -35,8 +35,8 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 | NJ | North Jersey | 40 (A 19, B 11, C 10), list only | [north_jersey_gpo_prospects.xlsx](../states/NJ/north-jersey/north_jersey_gpo_prospects.xlsx) | [north_jersey_gpo_outreach.md](../states/NJ/north-jersey/north_jersey_gpo_outreach.md) |
 | NJ | Central Jersey | 65 (A 18, B 32, C 15), list only | [central_jersey_gpo_prospects.xlsx](../states/NJ/central-jersey/central_jersey_gpo_prospects.xlsx) | [central_jersey_gpo_outreach.md](../states/NJ/central-jersey/central_jersey_gpo_outreach.md) |
 | NJ | South Jersey | 30 (A 9, B 12, C 9), list only | [south_jersey_gpo_prospects.xlsx](../states/NJ/south-jersey/south_jersey_gpo_prospects.xlsx) | [south_jersey_gpo_outreach.md](../states/NJ/south-jersey/south_jersey_gpo_outreach.md) |
-| PA | Philadelphia & suburbs | 33 (A 13, B 12, C 8), list only | [philadelphia_gpo_prospects.xlsx](../states/PA/philadelphia/philadelphia_gpo_prospects.xlsx) | [philadelphia_gpo_outreach.md](../states/PA/philadelphia/philadelphia_gpo_outreach.md) |
-| PA | Pittsburgh | 32 (A 9, B 15, C 8), list only | [pittsburgh_gpo_prospects.xlsx](../states/PA/pittsburgh/pittsburgh_gpo_prospects.xlsx) | [pittsburgh_gpo_outreach.md](../states/PA/pittsburgh/pittsburgh_gpo_outreach.md) |
+| PA | Philadelphia & suburbs | 34 (A 14, B 12, C 8), list only | [philadelphia_gpo_prospects.xlsx](../states/PA/philadelphia/philadelphia_gpo_prospects.xlsx) | [philadelphia_gpo_outreach.md](../states/PA/philadelphia/philadelphia_gpo_outreach.md) |
+| PA | Pittsburgh | 34 (A 11, B 15, C 8), list only | [pittsburgh_gpo_prospects.xlsx](../states/PA/pittsburgh/pittsburgh_gpo_prospects.xlsx) | [pittsburgh_gpo_outreach.md](../states/PA/pittsburgh/pittsburgh_gpo_outreach.md) |
 | PA | Lehigh Valley | 15 (A 1, B 8, C 6), list only | [lehigh_valley_gpo_prospects.xlsx](../states/PA/lehigh-valley/lehigh_valley_gpo_prospects.xlsx) | [lehigh_valley_gpo_outreach.md](../states/PA/lehigh-valley/lehigh_valley_gpo_outreach.md) |
 | PA | Harrisburg/Lancaster/York | 30 (A 7, B 15, C 8), list only | [harrisburg_lancaster_york_gpo_prospects.xlsx](../states/PA/harrisburg-lancaster-york/harrisburg_lancaster_york_gpo_prospects.xlsx) | [harrisburg_lancaster_york_gpo_outreach.md](../states/PA/harrisburg-lancaster-york/harrisburg_lancaster_york_gpo_outreach.md) |
 | PA | Scranton/Wilkes-Barre | 19 (A 5, B 8, C 6), list only | [scranton_wilkes_barre_gpo_prospects.xlsx](../states/PA/scranton-wilkes-barre/scranton_wilkes_barre_gpo_prospects.xlsx) | [scranton_wilkes_barre_gpo_outreach.md](../states/PA/scranton-wilkes-barre/scranton_wilkes_barre_gpo_outreach.md) |
@@ -68,5 +68,5 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 1. **CRM step 5, dashboard** (CRM chat, `claude/crm`): step 4 (pipeline board) is built; waiting for the user's feedback.
 2. ~~State checks~~: done 2026-12-11 (FL, NY, NJ, CT). Leftover "verify" items are in each STATE.md; Dr. Qamar (FL) kept (user, 2026-12-13).
 3. ~~CRM clean-up list~~: reviewed 2026-12-11; no further research pass for now (see decisions.md). Remaining "verify" items are checked when a rep works the account.
-4. **Medicare gap pass** (user OK 2026-12-14; FL done (409), NY done (274), NJ done (135), CT done (93, no new rows), PA running now (50+ threshold)): each state chat checks the unlisted, non-hospital sites with 100+ Medicare services in `coordination/medicare-seed/<ST>.csv` (`already_listed` and `hospital_flag` empty) and adds the ones that fit. Largest gaps: FL (18 sites with 200+ services) and NY (11).
-5. **Gap-pass follow-ups** (after PA; one short job per state): **NY:** retag Island Nephrology and Kidney Medical Associates as referral sources (tier C, notes start "Referral source:"); add Bergen Thoracic & Vascular (Englewood NJ, 25 Rockwood Pl Ste 330) to the Rockland Thoracic & Vascular row's notes. **NJ:** retag Northeast Kidney Care as a referral source; verify whether Advanced Vascular Associates is now Atlantic-employed (then C or drop). **FL:** check Vascular Action's ownership (A, or C if an Azura/DaVita/Panoramic JV; referral source if its doctors work in others' centers).
+4. ~~Medicare gap pass~~ (user OK 2026-12-14; FL done (409), NY done (274), NJ done (135), CT done (93, no new rows), PA done (144). **Complete: 1,002 → 1,055.**): each state chat checks the unlisted, non-hospital sites with 100+ Medicare services in `coordination/medicare-seed/<ST>.csv` (`already_listed` and `hospital_flag` empty) and adds the ones that fit. Largest gaps: FL (18 sites with 200+ services) and NY (11).
+5. **Gap-pass follow-ups** (after PA; one short job per state): **NY:** retag Island Nephrology and Kidney Medical Associates as referral sources (tier C, notes start "Referral source:"); add Bergen Thoracic & Vascular (Englewood NJ, 25 Rockwood Pl Ste 330) to the Rockland Thoracic & Vascular row's notes. **NJ:** retag Northeast Kidney Care as a referral source; verify whether Advanced Vascular Associates is now Atlantic-employed (then C or drop). **PA:** verify Dr. Gilbert (Cardiovascular Specialists of York) independence (UPMC Pinnacle billing), C if confirmed; check Central PA Cardiology (Altoona) isn't UPMC-owned. **FL:** check Vascular Action's ownership (A, or C if an Azura/DaVita/Panoramic JV; referral source if its doctors work in others' centers).
