@@ -1,0 +1,108 @@
+<title>Glass dashboard previews</title>
+<meta name="claude:search" content="Three style previews for the Surgical Advantage CRM dashboard in a frosted glass look with light and dark blue. Each preview shows the same home screen: logo at the top left, a search box with spelling suggestions, summary tiles, best untouched leads and a pipeline. Similar to glassmorphism admin templates.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--pg:light-dark(#eef4fb,#0a1628);--pink:light-dark(#0e2540,#e8f1fb);--pmut:light-dark(#4a6280,#9fb6d1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--pg);color:var(--pink);font:16px/1.5 Outfit,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1320px;margin:0 auto}
+h1{font-size:clamp(30px,4vw,44px);line-height:1.05;margin:0 0 10px;font-weight:600}
+.lede{color:var(--pmut);max-width:68ch;margin:0}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.pick a{flex:none;text-decoration:none;color:var(--pink);border:1px solid color-mix(in srgb,var(--pink) 20%,transparent);border-radius:999px;padding:10px 16px;font-weight:500}
+.pick a:focus-visible,.pick a:hover{background:color-mix(in srgb,#3570A8 18%,transparent)}
+section.prev{margin-top:clamp(28px,4vw,48px)}
+.ph{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:12px}
+.ph h2{margin:0;font-size:24px;font-weight:600}.ph p{margin:0;color:var(--pmut)}
+
+/* the mock app */
+.app{--r:22px;position:relative;overflow:hidden;border-radius:28px;padding:clamp(10px,1.6vw,18px);display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(10px,1.4vw,16px);background:var(--bg);color:var(--tx);box-shadow:0 30px 60px -38px #0b2a55aa}
+.app::before,.app::after{content:"";position:absolute;border-radius:50%;pointer-events:none;filter:blur(10px)}
+.app::before{width:70%;aspect-ratio:1;left:-18%;top:-45%;background:radial-gradient(closest-side,var(--b1),transparent)}
+.app::after{width:65%;aspect-ratio:1;right:-20%;bottom:-50%;background:radial-gradient(closest-side,var(--b2),transparent)}
+.app>*{position:relative;z-index:1}
+.glass{background:var(--gl);backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);border:1px solid var(--edge);border-radius:var(--r);box-shadow:inset 0 1px 0 var(--hi),0 18px 40px -30px #0b2a5580}
+.side{padding:16px 12px;display:flex;flex-direction:column;gap:4px}
+.logo{display:block;background:#fff;border-radius:14px;padding:8px 10px;margin-bottom:12px}
+.logo img{display:block;width:100%;height:auto}
+.nav{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;color:var(--tx2);font-weight:500;font-size:15px}
+.nav i{width:18px;height:18px;border-radius:6px;border:2px solid currentColor;opacity:.75;flex:none}
+.nav.on{background:var(--on);color:var(--onTx)}
+.main{display:grid;gap:clamp(10px,1.4vw,16px);align-content:start}
+.top{position:relative;z-index:5;display:flex;align-items:center;gap:12px;padding:10px 12px}
+.top h3{margin:0 auto 0 6px;font-size:20px;font-weight:600}
+.srch{position:relative;width:min(340px,100%)}
+.srch input{width:100%;font:inherit;font-size:16px;color:var(--tx);background:var(--field);border:1px solid var(--edge);border-radius:14px;padding:10px 14px}
+.sugg{position:absolute;left:0;right:0;top:calc(100% + 6px);padding:6px;z-index:3;background:var(--pop)}
+.sugg div{display:flex;justify-content:space-between;gap:10px;padding:8px 10px;border-radius:10px;font-size:14px}
+.sugg div:first-of-type{background:var(--on);color:var(--onTx)}
+.sugg small{color:inherit;opacity:.7;white-space:nowrap}
+.sugg .dym{font-size:12px;color:var(--tx3);padding:4px 10px 2px}
+.av{width:38px;height:38px;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;font-weight:600;flex:none}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.4vw,16px)}
+.tile{padding:16px}
+.tile b{display:block;font-size:clamp(26px,3vw,34px);font-weight:600;line-height:1.1}
+.tile span{color:var(--tx2);font-size:14px}
+.tile em{font-style:normal;font-size:13px;color:var(--ink)}
+.tile.warn em{color:var(--warn)}
+.two{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(10px,1.4vw,16px)}
+.card{padding:16px}
+.card h4{margin:0 0 10px;font-size:16px;font-weight:600}
+.lead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:10px 0;border-top:1px solid var(--line)}
+.lead:first-of-type{border-top:0}
+.lead b{font-weight:500;font-size:15px}
+.lead small{color:var(--tx3);font-size:13px}
+.lead .vol{grid-row:span 2;align-self:center;text-align:right;font-weight:600;color:var(--ink)}
+.chip{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--soft);color:var(--ink);margin-right:6px}
+.bar{display:grid;grid-template-columns:96px minmax(0,1fr) 34px;align-items:center;gap:8px;font-size:14px;padding:5px 0;color:var(--tx2)}
+.bar i{display:block;height:12px;border-radius:99px;background:linear-gradient(90deg,var(--ac),var(--ac2));box-shadow:0 0 14px -2px var(--glow)}
+.bar s{text-decoration:none;text-align:right;color:var(--tx)}
+.note{font-size:13px;color:var(--pmut);margin-top:10px}
+
+/* variant 1: light sky glass */
+.v1{--bg:linear-gradient(160deg,#e9f3fc,#cfe3f6);--b1:#6AAAD9cc;--b2:#3570A899;--gl:#ffffff8c;--pop:#ffffffeb;--field:#ffffffb3;--edge:#ffffffcc;--hi:#ffffff;--line:#0e254014;--tx:#0e2540;--tx2:#0e2540c2;--tx3:#0e25409e;--ac:#3570A8;--ac2:#6AAAD9;--ink:#24578a;--on:#3570A8;--onTx:#fff;--soft:#3570A81f;--warn:#9a5b00;--glow:#6AAAD999}
+/* variant 2: deep navy glass */
+.v2{--bg:linear-gradient(160deg,#081a33,#0d2a4f);--b1:#3570A8cc;--b2:#6AAAD966;--gl:#ffffff12;--pop:#0f2747f2;--field:#ffffff14;--edge:#ffffff26;--hi:#ffffff1f;--line:#ffffff1a;--tx:#eaf3fc;--tx2:#eaf3fcc2;--tx3:#eaf3fc94;--ac:#6AAAD9;--ac2:#a9d3f2;--ink:#9fcdf0;--on:#6AAAD9;--onTx:#081a33;--soft:#6AAAD929;--warn:#f2c65a;--glow:#6AAAD9cc}
+/* variant 3: solid white sidebar, glass content */
+.v3{--bg:linear-gradient(135deg,#d7e8f7,#a9cdeb 55%,#6AAAD9);--b1:#ffffffaa;--b2:#3570A8aa;--gl:#ffffff73;--pop:#ffffffee;--field:#ffffffcc;--edge:#ffffffb3;--hi:#ffffff;--line:#0e254017;--tx:#0e2540;--tx2:#0e2540c7;--tx3:#0e2540a3;--ac:#1E4A78;--ac2:#3570A8;--ink:#1E4A78;--on:#1E4A78;--onTx:#fff;--soft:#1E4A781f;--warn:#8a4f00;--glow:#3570A866}
+.v3 .side{background:#fffffff2;backdrop-filter:none;border-color:#fff}
+.v3 .side .nav{color:#0e2540c7}.v3 .side .nav.on{color:#fff}
+
+@media(max-width:900px){.app{grid-template-columns:minmax(0,1fr)}.side{flex-direction:row;flex-wrap:wrap;align-items:center}.logo{width:150px;margin:0 8px 0 0}.nav{padding:8px 10px}.nav i{display:none}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.top{flex-wrap:wrap}.top h3{margin-right:auto}.srch{order:3;width:100%}.side .nav:nth-child(n+5){display:none}}
+</style>
+
+<div class="band">
+  <h1>Three glass looks for the CRM</h1>
+  <p class="lede">The same home screen in three versions, all in the logo's light and dark blue with frosted-glass panels. The search box shows how spelling suggestions would look: typing "Sorrin" still finds Sorin Medical. Facility names are from our research list; the numbers are examples.</p>
+  <nav class="pick"><a href="#light">1 · Light sky glass</a><a href="#navy">2 · Deep navy glass</a><a href="#hybrid">3 · White menu, glass content</a></nav>
+
+  <section class="prev" id="light"><div class="ph"><h2>1 · Light sky glass</h2><p>Brightest and closest to the example site. Everything floats on a pale-blue sky.</p></div><div class="app v1">APP</div></section>
+  <section class="prev" id="navy"><div class="ph"><h2>2 · Deep navy glass</h2><p>Dark version: glowing light-blue accents on navy. Easier on the eyes for long days.</p></div><div class="app v2">APP</div></section>
+  <section class="prev" id="hybrid"><div class="ph"><h2>3 · White menu, glass content</h2><p>Logo sits on a solid white menu so it always reads cleanly; the working area is glass on a blue gradient.</p></div><div class="app v3">APP</div></section>
+  <p class="note">Previews only, not connected to the CRM. Pick one (or mix parts) and the CRM chat will restyle the real app.</p>
+</div>
+
+<script>{
+const nav=["Dashboard","Accounts","Pipeline","Calendar","Chains","Reports"];
+const tiles=[["37","Accounts being worked","+6 this week",""],["12","Next steps due","3 overdue","warn"],["5","Stalled","no activity 21+ days","warn"],["4","Members","+1 this month",""]];
+const leads=[["Miami Vascular Center","Hialeah, FL","A","P1","802"],["Vascular Access Associates","Brooklyn, NY","A","P1","904"],["Comprehensive Cardiovascular Consultants","Union, NJ","A","P1","586"],["Princeton Surgical Associates","Plainsboro, NJ","A","P1","475"],["Johnstown Heart & Vascular","Johnstown, PA","A","P2","123"]];
+const stages=[["Targeted",100,"170"],["Contacted",46,"22"],["Meeting set",28,"9"],["Proposal",17,"5"],["Member",9,"4"]];
+const html=`
+<aside class="side glass"><span class="logo"><img alt="Surgical Advantage" src="LOGO"></span>${nav.map((n,i)=>`<span class="nav${i?"":" on"}"><i></i>${n}</span>`).join("")}</aside>
+<div class="main">
+ <div class="top glass"><h3>Good morning, Daniel</h3>
+  <div class="srch"><input aria-label="Search accounts" value="Sorrin">
+   <div class="sugg glass"><p class="dym">Did you mean</p><div>Sorin Medical PC<small>Brooklyn, NY · A</small></div><div>Sorin Medical – Pennsylvania Ave<small>Brooklyn, NY</small></div><div>Soren Vein Center<small>example</small></div></div></div>
+  <span class="av">DS</span></div>
+ <div class="tiles">${tiles.map(t=>`<div class="tile glass ${t[3]}"><b>${t[0]}</b><span>${t[1]}</span><br><em>${t[2]}</em></div>`).join("")}</div>
+ <div class="two">
+  <div class="card glass"><h4>Best untouched leads</h4>${leads.map(l=>`<div class="lead"><b>${l[0]}</b><span class="vol">${l[4]}</span><small><span class="chip">Tier ${l[2]}</span><span class="chip">${l[3]}</span>${l[1]}</small></div>`).join("")}<p class="note" style="color:var(--tx3)">Ranked by Medicare office procedures</p></div>
+  <div class="card glass"><h4>Pipeline</h4>${stages.map(s=>`<div class="bar"><span>${s[0]}</span><i style="width:${s[1]}%"></i><s>${s[2]}</s></div>`).join("")}</div>
+ </div>
+</div>`;
+document.querySelectorAll(".app").forEach(a=>a.innerHTML=html);
+}</script>
