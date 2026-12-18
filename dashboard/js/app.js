@@ -40,6 +40,7 @@ function App() {
   else if (view === "data") body = html`<${DataPage} />`;
   else if (view === "pipeline") body = html`<${Pipeline} />`;
   else if (view === "dashboard") body = html`<${Dashboard} />`;
+  else if (view === "map") body = html`<${MapView} />`;
   else body = html`<${Later} view=${view} />`;
   const mode = S.mode(), st = S.sharedStatus();
   return html`
@@ -61,7 +62,7 @@ function App() {
     ${S.sharedError() && html`<div class="banner warn"><div class="wrap">${S.sharedError()} <button class="link" onClick=${() => S.clearError()}>Dismiss</button></div></div>`}
     ${pend && view !== "data" && html`<div class="banner"><div class="wrap">${pend.first ? html`Research data hasn't been imported yet (${S.R().counts.sites - (S.R().counts.extra_sites || 0)} facilities).` : html`New research data: ${pend.added.length} new facilities, ${pend.changed.length} changed${pend.gone.length ? ", " + pend.gone.length + " no longer listed" : ""}.`} <a href="#data">Review and import</a></div></div>`}
     ${!S.storageOk() && mode === "local" && html`<div class="banner warn"><div class="wrap">This browser is blocking storage, so changes will be lost when the page closes.</div></div>`}
-    <main class=${"wrap" + (view === "pipeline" ? " wide" : "")}>${body}</main>
+    <main class=${"wrap" + (view === "pipeline" || view === "map" ? " wide" : "")}>${body}</main>
     <footer class="wrap foot">Prototype. Nothing is ever sent from this tool: calls, visits and emails are logged by hand. Research data is read-only and every facility shows its sources.</footer>`;
 }
 
@@ -157,7 +158,7 @@ function Appearance() {
 
 function Later({ view }) {
   const what = { dashboard: "Step 5: pipeline by stage, per rep, stalled, tasks due.", pipeline: "Step 4: the stage board.",
-    chains: "Step 4: chains and their corporate accounts.", map: "Step 6: accounts on a map.", admin: "Step 7: users, roles and permissions, activity reports, data-quality queue." }[view];
+    chains: "Step 4: chains and their corporate accounts.", admin: "Step 7: users, roles and permissions, activity reports, data-quality queue." }[view];
   return html`<section class="later"><h1>${view ? view[0].toUpperCase() + view.slice(1) : "Not found"}</h1><p>Coming in ${what || "a later step."}</p><p><a href="#accounts">Back to accounts</a></p></section>
     ${view === "admin" && html`<${Appearance} /><section class="panel appear"><h2>Session</h2><p class="small">Back to the Surgical Advantage logo screen. Click the logo to come back in.</p><button class="btn" type="button" onClick=${logOut}>Log out</button></section>`}`;
 }
@@ -370,6 +371,140 @@ function Flags({ a }) {
   if (f.has("verify")) out.push(html`<span class="flag light" title=${a.issues.filter((i) => i.kind === "verify").length + " fields to verify"}>verify</span>`);
   if (a.stalled) out.push(html`<span class="flag red">stalled</span>`);
   return out.length ? out : html`<span class="sub">—</span>`;
+}
+
+/* ================================================================ map (self-drawn: claude.ai blocks map tiles) */
+const MAP_KEY = "sa_crm_map";
+const MAP_BLANK = { region: "ny", owner: [], tier: [], category: [], stage: [], chainSites: false, colorBy: "stage" };
+const REGIONS = { ny: { name: "New York", states: ["NY"] }, fl: { name: "Florida", states: ["FL"] }, all: { name: "All five states", states: ["NY", "NJ", "PA", "CT", "FL"] } };
+const STAGE_GROUP = (a) => !a.stage || a.stage === "targeted" ? "targeted" : a.stage === "lost" || a.stage === "not_now" ? "closed" : CLIENT_STAGES.has(a.stage) ? "member" : "working";
+const COLORS = {
+  stage: [["targeted", "Targeted", "#8fb9df"], ["working", "Being worked", "#3570A8"], ["member", "Member", "#2a7148"], ["closed", "Lost / Not now", "#9aa5b1"]],
+  tier: [["A", "Research tier A", "#1E4A78"], ["B", "Research tier B", "#6AAAD9"], ["C", "Research tier C", "#9aa5b1"]],
+};
+let STATES_CACHE = null;
+async function loadStates() {
+  if (STATES_CACHE) return STATES_CACHE;
+  if (window.SA_STATES) return (STATES_CACHE = window.SA_STATES);
+  try { const r = await fetch("data/states.json"); if (r.ok) return (STATES_CACHE = await r.json()); } catch (e) {}
+  await new Promise((ok) => { const sc = document.createElement("script"); sc.src = "data/states.js"; sc.onload = ok; sc.onerror = ok; document.head.appendChild(sc); });
+  return (STATES_CACHE = window.SA_STATES || null);
+}
+function MapView() {
+  const v = useStore();
+  const [f, setF] = useState(() => { let x; try { x = JSON.parse(localStorage.getItem(MAP_KEY) || "{}"); } catch (e) { x = {}; } return migrate(Object.assign({}, MAP_BLANK, x, REGIONS[x.region] ? {} : { region: "ny" }), ["owner", "tier", "category", "stage"]); });
+  const upd = (patch) => { const n = Object.assign({}, f, patch); setF(n); try { localStorage.setItem(MAP_KEY, JSON.stringify(n)); } catch (e) {} };
+  const [geo, setGeo] = useState(STATES_CACHE);
+  const [size, setSize] = useState({ w: 800, h: 560 });
+  const [tf, setTf] = useState({ k: 1, x: 0, y: 0 });
+  const [pick, setPick] = useState(null);
+  const box = window.htmPreact.useRef(null), drag = window.htmPreact.useRef(null);
+  const meId = S.me().id;
+  const users = S.users().filter((u) => u.active);
+  useEffect(() => { if (!geo) loadStates().then(setGeo); }, []);
+  useEffect(() => {
+    if (!box.current) return;
+    const ro = new ResizeObserver(() => { const r = box.current.getBoundingClientRect(); setSize({ w: Math.max(280, r.width), h: Math.max(320, Math.min(r.width * 0.72, innerHeight - 220)) }); });
+    ro.observe(box.current); return () => ro.disconnect();
+  }, []);
+  useEffect(() => { setTf({ k: 1, x: 0, y: 0 }); setPick(null); }, [f.region]);
+  const region = REGIONS[f.region] || REGIONS.ny;
+  const d3 = window.d3;
+  const proj = useMemo(() => {
+    if (!geo || !d3) return null;
+    const feats = { type: "FeatureCollection", features: geo.features.filter((x) => region.states.includes(x.id)) };
+    return d3.geoConicEqualArea().parallels([29.5, 45.5]).rotate([f.region === "fl" ? 83 : f.region === "ny" ? 75.5 : 77, 0]).fitExtent([[16, 16], [size.w - 16, size.h - 16]], feats);
+  }, [geo, f.region, size.w, size.h]);
+  const path = proj && d3.geoPath(proj);
+  const accts = useMemo(() => S.R().accounts.map((a) => S.accountView(a.id)), [v]);
+  const pts = useMemo(() => {
+    if (!proj) return [];
+    const seen = {}, out = [];
+    accts.forEach((a) => {
+      if (a.kind === "corporate" || a.parent_account_id) return;
+      if (a.pitch_via_chain && !f.chainSites) return;
+      if (!ownerOk(f.owner, a, meId) || !anyOf(f.tier, a.tier) || !anyOf(f.category, a.category) || !anyOf(f.stage, a.stage)) return;
+      a.all_sites.forEach((st) => {
+        if (st.lat == null || !region.states.includes(st.state)) return;
+        const p = proj([st.lng, st.lat]); if (!p) return;
+        const key = st.lat.toFixed(3) + "," + st.lng.toFixed(3), n = (seen[key] = (seen[key] || 0) + 1) - 1;
+        const ang = n * 2.399, rad = n ? 3 + 2.2 * Math.sqrt(n) : 0;         // spread sites that share a ZIP centre
+        out.push({ a, st, x: p[0] + Math.cos(ang) * rad, y: p[1] + Math.sin(ang) * rad });
+      });
+    });
+    return out;
+  }, [proj, accts, JSON.stringify(f), meId]);
+  const pal = COLORS[f.colorBy] || COLORS.stage;
+  const colorOf = (a) => { const key = f.colorBy === "tier" ? a.tier : STAGE_GROUP(a); return (pal.find((c) => c[0] === key) || pal[0])[2]; };
+  const counts = {}; pts.forEach((p) => { const k = f.colorBy === "tier" ? p.a.tier : STAGE_GROUP(p.a); counts[k] = (counts[k] || 0) + 1; });
+  // zoom & pan
+  const zoomAt = (factor, cx, cy) => setTf((t) => { const k = Math.max(1, Math.min(24, t.k * factor)); if (k === 1) return { k: 1, x: 0, y: 0 }; cx = cx ?? size.w / 2; cy = cy ?? size.h / 2; return { k, x: cx - (cx - t.x) * (k / t.k), y: cy - (cy - t.y) * (k / t.k) }; });
+  const onWheel = (e) => { e.preventDefault(); const r = e.currentTarget.getBoundingClientRect(); zoomAt(e.deltaY < 0 ? 1.25 : 0.8, e.clientX - r.left, e.clientY - r.top); };
+  const pointers = window.htmPreact.useRef(new Map());
+  const onDown = (e) => { pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY }); drag.current = { x: e.clientX, y: e.clientY, tx: tf.x, ty: tf.y, moved: false, d: null }; e.currentTarget.setPointerCapture && e.currentTarget.setPointerCapture(e.pointerId); };
+  const onMove = (e) => {
+    if (!drag.current) return;
+    pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (pointers.current.size === 2) {                                   // pinch
+      const [p1, p2] = [...pointers.current.values()]; const d = Math.hypot(p1.x - p2.x, p1.y - p2.y);
+      if (drag.current.d) { const r = e.currentTarget.getBoundingClientRect(); zoomAt(d / drag.current.d, (p1.x + p2.x) / 2 - r.left, (p1.y + p2.y) / 2 - r.top); }
+      drag.current.d = d; drag.current.moved = true; return;
+    }
+    const dx = e.clientX - drag.current.x, dy = e.clientY - drag.current.y;
+    if (Math.abs(dx) + Math.abs(dy) > 3) drag.current.moved = true;
+    if (drag.current.moved && tf.k > 1) setTf((t) => ({ k: t.k, x: drag.current.tx + dx, y: drag.current.ty + dy }));
+  };
+  const onUp = (e) => { pointers.current.delete(e.pointerId); if (!pointers.current.size) setTimeout(() => (drag.current = null), 0); };
+  const inView = pts.filter((p) => { const X = p.x * tf.k + tf.x, Y = p.y * tf.k + tf.y; return X >= 0 && X <= size.w && Y >= 0 && Y <= size.h; });
+  const listed = [...new Map(inView.map((p) => [p.a.id, p])).values()].sort((x, y) => (y.a.medicare_total || 0) - (x.a.medicare_total || 0) || (x.a.tier + x.a.name).localeCompare(y.a.tier + y.a.name));
+  const pa = pick && S.accountView(pick.a.id);
+  const addr = pick && (pick.st.address_primary || pick.st.address || "").replace(/\s*\(.*?\)/g, "");
+  const r0 = Math.max(2.2, 4.6 / Math.sqrt(tf.k));
+  return html`
+    <div class="page-head"><div><h1>Map</h1><p class="sub">${pts.length.toLocaleString()} sites on the map · pins sit at each ZIP code's centre, so they are approximate</p></div>
+      <div class="seg">${Object.entries(REGIONS).map(([k, r]) => html`<label class=${f.region === k ? "on" : ""}><input type="radio" name="region" checked=${f.region === k} onChange=${() => upd({ region: k })} />${r.name}</label>`)}</div></div>
+    <div class="filters">
+      <${MultiSel} id="m-owner" label="Owner" all="Anyone" value=${f.owner} onChange=${(x) => upd({ owner: x })} opts=${[["@me", "Me"], ["@none", "Unowned"]].concat(users.map((u) => [u.id, u.name]))} />
+      <${MultiSel} id="m-tier" label="Tier" value=${f.tier} onChange=${(x) => upd({ tier: x })} opts=${[["A", "A · independent vascular"], ["B", "B · independent ASC"], ["C", "C · chain / hospital"]]} />
+      <${MultiSel} id="m-type" label="Type" value=${f.category} onChange=${(x) => upd({ category: x })} opts=${[...new Set(S.R().accounts.map((x) => x.category))].sort()} />
+      <${MultiSel} id="m-stage" label="Stage" value=${f.stage} onChange=${(x) => upd({ stage: x })} opts=${SA.STAGES.map((st) => [st.key, st.n + ". " + st.name]).concat(SA.CLOSED.map((st) => [st.key, st.name]))} />
+      <label class="fl"><span>Colour by</span><select id="m-color" onChange=${(e) => upd({ colorBy: e.target.value })}><option value="stage" selected=${f.colorBy === "stage"}>Stage</option><option value="tier" selected=${f.colorBy === "tier"}>Research tier</option></select></label>
+      <label class="fl check"><span>Chain-owned sites</span><input type="checkbox" checked=${f.chainSites} onChange=${(e) => upd({ chainSites: e.target.checked })} /></label>
+    </div>
+    <div class="mapgrid">
+      <section class="panel mapbox">
+        <div class="legend">${pal.map(([k, l, c]) => html`<span><i style=${"background:" + c}></i>${l} <b>${counts[k] || 0}</b></span>`)}</div>
+        <div class="mapwrap" ref=${box}>
+          ${!proj ? html`<p class="sub">${geo === null && !d3 ? "Map library didn't load." : "Loading the map…"}</p>` : html`
+          <svg width=${size.w} height=${size.h} viewBox=${"0 0 " + size.w + " " + size.h} role="img" aria-label=${"Map of " + region.name + " with " + pts.length + " sites"}
+              onWheel=${onWheel} onPointerDown=${onDown} onPointerMove=${onMove} onPointerUp=${onUp} onPointerCancel=${onUp} class=${tf.k > 1 ? "pan" : ""}>
+            <g transform=${"translate(" + tf.x + "," + tf.y + ") scale(" + tf.k + ")"}>
+              ${geo.features.map((ft) => html`<path d=${path(ft)} class=${"st" + (ft.properties.ours ? " ours" : "")} style=${"stroke-width:" + 1 / tf.k} />`)}
+              ${geo.features.filter((ft) => region.states.includes(ft.id)).map((ft) => { const c = path.centroid(ft); return html`<text x=${c[0]} y=${c[1]} class="stl" style=${"font-size:" + 22 / tf.k + "px"}>${ft.id}</text>`; })}
+              ${pts.map((p) => html`<circle cx=${p.x} cy=${p.y} r=${(pick && pick.st.id === p.st.id ? 1.8 : 1) * r0 / Math.sqrt(tf.k)} fill=${colorOf(p.a)}
+                  class=${"pin" + (pick && pick.st.id === p.st.id ? " on" : "")} style=${"stroke-width:" + 1.2 / tf.k}
+                  onClick=${(e) => { e.stopPropagation(); if (!drag.current || !drag.current.moved) setPick(p); }}><title>${p.a.name} · ${p.st.city || ""}</title></circle>`)}
+            </g>
+          </svg>
+          <div class="zoom"><button type="button" aria-label="Zoom in" onClick=${() => zoomAt(1.6)}>+</button><button type="button" aria-label="Zoom out" onClick=${() => zoomAt(0.625)}>−</button><button type="button" aria-label="Reset zoom" onClick=${() => setTf({ k: 1, x: 0, y: 0 })}>⟲</button></div>`}
+        </div>
+        ${pa && html`<div class="mpop">
+          <button class="mclose" type="button" aria-label="Close" onClick=${() => setPick(null)}>×</button>
+          <p class="mt"><a href=${"#account/" + pa.id}>${pa.name}</a> <span class=${tierClass(pa.tier)} title=${SA.TIERS[pa.tier] || ""}>${pa.tier}</span>${pa.referral_source ? html` <span class="flag light">Referral source</span>` : ""}</p>
+          <p class="meta">${addr}${pick.st.kind === "extra" ? " (extra site, verify)" : ""}</p>
+          <p class="small"><${StagePill} a=${pa} /> · ${pa.owner_id ? userName(pa.owner_id) : "Unowned"} · ${pa.priority}${pa.medicare_total ? " · Medicare " + pa.medicare_total.toLocaleString() : ""}</p>
+          ${pa.next_step && html`<p class="small">Next: ${pa.next_step} <span class=${pa.next_due ? "late" : "sub"}>${fmtDate(pa.next_step_date)}</span></p>`}
+          <p class="row"><a class="btn primary" href=${"#account/" + pa.id}>Open account</a>${addr && html`<a class="btn" href=${gmaps(addr)} target="_blank" rel="noopener">Google Maps</a><a class="btn" href=${gdir(addr)} target="_blank" rel="noopener">Directions</a>`}</p>
+        </div>`}
+      </section>
+      <section class="panel inview"><h2>In view (${listed.length})</h2>
+        <p class="sub small">Zoom in on a town to plan a visit day. Ranked by Medicare office volume, then research tier.</p>
+        <ol class="dl">${listed.slice(0, 40).map((p) => html`<li><span class="sub">${p.a.medicare_total ? p.a.medicare_total.toLocaleString() : "—"}</span>
+          <div><button class="linkish" onClick=${() => setPick(p)}>${p.a.name}</button> <span class=${tierClass(p.a.tier)}>${p.a.tier}</span>
+          <div class="meta">${p.st.city || shortArea(p.a.area)} · ${SA.stageName(p.a.stage, p.a.new_build)}${p.a.owner_id ? " · " + userName(p.a.owner_id) : ""}</div></div></li>`)}</ol>
+        ${listed.length > 40 && html`<p class="sub small">${listed.length - 40} more: zoom in to narrow it down.</p>`}
+      </section>
+    </div>`;
 }
 
 /* ================================================================ dashboard */
