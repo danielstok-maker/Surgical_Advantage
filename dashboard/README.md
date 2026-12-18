@@ -4,7 +4,7 @@ The sales CRM: the first section of the app that will later also hold the catalo
 
 ## Open it
 - `dashboard/index.html` in a browser (Chrome/Edge/Firefox), or serve the folder: `cd dashboard && python3 -m http.server` → http://localhost:8000
-- No build step, no server, no logins yet. "Viewing as" (top right) switches between the team (Yaakov, Daniel, Avi, all Admins; no Reps yet) and each person's Rep view (same person and accounts, Rep permissions, no admin pages). Owner choices are exactly those three, or unselected (the default).
+- No build step, no server, no logins yet. "Viewing as" (top right) switches between the team (Yaakov, Daniel, Avi, all Admins; no Reps yet) and one generic "Rep view" (the current person's accounts with the Rep role's permissions, no admin pages). Owner choices are exactly those three, or unselected (the default).
 - Where rep edits (stage, owner, notes, activity…) are saved:
   - **On the claude.ai link:** in the page's shared store, one document per record, live for the whole team. Moving to AWS or Google later means reading those same records.
   - **Opened from the repo:** in this browser only (Data & import → Export / Restore to move them).
@@ -51,4 +51,6 @@ Targeted → Contacted → Qualified → Invoices received → Report approved �
 4. ✅ Pipeline board: columns for the 9 stages + Lost / Not now, drag a card or use its arrow (same checkpoint/reason rules as the account page), filters (owner, state, tier, priority, stalled, new builds, chains, hide Targeted), stalled first in each column
 5. ✅ Dashboard: Team / Mine / per person and state filter; tiles (being worked, logged in 7 days, next steps due, stalled, revisits, members); pipeline by stage; next steps; by rep; stalled; revisits; best untouched tier-A leads ranked by Medicare 2024 office volume; recent activity; coverage by state. Import: referral sources (label, filter, lowest priority), Medicare office volume from coordination/medicare-seed, "None found" websites shown as researched, IDs kept for renamed and moved facilities
 6. ✅ Map (self-drawn SVG, since claude.ai blocks map tiles): New York, Florida and all-five-states views, pins at ZIP-code centres coloured by stage or research tier, filters (owner, tier, type, stage, chain-owned sites), zoom/pan/pinch, pin card with Google Maps + directions, "In view" list ranked by Medicare volume. State outlines: us-atlas (Census) in data/states.json; d3-geo vendored
-7. Admin (users, roles and permissions, reports, data-quality queue, export) · then 3b
+7. ✅ Admin: people (add, switch off, per-person permission exceptions), roles & permissions grid, stall-day settings, team activity + change log, data-quality queue (Fixed / Not an issue, fix list CSV for the main chat), Appearance. Exports save inside claude.ai through the `downloads` capability.
+   Also: Map ZIP search (data/zips.js, ZIP centres from the `zipcodes` package), team messages on the dashboard (collection `messages`, internal only, nothing is emailed).
+   Next: chains view · then 3b

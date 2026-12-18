@@ -44,7 +44,8 @@ function App() {
   else if (view === "pipeline") body = html`<${Pipeline} />`;
   else if (view === "dashboard") body = html`<${Dashboard} />`;
   else if (view === "map") body = html`<${MapView} />`;
-  else if (view === "admin" && !S.can("manage_users")) body = html`<section class="later"><h1>Admin</h1><p>Admin pages are for admins. You're in ${S.me().rep_view ? S.me().name + "'s Rep view" : "a Rep login"}.</p><p><a href="#dashboard">Back to the dashboard</a></p></section>`;
+  else if (view === "admin" && !S.can("manage_users")) body = html`<section class="later"><h1>Admin</h1><p>Admin pages are for admins. You're in ${S.me().rep_view ? "the Rep view" : "a login without admin rights"}.</p><p><a href="#dashboard">Back to the dashboard</a></p></section>`;
+  else if (view === "admin") body = html`<${AdminPage} tab=${arg} />`;
   else body = html`<${Later} view=${view} />`;
   const mode = S.mode(), st = S.sharedStatus();
   return html`
@@ -52,12 +53,13 @@ function App() {
       <div class="top-in">
         <a class="brand" href="#dashboard" aria-label="Surgical Advantage CRM, dashboard"><img src="assets/logo.png" alt="Surgical Advantage" width="115" height="52" /><span>CRM</span></a>
         <${HeaderSearch} />
-        <nav>${nav.map(([k, n]) => html`<a href=${"#" + k} class=${view === k || (k === "accounts" && view === "account") ? "on" : ""}>${n}</a>`)}</nav>
+        <nav>${nav.map(([k, n]) => html`<a href=${"#" + k} class=${view === k || (k === "accounts" && view === "account") ? "on" : ""}>${n}${k === "dashboard" && S.inbox(S.me().id).some((m) => !m.read_at) ? html` <span class="dot-new" title="New messages">${S.inbox(S.me().id).filter((m) => !m.read_at).length}</span>` : ""}</a>`)}</nav>
         <span class=${"sync " + (mode === "shared" ? st : "local")} title=${mode === "shared" ? "Saved in the page's shared store: everyone on the team sees the same data" : "Saved in this browser only"}>
           ${mode === "shared" ? (st === "live" ? "Shared · live" : st === "error" ? "Shared · offline" : "Shared · connecting") : "This browser only"}</span>
         <label class="who"><span class="wl">Viewing as</span>
           <select id="who" onChange=${(e) => S.setUser(e.target.value)}>
-            ${S.users().filter((u) => u.active).flatMap((u) => [html`<option value=${u.id} selected=${S.viewKey() === u.id}>${u.name} · ${u.role}</option>`].concat(u.role !== "Rep" ? [html`<option value=${u.id + ":rep"} selected=${S.viewKey() === u.id + ":rep"}>${u.name} · Rep view</option>`] : []))}
+            ${S.users().filter((u) => u.active).map((u) => html`<option value=${u.id} selected=${S.viewKey() === u.id}>${u.name} · ${u.role}</option>`)}
+            <option value=${S.me().id + ":rep"} selected=${!!S.me().rep_view}>Rep view</option>
           </select>
         </label>
         <button class="btn logout" type="button" onClick=${logOut}>Log out</button>
@@ -164,9 +166,9 @@ function Appearance() {
 
 function Later({ view }) {
   const what = { dashboard: "Step 5: pipeline by stage, per rep, stalled, tasks due.", pipeline: "Step 4: the stage board.",
-    chains: "Step 4: chains and their corporate accounts.", admin: "Step 7: users, roles and permissions, activity reports, data-quality queue." }[view];
+    chains: "Step 4: chains and their corporate accounts." }[view];
   return html`<section class="later"><h1>${view ? view[0].toUpperCase() + view.slice(1) : "Not found"}</h1><p>Coming in ${what || "a later step."}</p><p><a href="#accounts">Back to accounts</a></p></section>
-    ${view === "admin" && html`<${Appearance} /><section class="panel appear"><h2>Session</h2><p class="small">Back to the Surgical Advantage logo screen. Click the logo to come back in.</p><button class="btn" type="button" onClick=${logOut}>Log out</button></section>`}`;
+`;
 }
 
 /* ---------------------------------------------------------------- spelling-tolerant search box with suggestions */
@@ -391,6 +393,12 @@ const COLORS = {
   stage: [["targeted", "Targeted", "#8fb9df"], ["working", "Being worked", "#3570A8"], ["member", "Member", "#2a7148"], ["closed", "Lost / Not now", "#9aa5b1"]],
   tier: [["A", "Research tier A", "#1E4A78"], ["B", "Research tier B", "#6AAAD9"], ["C", "Research tier C", "#9aa5b1"]],
 };
+let ZIPS = null;
+async function loadZips() {
+  if (ZIPS) return ZIPS;
+  if (!window.SA_ZIPS) await new Promise((ok) => { const sc = document.createElement("script"); sc.src = "data/zips.js"; sc.onload = ok; sc.onerror = ok; document.head.appendChild(sc); });
+  return (ZIPS = window.SA_ZIPS || null);
+}
 let STATES_CACHE = null;
 async function loadStates() {
   if (STATES_CACHE) return STATES_CACHE;
@@ -417,6 +425,25 @@ function MapView() {
     ro.observe(box.current); return () => ro.disconnect();
   }, []);
   useEffect(() => { setTf({ k: 1, x: 0, y: 0 }); setPick(null); }, [f.region]);
+  // ZIP search: nearest sites to a ZIP code's centre (any state, same filters as the map)
+  const [zq, setZq] = useState("");
+  const [zhit, setZhit] = useState(null);
+  const [zmsg, setZmsg] = useState("");
+  const findZip = async (e) => {
+    e && e.preventDefault();
+    const z = zq.trim().slice(0, 5);
+    if (!/^\d{5}$/.test(z)) return setZmsg("Type a 5-digit ZIP code.");
+    setZmsg("Looking up…");
+    const t = await loadZips();
+    if (!t) return setZmsg("The ZIP list didn't load.");
+    const r = t[z];
+    if (!r) { setZhit(null); return setZmsg("ZIP " + z + " isn't in the list (it covers NY, NJ, PA, CT, FL and their neighbours)."); }
+    setZmsg(""); setPick(null);
+    const hit = { zip: z, lat: r[0], lng: r[1], city: r[2], state: r[3] };
+    const reg = hit.state === "NY" ? "ny" : hit.state === "FL" ? "fl" : "all";
+    if (reg !== f.region) upd({ region: reg });
+    setZhit(hit);
+  };
   const region = REGIONS[f.region] || REGIONS.ny;
   const d3 = window.d3;
   const proj = useMemo(() => {
@@ -443,6 +470,24 @@ function MapView() {
     });
     return out;
   }, [proj, accts, JSON.stringify(f), meId]);
+  const nearZip = useMemo(() => {
+    if (!zhit) return [];
+    const best = {};
+    accts.forEach((a) => {
+      if (a.kind === "corporate" || a.parent_account_id) return;
+      if (a.pitch_via_chain && !f.chainSites) return;
+      if (!ownerOk(f.owner, a, meId) || !anyOf(f.tier, a.tier) || !anyOf(f.category, a.category) || !anyOf(f.stage, a.stage)) return;
+      a.all_sites.forEach((st) => { if (st.lat == null) return; const d = miles(zhit, st); if (!best[a.id] || d < best[a.id].d) best[a.id] = { a, st, d }; });
+    });
+    return Object.values(best).sort((x, y) => x.d - y.d).slice(0, 15);
+  }, [zhit, accts, JSON.stringify(f), meId]);
+  const zpt = zhit && proj && proj([zhit.lng, zhit.lat]);
+  useEffect(() => {                                     // centre and zoom on the ZIP once its region is drawn
+    if (!zhit || !proj || f.region !== (zhit.state === "NY" ? "ny" : zhit.state === "FL" ? "fl" : "all")) return;
+    const q = proj([zhit.lng, zhit.lat]); if (!q) return;
+    const k = 5; setTf({ k, x: size.w / 2 - q[0] * k, y: size.h / 2 - q[1] * k });
+  }, [zhit, proj]);
+  const pickNear = (x) => { const p = pts.find((q) => q.st.id === x.st.id); setPick(p || { a: x.a, st: x.st }); };
   const pal = COLORS[f.colorBy] || COLORS.stage;
   const colorOf = (a) => { const key = f.colorBy === "tier" ? a.tier : STAGE_GROUP(a); return (pal.find((c) => c[0] === key) || pal[0])[2]; };
   const counts = {}; pts.forEach((p) => { const k = f.colorBy === "tier" ? p.a.tier : STAGE_GROUP(p.a); counts[k] = (counts[k] || 0) + 1; });
@@ -472,7 +517,8 @@ function MapView() {
   return html`
     <div class="page-head"><div><h1>Map</h1><p class="sub">${pts.length.toLocaleString()} sites on the map · pins sit at each ZIP code's centre, so they are approximate</p></div>
       <div class="seg">${Object.entries(REGIONS).map(([k, r]) => html`<label class=${f.region === k ? "on" : ""}><input type="radio" name="region" checked=${f.region === k} onChange=${() => upd({ region: k })} />${r.name}</label>`)}</div></div>
-    <div class="filters">
+    <div class="filters mapfilters">
+      <form class="zipf" onSubmit=${findZip}><label class="fl"><span>Nearest to ZIP</span><input id="m-zip" inputmode="numeric" maxlength="5" placeholder="e.g. 10021" value=${zq} onInput=${(e) => setZq(e.target.value.replace(/\D/g, ""))} /></label><button class="btn" type="submit">Find</button>${zhit && html`<button class="link" type="button" onClick=${() => { setZhit(null); setZq(""); setTf({ k: 1, x: 0, y: 0 }); }}>Clear</button>`}</form>
       <${MultiSel} id="m-owner" label="Owner" all="Anyone" value=${f.owner} onChange=${(x) => upd({ owner: x })} opts=${[["@me", "Me"], ["@none", "Unowned"]].concat(users.map((u) => [u.id, u.name]))} />
       <${MultiSel} id="m-tier" label="Tier" value=${f.tier} onChange=${(x) => upd({ tier: x })} opts=${[["A", "A · independent vascular"], ["B", "B · independent ASC"], ["C", "C · chain / hospital"]]} />
       <${MultiSel} id="m-type" label="Type" value=${f.category} onChange=${(x) => upd({ category: x })} opts=${[...new Set(S.R().accounts.map((x) => x.category))].sort()} />
@@ -493,6 +539,7 @@ function MapView() {
               ${pts.map((p) => html`<circle cx=${p.x} cy=${p.y} r=${(pick && pick.st.id === p.st.id ? 1.8 : 1) * r0 / Math.sqrt(tf.k)} fill=${colorOf(p.a)}
                   class=${"pin" + (pick && pick.st.id === p.st.id ? " on" : "")} style=${"stroke-width:" + 1.2 / tf.k}
                   onClick=${(e) => { e.stopPropagation(); if (!drag.current || !drag.current.moved) setPick(p); }}><title>${p.a.name} · ${p.st.city || ""}</title></circle>`)}
+              ${zpt && html`<g class="zipmark" transform=${"translate(" + zpt[0] + "," + zpt[1] + ") scale(" + 1 / tf.k + ")"}><circle r="9" /><circle r="3" class="c" /><text y="-14">${zhit.zip}</text></g>`}
             </g>
           </svg>
           <div class="zoom"><button type="button" aria-label="Zoom in" onClick=${() => zoomAt(1.6)}>+</button><button type="button" aria-label="Zoom out" onClick=${() => zoomAt(0.625)}>−</button><button type="button" aria-label="Reset zoom" onClick=${() => setTf({ k: 1, x: 0, y: 0 })}>⟲</button></div>`}
@@ -506,13 +553,20 @@ function MapView() {
           <p class="row"><a class="btn primary" href=${"#account/" + pa.id}>Open account</a>${addr && html`<a class="btn" href=${gmaps(addr)} target="_blank" rel="noopener">Google Maps</a><a class="btn" href=${gdir(addr)} target="_blank" rel="noopener">Directions</a>`}</p>
         </div>`}
       </section>
-      <section class="panel inview"><h2>In view (${listed.length})</h2>
+      ${zhit ? html`<section class="panel inview"><h2>Nearest to ${zhit.zip}</h2>
+        <p class="sub small">${zhit.city}, ${zhit.state} · straight-line miles from the ZIP's centre, all states, using the filters above.${zmsg ? " " + zmsg : ""}</p>
+        ${!nearZip.length ? html`<p class="sub">No sites match the filters.</p>` : html`<ol class="dl">${nearZip.map((x) => html`<li><span class="mi">${x.d < 0.5 ? "<0.5" : x.d.toFixed(x.d < 10 ? 1 : 0)} mi</span>
+          <div><button class="linkish" onClick=${() => pickNear(x)}>${x.a.name}</button> <span class=${tierClass(x.a.tier)}>${x.a.tier}</span>
+          <div class="meta">${x.st.city || shortArea(x.a.area)}, ${x.st.state} · ${SA.stageName(x.a.stage, x.a.new_build)}${x.a.owner_id ? " · " + userName(x.a.owner_id) : ""}</div></div></li>`)}</ol>`}
+        <p><button class="link" onClick=${() => { setZhit(null); setZq(""); setTf({ k: 1, x: 0, y: 0 }); }}>Back to the sites in view</button></p>
+      </section>` : html`<section class="panel inview"><h2>In view (${listed.length})</h2>
+        ${zmsg && html`<p class="err small">${zmsg}</p>`}
         <p class="sub small">Zoom in on a town to plan a visit day. Ranked by Medicare office volume, then research tier.</p>
         <ol class="dl">${listed.slice(0, 40).map((p) => html`<li><span class="sub">${p.a.medicare_total ? p.a.medicare_total.toLocaleString() : "—"}</span>
           <div><button class="linkish" onClick=${() => setPick(p)}>${p.a.name}</button> <span class=${tierClass(p.a.tier)}>${p.a.tier}</span>
           <div class="meta">${p.st.city || shortArea(p.a.area)} · ${SA.stageName(p.a.stage, p.a.new_build)}${p.a.owner_id ? " · " + userName(p.a.owner_id) : ""}</div></div></li>`)}</ol>
         ${listed.length > 40 && html`<p class="sub small">${listed.length - 40} more: zoom in to narrow it down.</p>`}
-      </section>
+      </section>`}
     </div>`;
 }
 
@@ -593,6 +647,7 @@ function Dashboard() {
       ${byStage.map(({ st, list }) => html`<a href="#pipeline" class=${"sb" + (list.length ? "" : " zero")} title=${st.name + ": " + list.length}><b>${list.length.toLocaleString()}</b><span>${st.n}. ${SA.stageName(st.key)}</span>${list.some((a) => a.stalled) ? html`<i class="late">${list.filter((a) => a.stalled).length} stalled</i>` : ""}</a>`)}
       <a href="#pipeline" class=${"sb closedsb" + (closed.length ? "" : " zero")}><b>${closed.length}</b><span>Lost / Not now</span></a>
     </section>
+    <${Messages} key=${S.viewKey()} />
     <div class="dgrid simple">
       <section class="panel">
         <div class="pipe-head"><h2>To do</h2>${soonCount > 0 && html`<span class="sub small">${soonCount} more next step${soonCount === 1 ? "" : "s"} due this week</span>`}</div>
@@ -768,7 +823,7 @@ function AccountPage({ id }) {
         <${Sites} a=${a} editable=${editable} />
         <${AreaNotes} a=${a} />
         <section class="panel"><h2>Documents</h2><p class="sub">Upload an invoice or document and have Claude read it: step 3b.</p></section>
-        ${a.issues.length > 0 && html`<section class="panel"><h2>Open flags (${a.issues.length})</h2><ul class="issues">${a.issues.map((i) => html`<li><span class="flag">${SA.ISSUE_KINDS[i.kind].name}</span> ${i.detail}</li>`)}</ul><p class="sub">Resolving these comes with the data-quality queue (step 7).</p></section>`}
+        ${a.issues.length > 0 && html`<section class="panel"><h2>Open flags (${a.issues.length})</h2><ul class="issues">${a.issues.map((i) => html`<li><span class="flag">${SA.ISSUE_KINDS[i.kind].name}</span> ${i.detail}</li>`)}</ul>${S.can("resolve_quality") && html`<p class="sub small"><a href="#admin/quality">Resolve in Admin → Data quality</a></p>`}</section>`}
       </div>
     </div>`;
 }
@@ -1250,15 +1305,269 @@ function DataPage() {
         <p>One table per entity, ready for Excel or a Base44 import.</p>
         ${S.can("export") ? html`
           <div class="exp">${Object.entries(S.exportTables()).map(([name, rows]) => html`<div><b>${name}</b> <span class="sub">${rows.length}</span>
-            <button class="link" onClick=${() => download(name + ".csv", "﻿" + S.toCSV(rows), "text/csv")}>CSV</button>
-            <button class="link" onClick=${() => download(name + ".json", JSON.stringify(rows, null, 1), "application/json")}>JSON</button></div>`)}</div>
-          <p><button class="btn" onClick=${() => download("sa_crm_rep_data_" + S.today() + ".json", JSON.stringify(D), "application/json")}>Export all rep data</button>
+            <button class="link" onClick=${() => saveFile(name + ".csv", "﻿" + S.toCSV(rows), "text/csv")}>CSV</button>
+            <button class="link" onClick=${() => saveFile(name + ".json", JSON.stringify(rows, null, 1), "application/json")}>JSON</button></div>`)}</div>
+          <p><button class="btn" onClick=${() => saveFile("sa_crm_rep_data_" + S.today() + ".json", JSON.stringify(D), "application/json")}>Export all rep data</button>
             ${S.can("manage_users") && html`<label class="btn">Restore from file<input type="file" accept=".json" hidden onChange=${async (e) => { const t = await e.target.files[0].text(); try { const k = await S.restore(JSON.parse(t)); setMsg("Restored " + k + " records."); } catch (err) { setMsg("That file isn't a rep-data export."); } }} /></label>`}</p>
-          <p class="sub">Downloads are blocked inside the claude.ai viewer for now (step 7 adds a save button there). From the repo they work.</p>`
+          <p class="sub">Inside claude.ai you'll be asked to confirm each file before it saves.</p>`
           : html`<p class="sub">Your role can't export.</p>`}
         ${S.mode() === "local" && html`<p><button class="btn danger" onClick=${() => { if (msg === "Press again to wipe") { S.resetLocal(); setMsg("Wiped."); } else setMsg("Press again to wipe"); }}>Wipe this browser's data</button></p>`}
       </section>
     </div>`;
+}
+
+/* ---------------------------------------------------------------- team messages (dashboard) */
+function Messages() {
+  useStore();
+  const me = S.me();
+  const people = S.users().filter((u) => u.active && u.id !== me.id);
+  const inbox = S.inbox(me.id), unread = inbox.filter((m) => !m.read_at);
+  const [writing, setWriting] = useState(false);
+  const [to, setTo] = useState("");
+  const [text, setText] = useState("");
+  const [acc, setAcc] = useState(null);
+  const [accQ, setAccQ] = useState("");
+  const [msg, setMsg] = useState("");
+  const [showRead, setShowRead] = useState(false);
+  const [showSent, setShowSent] = useState(false);
+  const send = async (e) => {
+    e.preventDefault();
+    if (!to) return setMsg("Pick who it's for.");
+    if (!text.trim()) return setMsg("Write a message first.");
+    setMsg("Sending…");
+    const r = await S.sendMessage(to, text, acc && acc.id);
+    if (r && r.ok === false) return setMsg(r.msg);
+    setMsg("Sent to " + userName(to) + ". It's on their dashboard."); setText(""); setAcc(null); setAccQ(""); setTo("");
+  };
+  const shown = showRead ? inbox.slice(0, 30) : unread;
+  const Row = ({ m, sent }) => { const a = m.account_id && S.accountView(m.account_id); return html`<li class=${m.read_at || sent ? "" : "unread"}>
+    <div class="mh"><b>${sent ? "To " + (userName(m.to) || m.to) : userName(m.from) || m.from}</b> <span class="sub small">${fmtDate(m.at.slice(0, 10))} ${fmtTime(m.at)}</span>
+      ${sent ? html`<span class="sub small">${m.read_at ? "Read" : "Not read yet"}</span>` : !m.read_at ? html`<button class="link" onClick=${() => S.markRead(m.id)}>Mark read</button>` : html`<button class="link" onClick=${() => S.markRead(m.id, false)}>Mark unread</button>`}</div>
+    <p class="mt">${m.text}</p>${a && html`<p class="small">About: <a href=${"#account/" + a.id} onClick=${() => !sent && !m.read_at && S.markRead(m.id)}>${a.name}</a></p>`}</li>`; };
+  return html`<section class=${"panel msgs" + (unread.length ? " has" : "")}>
+    <div class="pipe-head"><h2>Messages${unread.length ? html` <span class="badge">${unread.length} new</span>` : ""}</h2>
+      <div class="row">${!writing && html`<button class="btn primary" type="button" onClick=${() => { setWriting(true); setMsg(""); }}>New message</button>`}</div></div>
+    ${writing && html`<form class="msgform" onSubmit=${send}>
+      <label class="fl"><span>To</span><select id="msg-to" onChange=${(e) => setTo(e.target.value)}><option value="" selected=${!to}>Pick a person</option>${people.map((u) => html`<option value=${u.id} selected=${to === u.id}>${u.name} · ${u.role}</option>`)}</select></label>
+      <label class="fl grow"><span>Message</span><textarea id="msg-text" rows="2" maxlength="2000" value=${text} onInput=${(e) => setText(e.target.value)}></textarea></label>
+      <div class="fl grow"><span>About an account (optional)</span>${acc ? html`<p><a href=${"#account/" + acc.id}>${acc.name}</a> <button class="link" type="button" onClick=${() => setAcc(null)}>Remove</button></p>`
+        : html`<${SearchBox} id="msg-acc" compact value=${accQ} onInput=${setAccQ} onPick=${(r) => { setAcc({ id: r.id, name: r.name }); setAccQ(""); }} placeholder="Search an account…" />`}</div>
+      <div class="row"><button class="btn primary" type="submit">Send</button><button class="link" type="button" onClick=${() => { setWriting(false); setMsg(""); }}>Close</button>${msg && html`<span class="small">${msg}</span>`}</div>
+      <p class="sub small">Messages stay inside the CRM: nothing is emailed. They show on the other person's dashboard.</p>
+    </form>`}
+    ${!writing && msg && html`<p class="small">${msg}</p>`}
+    ${!shown.length ? html`<p class="sub small">${inbox.length ? "No new messages." : "No messages yet."}</p>` : html`<ul class="mlist">${shown.map((m) => html`<${Row} m=${m} />`)}</ul>`}
+    <p class="small">${inbox.length > unread.length && html`<button class="link" onClick=${() => setShowRead(!showRead)}>${showRead ? "Hide read messages" : "Show read messages (" + (inbox.length - unread.length) + ")"}</button>`}
+      ${S.outbox(me.id).length > 0 && html` <button class="link" onClick=${() => setShowSent(!showSent)}>${showSent ? "Hide sent" : "Sent (" + S.outbox(me.id).length + ")"}</button>`}</p>
+    ${showSent && html`<ul class="mlist">${S.outbox(me.id).slice(0, 20).map((m) => html`<${Row} m=${m} sent=${true} />`)}</ul>`}
+  </section>`;
+}
+
+/* ---------------------------------------------------------------- Admin (step 7) */
+const ADMIN_TABS = [["users", "People"], ["roles", "Roles & permissions"], ["settings", "Settings"], ["activity", "Activity"], ["quality", "Data quality"], ["appearance", "Appearance"]];
+function AdminPage({ tab }) {
+  useStore();
+  tab = ADMIN_TABS.some(([k]) => k === tab) ? tab : "users";
+  const body = { users: AdminUsers, roles: AdminRoles, settings: AdminSettings, activity: AdminActivity, quality: AdminQuality }[tab];
+  return html`
+    <div class="page-head"><div><h1>Admin</h1><p class="sub">People, permissions, settings, team activity and data checks. Every change here is logged.</p></div></div>
+    <nav class="tabs" aria-label="Admin sections">${ADMIN_TABS.map(([k, n]) => html`<a href=${"#admin/" + k} class=${tab === k ? "on" : ""}>${n}</a>`)}</nav>
+    ${tab === "appearance" ? html`<${Appearance} /><section class="panel appear"><h2>Session</h2><p class="small">Back to the Surgical Advantage logo screen. Click the logo to come back in.</p><button class="btn" type="button" onClick=${logOut}>Log out</button></section>`
+      : html`<${body} />`}`;
+}
+const activeAdmins = (list) => list.filter((u) => u.active && S.can("manage_users", Object.assign({}, u, { rep_view: false })));
+
+function AdminUsers() {
+  useStore();
+  const all = S.users(), roleNames = Object.keys(S.roles());
+  const [open, setOpen] = useState("");
+  const [nu, setNu] = useState({ name: "", role: "Rep" });
+  const [err, setErr] = useState("");
+  const save = (u, patch) => {
+    const next = Object.assign({}, u, patch);
+    const after = all.map((x) => (x.id === u.id ? next : x));
+    if (!activeAdmins(after).length) return setErr("At least one active person must keep “Manage users, roles and settings”, or nobody could open Admin.");
+    setErr(""); S.saveUser(next);
+  };
+  const add = () => {
+    const name = nu.name.trim();
+    if (!name) return setErr("Type a name first.");
+    if (all.some((u) => u.name.toLowerCase() === name.toLowerCase())) return setErr(name + " is already on the team.");
+    const used = new Set(all.map((u) => u.id).concat(["U-003"]));      // U-003 is retired, never reused
+    let n = 1; while (used.has("U-" + String(n).padStart(3, "0"))) n++;
+    S.saveUser({ id: "U-" + String(n).padStart(3, "0"), name, initials: name[0].toUpperCase(), role: nu.role, active: true, order: all.length + 1, overrides: {} });
+    setNu({ name: "", role: "Rep" }); setErr("");
+  };
+  return html`<section class="panel">
+    <h2>People</h2>
+    <p class="sub small">The role sets what someone can do. “Exceptions” change single permissions for one person on top of their role. Nobody is deleted: switch someone off and their history stays.</p>
+    ${err && html`<p class="err" role="alert">${err}</p>`}
+    <div class="scroll"><table class="kvt users">
+      <thead><tr><th>Name</th><th>Role</th><th>Exceptions</th><th>Active</th><th>ID</th></tr></thead>
+      <tbody>${all.map((u) => { const ov = Object.keys(u.overrides || {}); return html`
+        <tr class=${u.active ? "" : "off"}>
+          <td><input class="nm" aria-label=${"Name of " + u.name} value=${u.name} onChange=${(e) => e.target.value.trim() && save(u, { name: e.target.value.trim(), initials: e.target.value.trim()[0].toUpperCase() })} /></td>
+          <td><select aria-label=${"Role of " + u.name} onChange=${(e) => save(u, { role: e.target.value })}>${roleNames.map((r) => html`<option value=${r} selected=${u.role === r}>${r}</option>`)}</select></td>
+          <td><button class="link" onClick=${() => setOpen(open === u.id ? "" : u.id)}>${ov.length ? ov.length + " exception" + (ov.length === 1 ? "" : "s") : "None"} ${open === u.id ? "▴" : "▾"}</button></td>
+          <td><label class="sw"><input type="checkbox" checked=${u.active} onChange=${(e) => save(u, { active: e.target.checked })} /> ${u.active ? "Active" : "Off"}</label></td>
+          <td class="sub small">${u.id}</td></tr>
+        ${open === u.id && html`<tr class="exrow"><td colspan="5"><${Exceptions} u=${u} save=${save} /></td></tr>`}`; })}</tbody>
+    </table></div>
+    <div class="row addu">
+      <label class="fl"><span>Add a person</span><input id="nu-name" placeholder="First name" value=${nu.name} onInput=${(e) => setNu({ ...nu, name: e.target.value })} onKeyDown=${(e) => e.key === "Enter" && add()} /></label>
+      <label class="fl"><span>Role</span><select id="nu-role" onChange=${(e) => setNu({ ...nu, role: e.target.value })}>${roleNames.map((r) => html`<option value=${r} selected=${nu.role === r}>${r}</option>`)}</select></label>
+      <button class="btn primary" type="button" onClick=${add}>Add</button>
+    </div>
+    <p class="sub small">There's no sign-in yet: people pick themselves under “Viewing as”. Owner lists show everyone who is active.</p>
+  </section>`;
+}
+function Exceptions({ u, save }) {
+  const rp = S.roles()[u.role] || {};
+  const ov = u.overrides || {};
+  const set = (k, v) => { const o = Object.assign({}, ov); if (v === "") delete o[k]; else o[k] = v === "1"; save(u, { overrides: o }); };
+  return html`<div class="exc"><p class="small">${u.name} is <b>${u.role}</b>. Change single permissions for ${u.name} only:</p>
+    <ul>${SA.PERMISSIONS.map((p) => html`<li><span>${p.name}</span>
+      <select aria-label=${p.name + " for " + u.name} class=${p.key in ov ? "set" : ""} onChange=${(e) => set(p.key, e.target.value)}>
+        <option value="" selected=${!(p.key in ov)}>As role (${rp[p.key] ? "yes" : "no"})</option>
+        <option value="1" selected=${ov[p.key] === true}>Allow</option>
+        <option value="0" selected=${ov[p.key] === false}>Block</option>
+      </select></li>`)}</ul></div>`;
+}
+
+function AdminRoles() {
+  useStore();
+  const roles = S.roles(), names = Object.keys(roles);
+  const [nr, setNr] = useState("");
+  const [err, setErr] = useState("");
+  const toggle = (r, k, on) => {
+    const perms = Object.assign({}, roles[r], { [k]: on });
+    if (k === "manage_users" && !on) {
+      const after = S.users().map((u) => (u.role === r ? Object.assign({}, u) : u));
+      const still = after.filter((u) => u.active && (u.overrides && "manage_users" in u.overrides ? u.overrides.manage_users : (u.role === r ? false : !!(roles[u.role] || {}).manage_users)));
+      if (!still.length) return setErr("Someone active must keep “Manage users, roles and settings”, or nobody could open Admin.");
+    }
+    setErr(""); S.saveRole(r, perms);
+  };
+  const add = () => {
+    const n = nr.trim();
+    if (!n) return setErr("Type a role name first.");
+    if (names.some((x) => x.toLowerCase() === n.toLowerCase())) return setErr("That role already exists.");
+    S.saveRole(n, Object.assign({}, roles.Rep || {})); setNr(""); setErr("");
+  };
+  return html`<section class="panel">
+    <h2>Roles & permissions</h2>
+    <p class="sub small">Tick what each role may do. A person's own exceptions (People tab) override their role. The “Rep view” under Viewing as shows the app with the Rep role's permissions.</p>
+    ${err && html`<p class="err" role="alert">${err}</p>`}
+    <div class="scroll"><table class="kvt perms">
+      <thead><tr><th>Permission</th>${names.map((r) => html`<th>${r}<div class="sub small">${S.users().filter((u) => u.active && u.role === r).length} people</div></th>`)}</tr></thead>
+      <tbody>${SA.PERMISSIONS.map((p) => html`<tr><td>${p.name}</td>${names.map((r) => html`<td class="c"><input type="checkbox" aria-label=${p.name + ", " + r} checked=${!!roles[r][p.key]} onChange=${(e) => toggle(r, p.key, e.target.checked)} /></td>`)}</tr>`)}</tbody>
+    </table></div>
+    <div class="row addu"><label class="fl"><span>New role (starts as a copy of Rep)</span><input id="nr-name" placeholder="e.g. Manager" value=${nr} onInput=${(e) => setNr(e.target.value)} onKeyDown=${(e) => e.key === "Enter" && add()} /></label>
+      <button class="btn" type="button" onClick=${add}>Add role</button></div>
+  </section>`;
+}
+
+function AdminSettings() {
+  useStore();
+  const st = S.settings().stall;
+  const setDays = (k, v) => { const n = Math.max(1, Math.min(365, parseInt(v, 10) || 0)); if (n && n !== st[k]) S.saveSettings({ stall: Object.assign({}, st, { [k]: n }) }); };
+  return html`<section class="panel">
+    <h2>Stalled after (days in a stage)</h2>
+    <p class="sub small">An account is flagged “Stalled” once it has sat in a stage longer than this. Shown on the dashboard, the pipeline board and the account page.</p>
+    <ul class="stallset">${SA.STAGES.map((s) => html`<li><span>${s.n}. ${SA.stageName(s.key)}</span><input type="number" min="1" max="365" aria-label=${"Days before " + s.name + " is stalled"} value=${st[s.key]} onChange=${(e) => setDays(s.key, e.target.value)} /> <span class="sub small">days${st[s.key] !== s.stall ? " (default " + s.stall + ")" : ""}</span></li>`)}</ul>
+  </section>`;
+}
+
+function AdminActivity() {
+  useStore();
+  const [days, setDays] = useState(30);
+  const [who, setWho] = useState("");
+  const today = S.today(), from = addDays(today, -(days - 1));
+  const users = S.users();
+  const acts = Object.values(S.D().activities).filter((x) => x.date >= from);
+  const moves = Object.values(S.D().stage_changes).filter((x) => (x.at || "").slice(0, 10) >= from);
+  const changes = S.auditEntries().filter((e) => (e.at || "").slice(0, 10) >= from);
+  const rows = users.map((u) => {
+    const a = acts.filter((x) => x.by === u.id);
+    return { u, by: Object.fromEntries(SA.ACTIVITY_TYPES.map((t) => [t.key, a.filter((x) => x.type === t.key).length])), total: a.length,
+      moves: moves.filter((x) => x.by === u.id).length, added: changes.filter((e) => e.by === u.id && e.entity === "Account" && e.field === "added by hand").length,
+      contacts: changes.filter((e) => e.by === u.id && e.entity === "Contact" && e.field === "added").length,
+      edits: changes.filter((e) => e.by === u.id).length,
+      last: S.auditEntries().filter((e) => e.by === u.id).reduce((m, e) => (e.at > m ? e.at : m), "") };
+  });
+  const log = changes.filter((e) => !who || e.by === who).sort((x, y) => y.at.localeCompare(x.at)).slice(0, 150);
+  const accName = (id) => { const a = id && S.accountView(id); return a ? html`<a href=${"#account/" + a.id}>${a.name}</a>` : ""; };
+  return html`<section class="panel">
+    <div class="pipe-head"><h2>Team activity</h2>
+      <div class="seg">${[[7, "7 days"], [30, "30 days"], [90, "90 days"]].map(([d, l]) => html`<label class=${days === d ? "on" : ""}><input type="radio" name="actdays" checked=${days === d} onChange=${() => setDays(d)} />${l}</label>`)}</div></div>
+    <div class="scroll"><table class="kvt"><thead><tr><th>Person</th>${SA.ACTIVITY_TYPES.map((t) => html`<th>${t.name.replace(" (logged)", "s").replace(/([^s])$/, "$1s")}</th>`)}<th>Stage moves</th><th>Contacts added</th><th>Accounts added</th><th>All changes</th><th>Last active</th></tr></thead>
+      <tbody>${rows.map((r) => html`<tr class=${r.u.active ? "" : "off"}><td><b>${r.u.name}</b> <span class="sub small">${r.u.role}</span></td>${SA.ACTIVITY_TYPES.map((t) => html`<td>${r.by[t.key]}</td>`)}
+        <td>${r.moves}</td><td>${r.contacts}</td><td>${r.added}</td><td>${r.edits}</td><td>${r.last ? fmtDate(r.last.slice(0, 10)) : "—"}</td></tr>`)}</tbody></table></div>
+  </section>
+  <section class="panel">
+    <div class="pipe-head"><h2>Change log</h2>
+      <label class="fl inl"><span>Person</span><select id="log-who" onChange=${(e) => setWho(e.target.value)}><option value="" selected=${!who}>Everyone</option>${users.map((u) => html`<option value=${u.id} selected=${who === u.id}>${u.name}</option>`)}</select></label></div>
+    <p class="sub small">Every edit, stage move, contact, import and admin change in the last ${days} days${log.length === 150 ? " (latest 150)" : ""}.</p>
+    ${!log.length ? html`<p class="sub">Nothing in this period.</p>` : html`<ul class="dl clog">${log.map((e) => html`<li><span class="sub small">${fmtDate(e.at.slice(0, 10))} ${fmtTime(e.at)}</span>
+      <div><b>${userName(e.by) || e.by}</b> · ${e.entity} ${e.field}${e.to != null && typeof e.to !== "object" && String(e.to).length < 90 ? html` → <i>${String(e.to)}</i>` : ""} ${accName(e.account_id)}</div></li>`)}</ul>`}
+  </section>`;
+}
+
+const QUALITY_KINDS = ["possible_duplicate", "chain_conflict", "chain_unmapped", "chain_unsure", "status_uncertain", "website_missing", "verify"];
+function AdminQuality() {
+  useStore();
+  const R = S.R(), IX = S.IX(), res = S.D().issue_resolutions;
+  const [kind, setKind] = useState("possible_duplicate");
+  const [show, setShow] = useState("open");
+  const [lim, setLim] = useState(40);
+  const canR = S.can("resolve_quality");
+  const counts = Object.fromEntries(QUALITY_KINDS.map((k) => [k, R.issues.filter((i) => i.kind === k && !res[i.id]).length]));
+  // duplicates come one row per site; show one row per group
+  let list = R.issues.filter((i) => i.kind === kind && (show === "all" || (show === "open" ? !res[i.id] : !!res[i.id])));
+  if (kind === "possible_duplicate") { const seen = new Set(); list = list.filter((i) => { const k = (i.group || [i.site_id]).slice().sort().join(","); if (seen.has(k)) return false; seen.add(k); return true; }); }
+  const siteLink = (sid) => { const s = IX.site[sid]; if (!s) return sid; return html`<a href=${"#account/" + s.account_id}>${s.facility}</a> <span class="sub small">${s.town || ""}${s.state ? ", " + s.state : ""}</span>`; };
+  const [ed, setEd] = useState(null);      // { id, status, note } while typing a note
+  const resolve = (i, status, note) => {
+    setEd(null);
+    const ids = kind === "possible_duplicate" ? R.issues.filter((x) => x.kind === kind && (x.group || []).join() === (i.group || []).join()).map((x) => x.id) : [i.id];
+    ids.forEach((id) => S.resolveIssue(id, status, note, (IX.site[i.site_id] || {}).account_id));
+  };
+  const fixes = R.issues.filter((i) => res[i.id] && res[i.id].status === "fixed");
+  return html`<section class="panel">
+    <h2>Data quality</h2>
+    <p class="sub small">Problems found in the research files. Resolving them here changes only the CRM: the research files are never edited. Items marked “Fixed” go on a list for the main chat to correct at the source.</p>
+    <div class="qtabs">${QUALITY_KINDS.map((k) => html`<button class=${"chip" + (kind === k ? " on" : "")} onClick=${() => { setKind(k); setLim(40); }}>${SA.ISSUE_KINDS[k].name} <b>${counts[k]}</b></button>`)}</div>
+    <div class="row qshow"><div class="seg">${[["open", "Open"], ["done", "Resolved"], ["all", "All"]].map(([k, l]) => html`<label class=${show === k ? "on" : ""}><input type="radio" name="qshow" checked=${show === k} onChange=${() => setShow(k)} />${l}</label>`)}</div>
+      ${fixes.length > 0 && html`<${SaveFile} label=${"Fix list for the main chat (" + fixes.length + ")"} name=${"crm_fix_list_" + S.today() + ".csv"} make=${() => "\ufeff" + S.toCSV(fixes.map((i) => ({ issue: i.id, kind: SA.ISSUE_KINDS[i.kind].name, site: i.site_id, facility: (IX.site[i.site_id] || {}).facility, state: (IX.site[i.site_id] || {}).state, area: (IX.site[i.site_id] || {}).area, problem: i.detail, what_was_done: res[i.id].note, by: userName(res[i.id].by), on: res[i.id].at.slice(0, 10) })))} type="text/csv" />`}</div>
+    ${!list.length ? html`<p class="sub">Nothing here.</p>` : html`<ul class="qlist">${list.slice(0, lim).map((i) => { const r = res[i.id]; return html`<li>
+      <div class="qmain">${kind === "possible_duplicate" ? html`<div class="small sub">${i.detail.replace(/ as .*$/, "")}</div><ul class="grp">${(i.group || [i.site_id]).map((sid) => html`<li>${siteLink(sid)}</li>`)}</ul>`
+        : html`${siteLink(i.site_id)}<div class="small">${i.detail}</div>`}
+        ${r && html`<div class="small ok-note">${r.status === "fixed" ? "Fixed" : "Not an issue"} · ${userName(r.by)} · ${fmtDate(r.at.slice(0, 10))}${r.note ? " · " + r.note : ""}</div>`}</div>
+      ${canR && html`<div class="qact">${r ? html`<button class="link" onClick=${() => resolve(i, "")}>Reopen</button>`
+        : ed && ed.id === i.id ? html`<form class="qnote" onSubmit=${(e) => { e.preventDefault(); resolve(i, ed.status, ed.note); }}>
+            <input autofocus aria-label="Note" placeholder=${ed.status === "fixed" ? "What was done? (optional)" : "Why not an issue? (optional)"} value=${ed.note} onInput=${(e) => setEd({ ...ed, note: e.target.value })} />
+            <button class="btn primary" type="submit">Save</button><button class="link" type="button" onClick=${() => setEd(null)}>Cancel</button></form>`
+        : html`<button class="btn" onClick=${() => setEd({ id: i.id, status: "fixed", note: "" })}>Fixed</button><button class="btn" onClick=${() => setEd({ id: i.id, status: "not_an_issue", note: "" })}>Not an issue</button>`}</div>`}
+    </li>`; })}</ul>
+    ${list.length > lim && html`<button class="link" onClick=${() => setLim(lim + 80)}>Show more (${list.length - lim} left)</button>`}`}
+    ${!canR && html`<p class="sub small">Your role can see these but not resolve them.</p>`}
+  </section>`;
+}
+
+/* A file the viewer can save: inside claude.ai through the downloads capability, elsewhere as a normal download. */
+let dlNs;
+const downloadsNs = () => (dlNs = dlNs || (window.claude && window.claude.use ? window.claude.use("downloads").catch(() => null) : Promise.resolve(null)));
+async function saveFile(name, text, type) {
+  const ns = await downloadsNs();
+  if (ns) {
+    try { await ns.save({ filename: name, data: new Blob([text], { type: type || "text/plain" }) }); return { ok: true }; }
+    catch (e) { return { ok: false, msg: e && e.code === "declined" ? "Not saved." : "Couldn't save: " + ((e && e.message) || "unavailable here") }; }
+  }
+  download(name, text, type); return { ok: true };
+}
+function SaveFile({ label, name, make, type, cls }) {
+  const [m, setM] = useState("");
+  return html`<span class="savefile"><button class=${cls || "btn"} type="button" onClick=${async () => { setM(""); const r = await saveFile(name, make(), type); if (!r.ok) setM(r.msg); }}>${label}</button>${m && html` <span class="sub small">${m}</span>`}</span>`;
 }
 
 /* ---------------------------------------------------------------- boot */

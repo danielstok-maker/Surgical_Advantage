@@ -18,7 +18,7 @@
 
   /* Collections of rep data. Each record is one document `<collection>/<id>` in the shared store. */
   const COLS = ["manual", "accounts", "opportunities", "stage_changes", "activities", "contacts", "contact_edits",
-                "documents", "issue_resolutions", "users", "roles", "meta", "audit"];
+                "documents", "issue_resolutions", "users", "roles", "meta", "audit", "messages"];
   function blank() {
     const D = Object.fromEntries(COLS.map((c) => [c, {}]));
     return D;
@@ -334,6 +334,14 @@
   /* ------------------------------------------------------------ users, roles, settings */
   function saveUser(u) { const all = users(); if (!Object.keys(D.users).length) all.forEach((x) => x.id !== u.id && put("users", x.id, x)); put("users", u.id, u); audit("User", u.id, "saved", null, u.name); }
   function saveRole(name, perms) { const all = roles(); if (!Object.keys(D.roles).length) Object.entries(all).forEach(([n, p]) => n !== name && put("roles", n, { name: n, perms: p })); put("roles", name, { name, perms }); audit("Role", name, "saved", null, null); }
+  /* Team messages: internal notes from one person to another, shown on the recipient's dashboard. Nothing is ever sent outside the CRM. */
+  function sendMessage(to, text, accId) {
+    const m = { id: uid("MSG"), from: me().id, to, text: text.trim(), account_id: accId || "", at: nowIso(), read_at: "" };
+    return put("messages", m.id, m);
+  }
+  function markRead(id, read = true) { const m = D.messages[id]; if (m) put("messages", id, Object.assign({}, m, { read_at: read ? nowIso() : "" })); }
+  const inbox = (uidv) => Object.values(D.messages).filter((m) => m.to === (uidv || me().id)).sort((x, y) => y.at.localeCompare(x.at));
+  const outbox = (uidv) => Object.values(D.messages).filter((m) => m.from === (uidv || me().id)).sort((x, y) => y.at.localeCompare(x.at));
   function saveSettings(patch) { put("meta", "settings", Object.assign({}, D.meta.settings || {}, patch)); audit("Settings", "settings", Object.keys(patch).join(", "), null, null); }
 
   /* ------------------------------------------------------------ export (one table per entity) */
@@ -428,7 +436,7 @@
     boot, R: () => R, D: () => D, IX: () => IX, me, users, roles, settings, can, canEditAccount, accountView, openOpp, pitchable,
     setAccount, addAccount, moveStage, toggleCheck, logActivity, updateActivity, deleteActivity, addContact, editContact, contactsFor,
     resolveIssue, timeline, pendingImport, acceptImport, saveUser, saveRole, saveSettings, exportTables, toCSV, restore, audit,
-    auditEntries, today, daysBetween, uid,
+    auditEntries, today, daysBetween, uid, sendMessage, markRead, inbox, outbox,
     mode: () => mode, sharedStatus: () => sharedStatus, sharedError: () => sharedError, clearError() { sharedError = ""; emit(); },
     storageOk: () => storageOk,
     setUser(v) { meId = v.split(":")[0]; repView = v.endsWith(":rep"); try { localStorage.setItem(ME_KEY, v); } catch (e) {} applyTheme(); emit(); },
