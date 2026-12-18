@@ -472,6 +472,9 @@ def medicare_for(f, addr1, zip5):
 
 # ---------------------------------------------------------------- main
 
+geo_skipped = []   # (facility, state, zip, zip's state): left off the map
+
+
 def main():
     rows = read_json_areas() + read_brooklyn()
     idm = load_idmap()
@@ -500,7 +503,9 @@ def main():
         if zipcodes and zip5:
             try:
                 z = zipcodes.matching(zip5)
-                if z: lat, lng = float(z[0]["lat"]), float(z[0]["long"])
+                # a ZIP from another state is a research typo: leave the site off the map rather than pin it in the wrong state
+                if z and z[0].get("state") == st: lat, lng = float(z[0]["lat"]), float(z[0]["long"])
+                elif z: geo_skipped.append((f.get("facility", ""), st, zip5, z[0].get("state")))
             except Exception:
                 pass
         flags = find_flags(f)
@@ -578,7 +583,7 @@ def main():
             if zipcodes:
                 try:
                     z = zipcodes.matching(e["zip"])
-                    if z: lat, lng = float(z[0]["lat"]), float(z[0]["long"])
+                    if z and z[0].get("state") == e["state"]: lat, lng = float(z[0]["lat"]), float(z[0]["long"])
                 except Exception: pass
             area, slug = (x["area"], x["area_slug"]) if e["state"] == x["state"] and lat is None else nearest_area(e["state"], lat, lng) if lat is not None else ("", "")
             extra_sites.append({
@@ -729,6 +734,8 @@ def main():
           "issues %(issues)d · areas %(areas)d" % c)
     if removed:
         print("%d IDs no longer in the research files (kept, shown as 'not in research')" % len(removed))
+    for g in geo_skipped:
+        print("not on the map: %s (%s) has ZIP %s, which is in %s" % g)
 
 if __name__ == "__main__":
     sys.exit(main())

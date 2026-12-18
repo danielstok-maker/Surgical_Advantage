@@ -43,7 +43,7 @@ function App() {
   else if (view === "data") body = html`<${DataPage} />`;
   else if (view === "pipeline") body = html`<${Pipeline} />`;
   else if (view === "dashboard") body = html`<${Dashboard} />`;
-  else if (view === "map") body = html`<${MapView} />`;
+  else if (view === "map") body = html`<${MapView} key=${S.me().id} />`;
   else if (view === "chains") body = html`<${ChainsPage} id=${arg} />`;
   else if (view === "admin" && !S.can("manage_users")) body = html`<section class="later"><h1>Admin</h1><p>Admin pages are for admins. You're in ${S.me().rep_view ? "the Rep view" : "a login without admin rights"}.</p><p><a href="#dashboard">Back to the dashboard</a></p></section>`;
   else if (view === "admin") body = html`<${AdminPage} tab=${arg} />`;
@@ -387,7 +387,9 @@ function Flags({ a }) {
 /* ================================================================ map (self-drawn: claude.ai blocks map tiles) */
 const MAP_KEY = "sa_crm_map";
 const MAP_BLANK = { region: "ny", owner: [], tier: [], category: [], stage: [], chainSites: false, colorBy: "stage" };
-const REGIONS = { ny: { name: "New York", states: ["NY"] }, fl: { name: "Florida", states: ["FL"] }, all: { name: "All five states", states: ["NY", "NJ", "PA", "CT", "FL"] } };
+const REGIONS = { ny: { name: "New York", states: ["NY"], rot: 75.5 }, nj: { name: "New Jersey", states: ["NJ"], rot: 74.6 }, pa: { name: "Pennsylvania", states: ["PA"], rot: 77.6 },
+  ct: { name: "Connecticut", states: ["CT"], rot: 72.7 }, fl: { name: "Florida", states: ["FL"], rot: 83 }, all: { name: "All five states", states: ["NY", "NJ", "PA", "CT", "FL"], rot: 77 } };
+const regionOf = (st) => ({ NY: "ny", NJ: "nj", PA: "pa", CT: "ct", FL: "fl" }[st] || "all");
 const STAGE_GROUP = (a) => !a.stage || a.stage === "targeted" ? "targeted" : a.stage === "lost" || a.stage === "not_now" ? "closed" : CLIENT_STAGES.has(a.stage) ? "member" : "working";
 const COLORS = {
   stage: [["targeted", "Targeted", "#8fb9df"], ["working", "Being worked", "#3570A8"], ["member", "Member", "#2a7148"], ["closed", "Lost / Not now", "#9aa5b1"]],
@@ -409,8 +411,9 @@ async function loadStates() {
 }
 function MapView() {
   const v = useStore();
-  const [f, setF] = useState(() => { let x; try { x = JSON.parse(localStorage.getItem(MAP_KEY) || "{}"); } catch (e) { x = {}; } return migrate(Object.assign({}, MAP_BLANK, x, REGIONS[x.region] ? {} : { region: "ny" }), ["owner", "tier", "category", "stage"]); });
-  const upd = (patch) => { const n = Object.assign({}, f, patch); setF(n); try { localStorage.setItem(MAP_KEY, JSON.stringify(n)); } catch (e) {} };
+  const mapKey = MAP_KEY + ":" + S.me().id;           // each person keeps their own last view and filters
+  const [f, setF] = useState(() => { let x; try { x = JSON.parse(localStorage.getItem(mapKey) || localStorage.getItem(MAP_KEY) || "{}"); } catch (e) { x = {}; } return migrate(Object.assign({}, MAP_BLANK, x, REGIONS[x.region] ? {} : { region: "ny" }), ["owner", "tier", "category", "stage"]); });
+  const upd = (patch) => { const n = Object.assign({}, f, patch); setF(n); try { localStorage.setItem(mapKey, JSON.stringify(n)); } catch (e) {} };
   const [geo, setGeo] = useState(STATES_CACHE);
   const [size, setSize] = useState({ w: 800, h: 560 });
   const [tf, setTf] = useState({ k: 1, x: 0, y: 0 });
@@ -440,7 +443,7 @@ function MapView() {
     if (!r) { setZhit(null); return setZmsg("ZIP " + z + " isn't in the list (it covers NY, NJ, PA, CT, FL and their neighbours)."); }
     setZmsg(""); setPick(null);
     const hit = { zip: z, lat: r[0], lng: r[1], city: r[2], state: r[3] };
-    const reg = hit.state === "NY" ? "ny" : hit.state === "FL" ? "fl" : "all";
+    const reg = regionOf(hit.state);
     if (reg !== f.region) upd({ region: reg });
     setZhit(hit);
   };
@@ -449,7 +452,7 @@ function MapView() {
   const proj = useMemo(() => {
     if (!geo || !d3) return null;
     const feats = { type: "FeatureCollection", features: geo.features.filter((x) => region.states.includes(x.id)) };
-    return d3.geoConicEqualArea().parallels([29.5, 45.5]).rotate([f.region === "fl" ? 83 : f.region === "ny" ? 75.5 : 77, 0]).fitExtent([[16, 16], [size.w - 16, size.h - 16]], feats);
+    return d3.geoConicEqualArea().parallels([29.5, 45.5]).rotate([region.rot, 0]).fitExtent([[16, 16], [size.w - 16, size.h - 16]], feats);
   }, [geo, f.region, size.w, size.h]);
   const path = proj && d3.geoPath(proj);
   const accts = useMemo(() => S.R().accounts.map((a) => S.accountView(a.id)), [v]);
@@ -483,7 +486,7 @@ function MapView() {
   }, [zhit, accts, JSON.stringify(f), meId]);
   const zpt = zhit && proj && proj([zhit.lng, zhit.lat]);
   useEffect(() => {                                     // centre and zoom on the ZIP once its region is drawn
-    if (!zhit || !proj || f.region !== (zhit.state === "NY" ? "ny" : zhit.state === "FL" ? "fl" : "all")) return;
+    if (!zhit || !proj || f.region !== regionOf(zhit.state)) return;
     const q = proj([zhit.lng, zhit.lat]); if (!q) return;
     const k = 5; setTf({ k, x: size.w / 2 - q[0] * k, y: size.h / 2 - q[1] * k });
   }, [zhit, proj]);
