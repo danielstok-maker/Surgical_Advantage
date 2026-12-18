@@ -107,9 +107,14 @@
   }
 
   /* ------------------------------------------------------------ permissions */
-  let meId = null;
-  try { meId = localStorage.getItem(ME_KEY); } catch (e) {}
-  function me() { const u = users(); return u.find((x) => x.id === meId && x.active) || u[0]; }
+  // "Viewing as": a person, optionally in their Rep view (same person and same accounts, Rep permissions,
+  // no admin pages). Stored as "U-002" or "U-002:rep".
+  let meId = null, repView = false;
+  try { const v = localStorage.getItem(ME_KEY) || ""; meId = v.split(":")[0] || null; repView = v.endsWith(":rep"); } catch (e) {}
+  function me() {
+    const u = users(); const base = u.find((x) => x.id === meId && x.active) || u[0];
+    return repView && base.role !== "Rep" ? Object.assign({}, base, { role: "Rep", overrides: {}, rep_view: true, real_role: base.role }) : base;
+  }
   function can(perm, user) {
     user = user || me();
     if (!user || !user.active) return false;
@@ -370,7 +375,8 @@
     auditEntries, today, daysBetween, uid,
     mode: () => mode, sharedStatus: () => sharedStatus, sharedError: () => sharedError, clearError() { sharedError = ""; emit(); },
     storageOk: () => storageOk,
-    setUser(id) { meId = id; try { localStorage.setItem(ME_KEY, id); } catch (e) {} applyTheme(); emit(); },
+    setUser(v) { meId = v.split(":")[0]; repView = v.endsWith(":rep"); try { localStorage.setItem(ME_KEY, v); } catch (e) {} applyTheme(); emit(); },
+    viewKey: () => me().id + (repView ? ":rep" : ""),
     theme: (id) => themeFor(id || me().id),
     setTheme(id, t) {
       memTheme[id] = t;

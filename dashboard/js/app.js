@@ -33,7 +33,8 @@ function App() {
   if (welcome) return html`<${Welcome} done=${() => { setWelcome(false); if (!location.hash || location.hash === "#") location.hash = "dashboard"; }} />`;
   const [view, arg] = route.split("/");
   const pend = S.pendingImport();
-  const nav = [["dashboard", "Dashboard"], ["accounts", "Accounts"], ["pipeline", "Pipeline"], ["chains", "Chains"], ["map", "Map"], ["admin", "Admin"], ["data", "Data & import"]];
+  const nav0 = [["dashboard", "Dashboard"], ["accounts", "Accounts"], ["pipeline", "Pipeline"], ["chains", "Chains"], ["map", "Map"], ["admin", "Admin"], ["data", "Data & import"]];
+  const nav = nav0.filter(([k]) => k !== "admin" || S.can("manage_users"));
   let body;
   if (view === "account") body = html`<${AccountPage} id=${arg} key=${arg} />`;
   else if (view === "accounts") body = html`<${Accounts} />`;
@@ -41,6 +42,7 @@ function App() {
   else if (view === "pipeline") body = html`<${Pipeline} />`;
   else if (view === "dashboard") body = html`<${Dashboard} />`;
   else if (view === "map") body = html`<${MapView} />`;
+  else if (view === "admin" && !S.can("manage_users")) body = html`<section class="later"><h1>Admin</h1><p>Admin pages are for admins. You're in ${S.me().rep_view ? S.me().name + "'s Rep view" : "a Rep login"}.</p><p><a href="#dashboard">Back to the dashboard</a></p></section>`;
   else body = html`<${Later} view=${view} />`;
   const mode = S.mode(), st = S.sharedStatus();
   return html`
@@ -53,7 +55,7 @@ function App() {
           ${mode === "shared" ? (st === "live" ? "Shared · live" : st === "error" ? "Shared · offline" : "Shared · connecting") : "This browser only"}</span>
         <label class="who"><span class="wl">Viewing as</span>
           <select id="who" onChange=${(e) => S.setUser(e.target.value)}>
-            ${S.users().filter((u) => u.active).map((u) => html`<option value=${u.id} selected=${u.id === S.me().id}>${u.name} · ${u.role}</option>`)}
+            ${S.users().filter((u) => u.active).flatMap((u) => [html`<option value=${u.id} selected=${S.viewKey() === u.id}>${u.name} · ${u.role}</option>`].concat(u.role !== "Rep" ? [html`<option value=${u.id + ":rep"} selected=${S.viewKey() === u.id + ":rep"}>${u.name} · Rep view</option>`] : []))}
           </select>
         </label>
         <button class="btn logout" type="button" onClick=${logOut}>Log out</button>
@@ -120,7 +122,7 @@ function Welcome({ done }) {
     <canvas aria-hidden="true"></canvas>
     <main class="wstage">
       <button class="wbtn wlogo" type="button" aria-label="Enter the Surgical Advantage CRM"><img src="assets/logo.png" alt="Surgical Advantage" /></button>
-      <p class="whello">Welcome back, ${me.name.split(" ")[0]}</p>
+      <p class="whello">Welcome back, ${me.name.split(" ")[0]}${me.rep_view ? " (Rep view)" : ""}</p>
       <p class="whint"><span class="hover-only">Click</span><span class="touch-only">Tap</span> the logo to enter</p>
       <div class="wslot"></div>
     </main>
