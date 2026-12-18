@@ -44,6 +44,7 @@ function App() {
   else if (view === "pipeline") body = html`<${Pipeline} />`;
   else if (view === "dashboard") body = html`<${Dashboard} />`;
   else if (view === "map") body = html`<${MapView} />`;
+  else if (view === "chains") body = html`<${ChainsPage} id=${arg} />`;
   else if (view === "admin" && !S.can("manage_users")) body = html`<section class="later"><h1>Admin</h1><p>Admin pages are for admins. You're in ${S.me().rep_view ? "the Rep view" : "a login without admin rights"}.</p><p><a href="#dashboard">Back to the dashboard</a></p></section>`;
   else if (view === "admin") body = html`<${AdminPage} tab=${arg} />`;
   else body = html`<${Later} view=${view} />`;
@@ -165,8 +166,7 @@ function Appearance() {
 }
 
 function Later({ view }) {
-  const what = { dashboard: "Step 5: pipeline by stage, per rep, stalled, tasks due.", pipeline: "Step 4: the stage board.",
-    chains: "Step 4: chains and their corporate accounts." }[view];
+  const what = { dashboard: "Step 5: pipeline by stage, per rep, stalled, tasks due.", pipeline: "Step 4: the stage board." }[view];
   return html`<section class="later"><h1>${view ? view[0].toUpperCase() + view.slice(1) : "Not found"}</h1><p>Coming in ${what || "a later step."}</p><p><a href="#accounts">Back to accounts</a></p></section>
 `;
 }
@@ -793,7 +793,7 @@ function AccountPage({ id }) {
       <div>
         <h1>${a.name}</h1>
         <p class="sub"><span class=${tierClass(a.tier)} title=${SA.TIERS[a.tier] || ""}>${a.tier}</span> ${a.category}${a.kind !== "corporate" ? " · " + [a.state, shortArea(a.area)].filter(Boolean).join(" · ") : ""}
-          ${a.chain && a.kind !== "corporate" ? html` · Chain: <a href=${"#account/" + a.chain.account_id}>${a.chain.name}</a>${a.site.chain_unsure ? " (unconfirmed)" : ""}` : ""}
+          ${a.chain && a.kind !== "corporate" ? html` · Chain: <a href=${"#chains/" + a.chain.id}>${a.chain.name}</a>${a.site.chain_unsure ? " (unconfirmed)" : ""}` : ""}
           ${parent ? html` · Part of <a href=${"#account/" + parent.id}>${parent.name}</a>` : ""}
           ${a.all_sites.length > 1 && a.kind !== "corporate" ? html` · <b>${a.all_sites.length} sites${a.multi_state ? " in " + a.states.join(", ") : ""}</b>` : ""}</p>
         <${SourceLine} a=${a} />
@@ -1093,7 +1093,7 @@ function Sites({ a, editable }) {
   const [err, setErr] = useState("");
   const canMerge = editable && S.can("merge_accounts");
   const R = S.R();
-  if (a.kind === "corporate") return html`<section class="panel"><h2>Sites in ${a.chain.name} (${a.sites.length})</h2>
+  if (a.kind === "corporate") return html`<section class="panel"><h2>Sites in ${a.chain.name} (${a.sites.length})</h2><p class="small"><a href=${"#chains/" + a.chain.id}>Open the chain page</a> (sites by state, flags, spellings)</p>
     <ul class="sitelist">${a.sites.map((s) => html`<li><a href=${"#account/" + s.account_id}>${s.facility}</a> <span class=${tierClass(s.tier)}>${s.tier}</span><div class="meta">${s.state} · ${shortArea(s.area)} · ${s.address_primary}</div></li>`)}</ul>
     <p class="sub small">Spellings seen in research: ${a.chain.aliases.join(" · ")}</p></section>`;
   const kids = a.children.map((id) => S.accountView(id)).filter(Boolean);
@@ -1314,6 +1314,92 @@ function DataPage() {
         ${S.mode() === "local" && html`<p><button class="btn danger" onClick=${() => { if (msg === "Press again to wipe") { S.resetLocal(); setMsg("Wiped."); } else setMsg("Press again to wipe"); }}>Wipe this browser's data</button></p>`}
       </section>
     </div>`;
+}
+
+/* ---------------------------------------------------------------- Chains */
+const CHAINS_KEY = "sa_crm_chains_f";
+function ChainsPage({ id }) {
+  useStore();
+  if (id) return html`<${ChainDetail} id=${id} key=${id} />`;
+  const R = S.R(), res = S.D().issue_resolutions;
+  const [f, setF] = useState(() => { try { return Object.assign({ q: "", states: [], multi: false, sort: "sites" }, JSON.parse(localStorage.getItem(CHAINS_KEY) || "{}")); } catch (e) { return { q: "", states: [], multi: false, sort: "sites" }; } });
+  const upd = (p) => { const n = Object.assign({}, f, p); setF(n); try { localStorage.setItem(CHAINS_KEY, JSON.stringify(n)); } catch (e) {} };
+  const rows = useMemo(() => R.chains.map((c) => {
+    const corp = S.accountView(c.account_id);
+    const flags = c.site_ids.flatMap((s) => (S.IX().issuesBySite[s] || []).filter((i) => i.kind.startsWith("chain_") && !res[i.id]));
+    const own = c.site_ids.map((s) => S.IX().site[s]).filter(Boolean).map((s) => S.accountView(s.account_id)).filter(Boolean);
+    return { c, corp, flags: flags.length, worked: own.filter((a) => a.opp && a.stage && a.stage !== "targeted").length };
+  }), [version]);
+  const q = f.q.trim().toLowerCase();
+  const list = rows.filter(({ c }) => (!q || c.name.toLowerCase().includes(q) || c.aliases.some((x) => x.toLowerCase().includes(q)))
+      && (!f.states.length || f.states.some((s) => c.states.includes(s))) && (!f.multi || c.states.length > 1))
+    .sort((x, y) => f.sort === "name" ? x.c.name.localeCompare(y.c.name) : f.sort === "states" ? y.c.states.length - x.c.states.length || y.c.site_ids.length - x.c.site_ids.length : f.sort === "flags" ? y.flags - x.flags : y.c.site_ids.length - x.c.site_ids.length || x.c.name.localeCompare(y.c.name));
+  return html`
+    <div class="page-head"><div><h1>Chains</h1><p class="sub">${R.chains.length} chains and corporate groups from the research · ${R.chains.filter((c) => c.states.length > 1).length} in more than one state</p></div></div>
+    <div class="filters">
+      <label class="fl"><span>Search</span><input id="ch-q" type="search" placeholder="Chain name" value=${f.q} onInput=${(e) => upd({ q: e.target.value })} /></label>
+      <${MultiSel} id="ch-state" label="State" value=${f.states} onChange=${(x) => upd({ states: x })} opts=${["NY", "NJ", "PA", "CT", "FL"]} />
+      <label class="fl"><span>Sort</span><select id="ch-sort" onChange=${(e) => upd({ sort: e.target.value })}>${[["sites", "Most sites"], ["states", "Most states"], ["flags", "Open flags"], ["name", "Name"]].map(([k, l]) => html`<option value=${k} selected=${f.sort === k}>${l}</option>`)}</select></label>
+      <label class="fl check"><span>In several states</span><input type="checkbox" checked=${f.multi} onChange=${(e) => upd({ multi: e.target.checked })} /></label>
+    </div>
+    <section class="panel">
+      <p class="sub small">${list.length} shown. Tier C sites (chain or hospital owned) are pitched once, through the chain's corporate account. Tier A and B sites in a chain keep their own pipeline.</p>
+      <div class="scroll"><table class="kvt chains">
+        <thead><tr><th>Chain</th><th>Sites</th><th>States</th><th>Tiers</th><th>Corporate account</th><th>Sites being worked</th><th>Flags</th></tr></thead>
+        <tbody>${list.map(({ c, corp, flags, worked }) => html`<tr>
+          <td><a href=${"#chains/" + c.id}><b>${c.name}</b></a>${c.aliases.length > 1 ? html`<div class="sub small">${c.aliases.length} spellings in research</div>` : ""}</td>
+          <td>${c.site_ids.length}</td><td>${c.states.join(", ")}</td>
+          <td>${c.tiers.map((t) => html`<span class=${tierClass(t)}>${t}</span> `)}</td>
+          <td>${corp ? html`${corp.opp ? html`<${StagePill} a=${corp} />` : html`<span class="sub small">pitched site by site</span>`}${corp.owner_id ? html` <span class="sub small">${userName(corp.owner_id)}</span>` : ""}` : "—"}</td>
+          <td>${worked || ""}</td>
+          <td>${flags ? html`<span class="flag">${flags}</span>` : ""}</td></tr>`)}</tbody>
+      </table></div>
+    </section>`;
+}
+function ChainDetail({ id }) {
+  useStore();
+  const IX = S.IX(), c = IX.chain[id], res = S.D().issue_resolutions;
+  const [byState, setByState] = useState(true);
+  if (!c) return html`<section class="later"><h1>Chain not found</h1><p><a href="#chains">Back to chains</a></p></section>`;
+  const corp = S.accountView(c.account_id);
+  const sites = c.site_ids.map((s) => IX.site[s]).filter(Boolean).map((s) => ({ s, a: S.accountView(s.account_id) })).filter((x) => x.a);
+  const flags = c.site_ids.flatMap((s) => (IX.issuesBySite[s] || []).filter((i) => i.kind.startsWith("chain_") && !res[i.id]).map((i) => ({ i, s: IX.site[s] })));
+  const groups = byState ? c.states.map((st) => [st, sites.filter((x) => x.s.state === st)]) : [["", sites]];
+  const viaChain = sites.filter((x) => x.a.pitch_via_chain).length;
+  return html`
+    <p class="crumb"><a href="#chains">Chains</a> ›</p>
+    <div class="page-head"><div><h1>${c.name}</h1>
+      <p class="sub">${sites.length} site${sites.length === 1 ? "" : "s"} · ${c.states.join(", ")} · ${c.areas.length} area${c.areas.length === 1 ? "" : "s"} · research tiers ${c.tiers.join(", ")} · ${c.id}</p></div></div>
+    <div class="dgrid simple">
+      <section class="panel">
+        <h2>Corporate account</h2>
+        ${!corp ? html`<p class="sub">None.</p>` : html`
+          <p><a href=${"#account/" + corp.id}><b>${corp.name}</b></a> <span class="sub small">${corp.id}</span></p>
+          ${corp.opp ? html`<p><${StagePill} a=${corp} /> · ${corp.owner_id ? userName(corp.owner_id) : "Unowned"} · ${corp.priority}${corp.days_in_stage != null ? " · " + corp.days_in_stage + " days in stage" : ""}</p>
+            ${corp.next_step ? html`<p class="small">Next: ${corp.next_step} <span class=${corp.next_due ? "late" : "sub"}>${fmtDate(corp.next_step_date)}</span></p>` : ""}
+            <p class="small">${viaChain} tier C site${viaChain === 1 ? " is" : "s are"} pitched through this account.</p>`
+          : html`<p class="small">No tier C sites, so this chain has no corporate pitch: each site keeps its own pipeline.</p>`}
+          <p><a class="btn" href=${"#account/" + corp.id}>Open corporate account</a></p>`}
+        ${c.aliases.length > 1 && html`<h3>Spellings in the research</h3><ul class="small">${c.aliases.map((x) => html`<li>${x}</li>`)}</ul>`}
+      </section>
+      <section class="panel">
+        <h2>Open chain flags (${flags.length})</h2>
+        ${!flags.length ? html`<p class="sub small">None.</p>` : html`<ul class="issues">${flags.map(({ i, s }) => html`<li><span class="flag">${SA.ISSUE_KINDS[i.kind].name}</span> <a href=${"#account/" + s.account_id}>${s.facility}</a>: ${i.detail}</li>`)}</ul>
+          ${S.can("resolve_quality") && html`<p class="small"><a href="#admin/quality">Resolve in Admin → Data quality</a></p>`}`}
+      </section>
+    </div>
+    <section class="panel">
+      <div class="pipe-head"><h2>Sites</h2>${c.states.length > 1 && html`<label class="fl check"><span>Group by state</span><input type="checkbox" checked=${byState} onChange=${(e) => setByState(e.target.checked)} /></label>`}</div>
+      ${groups.map(([st, list]) => html`${st && byState && c.states.length > 1 ? html`<h3>${st} <span class="sub small">${list.length}</span></h3>` : ""}
+        <div class="scroll"><table class="kvt chsites">
+          <thead><tr><th>Site</th><th>Town</th><th>Area</th><th>Tier</th><th>Pipeline</th><th>Owner</th></tr></thead>
+          <tbody>${list.map(({ s, a }) => html`<tr>
+            <td><a href=${"#account/" + a.id}>${s.facility}</a>${s.kind === "extra" ? html` <span class="flag light">extra site</span>` : ""}${s.chain_unsure ? html` <span class="flag light">link unconfirmed</span>` : ""}</td>
+            <td>${s.city || ""}</td><td>${shortArea(s.area)}</td><td><span class=${tierClass(s.tier)}>${s.tier}</span></td>
+            <td>${a.pitch_via_chain ? html`<span class="sub small">via the chain</span>` : a.stage ? html`<${StagePill} a=${a} />` : ""}</td>
+            <td>${a.owner_id ? userName(a.owner_id) : html`<span class="sub small">—</span>`}</td></tr>`)}</tbody>
+        </table></div>`)}
+    </section>`;
 }
 
 /* ---------------------------------------------------------------- team messages (dashboard) */

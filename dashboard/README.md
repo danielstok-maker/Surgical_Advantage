@@ -53,4 +53,5 @@ Targeted → Contacted → Qualified → Invoices received → Report approved �
 6. ✅ Map (self-drawn SVG, since claude.ai blocks map tiles): New York, Florida and all-five-states views, pins at ZIP-code centres coloured by stage or research tier, filters (owner, tier, type, stage, chain-owned sites), zoom/pan/pinch, pin card with Google Maps + directions, "In view" list ranked by Medicare volume. State outlines: us-atlas (Census) in data/states.json; d3-geo vendored
 7. ✅ Admin: people (add, switch off, per-person permission exceptions), roles & permissions grid, stall-day settings, team activity + change log, data-quality queue (Fixed / Not an issue, fix list CSV for the main chat), Appearance. Exports save inside claude.ai through the `downloads` capability.
    Also: Map ZIP search (data/zips.js, ZIP centres from the `zipcodes` package), team messages on the dashboard (collection `messages`, internal only, nothing is emailed).
-   Next: chains view · then 3b
+   ✅ Chains view: list of all chains (search, state, several-states, sort) and a chain page (corporate account, chain flags, research spellings, sites by state with their pipeline).
+   Next: 3b invoice capture
