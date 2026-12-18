@@ -337,6 +337,10 @@
     return n;
   }
 
+  /* ------------------------------------------------------------ appearance: light by default, navy glass opt-in per person */
+  function themeFor(id) { try { return localStorage.getItem("sa_crm_theme_" + id) === "navy" ? "navy" : "light"; } catch (e) { return "light"; } }
+  function applyTheme() { const t = themeFor(me().id); if (t === "navy") document.documentElement.dataset.saTheme = "navy"; else delete document.documentElement.dataset.saTheme; }
+
   /* ------------------------------------------------------------ boot */
   async function boot() {
     let snap = window.SA_RESEARCH;
@@ -347,7 +351,7 @@
     }
     Object.assign(R, snap);
     index();
-    loadLocal(); caches();
+    loadLocal(); caches(); applyTheme();
     connectShared();               // lights up later if this page runs on claude.ai with the shared store
   }
 
@@ -358,7 +362,9 @@
     auditEntries, today, daysBetween, uid,
     mode: () => mode, sharedStatus: () => sharedStatus, sharedError: () => sharedError, clearError() { sharedError = ""; emit(); },
     storageOk: () => storageOk,
-    setUser(id) { meId = id; try { localStorage.setItem(ME_KEY, id); } catch (e) {} emit(); },
+    setUser(id) { meId = id; try { localStorage.setItem(ME_KEY, id); } catch (e) {} applyTheme(); emit(); },
+    theme: () => themeFor(me().id),
+    setTheme(t) { try { localStorage.setItem("sa_crm_theme_" + me().id, t); } catch (e) {} applyTheme(); emit(); },
     subscribe(fn) { listeners.add(fn); return () => listeners.delete(fn); },
     resetLocal() { D = blank(); caches(); saveLocal(); emit(); },
   };

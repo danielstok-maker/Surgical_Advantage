@@ -5,7 +5,7 @@
           near-black text; red/amber/green only for status
    TYPE Schibsted Grotesk throughout, weights for hierarchy
    LAYOUT top bar with nav; table-led pages; account page in two columns that stack under 900px */
-:root{color-scheme:light dark;
+:root{color-scheme:light;
   /* "Light sky glass" (light) and "Deep navy glass" (dark), from coordination/brand/glass-previews.html */
   --sky1:light-dark(#e9f3fc,#081a33);--sky2:light-dark(#cfe3f6,#0d2a4f);--glowA:light-dark(#6AAAD9cc,#3570A8cc);--glowB:light-dark(#3570A899,#6AAAD966);
   --bg:light-dark(#dcebf8,#0a2242);
@@ -23,7 +23,10 @@
   --good:light-dark(#2a7148,#7fd8a4);
   --amber:light-dark(#8a5200,#f2c65a);--amber-bg:light-dark(#fbefd6,#3d2f0c)}
 /* --brand* = Surgical Advantage blues. --brick (red), --amber, --good are status signals only. */
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* Light sky glass is the default on every device, whatever the device or claude.ai theme says (user, 2026-12-18).
+   Navy glass only when the person opts in (Admin → Appearance), which sets data-sa-theme="navy" on <html>. */
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+:root[data-sa-theme=navy]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Outfit,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
 a{color:inherit;text-decoration-color:var(--brand);text-underline-offset:2px}
@@ -345,3 +348,4 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
 .wbtn:hover{background:linear-gradient(90deg,#2a5a8c,#3570A8)}
 .wbtn:focus-visible{outline:3px solid #6AAAD9;outline-offset:2px}
 .wfine{margin:14px 0 0;text-align:center;font-size:13px;color:#3b5372}
+.appear{margin-top:16px;max-width:560px}

@@ -131,10 +131,20 @@ function HeaderSearch() {
     onEnter=${(t) => { if (!t.trim()) return; window.dispatchEvent(new CustomEvent("sa-search", { detail: t })); location.hash = "accounts"; }} /></div>`;
 }
 
+function Appearance() {
+  useStore();
+  const t = S.theme();
+  return html`<section class="panel appear"><h2>Appearance</h2>
+    <p class="sub small">Your own setting (${S.me().name}), remembered on this device. Light sky glass is the default for everyone.</p>
+    <div class="seg">${[["light", "Light sky glass"], ["navy", "Navy glass (dark)"]].map(([k, l]) => html`<label class=${t === k ? "on" : ""}><input type="radio" name="theme" checked=${t === k} onChange=${() => S.setTheme(k)} />${l}</label>`)}</div>
+  </section>`;
+}
+
 function Later({ view }) {
   const what = { dashboard: "Step 5: pipeline by stage, per rep, stalled, tasks due.", pipeline: "Step 4: the stage board.",
     chains: "Step 4: chains and their corporate accounts.", map: "Step 6: accounts on a map.", admin: "Step 7: users, roles and permissions, activity reports, data-quality queue." }[view];
-  return html`<section class="later"><h1>${view ? view[0].toUpperCase() + view.slice(1) : "Not found"}</h1><p>Coming in ${what || "a later step."}</p><p><a href="#accounts">Back to accounts</a></p></section>`;
+  return html`<section class="later"><h1>${view ? view[0].toUpperCase() + view.slice(1) : "Not found"}</h1><p>Coming in ${what || "a later step."}</p><p><a href="#accounts">Back to accounts</a></p></section>
+    ${view === "admin" && html`<${Appearance} />`}`;
 }
 
 /* ---------------------------------------------------------------- spelling-tolerant search box with suggestions */
