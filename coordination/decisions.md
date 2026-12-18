@@ -4,6 +4,7 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-18
 
+- **Glass look chosen (user, 2026-12-18): "Light sky glass"** (preview 1 in `coordination/brand/glass-previews.html`, the `.v1` tokens): frosted white panels on a pale-blue sky with light/dark-blue glows, logo on a white plate top left, plus spelling-tolerant search suggestions. Sent to the CRM chat.
 - **Brand theme (user):** the CRM (and any later app pages) uses light blue and dark blue, with the Surgical Advantage logo at the top left. Logo and sampled colors are in `coordination/brand/` (dark blue `#3570A8`, light blue `#6AAAD9`).
 
 ## 2026-12-14
