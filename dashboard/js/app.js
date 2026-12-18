@@ -43,10 +43,11 @@ function App() {
     <header class="top">
       <div class="top-in">
         <a class="brand" href="#dashboard" aria-label="Surgical Advantage CRM, dashboard"><img src="assets/logo.png" alt="Surgical Advantage" width="115" height="52" /><span>CRM</span></a>
+        <${HeaderSearch} />
         <nav>${nav.map(([k, n]) => html`<a href=${"#" + k} class=${view === k || (k === "accounts" && view === "account") ? "on" : ""}>${n}</a>`)}</nav>
         <span class=${"sync " + (mode === "shared" ? st : "local")} title=${mode === "shared" ? "Saved in the page's shared store: everyone on the team sees the same data" : "Saved in this browser only"}>
           ${mode === "shared" ? (st === "live" ? "Shared · live" : st === "error" ? "Shared · offline" : "Shared · connecting") : "This browser only"}</span>
-        <label class="who">Viewing as
+        <label class="who"><span class="wl">Viewing as</span>
           <select id="who" onChange=${(e) => S.setUser(e.target.value)}>
             ${S.users().filter((u) => u.active).map((u) => html`<option value=${u.id} selected=${u.id === S.me().id}>${u.name} · ${u.role}</option>`)}
           </select>
@@ -60,10 +61,51 @@ function App() {
     <footer class="wrap foot">Prototype. Nothing is ever sent from this tool: calls, visits and emails are logged by hand. Research data is read-only and every facility shows its sources.</footer>`;
 }
 
+function HeaderSearch() {
+  const [q, setQ] = useState("");
+  return html`<div class="hsearch"><${SearchBox} id="hq" compact=${true} value=${q} onInput=${setQ}
+    onPick=${(r) => { setQ(""); location.hash = "account/" + r.id; }}
+    onEnter=${(t) => { if (!t.trim()) return; window.dispatchEvent(new CustomEvent("sa-search", { detail: t })); location.hash = "accounts"; }} /></div>`;
+}
+
 function Later({ view }) {
   const what = { dashboard: "Step 5: pipeline by stage, per rep, stalled, tasks due.", pipeline: "Step 4: the stage board.",
     chains: "Step 4: chains and their corporate accounts.", map: "Step 6: accounts on a map.", admin: "Step 7: users, roles and permissions, activity reports, data-quality queue." }[view];
   return html`<section class="later"><h1>${view ? view[0].toUpperCase() + view.slice(1) : "Not found"}</h1><p>Coming in ${what || "a later step."}</p><p><a href="#accounts">Back to accounts</a></p></section>`;
+}
+
+/* ---------------------------------------------------------------- spelling-tolerant search box with suggestions */
+function SearchBox({ id, value, onInput, onPick, onEnter, placeholder, compact }) {
+  const [open, setOpen] = useState(false);
+  const [sel, setSel] = useState(0);
+  const ref = window.htmPreact.useRef(null);
+  const q = value || "";
+  const res = useMemo(() => (q.trim().length >= 2 ? SA.search.query(q, 6) : []), [q]);
+  useEffect(() => {
+    if (!open) return;
+    const close = (e) => { if (ref.current && !ref.current.contains(e.target)) setOpen(false); };
+    document.addEventListener("pointerdown", close);
+    return () => document.removeEventListener("pointerdown", close);
+  }, [open]);
+  const pick = (r) => { setOpen(false); onPick && onPick(r); };
+  const key = (e) => {
+    if (e.key === "ArrowDown" && res.length) { e.preventDefault(); setOpen(true); setSel((sel + 1) % res.length); }
+    else if (e.key === "ArrowUp" && res.length) { e.preventDefault(); setSel((sel - 1 + res.length) % res.length); }
+    else if (e.key === "Enter") { e.preventDefault(); if (open && res[sel] && onPick) pick(res[sel]); else { setOpen(false); onEnter && onEnter(q); } }
+    else if (e.key === "Escape") setOpen(false);
+  };
+  const fz = res.length && res[0].fuzzy;
+  const where = (r) => [r.town && r.town + (r.state ? ", " + r.state : ""), r.kind === "corporate" ? "chain" : "", "tier " + r.tier, (S.accountView(r.id) || {}).priority].filter(Boolean).join(" · ");
+  return html`<div class=${"sbox" + (compact ? " compact" : "")} ref=${ref}>
+    <input id=${id} type="search" autocomplete="off" role="combobox" aria-expanded=${open && res.length > 0} aria-controls=${id + "-list"} aria-label="Search accounts"
+      placeholder=${placeholder || "Search name, doctor, town, phone…"} value=${q}
+      onInput=${(e) => { onInput(e.target.value); setOpen(true); setSel(0); }} onFocus=${() => setOpen(true)} onKeyDown=${key} />
+    ${open && q.trim().length >= 2 && html`<div class="sugg" id=${id + "-list"} role="listbox">
+      ${!res.length ? html`<p class="dym">No match for “${q}”.</p>` : fz ? html`<p class="dym">Did you mean</p>` : ""}
+      ${res.map((r, i) => html`<button type="button" role="option" aria-selected=${i === sel} class=${i === sel ? "on" : ""} onPointerEnter=${() => setSel(i)} onClick=${() => pick(r)}>
+        <span>${r.name}</span><small>${where(r)}</small></button>`)}
+    </div>`}
+  </div>`;
 }
 
 /* ---------------------------------------------------------------- multi-select filters (empty = all) */
@@ -127,7 +169,9 @@ function Accounts() {
   const chains = useMemo(() => R.chains.filter((c) => c.site_ids.length > 1).map((c) => c.name).sort(), []);
   const cats = useMemo(() => [...new Set(R.accounts.map((a) => a.category))].sort(), []);
   const meId = S.me().id;
-  const q = f.q.trim().toLowerCase();
+  const q = f.q.trim();
+  const qIds = useMemo(() => (q ? new Set(SA.search.query(q).map((r) => r.id)) : null), [q, v]);
+  useEffect(() => { const h = (e) => upd({ q: e.detail }); addEventListener("sa-search", h); return () => removeEventListener("sa-search", h); });
   let rows = all.filter((a) => {
     if (f.kind === "workable" && (a.kind === "corporate" || a.pitch_via_chain || a.parent_account_id)) return false;
     if (f.kind === "corporate" && a.kind !== "corporate") return false;
@@ -146,10 +190,7 @@ function Accounts() {
     if (f.flag === "@referral" && !a.referral_source) return false;
     if (f.flag === "@medicare" && !a.medicare_total) return false;
     if (f.flag && f.flag[0] !== "@" && !a.flags.has(f.flag)) return false;
-    if (q) {
-      const hay = (a.id + " " + a.name + " " + a.all_sites.map((s) => s.address + " " + s.contact_text + " " + s.phone + " " + s.chain_raw + " " + s.specialties).join(" ")).toLowerCase();
-      if (!hay.includes(q)) return false;
-    }
+    if (qIds && !qIds.has(a.id) && !(a.parent_account_id && qIds.has(a.parent_account_id))) return false;
     return true;
   });
   const stageN = (k) => (SA.stage(k) || {}).n || (k ? 10 : 11);
@@ -179,7 +220,7 @@ function Accounts() {
       <div><h1>Accounts</h1><p class="sub">${rows.length.toLocaleString()} of ${all.length.toLocaleString()} · ${["A", "B", "C"].filter((t) => tierCount[t]).map((t) => t + " " + tierCount[t]).join(" · ")}</p></div>
       <div class="views">${VIEWS.map((vw) => html`<button class=${"chip" + (activeView === vw ? " on" : "")} onClick=${() => upd(Object.assign({}, blankFilters, vw.f, { q: f.q, sort: f.sort }))}>${vw.name}</button>`)}</div>
     </div>
-    <div class="fbar"><label class="fl grow"><span>Search</span><input id="f-q" type="search" placeholder="Name, ID, address, contact, phone, chain…" value=${f.q} onInput=${(e) => upd({ q: e.target.value })} /></label>
+    <div class="fbar"><div class="fl grow"><span>Search</span><${SearchBox} id="f-q" value=${f.q} onInput=${(v) => upd({ q: v })} onPick=${(r) => { location.hash = "account/" + r.id; }} placeholder="Name, doctor, town, address, chain, phone, ID…" /></div>
       <button class=${"btn" + (showF ? " on" : "")} onClick=${() => setShowF(!showF)}>Filters${nActive ? " (" + nActive + ")" : ""}</button>
       ${nActive > 0 && html`<button class="link" onClick=${() => upd(Object.assign({}, blankFilters, { q: f.q }))}>Clear filters</button>`}</div>
     ${showF && html`<div class="filters">
