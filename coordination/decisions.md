@@ -4,6 +4,7 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-18
 
+- **ZIP fixes (user OK):** one small job fixes the address/ZIP of 10 sites the CRM map can't place (7 FL, 1 NJ, 2 NY), editing only those rows. Exception to "leave Brooklyn as is": Premier Vascular NY's Brooklyn address is corrected in brooklyn_gpo_prospects.xlsx and brooklyn_gpo_outreach.md (address only).
 - **Update (later on 2026-12-18, user via the CRM chat):** the per-person Rep views were replaced by **one generic Rep view** in "Viewing as" (CRM 6111f35). The older main chat has been retired; this chat is the only coordinator.
 - **CRM users: Yaakov, Daniel and Avi are all Admin, each with a personal Rep view.** User decision (in the older main chat, session_014EV7CdK5h5CkqANV4168Em). "Viewing as" offers "<name> · Admin" and "<name> · Rep view"; the Rep view is the same person (their assigned accounts show under My accounts) with exactly the Rep role's permissions (no Admin page, no owner assignment, no imports). The owner dropdown lists only Unselected, Yaakov, Daniel, Avi; all accounts stay unassigned for now. Built on claude/crm 5b1bb98. CRM filters are multi-select (90a70b3); priorities stay P1/P2/P3.
 - **Load screen (user, 2026-12-18):** the welcome screen becomes a logo load screen: the light aurora sky with the Surgical Advantage logo large in the middle; clicking the logo enters the CRM. No password for now; a future login would sit on this same page under the logo.
