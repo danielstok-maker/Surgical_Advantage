@@ -257,6 +257,7 @@ function Accounts() {
   const [limit, setLimit] = useState(100);
   const [sel, setSel] = useState(new Set());
   const [showF, setShowF] = useState(() => innerWidth > 700);
+  const [adding, setAdding] = useState(false);
   const upd = (patch) => { const n = Object.assign({}, f, patch); setF(n); setLimit(100); try { localStorage.setItem(FILTER_KEY, JSON.stringify(n)); } catch (e) {} };
   const R = S.R();
   const all = useMemo(() => R.accounts.map((a) => S.accountView(a.id)), [v]);
@@ -316,6 +317,7 @@ function Accounts() {
       <div class="views">${VIEWS.map((vw) => html`<button class=${"chip" + (activeView === vw ? " on" : "")} onClick=${() => upd(Object.assign({}, blankFilters, vw.f, { q: f.q, sort: f.sort }))}>${vw.name}</button>`)}</div>
     </div>
     <div class="fbar"><div class="fl grow"><span>Search</span><${SearchBox} id="f-q" value=${f.q} onInput=${(v) => upd({ q: v })} onPick=${(r) => { location.hash = "account/" + r.id; }} placeholder="Name, doctor, town, address, chain, phone, ID…" /></div>
+      ${S.can("add_accounts") && html`<button class="btn primary" type="button" onClick=${() => setAdding(true)}>+ Add account</button>`}
       <button class=${"btn" + (showF ? " on" : "")} onClick=${() => setShowF(!showF)}>Filters${nActive ? " (" + nActive + ")" : ""}</button>
       ${nActive > 0 && html`<button class="link" onClick=${() => upd(Object.assign({}, blankFilters, { q: f.q }))}>Clear filters</button>`}</div>
     ${showF && html`<div class="filters">
@@ -333,7 +335,7 @@ function Accounts() {
     </div>`}
     ${sel.size > 0 && html`<div class="bulk"><b>${sel.size} selected</b>
       ${S.can("assign_owner") && html`<select id="bulk-owner" onChange=${(e) => e.target.value && bulk({ owner_id: e.target.value === "-" ? "" : e.target.value })}><option value="">Assign owner…</option><option value="-">Unselected</option>${users.map((u) => html`<option value=${u.id}>${u.name}</option>`)}</select>`}
-      <select id="bulk-pri" onChange=${(e) => e.target.value && bulk({ priority: e.target.value })}><option value="">Set priority…</option>${SA.PRIORITIES.map((p) => html`<option>${p}</option>`)}</select>
+      <select id="bulk-pri" onChange=${(e) => e.target.value && bulk({ priority: e.target.value })}><option value="">Set priority…</option>${SA.PRIORITIES.map((p) => html`<option value=${p}>${p}</option>`)}</select>
       <button class="link" onClick=${() => setSel(new Set())}>Clear selection</button></div>`}
     <div class="scroll table-wrap">
       <table class="acc">
@@ -342,7 +344,8 @@ function Accounts() {
       </table>
     </div>
     ${rows.length > limit && html`<p class="more"><button class="btn" onClick=${() => setLimit(limit + 200)}>Show ${Math.min(200, rows.length - limit)} more</button> <span class="sub">${limit} of ${rows.length} shown</span></p>`}
-    ${!rows.length && html`<p class="empty">No accounts match these filters. <button class="link" onClick=${() => upd(Object.assign({}, blankFilters))}>Clear filters</button></p>`}`;
+    ${!rows.length && html`<p class="empty">No accounts match these filters. <button class="link" onClick=${() => upd(Object.assign({}, blankFilters))}>Clear filters</button></p>`}
+    ${adding && html`<${AddAccount} close=${() => setAdding(false)} />`}`;
 }
 
 function StagePill({ a }) {
@@ -358,9 +361,9 @@ function Row({ a, sel, toggle }) {
     <td class="cb"><input type="checkbox" aria-label="Select" checked=${sel} onChange=${() => toggle(a.id)} /></td>
     <td class="name"><a href=${"#account/" + a.id}>${a.name}</a>
       <div class="meta">${a.kind === "corporate" ? html`${a.site_ids.length} sites · ${(a.chain.states || []).join(", ")}` : html`${a.category}${s.city ? " · " + s.city : ""}${a.chain ? html` · <span class="chainref">${a.chain.name}</span>` : ""}`}
-        ${a.new_build ? html` · <b class="nb">New build</b>` : ""}${a.referral_source ? html` · <span class="flag light" title="Does the procedures but probably doesn't buy the devices">Referral source</span>` : ""}${a.medicare_total ? html` · <span title="Medicare 2024 office services">Mcare ${a.medicare_total.toLocaleString()}</span>` : ""}${a.kind !== "corporate" && a.all_sites.length > 1 ? html` · ${a.all_sites.length} sites` : ""}${a.multi_state && a.kind !== "corporate" ? html` · <b>${a.states.join("/")}</b>` : ""}</div></td>
+        ${a.manual ? html` · <span class="flag light" title="Added by hand in the CRM; its source is on the account page">Added in CRM</span>` : ""}${a.new_build ? html` · <b class="nb">New build</b>` : ""}${a.referral_source ? html` · <span class="flag light" title="Does the procedures but probably doesn't buy the devices">Referral source</span>` : ""}${a.medicare_total ? html` · <span title="Medicare 2024 office services">Mcare ${a.medicare_total.toLocaleString()}</span>` : ""}${a.kind !== "corporate" && a.all_sites.length > 1 ? html` · ${a.all_sites.length} sites` : ""}${a.multi_state && a.kind !== "corporate" ? html` · <b>${a.states.join("/")}</b>` : ""}</div></td>
     <td><span class=${tierClass(a.tier)}>${a.tier}</span></td>
-    <td class="nowrap">${a.kind === "corporate" ? html`<span class="sub">${a.states.join(", ")} · ${a.chain.areas.length} areas</span>` : html`${a.state} · ${shortArea(a.area)}`}</td>
+    <td class="nowrap">${a.kind === "corporate" ? html`<span class="sub">${a.states.join(", ")} · ${a.chain.areas.length} areas</span>` : html`${[a.state, shortArea(a.area)].filter(Boolean).join(" · ")}`}</td>
     <td><${StagePill} a=${a} /></td>
     <td>${a.owner_id ? html`<span class="av" title=${userName(a.owner_id)}>${userInit(a.owner_id)}</span>` : html`<span class="sub">—</span>`}</td>
     <td><span class=${"pri" + (a.priority_is_suggested ? " sugg" : "")} title=${a.priority_is_suggested ? "Suggested from tier" : "Set by a rep"}>${a.priority}</span></td>
@@ -748,10 +751,11 @@ function AccountPage({ id }) {
     <div class="acct-head">
       <div>
         <h1>${a.name}</h1>
-        <p class="sub"><span class=${tierClass(a.tier)} title=${SA.TIERS[a.tier] || ""}>${a.tier}</span> ${a.category}${a.kind !== "corporate" ? " · " + a.state + " · " + shortArea(a.area) : ""}
+        <p class="sub"><span class=${tierClass(a.tier)} title=${SA.TIERS[a.tier] || ""}>${a.tier}</span> ${a.category}${a.kind !== "corporate" ? " · " + [a.state, shortArea(a.area)].filter(Boolean).join(" · ") : ""}
           ${a.chain && a.kind !== "corporate" ? html` · Chain: <a href=${"#account/" + a.chain.account_id}>${a.chain.name}</a>${a.site.chain_unsure ? " (unconfirmed)" : ""}` : ""}
           ${parent ? html` · Part of <a href=${"#account/" + parent.id}>${parent.name}</a>` : ""}
           ${a.all_sites.length > 1 && a.kind !== "corporate" ? html` · <b>${a.all_sites.length} sites${a.multi_state ? " in " + a.states.join(", ") : ""}</b>` : ""}</p>
+        <${SourceLine} a=${a} />
         ${a.mentions.length > 0 && html`<p class="small note">The research also mentions ${a.mentions.join(", ")}: check whether they have sites there (it may only be an owner's or mailing address).</p>`}
       </div>
       <div class="keys">
@@ -832,7 +836,7 @@ function MovePanel({ a, panel, missing, idx, close }) {
     return html`<form class="movepanel" onSubmit=${go}>
       <div class="seg"><label><input type="radio" name="ck" checked=${kind === "lost"} onChange=${() => setKind("lost")} /> Lost</label>
         <label><input type="radio" name="ck" checked=${kind === "not_now"} onChange=${() => setKind("not_now")} /> Not now</label></div>
-      <label class="fl"><span>Reason</span><select id="lost-reason" onChange=${(e) => setLost(e.target.value)}>${SA.LOST_REASONS.map((r) => html`<option selected=${r === lost}>${r}</option>`)}</select></label>
+      <label class="fl"><span>Reason</span><select id="lost-reason" onChange=${(e) => setLost(e.target.value)}>${SA.LOST_REASONS.map((r) => html`<option value=${r} selected=${r === lost}>${r}</option>`)}</select></label>
       <label class="fl"><span>Revisit on${kind === "not_now" ? "" : " (optional)"}</span><input id="revisit" type="date" value=${revisit} onInput=${(e) => setRevisit(e.target.value)} /></label>
       <label class="fl wide"><span>Note (e.g. "locked into Vizient until June 2027")</span><input id="lost-note" value=${reason} onInput=${(e) => setReason(e.target.value)} /></label>
       ${err && html`<p class="late">${err}</p>`}
@@ -998,6 +1002,7 @@ function ContactForm({ a, c, done }) {
   const set = (k) => (e) => setF(Object.assign({}, f, { [k]: e.target.type === "checkbox" ? e.target.checked : e.target.value }));
   const save = (e) => { e.preventDefault();
     if (!f.name.trim()) return setErr("Name is required.");
+    if (!f.source_note.trim()) return setErr("Say where this came from (for example: told us on the call, their website, a referral).");
     if (f.email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.trim())) return setErr("That email doesn't look right.");
     const rec = Object.assign({}, f, { name: f.name.trim(), email: f.email.trim(), phone: f.phone.trim() });
     if (c) S.editContact(c.id, c.source === "research" ? Object.assign(rec, { verified: true }) : rec, a.id); else S.addContact(Object.assign({ account_id: a.id }, rec));
@@ -1005,11 +1010,11 @@ function ContactForm({ a, c, done }) {
   return html`<form class="cform" onSubmit=${save}>
     <div class="row"><label class="fl grow"><span>Name</span><input value=${f.name} onInput=${set("name")} /></label>
       <label class="fl grow"><span>Title / role</span><input value=${f.role} onInput=${set("role")} placeholder="e.g. Practice administrator" /></label></div>
-    <div class="row"><label class="fl"><span>Kind</span><select onChange=${set("role_kind")}>${ROLE_KINDS.map((k) => html`<option selected=${k === f.role_kind}>${k}</option>`)}</select></label>
+    <div class="row"><label class="fl"><span>Kind</span><select onChange=${set("role_kind")}>${ROLE_KINDS.map((k) => html`<option value=${k} selected=${k === f.role_kind}>${k}</option>`)}</select></label>
       <label class="fl check"><span>Decision maker</span><input type="checkbox" checked=${f.decision_maker} onChange=${set("decision_maker")} /></label></div>
     <div class="row"><label class="fl grow"><span>Phone</span><input type="tel" value=${f.phone} onInput=${set("phone")} /></label>
       <label class="fl grow"><span>Email</span><input type="email" value=${f.email} onInput=${set("email")} /></label></div>
-    <label class="fl"><span>Where this came from</span><input value=${f.source_note} onInput=${set("source_note")} placeholder="e.g. Told us on the call, 12/11" /></label>
+    <label class="fl"><span>Where this came from (required)</span><input value=${f.source_note} onInput=${set("source_note")} aria-required="true" placeholder="e.g. Told us on the call, 12/11 · their website · referral from Dr. X" /></label>
     <label class="fl"><span>Notes</span><input value=${f.notes} onInput=${set("notes")} /></label>
     ${err && html`<p class="late">${err}</p>`}
     <div><button class="btn primary" type="submit">Save</button><button class="link" type="button" onClick=${done}>Cancel</button></div>
@@ -1101,9 +1106,74 @@ function AreaNotes({ a }) {
     ${notes.map((n) => html`<p class="small tln">${n.notes}${n.searched_on ? html` <span class="sub">(searched ${n.searched_on})</span>` : ""}</p>`)}</details></section>`;
 }
 
+function AddAccount({ close }) {
+  const R = S.R();
+  const [f, setF] = useState({ facility: "", state: "", area: "", tier: "", category: "", address: "", city: "", zip: "", phone: "", website: "", contact_text: "", notes: "", source_note: "", links: "" });
+  const [err, setErr] = useState("");
+  const [busy, setBusy] = useState(false);
+  const set = (k) => (e) => setF(Object.assign({}, f, { [k]: e.target.value }, k === "state" ? { area: "" } : {}));
+  const areas = (R.areas || []).filter((x) => x[0] === f.state);
+  const cats = [...new Set(R.accounts.filter((a) => a.kind === "facility").map((a) => a.category))].sort();
+  const twins = f.facility.trim().length >= 4 ? SA.search.query(f.facility, 4).filter((r) => r.score >= 4) : [];
+  const save = async (e) => {
+    e.preventDefault();
+    const miss = [["facility", "the facility name"], ["state", "the state"], ["tier", "the research tier"], ["address", "the street address"], ["source_note", "where this came from"]].filter(([k]) => !f[k].trim()).map(([, l]) => l);
+    if (miss.length) return setErr("Please add " + miss.join(", ") + ".");
+    if (f.source_note.trim().length < 6) return setErr("Say a little more about where this came from (a website, a person, an event, a list).");
+    const ar = areas.find((x) => x[1] === f.area);
+    setBusy(true);
+    const links = f.links.split(/\n+/).map((x) => x.trim()).filter(Boolean);
+    const { id, done } = S.addAccount({ facility: f.facility.trim(), state: f.state, area: f.area, area_slug: ar ? ar[2] : "", tier: f.tier,
+      category: f.category || "Other", type: f.category || "", address: [f.address.trim(), f.city.trim(), (f.state + " " + f.zip.trim()).trim()].filter(Boolean).join(", "),
+      city: f.city.trim(), zip: f.zip.trim(), phone: f.phone.trim(), website: f.website.trim(), contact_text: f.contact_text.trim(), notes: f.notes.trim(),
+      source_note: f.source_note.trim(), sources: links });
+    const r = await done; setBusy(false);
+    if (!r.ok) return setErr(r.msg || "Couldn't save.");
+    close(); location.hash = "account/" + id;
+  };
+  const F = (k, label, extra) => html`<label class="fl"><span>${label}</span><input value=${f[k]} onInput=${set(k)} ...${extra || {}} /></label>`;
+  return html`<div class="modal" onClick=${(e) => { if (e.target.classList.contains("modal")) close(); }}><form class="modal-in addacc" onSubmit=${save}>
+    <h2>Add an account</h2>
+    <p class="sub small">For a prospect that isn't in the research yet. Every account says where its information came from, so the source is required.</p>
+    ${F("facility", "Facility name *", { placeholder: "e.g. Riverside Vascular Center" })}
+    ${twins.length > 0 && html`<div class="twins small"><b>Already in the CRM?</b> ${twins.map((t) => html`<a href=${"#account/" + t.id} onClick=${close}>${t.name}</a> <span class="sub">${t.town || ""}${t.state ? ", " + t.state : ""}</span>`).reduce((acc, x, i) => acc.concat(i ? [" · ", x] : [x]), [])}</div>`}
+    <div class="row">
+      <label class="fl"><span>State *</span><select onChange=${set("state")}><option value="">—</option>${["NY", "NJ", "PA", "CT", "FL"].map((x) => html`<option value=${x} selected=${f.state === x}>${x}</option>`)}</select></label>
+      <label class="fl grow"><span>Area</span><select onChange=${set("area")} disabled=${!f.state}><option value="">${f.state ? "Not sure" : "Pick a state first"}</option>${areas.map((x) => html`<option value=${x[1]} selected=${f.area === x[1]}>${shortArea(x[1])}</option>`)}</select></label>
+    </div>
+    <div class="row">
+      <label class="fl"><span>Research tier *</span><select onChange=${set("tier")}><option value="">—</option>${[["A", "A · independent vascular / IR / OBL"], ["B", "B · independent ASC"], ["C", "C · chain / hospital-owned"]].map(([k, l]) => html`<option value=${k} selected=${f.tier === k}>${l}</option>`)}</select></label>
+      <label class="fl grow"><span>Type</span><select onChange=${set("category")}><option value="">—</option>${cats.map((c) => html`<option value=${c} selected=${f.category === c}>${c}</option>`)}</select></label>
+    </div>
+    ${F("address", "Street address *", { placeholder: "123 Main St, Suite 4" })}
+    <div class="row">${F("city", "Town")}${F("zip", "ZIP", { inputmode: "numeric", maxlength: 10 })}</div>
+    <div class="row">${F("phone", "Phone", { type: "tel" })}${F("website", "Website")}</div>
+    ${F("contact_text", "Contact (name and role, if known)")}
+    <label class="fl"><span>Where did this come from? * <small class="sub">(a person, an event, a website, a list; who told you and when)</small></span>
+      <textarea rows="2" value=${f.source_note} onInput=${set("source_note")} placeholder="e.g. Met Dr. Patel at the VIVA conference, 12/12 · referral from Dr. Gelbfish · their website"></textarea></label>
+    <label class="fl"><span>Source links (optional, one per line)</span><textarea rows="2" value=${f.links} onInput=${set("links")} placeholder="https://… (their site, NPI registry, a directory listing)"></textarea></label>
+    ${F("notes", "Notes")}
+    <p class="sub small">Never guess an email or phone: enter only what a source gave you. Accounts you add show "Added in CRM" and are not on the map until they have a location.</p>
+    ${err && html`<p class="late" role="alert">${err}</p>`}
+    <div class="row"><button class="btn primary" type="submit" disabled=${busy}>${busy ? "Saving…" : "Add account"}</button><button class="link" type="button" onClick=${close}>Cancel</button></div>
+  </form></div>`;
+}
+
+function SourceLine({ a }) {
+  if (a.kind === "corporate") return html`<p class="srcline">Source: built from ${a.sites.length} researched site${a.sites.length === 1 ? "" : "s"} of ${a.chain ? a.chain.name : "this chain"}; each site lists its own sources.</p>`;
+  const s = a.site;
+  if (!s || !s.id) return "";
+  if (s.manual) return html`<p class="srcline">Source: <b>${s.source_note}</b> · added by ${userName(s.added_by) || "—"} on ${fmtDate((s.added_at || "").slice(0, 10))}${s.sources.length ? html` · <a href=${"#account/" + a.id} onClick=${(e) => { e.preventDefault(); const el = document.getElementById("sources-" + s.id); if (el) { el.parentElement.open = true; el.scrollIntoView({ block: "start" }); } }}>${s.sources.length} link${s.sources.length === 1 ? "" : "s"}</a>` : ""}</p>`;
+  const area = (S.R().area_notes || {})[s.state + "/" + s.area_slug] || {};
+  return html`<p class="srcline">Source: research list ${s.state} · ${shortArea(s.area)}${s.searched_on || area.searched_on ? " (searched " + fmtDate(s.searched_on || area.searched_on) + ")" : ""} ·
+    <a href=${"#account/" + a.id} onClick=${(e) => { e.preventDefault(); const el = document.getElementById("sources-" + s.id); if (el) { el.parentElement.open = true; el.scrollIntoView({ block: "start" }); } }}>${s.sources.length} source${s.sources.length === 1 ? "" : "s"}</a>
+    ${s.flags.length ? html` · <span class="flag light">${s.flags.length} to verify</span>` : ""}</p>`;
+}
+
 function ResearchCard({ s, open }) {
   const web = s.website && linkify(s.website);
-  return html`<details class="rcbox" open=${open}><summary>Research · ${s.id}</summary><dl class="rc">
+  return html`<details class="rcbox" open=${open}><summary id="sources-${s.id}">${s.manual ? "Added in the CRM" : "Research"} · ${s.id}</summary><dl class="rc">
+    ${s.manual && html`<dt>Where it came from</dt><dd><b>${s.source_note}</b><div class="sub small">Added by ${userName(s.added_by) || "—"} on ${fmtDate((s.added_at || "").slice(0, 10))}</div></dd>`}
     <dt>Type</dt><dd>${s.type}</dd>
     <dt>Specialties</dt><dd>${s.specialties || "—"}</dd>
     <dt>Address</dt><dd>${s.address}</dd>

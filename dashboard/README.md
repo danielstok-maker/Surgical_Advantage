@@ -38,6 +38,7 @@ Writes `dashboard/data/research.json` (+ `research.js`, the same data for openin
 Targeted → Contacted → Qualified → Invoices received → Report approved → Report delivered → Membership signed → Onboarding → Savings verified, plus Lost / Not now (reason + revisit date). Exit checkpoints per stage come from the spec. Moving on with boxes unticked asks for a reason. Stalled after 14 days (Onboarding 30, Savings verified 90; adjustable). New ASC builds swap "Invoices received" for "Opening list received". "Invoices received" and "Report approved" are manual checkboxes until the invoice section exists.
 
 ## Rules
+- **Every account says where its information came from.** Research accounts show their research list, search date and sources under the name; accounts added by hand (Accounts → + Add account) must give a source (who, what, when; links optional) and show it the same way, marked "Added in CRM". Contacts added or edited need a source too.
 - Nothing is ever sent from this tool. No contact details are invented; every site shows its sources.
 - Invoices and prices (step 3b) live in the app's data store only, never in git. They are internal: for before/after savings per client and averages across clients, never shown to other prospects. Research size is shown as a signal (ORs, Medicare-certified, sites).
 

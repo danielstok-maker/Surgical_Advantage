@@ -10,7 +10,7 @@
   let IDX = null, builtAt = -1;
   function build() {
     const R = S().R(), D = S().D();
-    const n = Object.keys(D.contacts).length + Object.keys(D.contact_edits).length;
+    const n = Object.keys(D.contacts).length + Object.keys(D.contact_edits).length + "|" + R.accounts.length;
     if (IDX && builtAt === n) return IDX;
     const vocab = new Map();          // word -> Map(accountId -> best field weight)
     const docs = new Map();           // accountId -> {name, town, phones, hay}

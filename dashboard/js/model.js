@@ -61,6 +61,7 @@ SA.PERMISSIONS = [
   { key: "log_activity", name: "Log calls, visits, emails, notes" },
   { key: "edit_others_activity", name: "Edit or delete other people's activity" },
   { key: "manage_contacts", name: "Add and edit contacts" },
+  { key: "add_accounts", name: "Add new accounts by hand (with their source)" },
   { key: "upload_documents", name: "Upload documents" },
   { key: "merge_accounts", name: "Group sites under a parent account" },
   { key: "run_import", name: "Run “Import latest”" },
@@ -73,7 +74,7 @@ SA.DEFAULT_ROLES = {
   Admin: Object.fromEntries(SA.PERMISSIONS.map((p) => [p.key, true])),
   Rep: {
     edit_own: true, edit_any: true, assign_owner: false, move_stage: true, skip_checkpoint: true, close_reopen: true,
-    log_activity: true, edit_others_activity: false, manage_contacts: true, upload_documents: true, merge_accounts: true,
+    log_activity: true, edit_others_activity: false, manage_contacts: true, add_accounts: true, upload_documents: true, merge_accounts: true,
     run_import: false, resolve_quality: false, export: true, view_reports: false, manage_users: false,
   },
 };

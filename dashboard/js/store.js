@@ -17,7 +17,7 @@
   const clone = (x) => JSON.parse(JSON.stringify(x));
 
   /* Collections of rep data. Each record is one document `<collection>/<id>` in the shared store. */
-  const COLS = ["accounts", "opportunities", "stage_changes", "activities", "contacts", "contact_edits",
+  const COLS = ["manual", "accounts", "opportunities", "stage_changes", "activities", "contacts", "contact_edits",
                 "documents", "issue_resolutions", "users", "roles", "meta", "audit"];
   function blank() {
     const D = Object.fromEntries(COLS.map((c) => [c, {}]));
@@ -106,8 +106,44 @@
     R.issues.forEach((i) => (IX.issuesBySite[i.site_id] = IX.issuesBySite[i.site_id] || []).push(i));
     R.contacts.forEach((c) => (IX.contactsByAccount[c.account_id] = IX.contactsByAccount[c.account_id] || []).push(c));
   }
+  /* Accounts added by hand (collection "manual"): merged into the research lists so every view treats them alike.
+     Each one must say where its information came from. IDs: SA-M… / SI-M…, permanent like the research ones. */
+  const RS = { sites: [], accounts: [] };   // the research snapshot as delivered
+  let manualSig = "";
+  function mergeManual() {
+    const list = Object.values(D.manual || {}).filter((m) => m && m.id && !m.deleted);
+    const sig = list.map((m) => m.id + (m.updated || "")).sort().join("|");
+    if (sig === manualSig && R.accounts.length) return;
+    manualSig = sig;
+    const ms = list.map((m) => ({
+      id: m.site_id, account_id: m.id, chain_id: "", kind: "primary", manual: true, facility: m.facility, tier: m.tier,
+      type: m.type || m.category, category: m.category, specialties: m.specialties || "", address: m.address, address_primary: m.address,
+      city: m.city || "", zip: m.zip || "", state: m.state, area: m.area || "", area_slug: m.area_slug || "",
+      phone: m.phone || "", phone_primary: (m.phone || "").replace(/\D/g, "").slice(0, 10), website: m.website || "", website_note: m.website ? "" : "Not given",
+      website_status: m.website ? "found" : "unknown", email: m.email || "", contact_text: m.contact_text || "", notes: m.notes || "",
+      chain_raw: "", chain_parent: "", chain_others: [], chain_unsure: false, research_status: "Added in the CRM",
+      sources: m.sources || [], source_note: m.source_note, added_by: m.added_by, added_at: m.added_at,
+      flags: [], size_signal: [], lat: null, lng: null, geo_precision: "", source_file: "", searched_on: "",
+      mentioned_states: [], referral_source: false, medicare: null }));
+    const ma = list.map((m) => ({
+      id: m.id, kind: "facility", manual: true, name: m.facility, tier: m.tier, category: m.category, state: m.state, area: m.area || "",
+      area_slug: m.area_slug || "", chain_id: "", site_ids: [m.site_id], pitch_via_chain: false,
+      suggested_priority: { A: "P1", B: "P2" }[m.tier] || "P3", states: [m.state], areas: m.area ? [m.area] : [], mentioned_states: [], multi_state: false }));
+    R.sites = RS.sites.concat(ms); R.accounts = RS.accounts.concat(ma);
+    index();
+    if (SA.search) SA.search.invalidate();
+  }
+  function addAccount(f) {
+    const id = uid("SA-M"), sid = id.replace(/^SA-M/, "SI-M");
+    const rec = Object.assign({}, f, { id, site_id: sid, added_by: me().id, added_at: nowIso() });
+    const done = put("manual", id, rec);
+    audit("Account", id, "added by hand", null, f.facility + " · source: " + f.source_note, id);
+    return { id, done };
+  }
+
   let C = {};                    // caches derived from rep data
   function caches() {
+    if (RS.sites.length) mergeManual();
     C = { lastAct: {}, children: {}, oppByAcc: {} };
     Object.values(D.activities).forEach((x) => { if (!C.lastAct[x.account_id] || C.lastAct[x.account_id] < x.date) C.lastAct[x.account_id] = x.date; });
     Object.entries(D.accounts).forEach(([id, v]) => { if (v.parent_account_id) (C.children[v.parent_account_id] = C.children[v.parent_account_id] || []).push(id); });
@@ -275,11 +311,11 @@
   }
   function pendingImport() {
     const seen = researchSeen();
-    if (!seen) return { first: true, added: R.sites, changed: [], gone: [], generated_at: R.generated_at };
+    if (!seen) return { first: true, added: RS.sites, changed: [], gone: [], generated_at: R.generated_at };
     if (seen.generated_at === R.generated_at) return null;
     const added = [], changed = [], gone = [];
     const now = new Set();
-    R.sites.forEach((s) => {
+    RS.sites.forEach((s) => {
       now.add(s.id);
       if (!(s.id in seen.hashes)) added.push(s);
       else if (seen.hashes[s.id] !== siteHash(s)) changed.push(s);
@@ -291,7 +327,7 @@
   function acceptImport() {
     const prev = researchSeen();
     return put("meta", "research_seen", { generated_at: R.generated_at, first: (prev && prev.first) || today(), at: nowIso(), by: me().id,
-                                    hashes: Object.fromEntries(R.sites.map((s) => [s.id, siteHash(s)])) })
+                                    hashes: Object.fromEntries(RS.sites.map((s) => [s.id, siteHash(s)])) })
       .then((r) => { if (r.ok) audit("Import", R.generated_at, "accepted", null, R.sites.length + " sites"); return r; });
   }
 
@@ -382,6 +418,7 @@
       snap = window.SA_RESEARCH;
     }
     Object.assign(R, snap);
+    RS.sites = snap.sites; RS.accounts = snap.accounts;
     index();
     loadLocal(); caches(); applyTheme();
     connectShared();               // lights up later if this page runs on claude.ai with the shared store
@@ -389,7 +426,7 @@
 
   SA.store = {
     boot, R: () => R, D: () => D, IX: () => IX, me, users, roles, settings, can, canEditAccount, accountView, openOpp, pitchable,
-    setAccount, moveStage, toggleCheck, logActivity, updateActivity, deleteActivity, addContact, editContact, contactsFor,
+    setAccount, addAccount, moveStage, toggleCheck, logActivity, updateActivity, deleteActivity, addContact, editContact, contactsFor,
     resolveIssue, timeline, pendingImport, acceptImport, saveUser, saveRole, saveSettings, exportTables, toCSV, restore, audit,
     auditEntries, today, daysBetween, uid,
     mode: () => mode, sharedStatus: () => sharedStatus, sharedError: () => sharedError, clearError() { sharedError = ""; emit(); },
