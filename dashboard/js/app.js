@@ -28,6 +28,8 @@ function useRoute() {
 function App() {
   useStore();
   const route = useRoute();
+  const [welcome, setWelcome] = useState(welcomeWanted);
+  if (welcome) return html`<${Welcome} done=${() => { setWelcome(false); if (!location.hash || location.hash === "#") location.hash = "dashboard"; }} />`;
   const [view, arg] = route.split("/");
   const pend = S.pendingImport();
   const nav = [["dashboard", "Dashboard"], ["accounts", "Accounts"], ["pipeline", "Pipeline"], ["chains", "Chains"], ["map", "Map"], ["admin", "Admin"], ["data", "Data & import"]];
@@ -59,6 +61,67 @@ function App() {
     ${!S.storageOk() && mode === "local" && html`<div class="banner warn"><div class="wrap">This browser is blocking storage, so changes will be lost when the page closes.</div></div>`}
     <main class=${"wrap" + (view === "pipeline" ? " wide" : "")}>${body}</main>
     <footer class="wrap foot">Prototype. Nothing is ever sent from this tool: calls, visits and emails are logged by hand. Research data is read-only and every facility shows its sources.</footer>`;
+}
+
+/* ---------------------------------------------------------------- welcome screen ("Light aurora", day sky) */
+const WELCOME_KEY = "sa_crm_welcomed";
+function welcomeWanted() {
+  if (/^#?account\//.test(location.hash)) return false;          // a deep link to an account goes straight there
+  try { return !sessionStorage.getItem(WELCOME_KEY); } catch (e) { return true; }
+}
+function Welcome({ done }) {
+  useStore();
+  const ref = window.htmPreact.useRef(null);
+  const me = S.me();
+  const today = S.today();
+  const mine = S.R().accounts.map((a) => S.accountView(a.id)).filter((a) => a.owner_id === me.id);
+  const due = mine.filter((a) => a.next_step_date && a.next_step_date <= today).length;
+  const line = due ? due + " next step" + (due > 1 ? "s" : "") + " due today" : mine.length ? mine.length + " account" + (mine.length > 1 ? "s" : "") + " in your name, nothing due today" : "No accounts in your name yet";
+  const close = () => { try { sessionStorage.setItem(WELCOME_KEY, "1"); } catch (e) {} done(); };
+  useEffect(() => {
+    const k = (e) => { if (e.key === "Enter" || e.key === "Escape") { e.preventDefault(); close(); } };
+    addEventListener("keydown", k);
+    const btn = ref.current && ref.current.querySelector(".wbtn"); if (btn) btn.focus();
+    // the sky: slow aurora bands on a canvas (adapted from coordination/brand/aurora-welcome-preview.html)
+    const c = ref.current && ref.current.querySelector("canvas"); if (!c) return () => removeEventListener("keydown", k);
+    const x = c.getContext("2d");
+    const k2 = { top: "#dcecfa", bot: "#f4f9fe", bands: [[106, 170, 217], [53, 112, 168], [120, 200, 230]], alpha: 0.55 };
+    let w = 0, h = 0, raf = 0, live = true;
+    const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const fit = () => { const r = Math.min(devicePixelRatio || 1, innerWidth < 700 ? 1 : 1.5); w = c.clientWidth; h = c.clientHeight; c.width = w * r; c.height = h * r; x.setTransform(r, 0, 0, r, 0, 0); draw(performance.now()); };
+    function draw(t) {
+      if (!w) return;
+      const g = x.createLinearGradient(0, 0, 0, h); g.addColorStop(0, k2.top); g.addColorStop(1, k2.bot); x.fillStyle = g; x.fillRect(0, 0, w, h);
+      k2.bands.forEach((col, b) => {
+        const base = h * (0.22 + b * 0.1), amp = h * 0.07, step = w < 700 ? 8 : 6;
+        for (let i = 0; i <= w; i += step) {
+          const p = i / w, y = base + Math.sin(p * 5 + t * 0.00035 * (b + 1) + b * 2) * amp + Math.sin(p * 11 - t * 0.0005 + b) * amp * 0.35;
+          const len = h * (0.28 + 0.12 * Math.sin(p * 7 + t * 0.0004 + b * 3));
+          const a = k2.alpha * (0.35 + 0.65 * Math.sin(p * 3.1 + t * 0.0003 + b) ** 2) * (0.6 + 0.4 * Math.sin(p * 17 + t * 0.001));
+          const gr = x.createLinearGradient(0, y - len * 0.15, 0, y + len);
+          gr.addColorStop(0, "rgba(" + col + ",0)"); gr.addColorStop(0.2, "rgba(" + col + "," + a + ")"); gr.addColorStop(1, "rgba(" + col + ",0)");
+          x.fillStyle = gr; x.fillRect(i, y - len * 0.15, Math.min(step, w - i), len * 1.15);
+        }
+      });
+    }
+    const loop = (t) => { if (!live) return; draw(t); if (!still && !document.hidden) raf = requestAnimationFrame(loop); };
+    const vis = () => { cancelAnimationFrame(raf); if (!document.hidden && !still) raf = requestAnimationFrame(loop); };
+    const ro = new ResizeObserver(fit); ro.observe(c); fit();
+    if (!still) raf = requestAnimationFrame(loop);
+    document.addEventListener("visibilitychange", vis);
+    return () => { live = false; cancelAnimationFrame(raf); ro.disconnect(); document.removeEventListener("visibilitychange", vis); removeEventListener("keydown", k); };
+  }, []);
+  return html`<div class="welcome" ref=${ref} role="dialog" aria-modal="true" aria-labelledby="w-title" onClick=${(e) => { if (!e.target.closest(".wcard") || e.target.closest(".wbtn")) close(); }}>
+    <canvas aria-hidden="true"></canvas>
+    <div class="wcard">
+      <span class="wlogo"><img src="assets/logo.png" alt="Surgical Advantage" /></span>
+      <h1 id="w-title">Welcome back, ${me.name.split(" ")[0]}</h1>
+      <p class="wsub">Surgical Advantage CRM</p>
+      <div class="wwho"><span class="wav">${me.initials}</span><span><b>${me.name}</b><small>${me.role} · ${line}</small></span></div>
+      <button class="wbtn" type="button">Open the CRM</button>
+      <p class="wfine">Signed in with your Claude account</p>
+    </div>
+  </div>`;
 }
 
 function HeaderSearch() {
