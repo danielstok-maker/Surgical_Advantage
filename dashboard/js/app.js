@@ -521,7 +521,7 @@ const DB_KEY = "sa_crm_dash";
 const addDays = (d, n) => { const x = new Date(d + "T12:00:00"); x.setDate(x.getDate() + n); return x.getFullYear() + "-" + String(x.getMonth() + 1).padStart(2, "0") + "-" + String(x.getDate()).padStart(2, "0"); };
 function Dashboard() {
   const v = useStore();
-  const [scope, setScope] = useState(() => { try { return localStorage.getItem(DB_KEY) || "team"; } catch (e) { return "team"; } });
+  const [scope, setScope] = useState(() => { try { return localStorage.getItem(DB_KEY) || "me"; } catch (e) { return "me"; } });
   const [states, setStates] = useState([]);
   const setSc = (x) => { setScope(x); try { localStorage.setItem(DB_KEY, x); } catch (e) {} };
   const today = S.today(), wk = addDays(today, -6), mo = addDays(today, -29), soon = addDays(today, 7), rv = addDays(today, 30);
@@ -565,80 +565,66 @@ function Dashboard() {
   });
   const Tile = ({ n, label, sub, href, warn }) => html`<a class=${"tile" + (warn && n ? " warn" : "")} href=${href || "#dashboard"}><b>${n.toLocaleString()}</b><span>${label}</span>${sub && html`<small>${sub}</small>`}</a>`;
   const AccLink = ({ a }) => html`<a href=${"#account/" + a.id}>${a.name}</a> <span class=${tierClass(a.tier)}>${a.tier}</span>`;
-  const scopeName = scope === "team" ? "the team" : scope === "me" ? "you" : userName(scope);
+  const scopeName = scope === "team" ? "the whole team" : scope === "me" ? "your accounts" : userName(scope) + "'s accounts";
+  // one "To do" list: overdue / due-today next steps, revisits that have come due, stalled accounts (one row per account)
+  const todo = new Map();
+  const addTodo = (a, kind, label, sortKey) => { const t = todo.get(a.id) || { a, reasons: [], key: sortKey }; t.reasons.push({ kind, label }); t.key = t.key < sortKey ? t.key : sortKey; todo.set(a.id, t); };
+  overdue.forEach((a) => addTodo(a, a.next_step_date < today ? "late" : "due", (a.next_step_date < today ? "Overdue since " + fmtDate(a.next_step_date) : "Due today") + ": " + (a.next_step || "next step"), "1" + a.next_step_date));
+  revisits.filter((a) => a.opp.revisit_date <= today).forEach((a) => addTodo(a, a.opp.revisit_date < today ? "late" : "due", "Revisit " + (a.opp.revisit_date < today ? "was due " : "due ") + fmtDate(a.opp.revisit_date) + " (was Not now)", "2" + a.opp.revisit_date));
+  stalled.forEach((a) => addTodo(a, "late", "Stalled " + a.days_in_stage + " days in " + SA.stageName(a.stage, a.new_build), "3" + String(999 - Math.min(999, a.days_in_stage)).padStart(3, "0")));
+  const todos = [...todo.values()].sort((x, y) => x.key.localeCompare(y.key));
+  const [showAll, setShowAll] = useState(false);
+  const soonCount = due.length - overdue.length;
   return html`
     <div class="page-head">
-      <div><h1>Dashboard</h1><p class="sub">${today === S.today() ? "Today, " + fmtDate(today) : ""} · showing ${scopeName}${states.length ? " in " + states.join(", ") : ""}</p></div>
+      <div><h1>Dashboard</h1><p class="sub">${fmtDate(today)} · ${scopeName}${states.length ? " in " + states.join(", ") : ""}</p></div>
       <div class="row">
-        <div class="seg">${[["team", "Team"], ["me", "Mine"]].concat(users.map((u) => [u.id, u.name])).map(([k, l]) => html`<label class=${scope === k ? "on" : ""}><input type="radio" name="dscope" checked=${scope === k} onChange=${() => setSc(k)} />${l}</label>`)}</div>
+        <div class="seg">${[["me", "Mine"], ["team", "Team"]].concat(users.map((u) => [u.id, u.name])).map(([k, l]) => html`<label class=${scope === k ? "on" : ""}><input type="radio" name="dscope" checked=${scope === k} onChange=${() => setSc(k)} />${l}</label>`)}</div>
         <${MultiSel} id="d-state" label="State" value=${states} onChange=${setStates} opts=${["NY", "NJ", "PA", "CT", "FL"]} />
       </div>
     </div>
-    <div class="tiles">
-      <${Tile} n=${worked.length} label="Being worked" sub=${"past Targeted, of " + open.length.toLocaleString() + " open"} href="#pipeline" />
-      <${Tile} n=${acts7.length} label="Calls, visits & emails" sub="logged in the last 7 days" />
-      <${Tile} n=${overdue.length} label="Next steps due" sub="today or overdue" warn=${true} />
+    <div class="tiles four">
+      <${Tile} n=${todos.length} label="To do" sub="due, revisits and stalled" warn=${true} />
+      <${Tile} n=${worked.length} label="Being worked" sub=${"of " + open.length.toLocaleString() + " in the pipeline"} href="#pipeline" />
       <${Tile} n=${stalled.length} label="Stalled" sub="over the stage's day limit" warn=${true} href="#pipeline" />
-      <${Tile} n=${revisits.length} label="Revisits" sub="Not now, due within 30 days" />
       <${Tile} n=${members.length} label="Members" sub="Membership signed or later" />
     </div>
-    <div class="dgrid">
+    <section class="panel stagebar" aria-label="Pipeline by stage">
+      ${byStage.map(({ st, list }) => html`<a href="#pipeline" class=${"sb" + (list.length ? "" : " zero")} title=${st.name + ": " + list.length}><b>${list.length.toLocaleString()}</b><span>${st.n}. ${SA.stageName(st.key)}</span>${list.some((a) => a.stalled) ? html`<i class="late">${list.filter((a) => a.stalled).length} stalled</i>` : ""}</a>`)}
+      <a href="#pipeline" class=${"sb closedsb" + (closed.length ? "" : " zero")}><b>${closed.length}</b><span>Lost / Not now</span></a>
+    </section>
+    <div class="dgrid simple">
       <section class="panel">
-        <h2>Pipeline by stage</h2>
-        <p class="small"><b>${byStage[0].list.length.toLocaleString()}</b> ${byStage[0].list.length === 1 ? "account is" : "accounts are"} at <b>1. Targeted</b> (not drawn: it would dwarf the rest).</p>
-        <div class="bars" role="table" aria-label="Open accounts by stage">
-          ${byStage.slice(1).concat([{ st: { key: "closed", n: "", name: "Lost / Not now" }, list: closed }]).map(({ st, list }) => { const stl = list.filter((a) => a.stalled).length;
-            return html`<div class="bar" role="row" title=${list.length + " accounts" + (stl ? ", " + stl + " stalled" : "")}>
-              <span class="bl" role="cell">${st.n ? st.n + ". " : ""}${st.name}</span>
-              <span class="bt" role="cell"><i style=${"width:" + (list.length / maxBar * 100) + "%"}></i></span>
-              <span class="bn" role="cell">${list.length}${stl ? html` <small class="late">${stl} stalled</small>` : ""}</span></div>`; })}
-        </div>
-        ${!worked.length && !closed.length && html`<p class="sub small">Nothing has moved past Targeted yet: bars fill in as accounts are worked.</p>`}
-      </section>
-      <section class="panel">
-        <h2>Next steps</h2>
-        ${!due.length ? html`<p class="sub">No next steps due in the coming week.</p>` : html`<ul class="dl">${due.slice(0, 12).map((a) => html`<li>
-            <span class=${a.next_step_date <= today ? "late" : "sub"}>${a.next_step_date < today ? "Overdue " : ""}${fmtDate(a.next_step_date)}</span>
-            <div><${AccLink} a=${a} /><div class="meta">${a.next_step}${a.owner_id ? " · " + userName(a.owner_id) : " · unowned"}</div></div></li>`)}</ul>
-          ${due.length > 12 && html`<p class="sub small">${due.length - 12} more in the accounts list (Flags → Next step due).</p>`}`}
-      </section>
-      <section class="panel wide2">
-        <h2>By person</h2>
-        ${!users.some((u) => u.role === "Rep") && html`<p class="small">No reps yet: ${users.length > 1 ? users.slice(0, -1).map((u) => u.name).join(", ") + " and " + users[users.length - 1].name : users.map((u) => u.name).join("")} ${users.length === 1 ? "is an admin" : "are admins"}. Reps you add later appear here too.</p>`}
-        <div class="scroll"><table class="kvt"><thead><tr><th>Owner</th><th>Role</th><th>Accounts</th><th>Being worked</th><th>Members</th><th>Stalled</th><th>Due now</th><th>Logged 7 days</th><th>30 days</th><th>Last logged</th></tr></thead>
-          <tbody>${reps.map((r) => html`<tr><td><b>${r.name}</b></td><td class="sub">${r.role || "—"}</td><td>${r.owned}</td><td>${r.worked}</td><td>${r.members}</td><td class=${r.stalled ? "late" : ""}>${r.stalled}</td><td class=${r.due ? "late" : ""}>${r.due}</td>
-            <td>${r.a7 ?? "—"}</td><td>${r.a30 ?? "—"}</td><td>${r.last ? fmtDate(r.last) : "—"}</td></tr>`)}</tbody></table></div>
-        <p class="sub small">One row per person who can own accounts (admins and reps). "Logged" counts calls, visits, emails and notes the person entered. Accounts are those carrying a pitch (chain sites count under their chain).</p>
-      </section>
-      <section class="panel">
-        <h2>Stalled</h2>
-        ${!stalled.length ? html`<p class="sub">Nothing stalled.</p>` : html`<ul class="dl">${stalled.slice(0, 10).map((a) => html`<li><span class="late">${a.days_in_stage}d</span>
-          <div><${AccLink} a=${a} /><div class="meta">${SA.stageName(a.stage, a.new_build)} (limit ${S.settings().stall[a.stage]}d)${a.owner_id ? " · " + userName(a.owner_id) : " · unowned"}</div></div></li>`)}</ul>`}
-      </section>
-      <section class="panel">
-        <h2>Revisits coming up</h2>
-        ${!revisits.length ? html`<p class="sub">No "Not now" accounts due for a revisit in the next 30 days.</p>` : html`<ul class="dl">${revisits.slice(0, 10).map((a) => html`<li>
-          <span class=${a.opp.revisit_date <= today ? "late" : "sub"}>${fmtDate(a.opp.revisit_date)}</span><div><${AccLink} a=${a} /><div class="meta">${a.opp.lost_reason}</div></div></li>`)}</ul>`}
+        <div class="pipe-head"><h2>To do</h2>${soonCount > 0 && html`<span class="sub small">${soonCount} more next step${soonCount === 1 ? "" : "s"} due this week</span>`}</div>
+        ${!todos.length ? html`<p class="sub">Nothing due, no revisits and nothing stalled${scope === "me" ? " for you" : ""}. ${scope === "me" && !all.some((a) => a.owner_id === meId) ? "No accounts are in your name yet: assign some on the Accounts page." : ""}</p>`
+          : html`<ul class="dl todo">${todos.slice(0, showAll ? 100 : 8).map((t) => html`<li>
+              <span class=${t.reasons.some((r) => r.kind === "late") ? "late" : "due"}>${t.reasons.some((r) => r.kind === "late") ? "Late" : "Today"}</span>
+              <div><${AccLink} a=${t.a} /><div class="meta">${t.reasons.map((r) => r.label).join(" · ")}${scope !== "me" ? (t.a.owner_id ? " · " + userName(t.a.owner_id) : " · unowned") : ""}</div></div></li>`)}</ul>
+            ${todos.length > 8 && html`<button class="link" onClick=${() => setShowAll(!showAll)}>${showAll ? "Show fewer" : "Show all " + todos.length}</button>`}`}
       </section>
       <section class="panel">
         <h2>Best untouched leads</h2>
-        <p class="sub small">Research tier A, still Targeted, nothing logged, ranked by Medicare 2024 office services (PAD, vein, dialysis access, embolization).</p>
-        ${!leads.length ? html`<p class="sub">None left with Medicare volume on file.</p>` : html`<ol class="dl num">${leads.slice(0, 10).map((a) => html`<li><span class="mi">${a.medicare_total.toLocaleString()}</span>
+        <p class="sub small">Research tier A, not yet contacted, most Medicare office procedures first.</p>
+        ${!leads.length ? html`<p class="sub">None left with Medicare volume on file.</p>` : html`<ol class="dl num">${leads.slice(0, 5).map((a) => html`<li><span class="mi">${a.medicare_total.toLocaleString()}</span>
           <div><${AccLink} a=${a} /><div class="meta">${a.state} · ${shortArea(a.area)}${a.owner_id ? " · " + userName(a.owner_id) : " · unowned"}</div></div></li>`)}</ol>
-          <p class="small"><a href="#accounts" onClick=${() => { try { localStorage.setItem("sa_crm_filters", JSON.stringify(Object.assign({}, blankFilters, { tier: ["A"], flag: "@medicare", sort: "medicare" }))); } catch (e) {} }}>See all ${leads.length} in the accounts list</a></p>`}
+          <p class="small"><a href="#accounts" onClick=${() => { try { localStorage.setItem("sa_crm_filters", JSON.stringify(Object.assign({}, blankFilters, { tier: ["A"], flag: "@medicare", sort: "medicare" }))); } catch (e) {} }}>See all ${leads.length}</a></p>`}
       </section>
-      <section class="panel">
-        <h2>Recent activity</h2>
-        ${!acts.length ? html`<p class="sub">Nothing logged yet.</p>` : html`<ul class="dl">${acts.slice(0, 10).map((x) => { const a = S.accountView(x.account_id); return html`<li><span class="sub">${fmtDate(x.date)}</span>
-          <div><b>${(SA.ACTIVITY_TYPES.find((t) => t.key === x.type) || {}).name}</b> · ${a ? html`<a href=${"#account/" + a.id}>${a.name}</a>` : x.account_id}
-          <div class="meta">${userName(x.by)}${x.outcome ? " · " + x.outcome : ""}</div></div></li>`; })}</ul>`}
-      </section>
-      <section class="panel wide2">
-        <h2>Coverage by state</h2>
-        <div class="scroll"><table class="kvt"><thead><tr><th>State</th><th>Accounts</th><th>Research tier A</th><th>Being worked</th><th>Unowned</th><th>Members</th></tr></thead>
-          <tbody>${cov.map((c) => html`<tr><td><b>${c.st}</b></td><td>${c.n}</td><td>${c.a}</td><td>${c.worked} <small class="sub">${c.n ? Math.round(c.worked / c.n * 100) : 0}%</small></td><td>${c.unowned}</td><td>${c.members}</td></tr>`)}</tbody></table></div>
-      </section>
-    </div>`;
+    </div>
+    <details class="panel more">
+      <summary><b>More detail</b> <span class="sub small">team, coverage by state, recent activity</span></summary>
+      <h2>By person</h2>
+      ${!users.some((u) => u.role === "Rep") && html`<p class="small sub">No reps yet: ${users.length > 1 ? users.slice(0, -1).map((u) => u.name).join(", ") + " and " + users[users.length - 1].name : users.map((u) => u.name).join("")} ${users.length === 1 ? "is an admin" : "are admins"}.</p>`}
+      <div class="scroll"><table class="kvt"><thead><tr><th>Owner</th><th>Accounts</th><th>Being worked</th><th>Members</th><th>Stalled</th><th>Due now</th><th>Logged, 7 days</th><th>Last logged</th></tr></thead>
+        <tbody>${reps.map((r) => html`<tr><td><b>${r.name}</b></td><td>${r.owned}</td><td>${r.worked}</td><td>${r.members}</td><td class=${r.stalled ? "late" : ""}>${r.stalled}</td><td class=${r.due ? "late" : ""}>${r.due}</td>
+          <td>${r.a7 ?? "—"}</td><td>${r.last ? fmtDate(r.last) : "—"}</td></tr>`)}</tbody></table></div>
+      <h2>Coverage by state</h2>
+      <div class="scroll"><table class="kvt"><thead><tr><th>State</th><th>Accounts</th><th>Research tier A</th><th>Being worked</th><th>Unowned</th><th>Members</th></tr></thead>
+        <tbody>${cov.map((c) => html`<tr><td><b>${c.st}</b></td><td>${c.n}</td><td>${c.a}</td><td>${c.worked} <small class="sub">${c.n ? Math.round(c.worked / c.n * 100) : 0}%</small></td><td>${c.unowned}</td><td>${c.members}</td></tr>`)}</tbody></table></div>
+      <h2>Recent activity</h2>
+      ${!acts.length ? html`<p class="sub">Nothing logged yet.</p>` : html`<ul class="dl">${acts.slice(0, 10).map((x) => { const ac = S.accountView(x.account_id); return html`<li><span class="sub">${fmtDate(x.date)}</span>
+        <div><b>${(SA.ACTIVITY_TYPES.find((t) => t.key === x.type) || {}).name}</b> · ${ac ? html`<a href=${"#account/" + ac.id}>${ac.name}</a>` : x.account_id}
+        <div class="meta">${userName(x.by)}${x.outcome ? " · " + x.outcome : ""}</div></div></li>`; })}</ul>`}
+    </details>`;
 }
 
 /* ================================================================ pipeline board */

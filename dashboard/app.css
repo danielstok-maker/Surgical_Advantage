@@ -408,3 +408,21 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
 .csrc{display:inline-block;font-size:12px;border-radius:999px;padding:0 8px;background:var(--rule2);color:var(--mute)}
 .csrc a{color:inherit}
 .csrc.ok{background:var(--a-bg);color:var(--a)}
+/* simpler dashboard */
+.tiles.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:700px){.tiles.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stagebar{display:flex;gap:6px;overflow-x:auto;padding:10px;margin-bottom:16px;scroll-snap-type:x proximity}
+.sb{flex:1 0 92px;display:flex;flex-direction:column;gap:1px;padding:8px 10px;border-radius:12px;background:var(--panel);border:1px solid var(--edge);text-decoration:none;scroll-snap-align:start}
+.sb b{font-size:20px;font-weight:700;color:var(--brand-deep);font-variant-numeric:tabular-nums}
+.sb span{font-size:12px;color:var(--mute);line-height:1.2}
+.sb i{font-style:normal;font-size:11px}
+.sb.zero b{color:var(--mute);font-weight:500}
+.sb:hover{border-color:var(--brand)}
+.closedsb{margin-left:6px}
+.dgrid.simple{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.todo li>span:first-child{font-weight:700;font-size:12px}
+.todo .due{color:var(--amber)}
+.more{margin-top:16px}
+.more summary{cursor:pointer;padding:2px 0}
+.more[open] summary{margin-bottom:8px}
+@media(max-width:800px){.dgrid.simple{grid-template-columns:minmax(0,1fr)}}
