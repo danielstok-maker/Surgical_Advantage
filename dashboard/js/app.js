@@ -42,7 +42,7 @@ function App() {
   return html`
     <header class="top">
       <div class="top-in">
-        <a class="brand" href="#accounts"><b>Surgical Advantage</b><span>CRM prototype</span></a>
+        <a class="brand" href="#dashboard" aria-label="Surgical Advantage CRM, dashboard"><img src="assets/logo.png" alt="Surgical Advantage" width="115" height="52" /><span>CRM</span></a>
         <nav>${nav.map(([k, n]) => html`<a href=${"#" + k} class=${view === k || (k === "accounts" && view === "account") ? "on" : ""}>${n}</a>`)}</nav>
         <span class=${"sync " + (mode === "shared" ? st : "local")} title=${mode === "shared" ? "Saved in the page's shared store: everyone on the team sees the same data" : "Saved in this browser only"}>
           ${mode === "shared" ? (st === "live" ? "Shared · live" : st === "error" ? "Shared · offline" : "Shared · connecting") : "This browser only"}</span>
