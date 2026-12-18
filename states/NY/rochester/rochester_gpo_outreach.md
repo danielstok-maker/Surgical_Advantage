@@ -25,7 +25,7 @@ Monroe County plus Ontario, Wayne, Livingston and Genesee counties. THIN AREA, N
 | 9 | C | Unity Linden Oaks Surgery Center, LLC (Linden Oaks Surgery Center) | Multi-specialty ASC (6 ORs), Rochester Regional Health | 10 Hagen Dr, Suite 110, Rochester, NY 14625 | (585) 267-8200 (NPI); alt. (585) 721-4680 (CMS) | Michael Doyle – Administrator (NPI 1730140237); Thomas Crilly – CFO (NPI 1194091801); RRH supply chain |
 | 10 | C | Gastroenterology Group of Rochester, LLP (GI Alliance), incl. Greater Rochester Digestive & Liver Diseases Center | GI group + endoscopy center (NPI coded as ASC; not a Medicare ASC); GI Alliance member | 2080 S Clinton Ave, Rochester, NY 14618 (practice); endoscopy center 222 Alexander St, Suite 3100 (alt. Suite 5000), Rochester, NY 14607 | (585) 271-2800 (alt. (585) 325-2390 for the Alexander St center, NPI) | Dr. Anil Sharma – Managing Partner (NPI authorized official, GGR LLP); Dr. William Chey – Medical Director of the Alexander St center (NPI, may be dated) |
 | 11 | C | USA Vein Clinics – Rochester (USA Clinics Group) | National vein OBL chain | 1892 S Winton Rd, Suite 190B, Rochester (Brighton), NY 14618 | (585) 505-8255 | Corporate supply chain (USA Clinics Group) |
-| 12 | C | Borg & Ide Imaging (RadNet) | Imaging group with interventional radiology services (RadNet-owned) | Saredon Place and other Rochester-area sites (radnet.com/borg-and-ide/locations); Ridgeway Ave site lists vascular & IR | Use radnet.com/borg-and-ide scheduling line | RadNet corporate supply chain |
+| 12 | C | Borg & Ide Imaging (RadNet) | Imaging group with interventional radiology services (RadNet-owned) | 1 Saredon Pl, Suite 200, Rochester, NY 14606 | Use radnet.com/borg-and-ide scheduling line | RadNet corporate supply chain |
 | 13 | C | FLH Medical, PC – Gastroenterology (Finger Lakes Health) | Hospital-system GI practice with office endoscopy (Ontario County) | 1150 State Route 5 & 20, Geneva, NY 14456 (Ontario County) | (315) 787-5310 | Wendy Disbrow – CAO (NPI authorized official); Dr. Christine Yu – gastroenterologist |
 
 ## Facility details
@@ -192,15 +192,15 @@ Monroe County plus Ontario, Wayne, Livingston and Genesee counties. THIN AREA, N
 ### 12. Borg & Ide Imaging (RadNet)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
-- **Address:** Saredon Place and other Rochester-area sites (radnet.com/borg-and-ide/locations); Ridgeway Ave site lists vascular & IR
+- **Address:** 1 Saredon Pl, Suite 200, Rochester, NY 14606
 - **Phone:** Use radnet.com/borg-and-ide scheduling line
 - **Website:** radnet.com/borg-and-ide
 - **Contact:** RadNet corporate supply chain
 - **Email:** Not public
 - **Specialties:** Diagnostic imaging; vascular & interventional radiology at some sites
 - **Chain:** RadNet
-- **Notes:** RadNet bought the Ide Group (2006) and Borg Imaging (2007). Lists IR among services, but no office-setting IR billing found in 2024 Medicare data (Dr. Ihab Akladious, 2263 S Clinton Ave, bills IR codes in facility setting only). Low priority.
-- **Sources:** radnet.com/borg-and-ide/about-us; radnet.com/borg-and-ide/locations/saredon-place; healthimaging.com/node/25628 (RadNet acquisition); data.cms.gov Medicare Physician & Other Practitioners 2024 (NPI 1700035540)
+- **Notes:** RadNet bought the Ide Group (2006) and Borg Imaging (2007). Lists IR among services, but no office-setting IR billing found in 2024 Medicare data (Dr. Ihab Akladious, 2263 S Clinton Ave, bills IR codes in facility setting only). Low priority. 2026-12-18: address/ZIP corrected; was "Saredon Place and other Rochester-area sites (radnet.com/borg-and-ide/locations); Ridgeway Ave site lists vascular & IR". Saredon Place sits off Long Pond Rd just south of Ridgeway Ave (the site with vascular & IR); main line 585-241-6400. Practice NPI (Borg & Ide Imaging PC 1194714402) is at 2263 S Clinton Ave, Rochester; other sites at radnet.com/borg-and-ide/locations.
+- **Sources:** radnet.com/borg-and-ide/about-us; radnet.com/borg-and-ide/locations/saredon-place; healthimaging.com/node/25628 (RadNet acquisition); data.cms.gov Medicare Physician & Other Practitioners 2024 (NPI 1700035540); radnet.com/borg-and-ide/locations/saredon-place (1 Saredon Place, Suite 200, Rochester, NY 14606); wadsworth.org lab record (same address); npiregistry.cms.hhs.gov (NPI 1194714402)
 
 ---
 

@@ -464,8 +464,8 @@ Covers Alachua and Marion, plus Sumter (The Villages, Wildwood, Oxford, Lady Lak
 - **Contact:** Lily Tran, MD – Administrator, 65% owner
 - **Email:** Not public – call the office
 - **Specialties:** Endoscopy
-- **Notes:** Ismail A. Ismail 20%, Garth Otto George 15%. Website per AHCA profile (practice site shared with Lake Surgery & Endoscopy Center, Leesburg).
-- **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5439; npiregistry.cms.hhs.gov (NPI 1639105455)
+- **Notes:** Ismail A. Ismail 20%, Garth Otto George 15%. Website per AHCA profile (practice site shared with Lake Surgery & Endoscopy Center, Leesburg). 2026-12-18: address/ZIP checked – unchanged; NPI location 13838 N US Highway 441, Lady Lake, FL 32159-8904 (the CRM had read the street number 13838 as the ZIP).
+- **Sources:** quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=5439; npiregistry.cms.hhs.gov (NPI 1639105455); npiregistry.cms.hhs.gov (NPI 1639105455) – location address checked 2026-12-18
 
 ---
 

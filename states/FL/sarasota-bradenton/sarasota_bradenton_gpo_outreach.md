@@ -45,7 +45,7 @@ Covers Sarasota and Manatee counties: Sarasota, Bradenton, Venice, North Port, L
 | 29 | C | Laser & Surgical Services at Center for Sight (US Eye) | Ophthalmic ASC | 2601 S Tamiami Trl, Sarasota, FL 34239 | (941) 925-2020 (AHCA; alt. 373-6264) | David W. Shoemaker – Administrator/officer (AHCA); corporate procurement (US Eye) |
 | 30 | C | EHA Surgery Center Sarasota (Eye Health America) | Ophthalmic ASC | 4947 Clark Rd, Sarasota, FL 34233 | (941) 792-2020 (AHCA, shared with The Eye Associates) | Dianne Lynn Burdick – Administrator (AHCA); Kevin Becker – CFO (NPI) |
 | 31 | C | United Vein & Vascular Centers – Venice and University Park (Sarasota) | Vein/vascular chain (OBL) | 8029 Cooper Creek Blvd, Unit 104, University Park, FL 34201; 1314 E Venice Ave, Suite B, Venice, FL 34285 | (800) 991-6117 (UVVC central line, on the NPI records) | Corporate supply chain (UVVC, HQ Tampa). Local physicians on NPI: Dr. Adam Phillips, DO; Dr. Deepak Nair, MD; Dr. James Hubert, DO (University Park); Dr. Patricia Fletcher, MD (Venice) |
-| 32 | C | USA Vein Clinics – Sarasota (USA Clinics Group) | Vein/vascular chain (OBL) | Fruitville Rd near N Lime Ave, downtown Sarasota, FL (exact street number not confirmed) | Use usaveinclinics.com scheduling / corporate line | Corporate supply chain (USA Clinics Group) |
+| 32 | C | USA Vein Clinics – Sarasota (USA Clinics Group) | Vein/vascular chain (OBL) | 2400 Fruitville Rd, Sarasota, FL 34237 | (941) 233-9327 (directory – verify); or usaveinclinics.com scheduling | Corporate supply chain (USA Clinics Group) |
 | 33 | C | AQUA Dermatology vein service – Venice (Coast Dermatology and Skin Cancer Center) | Dermatology chain vein service | 21550 Angela Ln, Venice, FL 34293 | (941) 493-7400 (NPI, Dr. Youssef) | Dr. Gabriel Youssef, MD – family physician doing vein work; corporate procurement (not public) |
 
 ## Facility details
@@ -496,15 +496,15 @@ Covers Sarasota and Manatee counties: Sarasota, Bradenton, Venice, North Port, L
 ### 32. USA Vein Clinics – Sarasota (USA Clinics Group)
 
 - **Tier:** C – Chain / corporate (pitch corporate)
-- **Address:** Fruitville Rd near N Lime Ave, downtown Sarasota, FL (exact street number not confirmed)
-- **Phone:** Use usaveinclinics.com scheduling / corporate line
+- **Address:** 2400 Fruitville Rd, Sarasota, FL 34237
+- **Phone:** (941) 233-9327 (directory – verify); or usaveinclinics.com scheduling
 - **Website:** usaveinclinics.com
 - **Contact:** Corporate supply chain (USA Clinics Group)
 - **Email:** Not public – corporate
 - **Specialties:** EVLT, ClariVein, Varithena, VenaSeal, RF ablation
 - **Chain:** USA Clinics Group
-- **Notes:** Chain already logged. The address comes from the clinic's own page, which gives only Fruitville Road near the N Lime Ave bus stop. No NPI found for the Sarasota site.
-- **Sources:** usaveinclinics.com/?p=24542
+- **Notes:** Chain already logged. The address comes from the clinic's own page, which gives only Fruitville Road near the N Lime Ave bus stop. No NPI found for the Sarasota site. 2026-12-18: address/ZIP corrected; was "Fruitville Rd near N Lime Ave, downtown Sarasota, FL (exact street number not confirmed)". Street number and ZIP from directory listings (Yellow Pages; search summary of the usaveinclinics.com locations page), consistent with the clinic page's Fruitville Rd / N Lime Ave location – verify. Local phone (941) 233-9327 (directory).
+- **Sources:** usaveinclinics.com/?p=24542; yellowpages.com/sarasota-fl/mip/usa-vein-clinics-577769889 (2400 Fruitville Rd, Sarasota, FL 34237); usaveinclinics.com/locations/
 
 ---
 

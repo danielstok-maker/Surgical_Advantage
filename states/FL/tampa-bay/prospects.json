@@ -216,14 +216,15 @@
       "website": "trinitycardiac.com",
       "contact": "Sharon Capell – Administrator (AHCA); Dr. Luis Annoni-Suau – President (NPI). Owners (AHCA, 10% each): Drs. Carlos Bayron, Christos Pitarys, Equbal Kalani, Kenneth Yamamura, Luis Annoni-Suau, Najam Javeed, Raul Jimenez, Rias Ali, Robert Ledbetter, Sudhir Agarwal (Florida Cardiology Associates)",
       "email": "Not public – use website contact form / call office",
-      "notes": "STATUS UNCERTAIN: AHCA licence shows LICENSED, but the AHCA ASC volume table reports no recent cases. Owned by about 10 local cardiologists, so one call could reach several Pasco cardiology practices.",
+      "notes": "STATUS UNCERTAIN: AHCA licence shows LICENSED, but the AHCA ASC volume table reports no recent cases. Owned by about 10 local cardiologists, so one call could reach several Pasco cardiology practices. 2026-12-18: address/ZIP checked – unchanged; NPI location 11308 State Road 54, New Port Richey, FL 34655 (the CRM had read the street number 11308 as the ZIP).",
       "chain": "",
       "status": "Not contacted",
       "sources": [
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=364153 (AHCA ASC lic 1386, LICENSED, AAAHC Health Care)",
         "npiregistry.cms.hhs.gov (NPI 1598144909)",
         "npiregistry.cms.hhs.gov (NPI 1104026467) – Florida Cardiology Associates",
-        "quality.healthfinder.fl.gov/Facility-Provider/ASC (volume table)"
+        "quality.healthfinder.fl.gov/Facility-Provider/ASC (volume table)",
+        "npiregistry.cms.hhs.gov (NPI 1598144909) – location address checked 2026-12-18"
       ]
     },
     {
@@ -554,12 +555,12 @@
       "facility": "USPI-owned ASCs – Tampa Bay (incl. NSCH-managed centres)",
       "type": "National ASC operator – multi-specialty, ortho, spine, pediatric",
       "specialties": "Multi-specialty, orthopedics/spine, pediatric ENT",
-      "address": "Advanced Surgery Center of Tampa, 1881 W Kennedy Blvd; Safety Harbor Surgery Center, 3280 N McMullen Booth Rd, Clearwater; Longleaf Surgery Center, 3010 Starkey Blvd, New Port Richey; Pediatric Surgery Centers (Tampa 10080 Balaye Run Dr; Odessa 14111 SR 54); Comprehensive Outpatient Joint & Spine Institute, Odessa; West Florida Surgical Suites, 1715 N West Shore Blvd; Center for Special Surgery, St. Pete; Florida Orthopaedic Institute SCs (Temple Terrace, Citrus Park, Cypress); SurgCenter Pinellas, Largo; Tampa Bay Joint & Spine, Clearwater; St. Petersburg Endoscopy Center; Tampa Bay Regional Surgery Center, Largo; Select Physicians SC, Tampa",
+      "address": "Advanced Surgery Center of Tampa, 1881 W Kennedy Blvd, Suite C, Tampa, FL 33606",
       "phone": "Corporate – e.g. Advanced Surgery Center of Tampa (813) 693-5000 (AHCA)",
       "website": "uspi.com",
       "contact": "Corporate supply chain (USPI). Collin LeMaistre is a board member/officer on most of these AHCA records",
       "email": "Not public – corporate",
-      "notes": "NSCH check 2026-12-11: on every AHCA licence that names National Surgery Center Holdings (NSCH), the owner of record at the top is USPI Holding Company, Inc. (100%), with NSCH as intermediate owner and manager; filed under USPI. NSCH (USPI entity, per AHCA licence). NSCH-managed here: Advanced Surgery Center of Tampa (NSCH 53%), West Florida Surgical Suites, Longleaf SC (56%), Safety Harbor SC (51%), Pediatric Surgery Centers Tampa + Odessa (51%), Florida Orthopaedic Institute SC Temple Terrace (via OSM/USP Florida Holdings), SurgCenter Pinellas (NSCH listed 100% + 13%, USPI manages), Tampa Bay Joint & Spine (NSCH 14%, under USP Domestic Holdings). Other owners: OSM/USP Florida Holdings. Chain already logged. 15+ centres here make this the biggest corporate ASC footprint in the area.",
+      "notes": "NSCH check 2026-12-11: on every AHCA licence that names National Surgery Center Holdings (NSCH), the owner of record at the top is USPI Holding Company, Inc. (100%), with NSCH as intermediate owner and manager; filed under USPI. NSCH (USPI entity, per AHCA licence). NSCH-managed here: Advanced Surgery Center of Tampa (NSCH 53%), West Florida Surgical Suites, Longleaf SC (56%), Safety Harbor SC (51%), Pediatric Surgery Centers Tampa + Odessa (51%), Florida Orthopaedic Institute SC Temple Terrace (via OSM/USP Florida Holdings), SurgCenter Pinellas (NSCH listed 100% + 13%, USPI manages), Tampa Bay Joint & Spine (NSCH 14%, under USP Domestic Holdings). Other owners: OSM/USP Florida Holdings. Chain already logged. 15+ centres here make this the biggest corporate ASC footprint in the area. 2026-12-18: address/ZIP corrected; was a list of ~15 centres. Other centres: Safety Harbor Surgery Center, 3280 N McMullen Booth Rd, Clearwater; Longleaf Surgery Center, 3010 Starkey Blvd, New Port Richey; Pediatric Surgery Centers (Tampa, 10080 Balaye Run Dr; Odessa, 14111 SR 54); Comprehensive Outpatient Joint & Spine Institute, Odessa; West Florida Surgical Suites, 1715 N West Shore Blvd; Center for Special Surgery, St. Pete; Florida Orthopaedic Institute SCs (Temple Terrace, Citrus Park, Cypress); SurgCenter Pinellas, Largo; Tampa Bay Joint & Spine, Clearwater; St. Petersburg Endoscopy Center; Tampa Bay Regional Surgery Center, Largo; Select Physicians SC, Tampa.",
       "chain": "USPI (Tenet)",
       "status": "Not contacted",
       "sources": [
@@ -580,7 +581,8 @@
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=217016",
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=337978",
         "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=295911",
-        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=450783"
+        "quality.healthfinder.fl.gov/Facility-Provider/Profile/?LID=450783",
+        "npiregistry.cms.hhs.gov (NPI 1881013142) – Advanced Surgery Center of Tampa, 1881 W Kennedy Blvd Suite C, Tampa, FL 33606"
       ]
     },
     {

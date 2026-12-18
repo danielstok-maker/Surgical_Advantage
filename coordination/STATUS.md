@@ -1,6 +1,6 @@
 # Status board
 
-Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync-main`. Last updated: 2026-12-14.
+Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync-main`. Last updated: 2026-12-18.
 
 | State | Areas done / total | Prospects | In progress | Not started |
 |---|---|---|---|---|
@@ -70,7 +70,4 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 3. ~~CRM clean-up list~~: reviewed 2026-12-11; no further research pass for now (see decisions.md). Remaining "verify" items are checked when a rep works the account.
 4. ~~Medicare gap pass~~ (user OK 2026-12-14; FL done (409), NY done (274), NJ done (135), CT done (93, no new rows), PA done (144). **Complete: 1,002 → 1,055.**): each state chat checks the unlisted, non-hospital sites with 100+ Medicare services in `coordination/medicare-seed/<ST>.csv` (`already_listed` and `hospital_flag` empty) and adds the ones that fit. Largest gaps: FL (18 sites with 200+ services) and NY (11).
 5. ~~Gap-pass follow-ups~~: done 2026-12-14 in NY, NJ, PA and FL (see decisions.md). Referral sources are tier C with notes starting "Referral source:".
-6. **ZIP fixes for 10 sites the CRM map can't place** (user OK 2026-12-18; **running** as one small fix job across FL, NJ and NY). Fix the address/ZIP in the area's prospects.json and rebuild:
-   - **FL (7):** Endosurg Outpatient Center (ZIP 13838 is in NY), Vivid Vascular (11760, NY), USPI-owned ASCs – Tampa Bay (10080, NY), Upperline Healthcare – Orlando-area sites (10415, not a ZIP), The Vein Center of Florida (12671, not a ZIP), Heart & Rhythm Institute of Trinity (11308, not a ZIP), USA Vein Clinics – Sarasota (no ZIP).
-   - **NJ (1):** Metro Vein Centers – Marlboro/Princeton/Brick (no ZIP).
-   - **NY (2):** Borg & Ide Imaging (no ZIP); Premier Vascular NY – Brooklyn office (no ZIP; Brooklyn's original 25 are pre-JSON, so fix it in brooklyn_gpo_outreach.md/xlsx or note it for the CRM).
+6. ~~ZIP fixes for 10 sites~~: done 2026-12-18 (merged; CRM re-import asked). Still verify: Vivid Vascular (Bird Rd vs Aventura), USA Vein Clinics – Sarasota, Premier Vascular NY – Brooklyn.

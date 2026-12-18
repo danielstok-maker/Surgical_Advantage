@@ -616,15 +616,17 @@
       "facility": "USA Vein Clinics – Sarasota (USA Clinics Group)",
       "type": "Vein/vascular chain (OBL)",
       "specialties": "EVLT, ClariVein, Varithena, VenaSeal, RF ablation",
-      "address": "Fruitville Rd near N Lime Ave, downtown Sarasota, FL (exact street number not confirmed)",
-      "phone": "Use usaveinclinics.com scheduling / corporate line",
+      "address": "2400 Fruitville Rd, Sarasota, FL 34237",
+      "phone": "(941) 233-9327 (directory – verify); or usaveinclinics.com scheduling",
       "contact": "Corporate supply chain (USA Clinics Group)",
       "email": "Not public – corporate",
       "website": "usaveinclinics.com",
-      "notes": "Chain already logged. The address comes from the clinic's own page, which gives only Fruitville Road near the N Lime Ave bus stop. No NPI found for the Sarasota site.",
+      "notes": "Chain already logged. The address comes from the clinic's own page, which gives only Fruitville Road near the N Lime Ave bus stop. No NPI found for the Sarasota site. 2026-12-18: address/ZIP corrected; was \"Fruitville Rd near N Lime Ave, downtown Sarasota, FL (exact street number not confirmed)\". Street number and ZIP from directory listings (Yellow Pages; search summary of the usaveinclinics.com locations page), consistent with the clinic page's Fruitville Rd / N Lime Ave location – verify. Local phone (941) 233-9327 (directory).",
       "chain": "USA Clinics Group",
       "sources": [
-        "usaveinclinics.com/?p=24542"
+        "usaveinclinics.com/?p=24542",
+        "yellowpages.com/sarasota-fl/mip/usa-vein-clinics-577769889 (2400 Fruitville Rd, Sarasota, FL 34237)",
+        "usaveinclinics.com/locations/"
       ],
       "status": "Not contacted"
     },

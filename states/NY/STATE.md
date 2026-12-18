@@ -275,3 +275,9 @@ Checks: every candidate was checked against the NPI registry API and web directo
   - Radiology Associates of Main Street (NYP Queens' radiology group, 150 office dialysis-access services at an NYP building): left out as hospital-based. Add it if main treats a hospital-contracted private radiology PC as independent.
   - A & E Medical: tier A, or C (USA Clinics Group) if Dr. Esses' K&H Medical link means USA Clinics runs it?
   - Not on the work list but seen in the seed: Endion Medical Healthcare PC, 160 N Midland Ave, Nyack (Dr. Parpas, 260 dialysis access; hospital-flagged via University Physicians of Brooklyn). Hudson Valley may want a look; it could belong to Kidney Medical Associates.
+
+> Handled by main on 2026-12-18: ZIP fixes below merged.
+
+**ZIP fixes 2026-12-18** (main-authorized fix job; CRM map couldn't place these):
+- Borg & Ide Imaging (Rochester) → 1 Saredon Pl, Suite 200, Rochester, NY 14606 (radnet.com Saredon Place page; Wadsworth lab record)
+- Premier Vascular NY – Brooklyn office → 2035 Ralph Ave, Suite C, Brooklyn, NY 11234. The ZIP comes from property records (StreetEasy/LoopNet), and the building is real. Searches did **not** confirm that Premier Vascular has an office there (its site gives no Brooklyn street address, and LoopNet shows the space for lease), so it is marked verify. Minimal edit in the xlsx address cell and the two .md lines only.
