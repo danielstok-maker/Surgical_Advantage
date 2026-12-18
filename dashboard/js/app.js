@@ -984,7 +984,7 @@ function Contacts({ a }) {
     ${shown.length ? html`<ul class="contacts">${shown.map((c) => edit === c.id ? html`<li><${ContactForm} a=${a} c=${c} done=${() => setEdit(null)} /></li>` : html`<li>
         <b>${c.name}</b>${c.role ? " – " + c.role : ""}${c.decision_maker ? html` <span class="flag dm">Decision maker</span>` : ""}
         <div class="meta">${c.role_kind}${c.phone ? html` · <a href=${"tel:" + c.phone.replace(/[^\d+]/g, "")}>${c.phone}</a>` : ""}${c.email ? " · " + c.email : ""}
-          ${c.source === "research" ? (c.verified ? html` · <span class="flag ok-flag">confirmed</span>` : html` · <span class="flag light">from research, unverified</span>`) : ""}${c.source_note ? " · " + c.source_note : ""}</div>
+          ${c.source === "research" ? html` · <${ContactSource} c=${c} a=${a} />` : c.source_note ? html` · Source: ${c.source_note}` : ""}</div>
         ${c.notes && html`<div class="meta">${c.notes}</div>`}
         ${canC && html`<div class="tla"><button class="link" onClick=${() => setEdit(c.id)}>Edit</button>
           ${c.source === "research" && !c.verified && html`<button class="link" onClick=${() => S.editContact(c.id, { verified: true }, a.id)}>Confirmed</button>`}
@@ -995,6 +995,31 @@ function Contacts({ a }) {
     <p class="sub small">Never guess an email or phone: enter only what the contact or a public source gave you.</p>
   </section>`;
 }
+/* Where a research contact came from: the note the research gave for that person (NPI registry, state licence list…),
+   linked to the matching source when the facility lists one; otherwise the facility's own source list. */
+const CONTACT_SOURCES = [
+  [/npi/i, "NPI registry", /npiregistry|npi/i],
+  [/ahca/i, "Florida AHCA licence list", /healthfinder\.fl|ahca/i],
+  [/\bdph\b|elicense/i, "Connecticut DPH licence list", /elicense\.ct|dph/i],
+  [/\bnys\b|\bdoh\b|health\.ny/i, "New York State health dept", /health\.ny|nysdoh|profiles\.health/i],
+  [/pa doh|pennsylvania/i, "Pennsylvania DOH", /pa\.gov|health\.pa/i],
+  [/doximity/i, "Doximity", /doximity/i], [/webmd/i, "WebMD", /webmd/i], [/healthgrades/i, "Healthgrades", /healthgrades/i],
+  [/website|practice site|our team|about/i, "the practice's website", /^(?!.*(npi|cms|webmd|doximity))/i],
+];
+function ContactSource({ c, a }) {
+  const note = c.source_note || "";
+  const hit = note && CONTACT_SOURCES.find(([rx]) => rx.test(note));
+  const sources = (a.site && a.site.sources) || [];
+  const link = hit && sources.find((x) => hit[2].test(x));
+  const npi = link && /npi/i.test(hit[1]) && (link.match(/\b(\d{10})\b/) || [])[1];
+  const url = npi ? "https://npiregistry.cms.hhs.gov/provider-view/" + npi : link && linkify(link);
+  const jump = (e) => { e.preventDefault(); const el = document.getElementById("sources-" + (a.site || {}).id); if (el) { el.parentElement.open = true; el.scrollIntoView({ block: "start" }); } };
+  const where = hit ? hit[1] + (note.toLowerCase() !== hit[1].toLowerCase() ? " (" + note + ")" : "") : note;
+  return html`<span class=${"csrc" + (c.verified ? " ok" : "")}>${where
+      ? html`From research: ${url ? html`<a href=${url} target="_blank" rel="noopener">${where}</a>` : where}`
+      : html`From research: <a href=${"#account/" + a.id} onClick=${jump}>this facility's sources</a>`}${" · " + (c.verified ? "confirmed by us" : "not yet confirmed by us")}</span>`;
+}
+
 function ContactForm({ a, c, done }) {
   const [f, setF] = useState(c ? { name: c.name, role: c.role || "", role_kind: c.role_kind || "Other", phone: c.phone || "", email: c.email || "", decision_maker: !!c.decision_maker, notes: c.notes || "", source_note: c.source_note || "" }
     : { name: "", role: "", role_kind: "Administrator", phone: "", email: "", decision_maker: false, notes: "", source_note: "" });
