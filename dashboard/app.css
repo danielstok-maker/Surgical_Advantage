@@ -335,17 +335,18 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
 /* ---- welcome screen ("Light aurora", day). Text on the card is fixed light-theme ink: the sky is always light. */
 .welcome{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:24px max(16px,env(safe-area-inset-left,0px));background:#e8f2fc;color:#0e2540;overflow:auto}
 .welcome canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
-.wcard{position:relative;width:min(400px,100%);padding:28px 26px;border-radius:24px;background:#ffffff9e;border:1px solid #ffffffd9;
-  box-shadow:inset 0 1px 0 #fff,0 24px 50px -30px #0b2a5599;-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%)}
-.wlogo{display:block;background:#fff;border-radius:14px;padding:10px 14px;width:min(230px,80%);margin:0 auto 18px}
+.wstage{position:relative;display:flex;flex-direction:column;align-items:center;gap:14px;width:100%}
+.wlogo{display:block;width:min(440px,80vw);padding:clamp(16px,3vw,26px) clamp(20px,3.6vw,34px);border:1px solid #ffffffd9;border-radius:28px;background:#fffffff2;cursor:pointer;
+  box-shadow:inset 0 1px 0 #fff,0 26px 60px -34px #0b2a55aa;transition:transform .25s ease,box-shadow .25s ease}
 .wlogo img{display:block;width:100%;height:auto}
-.wcard h1{margin:0;text-align:center;font-size:26px;font-weight:600;letter-spacing:-.01em;color:#0e2540}
-.wsub{margin:4px 0 20px;text-align:center;color:#3b5372;font-size:15px}
-.wwho{display:flex;align-items:center;gap:12px;padding:12px;border-radius:16px;background:#ffffffb8;border:1px solid #ffffffd9;margin-bottom:14px}
-.wav{width:42px;height:42px;border-radius:50%;background:#3570A8;color:#fff;display:grid;place-items:center;font-weight:600;flex:none}
-.wwho b{display:block;font-weight:600}.wwho small{color:#3b5372;font-size:13px}
-.wbtn{display:block;width:100%;font:inherit;font-weight:600;font-size:16px;padding:13px;border:0;border-radius:14px;color:#fff;background:linear-gradient(90deg,#2f6399,#3570A8);box-shadow:0 10px 24px -10px #3570A8cc;cursor:pointer}
-.wbtn:hover{background:linear-gradient(90deg,#2a5a8c,#3570A8)}
-.wbtn:focus-visible{outline:3px solid #6AAAD9;outline-offset:2px}
-.wfine{margin:14px 0 0;text-align:center;font-size:13px;color:#3b5372}
+.wlogo:hover{transform:translateY(-3px);box-shadow:inset 0 1px 0 #fff,0 0 0 6px #6AAAD933,0 30px 70px -30px #3570A8aa}
+.wlogo:active{transform:translateY(0) scale(.99)}
+.wlogo:focus-visible{outline:3px solid #3570A8;outline-offset:6px}
+.whello{margin:8px 0 0;font-size:clamp(18px,2.2vw,22px);font-weight:600;color:#0e2540}
+.whint{margin:0;font-size:14px;color:#3b5372}
+.touch-only{display:none}
+@media(hover:none){.hover-only{display:none}.touch-only{display:inline}}
+.wslot:empty{display:none}
+@media(min-width:900px){.wlogo{width:clamp(360px,32vw,440px)}}
+@media(prefers-reduced-motion:reduce){.wlogo{transition:none}.wlogo:hover,.wlogo:active{transform:none}}
 .appear{margin-top:16px;max-width:560px}

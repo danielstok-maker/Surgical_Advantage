@@ -63,7 +63,8 @@ function App() {
     <footer class="wrap foot">Prototype. Nothing is ever sent from this tool: calls, visits and emails are logged by hand. Research data is read-only and every facility shows its sources.</footer>`;
 }
 
-/* ---------------------------------------------------------------- welcome screen ("Light aurora", day sky) */
+/* ---------------------------------------------------------------- welcome / load screen ("Light aurora", day sky)
+   The logo is the way in. .wslot under it is reserved for a real sign-in form if the CRM later gets its own login. */
 const WELCOME_KEY = "sa_crm_welcomed";
 function welcomeWanted() {
   if (/^#?account\//.test(location.hash)) return false;          // a deep link to an account goes straight there
@@ -73,15 +74,11 @@ function Welcome({ done }) {
   useStore();
   const ref = window.htmPreact.useRef(null);
   const me = S.me();
-  const today = S.today();
-  const mine = S.R().accounts.map((a) => S.accountView(a.id)).filter((a) => a.owner_id === me.id);
-  const due = mine.filter((a) => a.next_step_date && a.next_step_date <= today).length;
-  const line = due ? due + " next step" + (due > 1 ? "s" : "") + " due today" : mine.length ? mine.length + " account" + (mine.length > 1 ? "s" : "") + " in your name, nothing due today" : "No accounts in your name yet";
   const close = () => { try { sessionStorage.setItem(WELCOME_KEY, "1"); } catch (e) {} done(); };
   useEffect(() => {
     const k = (e) => { if (e.key === "Enter" || e.key === "Escape") { e.preventDefault(); close(); } };
     addEventListener("keydown", k);
-    const btn = ref.current && ref.current.querySelector(".wbtn"); if (btn) btn.focus();
+    // no auto-focus: Enter and Escape already work anywhere on this screen
     // the sky: slow aurora bands on a canvas (adapted from coordination/brand/aurora-welcome-preview.html)
     const c = ref.current && ref.current.querySelector("canvas"); if (!c) return () => removeEventListener("keydown", k);
     const x = c.getContext("2d");
@@ -111,16 +108,14 @@ function Welcome({ done }) {
     document.addEventListener("visibilitychange", vis);
     return () => { live = false; cancelAnimationFrame(raf); ro.disconnect(); document.removeEventListener("visibilitychange", vis); removeEventListener("keydown", k); };
   }, []);
-  return html`<div class="welcome" ref=${ref} role="dialog" aria-modal="true" aria-labelledby="w-title" onClick=${(e) => { if (!e.target.closest(".wcard") || e.target.closest(".wbtn")) close(); }}>
+  return html`<div class="welcome" ref=${ref} role="dialog" aria-modal="true" aria-label="Surgical Advantage CRM" onClick=${(e) => { if (!e.target.closest(".wslot")) close(); }}>
     <canvas aria-hidden="true"></canvas>
-    <div class="wcard">
-      <span class="wlogo"><img src="assets/logo.png" alt="Surgical Advantage" /></span>
-      <h1 id="w-title">Welcome back, ${me.name.split(" ")[0]}</h1>
-      <p class="wsub">Surgical Advantage CRM</p>
-      <div class="wwho"><span class="wav">${me.initials}</span><span><b>${me.name}</b><small>${me.role} · ${line}</small></span></div>
-      <button class="wbtn" type="button">Open the CRM</button>
-      <p class="wfine">Signed in with your Claude account</p>
-    </div>
+    <main class="wstage">
+      <button class="wbtn wlogo" type="button" aria-label="Enter the Surgical Advantage CRM"><img src="assets/logo.png" alt="Surgical Advantage" /></button>
+      <p class="whello">Welcome back, ${me.name.split(" ")[0]}</p>
+      <p class="whint"><span class="hover-only">Click</span><span class="touch-only">Tap</span> the logo to enter</p>
+      <div class="wslot"></div>
+    </main>
   </div>`;
 }
 
