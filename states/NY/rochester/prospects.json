@@ -230,19 +230,22 @@
       "facility": "Borg & Ide Imaging (RadNet)",
       "type": "Imaging group with interventional radiology services (RadNet-owned)",
       "specialties": "Diagnostic imaging; vascular & interventional radiology at some sites",
-      "address": "Saredon Place and other Rochester-area sites (radnet.com/borg-and-ide/locations); Ridgeway Ave site lists vascular & IR",
+      "address": "1 Saredon Pl, Suite 200, Rochester, NY 14606",
       "phone": "Use radnet.com/borg-and-ide scheduling line",
       "website": "radnet.com/borg-and-ide",
       "contact": "RadNet corporate supply chain",
       "email": "Not public",
-      "notes": "RadNet bought the Ide Group (2006) and Borg Imaging (2007). Lists IR among services, but no office-setting IR billing found in 2024 Medicare data (Dr. Ihab Akladious, 2263 S Clinton Ave, bills IR codes in facility setting only). Low priority.",
+      "notes": "RadNet bought the Ide Group (2006) and Borg Imaging (2007). Lists IR among services, but no office-setting IR billing found in 2024 Medicare data (Dr. Ihab Akladious, 2263 S Clinton Ave, bills IR codes in facility setting only). Low priority. 2026-12-18: address/ZIP corrected; was \"Saredon Place and other Rochester-area sites (radnet.com/borg-and-ide/locations); Ridgeway Ave site lists vascular & IR\". Saredon Place sits off Long Pond Rd just south of Ridgeway Ave (the site with vascular & IR); main line 585-241-6400. Practice NPI (Borg & Ide Imaging PC 1194714402) is at 2263 S Clinton Ave, Rochester; other sites at radnet.com/borg-and-ide/locations.",
       "chain": "RadNet",
       "status": "Not contacted",
       "sources": [
         "radnet.com/borg-and-ide/about-us",
         "radnet.com/borg-and-ide/locations/saredon-place",
         "healthimaging.com/node/25628 (RadNet acquisition)",
-        "data.cms.gov Medicare Physician & Other Practitioners 2024 (NPI 1700035540)"
+        "data.cms.gov Medicare Physician & Other Practitioners 2024 (NPI 1700035540)",
+        "radnet.com/borg-and-ide/locations/saredon-place (1 Saredon Place, Suite 200, Rochester, NY 14606)",
+        "wadsworth.org lab record (same address)",
+        "npiregistry.cms.hhs.gov (NPI 1194714402)"
       ]
     },
     {

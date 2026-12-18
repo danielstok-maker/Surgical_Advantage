@@ -655,18 +655,19 @@
       "facility": "Upperline Healthcare – Orlando-area sites",
       "type": "Podiatry / limb-salvage group – many sites",
       "specialties": "Foot & ankle surgery, wound care / limb salvage (vascular services not confirmed locally)",
-      "address": "Orlando sites incl. 2014 S Orange Ave Ste 100; 250 N Alafaya Trl Ste 115; 7148 Curry Ford Rd Ste 300; 7350 Sand Lake Commons Blvd; 10415 Moss Park Rd; Winter Park 2111 Glenwood Dr; Kissimmee 1111 Kevstin Dr & 819 E Oak St; Lake Mary 1307 S International Pkwy; Altamonte 247 Maitland Ave; Oviedo 8400 Red Bug Lake Rd; Ocoee; Winter Garden; Clermont; Apopka (all NPI)",
+      "address": "2014 S Orange Ave, Ste 100, Orlando, FL 32806",
       "phone": "Varies by site – e.g. (407) 649-1234 (S Orange Ave, NPI)",
       "website": "upperlinehealth.com/metro/orlando",
       "contact": "Corporate (Upperline Healthcare, Ponte Vedra Beach); NPI official Michael King – President",
-      "notes": "New chain for the log: ~20 Orlando-area NPI sites plus Tampa Bay and NE FL. Parent/investor not confirmed. Worth one corporate conversation if it runs limb-salvage OBLs.",
+      "notes": "New chain for the log: ~20 Orlando-area NPI sites plus Tampa Bay and NE FL. Parent/investor not confirmed. Worth one corporate conversation if it runs limb-salvage OBLs. 2026-12-18: address/ZIP corrected; was a list of ~15 sites. Other Orlando-area NPI sites: 250 N Alafaya Trl Ste 115; 7148 Curry Ford Rd Ste 300; 7350 Sand Lake Commons Blvd; 10415 Moss Park Rd; Winter Park 2111 Glenwood Dr; Kissimmee 1111 Kevstin Dr & 819 E Oak St; Lake Mary 1307 S International Pkwy; Altamonte 247 Maitland Ave; Oviedo 8400 Red Bug Lake Rd; Ocoee; Winter Garden; Clermont; Apopka.",
       "chain": "Upperline Healthcare",
       "sources": [
         "npiregistry.cms.hhs.gov (NPI 1497320410)",
         "npiregistry.cms.hhs.gov (NPI 1174107510)",
         "npiregistry.cms.hhs.gov (NPI 1669042461)",
         "npiregistry.cms.hhs.gov (NPI 1609755065)",
-        "npiregistry.cms.hhs.gov (NPI 1881204238)"
+        "npiregistry.cms.hhs.gov (NPI 1881204238)",
+        "npiregistry.cms.hhs.gov (NPI 1497320410) – location 2014 S Orange Ave Ste 100, Orlando, FL 32806 (checked 2026-12-18)"
       ],
       "status": "Not contacted",
       "email": "Not public – use website contact form / call office"

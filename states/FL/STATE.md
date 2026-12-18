@@ -372,3 +372,12 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
 - **Questions:**
   - Heart & Vascular PLC, Space Coast Cardiology Consultants, Marion Heart Associates, Ankem Ravindra MD PA and Shreeven LLC share the same ~10 cardiologists (Aalok Patel, Asad Qamar and others). This looks like one peripheral-lab network across Lake Wales, Brevard, Ocala, Lake City and Venice. Does main want it treated as one account? Only Lake Wales was added; the others are listed or tied to listed rows.
   - Vascular Action LLC (CEO Kevin Pizzuti) owners are not public. It is tier A on the assumption that nephrologists own it; it becomes C if it turns out to be an Azura, DaVita or Panoramic JV.
+
+**ZIP fixes 2026-12-18** (main-authorized fix job; CRM map couldn't place these. ZIP is now the last 5-digit group in `address`; other sites moved to notes):
+- Endosurg Outpatient Center → 13838 N US Hwy 441, Lady Lake, FL 32159 (unchanged; confirmed by NPI 1639105455. The CRM had read the street number as the ZIP)
+- Vivid Vascular → 11760 Bird Rd, Suite 506, Miami, FL 33175 (patch.com/provenexpert; Aventura site 15400 Biscayne Blvd, FL 33160 moved to notes. NPI 1790724110 still lists Aventura: verify current site)
+- USPI-owned ASCs – Tampa Bay → Advanced Surgery Center of Tampa, 1881 W Kennedy Blvd, Suite C, Tampa, FL 33606 (NPI 1881013142)
+- Upperline Healthcare – Orlando-area sites → 2014 S Orange Ave, Ste 100, Orlando, FL 32806 (NPI 1497320410)
+- The Vein Center of Florida → 12671 Emerald Coast Pkwy W, Unit 210, Destin, FL 32550 (NPI 1093788549; Pensacola site moved to notes)
+- Heart & Rhythm Institute of Trinity → 11308 State Road 54, Trinity, FL 34655 (unchanged; confirmed by NPI 1598144909)
+- USA Vein Clinics – Sarasota → 2400 Fruitville Rd, Sarasota, FL 34237 (Yellow Pages + search of usaveinclinics.com/locations; verify)

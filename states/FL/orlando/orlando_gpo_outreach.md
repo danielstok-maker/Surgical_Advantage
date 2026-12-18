@@ -54,7 +54,7 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 | 38 | C | NSCOA Winter Park (Prospira PainCare) | Pain ASC (1 OR) | 1693 Lee Rd, Suite A, Winter Park, FL 32789 | (407) 287-4300 (AHCA) | Windy Bowen-Horn – Administrator (AHCA); corporate: Prospira PainCare |
 | 39 | C | Orlando Children's Surgery Center (Blue Cloud Pediatric Surgery Centers) | Pediatric dental/surgery ASC (3 ORs) | 1000 Woodcock Rd, Suite 120, Orlando, FL 32803 | (407) 792-5153 (AHCA) | Kerena Rae Whitworth – Administrator (AHCA); corporate: Blue Cloud Pediatric Surgery Centers |
 | 40 | C | Heathrow Surgery Center (EyeSouth Partners) | Ophthalmic ASC (2 ORs) | 942 International Pkwy, Lake Mary, FL 32746 | (407) 794-9717 (AHCA) | Danielle Balo – Administrator (AHCA); corporate: EyeSouth Partners |
-| 41 | C | Upperline Healthcare – Orlando-area sites | Podiatry / limb-salvage group – many sites | Orlando sites incl. 2014 S Orange Ave Ste 100; 250 N Alafaya Trl Ste 115; 7148 Curry Ford Rd Ste 300; 7350 Sand Lake Commons Blvd; 10415 Moss Park Rd; Winter Park 2111 Glenwood Dr; Kissimmee 1111 Kevstin Dr & 819 E Oak St; Lake Mary 1307 S International Pkwy; Altamonte 247 Maitland Ave; Oviedo 8400 Red Bug Lake Rd; Ocoee; Winter Garden; Clermont; Apopka (all NPI) | Varies by site – e.g. (407) 649-1234 (S Orange Ave, NPI) | Corporate (Upperline Healthcare, Ponte Vedra Beach); NPI official Michael King – President |
+| 41 | C | Upperline Healthcare – Orlando-area sites | Podiatry / limb-salvage group – many sites | 2014 S Orange Ave, Ste 100, Orlando, FL 32806 | Varies by site – e.g. (407) 649-1234 (S Orange Ave, NPI) | Corporate (Upperline Healthcare, Ponte Vedra Beach); NPI official Michael King – President |
 
 ## Facility details
 
@@ -633,14 +633,14 @@ Covers Orange, Seminole and Osceola (Lake/Volusia not needed; Clermont included 
 ### 41. Upperline Healthcare – Orlando-area sites
 
 - **Tier:** C – Chain / corporate (pitch corporate)
-- **Address:** Orlando sites incl. 2014 S Orange Ave Ste 100; 250 N Alafaya Trl Ste 115; 7148 Curry Ford Rd Ste 300; 7350 Sand Lake Commons Blvd; 10415 Moss Park Rd; Winter Park 2111 Glenwood Dr; Kissimmee 1111 Kevstin Dr & 819 E Oak St; Lake Mary 1307 S International Pkwy; Altamonte 247 Maitland Ave; Oviedo 8400 Red Bug Lake Rd; Ocoee; Winter Garden; Clermont; Apopka (all NPI)
+- **Address:** 2014 S Orange Ave, Ste 100, Orlando, FL 32806
 - **Phone:** Varies by site – e.g. (407) 649-1234 (S Orange Ave, NPI)
 - **Website:** upperlinehealth.com/metro/orlando
 - **Contact:** Corporate (Upperline Healthcare, Ponte Vedra Beach); NPI official Michael King – President
 - **Email:** Not public – use website contact form / call office
 - **Specialties:** Foot & ankle surgery, wound care / limb salvage (vascular services not confirmed locally)
 - **Chain:** Upperline Healthcare
-- **Notes:** New chain for the log: ~20 Orlando-area NPI sites plus Tampa Bay and NE FL. Parent/investor not confirmed. Worth one corporate conversation if it runs limb-salvage OBLs.
-- **Sources:** npiregistry.cms.hhs.gov (NPI 1497320410); npiregistry.cms.hhs.gov (NPI 1174107510); npiregistry.cms.hhs.gov (NPI 1669042461); npiregistry.cms.hhs.gov (NPI 1609755065); npiregistry.cms.hhs.gov (NPI 1881204238)
+- **Notes:** New chain for the log: ~20 Orlando-area NPI sites plus Tampa Bay and NE FL. Parent/investor not confirmed. Worth one corporate conversation if it runs limb-salvage OBLs. 2026-12-18: address/ZIP corrected; was a list of ~15 sites. Other Orlando-area NPI sites: 250 N Alafaya Trl Ste 115; 7148 Curry Ford Rd Ste 300; 7350 Sand Lake Commons Blvd; 10415 Moss Park Rd; Winter Park 2111 Glenwood Dr; Kissimmee 1111 Kevstin Dr & 819 E Oak St; Lake Mary 1307 S International Pkwy; Altamonte 247 Maitland Ave; Oviedo 8400 Red Bug Lake Rd; Ocoee; Winter Garden; Clermont; Apopka.
+- **Sources:** npiregistry.cms.hhs.gov (NPI 1497320410); npiregistry.cms.hhs.gov (NPI 1174107510); npiregistry.cms.hhs.gov (NPI 1669042461); npiregistry.cms.hhs.gov (NPI 1609755065); npiregistry.cms.hhs.gov (NPI 1881204238); npiregistry.cms.hhs.gov (NPI 1497320410) – location 2014 S Orange Ave Ste 100, Orlando, FL 32806 (checked 2026-12-18)
 
 ---

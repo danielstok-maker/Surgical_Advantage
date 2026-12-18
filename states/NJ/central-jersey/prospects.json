@@ -505,12 +505,12 @@
       "facility": "Metro Vein Centers – Marlboro, Princeton, Brick, Warren and Edison",
       "type": "Vein clinic chain",
       "specialties": "Vein treatment",
-      "address": "Marlboro and Princeton, NJ (street addresses not confirmed – verify)",
+      "address": "475 County Road 520, Suite 104, Marlboro, NJ 07746",
       "phone": "Use website scheduling",
       "website": "metroveincenters.com",
       "contact": "Corporate procurement; Princeton physician Dr. Deepika Garg, MD",
       "email": "Not public – call the office or use the website contact form",
-      "notes": "Chain already logged. Medicare gap pass 2026-12-14: Medicare traces to Metro Vein's billing entity (New Jersey Medical Services Group LLC): Dr. Anthony Squillaro leads the Brick clinic (525 Jack Martin Blvd, Suite 200; 175 vein, registered at his old Jersey Shore Cardiothoracic office in Ocean); Dr. Marwan Hammoud (Florham Park/Warren, 34 Mountain Blvd; 227 vein, registered at a Green Brook family-practice address). Marlboro is 475 County Rd 520, Suite 104. Edison has a Metro Vein page too.",
+      "notes": "Chain already logged. Medicare gap pass 2026-12-14: Medicare traces to Metro Vein's billing entity (New Jersey Medical Services Group LLC): Dr. Anthony Squillaro leads the Brick clinic (525 Jack Martin Blvd, Suite 200; 175 vein, registered at his old Jersey Shore Cardiothoracic office in Ocean); Dr. Marwan Hammoud (Florham Park/Warren, 34 Mountain Blvd; 227 vein, registered at a Green Brook family-practice address). Marlboro is 475 County Rd 520, Suite 104. Edison has a Metro Vein page too. 2026-12-18: address/ZIP corrected; was \"Marlboro and Princeton, NJ (street addresses not confirmed – verify)\". Marlboro (first-listed) used for the map; phone 732-652-9337. Other sites: Princeton, 811 Executive Dr, Princeton, NJ 08540 (suite not listed; Dr. Tiffany Ruth, (609) 474-3865); Brick, 525 Jack Martin Blvd, Suite 200, Brick, NJ; Warren/Florham Park, 34 Mountain Blvd; Edison (page only).",
       "chain": "Metro Vein Centers",
       "status": "Not contacted",
       "sources": [
@@ -520,7 +520,10 @@
         "metroveincenters.com/vein-doctors/dr-anthony-squillaro",
         "metroveincenters.com/location/warren-nj-07059",
         "metroveincenters.com/vein-doctors/dr-marwan-hammoud",
-        "coordination/medicare-seed/NJ.csv"
+        "coordination/medicare-seed/NJ.csv",
+        "metroveincenters.com/locations/new-jersey-marlboro (475 County Road 520, Suite 104, Marlboro, NJ 07746)",
+        "metroveincenters.com/location/princeton-08540-nj (811 Executive Drive)",
+        "care.healthline.com/find-care/provider/dr-tiffany-ruth-1770578221"
       ]
     },
     {

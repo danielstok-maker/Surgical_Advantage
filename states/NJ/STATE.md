@@ -131,3 +131,5 @@ Sources: search results only (virtua.org, rwjbh.org, pennmedicine.org and becker
   - Alliance Orthopedics: keep as a weak tier A, or drop as non-fit (pain practice)?
   - Hunterdon/Warren/Sussex have no area. Two Hunterdon rows sit in Central as edge rows; is a small Hunterdon/Somerset-west area worth doing later? (The seed shows little independent volume there.)
 
+**ZIP fixes 2026-12-18** (main-authorized fix job; CRM map couldn't place this row):
+- Metro Vein Centers – Marlboro/Princeton/Brick/Warren/Edison → 475 County Road 520, Suite 104, Marlboro, NJ 07746 (metroveincenters.com Marlboro page). Princeton (811 Executive Dr, 08540), Brick (525 Jack Martin Blvd, Ste 200) and the others are in notes.
