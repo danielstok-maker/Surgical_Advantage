@@ -395,3 +395,6 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
 .inview .dl li{grid-template-columns:3.6em minmax(0,1fr)}
 .linkish{font:inherit;font-weight:500;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:var(--brand);text-underline-offset:2px}
 @media(max-width:900px){.mapgrid{grid-template-columns:minmax(0,1fr)}.mpop{position:static;width:auto;margin-top:10px}}
+.savetoast{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;background:#2a7148;color:#fff;font-weight:600;font-size:14px;padding:8px 14px;border-radius:12px;box-shadow:0 10px 24px -12px #0b2a5599;max-width:min(420px,90vw)}
+.savetoast.bad{background:#b8321f}
+.okbox{background:light-dark(#e3f3ea,#173a28);border:1px solid light-dark(#b7dfc7,#2a5f43);border-radius:12px;padding:10px 12px}

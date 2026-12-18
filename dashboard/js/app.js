@@ -29,6 +29,8 @@ function App() {
   useStore();
   const route = useRoute();
   const [welcome, setWelcome] = useState(welcomeWanted);
+  const [toast, setToast] = useState(null);
+  useEffect(() => { let t; return S.onSave((r) => { clearTimeout(t); setToast(r); t = setTimeout(() => setToast(null), r.ok ? 1800 : 7000); }); }, []);
   useEffect(() => { const out = () => setWelcome(true); addEventListener("sa-logout", out); return () => removeEventListener("sa-logout", out); }, []);
   if (welcome) return html`<${Welcome} done=${() => { setWelcome(false); if (!location.hash || location.hash === "#") location.hash = "dashboard"; }} />`;
   const [view, arg] = route.split("/");
@@ -62,9 +64,11 @@ function App() {
       </div>
     </header>
     ${S.sharedError() && html`<div class="banner warn"><div class="wrap">${S.sharedError()} <button class="link" onClick=${() => S.clearError()}>Dismiss</button></div></div>`}
-    ${pend && view !== "data" && html`<div class="banner"><div class="wrap">${pend.first ? html`Research data hasn't been imported yet (${S.R().counts.sites - (S.R().counts.extra_sites || 0)} facilities).` : html`New research data: ${pend.added.length} new facilities, ${pend.changed.length} changed${pend.gone.length ? ", " + pend.gone.length + " no longer listed" : ""}.`} <a href="#data">Review and import</a></div></div>`}
+    ${!S.ready() && html`<div class="banner"><div class="wrap">Loading the team's shared data…</div></div>`}
+    ${pend && S.ready() && view !== "data" && html`<div class="banner"><div class="wrap">${pend.first ? html`Research data hasn't been imported yet (${S.R().counts.sites - (S.R().counts.extra_sites || 0)} facilities).` : html`New research data: ${pend.added.length} new facilities, ${pend.changed.length} changed${pend.gone.length ? ", " + pend.gone.length + " no longer listed" : ""}.`} <a href="#data">Review and import</a></div></div>`}
     ${!S.storageOk() && mode === "local" && html`<div class="banner warn"><div class="wrap">This browser is blocking storage, so changes will be lost when the page closes.</div></div>`}
     <main class=${"wrap" + (view === "pipeline" || view === "map" ? " wide" : "")}>${body}</main>
+    ${toast && html`<div class=${"savetoast" + (toast.ok ? "" : " bad")} role="status" aria-live="polite">${toast.ok ? (S.mode() === "shared" ? "Saved" : "Saved in this browser") : toast.msg}</div>`}
     <footer class="wrap foot">Prototype. Nothing is ever sent from this tool: calls, visits and emails are logged by hand. Research data is read-only and every facility shows its sources.</footer>`;
 }
 
@@ -1151,10 +1155,10 @@ function DataPage() {
             ${pend.added.length ? html`<details><summary>New (${pend.added.length})</summary><ul class="mini">${pend.added.slice(0, 200).map((s) => html`<li>${s.id} ${s.facility} <span class="sub">${s.state} · ${shortArea(s.area)}</span></li>`)}</ul></details>` : ""}
             ${pend.changed.length ? html`<details><summary>Changed (${pend.changed.length})</summary><ul class="mini">${pend.changed.slice(0, 200).map((s) => html`<li>${s.id} ${s.facility}</li>`)}</ul></details>` : ""}`}
             <p class="sub">Stage, owner, priority, notes, contacts you added and activity are never touched: they are keyed by the permanent IDs.</p>
-            <button class="btn primary" disabled=${!S.can("run_import")} onClick=${() => { S.acceptImport(); setMsg("Imported."); }}>Import</button>${!S.can("run_import") ? html` <span class="sub">Your role can't run imports.</span>` : ""}`
-          : html`<p>Up to date with the research snapshot${seen && seen.at ? " (imported " + fmtDate(seen.at.slice(0, 10)) + " by " + userName(seen.by) + ")" : ""}.</p>`}
+            <button class="btn primary" disabled=${!S.can("run_import") || !S.ready() || msg === "Saving…"} onClick=${async () => { setMsg("Saving…"); const r = await S.acceptImport(); setMsg(r.ok ? "Saved: " + (R.counts.sites - (R.counts.extra_sites || 0)).toLocaleString() + " facilities confirmed (plus " + (R.counts.extra_sites || 0) + " extra sites)." : r.msg || "Couldn't save."); }}>Confirm import</button>${!S.can("run_import") ? html` <span class="sub">Your role can't run imports.</span>` : !S.ready() ? html` <span class="sub">Waiting for the shared data to load…</span>` : ""}`
+          : html`<p class="okbox"><b>Confirmed.</b> ${(R.counts.sites - (R.counts.extra_sites || 0)).toLocaleString()} facilities (plus ${R.counts.extra_sites || 0} extra sites) from the research snapshot of ${fmtDate(R.generated_at.slice(0, 10))}${seen && seen.at ? html`, confirmed ${fmtDate(seen.at.slice(0, 10))} by ${userName(seen.by)}` : ""}${S.mode() === "shared" ? ", saved in the team's shared data" : ", saved in this browser"}.</p>`}
         <p class="sub">Permanent IDs live in <code>dashboard/data/id_map.json</code>: SA-xxxxx accounts, SI-xxxxx sites, CH-xxxx chains.</p>
-        ${msg && html`<p class="ok">${msg}</p>`}
+        ${msg && html`<p class=${/^Couldn't/.test(msg) ? "late" : "ok"} role="status">${msg}</p>`}
       </section>
       <section class="panel">
         <h2>Where changes are saved</h2>

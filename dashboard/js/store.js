@@ -42,9 +42,10 @@
   }
   let saveTimer = null;
   function saveLocal() {
-    clearTimeout(saveTimer);
-    saveTimer = setTimeout(() => { try { localStorage.setItem(LOCAL_KEY, JSON.stringify(D)); storageOk = true; } catch (e) { storageOk = false; emit(); } }, 150);
+    try { localStorage.setItem(LOCAL_KEY, JSON.stringify(D)); storageOk = true; } catch (e) { storageOk = false; }
   }
+  const saveListeners = new Set();
+  function saved(ok, msg) { saveListeners.forEach((fn) => fn({ ok, msg, at: Date.now() })); }
   const writing = {};           // one write at a time per document
   async function writeDoc(col, id, val) {
     const key = col + "/" + id;
@@ -53,20 +54,27 @@
       try {
         const ref = db.doc(key);
         if (val == null) await ref.delete(); else await ref.set(clone(val));
+        return { ok: true };
       } catch (e) {
-        if (e && e.code === "unavailable") { await new Promise((r) => setTimeout(r, 400 + Math.random() * 600)); try { const ref = db.doc(key); if (val == null) await ref.delete(); else await ref.set(clone(val)); return; } catch (e2) { e = e2; } }
+        if (e && e.code === "unavailable") { await new Promise((r) => setTimeout(r, 400 + Math.random() * 600)); try { const ref = db.doc(key); if (val == null) await ref.delete(); else await ref.set(clone(val)); return { ok: true }; } catch (e2) { e = e2; } }
         sharedError = (e && (e.code === "quota_exceeded" ? "The shared store is full: " : "Couldn't save: ") + (e.message || e.code)) || "Couldn't save.";
-        if (e && e.code === "invalid_argument") sharedError = "You can view but not change the shared data (ask for Contributor access).";
+        if (e && e.code === "invalid_argument") sharedError = "Couldn't save: you can view but not change the shared data (ask for Contributor access).";
         emit();
+        return { ok: false, msg: sharedError };
       }
     })();
-    writing[key] = p; await p; if (writing[key] === p) delete writing[key];
+    writing[key] = p; const r = await p; if (writing[key] === p) delete writing[key];
+    if (col !== "audit") saved(r.ok, r.msg);
+    return r;
   }
-  function put(col, id, val) {          // local echo + persist
+  function put(col, id, val) {          // local echo + persist; returns a promise of {ok, msg}
     if (val == null) delete D[col][id]; else D[col][id] = val;
-    if (mode === "shared") writeDoc(col, id, val); else saveLocal();
+    let done;
+    if (mode === "shared") done = writeDoc(col, id, val);
+    else { saveLocal(); done = Promise.resolve(storageOk ? { ok: true, local: true } : { ok: false, msg: "Couldn't save: this browser blocks storage, so the change lasts only until the page closes." }); if (col !== "audit") done.then((r) => saved(r.ok, r.msg)); }
     caches();
     emit();
+    return done;
   }
   async function connectShared() {
     if (!window.claude || !window.claude.use) { sharedStatus = "off"; return; }
@@ -282,9 +290,9 @@
   }
   function acceptImport() {
     const prev = researchSeen();
-    put("meta", "research_seen", { generated_at: R.generated_at, first: (prev && prev.first) || today(), at: nowIso(), by: me().id,
-                                    hashes: Object.fromEntries(R.sites.map((s) => [s.id, siteHash(s)])) });
-    audit("Import", R.generated_at, "accepted", null, R.sites.length + " sites");
+    return put("meta", "research_seen", { generated_at: R.generated_at, first: (prev && prev.first) || today(), at: nowIso(), by: me().id,
+                                    hashes: Object.fromEntries(R.sites.map((s) => [s.id, siteHash(s)])) })
+      .then((r) => { if (r.ok) audit("Import", R.generated_at, "accepted", null, R.sites.length + " sites"); return r; });
   }
 
   /* ------------------------------------------------------------ users, roles, settings */
@@ -352,7 +360,18 @@
     if (memTheme[id]) return memTheme[id];
     try { return localStorage.getItem("sa_crm_theme_" + id) === "navy" ? "navy" : "light"; } catch (e) { return "light"; }
   }
-  function applyTheme() { const t = themeFor(me().id); if (t === "navy") document.documentElement.dataset.saTheme = "navy"; else delete document.documentElement.dataset.saTheme; }
+  // The claude.ai viewer stamps <html style="color-scheme: light|dark"> from the viewer's own theme, and an inline style beats
+  // any stylesheet. So the CRM writes its own choice inline with !important, and writes it again whenever the viewer changes it.
+  let guard = null;
+  function applyTheme() {
+    const h = document.documentElement, t = themeFor(me().id), want = t === "navy" ? "dark" : "light";
+    if (t === "navy") h.dataset.saTheme = "navy"; else delete h.dataset.saTheme;
+    if (h.style.getPropertyValue("color-scheme") !== want || h.style.getPropertyPriority("color-scheme") !== "important") h.style.setProperty("color-scheme", want, "important");
+    if (!guard && window.MutationObserver) {
+      guard = new MutationObserver(() => { const w = themeFor(me().id) === "navy" ? "dark" : "light"; if (h.style.getPropertyValue("color-scheme") !== w || h.style.getPropertyPriority("color-scheme") !== "important") h.style.setProperty("color-scheme", w, "important"); });
+      guard.observe(h, { attributes: true, attributeFilter: ["style"] });
+    }
+  }
 
   /* ------------------------------------------------------------ boot */
   async function boot() {
@@ -386,6 +405,8 @@
       applyTheme(); emit();
     },
     subscribe(fn) { listeners.add(fn); return () => listeners.delete(fn); },
+    onSave(fn) { saveListeners.add(fn); return () => saveListeners.delete(fn); },
+    ready: () => mode !== "shared" || sharedStatus === "live",
     resetLocal() { D = blank(); caches(); saveLocal(); emit(); },
   };
 })();
