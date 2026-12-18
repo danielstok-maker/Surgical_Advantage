@@ -15,3 +15,6 @@ Theme rule (user, 2026-12-18): **light blue and dark blue**, with the logo at th
 
 ## Glass look (user choice, 2026-12-18): "Light sky glass"
 `glass-previews.html` holds the three previews; the user picked **preview 1** (CSS class `.v1`). Its tokens: background gradient `#e9f3fc → #cfe3f6` with radial glows of `#6AAAD9` (top left) and `#3570A8` (bottom right); panels `#ffffff8c` with `backdrop-filter: blur(18px) saturate(140%)`, 1px border `#ffffffcc`, inner top highlight white, radius 22px; text `#0e2540`; accent `#3570A8 → #6AAAD9`; font Outfit. The logo is a data URI placeholder (`LOGO`) in this file; use `surgical-advantage-logo.png`.
+
+## Welcome screen (user choice, 2026-12-18): "Light aurora"
+`aurora-welcome-preview.html`, version 1 (`data-sky="day"`): canvas aurora in `#6AAAD9`, `#3570A8`, `#78c8e6` on a `#dcecfa → #f4f9fe` sky, frosted card like the glass panels. Stops under prefers-reduced-motion. Logo placeholder `LOGO` = `surgical-advantage-logo.png`.

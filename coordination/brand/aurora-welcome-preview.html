@@ -1,0 +1,82 @@
+<title>Aurora sign-in preview</title>
+<meta name="claude:search" content="Two previews of a Surgical Advantage CRM welcome and sign-in screen with a moving northern-lights (aurora) sky in light and dark blue, a frosted glass card with the logo, and an enter button. Light daytime and navy night versions. Similar to animated aurora login pages.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--pg:light-dark(#eef4fb,#0a1628);--ink:light-dark(#0e2540,#e8f1fb);--mut:light-dark(#4a6280,#9fb6d1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--pg);color:var(--ink);font:16px/1.5 Outfit,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1320px;margin:0 auto}
+h1{font-size:clamp(30px,4vw,44px);line-height:1.05;margin:0 0 10px;font-weight:600}
+.lede{color:var(--mut);max-width:70ch;margin:0}
+.ph{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:clamp(28px,4vw,44px) 0 12px}
+.ph h2{margin:0;font-size:24px;font-weight:600}.ph p{margin:0;color:var(--mut)}
+.scene{position:relative;overflow:hidden;border-radius:28px;min-height:clamp(520px,62vw,640px);display:grid;place-items:center;padding:24px;box-shadow:0 30px 60px -38px #0b2a55aa}
+.scene canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.card{position:relative;width:min(400px,100%);padding:28px 26px;border-radius:24px;background:var(--gl);border:1px solid var(--edge);box-shadow:inset 0 1px 0 var(--hi),0 24px 50px -30px #0b2a5599;backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);color:var(--tx)}
+.logo{display:block;background:#fff;border-radius:14px;padding:10px 14px;width:min(230px,80%);margin:0 auto 18px}
+.logo img{display:block;width:100%;height:auto}
+.card h3{margin:0;text-align:center;font-size:24px;font-weight:600}
+.card .sub{margin:4px 0 20px;text-align:center;color:var(--tx2);font-size:15px}
+.who{display:flex;align-items:center;gap:12px;padding:12px;border-radius:16px;background:var(--field);border:1px solid var(--edge);margin-bottom:14px}
+.av{width:42px;height:42px;border-radius:50%;background:#3570A8;color:#fff;display:grid;place-items:center;font-weight:600;flex:none}
+.who b{display:block;font-weight:600}.who small{color:var(--tx2)}
+.btn{display:block;width:100%;font:inherit;font-weight:600;font-size:16px;padding:13px;border:0;border-radius:14px;color:#fff;background:linear-gradient(90deg,#3570A8,#6AAAD9);box-shadow:0 10px 24px -10px #3570A8cc;cursor:pointer}
+.btn:focus-visible{outline:3px solid #6AAAD9;outline-offset:2px}
+.fine{margin:14px 0 0;text-align:center;font-size:13px;color:var(--tx3)}
+.day{--gl:#ffffff9e;--edge:#ffffffd9;--hi:#fff;--field:#ffffffb8;--tx:#0e2540;--tx2:#0e2540c2;--tx3:#0e2540a3}
+.night{--gl:#ffffff14;--edge:#ffffff2e;--hi:#ffffff26;--field:#ffffff14;--tx:#eaf3fc;--tx2:#eaf3fcc7;--tx3:#eaf3fc99}
+.night .logo{box-shadow:0 0 0 1px #ffffff33}
+.note{font-size:13px;color:var(--mut);margin-top:14px}
+</style>
+
+<div class="band">
+  <h1>Aurora welcome screen</h1>
+  <p class="lede">A moving northern-lights sky in the logo's blues behind the frosted sign-in card, to open the CRM. Two versions: the light day sky that matches the CRM you liked, and a navy night sky closer to the example. The sky drifts slowly and stops for anyone who has reduced motion turned on.</p>
+
+  <div class="ph"><h2>1 · Light aurora</h2><p>Matches the Light sky glass CRM.</p></div>
+  <div class="scene day" data-sky="day"><canvas></canvas></div>
+
+  <div class="ph"><h2>2 · Night aurora</h2><p>Deep navy sky, glowing blue curtains, stars.</p></div>
+  <div class="scene night" data-sky="night"><canvas></canvas></div>
+
+  <p class="note">Preview only. The CRM already knows who is signed in through Claude, so this screen greets the person and needs no password; a real password login comes later if the CRM moves to its own website.</p>
+</div>
+
+<script>{
+const card=`<div class="card"><span class="logo"><img alt="Surgical Advantage" src="LOGO"></span><h3>Welcome back</h3><p class="sub">Surgical Advantage CRM</p><div class="who"><span class="av">DS</span><span><b>Daniel</b><small>Admin · 4 next steps due today</small></span></div><button class="btn" type="button">Open the CRM</button><p class="fine">Signed in with your Claude account</p></div>`;
+document.querySelectorAll('.scene').forEach(s=>s.insertAdjacentHTML('beforeend',card));
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const skies={
+ day:{top:'#dcecfa',bot:'#f4f9fe',bands:[[106,170,217],[53,112,168],[120,200,230]],alpha:.55,stars:0},
+ night:{top:'#06142b',bot:'#0d2a4f',bands:[[106,170,217],[64,200,220],[53,112,168]],alpha:.75,stars:110}
+};
+const scenes=[...document.querySelectorAll('.scene')].map(s=>{
+ const c=s.querySelector('canvas'),x=c.getContext('2d'),k=skies[s.dataset.sky];
+ const st=Array.from({length:k.stars},()=>[Math.random(),Math.random()*.6,Math.random()*1.3+.3]);
+ const o={s,c,x,k,st,w:0,h:0};
+ const fit=()=>{const r=devicePixelRatio>1?1.5:1;o.w=c.clientWidth;o.h=c.clientHeight;c.width=o.w*r;c.height=o.h*r;x.setTransform(r,0,0,r,0,0)};
+ new ResizeObserver(fit).observe(c);fit();return o;
+});
+function draw(o,t){
+ const {x,w,h,k}=o;if(!w)return;
+ const g=x.createLinearGradient(0,0,0,h);g.addColorStop(0,k.top);g.addColorStop(1,k.bot);x.fillStyle=g;x.fillRect(0,0,w,h);
+ for(const s of o.st){x.fillStyle=`rgba(255,255,255,${.35+.4*Math.sin(t*.001+s[0]*40)**2})`;x.fillRect(s[0]*w,s[1]*h,s[2],s[2])}
+ x.globalCompositeOperation=k.stars?'lighter':'source-over';
+ k.bands.forEach((col,b)=>{
+  const base=h*(.22+b*.1),amp=h*.07,step=6;
+  for(let i=0;i<=w;i+=step){
+   const p=i/w,y=base+Math.sin(p*5+t*.00035*(b+1)+b*2)*amp+Math.sin(p*11-t*.0005+b)*amp*.35;
+   const len=h*(.28+.12*Math.sin(p*7+t*.0004+b*3)),a=k.alpha*(.35+.65*Math.sin(p*3.1+t*.0003+b)**2)*(.6+.4*Math.sin(p*17+t*.001));
+   const gr=x.createLinearGradient(0,y-len*.15,0,y+len);
+   gr.addColorStop(0,`rgba(${col},0)`);gr.addColorStop(.2,`rgba(${col},${a})`);gr.addColorStop(1,`rgba(${col},0)`);
+   x.fillStyle=gr;x.fillRect(i,y-len*.15,step+1,len*1.15);
+  }
+ });
+ x.globalCompositeOperation='source-over';
+}
+const loop=t=>{scenes.forEach(o=>draw(o,t));if(!still)requestAnimationFrame(loop)};
+requestAnimationFrame(loop);
+}</script>
