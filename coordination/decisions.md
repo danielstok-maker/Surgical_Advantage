@@ -2,6 +2,10 @@
 
 Kept by the **main chat**. Newest first.
 
+## 2026-12-18
+
+- **Brand theme (user):** the CRM (and any later app pages) uses light blue and dark blue, with the Surgical Advantage logo at the top left. Logo and sampled colors are in `coordination/brand/` (dark blue `#3570A8`, light blue `#6AAAD9`).
+
 ## 2026-12-14
 
 - **CRM roles (user):** Yaakov, Daniel and Avi are all Admins. No Reps yet; reps will be hired soon, so the CRM keeps the Rep role and per-rep views ready.
