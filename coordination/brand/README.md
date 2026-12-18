@@ -18,3 +18,5 @@ Theme rule (user, 2026-12-18): **light blue and dark blue**, with the logo at th
 
 ## Welcome screen (user choice, 2026-12-18): "Light aurora"
 `aurora-welcome-preview.html`, version 1 (`data-sky="day"`): canvas aurora in `#6AAAD9`, `#3570A8`, `#78c8e6` on a `#dcecfa → #f4f9fe` sky, frosted card like the glass panels. Stops under prefers-reduced-motion. Logo placeholder `LOGO` = `surgical-advantage-logo.png`.
+
+**Light is the default everywhere (user, 2026-12-18)**, even on devices set to dark mode; dark/navy only as an opt-in setting.
