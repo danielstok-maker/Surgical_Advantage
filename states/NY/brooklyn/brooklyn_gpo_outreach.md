@@ -15,7 +15,7 @@ Contact details come from public directories (NPI registry, NYS DOH, practice we
 | 3 | A | Astra Vein Treatment Center | Vein / vascular office (OBL) – multi-site | 4209A Avenue U, Brooklyn, NY 11234 | (718) 222-0225 (alt. listing (347) 934-9068) | Dr. George Bolotin, MD – Founder & Medical Director (radiologist) |
 | 4 | A | Laser & Varicose Vein Treatment Center | Vascular surgery office (vein / OBL) | 966 50th St, Brooklyn, NY 11219 | (718) 435-1777 | Dr. Inam Haq, MD – Founder & Director, Vascular Surgeon; Dr. Sushilkumar Samant – co-lead |
 | 5 | A | Michael J. Kassouf, MD, PC | Private vascular surgery practice (office-based vein procedures) | 346 76th St, Brooklyn, NY 11209 | (718) 238-0131 | Dr. Michael J. Kassouf, MD – Vascular Surgeon / Owner |
-| 6 | A | Premier Vascular NY – Brooklyn office | Vascular / endovascular surgery practice (OBL) – multi-site | 2035 Ralph Ave, Suite C, Brooklyn, NY (verify – address from search snippet only) | (718) 701-8181 (main line, Queens & Brooklyn) | Dr. Nirav Patel, DO, FACOS – Vascular & Endovascular Surgeon (practice lead) |
+| 6 | A | Premier Vascular NY – Brooklyn office | Vascular / endovascular surgery practice (OBL) – multi-site | 2035 Ralph Ave, Suite C, Brooklyn, NY 11234 (verify – practice address from search snippet only; ZIP per property records, streeteasy.com/building/2035-ralph-avenue-brooklyn and loopnet.com, added 2026-12-18) | (718) 701-8181 (main line, Queens & Brooklyn) | Dr. Nirav Patel, DO, FACOS – Vascular & Endovascular Surgeon (practice lead) |
 | 7 | A | Chinatown Cardiology – Brooklyn (Borough Park) office | Cardiology practice with office-based peripheral cath lab (OBL) | 5816 Fort Hamilton Pkwy, Brooklyn, NY 11219 (directory listing – verify suite) | (718) 686-8838 | Practice administrator (not public). Physicians listed include Dr. Frank Tung, Dr. Doris Chan (interventional cardiology) |
 | 8 | A | Vascular Institute of New York | Vascular office (OBL) – STATUS UNCERTAIN | 960 50th St, Brooklyn, NY 11219 | Not confirmed – one listing marks it CLOSED | Not found |
 | 9 | B | Brooklyn Surgery Center | Multi-specialty ASC (9 ORs, Medicare-certified; [accreditation detail removed]) | 6010 Bay Pkwy, Brooklyn, NY 11204 | (718) 259-4272 (alt. (718) 475-1700) | Administrator – Phil Marino was listed in 2019 (verify current) |
@@ -197,7 +197,7 @@ Best regards,
 ### 6. Premier Vascular NY – Brooklyn office
 
 - **Tier:** A – Independent vascular / IR / OBL (best fit)
-- **Address:** 2035 Ralph Ave, Suite C, Brooklyn, NY (verify – address from search snippet only)
+- **Address:** 2035 Ralph Ave, Suite C, Brooklyn, NY 11234 (verify – practice address from search snippet only; ZIP per property records, streeteasy.com/building/2035-ralph-avenue-brooklyn and loopnet.com, added 2026-12-18)
 - **Phone:** (718) 701-8181 (main line, Queens & Brooklyn)
 - **Website:** premiervascularny.com
 - **Contact:** Dr. Nirav Patel, DO, FACOS – Vascular & Endovascular Surgeon (practice lead)

@@ -385,3 +385,14 @@ _Items for the main chat: new chains (name + parent company + areas), questions,
   - Owners of record are still unconfirmed: Sunbiz is blocked from this container, so the filing needs checking before contract.
 - **Referral-source sweep:** all three nephrology rows stay tier A. National Kidney Partners (Clearwater), Nephrology Associates of Central Florida (Lake Mary) and Volusia-Flagler Vascular Center (Daytona) each bill their access cases in the office setting at their own access center or suite, so none of them is a referral source. A dated note was added to each row.
 - Per the user: no new areas (the Volusia/Flagler and Polk edge rows stay where they are). The Patel / Qamar cardiology practices stay separate accounts.
+
+> Handled by main on 2026-12-18: ZIP fixes below merged.
+
+**ZIP fixes 2026-12-18** (main-authorized fix job; CRM map couldn't place these. ZIP is now the last 5-digit group in `address`; other sites moved to notes):
+- Endosurg Outpatient Center → 13838 N US Hwy 441, Lady Lake, FL 32159 (unchanged; confirmed by NPI 1639105455. The CRM had read the street number as the ZIP)
+- Vivid Vascular → 11760 Bird Rd, Suite 506, Miami, FL 33175 (patch.com/provenexpert; Aventura site 15400 Biscayne Blvd, FL 33160 moved to notes. NPI 1790724110 still lists Aventura: verify current site)
+- USPI-owned ASCs – Tampa Bay → Advanced Surgery Center of Tampa, 1881 W Kennedy Blvd, Suite C, Tampa, FL 33606 (NPI 1881013142)
+- Upperline Healthcare – Orlando-area sites → 2014 S Orange Ave, Ste 100, Orlando, FL 32806 (NPI 1497320410)
+- The Vein Center of Florida → 12671 Emerald Coast Pkwy W, Unit 210, Destin, FL 32550 (NPI 1093788549; Pensacola site moved to notes)
+- Heart & Rhythm Institute of Trinity → 11308 State Road 54, Trinity, FL 34655 (unchanged; confirmed by NPI 1598144909)
+- USA Vein Clinics – Sarasota → 2400 Fruitville Rd, Sarasota, FL 34237 (Yellow Pages + search of usaveinclinics.com/locations; verify)

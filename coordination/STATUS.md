@@ -1,6 +1,6 @@
 # Status board
 
-Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync-main`. Last updated: 2026-12-14.
+Kept by the **main chat**. Rebuilt from every `states/*/STATE.md` on each `/sync-main`. Last updated: 2026-12-18.
 
 | State | Areas done / total | Prospects | In progress | Not started |
 |---|---|---|---|---|
@@ -65,8 +65,9 @@ Every finished area's spreadsheet is merged into `main` and listed here (`/sync-
 
 ## Open work (slow mode: one at a time, started by the main chat, in this order)
 
-1. **CRM step 5, dashboard** (CRM chat, `claude/crm`): **built 2026-12-14, waiting for the user's feedback** (roles set 2026-12-14: Yaakov, Daniel, Avi = Admin; no Reps yet). Told about today's data changes: 1,057 rows, brooklyn-additions folder, Medicare volume in notes, "Referral source:" rows (label + lowest priority), Atlantic Vascular rename.
+1. **CRM** (CRM chat, `claude/crm`, live at the CRM artifact link): steps 1–5 done; brand look (Light sky glass, light by default, aurora logo load screen, Log out, spelling-tolerant search) done 2026-12-18; **step 6, map: live 2026-12-18** (NY and FL first, all five states available; pins at ZIP centres). Since then (2026-12-18, user working with the CRM chat directly): Log out, per-person navy fix, visible "Saved"/"Couldn't save" on every save, Confirm import with a confirmed box, Rep view per admin, Add account with a required source, per-contact source labels, and a **simpler dashboard** (4 tiles, one To do list, top 5 leads, the rest under "More detail", opens on "Mine"). Step 7, **Admin**, live 2026-12-18 (People, Roles & permissions, Settings, Activity, Data quality, Appearance), plus one generic Rep view, exports via downloads, ZIP search on the map, and internal team messages. Chains view live 2026-12-18 (120 chains, 25 multi-state; chain pages with corporate account and sites by state). **Core CRM done.** Map views for all five states live 2026-12-18 (1,244 of 1,254 sites placed). **On hold (user):** 3b, invoice capture (prices and invoices stay out of git when it starts). **For the main chat:** Admin → Data quality exports a "Fix list for the main chat" CSV; when the user sends it, route each fix to its state chat (research files are corrected at the source, never in the CRM). Roles: Yaakov, Daniel, Avi = Admin; no Reps yet. Later: move to a hosted app (Base44 / Replit / Vercel+Supabase) when reps are hired.
 2. ~~State checks~~: done 2026-12-11 (FL, NY, NJ, CT). Leftover "verify" items are in each STATE.md; Dr. Qamar (FL) kept (user, 2026-12-13).
 3. ~~CRM clean-up list~~: reviewed 2026-12-11; no further research pass for now (see decisions.md). Remaining "verify" items are checked when a rep works the account.
 4. ~~Medicare gap pass~~ (user OK 2026-12-14; FL done (409), NY done (274), NJ done (135), CT done (93, no new rows), PA done (144). **Complete: 1,002 → 1,055.**): each state chat checks the unlisted, non-hospital sites with 100+ Medicare services in `coordination/medicare-seed/<ST>.csv` (`already_listed` and `hospital_flag` empty) and adds the ones that fit. Largest gaps: FL (18 sites with 200+ services) and NY (11).
 5. ~~Gap-pass follow-ups~~: done 2026-12-14 in NY, NJ, PA and FL (see decisions.md). Referral sources are tier C with notes starting "Referral source:".
+6. ~~ZIP fixes for 10 sites~~: done 2026-12-18 (merged; CRM re-import asked). Still verify: Vivid Vascular (Bird Rd vs Aventura), USA Vein Clinics – Sarasota, Premier Vascular NY – Brooklyn.

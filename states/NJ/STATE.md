@@ -136,3 +136,8 @@ Sources: search results only (virtua.org, rwjbh.org, pennmedicine.org and becker
 **Gap-pass follow-ups 2026-12-14:** NJ still **135, now A 43 · B 55 · C 37** (was A 46 · C 34). No rows added or dropped. North and Central rebuilt.
 - **Referral sources (tier C, chain empty, notes start "Referral source:"):** Northeast Kidney Care (Central; no own access suite found; ~170 dialysis-access services clearly theirs, cases likely at Azura/Virtua or hospital centers) and Alliance Orthopedics (North; pain practice, 300 vein ablations, no advertised vein service).
 - **Advanced Vascular Associates → C, `chain` "Atlantic Health System":** renamed "Atlantic Vascular (Atlantic Medical Group; formerly Advanced Vascular Associates)". Atlantic Health's own pages list Atlantic Vascular at both AVA addresses (65 and 131 Madison Ave, Morristown), a directory gives the same phone, and Atlantic's directory lists Drs. Patel and Riaz under Atlantic Medical Group. Kept as a row because the practice still runs under a new name. **For chains.md:** the Atlantic Health note can change from "verify" to "confirmed: AVA is now Atlantic Vascular (Atlantic Medical Group), NJ North, C".
+
+> Handled by main on 2026-12-18: ZIP fixes below merged.
+
+**ZIP fixes 2026-12-18** (main-authorized fix job; CRM map couldn't place this row):
+- Metro Vein Centers – Marlboro/Princeton/Brick/Warren/Edison → 475 County Road 520, Suite 104, Marlboro, NJ 07746 (metroveincenters.com Marlboro page). Princeton (811 Executive Dr, 08540), Brick (525 Jack Martin Blvd, Ste 200) and the others are in notes.
