@@ -4,6 +4,8 @@ Kept by the **main chat**. Newest first.
 
 ## 2026-12-18
 
+- **Load screen (user, 2026-12-18):** the welcome screen becomes a logo load screen: the light aurora sky with the Surgical Advantage logo large in the middle; clicking the logo enters the CRM. No password for now; a future login would sit on this same page under the logo.
+- **Light everywhere (user, 2026-12-18):** the user prefers the light versions of everything. The CRM opens in the light look (Light sky glass, Light aurora) on every device, even when the phone or computer is set to dark mode; the navy version stays only as an optional switch in settings.
 - **Welcome screen (user, 2026-12-18): "Light aurora".** The CRM opens on a slowly drifting northern-lights sky in the brand blues (light day version) with a frosted card: logo, "Welcome back, <name>", role and next steps due today, and an "Open the CRM" button. No password (Claude sign-in identifies the user); a real login only if the CRM moves to its own website. Preview in `coordination/brand/aurora-welcome-preview.html` (`data-sky="day"`). Our own canvas drawing, inspired by a paid template the user linked; nothing copied.
 - **Glass look chosen (user, 2026-12-18): "Light sky glass"** (preview 1 in `coordination/brand/glass-previews.html`, the `.v1` tokens): frosted white panels on a pale-blue sky with light/dark-blue glows, logo on a white plate top left, plus spelling-tolerant search suggestions. Sent to the CRM chat.
 - **Brand theme (user):** the CRM (and any later app pages) uses light blue and dark blue, with the Surgical Advantage logo at the top left. Logo and sampled colors are in `coordination/brand/` (dark blue `#3570A8`, light blue `#6AAAD9`).
