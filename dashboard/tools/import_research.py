@@ -43,9 +43,14 @@ def first_phone(s):
 def first_address(addr):
     return re.split(r";\s*|\s+\(|\s+–\s+also|; also", addr or "")[0].strip()
 
-def parse_zip(addr, state):
-    m = re.search(r"\b" + state + r"\s+(\d{5})\b", addr or "") or re.search(r"\b(\d{5})(?:-\d{4})?\b", addr or "")
-    return m.group(1) if m else ""
+def parse_zip(addr, state, strict=False):
+    """ZIP of an address. First choice: the first ZIP written after the state code ("FL 32159", ZIP+4 → its first 5).
+    Otherwise the first bare 5-digit group that isn't a street number (a street number is followed by a word:
+    "13838 N US Hwy 441" is not a ZIP). strict=True: only the state-code form."""
+    m = re.search(r"\b" + state + r"\s+(\d{5})(?:-\d{4})?\b", addr or "")
+    if m or strict: return m.group(1) if m else ""
+    ms = re.findall(r"\b(\d{5})(?:-\d{4})?\b(?!\s*[A-Za-z])", addr or "")
+    return ms[0] if ms else ""
 
 def parse_city(addr, state):
     m = re.search(r",\s*([^,]+?),\s*" + state + r"\b", first_address(addr))
@@ -399,7 +404,7 @@ def assign_ids(rows, idm, now):
     keys = []
     for f in rows:
         st = f["_state"]; addr1 = first_address(f.get("address", ""))
-        keys.append({"st": st, "zip": parse_zip(addr1, st) or parse_zip(f.get("address", ""), st), "name_n": norm(f["facility"]),
+        keys.append({"st": st, "zip": parse_zip(addr1, st) or parse_zip(f.get("address", ""), st, True) or parse_zip(f.get("address", ""), st), "name_n": norm(f["facility"]),
                      "phone10": first_phone(f.get("phone", "")), "street_n": street_norm(f.get("address", "")),
                      "words": set(w for w in re.findall(r"[a-z]{4,}", f["facility"].lower()) if w not in ("center", "surgery", "surgical", "medical", "associates", "vascular", "group"))})
     live = [e for e in idm["sites"] if not e.get("merged_into")]
@@ -412,7 +417,9 @@ def assign_ids(rows, idm, now):
         if e: hits[i] = e; claimed.add(e["site_id"])
     for test in (lambda e, k: k["phone10"] and e["phone10"] == k["phone10"] and e["zip"] == k["zip"],
                  lambda e, k: k["street_n"] and e["street_n"] == k["street_n"] and e["zip"] == k["zip"],
-                 lambda e, k: k["phone10"] and e["phone10"] == k["phone10"] and e["name_n"] == k["name_n"]):   # moved: same name + phone, new address
+                 lambda e, k: k["phone10"] and e["phone10"] == k["phone10"] and e["name_n"] == k["name_n"],    # moved: same name + phone, new address
+                 lambda e, k: e["name_n"] == k["name_n"] and (not e["zip"] or not k["zip"]),                   # address filled in where there was no ZIP
+                 lambda e, k: e["name_n"] == k["name_n"]):                                                     # address corrected: same name, only one such unclaimed ID
         for i, k in enumerate(keys):
             if hits[i]: continue
             e = pick([e for e in live if e["state"] == k["st"] and test(e, k)])
