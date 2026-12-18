@@ -82,7 +82,7 @@
         // keep our own unconfirmed writes visible
         D[col] = m;
         if (!snap.metadata.fromCache) { pending.delete(col); if (!pending.size) { clearTimeout(timer); sharedStatus = "live"; } }
-        caches(); emit();
+        caches(); if (col === "users") applyTheme(); emit();
       }, (e) => { sharedStatus = "error"; sharedError = (e && e.message) || "Lost the shared store."; emit(); });
     });
     emit();
@@ -338,7 +338,15 @@
   }
 
   /* ------------------------------------------------------------ appearance: light by default, navy glass opt-in per person */
-  function themeFor(id) { try { return localStorage.getItem("sa_crm_theme_" + id) === "navy" ? "navy" : "light"; } catch (e) { return "light"; } }
+  // Saved with the person's user record (shared store on the claude.ai link), so it works even where the browser
+  // blocks its own storage and follows the person across devices. Browser storage and memory are fallbacks only.
+  const memTheme = {};
+  function themeFor(id) {
+    const u = users().find((x) => x.id === id);
+    if (u && u.prefs && u.prefs.theme) return u.prefs.theme === "navy" ? "navy" : "light";
+    if (memTheme[id]) return memTheme[id];
+    try { return localStorage.getItem("sa_crm_theme_" + id) === "navy" ? "navy" : "light"; } catch (e) { return "light"; }
+  }
   function applyTheme() { const t = themeFor(me().id); if (t === "navy") document.documentElement.dataset.saTheme = "navy"; else delete document.documentElement.dataset.saTheme; }
 
   /* ------------------------------------------------------------ boot */
@@ -363,8 +371,14 @@
     mode: () => mode, sharedStatus: () => sharedStatus, sharedError: () => sharedError, clearError() { sharedError = ""; emit(); },
     storageOk: () => storageOk,
     setUser(id) { meId = id; try { localStorage.setItem(ME_KEY, id); } catch (e) {} applyTheme(); emit(); },
-    theme: () => themeFor(me().id),
-    setTheme(t) { try { localStorage.setItem("sa_crm_theme_" + me().id, t); } catch (e) {} applyTheme(); emit(); },
+    theme: (id) => themeFor(id || me().id),
+    setTheme(id, t) {
+      memTheme[id] = t;
+      try { localStorage.setItem("sa_crm_theme_" + id, t); } catch (e) {}
+      const u = users().find((x) => x.id === id);
+      if (u) saveUser(Object.assign({}, u, { prefs: Object.assign({}, u.prefs, { theme: t }) }));
+      applyTheme(); emit();
+    },
     subscribe(fn) { listeners.add(fn); return () => listeners.delete(fn); },
     resetLocal() { D = blank(); caches(); saveLocal(); emit(); },
   };

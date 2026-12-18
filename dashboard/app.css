@@ -350,3 +350,17 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
 @media(min-width:900px){.wlogo{width:clamp(360px,32vw,440px)}}
 @media(prefers-reduced-motion:reduce){.wlogo{transition:none}.wlogo:hover,.wlogo:active{transform:none}}
 .appear{margin-top:16px;max-width:560px}
+.swatches{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.swatch{display:flex;flex-direction:column;gap:6px;align-items:flex-start;padding:8px;border:2px solid var(--edge);border-radius:14px;background:var(--panel);cursor:pointer;font-size:14px;font-weight:500}
+.swatch.on{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-bg)}
+.swatch input{position:absolute;opacity:0;pointer-events:none}
+.swatch:focus-within{outline:2px solid var(--brand);outline-offset:2px}
+.sw-pic{display:grid;grid-template-columns:1fr 1fr;gap:4px;width:132px;height:72px;padding:8px;border-radius:10px}
+.sw-pic i{border-radius:6px}
+.sw-pic i:first-child{grid-column:1 / -1;height:14px}
+.sw-light .sw-pic{background:linear-gradient(160deg,#e9f3fc,#cfe3f6)}
+.sw-light .sw-pic i{background:#ffffffb3;border:1px solid #fff}
+.sw-light .sw-pic i:first-child{background:#3570A8}
+.sw-navy .sw-pic{background:linear-gradient(160deg,#081a33,#0d2a4f)}
+.sw-navy .sw-pic i{background:#ffffff17;border:1px solid #ffffff30}
+.sw-navy .sw-pic i:first-child{background:#6AAAD9}

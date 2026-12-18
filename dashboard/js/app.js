@@ -128,10 +128,23 @@ function HeaderSearch() {
 
 function Appearance() {
   useStore();
-  const t = S.theme();
+  const me = S.me();
+  const people = S.users().filter((u) => u.active);
+  const [who, setWho] = useState(me.id);
+  const person = people.find((u) => u.id === who) || me;
+  const t = S.theme(person.id);
+  const mine = person.id === me.id;
+  const Sw = ({ k, label }) => html`<label class=${"swatch sw-" + k + (t === k ? " on" : "")}>
+    <input type="radio" name="theme" checked=${t === k} onChange=${() => S.setTheme(person.id, k)} />
+    <span class="sw-pic" aria-hidden="true"><i></i><i></i><i></i></span><span>${label}</span></label>`;
   return html`<section class="panel appear"><h2>Appearance</h2>
-    <p class="sub small">Your own setting (${S.me().name}), remembered on this device. Light sky glass is the default for everyone.</p>
-    <div class="seg">${[["light", "Light sky glass"], ["navy", "Navy glass (dark)"]].map(([k, l]) => html`<label class=${t === k ? "on" : ""}><input type="radio" name="theme" checked=${t === k} onChange=${() => S.setTheme(k)} />${l}</label>`)}</div>
+    <p class="sub small">Light sky glass is everyone's default. Each person can switch to navy glass for themselves; it's saved with their user, so it follows them to any device.</p>
+    <div class="row"><label class="fl"><span>Setting for</span><select id="theme-who" onChange=${(e) => setWho(e.target.value)}>
+      ${people.map((u) => html`<option value=${u.id} selected=${u.id === person.id}>${u.name}${u.id === me.id ? " (you)" : ""}</option>`)}</select></label></div>
+    <div class="swatches"><${Sw} k="light" label="Light sky glass" /><${Sw} k="navy" label="Navy glass (dark)" /></div>
+    <p class="small">${mine ? html`This is your own setting, so it applies right away.`
+      : html`Applies when viewing as <b>${person.name}</b>. You're viewing as ${me.name}, so your screen doesn't change.
+        <button class="link" onClick=${() => S.setUser(person.id)}>View as ${person.name} now</button>`}</p>
   </section>`;
 }
 
