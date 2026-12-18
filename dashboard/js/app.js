@@ -29,6 +29,7 @@ function App() {
   useStore();
   const route = useRoute();
   const [welcome, setWelcome] = useState(welcomeWanted);
+  useEffect(() => { const out = () => setWelcome(true); addEventListener("sa-logout", out); return () => removeEventListener("sa-logout", out); }, []);
   if (welcome) return html`<${Welcome} done=${() => { setWelcome(false); if (!location.hash || location.hash === "#") location.hash = "dashboard"; }} />`;
   const [view, arg] = route.split("/");
   const pend = S.pendingImport();
@@ -54,6 +55,7 @@ function App() {
             ${S.users().filter((u) => u.active).map((u) => html`<option value=${u.id} selected=${u.id === S.me().id}>${u.name} · ${u.role}</option>`)}
           </select>
         </label>
+        <button class="btn logout" type="button" onClick=${logOut}>Log out</button>
       </div>
     </header>
     ${S.sharedError() && html`<div class="banner warn"><div class="wrap">${S.sharedError()} <button class="link" onClick=${() => S.clearError()}>Dismiss</button></div></div>`}
@@ -66,6 +68,11 @@ function App() {
 /* ---------------------------------------------------------------- welcome / load screen ("Light aurora", day sky)
    The logo is the way in. .wslot under it is reserved for a real sign-in form if the CRM later gets its own login. */
 const WELCOME_KEY = "sa_crm_welcomed";
+function logOut() {                                              // back to the logo screen; a real sign-out would go here too
+  try { sessionStorage.removeItem(WELCOME_KEY); } catch (e) {}
+  history.replaceState(null, "", location.pathname + location.search);
+  window.dispatchEvent(new Event("sa-logout"));
+}
 function welcomeWanted() {
   if (/^#?account\//.test(location.hash)) return false;          // a deep link to an account goes straight there
   try { return !sessionStorage.getItem(WELCOME_KEY); } catch (e) { return true; }
@@ -152,7 +159,7 @@ function Later({ view }) {
   const what = { dashboard: "Step 5: pipeline by stage, per rep, stalled, tasks due.", pipeline: "Step 4: the stage board.",
     chains: "Step 4: chains and their corporate accounts.", map: "Step 6: accounts on a map.", admin: "Step 7: users, roles and permissions, activity reports, data-quality queue." }[view];
   return html`<section class="later"><h1>${view ? view[0].toUpperCase() + view.slice(1) : "Not found"}</h1><p>Coming in ${what || "a later step."}</p><p><a href="#accounts">Back to accounts</a></p></section>
-    ${view === "admin" && html`<${Appearance} />`}`;
+    ${view === "admin" && html`<${Appearance} /><section class="panel appear"><h2>Session</h2><p class="small">Back to the Surgical Advantage logo screen. Click the logo to come back in.</p><button class="btn" type="button" onClick=${logOut}>Log out</button></section>`}`;
 }
 
 /* ---------------------------------------------------------------- spelling-tolerant search box with suggestions */
